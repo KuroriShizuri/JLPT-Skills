@@ -1,0 +1,49 @@
+{
+  "character": "開",
+  "level": "n5",
+  "meanings": {
+    "es": ["abrir"],
+    "en": ["to open"]
+  },
+  "onyomi": ["カイ"],
+  "kunyomi": ["ひら.く", "あ.ける"],
+  "strokes": 12,
+  "examples": [
+    {
+      "word": "開[あ]ける",
+      "meaning": {
+        "es": "abrir",
+        "en": "to open"
+      }
+    },
+    {
+      "word": "開[ひら]く",
+      "meaning": {
+        "es": "abrir, desplegar",
+        "en": "to open, to unfold"
+      }
+    },
+    {
+      "word": "開発[かいはつ]",
+      "meaning": {
+        "es": "desarrollo",
+        "en": "development"
+      }
+    },
+    {
+      "word": "開会[かいかい]",
+      "meaning": {
+        "es": "apertura de una reunión",
+        "en": "opening of a meeting"
+      }
+    },
+    {
+      "word": "展開[てんかい]",
+      "meaning": {
+        "es": "desarrollo, evolución",
+        "en": "development, evolution"
+      }
+    }
+  ],
+  "similar": ["間", "閉"]
+}

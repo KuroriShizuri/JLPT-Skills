@@ -1,0 +1,57 @@
+{
+  "character": "人",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["persona"],
+    "en": ["person"]
+  },
+  "onyomi": ["ジン", "ニン"],
+  "kunyomi": ["ひと"],
+  "strokes": 2,
+  "examples": [
+    {
+      "word": "人[ひと]",
+      "meaning": {
+        "es": "persona",
+        "en": "person"
+      }
+    },
+    {
+      "word": "日本人[にほんじん]",
+      "meaning": {
+        "es": "japonés (persona)",
+        "en": "Japanese (person)"
+      }
+    },
+    {
+      "word": "三人[さんにん]",
+      "meaning": {
+        "es": "tres personas",
+        "en": "three people"
+      }
+    },
+    {
+      "word": "人間[にんげん]",
+      "meaning": {
+        "es": "persona, ser humano",
+        "en": "person, human being"
+      }
+    },
+    {
+      "word": "人気[にんき]",
+      "meaning": {
+        "es": "popularidad",
+        "en": "popularity"
+      }
+    },
+    {
+      "word": "人工[じんこう]",
+      "meaning": {
+        "es": "artificial",
+        "en": "artificial"
+      }
+    }
+  ],
+  "similar": ["入"]
+}

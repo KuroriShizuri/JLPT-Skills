@@ -1,0 +1,57 @@
+{
+  "character": "話",
+  "level": "n5",
+  "lesson": 2,
+  "meanings": {
+    "es": ["hablar", "historia", "conversación"],
+    "en": ["to speak", "history", "conversation"]
+  },
+  "onyomi": ["ワ"],
+  "kunyomi": ["はな.す", "はなし"],
+  "strokes": 13,
+  "examples": [
+    {
+      "word": "話[はな]します",
+      "meaning": {
+        "es": "hablar",
+        "en": "to speak"
+      }
+    },
+    {
+      "word": "電話[でんわ]",
+      "meaning": {
+        "es": "teléfono",
+        "en": "telephone"
+      }
+    },
+    {
+      "word": "話[はなし]",
+      "meaning": {
+        "es": "cuento, charla",
+        "en": "story, talk"
+      }
+    },
+    {
+      "word": "話[はな]す",
+      "meaning": {
+        "es": "hablar",
+        "en": "to speak"
+      }
+    },
+    {
+      "word": "会話[かいわ]",
+      "meaning": {
+        "es": "conversación",
+        "en": "conversation"
+      }
+    },
+    {
+      "word": "話題[わだい]",
+      "meaning": {
+        "es": "tema de conversación",
+        "en": "topic of conversation"
+      }
+    }
+  ],
+  "similar": ["言", "読"]
+}

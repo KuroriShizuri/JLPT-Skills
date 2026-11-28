@@ -1,0 +1,348 @@
+[
+  {
+    "id": "n5-dk-101",
+    "type": "bunshou",
+    "difficulty": 1,
+    "intro": "キムさんは 日本語の クラスで 「じこしょうかい」の さくぶんを 書きました。",
+    "passage": "はじめまして。キム・ミンジュンです。二十三さいです。かんこくの ソウルから 来ました。ソウルは 大きくて にぎやかな まちです。\n今、とうきょうの 日本語学校で 日本語を [[1]]。まいあさ 電車で 学校へ 行きます。学校は 九時から 十二時半までです。クラスには いろいろな 国の 学生が います。\nわたしは 日本の りょうりが だいすきです。とくに すしと てんぷらが すきです。[[2]]、まだ つくる ことが できません。来年は 日本人の 友だち [[3]] いっしょに りょうりを つくりたいです。\nどうぞ よろしく [[4]]。",
+    "kj": "はじめまして。キム・ミンジュンです。二十三歳です。韓国のソウルから来ました。ソウルは大きくてにぎやかな町です。\n今、東京の日本語学校で日本語を勉強しています。毎朝電車で学校へ行きます。学校は九時から十二時半までです。クラスにはいろいろな国の学生がいます。\n私は日本の料理が大好きです。特にすしと天ぷらが好きです。でも、まだ作ることができません。来年は日本人の友達と一緒に料理を作りたいです。\nどうぞよろしくお願いします。",
+    "tr": {
+      "zh": "初次见面。我叫金民俊，二十三岁，从韩国首尔来。首尔是一座又大又热闹的城市。\n现在在东京的日语学校学日语，每天早上坐电车去学校。学校从九点上到十二点半。班上有来自各个国家的学生。\n我特别喜欢日本菜，尤其喜欢寿司和天妇罗。但是还不会做。明年我想和日本朋友一起做菜。\n请多关照。",
+      "en": "Nice to meet you. I'm Kim Min-jun. I'm twenty-three, and I'm from Seoul in Korea. Seoul is a big, lively city.\nI'm now studying Japanese at a language school in Tokyo, and I take the train there every morning. School runs from nine to half past twelve. There are students from many countries in my class.\nI love Japanese food, especially sushi and tempura. But I can't cook it yet. Next year I'd like to cook with a Japanese friend.\nI look forward to getting to know you."
+    },
+    "questions": [
+      {
+        "options": ["べんきょうして います", "べんきょうしました", "べんきょうしたかったです", "べんきょうしませんでした"],
+        "okj": ["勉強して います", "勉強しました", "勉強したかったです", "勉強しませんでした"],
+        "answer": 0,
+        "why": { "zh": "线索：句子开头有「今」，后一句「まいあさ 電車で 学校へ 行きます」也是他现在每天做的事，说明他现在正在学。\n规则：「〜て います」表示现在一直在做的事或持续的状态：「べんきょうして います」＝正在学。", "en": "Clue: The sentence starts with 「今」, and the next one, 「まいあさ 電車で 学校へ 行きます」, is also what he does every day now: he is studying at present.\nRule: 「〜て います」 describes something going on now or a continuing state: 「べんきょうして います」 = \"I am studying\"." },
+        "wrong": [
+          null,
+          { "zh": "「べんきょうしました」是已经学完了，和“每天早上去学校”的现在状态不符。", "en": "「べんきょうしました」 is finished and past, but he still goes to school every morning." },
+          { "zh": "「べんきょうしたかったです」是“（以前）想学”，可他现在正在上学。", "en": "「べんきょうしたかったです」 (wanted to study) — he is actually at the school now." },
+          { "zh": "「べんきょうしませんでした」是“没学”，和他每天去日语学校矛盾。", "en": "「べんきょうしませんでした」 (didn't study) contradicts him going to the school every day." }
+        ]
+      },
+      {
+        "options": ["でも", "だから", "それから", "そして"],
+        "answer": 0,
+        "why": { "zh": "线索：前面「日本の りょうりが だいすきです」，后面「まだ つくる ことが できません」，一个是喜欢，一个是还不会做，方向相反。\n规则：「でも」放在句首，表示转折“但是”，连接意思相反的两句。", "en": "Clue: Before the blank, 「日本の りょうりが だいすきです」 (likes it); after it, 「まだ つくる ことが できません」 (can't make it yet): the two point in opposite directions.\nRule: 「でも」 at the start of a sentence means \"but\" and joins two sentences that contrast." },
+        "wrong": [
+          null,
+          { "zh": "「だから」是“所以”，喜欢日本菜不是不会做的原因。", "en": "「だから」 (so) — loving the food isn't the reason he can't cook it." },
+          { "zh": "「それから」是“然后”，用来接下一个动作，这里前后是相反的意思。", "en": "「それから」 (and then) adds the next thing; here the two ideas clash." },
+          { "zh": "「そして」是顺接“而且”，不能连接相反的内容。", "en": "「そして」 (and) can't join two opposite ideas." }
+        ]
+      },
+      {
+        "options": ["と", "に", "を", "で"],
+        "answer": 0,
+        "why": { "zh": "线索：空格前是人「日本人の 友だち」，后面是「いっしょに りょうりを つくりたいです」。\n规则：“和某人一起做”用「人＋と いっしょに」，「と」表示一起做事的伙伴。", "en": "Clue: Before the blank is a person, 「日本人の 友だち」, and after it comes 「いっしょに りょうりを つくりたいです」.\nRule: \"Do something together with someone\" is 「person ＋ と いっしょに」; 「と」 marks the partner." },
+        "wrong": [
+          null,
+          { "zh": "「に」表示动作指向的对象（如「友だちに 会う」），不表示一起做事的人，「友だちに いっしょに」说不通。", "en": "「に」 marks the person an action is aimed at (「友だちに 会う」), not the person you do it with; 「友だちに いっしょに」 doesn't work." },
+          { "zh": "「を」表示宾语，「友だちを いっしょに」意思不通。", "en": "「を」 marks an object; 「友だちを いっしょに」 makes no sense." },
+          { "zh": "「で」表示场所或手段，不能接在人后面表示“和……一起”。", "en": "「で」 marks a place or means, not the person you're with." }
+        ]
+      },
+      {
+        "options": ["おねがいします", "ありがとう ございました", "しつれいします", "いただきます"],
+        "okj": ["お願いします", null, "失礼します", null],
+        "answer": 0,
+        "why": { "zh": "线索：这是自我介绍的最后一句，空格前是「どうぞ よろしく」。\n规则：「どうぞ よろしく おねがいします」是自我介绍结尾的固定说法，意思是“请多关照”。", "en": "Clue: This is the last line of a self-introduction, and 「どうぞ よろしく」 comes right before the blank.\nRule: 「どうぞ よろしく おねがいします」 is the fixed closing of a self-introduction: \"nice to meet you / please treat me kindly\"." },
+        "wrong": [
+          null,
+          { "zh": "「ありがとう ございました」是道谢，不能接在「どうぞ よろしく」后面。", "en": "「ありがとう ございました」 is a thank-you; it doesn't follow 「どうぞ よろしく」." },
+          { "zh": "「しつれいします」是进出房间、挂电话时说的，不和「よろしく」连用。", "en": "「しつれいします」 is said entering/leaving a room or ending a call, not after 「よろしく」." },
+          { "zh": "「いただきます」是吃饭前说的话，不用在自我介绍的结尾。", "en": "「いただきます」 is said before eating, not at the end of a self-introduction." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-102",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "ジョンさんは 「わたしの しゅうまつ」の さくぶんを 書きました。",
+    "passage": "先週の 土曜日、わたしは 友だちと 山へ 行きました。あさ 七時に 駅で 会って、電車に のりました。電車の 中で 友だちと いろいろな はなしを しました。山の 下の 駅から 上まで 二時間 あるきました。少し つかれましたが、山の 上は 天気が [[1]]、まちが よく 見えました。\n山の 上で おべんとうを 食べました。とても おいしかったです。それから、少し [[2]] から、山を 下りました。よる 八時に うちへ かえりました。\n日曜日は あさから よるまで 雨でした。[[3]]、どこへも 行かないで、うちで 本を [[4]]。",
+    "kj": "先週の土曜日、私は友達と山へ行きました。朝七時に駅で会って、電車に乗りました。電車の中で友達といろいろな話をしました。山の下の駅から上まで二時間歩きました。少し疲れましたが、山の上は天気がよくて、町がよく見えました。\n山の上でお弁当を食べました。とてもおいしかったです。それから、少し休んでから、山を下りました。夜八時にうちへ帰りました。\n日曜日は朝から夜まで雨でした。だから、どこへも行かないで、うちで本を読みました。",
+    "tr": {
+      "zh": "上个星期六，我和朋友去爬山。早上七点在车站见面，然后坐上了电车。在电车上我和朋友聊了很多。从山脚下的车站走到山顶，用了两个小时。虽然有点累，但山顶天气很好，能清楚地看到城镇。\n我们在山顶吃了便当，非常好吃。然后稍微休息了一下就下山了。晚上八点回到了家。\n星期天从早到晚都在下雨，所以我哪儿也没去，在家看了书。",
+      "en": "Last Saturday I went to the mountains with a friend. We met at the station at seven in the morning and got on the train. On the train we talked about all sorts of things. From the station at the foot of the mountain we walked to the top, which took two hours. I was a little tired, but the weather at the top was good, and we could see the town clearly.\nWe ate our packed lunches at the top. They were delicious. Then we rested a little before coming down. I got home at eight in the evening.\nOn Sunday it rained from morning till night, so I didn't go anywhere and read a book at home."
+    },
+    "questions": [
+      {
+        "options": ["よくて", "わるくて", "よくなくて", "よかった"],
+        "okj": [null, "悪くて", null, null],
+        "answer": 0,
+        "why": { "zh": "线索：后面「まちが よく 見えました」，能清楚地看到城镇，说明天气好；空格后面是「、」，句子还没结束。\n规则：「い」形容词连接下一个分句用「〜くて」；「いい」比较特殊，要变成「よくて」。", "en": "Clue: After the blank, 「まちが よく 見えました」 (the town was clearly visible) shows the weather was good, and the 「、」 shows the sentence goes on.\nRule: An い-adjective joins the next clause with 「〜くて」; 「いい」 is irregular and becomes 「よくて」." },
+        "wrong": [
+          null,
+          { "zh": "「わるくて」是“天气不好”，和“看得很清楚”矛盾。", "en": "「わるくて」 (bad) contradicts seeing the town clearly." },
+          { "zh": "「よくなくて」是“天气不好”，和“看得很清楚”矛盾。", "en": "「よくなくて」 (not good) contradicts seeing the town clearly." },
+          { "zh": "「よかった」是句尾的过去形，不能用逗号连接后面的「まちが よく 見えました」，要用て形。", "en": "「よかった」 is a sentence-final past form; it can't link to 「まちが よく 見えました」 with a comma — that needs the て-form." }
+        ]
+      },
+      {
+        "options": ["休んで", "休み", "休む", "休んだり"],
+        "answer": 0,
+        "why": { "zh": "线索：空格后面是「から」，再后面是「山を 下りました」，前后是两个先后发生的动作。\n规则：「て」形加「から」表示“做完A以后再做B”：「休んで から」＝休息之后。", "en": "Clue: The blank is followed by 「から」 and then 「山を 下りました」: two actions, one after the other.\nRule: The て-form plus 「から」 means \"after doing A, do B\": 「休んで から」 = after resting." },
+        "wrong": [
+          null,
+          { "zh": "「休みから」是“从休息日开始”之类的意思，不能表示“休息之后”。", "en": "「休みから」 would be \"from the holiday\", not \"after resting\"." },
+          { "zh": "「休むから」是“因为要休息”，表示原因，不是先后顺序。", "en": "「休むから」 means \"because I'll rest\" — a reason, not a sequence." },
+          { "zh": "「〜たり」要以「する」结尾（〜たり する），不能直接接「から」。", "en": "「〜たり」 needs 「する」 to close it; it can't take 「から」 directly." }
+        ]
+      },
+      {
+        "options": ["だから", "でも", "それから", "では"],
+        "answer": 0,
+        "why": { "zh": "线索：前一句「日曜日は あさから よるまで 雨でした」是原因，后面「どこへも 行かないで」是结果。\n规则：「だから」放在句首表示“所以”，前面是原因，后面是结果。", "en": "Clue: The sentence before, 「日曜日は あさから よるまで 雨でした」, is a cause; 「どこへも 行かないで」 after the blank is its result.\nRule: 「だから」 at the start of a sentence means \"so\": cause before it, result after it." },
+        "wrong": [
+          null,
+          { "zh": "「でも」是转折，可下雨和不出门并不矛盾。", "en": "「でも」 (but) — rain and staying home don't contrast." },
+          { "zh": "「それから」是“然后”，接下一个动作；这里前一句下雨是原因，后面不出门是结果，要用「だから」。", "en": "「それから」 (and then) adds the next action; here the rain is the cause and staying in is the result, so 「だから」." },
+          { "zh": "「では」是“那么”，用来转换话题，或根据对方刚说的话下结论；这里前一句是原因，后面是结果。", "en": "「では」 (well then) switches topic or draws a conclusion from what someone just said; here the sentence before is a cause and what follows is its result." }
+        ]
+      },
+      {
+        "options": ["読みました", "読みます", "読みたいです", "読みましょう"],
+        "answer": 0,
+        "why": { "zh": "线索：作文讲的是上周末的事：开头是「先週の 土曜日」，这一段的「雨でした」也是过去式。\n规则：已经发生的事用过去式「〜ました」。", "en": "Clue: The essay is about last weekend: it opens with 「先週の 土曜日」, and 「雨でした」 in this paragraph is past too.\nRule: Things that already happened take the past 「〜ました」." },
+        "wrong": [
+          null,
+          { "zh": "「読みます」是现在/将来，和过去的星期天不符。", "en": "「読みます」 is present/future; the story is about last Sunday." },
+          { "zh": "「読みたいです」是“想读”，可这件事已经发生了。", "en": "「読みたいです」 (want to read) doesn't fit something that already happened." },
+          { "zh": "「読みましょう」是邀请“一起读吧”，作文里自己一个人在家看书不用这个。", "en": "「読みましょう」 (let's read) is an invitation, not a report of what he did." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-103",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "アンナさんは 「わたしの まち」の さくぶんを 書きました。",
+    "passage": "わたしは 今、みどりまちに すんで います。みどりまちは とうきょうから 電車で 一時間 [[1]] です。\n駅の 前に 大きい スーパーが あります。スーパーの となりには 古い ほんやが [[2]]。わたしは よく そこで 本を 買います。\nまちには 大きい こうえんも あります。はるは 花が きれいで、人も 少なくて、しずかです。[[3]]、なつは 人が 多くて、うるさいです。\nでも、わたしは この まちが [[4]] すきです。",
+    "kj": "私は今、みどり町に住んでいます。みどり町は東京から電車で一時間ぐらいです。\n駅の前に大きいスーパーがあります。スーパーの隣には古い本屋があります。私はよくそこで本を買います。\n町には大きい公園もあります。春は花がきれいで、人も少なくて、静かです。でも、夏は人が多くて、うるさいです。\nでも、私はこの町がとても好きです。",
+    "tr": {
+      "zh": "我现在住在绿町。绿町离东京坐电车大约一个小时。\n车站前有一家大超市，超市旁边有一家旧书店，我常在那儿买书。\n镇上还有一个大公园。春天花很漂亮，人也少，很安静。但是夏天人多，很吵。\n不过，我非常喜欢这个小镇。",
+      "en": "I now live in Midori-machi. It's about an hour from Tokyo by train.\nIn front of the station there's a big supermarket, and next to it there's an old bookshop where I often buy books.\nThe town also has a big park. In spring the flowers are lovely, there are few people and it's quiet. But in summer it's crowded and noisy.\nStill, I like this town very much."
+    },
+    "questions": [
+      {
+        "options": ["ぐらい", "ごろ", "まで", "ずつ"],
+        "answer": 0,
+        "why": { "zh": "线索：空格前是「一時間」，说的是从东京坐电车要多长时间。\n规则：「ぐらい」接在数量、时长后面，表示“大约”：「一時間 ぐらい」＝大约一小时。", "en": "Clue: Before the blank is 「一時間」: how long the train ride from Tokyo takes.\nRule: 「ぐらい」 after an amount or length of time means \"about\": 「一時間 ぐらい」 = about an hour." },
+        "wrong": [
+          null,
+          { "zh": "「ごろ」接时间点（三時ごろ），不能接「一時間」这样的时长。", "en": "「ごろ」 goes with a point in time (三時ごろ), not a length like 「一時間」." },
+          { "zh": "「一時間までです」不成立：「まで」表示终点（“到……为止”），不表示大约要多长时间。", "en": "「一時間までです」 doesn't work: 「まで」 marks an end point (\"until\"), not roughly how long something takes." },
+          { "zh": "「ずつ」表示“每……各”，这里说的是坐电车大约要多久，用不上。", "en": "「ずつ」 means \"each / at a time\"; the sentence is about how long the train ride takes." }
+        ]
+      },
+      {
+        "options": ["あります", "います", "ありました", "いました"],
+        "answer": 0,
+        "why": { "zh": "线索：主语是「古い ほんやが」，后面「わたしは よく そこで 本を 買います」说明书店现在还在。\n规则：东西、建筑在某处用「あります」，人和动物用「います」；现在的事用现在式。", "en": "Clue: The subject is 「古い ほんやが」, and 「わたしは よく そこで 本を 買います」 shows the shop is still there now.\nRule: Things and buildings \"are there\" with 「あります」; people and animals with 「います」. A present fact takes the present form." },
+        "wrong": [
+          null,
+          { "zh": "「います」用于人和动物，书店要用「あります」。", "en": "「います」 is for people and animals; a shop takes 「あります」." },
+          { "zh": "「ありました」是过去，可她现在还常在那儿买书。", "en": "「ありました」 is past, but she still often buys books there." },
+          { "zh": "「いました」是过去式，而且用于人和动物；书店是建筑，现在也还在。", "en": "「いました」 is past and is for people and animals; the bookshop is a building and is still there." }
+        ]
+      },
+      {
+        "options": ["でも", "だから", "それから", "そして"],
+        "answer": 0,
+        "why": { "zh": "线索：前面春天「人も 少なくて、しずかです」，后面夏天「人が 多くて、うるさいです」，意思正好相反。\n规则：「でも」在句首表示转折“但是”。", "en": "Clue: Spring is 「人も 少なくて、しずかです」, summer is 「人が 多くて、うるさいです」: exact opposites.\nRule: 「でも」 at the start of a sentence means \"but\"." },
+        "wrong": [
+          null,
+          { "zh": "「だから」是“所以”，春天安静不是夏天吵的原因。", "en": "「だから」 (so) — a quiet spring isn't why summer is noisy." },
+          { "zh": "「それから」是追加“还有”，可前后两句意思正相反。", "en": "「それから」 adds another point, but the two sentences say opposite things." },
+          { "zh": "「そして」是顺接，不能连接“安静”和“吵”这样相反的内容。", "en": "「そして」 (and) can't link \"quiet\" with its opposite \"noisy\"." }
+        ]
+      },
+      {
+        "options": ["とても", "あまり", "ぜんぜん", "すこしも"],
+        "okj": [null, null, "全然", "少しも"],
+        "answer": 0,
+        "why": { "zh": "线索：空格后面是肯定的「すきです」。\n规则：「とても」表示“非常”，用来加强程度，后面接肯定的说法。", "en": "Clue: After the blank comes the positive 「すきです」.\nRule: 「とても」 means \"very\" and goes with a positive statement." },
+        "wrong": [
+          null,
+          { "zh": "「あまり」后面要接否定（あまり好きじゃありません）。", "en": "「あまり」 needs a negative (あまり好きじゃありません)." },
+          { "zh": "「ぜんぜん」后面要接否定，不能接肯定的「すきです」。", "en": "「ぜんぜん」 needs a negative, so it can't go with the positive 「すきです」." },
+          { "zh": "「すこしも」是“一点也不”，后面要接否定，不能接「すきです」。", "en": "「すこしも」 means \"not at all\" and needs a negative, so it can't go with 「すきです」." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-104",
+    "type": "bunshou",
+    "difficulty": 3,
+    "intro": "リーさんは 「わたしの かぞく」の さくぶんを 書きました。",
+    "passage": "わたしの かぞくは 四人です。父と 母と あにと わたしです。\n父は ぎんこうで [[1]]。毎日 おそくまで しごとを します。母は りょうりが とても 上手です。わたしは 母の カレーが いちばん すきです。\nあには 今 アメリカの 大学に 行って います。だから、今 うちに [[2]]。あにから ときどき メールが 来ます。\nわたしは きょねん 日本へ 来ました。日本は とても たのしいです。かぞくに 会いたいですが、ひこうきが 高いので、まだ 国へ [[3]]。\nなつやすみには 国へ かえる [[4]] です。",
+    "kj": "私の家族は四人です。父と母と兄と私です。\n父は銀行で働いています。毎日遅くまで仕事をします。母は料理がとても上手です。私は母のカレーが一番好きです。\n兄は今アメリカの大学に行っています。だから、今うちにいません。兄から時々メールが来ます。\n私は去年日本へ来ました。日本はとても楽しいです。家族に会いたいですが、飛行機が高いので、まだ国へ帰っていません。\n夏休みには国へ帰るつもりです。",
+    "tr": {
+      "zh": "我家有四口人：爸爸、妈妈、哥哥和我。\n爸爸在银行工作，每天工作到很晚。妈妈很会做菜。我最喜欢妈妈做的咖喱。\n哥哥现在在美国上大学，所以现在不在家。哥哥有时会给我发邮件。\n我去年来到日本。在日本过得很开心。我想见家人，但机票太贵，所以还没回过国。\n暑假我打算回国。",
+      "en": "There are four people in my family: my father, my mother, my older brother and me.\nMy father works at a bank. He works late every day. My mother is a very good cook. I like her curry best of all.\nMy brother is at university in America now, so he isn't at home. He sometimes sends me emails.\nI came to Japan last year. I'm having a great time in Japan. I want to see my family, but plane tickets are expensive, so I haven't gone home yet.\nI'm planning to go home in the summer holidays."
+    },
+    "questions": [
+      {
+        "options": ["はたらいて います", "はたらきました", "はたらいて いました", "はたらきたいです"],
+        "okj": ["働いています", "働きました", "働いていました", "働きたいです"],
+        "answer": 0,
+        "why": { "zh": "线索：后一句「毎日 おそくまで しごとを します」说的是父亲现在每天的情况。\n规则：说现在的工作、职业用「〜て います」：「ぎんこうで はたらいて います」＝在银行工作。", "en": "Clue: The next sentence, 「毎日 おそくまで しごとを します」, describes the father's life now, every day.\nRule: Someone's current job is said with 「〜て います」: 「ぎんこうで はたらいて います」 = works at a bank." },
+        "wrong": [
+          null,
+          { "zh": "「はたらきました」是过去，可后面说爸爸现在每天都工作到很晚。", "en": "「はたらきました」 is past, but he works late every day now." },
+          { "zh": "「はたらいて いました」是“以前在那儿工作”，和现在每天工作矛盾。", "en": "「はたらいて いました」 (used to work) contradicts him working every day now." },
+          { "zh": "「はたらきたいです」是“想在那儿工作”，可他已经每天在上班了。", "en": "「はたらきたいです」 (wants to work) — he already works there every day." }
+        ]
+      },
+      {
+        "options": ["いません", "ありません", "います", "あります"],
+        "answer": 0,
+        "why": { "zh": "线索：前一句「あには 今 アメリカの 大学に 行って います」，「だから」引出结果：哥哥现在不在家。\n规则：人在不在用「いる」，否定是「いません」；东西才用「ある」「ありません」。", "en": "Clue: The sentence before says 「あには 今 アメリカの 大学に 行って います」, and 「だから」 introduces the result: he is not at home now.\nRule: Whether a person is there uses 「いる」, negative 「いません」; 「ある」 / 「ありません」 are for things." },
+        "wrong": [
+          null,
+          { "zh": "「ありません」用于物，不能用于哥哥这样的人。", "en": "「ありません」 is for things, not a person like the brother." },
+          { "zh": "「います」是“在家”，可「だから」前面说他在美国。", "en": "「います」 (is home) contradicts him being in America just before 「だから」." },
+          { "zh": "「あります」用于物，而且意思也是“在”，与上文矛盾。", "en": "「あります」 is for things, and it also says \"is there\", contradicting the text." }
+        ]
+      },
+      {
+        "options": ["かえって いません", "かえりました", "かえって います", "かえりませんでした"],
+        "okj": ["帰って いません", "帰りました", "帰って います", "帰りませんでした"],
+        "answer": 0,
+        "why": { "zh": "线索：前面「ひこうきが 高いので」是原因，空格前有「まだ」。\n规则：「まだ〜て いません」表示“到现在还没有……”，以后可能会做。", "en": "Clue: 「ひこうきが 高いので」 gives the reason, and 「まだ」 comes right before the blank.\nRule: 「まだ〜て いません」 means \"not yet, up to now\", leaving room for doing it later." },
+        "wrong": [
+          null,
+          { "zh": "「かえりました」是“回去过了”，和「まだ」「ひこうきが 高いので」矛盾。", "en": "「かえりました」 (went back) contradicts 「まだ」 and the expensive tickets." },
+          { "zh": "「かえって います」是“已经回国（现在在国内）”，可她现在在日本。", "en": "「かえって います」 means she's back home now, but she's writing from Japan." },
+          { "zh": "「かえりませんでした」只说过去某一次没回去；「まだ」表示到现在还没做，要用「〜て いません」。", "en": "「かえりませんでした」 only says \"didn't go back\" at some past time; 「まだ」 for \"not yet\" takes 「〜て いません」." }
+        ]
+      },
+      {
+        "options": ["つもり", "こと", "とき", "まえ"],
+        "okj": [null, null, null, "前"],
+        "answer": 0,
+        "why": { "zh": "线索：空格前是「国へ かえる」，开头「なつやすみには」说的是将来的计划。\n规则：「动词原形＋つもりです」表示自己的打算：「かえる つもりです」＝打算回去。", "en": "Clue: Before the blank is 「国へ かえる」, and 「なつやすみには」 sets it in the future: a plan.\nRule: Dictionary form ＋ 「つもりです」 states your own intention: 「かえる つもりです」 = I plan to go back." },
+        "wrong": [
+          null,
+          { "zh": "「かえる ことです」意思是“是回国这件事”，不能表示打算。", "en": "「かえる ことです」 (\"it is the act of going home\") doesn't express a plan." },
+          { "zh": "「帰る ときです」是“是回国的时候”，说的是时间，表达不了打算。", "en": "「帰る ときです」 (\"it's the time I go home\") names a time, not a plan." },
+          { "zh": "「帰る まえです」是“是回国之前”，也是说时间，表达不了打算。", "en": "「帰る まえです」 (\"it's before going home\") also names a time, not a plan." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-105",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "マイクさんは 「りょこう」の さくぶんを 書きました。",
+    "passage": "先月、わたしは 友だちと きょうとへ 行きました。とうきょうから しんかんせんで 行きました。\nきょうとには 古い おてらが たくさん あります。わたしたちは おてらを 見たり、おいしい ものを [[1]] しました。\n二日目は あさから 雨でした。[[2]]、わたしたちは おてらへ 行きました。雨の おてらも とても きれいでした。\nきょうとは とても いい ところでした。こんどは 母 [[3]] 二人で 来たいです。",
+    "kj": "先月、私は友達と京都へ行きました。東京から新幹線で行きました。\n京都には古いお寺がたくさんあります。私たちはお寺を見たり、おいしい物を食べたりしました。\n二日目は朝から雨でした。でも、私たちはお寺へ行きました。雨のお寺もとてもきれいでした。\n京都はとてもいいところでした。今度は母と二人で来たいです。",
+    "tr": {
+      "zh": "上个月，我和朋友去了京都。从东京坐新干线去的。\n京都有很多古老的寺庙。我们参观寺庙、吃好吃的东西。\n第二天从早上就下雨，但我们还是去了寺庙。雨中的寺庙也非常漂亮。\n京都是个很好的地方。下次我想和妈妈两个人一起来。",
+      "en": "Last month I went to Kyoto with a friend, by shinkansen from Tokyo.\nKyoto has lots of old temples. We visited temples, ate good food and so on.\nOn the second day it rained from the morning, but we went to the temples anyway. The temples in the rain were very beautiful too.\nKyoto was a great place. Next time I'd like to come with my mother, just the two of us."
+    },
+    "questions": [
+      {
+        "options": ["食べたり", "食べて", "食べた", "食べたい"],
+        "answer": 0,
+        "why": { "zh": "线索：前面是「おてらを 見たり」，空格后是「しました」，这里在列举他们在京都做过的几件事。\n规则：「〜たり、〜たり する」用来举出几件做过的事：「見たり、食べたり しました」。", "en": "Clue: Before the blank is 「おてらを 見たり」, and after it 「しました」: the sentence lists things they did in Kyoto.\nRule: 「〜たり、〜たり する」 lists a few of the things you did: 「見たり、食べたり しました」." },
+        "wrong": [
+          null,
+          { "zh": "「見たり」后面要配另一个「〜たり」，「食べて しました」不成立。", "en": "「見たり」 needs a second 「〜たり」; 「食べて しました」 isn't grammatical." },
+          { "zh": "「食べた しました」不成立，「〜たり」不能省略「り」。", "en": "「食べた しました」 isn't grammatical; you can't drop the 「り」." },
+          { "zh": "「食べたい しました」不成立，愿望形不能接「しました」。", "en": "「食べたい しました」 isn't grammatical; the たい-form can't take 「しました」." }
+        ]
+      },
+      {
+        "options": ["でも", "だから", "それから", "そして"],
+        "answer": 0,
+        "why": { "zh": "线索：前一句「二日目は あさから 雨でした」，后面「わたしたちは おてらへ 行きました」：下雨本来不方便出门，他们还是去了。\n规则：「でも」表示转折，后面的事和前面的情况让人预想的相反。", "en": "Clue: 「二日目は あさから 雨でした」 comes before, 「わたしたちは おてらへ 行きました」 after: rain makes going out harder, yet they went.\nRule: 「でも」 marks a contrast: what follows goes against what the first sentence would lead you to expect." },
+        "wrong": [
+          null,
+          { "zh": "「だから」是“所以”，下雨不是去寺庙的理由。", "en": "「だから」 (so) — rain is no reason to go to the temples." },
+          { "zh": "「それから」是“然后”，接的是下一个动作；“下雨”是天气，不是他们做的事。", "en": "「それから」 (and then) follows an action; the rain isn't something they did." },
+          { "zh": "「そして」是顺接，表达不出“虽然下雨但还是去了”的意思。", "en": "「そして」 (and) can't carry \"it rained, but we still went\"." }
+        ]
+      },
+      {
+        "options": ["と", "に", "で", "を"],
+        "answer": 0,
+        "why": { "zh": "线索：空格前是人「母」，后面是「二人で 来たいです」。\n规则：「人＋と」表示一起做事的人：「母と 二人で」＝和妈妈两个人。", "en": "Clue: Before the blank is a person, 「母」, and after it 「二人で 来たいです」.\nRule: 「person ＋ と」 marks who you do something with: 「母と 二人で」 = just me and my mother." },
+        "wrong": [
+          null,
+          { "zh": "「母に」表示对象（给妈妈、见妈妈），不表示一起来的人。", "en": "「母に」 marks a target (to/for mother), not someone who comes with you." },
+          { "zh": "「母で 二人で」不成立，「で」不接在同行的人后面。", "en": "「母で 二人で」 doesn't work; 「で」 doesn't mark a companion." },
+          { "zh": "「母を」表示宾语，「母を 二人で 来たい」意思不通。", "en": "「母を」 marks an object; 「母を 二人で 来たい」 makes no sense." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-106",
+    "type": "bunshou",
+    "difficulty": 3,
+    "intro": "サラさんは 「わたしの しゅみ」の さくぶんを 書きました。",
+    "passage": "わたしの しゅみは しゃしんを とる [[1]] です。休みの 日は いつも カメラを もって 出かけます。この カメラは 三年前に 買いました。少し ふるいですが、とても いい カメラです。\nきのうは うみへ 行きました。天気が よくて、うみは とても きれいでした。うみで [[2]] いる 子どもたちの しゃしんを たくさん とりました。夕方の うみの しゃしんも とりました。\nわたしは まだ 山の しゃしんを とった ことが [[3]]。だから、来月 友だちと ふじさんへ しゃしんを [[4]] 行きます。とても たのしみです。",
+    "kj": "私の趣味は写真を撮ることです。休みの日はいつもカメラを持って出かけます。このカメラは三年前に買いました。少し古いですが、とてもいいカメラです。\n昨日は海へ行きました。天気がよくて、海はとてもきれいでした。海で泳いでいる子どもたちの写真をたくさん撮りました。夕方の海の写真も撮りました。\n私はまだ山の写真を撮ったことがありません。だから、来月友達と富士山へ写真を撮りに行きます。とても楽しみです。",
+    "tr": {
+      "zh": "我的爱好是拍照。休息日我总是带着相机出门。这台相机是三年前买的，虽然有点旧，但是一台很好的相机。\n昨天我去了海边。天气很好，大海非常漂亮。我拍了很多在海里游泳的孩子们的照片，也拍了傍晚大海的照片。\n我还从来没拍过山的照片。所以下个月要和朋友去富士山拍照。我非常期待。",
+      "en": "My hobby is taking photos. On my days off I always go out with my camera. I bought this camera three years ago. It's a little old, but it's a very good camera.\nYesterday I went to the sea. The weather was good and the sea was very beautiful. I took lots of photos of children swimming in the sea. I also took photos of the sea in the evening.\nI have never taken photos of mountains yet. So next month I'm going to Mt. Fuji with a friend to take photos. I'm really looking forward to it."
+    },
+    "questions": [
+      {
+        "options": ["こと", "もの", "ところ", "とき"],
+        "answer": 0,
+        "why": { "zh": "线索：「わたしの しゅみは」后面是动词短语「しゃしんを とる」，再接「です」。\n规则：动词不能直接接「です」，要加「こと」变成名词：「とる こと」＝拍照这件事。", "en": "Clue: After 「わたしの しゅみは」 comes a verb phrase, 「しゃしんを とる」, then 「です」.\nRule: A verb can't go straight into 「です」; 「こと」 turns it into a noun: 「とる こと」 = taking photos." },
+        "wrong": [
+          null,
+          { "zh": "「とる もの」是“拍的东西”，指物品，不是爱好这件事。", "en": "「とる もの」 is \"a thing you take\" — an object, not the activity." },
+          { "zh": "「とる ところ」是“拍照的地方”，爱好不是地方。", "en": "「とる ところ」 is \"the place where you take them\"; a hobby isn't a place." },
+          { "zh": "「とる とき」是“拍照的时候”，“爱好是……的时候”说不通。", "en": "「とる とき」 (\"when I take them\") — a hobby isn't a time." }
+        ]
+      },
+      {
+        "options": ["およいで", "およぎ", "およぐ", "およいだ"],
+        "okj": ["泳いで", "泳ぎ", "泳ぐ", "泳いだ"],
+        "answer": 0,
+        "why": { "zh": "线索：空格后面是「いる 子どもたち」，要说“正在海里游泳的孩子们”，表示动作正在进行。\n规则：正在做的事用「て」形加「いる」：「およぐ」→「およいで いる」。", "en": "Clue: After the blank comes 「いる 子どもたち」: \"children who are swimming\".\nRule: An action in progress is the て-form plus 「いる」: 「およぐ」 → 「およいで いる」." },
+        "wrong": [
+          null,
+          { "zh": "「およぎ いる」不成立，「いる」前面要用て形。", "en": "「およぎ いる」 isn't grammatical; 「いる」 needs the て-form before it." },
+          { "zh": "「およぐ いる」不成立，原形不能直接接「いる」。", "en": "「およぐ いる」 isn't grammatical; the dictionary form can't take 「いる」." },
+          { "zh": "「およいだ いる」不成立，た形不能接「いる」。", "en": "「およいだ いる」 isn't grammatical; the た-form can't take 「いる」." }
+        ]
+      },
+      {
+        "options": ["ありません", "あります", "ありました", "いません"],
+        "answer": 0,
+        "why": { "zh": "线索：前面有「まだ」，后面「だから、来月 友だちと ふじさんへ」去拍山，说明她还没拍过。\n规则：「〜た ことが ありません」表示“从来没有……过”；经历用「ある」，否定是「ありません」。", "en": "Clue: 「まだ」 comes before, and 「だから、来月 友だちと ふじさんへ」 (going to shoot a mountain) follows: she hasn't done it yet.\nRule: 「〜た ことが ありません」 means \"have never done\"; experience uses 「ある」, negative 「ありません」." },
+        "wrong": [
+          null,
+          { "zh": "「あります」是“拍过”，和「まだ」以及“所以下个月要去”矛盾。", "en": "「あります」 (have done) contradicts 「まだ」 and the reason for the trip." },
+          { "zh": "「ありました」是肯定，意思是拍过，和「まだ」矛盾；「まだ〜た ことが」后面要接「ありません」。", "en": "「ありました」 is positive (\"have done it\"), which clashes with 「まだ」; 「まだ〜た ことが」 needs 「ありません」." },
+          { "zh": "「〜た ことが」后面用「ある」；「いる」用于人和动物，不用于「こと」。", "en": "「〜た ことが」 takes 「ある」; 「いる」 is for people and animals, not for 「こと」." }
+        ]
+      },
+      {
+        "options": ["とりに", "とらないで", "とったり", "とったら"],
+        "okj": ["撮りに", "撮らないで", "撮ったり", "撮ったら"],
+        "answer": 0,
+        "why": { "zh": "线索：空格后是「行きます」，去富士山是为了拍照。\n规则：「ます」形去掉「ます」，加「に 行く」表示去的目的：「とります」→「とりに 行きます」。", "en": "Clue: After the blank is 「行きます」: she is going to Mount Fuji in order to take photos.\nRule: The ます-form without 「ます」 plus 「に 行く」 gives the purpose of going: 「とります」 → 「とりに 行きます」." },
+        "wrong": [
+          null,
+          { "zh": "「とらないで 行きます」是“不拍照就去”，可她去富士山正是为了拍山。", "en": "「とらないで 行きます」 (go without taking any) — but taking mountain photos is the whole point of the trip." },
+          { "zh": "「〜たり」要以「する」结尾（〜たり する），不能直接接「行きます」。", "en": "「〜たり」 needs 「する」 to close it; it can't go straight into 「行きます」." },
+          { "zh": "「とったら 行きます」是“拍了照之后再去”，顺序说不通；这里要说去富士山的目的。", "en": "「とったら 行きます」 (go once I've taken them) gets the order backwards; the sentence gives the purpose of the trip." }
+        ]
+      }
+    ]
+  }
+]

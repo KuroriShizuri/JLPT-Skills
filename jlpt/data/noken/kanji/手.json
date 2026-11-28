@@ -1,0 +1,64 @@
+{
+  "character": "手",
+  "level": "n5",
+  "lesson": 2,
+  "meanings": {
+    "es": ["mano"],
+    "en": ["hand"]
+  },
+  "onyomi": ["シュ"],
+  "kunyomi": ["て"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "手[て]",
+      "meaning": {
+        "es": "mano",
+        "en": "hand"
+      }
+    },
+    {
+      "word": "手紙[てがみ]",
+      "meaning": {
+        "es": "carta",
+        "en": "letter"
+      }
+    },
+    {
+      "word": "上手[じょうず]",
+      "meaning": {
+        "es": "hábil",
+        "en": "skilful"
+      }
+    },
+    {
+      "word": "手首[てくび]",
+      "meaning": {
+        "es": "muñeca",
+        "en": "wrist"
+      }
+    },
+    {
+      "word": "相手[あいて]",
+      "meaning": {
+        "es": "oponente",
+        "en": "opponent"
+      }
+    },
+    {
+      "word": "拍手[はくしゅ]",
+      "meaning": {
+        "es": "aplauso",
+        "en": "applause"
+      }
+    },
+    {
+      "word": "歌手[かしゅ]",
+      "meaning": {
+        "es": "cantante",
+        "en": "singer"
+      }
+    }
+  ],
+  "similar": ["千"]
+}

@@ -1,0 +1,49 @@
+{
+  "character": "私",
+  "level": "n5",
+  "meanings": {
+    "es": ["yo", "privado"],
+    "en": ["I", "private"]
+  },
+  "onyomi": ["シ"],
+  "kunyomi": ["わたし"],
+  "strokes": 7,
+  "examples": [
+    {
+      "word": "私[わたし]",
+      "meaning": {
+        "es": "yo",
+        "en": "I"
+      }
+    },
+    {
+      "word": "私学[しがく]",
+      "meaning": {
+        "es": "escuela privada",
+        "en": "private school"
+      }
+    },
+    {
+      "word": "私立[しりつ]",
+      "meaning": {
+        "es": "privado",
+        "en": "private"
+      }
+    },
+    {
+      "word": "私語[しご]",
+      "meaning": {
+        "es": "cuchicheo",
+        "en": "whispering"
+      }
+    },
+    {
+      "word": "公私[こうし]",
+      "meaning": {
+        "es": "público y privado",
+        "en": "public and private"
+      }
+    }
+  ],
+  "similar": ["秋"]
+}

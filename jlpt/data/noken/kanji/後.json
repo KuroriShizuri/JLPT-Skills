@@ -1,0 +1,63 @@
+{
+  "character": "後",
+  "level": "n5",
+  "lesson": 4,
+  "meanings": {
+    "es": ["después", "detrás"],
+    "en": ["after, later", "behind"]
+  },
+  "onyomi": ["ゴ", "コウ"],
+  "kunyomi": ["あと", "うし.ろ"],
+  "strokes": 9,
+  "examples": [
+    {
+      "word": "午後[ごご]",
+      "meaning": {
+        "es": "de la tarde",
+        "en": "in the afternoon"
+      }
+    },
+    {
+      "word": "後[あと]で",
+      "meaning": {
+        "es": "después",
+        "en": "after, later"
+      }
+    },
+    {
+      "word": "後[うし]ろ",
+      "meaning": {
+        "es": "detrás",
+        "en": "behind"
+      }
+    },
+    {
+      "word": "後[あと]",
+      "meaning": {
+        "es": "después",
+        "en": "after, later"
+      }
+    },
+    {
+      "word": "背後[はいご]",
+      "meaning": {
+        "es": "espalda, parte de atrás",
+        "en": "back, rear"
+      }
+    },
+    {
+      "word": "最後[さいご]",
+      "meaning": {
+        "es": "último",
+        "en": "last, final"
+      }
+    },
+    {
+      "word": "後半[こうはん]",
+      "meaning": {
+        "es": "segunda parte",
+        "en": "second half"
+      }
+    }
+  ]
+}

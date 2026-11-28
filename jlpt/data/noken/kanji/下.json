@@ -1,0 +1,63 @@
+{
+  "character": "下",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["abajo", "debajo", "bajar"],
+    "en": ["below, under", "below", "to go down, to lower"]
+  },
+  "onyomi": ["カ", "ゲ"],
+  "kunyomi": ["した", "さ.げる", "さ.がる", "くだ.る"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "下[した]",
+      "meaning": {
+        "es": "debajo",
+        "en": "below"
+      }
+    },
+    {
+      "word": "下手[へた]",
+      "meaning": {
+        "es": "poco hábil",
+        "en": "not good at"
+      }
+    },
+    {
+      "word": "地下[ちか]",
+      "meaning": {
+        "es": "sótano",
+        "en": "basement"
+      }
+    },
+    {
+      "word": "下[さ]がる",
+      "meaning": {
+        "es": "bajar, descender",
+        "en": "to go down, to descend"
+      }
+    },
+    {
+      "word": "下[くだ]る",
+      "meaning": {
+        "es": "bajar (escaleras)",
+        "en": "to go down (stairs)"
+      }
+    },
+    {
+      "word": "地下鉄[ちかてつ]",
+      "meaning": {
+        "es": "metro",
+        "en": "underground, subway"
+      }
+    },
+    {
+      "word": "下品[げひん]",
+      "meaning": {
+        "es": "vulgar",
+        "en": "vulgar"
+      }
+    }
+  ]
+}

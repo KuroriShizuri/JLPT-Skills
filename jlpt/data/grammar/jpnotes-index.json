@@ -1,0 +1,3788 @@
+[
+ {
+  "lesson_number": 0,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson00_五十音图.md",
+  "lesson_title_zh": "Lesson 00 – 五十音图（参考速查）",
+  "lesson_title_en": "The Japanese Syllabary (Reference Chart)",
+  "is_review": false,
+  "point_count": 0,
+  "grammar_points": []
+ },
+ {
+  "lesson_number": 1,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson01_判断句与助词基础.md",
+  "lesson_title_zh": "Lesson 01 – 判断句・は/が・基础助词",
+  "lesson_title_en": "Copula, は/が & Basic Particles",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜です / 〜ではありません（名词/な形容词判断句）",
+    "en": "1. 〜です / 〜ではありません (Noun/な-adj Copula)"
+   },
+   {
+    "number": 2,
+    "zh": "は — 主题助词",
+    "en": "2. は — Topic Marker"
+   },
+   {
+    "number": 3,
+    "zh": "が — 主格助词",
+    "en": "3. が — Subject Marker"
+   },
+   {
+    "number": 4,
+    "zh": "は vs が 辨析（超重点！）",
+    "en": "4. は vs が — Key Contrast (Very Important!)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 2,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson02_核心助词详解.md",
+  "lesson_title_zh": "Lesson 02 – 核心助词详解（に・で・へ・と・から・まで）",
+  "lesson_title_en": "Core Particles (に・で・へ・と・から・まで)",
+  "is_review": false,
+  "point_count": 10,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "を（宾语助词）",
+    "en": "1. を — Object Particle"
+   },
+   {
+    "number": 2,
+    "zh": "に（多功能助词）",
+    "en": "2. に — Multi-function Particle (The Trickiest One!)"
+   },
+   {
+    "number": 3,
+    "zh": "で（手段・场所・原因）",
+    "en": "3. で — Means / Venue / Cause Particle"
+   },
+   {
+    "number": 4,
+    "zh": "の（连接助词）",
+    "en": "4. の — Linking Particle"
+   },
+   {
+    "number": 5,
+    "zh": "も（也・全否定・强调）",
+    "en": "5. も — \"Also\" / Total Negation / Emphasis"
+   },
+   {
+    "number": 6,
+    "zh": "から・まで（起点・终点）",
+    "en": "6. から / まで — Starting Point / Endpoint"
+   },
+   {
+    "number": 7,
+    "zh": "へ（方向助词）",
+    "en": "7. へ — Direction Particle"
+   },
+   {
+    "number": 8,
+    "zh": "と（并列・引用・共同）",
+    "en": "8. と — Together / Quotation / Listing"
+   },
+   {
+    "number": 9,
+    "zh": "语气助词（よ・ね・な・わ）",
+    "en": "9. よ / ね / な / わ — Sentence-final Particles"
+   },
+   {
+    "number": 10,
+    "zh": "敬体与简体的切换规则",
+    "en": "10. Switching Between Polite and Plain Forms"
+   }
+  ]
+ },
+ {
+  "lesson_number": 3,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson03_动词分类与ます形.md",
+  "lesson_title_zh": "Lesson 03 – 动词分类与ます形",
+  "lesson_title_en": "Verb Groups & the ます-form",
+  "is_review": false,
+  "point_count": 2,
+  "grammar_points": [
+   {
+    "number": 0,
+    "zh": "日语动词分类（大前提）",
+    "en": "0. Japanese Verb Groups (Foundation)"
+   },
+   {
+    "number": 1,
+    "zh": "ます形（敬体现在/将来）",
+    "en": "1. ます Form (Polite Present/Future)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 4,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson04_て形.md",
+  "lesson_title_zh": "Lesson 04 – て形（最重要的动词变形）",
+  "lesson_title_en": "The て-form (the most important conjugation)",
+  "is_review": false,
+  "point_count": 3,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "て形（最重要的动词变形！）",
+    "en": "1. て Form (The Most Important Conjugation!)"
+   },
+   {
+    "number": 2,
+    "zh": "て形的基本用法",
+    "en": "2. Basic Uses of て Form"
+   },
+   {
+    "number": 3,
+    "zh": "初学者常见错误",
+    "en": "3. Common Beginner Mistakes"
+   }
+  ]
+ },
+ {
+  "lesson_number": 5,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson05_て形应用.md",
+  "lesson_title_zh": "Lesson 05 – て形应用（ている・てください・てもいい）",
+  "lesson_title_en": "Using the て-form (ている・てください・てもいい)",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ている（进行/状态/习惯）",
+    "en": "1. 〜ている (ongoing action / state / habit)"
+   },
+   {
+    "number": 2,
+    "zh": "〜てください / 〜ないでください（请求）",
+    "en": "2. 〜てください / 〜ないでください (Request)"
+   },
+   {
+    "number": 3,
+    "zh": "〜てもいい（许可）",
+    "en": "3. 〜てもいい (Permission)"
+   },
+   {
+    "number": 4,
+    "zh": "〜てはいけない（禁止）",
+    "en": "4. 〜てはいけない (Prohibition)"
+   },
+   {
+    "number": 5,
+    "zh": "〜てから（之后）",
+    "en": "5. 〜てから (After doing)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 6,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson06_ない形与义务表达.md",
+  "lesson_title_zh": "Lesson 06 – ない形与义务表达",
+  "lesson_title_en": "The ない-form & How to Say “Must” / “Must Not” in Japanese",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "ない形（否定形）",
+    "en": "1. ない Form (Negative Form)"
+   },
+   {
+    "number": 2,
+    "zh": "〜なければならない / 〜なければいけない（必须）",
+    "en": "2. 〜なければならない / 〜なければいけない (Must / Have to)"
+   },
+   {
+    "number": 3,
+    "zh": "〜なくてもいい（不必）",
+    "en": "3. 〜なくてもいい (Don't have to)"
+   },
+   {
+    "number": 4,
+    "zh": "义务与许可 完整对照表",
+    "en": "4. Complete Permission & Obligation Reference"
+   },
+   {
+    "number": 5,
+    "zh": "〜ないで vs 〜なくて（ない形的两种て形）",
+    "en": "5. 〜ないで vs 〜なくて (Two て forms of the ない form)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 7,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson07_た形.md",
+  "lesson_title_zh": "Lesson 07 – た形与经验・列举表达",
+  "lesson_title_en": "The た-form, Experience & Listing",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "た形（简体过去）",
+    "en": "1. た-form (Plain past tense)"
+   },
+   {
+    "number": 2,
+    "zh": "〜たことがある（经验）",
+    "en": "2. 〜たことがある (Experience)"
+   },
+   {
+    "number": 3,
+    "zh": "〜たり〜たりする（列举动作）",
+    "en": "3. 〜たり〜たりする (Listing actions)"
+   },
+   {
+    "number": 4,
+    "zh": "〜たばかり（刚刚做完）",
+    "en": "4. 〜たばかり (Just finished doing)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 8,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson08_形容词活用与比较.md",
+  "lesson_title_zh": "Lesson 08 – 形容词活用与比较表达",
+  "lesson_title_en": "Adjective Conjugation & Comparison",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "い形容词 完整活用表",
+    "en": "1. い-adjective Full Conjugation Table"
+   },
+   {
+    "number": 2,
+    "zh": "な形容词 完整活用表",
+    "en": "2. な-adjective Full Conjugation Table"
+   },
+   {
+    "number": 3,
+    "zh": "比较表达",
+    "en": "3. Comparison expressions"
+   },
+   {
+    "number": 4,
+    "zh": "形容词副词化",
+    "en": "4. Adverbialisation of adjectives"
+   }
+  ]
+ },
+ {
+  "lesson_number": 9,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson09_条件表达_と_ば.md",
+  "lesson_title_zh": "Lesson 09 – 条件表达 と・ば",
+  "lesson_title_en": "Conditionals: と・ば — How to Say “If” in Japanese",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜と（自然/必然条件）",
+    "en": "1. 〜と (Natural / inevitable condition)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ば（假定条件）",
+    "en": "2. 〜ば (Hypothetical condition)"
+   },
+   {
+    "number": 3,
+    "zh": "〜たら（完成条件 / 万一）",
+    "en": "3. 〜たら (Completion condition / what if)"
+   },
+   {
+    "number": 4,
+    "zh": "と・ば・たら 三者速览",
+    "en": "4. と / ば / たら at a glance"
+   }
+  ]
+ },
+ {
+  "lesson_number": 10,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson10_条件表达_たら_なら.md",
+  "lesson_title_zh": "Lesson 10 – 条件表达 たら・なら",
+  "lesson_title_en": "Conditionals: たら・なら",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜たら（万能条件・完成后）",
+    "en": "1. 〜たら (All-purpose conditional / after completion)"
+   },
+   {
+    "number": 2,
+    "zh": "〜なら（话题条件）",
+    "en": "2. 〜なら (Topic-based condition)"
+   },
+   {
+    "number": 3,
+    "zh": "四种条件 対比总結",
+    "en": "3. Summary comparison of all four conditionals"
+   },
+   {
+    "number": 4,
+    "zh": "よくある間違い（常见错误）",
+    "en": "4. よくある間違い (Common mistakes)"
+   },
+   {
+    "number": 5,
+    "zh": "今日练习",
+    "en": "5. Today's practice"
+   }
+  ]
+ },
+ {
+  "lesson_number": 11,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson11_可能形与受身形.md",
+  "lesson_title_zh": "Lesson 11 – 可能形与受身形",
+  "lesson_title_en": "Potential & Passive Forms",
+  "is_review": false,
+  "point_count": 3,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "可能形（能力/可能）",
+    "en": "1. Potential Form (Ability/Possibility)"
+   },
+   {
+    "number": 2,
+    "zh": "受身形（被动态）",
+    "en": "2. Passive Form"
+   },
+   {
+    "number": 3,
+    "zh": "可能形 vs 受身形 对照",
+    "en": "3. Potential vs Passive Comparison"
+   }
+  ]
+ },
+ {
+  "lesson_number": 12,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson12_意向形与愿望表达.md",
+  "lesson_title_zh": "Lesson 12 – 意向形与愿望表达",
+  "lesson_title_en": "Volitional Form & Expressing Desire",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "意向形（意志/邀请）",
+    "en": "1. Volitional Form (Intent/Invitation)"
+   },
+   {
+    "number": 2,
+    "zh": "〜つもりだ（打算/计划）",
+    "en": "2. 〜つもりだ (Intention/Plan)"
+   },
+   {
+    "number": 3,
+    "zh": "〜予定だ（预定/安排）",
+    "en": "3. 〜予定だ (Schedule/Arrangement)"
+   },
+   {
+    "number": 4,
+    "zh": "つもり vs 予定 vs ようと思う 比较表",
+    "en": "4. Comparison: つもり vs 予定 vs ようと思う"
+   },
+   {
+    "number": 5,
+    "zh": "〜ましょう / 〜ましょうか（提议/提供帮助）",
+    "en": "5. 〜ましょう / 〜ましょうか (Suggestions/Offering Help)"
+   },
+   {
+    "number": 6,
+    "zh": "〜たい / 〜たがる / 〜ほしい（愿望表达）",
+    "en": "6. 〜たい / 〜たがる / 〜ほしい (Expressing Desires)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 13,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson13_推测_でしょう_そうだ.md",
+  "lesson_title_zh": "Lesson 13 – 推测表达 でしょう・かもしれない・そうだ",
+  "lesson_title_en": "Conjecture: でしょう・かもしれない・そうだ",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜でしょう / 〜だろう（推测）",
+    "en": "1. 〜でしょう / 〜だろう (Conjecture)"
+   },
+   {
+    "number": 2,
+    "zh": "〜かもしれない（可能性）",
+    "en": "2. 〜かもしれない (Possibility)"
+   },
+   {
+    "number": 3,
+    "zh": "〜そうだ ①（样态）— \"看起来……\"",
+    "en": "3. 〜そうだ ① (Appearance) — \"Looks like…\""
+   },
+   {
+    "number": 4,
+    "zh": "〜そうだ ②（传闻）— \"听说……\"",
+    "en": "4. 〜そうだ ② (Hearsay) — \"I heard that…\""
+   }
+  ]
+ },
+ {
+  "lesson_number": 14,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson14_样态_ようだ_らしい.md",
+  "lesson_title_zh": "Lesson 14 – 样态表达 ようだ・らしい・みたいだ・っぽい",
+  "lesson_title_en": "Appearance & Hearsay: ようだ・らしい・みたいだ・っぽい — “Seems Like” in Japanese",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ようだ / 〜ように（推断）",
+    "en": "1. 〜ようだ / 〜ように (Inference)"
+   },
+   {
+    "number": 2,
+    "zh": "〜みたいだ（口语推断）",
+    "en": "2. 〜みたいだ (Casual Inference)"
+   },
+   {
+    "number": 3,
+    "zh": "〜らしい（似乎/听说/典型）",
+    "en": "3. 〜らしい (Apparently / Hearsay / Typical)"
+   },
+   {
+    "number": 4,
+    "zh": "〜っぽい（口语 — \"有点像/容易……\"）",
+    "en": "4. 〜っぽい (Colloquial — \"Kind of like / tends to…\")"
+   },
+   {
+    "number": 5,
+    "zh": "全部推测表达 总对比",
+    "en": "5. Complete Comparison of All Inference Expressions"
+   },
+   {
+    "number": 6,
+    "zh": "同一场景的不同表达",
+    "en": "6. Different Expressions for the Same Scenario"
+   }
+  ]
+ },
+ {
+  "lesson_number": 15,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson15_N5补充语法.md",
+  "lesson_title_zh": "Lesson 15 – N5 补充语法（ことができる・のだ・のに・ので）",
+  "lesson_title_en": "N5 Supplementary Grammar (ことができる・のだ・のに・ので)",
+  "is_review": false,
+  "point_count": 9,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ことができる（能力/可能 — 正式版）",
+    "en": "1. 〜ことができる (Ability/Possibility — Formal)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ことがある / 〜ことはない",
+    "en": "2. 〜ことがある / 〜ことはない"
+   },
+   {
+    "number": 3,
+    "zh": "〜のだ / 〜んだ（说明/强调/求解释）",
+    "en": "3. 〜のだ / 〜んだ (Explanation / Emphasis / Seeking Explanation)"
+   },
+   {
+    "number": 4,
+    "zh": "〜のに（转折 — 明明……却……）",
+    "en": "4. 〜のに (Concessive — \"Even though…\")"
+   },
+   {
+    "number": 5,
+    "zh": "〜ので / 〜から（原因）",
+    "en": "5. 〜ので / 〜から (Cause and Reason)"
+   },
+   {
+    "number": 6,
+    "zh": "〜し（列举理由/并列）",
+    "en": "6. 〜し (Listing Reasons / Parallel Points)"
+   },
+   {
+    "number": 7,
+    "zh": "〜前に / 〜後で（……之前/……之后）",
+    "en": "7. 〜前に / 〜後で (Before… / After…)"
+   },
+   {
+    "number": 8,
+    "zh": "〜ために（目的 — \"为了……\"）",
+    "en": "8. 〜ために (Purpose — \"In order to…\")"
+   },
+   {
+    "number": 9,
+    "zh": "〜とき（……的时候）",
+    "en": "9. 〜とき (When / At the time of)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 16,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson16_N5总复习.md",
+  "lesson_title_zh": "Lesson 16 – N5 补充语法与总复习",
+  "lesson_title_en": "N5 Supplementary Grammar & Review",
+  "is_review": true,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "疑问词 + か/も/でも",
+    "en": "1. Question Words + か/も/でも"
+   },
+   {
+    "number": 2,
+    "zh": "〜すぎる（过度）",
+    "en": "2. 〜すぎる (Excess)"
+   },
+   {
+    "number": 3,
+    "zh": "〜やすい / 〜にくい（容易/难以）",
+    "en": "3. 〜やすい / 〜にくい (Easy to / Hard to)"
+   },
+   {
+    "number": 4,
+    "zh": "〜ながら（同时）",
+    "en": "4. 〜ながら (Simultaneous Actions)"
+   },
+   {
+    "number": 5,
+    "zh": "〜方（かた）（做法/方法）",
+    "en": "5. 〜方（かた）(How to / Method)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 17,
+  "level": "N5",
+  "lesson_file": "grammar/N5/lesson17_N5补充语法2.md",
+  "lesson_title_zh": "Lesson 17 – N5 补充语法②（がある・にいく・のが好き・くらい）",
+  "lesson_title_en": "N5 Supplementary Grammar ② (がある・にいく・のが好き・くらい)",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜がある / 〜がいる（存在表达）",
+    "en": "1. 〜がある / 〜がいる (Existence)"
+   },
+   {
+    "number": 2,
+    "zh": "〜に行く / 〜に来る / 〜に帰る（目的移动）",
+    "en": "2. 〜に行く / 〜に来る / 〜に帰る (Purpose of Movement)"
+   },
+   {
+    "number": 3,
+    "zh": "〜のが好き / 上手 / 下手 / 得意 / 苦手",
+    "en": "3. 〜のが好き / 上手 / 下手 / 得意 / 苦手"
+   },
+   {
+    "number": 4,
+    "zh": "〜くらい / 〜ぐらい（大约）",
+    "en": "4. 〜くらい / 〜ぐらい (Approximately)"
+   },
+   {
+    "number": 5,
+    "zh": "〜や〜（など）（部分列举）",
+    "en": "5. 〜や〜（など）(Partial Listing)"
+   },
+   {
+    "number": 6,
+    "zh": "〜だけ（限定 — \"只\"）",
+    "en": "6. 〜だけ (Limitation — \"Only\")"
+   }
+  ]
+ },
+ {
+  "lesson_number": 18,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson18_使役形.md",
+  "lesson_title_zh": "Lesson 18 – 使役形（させる）",
+  "lesson_title_en": "Causative Form (させる)",
+  "is_review": false,
+  "point_count": 3,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "使役形（让/叫某人做……）",
+    "en": "1. Causative Form (Making/Letting Someone Do...)"
+   },
+   {
+    "number": 2,
+    "zh": "使役形＋授受表現（させてあげる / させてもらう / させてくれる）",
+    "en": "2. Causative + Giving/Receiving (させてあげる / させてもらう / させてくれる)"
+   },
+   {
+    "number": 3,
+    "zh": "辨析",
+    "en": "3. Comparison and Analysis"
+   }
+  ]
+ },
+ {
+  "lesson_number": 19,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson19_受身形与使役受身.md",
+  "lesson_title_zh": "Lesson 19 – 受身形详解与使役受身形",
+  "lesson_title_en": "Passive & Causative-Passive Forms",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "受身形详解（N4深化）",
+    "en": "1. Passive Form — In Depth (N4 Level)"
+   },
+   {
+    "number": 2,
+    "zh": "使役受身形（被迫做……）",
+    "en": "2. Causative-Passive Form (Being Forced To Do...)"
+   },
+   {
+    "number": 3,
+    "zh": "使役 vs 受身 vs 使役受身 三者对比",
+    "en": "3. Causative vs. Passive vs. Causative-Passive — Three-Way Comparison"
+   },
+   {
+    "number": 4,
+    "zh": "动词变形 总结对照表",
+    "en": "4. Verb Conjugation Master Reference Table"
+   }
+  ]
+ },
+ {
+  "lesson_number": 20,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson20_授受表现.md",
+  "lesson_title_zh": "Lesson 20 – 授受表现 — あげる/もらう/くれる",
+  "lesson_title_en": "Giving & Receiving — あげる/もらう/くれる",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "物的授受（基础）",
+    "en": "1. Giving and Receiving Objects (Basics)"
+   },
+   {
+    "number": 2,
+    "zh": "敬语版本",
+    "en": "2. Honorific Equivalents"
+   },
+   {
+    "number": 3,
+    "zh": "动作的授受（〜てあげる/てもらう/てくれる）",
+    "en": "3. Action-Based Giving and Receiving (〜てあげる/てもらう/てくれる)"
+   },
+   {
+    "number": 4,
+    "zh": "请求表达 整理",
+    "en": "4. Request Expressions — Summary"
+   },
+   {
+    "number": 5,
+    "zh": "方向图解",
+    "en": "5. Direction Diagram"
+   },
+   {
+    "number": 6,
+    "zh": "常见错误",
+    "en": "6. Common Mistakes"
+   }
+  ]
+ },
+ {
+  "lesson_number": 21,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson21_ように.md",
+  "lesson_title_zh": "Lesson 21 – ように系列 — ようにする/ようになる/ように（目的）",
+  "lesson_title_en": "The ように Family — ようにする/ようになる/ように (purpose)",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ようにする（努力做到……/注意做……）",
+    "en": "1. 〜ようにする (Make an Effort To... / Be Careful To...)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ようになる（变得……/开始能……）",
+    "en": "2. 〜ようになる (Come To... / Have Reached the Point Where...)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ように（目的 — \"为了……\"）",
+    "en": "3. 〜ように (Purpose — \"So That...\" / \"In Order To...\")"
+   },
+   {
+    "number": 4,
+    "zh": "〜ように言う / 〜ように頼む（转述请求/命令）",
+    "en": "4. 〜ように言う / 〜ように頼む (Relaying Requests / Commands)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ようにする/なる 相关表达汇总",
+    "en": "5. Summary of ように Expressions"
+   },
+   {
+    "number": 6,
+    "zh": "〜なくなる（变得不再……/变得不能……）",
+    "en": "6. 〜なくなる (No Longer / Can No Longer)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 22,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson22_ことにする_ことになる.md",
+  "lesson_title_zh": "Lesson 22 – ことにする/ことになる / はずだ",
+  "lesson_title_en": "ことにする/ことになる / はずだ",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ことにする（决定做……）",
+    "en": "1. 〜ことにする (Decide to do…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ことになる（被决定/结果变成……）",
+    "en": "2. 〜ことになる (It has been decided / Things turn out that…)"
+   },
+   {
+    "number": 3,
+    "zh": "ことにする vs ことになる 对比",
+    "en": "3. ことにする vs ことになる — Comparison"
+   },
+   {
+    "number": 4,
+    "zh": "〜ことがある（有时会……）— 复习+深化",
+    "en": "4. 〜ことがある (Sometimes / Have done before) — Review & Deepening"
+   },
+   {
+    "number": 5,
+    "zh": "〜はずだ（应该/理应……）",
+    "en": "5. 〜はずだ (Should be / Supposed to…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 23,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson23_ばかり_ところ_てしまう.md",
+  "lesson_title_zh": "Lesson 23 – ばかり・ところだ・てしまう",
+  "lesson_title_en": "ばかり・ところだ・てしまう — “Just Did” in Japanese",
+  "is_review": false,
+  "point_count": 3,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ばかり（刚刚/净是/光是）",
+    "en": "1. 〜ばかり (Just did / Nothing but / Always doing)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ところだ（时间阶段）",
+    "en": "2. 〜ところだ (Stage in time)"
+   },
+   {
+    "number": 3,
+    "zh": "〜てしまう（完了/遗憾）",
+    "en": "3. 〜てしまう (Completion / Regret)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 24,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson24_ておく_てある_て以来.md",
+  "lesson_title_zh": "Lesson 24 – ておく・てある・て以来",
+  "lesson_title_en": "ておく・てある・て以来",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ておく（事先做好/暂时放置）",
+    "en": "1. 〜ておく (Do in advance / Leave as is)"
+   },
+   {
+    "number": 2,
+    "zh": "〜てある（有意为之的结果状态）",
+    "en": "2. 〜てある (Intentional resultant state)"
+   },
+   {
+    "number": 3,
+    "zh": "ている / てある / ておく / てしまう 四者対比",
+    "en": "3. ている / てある / ておく / てしまう — the four compared"
+   },
+   {
+    "number": 4,
+    "zh": "ておく・てある 常见错误",
+    "en": "4. ておく・てある — Common Mistakes"
+   },
+   {
+    "number": 5,
+    "zh": "〜て以来（自从……以来）",
+    "en": "5. 〜て以来 (Ever since…)"
+   },
+   {
+    "number": 6,
+    "zh": "时间表达总对比",
+    "en": "6. Time Expressions — Complete Comparison"
+   },
+   {
+    "number": 7,
+    "zh": "〜たまま（保持着……的状态）",
+    "en": "7. 〜たまま (Leaving Something As It Is / With … Still …)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 25,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson25_という_ということ.md",
+  "lesson_title_zh": "Lesson 25 – という・ということ",
+  "lesson_title_en": "という・ということ",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜という（叫做……/所谓的……/据说……）",
+    "en": "1. 〜という (Called… / Known as… / That…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ということ（\"……这件事\"）",
+    "en": "2. 〜ということ (\"The fact that…\" / \"The meaning that…\")"
+   },
+   {
+    "number": 3,
+    "zh": "〜というのは〜ことだ（所谓……就是……）",
+    "en": "3. 〜というのは〜ことだ (What we call… means…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜といえば（说到……）",
+    "en": "4. 〜といえば (Speaking of… / When it comes to…)"
+   },
+   {
+    "number": 5,
+    "zh": "という vs って vs と言っていた 比较表",
+    "en": "5. という vs って vs と言っていた — Comparison"
+   }
+  ]
+ },
+ {
+  "lesson_number": 26,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson26_わけだ_ものだ.md",
+  "lesson_title_zh": "Lesson 26 – わけだ・ものだ",
+  "lesson_title_en": "わけだ・ものだ",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜わけだ（难怪/当然/也就是说）",
+    "en": "1. 〜わけだ (No wonder / Of course / In other words)"
+   },
+   {
+    "number": 2,
+    "zh": "〜わけがない / わけではない / わけにはいかない",
+    "en": "2. わけ Series — Three Negative Patterns"
+   },
+   {
+    "number": 3,
+    "zh": "〜ものだ（感慨/回忆/应该）",
+    "en": "3. 〜ものだ (Exclamation / Nostalgia / \"One should…\")"
+   },
+   {
+    "number": 4,
+    "zh": "わけだ vs ものだ 总区分",
+    "en": "4. わけだ vs ものだ — Key Differences"
+   },
+   {
+    "number": 5,
+    "zh": "形式名词收尾对比：こと・の・という・ところ・はず・わけ・もの",
+    "en": "5. Formal nouns wrapped up: こと・の・という・ところ・はず・わけ・もの"
+   }
+  ]
+ },
+ {
+  "lesson_number": 27,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson27_敬語入门_尊敬語.md",
+  "lesson_title_zh": "Lesson 27 – 敬語入门 + 尊敬語",
+  "lesson_title_en": "Lesson 27 – Keigo Intro + Sonkeigo",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "敬語三类总览",
+    "en": "1. The Three Keigo Systems"
+   },
+   {
+    "number": 2,
+    "zh": "尊敬語特殊动词（必背 10 个）",
+    "en": "2. Special Honorific Verbs (Top 10 to Memorize)"
+   },
+   {
+    "number": 3,
+    "zh": "通用尊敬語模板：お＋ます形＋になります",
+    "en": "3. Universal Template: お＋masu-stem＋になります"
+   },
+   {
+    "number": 4,
+    "zh": "简化尊敬語：〜（ら）れる",
+    "en": "4. Lite Sonkeigo: 〜(ら)れる"
+   },
+   {
+    "number": 5,
+    "zh": "迎客的尊敬語：お越しくださる・おいでくださる・お見えになる（客人光临）",
+    "en": "5. Welcoming Guests: お越しくださる・おいでくださる・お見えになる (a guest comes)"
+   },
+   {
+    "number": 6,
+    "zh": "お〜です／お〜でしたら（您正在…／如果您…）",
+    "en": "6. お〜です／お〜でしたら (you are ~ing / if you ~)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 28,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson28_敬語入门_謙譲語.md",
+  "lesson_title_zh": "Lesson 28 – 敬語入门 + 謙譲語",
+  "lesson_title_en": "Lesson 28 – Keigo Intro + Kenjogo",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "謙譲語特殊動詞（必背 11 个）",
+    "en": "1. Special Humble Verbs (Top 11)"
+   },
+   {
+    "number": 2,
+    "zh": "通用謙譲語模板：お＋ます形＋します",
+    "en": "2. Universal Template: お＋masu-stem＋します"
+   },
+   {
+    "number": 3,
+    "zh": "〜せていただきます — 商务超高频",
+    "en": "3. 〜せていただきます — Business-critical"
+   },
+   {
+    "number": 4,
+    "zh": "尊敬語 vs 謙譲語 总辨析",
+    "en": "4. Sonkeigo vs. Kenjogo — Final Comparison"
+   },
+   {
+    "number": 5,
+    "zh": "お〜いただく・ご覧いただく（承蒙您…）",
+    "en": "5. お〜いただく・ご覧いただく (receive the favor of your ~ing)"
+   },
+   {
+    "number": 6,
+    "zh": "承る（接受订单、预约、留言）",
+    "en": "6. 承る (to take an order, booking or message)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 29,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson29_敬語実用_商務シーン.md",
+  "lesson_title_zh": "Lesson 29 – 敬語実用 — 商務シーン",
+  "lesson_title_en": "Lesson 29 – Keigo in Business Scenarios",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "自我介绍 + 寒暄套路",
+    "en": "1. Self-Introduction & Greetings Templates"
+   },
+   {
+    "number": 2,
+    "zh": "電話对话模板",
+    "en": "2. Phone Conversation Templates"
+   },
+   {
+    "number": 3,
+    "zh": "商务邮件模板",
+    "en": "3. Business Email Templates"
+   },
+   {
+    "number": 4,
+    "zh": "拒绝 / 道歉 / 询问 — クッション言葉",
+    "en": "4. Decline / Apologize / Inquire — Cushion Words"
+   }
+  ]
+ },
+ {
+  "lesson_number": 30,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson30_ても_てほしい_ていく.md",
+  "lesson_title_zh": "Lesson 30 – 〜ても / 〜てほしい / 〜ていく・てくる / 〜がる",
+  "lesson_title_en": "〜ても / 〜てほしい / 〜ていく・てくる / 〜がる",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ても（即使……也……）",
+    "en": "1. 〜ても (Even If... / Even Though...)"
+   },
+   {
+    "number": 2,
+    "zh": "〜てほしい（希望别人做……）",
+    "en": "2. 〜てほしい (Want Someone To Do...)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ていく / 〜てくる（渐变方向）",
+    "en": "3. 〜ていく / 〜てくる (Gradual Change — Going / Coming)"
+   },
+   {
+    "number": 4,
+    "zh": "〜がる（第三人称感情外露）",
+    "en": "4. 〜がる (Show Signs of Feeling — Third Person)"
+   },
+   {
+    "number": 5,
+    "zh": "〜てみる（试着做做看）",
+    "en": "5. 〜てみる (Try doing~)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 31,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson31_すぎる_やすい_にくい.md",
+  "lesson_title_zh": "Lesson 31 – 〜すぎる / 〜やすい・にくい / 〜ことはない / 〜方（かた）/ 复合动词（〜出す・始める・続ける）",
+  "lesson_title_en": "〜すぎる / 〜やすい・にくい / 〜ことはない / 〜方 / Compound Verbs (〜出す・始める・続ける)",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜すぎる（太~/过度~）",
+    "en": "1. 〜すぎる (Too much / Excessively)"
+   },
+   {
+    "number": 2,
+    "zh": "〜やすい（容易~）/ 〜にくい（难以~）",
+    "en": "2. 〜やすい (Easy to) / 〜にくい (Hard to)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ことはない（没必要~）",
+    "en": "3. 〜ことはない (There's no need to)"
+   },
+   {
+    "number": 4,
+    "zh": "〜方（かた）（~的方法/做法）",
+    "en": "4. 〜方（かた）(Way of doing / How to)"
+   },
+   {
+    "number": 5,
+    "zh": "复合动词：〜出す / 〜始める / 〜続ける",
+    "en": "5. Compound Verbs: 〜出す / 〜始める / 〜続ける"
+   },
+   {
+    "number": 6,
+    "zh": "〜さ（形容词→名词化：-ness）",
+    "en": "6. 〜さ (Adjective → Noun: -ness)"
+   },
+   {
+    "number": 7,
+    "zh": "〜のに（用途——用来……/在……方面）",
+    "en": "7. 〜のに (Purpose of Use — For Doing …)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 32,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson32_と思う_かどうか_のように.md",
+  "lesson_title_zh": "Lesson 32 – 引用・思考・比況（と思う・かどうか・のように・なさい）",
+  "lesson_title_en": "Quotation, Thought & Likeness (と思う・かどうか・のように・なさい)",
+  "is_review": false,
+  "point_count": 8,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜と思う / 〜と思っている（我觉得……/一直认为……）",
+    "en": "1. 〜と思う / 〜と思っている (I Think That... / I've Been Thinking...)"
+   },
+   {
+    "number": 2,
+    "zh": "〜かどうか（是否……）",
+    "en": "2. 〜かどうか (Whether or Not...)"
+   },
+   {
+    "number": 3,
+    "zh": "〜のように / 〜のような（像……一样）",
+    "en": "3. 〜のように / 〜のような (Like... / Similar To...)"
+   },
+   {
+    "number": 4,
+    "zh": "〜なさい（做……！——命令）",
+    "en": "4. 〜なさい (Do...! — Command)"
+   },
+   {
+    "number": 5,
+    "zh": "〜がする（感觉到……——五感）",
+    "en": "5. 〜がする (Sense / Feel... — Five Senses)"
+   },
+   {
+    "number": 6,
+    "zh": "〜必要がある / 〜必要はない（有必要……/没有必要……）",
+    "en": "6. 〜必要がある / 〜必要はない (Need To... / No Need To...)"
+   },
+   {
+    "number": 7,
+    "zh": "命令形 / 禁止形（命令と禁止）",
+    "en": "7. Imperative Form / Prohibitive Form"
+   },
+   {
+    "number": 8,
+    "zh": "〜と同じ（和……一样）",
+    "en": "8. 〜と同じ (The Same As …)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 33,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson33_あいだ_までに_場合.md",
+  "lesson_title_zh": "Lesson 33 – 時間と場面 — あいだ・までに・おきに・場合は・たらどう・てよかった・てすみません",
+  "lesson_title_en": "Time & Situations — あいだ・までに・おきに・場合は・たらどう・てよかった・てすみません",
+  "is_review": false,
+  "point_count": 9,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜あいだ / 〜あいだに（……期间 / ……期间内）",
+    "en": "1. 〜あいだ / 〜あいだに (During~ / While~)"
+   },
+   {
+    "number": 2,
+    "zh": "〜までに（在……之前 / 截止……）",
+    "en": "2. 〜までに (By~ / Before the Deadline)"
+   },
+   {
+    "number": 3,
+    "zh": "〜おきに（每隔……）",
+    "en": "3. 〜おきに (Every~ / At Intervals Of~)"
+   },
+   {
+    "number": 4,
+    "zh": "〜場合は（……的情况下）",
+    "en": "4. 〜場合は (In the Case Of~ / If~)"
+   },
+   {
+    "number": 5,
+    "zh": "〜たらどう（ですか）（……怎么样？）",
+    "en": "5. 〜たらどう(ですか) (How About Doing~?)"
+   },
+   {
+    "number": 6,
+    "zh": "〜てよかった / 〜なくてよかった（做了……真好 / 没做……真好）",
+    "en": "6. 〜てよかった / 〜なくてよかった (Glad I Did / Glad I Didn't)"
+   },
+   {
+    "number": 7,
+    "zh": "〜てすみません / 〜なくてすみません（做了……对不起 / 没做……对不起）",
+    "en": "7. 〜てすみません / 〜なくてすみません (Sorry for Doing / Sorry for Not Doing)"
+   },
+   {
+    "number": 8,
+    "zh": "〜ずつ（每……各/一点一点地）",
+    "en": "8. 〜ずつ (Each / Apiece / A Little at a Time)"
+   },
+   {
+    "number": 9,
+    "zh": "〜中（じゅう）・〜中（ちゅう）・〜中に（整个……/正在……/……之内）",
+    "en": "9. 〜中（じゅう）・〜中（ちゅう）(Throughout / In the Middle Of; 〜中に = Within)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 34,
+  "level": "N4",
+  "lesson_file": "grammar/N4/lesson34_N4总复习.md",
+  "lesson_title_zh": "Lesson 34 – N4语法总复习",
+  "lesson_title_en": "N4 Grammar Comprehensive Review",
+  "is_review": true,
+  "point_count": 0,
+  "grammar_points": []
+ },
+ {
+  "lesson_number": 35,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson35_N3书面助词_において_に対して.md",
+  "lesson_title_zh": "Lesson 35 – N3 书面助词 — において/に対して/について/によって/を通じて/をもとに",
+  "lesson_title_en": "N3 Written-Language Particles — において/に対して/について/によって/を通じて/をもとに",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜において / 〜における（在……方面/场合）",
+    "en": "1. 〜において / 〜における (In / At / In terms of…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜に対して（对于……/与此相反）",
+    "en": "2. 〜に対して (Toward / In contrast to…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜について（关于……）",
+    "en": "3. 〜について (About / Regarding…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜によって / 〜による（根据/因为/通过）",
+    "en": "4. 〜によって / 〜による (By / Due to / Depending on…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜を通じて / 〜を通して（通过……/贯穿……）",
+    "en": "5. 〜を通じて / 〜を通して (Through / Throughout…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜をもとに（以……为基础）",
+    "en": "6. 〜をもとに (Based on…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 36,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson36_书面助词2_に関して_にとって.md",
+  "lesson_title_zh": "Lesson 36 – 书面助词 2 — に関して/にとって/に基づいて/にかけて/にわたって",
+  "lesson_title_en": "Written-Language Particles 2 — に関して/にとって/に基づいて/にかけて/にわたって",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜に関して / 〜に関する（关于……）",
+    "en": "1. 〜に関して / 〜に関する (Regarding / Concerning…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜にとって（对……来说）",
+    "en": "2. 〜にとって (For / To someone…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜に基づいて / 〜に基づく（基于……/根据……）",
+    "en": "3. 〜に基づいて / 〜に基づく (Based on…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜にかけて（从……到……）",
+    "en": "4. 〜にかけて (From… to / through…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜にわたって / 〜にわたる（跨越……/持续……）",
+    "en": "5. 〜にわたって / 〜にわたる (Over / Spanning / Throughout…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 37,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson37_原因理由_おかげで_せいで.md",
+  "lesson_title_zh": "Lesson 37 – 原因理由 — おかげで/せいで/ために/以上は/上は/からには/ことから",
+  "lesson_title_en": "Cause & Reason — おかげで/せいで/ために/以上は/上は/からには/ことから",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜おかげで（多亏了……）",
+    "en": "1. 〜おかげで (Thanks to…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜せいで / 〜せいか（都怪……/也许是因为……）",
+    "en": "2. 〜せいで / 〜せいか (Because of… [negative] / Perhaps because…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ために（因为……）（原因用法）",
+    "en": "3. 〜ために (Because / Due to…) (cause usage)"
+   },
+   {
+    "number": 4,
+    "zh": "〜以上（は）（既然……就……）",
+    "en": "4. 〜以上（は） (Now that / Since…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜上は（既然……）",
+    "en": "5. 〜上は (Now that…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜からには（既然……就……）",
+    "en": "6. 〜からには (Since / Now that…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜ことから（因为……所以/由此……）",
+    "en": "7. 〜ことから (From the fact that… / Because…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 38,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson38_逆接让步1_にもかかわらず_くせに.md",
+  "lesson_title_zh": "Lesson 38 – 逆接让步 1 — にもかかわらず/ながら（も）/くせに/としても",
+  "lesson_title_en": "Concession & Contrast 1 — にもかかわらず/ながら（も）/くせに/としても",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜にもかかわらず（尽管……/虽然……）",
+    "en": "1. 〜にもかかわらず (Despite / In spite of…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ながら（も）（虽然……但是……）",
+    "en": "2. 〜ながら（も） (Although / While being…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜くせに（明明……却……）",
+    "en": "3. 〜くせに (Even though… [contempt/blame])"
+   },
+   {
+    "number": 4,
+    "zh": "〜としても（即使……也……）",
+    "en": "4. 〜としても (Even if…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 39,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson39_逆接让步2_ものの_どころか.md",
+  "lesson_title_zh": "Lesson 39 – 逆接让步 2 — にしても/ものの/とはいえ/どころか",
+  "lesson_title_en": "Concession & Contrast 2 — にしても/ものの/とはいえ/どころか — “Even If” / “Even So” in Japanese",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜にしても（即使……也/就算……也）",
+    "en": "1. 〜にしても (Even if / Even so…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ものの（虽然……但是……）",
+    "en": "2. 〜ものの (Although / …but…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜とはいえ（虽说……但……）",
+    "en": "3. 〜とはいえ (Having said that / Although…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜どころか（哪里是……简直是/不但不……反而）",
+    "en": "4. 〜どころか (Far from… / Not only not… but actually…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 40,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson40_程度范围1_ほど_さえば.md",
+  "lesson_title_zh": "Lesson 40 – 程度・範囲① — ほど/くらい・ぐらい/ば〜ほど/さえ〜ば",
+  "lesson_title_en": "Degree & Extent ① — ほど/くらい・ぐらい/ば〜ほど/さえ〜ば",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ほど（……的程度 / 到……的地步）",
+    "en": "1. 〜ほど (To the extent of… / So much that…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜くらい / 〜ぐらい（……左右 / ……的程度）",
+    "en": "2. 〜くらい / 〜ぐらい (About / To the extent of…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ば〜ほど（越……越……）",
+    "en": "3. 〜ば〜ほど (The more… the more…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜さえ〜ば（只要……就……）",
+    "en": "4. 〜さえ〜ば (If only… / As long as…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 41,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson41_程度范围2_ばかりか_に限らず.md",
+  "lesson_title_zh": "Lesson 41 – 程度・範囲② — だけ/しか〜ない/ばかりか/に限って/に限らず",
+  "lesson_title_en": "Degree & Extent ② — だけ/しか〜ない/ばかりか/に限って/に限らず — “Only” in Japanese",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜だけ（只 / 尽可能）",
+    "en": "1. 〜だけ (Only / As much as possible)"
+   },
+   {
+    "number": 2,
+    "zh": "〜しか〜ない（只有……/ 仅仅……）",
+    "en": "2. 〜しか〜ない (Only… / Nothing but…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ばかりか / 〜ばかりでなく（不仅……而且……）",
+    "en": "3. 〜ばかりか / 〜ばかりでなく (Not only… but also…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜に限って / 〜に限り（仅限于……）",
+    "en": "4. 〜に限って / 〜に限り (Limited to… / Only when…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜に限らず（不限于……）",
+    "en": "5. 〜に限らず (Not limited to…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 42,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson42_倾向状态_がちだ_つつある.md",
+  "lesson_title_zh": "Lesson 42 – 傾向・状態 — がちだ/っぽい/気味/つつある/一方だ/かけ",
+  "lesson_title_en": "Tendency & State — がちだ/っぽい/気味/つつある/一方だ/かけ",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜がちだ（容易……/ 动不动就……）",
+    "en": "1. 〜がちだ (Tend to… / Prone to…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜っぽい（像……的 / 容易……）",
+    "en": "2. 〜っぽい (-ish / Easily… / Seems like…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜気味（有点…… / 略微……）",
+    "en": "3. 〜気味 (Slightly… / A touch of…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜つつある（正在逐渐……）",
+    "en": "4. 〜つつある (Gradually… / In the process of…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜一方だ（一直在……/ 越来越……）",
+    "en": "5. 〜一方だ (Keep…ing / More and more…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜かけ（做到一半 / 快要……）",
+    "en": "6. 〜かけ (Half-done / About to…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 43,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson43_判断推量_に違いない_ものか.md",
+  "lesson_title_zh": "Lesson 43 – 判断・推量 — に違いない/に決まっている/おそれがある/っけ/ものか",
+  "lesson_title_en": "Judgment & Conjecture — に違いない/に決まっている/おそれがある/っけ/ものか",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜に違いない（一定是…… / 肯定是……）",
+    "en": "1. 〜に違いない (Must be… / No doubt…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜に決まっている（肯定是…… / 当然……）",
+    "en": "2. 〜に決まっている (Definitely… / Of course…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜おそれがある（恐怕会…… / 有……的危险）",
+    "en": "3. 〜おそれがある (There is a risk of… / Might…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜っけ（……来着？/ 是不是……？）",
+    "en": "4. 〜っけ (Was it…? / What was…again?)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ものか / 〜もんか（怎么会…… / 才不会……）",
+    "en": "5. 〜ものか / 〜もんか (No way… / As if I would…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜てもおかしくない / 〜ても不思議ではない（……也不奇怪 / 随时可能……）",
+    "en": "6. 〜てもおかしくない / 〜ても不思議ではない (It wouldn't be strange if… / Could easily…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 44,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson44_动作相关1_ようとする_ざるを得ない.md",
+  "lesson_title_zh": "Lesson 44 – 动作相关①  — ようとする/ようがない/ざるを得ない/かねる/かねない",
+  "lesson_title_en": "Action-Related ① — ようとする/ようがない/ざるを得ない/かねる/かねない",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ようとする（试图做~/正要做~）",
+    "en": "1. 〜ようとする (Try to~ / Be about to~)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ようがない / 〜ようもない（没办法~）",
+    "en": "2. 〜ようがない / 〜ようもない (There's no way to~)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ざるを得ない（不得不~）",
+    "en": "3. 〜ざるを得ない (Cannot help but~ / Have no choice but to~)"
+   },
+   {
+    "number": 4,
+    "zh": "〜かねる（难以~/不便~）",
+    "en": "4. 〜かねる (Find it difficult to~ / Cannot bring oneself to~)"
+   },
+   {
+    "number": 5,
+    "zh": "〜かねない（有可能~负面）",
+    "en": "5. 〜かねない (Might~ / Could possibly~ [negative outcome])"
+   }
+  ]
+ },
+ {
+  "lesson_number": 45,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson45_动作相关2_きる_得る.md",
+  "lesson_title_zh": "Lesson 45 – 动作相关② — きる/きれる/きれない/っこない/得る/得ない",
+  "lesson_title_en": "Action-Related ② — きる/きれる/きれない/っこない/得る/得ない",
+  "is_review": false,
+  "point_count": 3,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜きる / 〜きれる / 〜きれない（完全~/能否完全~）",
+    "en": "1. 〜きる / 〜きれる / 〜きれない (Completely~ / Can/Cannot fully~)"
+   },
+   {
+    "number": 2,
+    "zh": "〜っこない（绝对不可能~）",
+    "en": "2. 〜っこない (Absolutely no way~ [colloquial])"
+   },
+   {
+    "number": 3,
+    "zh": "〜得る / 〜得ない（うる/えない：有可能/不可能）",
+    "en": "3. 〜得る / 〜得ない (うる/えない: Possible / Impossible)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 46,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson46_并列添加_上に_とともに.md",
+  "lesson_title_zh": "Lesson 46 – 并列添加 — 上に/だけでなく〜も/はもちろん/をはじめ/とともに/に伴い",
+  "lesson_title_en": "Listing & Addition — 上に/だけでなく〜も/はもちろん/をはじめ/とともに/に伴い",
+  "is_review": false,
+  "point_count": 8,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜上に（而且~/加之~）",
+    "en": "1. 〜上に (Moreover~ / In addition to~)"
+   },
+   {
+    "number": 2,
+    "zh": "〜だけでなく〜も（不仅~还~）",
+    "en": "2. 〜だけでなく〜も (Not only~ but also~)"
+   },
+   {
+    "number": 3,
+    "zh": "〜はもちろん（~自不必说）",
+    "en": "3. 〜はもちろん (~goes without saying)"
+   },
+   {
+    "number": 4,
+    "zh": "〜をはじめ（以~为首）",
+    "en": "4. 〜をはじめ (Starting with~ / Including~)"
+   },
+   {
+    "number": 5,
+    "zh": "〜とともに（和~一起/随着~）",
+    "en": "5. 〜とともに (Together with~ / Along with~)"
+   },
+   {
+    "number": 6,
+    "zh": "〜に伴い / 〜に伴って（伴随着~）",
+    "en": "6. 〜に伴い / 〜に伴って (Accompanying~ / As~ happens)"
+   },
+   {
+    "number": 7,
+    "zh": "〜のほかに（除了……之外，还……）",
+    "en": "7. 〜のほかに (Besides… / In addition to…)"
+   },
+   {
+    "number": 8,
+    "zh": "〜とか〜とか（……啦……啦 / ……什么的）",
+    "en": "8. 〜とか〜とか (…and… and so on / Things like…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 47,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson47_话题立场_として_向け.md",
+  "lesson_title_zh": "Lesson 47 – 话题立场 — として/にしては/割に/向け/向き",
+  "lesson_title_en": "Topic & Standpoint — として/にしては/割に/向け/向き",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜として（作为~）",
+    "en": "1. 〜として (As~ / In the capacity of~)"
+   },
+   {
+    "number": 2,
+    "zh": "〜にしては（就~来说出乎意料）",
+    "en": "2. 〜にしては (For~ / Considering that~, [unexpectedly])"
+   },
+   {
+    "number": 3,
+    "zh": "〜割に（は）（虽然~但是不相称）",
+    "en": "3. 〜割に（は） (Despite~ / For~ [disproportionate])"
+   },
+   {
+    "number": 4,
+    "zh": "〜向け（面向~/针对~）",
+    "en": "4. 〜向け (Aimed at~ / Designed for~)"
+   },
+   {
+    "number": 5,
+    "zh": "〜向き（适合~）",
+    "en": "5. 〜向き (Suitable for~)"
+   },
+   {
+    "number": 6,
+    "zh": "〜など / 〜なんか / 〜なんて（举例・轻视・惊讶）",
+    "en": "6. 〜など / 〜なんか / 〜なんて (Such as / Stuff like / How could~)"
+   },
+   {
+    "number": 7,
+    "zh": "〜か何か（……什么的 / ……之类的）",
+    "en": "7. 〜か何か (…or something / …or the like)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 48,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson48_时间_たとたんに_際に.md",
+  "lesson_title_zh": "Lesson 48 – 時間表現 — たとたん（に）/次第/うちに/最中に/際（に）",
+  "lesson_title_en": "Time Expressions — たとたん（に）/次第/うちに/最中に/際（に）",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜たとたん（に）（刚一……就……）",
+    "en": "1. 〜たとたん（に） (The moment… / Just as…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜次第（一……就立刻……）",
+    "en": "2. 〜次第 (As soon as… / Upon…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜うちに（趁……之际）",
+    "en": "3. 〜うちに (While… / Before it's too late)"
+   },
+   {
+    "number": 4,
+    "zh": "〜最中に（正在……的时候）",
+    "en": "4. 〜最中に (Right in the middle of…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜際（に）（在……之际）",
+    "en": "5. 〜際（に） (On the occasion of… / When…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜か〜ないかのうちに（刚……就……）",
+    "en": "6. 〜か〜ないかのうちに (No sooner had… than…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 49,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson49_状态样态_まま_だらけ.md",
+  "lesson_title_zh": "Lesson 49 – 状态样态 — まま/だらけ/っぱなし/ずに/ように見える",
+  "lesson_title_en": "State & Manner — まま/だらけ/っぱなし/ずに/ように見える",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜まま（保持原状/就那样~）",
+    "en": "1. 〜まま (Remaining as-is / Just like that)"
+   },
+   {
+    "number": 2,
+    "zh": "〜だらけ（满是~/全是~）",
+    "en": "2. 〜だらけ (Covered with / Full of)"
+   },
+   {
+    "number": 3,
+    "zh": "〜っぱなし（一直~着/放置不管）",
+    "en": "3. 〜っぱなし (Left doing / Left as-is)"
+   },
+   {
+    "number": 4,
+    "zh": "〜ずに（不做~就~ =ないで书面）",
+    "en": "4. 〜ずに (Without doing ~ = formal ないで)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ように見える（看起来像~）",
+    "en": "5. 〜ように見える (Looks like / Appears to be)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 50,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson50_附加对比_代わりに_たびに.md",
+  "lesson_title_zh": "Lesson 50 – 附加对比 — 代わりに/ついでに/に比べて/によると/たびに/て初めて",
+  "lesson_title_en": "Addition & Contrast — 代わりに/ついでに/に比べて/によると/たびに/て初めて — “Instead Of” in Japanese",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜代わりに（代替~/作为交换~）",
+    "en": "1. 〜代わりに (Instead of / In exchange for)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ついでに（顺便~）",
+    "en": "2. 〜ついでに (While you're at it / On the way)"
+   },
+   {
+    "number": 3,
+    "zh": "〜に比べて（与~相比）",
+    "en": "3. 〜に比べて (Compared to)"
+   },
+   {
+    "number": 4,
+    "zh": "〜によると（据~说/根据~）",
+    "en": "4. 〜によると (According to)"
+   },
+   {
+    "number": 5,
+    "zh": "〜たびに（每次~都~）",
+    "en": "5. 〜たびに (Every time / Whenever)"
+   },
+   {
+    "number": 6,
+    "zh": "〜て初めて（做了~才第一次~）",
+    "en": "6. 〜て初めて (Only after doing ~ did I first ~)"
+   },
+   {
+    "number": 7,
+    "zh": "〜に代わって / 〜に代わり（代替~）",
+    "en": "7. 〜に代わって / 〜に代わり (In place of~ / Instead of~)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 51,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson51_表达方式1_というより_とおり.md",
+  "lesson_title_zh": "Lesson 51 – 表达方式1 — というより/といっても/というと・といえば/とおり",
+  "lesson_title_en": "Modes of Expression 1 — というより/といっても/というと・といえば/とおり",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜というより（与其说~不如说~）",
+    "en": "1. 〜というより (Rather than ~ / More ~ than ~)"
+   },
+   {
+    "number": 2,
+    "zh": "〜といっても（虽说~但其实~）",
+    "en": "2. 〜といっても (Even though I say ~ / Although ~)"
+   },
+   {
+    "number": 3,
+    "zh": "〜というと / 〜といえば（说到~/提到~）",
+    "en": "3. 〜というと / 〜といえば (Speaking of / When you mention)"
+   },
+   {
+    "number": 4,
+    "zh": "〜とおり（に）（按照~/正如~）",
+    "en": "4. 〜とおり(に) (Just as / According to)"
+   },
+   {
+    "number": 5,
+    "zh": "〜という点で（在……这一点上）",
+    "en": "5. 〜という点で (In that… / In terms of…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 52,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson52_表达方式2_こそ_ごとに.md",
+  "lesson_title_zh": "Lesson 52 – 表达方式2 — ふりをする/こそ/ことに/ごとに",
+  "lesson_title_en": "Modes of Expression 2 — ふりをする/こそ/ことに/ごとに — “Pretend” in Japanese",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ふりをする（假装~）",
+    "en": "1. 〜ふりをする (To pretend to ~)"
+   },
+   {
+    "number": 2,
+    "zh": "〜こそ（正是~/才是~　强调）",
+    "en": "2. 〜こそ (It is precisely ~ / ~ is what really ~)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ことに（令人~的是）",
+    "en": "3. 〜ことに (To one's ~ / It is ~ that)"
+   },
+   {
+    "number": 4,
+    "zh": "〜ごとに（每~每次/每隔）",
+    "en": "4. 〜ごとに (Every ~ / Each ~)"
+   },
+   {
+    "number": 5,
+    "zh": "〜かのようだ / 〜かのように（仿佛……似的）",
+    "en": "5. 〜かのようだ / 〜かのように (As if~ / As though~)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 53,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson53_否定相关_ずにはいられない_めったに.md",
+  "lesson_title_zh": "Lesson 53 – 否定関連 — ないことはない/ずにはいられない/そうもない/決して〜ない/別に〜ない/めったに〜ない",
+  "lesson_title_en": "Negation-Related — ないことはない/ずにはいられない/そうもない/決して〜ない/別に〜ない/めったに〜ない — “Never” / “Rarely” in Japanese",
+  "is_review": false,
+  "point_count": 9,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ないことはない（不是不能……/ 也不是不……）",
+    "en": "1. 〜ないことはない (It's not that… can't / Not impossible)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ずにはいられない（忍不住……）",
+    "en": "2. 〜ずにはいられない (Can't help but… / Can't resist…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜そうもない / 〜そうにない（看起来不会……）",
+    "en": "3. 〜そうもない / 〜そうにない (Unlikely to… / Doesn't look like…)"
+   },
+   {
+    "number": 4,
+    "zh": "決して〜ない（绝对不……）",
+    "en": "4. 決して〜ない (Never… / Absolutely not…)"
+   },
+   {
+    "number": 5,
+    "zh": "別に〜ない（并不特别……）",
+    "en": "5. 別に〜ない (Not particularly… / Not really…)"
+   },
+   {
+    "number": 6,
+    "zh": "めったに〜ない（很少……/ 难得……）",
+    "en": "6. めったに〜ない (Rarely… / Seldom…)"
+   },
+   {
+    "number": 7,
+    "zh": "少しも〜ない / ちっとも〜ない（一点也不……）",
+    "en": "7. 少しも〜ない / ちっとも〜ない (Not… at all / Not in the least)"
+   },
+   {
+    "number": 8,
+    "zh": "なかなか〜ない（怎么也不…… / 迟迟不……）",
+    "en": "8. なかなか〜ない (Just won't… / Not easily…)"
+   },
+   {
+    "number": 9,
+    "zh": "どうしても〜ない（无论如何也不…… / 怎么都……不了）",
+    "en": "9. どうしても〜ない (Can't… no matter what / Just can't…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 54,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson54_建议复合_たらいい_込む.md",
+  "lesson_title_zh": "Lesson 54 – 建议复合 — たらいい/といい/ばいい/ばよかった/てごらん/〜込む/〜合う",
+  "lesson_title_en": "Suggestions & Compounds — たらいい/といい/ばいい/ばよかった/てごらん/〜込む/〜合う",
+  "is_review": false,
+  "point_count": 8,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜たらいい / 〜といい（做~就好了）",
+    "en": "1. 〜たらいい / 〜といい (It would be good if… / You should…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ばいい（做~就好了 假定条件）",
+    "en": "2. 〜ばいい (All you have to do is… / You should just…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ばよかった（要是~就好了 后悔）",
+    "en": "3. 〜ばよかった (I wish I had… / I should have…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜てごらん（试试看~ 轻松命令）",
+    "en": "4. 〜てごらん (Try doing… / Go ahead and…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜込む（深入~/进入~）",
+    "en": "5. 〜込む (Into / Deeply into…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜合う（互相~）",
+    "en": "6. 〜合う (Do… together / Mutually…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜てみると / 〜てみたら（试着……一看，发现……）",
+    "en": "7. 〜てみると / 〜てみたら (When I tried…, I found… / On…ing)"
+   },
+   {
+    "number": 8,
+    "zh": "〜直す（重新……/ 再……一遍）",
+    "en": "8. 〜直す (Redo / Do… over again)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 55,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson55_复合表达_からこそ_とは限らない.md",
+  "lesson_title_zh": "Lesson 55 – 复合表达 — からこそ/ことは〜が/ことになっている/ような気がする/とは限らない/ところが",
+  "lesson_title_en": "Compound Expressions — からこそ/ことは〜が/ことになっている/ような気がする/とは限らない/ところが",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜からこそ（正因为~才~）",
+    "en": "1. 〜からこそ (Precisely because… / It is because… that…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ことは〜が（虽然是~但是~）",
+    "en": "2. 〜ことは〜が (It's true that… but…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ことになっている（规定是~/按惯例~）",
+    "en": "3. 〜ことになっている (It is decided/expected that… / The rule is…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜ような気がする（总觉得~/有种~的感觉）",
+    "en": "4. 〜ような気がする (I have a feeling that… / It seems like…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜とは限らない（未必~/不一定~）",
+    "en": "5. 〜とは限らない (Not necessarily… / It doesn't mean that…)"
+   },
+   {
+    "number": 6,
+    "zh": "ところが（然而/可是 转折）",
+    "en": "6. ところが (However / And yet — unexpected contrast)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 56,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson56_常用语法1_べきだ_ものだ.md",
+  "lesson_title_zh": "Lesson 56 – 常用语法1 — わけにはいかない/しかない/べきだ/べきではない/ものだ",
+  "lesson_title_en": "Common Grammar 1 — わけにはいかない/しかない/べきだ/べきではない/ものだ",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜わけにはいかない（不能~ 道义上）",
+    "en": "1. 〜わけにはいかない (I can't just… / It's not acceptable to…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜しかない（只能~）",
+    "en": "2. 〜しかない (There's no choice but to… / Can only…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜べきだ（应该~）",
+    "en": "3. 〜べきだ (Should… / Ought to…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜べきではない（不应该~）",
+    "en": "4. 〜べきではない (Should not… / Ought not to…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ものだ（就是这样的 一般论）",
+    "en": "5. 〜ものだ (That's how it is / It's natural that…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 57,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson57_常用语法2_てたまらない_ことがある.md",
+  "lesson_title_zh": "Lesson 57 – 常用語法② — ことか/てたまらない/てならない/てもかまわない/ことがある/結果",
+  "lesson_title_en": "Common Grammar ② — ことか/てたまらない/てならない/てもかまわない/ことがある/結果",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ことか（多么……啊）",
+    "en": "1. 〜ことか (How… ! / What a… !)"
+   },
+   {
+    "number": 2,
+    "zh": "〜てたまらない（……得受不了）",
+    "en": "2. 〜てたまらない (Unbearably… / So… I can't stand it)"
+   },
+   {
+    "number": 3,
+    "zh": "〜てならない（不由得……/ 非常……）",
+    "en": "3. 〜てならない (Can't help feeling… / Extremely…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜てもかまわない（做……也没关系）",
+    "en": "4. 〜てもかまわない (It's fine even if… / I don't mind if…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ことがある（有时会……）",
+    "en": "5. 〜ことがある (Sometimes… / It happens that…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜結果（结果……/ ……的结果）",
+    "en": "6. 〜結果 (As a result… / The result of…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 58,
+  "level": "N3",
+  "lesson_file": "grammar/N3/lesson58_N3总复习.md",
+  "lesson_title_zh": "Lesson 58 – N3総復習 — N3文法まとめ",
+  "lesson_title_en": "N3 Comprehensive Review — N3 Grammar Summary",
+  "is_review": true,
+  "point_count": 11,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "書面助詞（Lesson 35–36）",
+    "en": "1. Formal Particles (Lesson 35–36)"
+   },
+   {
+    "number": 2,
+    "zh": "原因・理由（Lesson 37）",
+    "en": "2. Cause & Reason (Lesson 37)"
+   },
+   {
+    "number": 3,
+    "zh": "逆接・譲歩（Lesson 38–39）",
+    "en": "3. Concession (Lesson 38–39)"
+   },
+   {
+    "number": 4,
+    "zh": "程度・範囲（Lesson 40–41, 47）",
+    "en": "4. Degree & Scope (Lesson 40–41, 47)"
+   },
+   {
+    "number": 5,
+    "zh": "傾向・状態（Lesson 42）",
+    "en": "5. Tendencies & States (Lesson 42)"
+   },
+   {
+    "number": 6,
+    "zh": "判断・推量（Lesson 43）",
+    "en": "6. Judgment & Conjecture (Lesson 43)"
+   },
+   {
+    "number": 7,
+    "zh": "動作関連（Lesson 44–45, 56）",
+    "en": "7. Action-Related (Lesson 44–45, 56)"
+   },
+   {
+    "number": 8,
+    "zh": "時間表現（Lesson 48）",
+    "en": "8. Time Expressions (Lesson 48)"
+   },
+   {
+    "number": 9,
+    "zh": "状態・様態（Lesson 49）",
+    "en": "9. States & Appearances (Lesson 49)"
+   },
+   {
+    "number": 10,
+    "zh": "否定関連（Lesson 53）",
+    "en": "10. Negation-Related (Lesson 53)"
+   },
+   {
+    "number": 11,
+    "zh": "その他の重要文法（Lesson 46–47, 50–57）",
+    "en": "11. Other Important Grammar (Lesson 46–47, 50–57)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 59,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson59_逆接_からといって_どころではない.md",
+  "lesson_title_zh": "Lesson 59 – 逆接・譲歩 — からといって/つつ（も）/にしろ・にせよ/たところで/どころではない",
+  "lesson_title_en": "Concession & Contrast — からといって/つつ（も）/にしろ・にせよ/たところで/どころではない",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜からといって（虽说……但不能因此……）",
+    "en": "1. 〜からといって (Just because… doesn't mean…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜つつ（も）（虽然……却…… 书面）",
+    "en": "2. 〜つつ（も） (Although… yet… [written])"
+   },
+   {
+    "number": 3,
+    "zh": "〜にしろ/にせよ（即使……也……）",
+    "en": "3. 〜にしろ/にせよ (Even if… / Whether… or…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜たところで（就算……也没用）",
+    "en": "4. 〜たところで (Even if one does… it's no use)"
+   },
+   {
+    "number": 5,
+    "zh": "〜どころではない（哪有心思…… / 哪谈得上……）",
+    "en": "5. 〜どころではない (This is no time for… / Far from…)"
+   },
+   {
+    "number": 6,
+    "zh": "たとえ〜ても／たとえ〜でも（即使……也……）",
+    "en": "6. たとえ〜ても／たとえ〜でも (Even if…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 60,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson60_原因理由_あまり_ものだから.md",
+  "lesson_title_zh": "Lesson 60 – 原因・理由 — あまり/ばこそ/だけに/だけあって/ものだから",
+  "lesson_title_en": "Cause & Reason — あまり/ばこそ/だけに/だけあって/ものだから",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜あまり（由于过度……）",
+    "en": "1. 〜あまり (Due to excessive… / So much… that…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ばこそ（正因为……才……）",
+    "en": "2. 〜ばこそ (Precisely because…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜だけに（正因为…… / 不愧是……）",
+    "en": "3. 〜だけに (Precisely because… / As expected of…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜だけあって（不愧是…… / 正因为……）",
+    "en": "4. 〜だけあって (As expected of… / True to…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ものだから（因为……所以…… 辩解）",
+    "en": "5. 〜ものだから (Because… [excuse/justification])"
+   },
+   {
+    "number": 6,
+    "zh": "〜ばかりに（就因为……导致坏结果）",
+    "en": "6. 〜ばかりに (Just because~ [with negative result])"
+   },
+   {
+    "number": 7,
+    "zh": "〜ことだから（因为是……所以（肯定）……）",
+    "en": "7. 〜ことだから (Knowing what… is like, surely…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 61,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson61_程度限定_に過ぎない_をものともせず.md",
+  "lesson_title_zh": "Lesson 61 – 程度・限定 — に過ぎない/にほかならない/に限る/もかまわず/をものともせず",
+  "lesson_title_en": "Degree & Limitation — に過ぎない/にほかならない/に限る/もかまわず/をものともせず",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜に過ぎない（只不过是……）",
+    "en": "1. 〜に過ぎない (Merely… / Nothing more than…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜にほかならない（不外乎是…… / 正是……）",
+    "en": "2. 〜にほかならない (None other than… / Precisely…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜に限る（……最好了）",
+    "en": "3. 〜に限る (Nothing beats… / The best thing is…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜もかまわず（不顾…… / 不在乎……）",
+    "en": "4. 〜もかまわず (Regardless of… / Not caring about…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜をものともせず（不畏…… / 不屈于……）",
+    "en": "5. 〜をものともせず (Undaunted by… / Defying…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 62,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson62_程度限定2_はもとより_のみならず.md",
+  "lesson_title_zh": "Lesson 62 – 程度・限定② — はもとより/のみならず",
+  "lesson_title_en": "Degree & Limitation ② — はもとより/のみならず",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜はもとより（……自不必说）",
+    "en": "1. 〜はもとより (Not to mention… / Needless to say…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜のみならず（不仅…… 书面）",
+    "en": "2. 〜のみならず (Not only… [written])"
+   },
+   {
+    "number": 3,
+    "zh": "〜も〜ば〜も／〜も〜なら〜も（既……又…… / 也……也……）",
+    "en": "3. 〜も〜ば〜も／〜も〜なら〜も (Both… and… / … and also…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜でさえ／〜さえ（连……都……）",
+    "en": "4. 〜でさえ／〜さえ (Even…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜に次いで（仅次于…… / 继……之后）",
+    "en": "5. 〜に次いで (Next to… / Following…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 63,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson63_时间_にあたって_を機に.md",
+  "lesson_title_zh": "Lesson 63 – 時間・契機 — にあたって/に先立って/を機に・をきっかけに",
+  "lesson_title_en": "Time & Occasion — にあたって/に先立って/を機に・をきっかけに",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜にあたって/にあたり（当……之际 正式）",
+    "en": "1. 〜にあたって/にあたり (On the occasion of… [formal])"
+   },
+   {
+    "number": 2,
+    "zh": "〜に先立って/に先立ち（在……之前 先行准备）",
+    "en": "2. 〜に先立って/に先立ち (Prior to… / In advance of…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜を機に/をきっかけに（以……为契机）",
+    "en": "3. 〜を機に/をきっかけに (Taking the opportunity of… / Triggered by…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜と思うと／〜かと思うと（刚……就……）",
+    "en": "4. 〜と思うと／〜かと思うと (No sooner… than…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 64,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson64_主張判断1_わけがない_はずがない.md",
+  "lesson_title_zh": "Lesson 64 – 主張・判断① — ないわけにはいかない/に相違ない/わけがない/はずがない",
+  "lesson_title_en": "Assertion & Judgment ① — ないわけにはいかない/に相違ない/わけがない/はずがない",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ないわけにはいかない（不能不…… / 必须……）",
+    "en": "1. 〜ないわけにはいかない (Cannot not do… / Must do…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜に相違ない（一定是…… 书面）",
+    "en": "2. 〜に相違ない (There is no doubt that… [written])"
+   },
+   {
+    "number": 3,
+    "zh": "〜わけがない（不可能……）",
+    "en": "3. 〜わけがない (There is no way… / It's impossible that…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜はずがない（不可能…… / 不应该……）",
+    "en": "4. 〜はずがない (It can't be… / There's no reason to expect…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ほかない／〜よりほかない／〜ほかしかたがない（只好…… / 只能……）",
+    "en": "5. 〜ほかない／〜よりほかない／〜ほかしかたがない (Have no choice but to… / Can only…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 65,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson65_主張判断2_ということだ_ないものか.md",
+  "lesson_title_zh": "Lesson 65 – 主張・判断② — ということだ/ないものか/としては・としても",
+  "lesson_title_en": "Assertion & Judgment ② — ということだ/ないものか/としては・としても",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ということだ（也就是说…… / 据说……）",
+    "en": "1. 〜ということだ (That means… / I heard that…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ないものか（能不能……呢 期望）",
+    "en": "2. 〜ないものか (Isn't there some way to… / I wish…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜としては/としても（作为……来说 / 即使作为……）",
+    "en": "3. 〜としては/としても (As (for being)… / Even as…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜というものだ／〜というものではない（这才叫…… / 并不是……就……）",
+    "en": "4. 〜というものだ／〜というものではない (That's what… is / It doesn't follow that…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜とされている（被认为…… / 被定为……）",
+    "en": "5. 〜とされている (Is considered… / Is said to be…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 66,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson66_対比関係_に反して_にしたがって.md",
+  "lesson_title_zh": "Lesson 66 – 対比・関係 — に反して/一方（で）/反面/につれて/にしたがって",
+  "lesson_title_en": "Contrast & Relation — に反して/一方（で）/反面/につれて/にしたがって",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜に反して（与……相反）",
+    "en": "1. 〜に反して (Contrary to… / Against…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜一方（で）（一方面…… / 另一方面……）",
+    "en": "2. 〜一方（で） (On the one hand… / While…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜反面（……的反面）",
+    "en": "3. 〜反面 (On the flip side… / While… on the other hand…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜につれて（随着……）",
+    "en": "4. 〜につれて (As… / Along with…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜にしたがって（随着…… / 按照……）",
+    "en": "5. 〜にしたがって (As… / According to…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜かわりに（代替…… / 作为交换 / 虽然……但……）",
+    "en": "6. 〜かわりに (Instead of… / In exchange for… / But in return…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 67,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson67_話題立場_をめぐって_に応じて.md",
+  "lesson_title_zh": "Lesson 67 – 話題・立場 — にしても〜にしても/はともかく/をめぐって/を問わず/を中心に/に応じて",
+  "lesson_title_en": "Topic & Standpoint — にしても〜にしても/はともかく/をめぐって/を問わず/を中心に/に応じて",
+  "is_review": false,
+  "point_count": 9,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜にしても〜にしても（无论……还是……）",
+    "en": "1. 〜にしても〜にしても (Whether… or…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜はともかく（……暂且不论）",
+    "en": "2. 〜はともかく (Setting aside… / Leaving… aside…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜をめぐって（围绕……）",
+    "en": "3. 〜をめぐって (Concerning… / Surrounding…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜を問わず（不论……）",
+    "en": "4. 〜を問わず (Regardless of… / Irrespective of…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜を中心に（以……为中心）",
+    "en": "5. 〜を中心に (Centered on… / Mainly…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜に応じて（根据…… / 按照……）",
+    "en": "6. 〜に応じて (Depending on… / According to…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜からすると／〜からすれば（从……来看 / 从……的立场来说）",
+    "en": "7. 〜からすると／〜からすれば (Judging from… / From the standpoint of…)"
+   },
+   {
+    "number": 8,
+    "zh": "〜にしたら／〜にすれば（对……来说 / 站在……的立场）",
+    "en": "8. 〜にしたら／〜にすれば (For… / From …'s point of view)"
+   },
+   {
+    "number": 9,
+    "zh": "〜のもとで／〜のもとに（在……之下）",
+    "en": "9. 〜のもとで／〜のもとに (Under…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 68,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson68_感情不可抗_てしょうがない_てからでないと.md",
+  "lesson_title_zh": "Lesson 68 – 感情・不可抗 — てしょうがない/てしかたがない/てはいられない/ないことには/てからでないと",
+  "lesson_title_en": "Emotion & Inevitability — てしょうがない/てしかたがない/てはいられない/ないことには/てからでないと",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜てしょうがない / てしかたがない（……得没办法）",
+    "en": "1. 〜てしょうがない / てしかたがない (So… that one can't help it)"
+   },
+   {
+    "number": 2,
+    "zh": "〜てはいられない（不能继续……了）",
+    "en": "2. 〜てはいられない (Can't keep…ing / Can't just sit and…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ないことには（不……的话就不能……）",
+    "en": "3. 〜ないことには (Unless… / If one doesn't… then…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜てからでないと（不先……就不能……）",
+    "en": "4. 〜てからでないと (Unless… first / Not until… can…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜がたい（难以……）",
+    "en": "5. 〜がたい (Hard to… / Can hardly…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜を込めて（满怀……／倾注……）",
+    "en": "6. 〜を込めて (With… / Filled with…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 69,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson69_書面表達_に沿って_に加えて.md",
+  "lesson_title_zh": "Lesson 69 – 書面表達 — に沿って/を踏まえて/を除いて/に加えて/上で/末に",
+  "lesson_title_en": "Written Expression — に沿って/を踏まえて/を除いて/に加えて/上で/末に",
+  "is_review": false,
+  "point_count": 8,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜に沿って（沿着…… / 按照……）",
+    "en": "1. 〜に沿って (Along… / In line with…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜を踏まえて（基于…… / 考虑到……）",
+    "en": "2. 〜を踏まえて (Based on… / Taking into account…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜を除いて（除了……以外）",
+    "en": "3. 〜を除いて (Except for… / Excluding…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜に加えて（加上…… / 除了……还……）",
+    "en": "4. 〜に加えて (In addition to… / On top of…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜上で（在……之后 / 在……方面）",
+    "en": "5. 〜上で (After…ing / In terms of…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜末に（经过……最终……）",
+    "en": "6. 〜末に (After (much)… / At the end of…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜に欠かせない（对……不可或缺）",
+    "en": "7. 〜に欠かせない (Indispensable for…)"
+   },
+   {
+    "number": 8,
+    "zh": "〜というように（像……这样（举例））",
+    "en": "8. 〜というように (Like… / In such a way as…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 70,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson70_仮定条件_ものなら_に越したことはない.md",
+  "lesson_title_zh": "Lesson 70 – 仮定・条件 — ものなら/ようものなら/ことだ/に越したことはない",
+  "lesson_title_en": "Hypothesis & Condition — ものなら/ようものなら/ことだ/に越したことはない",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ものなら（如果能……的话）",
+    "en": "1. 〜ものなら (If one could… / If it were possible to…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ようものなら（要是胆敢…… / 万一……）",
+    "en": "2. 〜ようものなら (If one were to dare… / Should one…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ことだ（应该…… / 最好……）",
+    "en": "3. 〜ことだ (Should… / The thing to do is…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜に越したことはない（最好…… / 没有比……更好的）",
+    "en": "4. 〜に越したことはない (It's best to… / Nothing beats…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ものがある（有一种……的感觉）",
+    "en": "5. 〜ものがある (There is something~ / It has a quality of~)"
+   },
+   {
+    "number": 6,
+    "zh": "〜としたら／〜とすれば（假如……的话）",
+    "en": "6. 〜としたら／〜とすれば (Supposing… / If it were the case that…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 71,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson71_関係結果_あげくに_ところだった.md",
+  "lesson_title_zh": "Lesson 71 – 関係・結果 — にかけては/に当たらない/あげく（に）/ことなく/ずに済む/ところだった",
+  "lesson_title_en": "Relation & Result — にかけては/に当たらない/あげく（に）/ことなく/ずに済む/ところだった",
+  "is_review": false,
+  "point_count": 8,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜にかけては（说到…… / 在……方面）",
+    "en": "1. 〜にかけては (When it comes to… / In terms of…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜に当たらない（不值得…… / 不足以……）",
+    "en": "2. 〜に当たらない (Not worth… / Does not warrant…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜あげく（に）（最终…… / ……的结果）",
+    "en": "3. 〜あげく（に） (In the end… / After all that…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜ことなく（没有……就……）",
+    "en": "4. 〜ことなく (Without…ing / Without ever…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ずに済む（不用……就解决了）",
+    "en": "5. 〜ずに済む (Get by without…ing / Manage without…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜ところだった（差一点就……了）",
+    "en": "6. 〜ところだった (Almost… / Nearly…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜たところ（……了一下，结果……）",
+    "en": "7. 〜たところ (When I did…, it turned out…)"
+   },
+   {
+    "number": 8,
+    "zh": "〜そうになる（差点……／眼看就要……）",
+    "en": "8. 〜そうになる (Almost… / Be on the verge of…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 72,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson72_強調限定_だけのことはある_まい.md",
+  "lesson_title_zh": "Lesson 72 – 強調・限定 — だけのことはある/だけは/だけまし/まい",
+  "lesson_title_en": "Emphasis & Limitation — だけのことはある/だけは/だけまし/まい",
+  "is_review": false,
+  "point_count": 4,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜だけのことはある（不愧……/ 值得……）",
+    "en": "1. 〜だけのことはある (Lives up to… / Worth…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜だけは（至少……）",
+    "en": "2. 〜だけは (At least…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜だけまし（至少还算好 / 比……强）",
+    "en": "3. 〜だけまし (At least it's better than… / Could be worse)"
+   },
+   {
+    "number": 4,
+    "zh": "〜まい（不会……/ 决不……）",
+    "en": "4. 〜まい (Probably won't… / I will never…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 73,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson73_接続転折_それにしても_すなわち.md",
+  "lesson_title_zh": "Lesson 73 – 接続・逆接 — それにしても/それなのに/しかも/したがって/すなわち",
+  "lesson_title_en": "Connectives & Transition — それにしても/それなのに/しかも/したがって/すなわち",
+  "is_review": false,
+  "point_count": 5,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜それにしても（即便如此……/ 话虽这么说……）",
+    "en": "1. 〜それにしても (Even so… / Still…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜それなのに（尽管如此……却……）",
+    "en": "2. 〜それなのに (And yet… / Despite that…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜しかも（而且……/ 况且……）",
+    "en": "3. 〜しかも (Moreover… / What's more…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜したがって（因此…… 书面）",
+    "en": "4. 〜したがって (Therefore… [formal/written])"
+   },
+   {
+    "number": 5,
+    "zh": "〜すなわち（即 / 也就是说 书面）",
+    "en": "5. 〜すなわち (Namely… / In other words… [formal/written])"
+   }
+  ]
+ },
+ {
+  "lesson_number": 74,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson74_高頻考点_げ_抜く_きり.md",
+  "lesson_title_zh": "Lesson 74 – 高頻考点 — げ/抜く/次第だ/きり/ぶりに/につき",
+  "lesson_title_en": "High-Frequency Points — げ/抜く/次第だ/きり/ぶりに/につき",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜げ（看起来……的样子）",
+    "en": "1. 〜げ (Looking… / Seeming…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜抜く（做到底 / ……完）",
+    "en": "2. 〜抜く (Do thoroughly / See through to the end)"
+   },
+   {
+    "number": 3,
+    "zh": "〜次第だ / 次第で（取决于…… / 缘由是……）",
+    "en": "3. 〜次第だ / 次第で (Depends on… / The reason is…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜きり（自从……就一直…… / 只有……）",
+    "en": "4. 〜きり (Since… / Only…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ぶりに（时隔……）",
+    "en": "5. 〜ぶりに (For the first time in…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜につき（因为…… / 每……）",
+    "en": "6. 〜につき (Due to… / Per…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 75,
+  "level": "N2",
+  "lesson_file": "grammar/N2/lesson75_N2总复习.md",
+  "lesson_title_zh": "Lesson 75 – N2総復習 — N2文法まとめ",
+  "lesson_title_en": "N2 Comprehensive Review — N2 Grammar Summary",
+  "is_review": true,
+  "point_count": 10,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "逆接・让步",
+    "en": "1. Adversative / Concession"
+   },
+   {
+    "number": 2,
+    "zh": "原因・理由",
+    "en": "2. Cause / Reason"
+   },
+   {
+    "number": 3,
+    "zh": "程度・限定",
+    "en": "3. Degree / Limitation"
+   },
+   {
+    "number": 4,
+    "zh": "対比・関係",
+    "en": "4. Contrast / Relationship"
+   },
+   {
+    "number": 5,
+    "zh": "話題・立場",
+    "en": "5. Topic / Standpoint"
+   },
+   {
+    "number": 6,
+    "zh": "感情・不可抗",
+    "en": "6. Emotion / Irresistibility"
+   },
+   {
+    "number": 7,
+    "zh": "接続・逆接",
+    "en": "7. Conjunctions / Transitions"
+   },
+   {
+    "number": 8,
+    "zh": "高頻考点",
+    "en": "8. High-Frequency Test Points"
+   },
+   {
+    "number": 9,
+    "zh": "重点辨析",
+    "en": "9. Key Comparisons"
+   },
+   {
+    "number": 10,
+    "zh": "N2考试策略",
+    "en": "10. N2 Exam Strategy Tips"
+   }
+  ]
+ },
+ {
+  "lesson_number": 76,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson76_時間時点_が早いか_を皮切りに.md",
+  "lesson_title_zh": "Lesson 76 – 時間・時点 — が早いか/や否や/なり/そばから/てからというもの/を皮切りに/に至って",
+  "lesson_title_en": "Time & Timing — が早いか/や否や/なり/そばから/てからというもの/を皮切りに/に至って",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜が早いか（刚一……就……）",
+    "en": "1. 〜が早いか (No sooner… than…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜や否や/〜や（一……就立刻……）",
+    "en": "2. 〜や否や/〜や (As soon as… / The instant…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜なり（一……就（出人意料地）……）",
+    "en": "3. 〜なり (The moment… / No sooner…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜そばから（刚……就又……）",
+    "en": "4. 〜そばから (No sooner… than it's undone / As fast as…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜てからというもの（自从……以后就一直……）",
+    "en": "5. 〜てからというもの (Ever since…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜を皮切りに（して）/を皮切りとして（以……为开端）",
+    "en": "6. 〜を皮切りに（して）/を皮切りとして (Starting with… / Kicking off with…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜に至って（は）/に至っても/に至るまで（到了……地步）",
+    "en": "7. 〜に至って（は）/に至っても/に至るまで (When it comes to… / Even down to…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 77,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson77_限定範囲_をおいて_もさることながら.md",
+  "lesson_title_zh": "Lesson 77 – 限定・範囲 — をおいて〜ない/ならでは/にとどまらず/はおろか/もさることながら/に限ったことではない/を限りに",
+  "lesson_title_en": "Limits & Scope — をおいて〜ない/ならでは/にとどまらず/はおろか/もさることながら/に限ったことではない/を限りに",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜をおいて〜ない（除了……没有（更合适的））",
+    "en": "1. 〜をおいて〜ない (Nobody/nothing but…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ならでは（の）（只有……才有的）",
+    "en": "2. 〜ならでは（の） (Unique to… / Only… could…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜にとどまらず（不止于……；不仅限于……）",
+    "en": "3. 〜にとどまらず (Not stopping at… / Going beyond…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜はおろか（别说……就连……也）",
+    "en": "4. 〜はおろか (Let alone… / Not to mention…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜もさることながら（……固然……，……更是……）",
+    "en": "5. 〜もさることながら (A is one thing, but B even more…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜に限ったことではない（不只是……才这样）",
+    "en": "6. 〜に限ったことではない (Not just… / Not limited to…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜を限りに（以……为限（此后不再））",
+    "en": "7. 〜を限りに (As of… / …will be the last)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 78,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson78_例示並列_といい_であれ.md",
+  "lesson_title_zh": "Lesson 78 – 例示・並列 — といい〜といい/といわず〜といわず/なり〜なり/であれ〜であれ/だの〜だの/（よ）うが〜まいが",
+  "lesson_title_en": "Examples & Pairs — といい〜といい/といわず〜といわず/なり〜なり/であれ〜であれ/だの〜だの/（よ）うが〜まいが",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜といい〜といい（无论是……还是……（都））",
+    "en": "1. 〜といい〜といい (Whether it's A or B… / Both A and B…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜といわず〜といわず（不论是……还是……，（全都））",
+    "en": "2. 〜といわず〜といわず (A and B alike / All over…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜なり〜なり（或是……或是……（总之要做））",
+    "en": "3. 〜なり〜なり (Either… or… / Do something, like…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜であれ〜であれ/〜であれ（无论是……还是……）",
+    "en": "4. 〜であれ〜であれ/〜であれ (Whether A or B… / Whatever…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜だの〜だの（又是……又是……（不满））",
+    "en": "5. 〜だの〜だの (…and… and so on [complaining])"
+   },
+   {
+    "number": 6,
+    "zh": "〜（よ）うが〜まいが/〜（よ）うと〜まいと（不管……不……）",
+    "en": "6. 〜（よ）うが〜まいが/〜（よ）うと〜まいと (Whether or not…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜といった（……之类的；……等）",
+    "en": "7. 〜といった (Such as… / … and the like)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 79,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson79_強調極限_たりとも_の極み.md",
+  "lesson_title_zh": "Lesson 79 – 強調・極限 — たりとも/すら・ですら/にして/からある・からする/あっての/の極み・の至り",
+  "lesson_title_en": "Emphasis & Extremes — たりとも/すら・ですら/にして/からある・からする/あっての/の極み・の至り",
+  "is_review": false,
+  "point_count": 9,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜たりとも〜ない（哪怕一……也不……）",
+    "en": "1. 〜たりとも〜ない (Not even one…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜すら/〜ですら（连……都……）",
+    "en": "2. 〜すら/〜ですら (Even…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜にして（到了……才；既是……又是；一瞬间就……）",
+    "en": "3. 〜にして (Only at… / Both… and… / In an instant)"
+   },
+   {
+    "number": 4,
+    "zh": "〜からある/〜からする/〜からの（足有……之多）",
+    "en": "4. 〜からある/〜からする/〜からの (As much as… / No less than…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜あっての（有了……才有……）",
+    "en": "5. 〜あっての (… exists only thanks to… / Without… there'd be no…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜の極み/〜の至り（……之极；无比……）",
+    "en": "6. 〜の極み/〜の至り (The height of… / Utterly…)"
+   },
+   {
+    "number": 7,
+    "zh": "いっさい／なんら〜ない（完全不……；丝毫没有……）",
+    "en": "7. いっさい／なんら〜ない (Not… at all / Not in the least)"
+   },
+   {
+    "number": 8,
+    "zh": "〜だって（连……也；即使……也）",
+    "en": "8. 〜だって (Even… / …too)"
+   },
+   {
+    "number": 9,
+    "zh": "〜てまで（不惜……也要；甚至到……的地步）",
+    "en": "9. 〜てまで (Even going so far as to…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 80,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson80_逆接譲歩_ものを_といえども.md",
+  "lesson_title_zh": "Lesson 80 – 逆接・譲歩 — ものを/といえども/ところを/ながらも/とはいうものの/（よ）うが・（よ）うと/にしたって",
+  "lesson_title_en": "Concession & Contrast — ものを/といえども/ところを/ながらも/とはいうものの/（よ）うが・（よ）うと/にしたって",
+  "is_review": false,
+  "point_count": 10,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ものを（本来……就好了，可是却……）",
+    "en": "1. 〜ものを (If only… but instead… / When… could have…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜といえども（即使是……也……）",
+    "en": "2. 〜といえども (Even… / Though…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ところを（本应……的情况下却……；百忙之中……）",
+    "en": "3. 〜ところを (When it would normally be… / Despite your being busy…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜ながらも（虽然……但……）",
+    "en": "4. 〜ながらも (Although… / While…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜とはいうものの（话虽这么说，但……）",
+    "en": "5. 〜とはいうものの (That said… / Although…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜（よ）うが/〜（よ）うと（无论……都……）",
+    "en": "6. 〜（よ）うが/〜（よ）うと (No matter… / Whatever…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜にしたって（就算……也；就连……也）",
+    "en": "7. 〜にしたって (Even if… / Even… [casual])"
+   },
+   {
+    "number": 8,
+    "zh": "〜かというと／〜かといえば（要说是不是……，其实也不……）",
+    "en": "8. 〜かというと／〜かといえば (Is it really…? Not necessarily)"
+   },
+   {
+    "number": 9,
+    "zh": "〜はする（が）／〜はしない（……是……了（但）／并不……）",
+    "en": "9. 〜はする（が）／〜はしない (Does…, but… / Certainly won't…)"
+   },
+   {
+    "number": 10,
+    "zh": "〜かと思いきや（原以为……，没想到……）",
+    "en": "10. 〜かと思いきや (Just when you'd think… / Contrary to expectations…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 81,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson81_条件仮定_なくして_たら最後.md",
+  "lesson_title_zh": "Lesson 81 – 条件・仮定 — なくして（は）/ともなると/とあれば/たら最後/ようでは/ないまでも",
+  "lesson_title_en": "Conditions & Hypotheses — なくして（は）/ともなると/とあれば/たら最後/ようでは/ないまでも",
+  "is_review": false,
+  "point_count": 9,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜なくして（は）（没有……就不可能……）",
+    "en": "1. 〜なくして（は） (Without… / But for…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ともなると/〜ともなれば（一旦到了……的程度，自然就……）",
+    "en": "2. 〜ともなると/〜ともなれば (Once it comes to… / When one becomes…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜とあれば（如果是为了……，（平时不做的事）也……）",
+    "en": "3. 〜とあれば (If it's for… / If it's a matter of…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜たら最後/〜が最後（一旦……就完了）",
+    "en": "4. 〜たら最後/〜が最後 (Once… that's the end of it)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ようでは（要是……这样的话，就（不行）……）",
+    "en": "5. 〜ようでは (If… [like this], then… no good)"
+   },
+   {
+    "number": 6,
+    "zh": "〜ないまでも（即使不……，至少也……）",
+    "en": "6. 〜ないまでも (Even if not… at least…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜ない限り（只要不……就……；除非……否则……）",
+    "en": "7. 〜ない限り (Unless… / As long as… not)"
+   },
+   {
+    "number": 8,
+    "zh": "〜てこそ（只有……才（真正）……）",
+    "en": "8. 〜てこそ (Only by… / It's only when… that…)"
+   },
+   {
+    "number": 9,
+    "zh": "〜でもしたら（万一……的话（可就糟了））",
+    "en": "9. 〜でもしたら (If… were to happen, [it'd be a disaster])"
+   }
+  ]
+ },
+ {
+  "lesson_number": 82,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson82_目的原因_べく_こととて.md",
+  "lesson_title_zh": "Lesson 82 – 目的・原因 — べく/んがため（に）/ゆえ（に）/とあって/こととて/にかこつけて",
+  "lesson_title_en": "Purpose & Cause — べく/んがため（に）/ゆえ（に）/とあって/こととて/にかこつけて",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜べく（为了……）",
+    "en": "1. 〜べく (In order to…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜んがため（に）/〜んがための（为了（无论如何也要）……）",
+    "en": "2. 〜んがため（に）/〜んがための (For the sake of… / Determined to…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ゆえ（に）/〜ゆえの（因为……；由于……）",
+    "en": "3. 〜ゆえ（に）/〜ゆえの (Because of… / Owing to…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜とあって（因为是……（特殊情况），所以……）",
+    "en": "4. 〜とあって (Because it is… / Being…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜こととて（因为……（所以请原谅））",
+    "en": "5. 〜こととて (Since… / As it was… [apologetic])"
+   },
+   {
+    "number": 6,
+    "zh": "〜にかこつけて（以……为借口）",
+    "en": "6. 〜にかこつけて (Using… as an excuse / On the pretext of…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜を受けて（受……的影响；根据……；接到……之后）",
+    "en": "7. 〜を受けて (In response to… / Following…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 83,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson83_関連無関係_いかん_をよそに.md",
+  "lesson_title_zh": "Lesson 83 – 関連・対応・無関係 — いかんで/いかんにかかわらず/をよそに/によらず/に即して/にかかわる",
+  "lesson_title_en": "Dependence, Correspondence & Disregard — いかんで/いかんにかかわらず/をよそに/によらず/に即して/にかかわる",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜いかんで/いかんによっては（取决于……／根据……的情况，有时……）",
+    "en": "1. 〜いかんで/いかんによっては (Depending on…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜いかんにかかわらず/いかんによらず/いかんを問わず（不管……如何）",
+    "en": "2. 〜いかんにかかわらず/いかんによらず/いかんを問わず (Whatever… may be / Regardless of…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜をよそに（不顾……／与……毫不相干）",
+    "en": "3. 〜をよそに (Paying no heed to… / Untouched by…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜によらず（不论……／不靠……）",
+    "en": "4. 〜によらず (Regardless of… / Without relying on…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜に即して/に即した（按照……；结合……）",
+    "en": "5. 〜に即して/に即した (In line with… / Grounded in…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜にかかわる（关系到……；事关……）",
+    "en": "6. 〜にかかわる (Affecting… / A matter of…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 84,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson84_付随強制_ずにはおかない_を余儀なくされる.md",
+  "lesson_title_zh": "Lesson 84 – 付随・非付随・強制 — なしに/ことなしに/ずにはおかない/ずにはすまない/を禁じ得ない/を余儀なくされる",
+  "lesson_title_en": "Without, Inevitability & Compulsion — なしに/ことなしに/ずにはおかない/ずにはすまない/を禁じ得ない/を余儀なくされる",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜なしに/なしには（没有……就……／没有……就不能……）",
+    "en": "1. 〜なしに/なしには (Without… / Without…, (one) can't…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ことなしに/ことなしには（不……（就不能）……）",
+    "en": "2. 〜ことなしに/ことなしには (Without doing… (one can't…))"
+   },
+   {
+    "number": 3,
+    "zh": "〜ずにはおかない（必然会……／非……不可）",
+    "en": "3. 〜ずにはおかない (Is bound to… / Will not rest until…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜ずにはすまない（不……就过不去；必须……）",
+    "en": "4. 〜ずにはすまない (Will have to… / Can't get away without…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜を禁じ得ない（不禁……；抑制不住……）",
+    "en": "5. 〜を禁じ得ない (Cannot help feeling… / Cannot hold back…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜を余儀なくされる/を余儀なくさせる（被迫……／迫使……）",
+    "en": "6. 〜を余儀なくされる/を余儀なくさせる (Be forced to… / Force… to…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 85,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson85_評価判断1_までもない_に足る.md",
+  "lesson_title_zh": "Lesson 85 – 評価・判断 1 — までもない/までだ/には及ばない/に足る/に堪える/にかたくない",
+  "lesson_title_en": "Evaluation & Judgement 1 — までもない/までだ/には及ばない/に足る/に堪える/にかたくない",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜までもない（用不着……；不必……）",
+    "en": "1. 〜までもない (There's no need to… / Needless to…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜までだ/〜までのことだ（大不了……就是了；只是……而已）",
+    "en": "2. 〜までだ/〜までのことだ (I'll just… / I only…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜には及ばない（不必……；比不上）",
+    "en": "3. 〜には及ばない (There's no need to… / Is no match for…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜に足る/〜に足りない（值得……；不值得……）",
+    "en": "4. 〜に足る/〜に足りない (Worthy of… / Not worth…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜に堪える/〜に堪えない（经得起……；不堪……；不胜……）",
+    "en": "5. 〜に堪える/〜に堪えない (Worth… / Too awful to… / Deeply…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜にかたくない（不难……）",
+    "en": "6. 〜にかたくない (It is not hard to… / One can easily…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 86,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson86_評価判断2_べくもない_ばそれまでだ.md",
+  "lesson_title_zh": "Lesson 86 – 評価・判断 2 — べくもない/てしかるべきだ/でなくてなんだろう/ないではすまない/ないものでもない/ばそれまでだ",
+  "lesson_title_en": "Evaluation & Judgement 2 — べくもない/てしかるべきだ/でなくてなんだろう/ないではすまない/ないものでもない/ばそれまでだ",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜べくもない（根本无法……；无从……）",
+    "en": "1. 〜べくもない (Can't possibly… / There's no way to…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜てしかるべきだ（理应……；……才对）",
+    "en": "2. 〜てしかるべきだ (Ought to… / By rights should…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜でなくてなんだろう（这不是……又是什么呢）",
+    "en": "3. 〜でなくてなんだろう (If this isn't…, what is?)"
+   },
+   {
+    "number": 4,
+    "zh": "〜ないではすまない（不……就过不去；必须……）",
+    "en": "4. 〜ないではすまない (Can't get away without… / Will have to…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ないものでもない/〜ないでもない（也并非不……；也不是不……）",
+    "en": "5. 〜ないものでもない/〜ないでもない (It's not that I won't… / Not entirely un-…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜ばそれまでだ（如果……就一切都完了）",
+    "en": "6. 〜ばそれまでだ (If…, that's the end of it)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 87,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson87_感情強調_てやまない_極まりない.md",
+  "lesson_title_zh": "Lesson 87 – 感情・強調 — てやまない/極まりない/といったらない/限りだ/とは/てはばからない",
+  "lesson_title_en": "Emotion & Emphasis — てやまない/極まりない/といったらない/限りだ/とは/てはばからない",
+  "is_review": false,
+  "point_count": 8,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜てやまない（衷心……；……不已）",
+    "en": "1. 〜てやまない (Never cease to… / Sincerely…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜極まりない/〜極まる（……至极；极其……）",
+    "en": "2. 〜極まりない/〜極まる (Utterly… / Extremely…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜といったらない（……得无法形容）",
+    "en": "3. 〜といったらない (Indescribably… / Beyond words)"
+   },
+   {
+    "number": 4,
+    "zh": "〜限りだ（……之至；真是太……了）",
+    "en": "4. 〜限りだ (I couldn't be more… / Extremely…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜とは（竟然……；没想到……）",
+    "en": "5. 〜とは (To think that… / I never imagined…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜てはばからない（毫无顾忌地……；公然……）",
+    "en": "6. 〜てはばからない (Not hesitate to… / Openly…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜じゃないか／〜ではないか（……吧；这不是……吗）",
+    "en": "7. 〜じゃないか／〜ではないか (Let's…! / Why, it's…! / Didn't I…?)"
+   },
+   {
+    "number": 8,
+    "zh": "〜にもほどがある（……也该有个限度；太过分了）",
+    "en": "8. 〜にもほどがある (There's a limit to… / Too… by far)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 88,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson88_様子状態_ずくめ_めく.md",
+  "lesson_title_zh": "Lesson 88 – 様子・状態 — ずくめ/まみれ/ぐるみ/めく/ともなく/ながらに",
+  "lesson_title_en": "Manner & State — ずくめ/まみれ/ぐるみ/めく/ともなく/ながらに",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜ずくめ（清一色……；全是……）",
+    "en": "1. 〜ずくめ (Nothing but… / All…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜まみれ（沾满……；满身……）",
+    "en": "2. 〜まみれ (Covered in… / Smeared with…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ぐるみ（连同……整个；全……一起）",
+    "en": "3. 〜ぐるみ (The whole… / … as a whole)"
+   },
+   {
+    "number": 4,
+    "zh": "〜めく（有……的气息；像……似的）",
+    "en": "4. 〜めく (Show signs of… / Have a touch of…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜ともなく/〜ともなしに（无意中……；不知……）",
+    "en": "5. 〜ともなく/〜ともなしに (Without meaning to… / From somewhere or other)"
+   },
+   {
+    "number": 6,
+    "zh": "〜ながらに（して）/〜ながらの（保持……的状态）",
+    "en": "6. 〜ながらに（して）/〜ながらの (While still… / As it has always been)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 89,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson89_並行付帯_かたがた_かたわら.md",
+  "lesson_title_zh": "Lesson 89 – 並行・付帯 — かたがた/がてら/かたわら/つ〜つ/なりに/とばかりに",
+  "lesson_title_en": "Parallel & Accompanying Actions — かたがた/がてら/かたわら/つ〜つ/なりに/とばかりに",
+  "is_review": false,
+  "point_count": 6,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜かたがた（顺便……；兼……）",
+    "en": "1. 〜かたがた (While also… / Combining… with…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜がてら（顺便……；……的同时也……）",
+    "en": "2. 〜がてら (While… / On the way… / As a chance to…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜かたわら（在……之余；一边……一边……）",
+    "en": "3. 〜かたわら (Alongside… / While also working as…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜つ〜つ（时而……时而……；互相……）",
+    "en": "4. 〜つ〜つ (Back and forth / Each other…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜なりに／〜なりの（以……相应的方式；……自有的）",
+    "en": "5. 〜なりに／〜なりの (In one's own way / Within its limits)"
+   },
+   {
+    "number": 6,
+    "zh": "〜とばかりに（几乎就要说……似的）",
+    "en": "6. 〜とばかりに (As if to say…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 90,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson90_書き言葉_べからず_んばかり.md",
+  "lesson_title_zh": "Lesson 90 – 書き言葉・文語 — （よ）うにも〜ない/べからず/ごとき/ずとも/んばかり/をもって",
+  "lesson_title_en": "Written & Classical Forms — （よ）うにも〜ない/べからず/ごとき/ずとも/んばかり/をもって",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜（よ）うにも〜ない（想……也不能……）",
+    "en": "1. 〜（よ）うにも〜ない (Can't… even if one wants to)"
+   },
+   {
+    "number": 2,
+    "zh": "〜べからず／〜べからざる（不得……；不可……的）",
+    "en": "2. 〜べからず／〜べからざる (Must not… / Not to be…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜ごとき／〜ごとく（如……一般；像……这样的）",
+    "en": "3. 〜ごとき／〜ごとく (Like… / As…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜ずとも（即使不……也……）",
+    "en": "4. 〜ずとも (Even without… / Need not…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜んばかり（だ／に／の）（几乎要……；简直要……）",
+    "en": "5. 〜んばかり（だ／に／の） (Almost… / As if about to…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜をもって（以……；于……；凭借……）",
+    "en": "6. 〜をもって (By means of… / As of… / With…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜と思われる（一般认为……；（看来）应该是……）",
+    "en": "7. 〜と思われる (It is thought that… / It would appear that…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 91,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson91_立場対比_にひきかえ_たる.md",
+  "lesson_title_zh": "Lesson 91 – 立場・対比・その他 — にひきかえ/ともあろう/たる（もの）/ではあるまいし/と相まって/に則って",
+  "lesson_title_en": "Stance, Contrast & More — にひきかえ/ともあろう/たる（もの）/ではあるまいし/と相まって/に則って",
+  "is_review": false,
+  "point_count": 7,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "〜にひきかえ（与……相反；和……比起来）",
+    "en": "1. 〜にひきかえ (In contrast to… / Unlike…)"
+   },
+   {
+    "number": 2,
+    "zh": "〜ともあろう者が（堂堂……竟然……）",
+    "en": "2. 〜ともあろう者が (For someone who is a… to… / Of all people…)"
+   },
+   {
+    "number": 3,
+    "zh": "〜たるもの/〜たる（作为……就应该……）",
+    "en": "3. 〜たるもの/〜たる (Anyone who is a… should… / Being a…)"
+   },
+   {
+    "number": 4,
+    "zh": "〜ではあるまいし/〜じゃあるまいし（又不是……）",
+    "en": "4. 〜ではあるまいし/〜じゃあるまいし (It's not as if… / You're not a…)"
+   },
+   {
+    "number": 5,
+    "zh": "〜と相まって（与……相结合；加上……）",
+    "en": "5. 〜と相まって (Combined with… / Coupled with…)"
+   },
+   {
+    "number": 6,
+    "zh": "〜に則って/〜に則り（遵照……；按照……）",
+    "en": "6. 〜に則って/〜に則り (In accordance with… / Following…)"
+   },
+   {
+    "number": 7,
+    "zh": "〜にあって（处在……这一特殊状况、立场中）",
+    "en": "7. 〜にあって (In… / Being in a particular situation or position…)"
+   }
+  ]
+ },
+ {
+  "lesson_number": 92,
+  "level": "N1",
+  "lesson_file": "grammar/N1/lesson92_N1总复习.md",
+  "lesson_title_zh": "Lesson 92 – N1総復習 — N1文法まとめ",
+  "lesson_title_en": "N1 Comprehensive Review — N1 Grammar Summary",
+  "is_review": true,
+  "point_count": 17,
+  "grammar_points": [
+   {
+    "number": 1,
+    "zh": "时间・时点（第76・77课）",
+    "en": "1. Time & Timing (Lessons 76–77)"
+   },
+   {
+    "number": 2,
+    "zh": "限定・范围（第77课）",
+    "en": "2. Limits & Scope (Lesson 77)"
+   },
+   {
+    "number": 3,
+    "zh": "例示・并列（第78课）",
+    "en": "3. Examples & Pairs (Lesson 78)"
+   },
+   {
+    "number": 4,
+    "zh": "强调・极限（第79课）",
+    "en": "4. Emphasis & Extremes (Lesson 79)"
+   },
+   {
+    "number": 5,
+    "zh": "逆接・让步（第80课）",
+    "en": "5. Concession & Contrast (Lesson 80)"
+   },
+   {
+    "number": 6,
+    "zh": "条件・假定（第81课）",
+    "en": "6. Conditions & Hypotheses (Lesson 81)"
+   },
+   {
+    "number": 7,
+    "zh": "目的・原因（第82课）",
+    "en": "7. Purpose & Cause (Lesson 82)"
+   },
+   {
+    "number": 8,
+    "zh": "关联・对应・无关（第83课）",
+    "en": "8. Dependence, Correspondence & Disregard (Lesson 83)"
+   },
+   {
+    "number": 9,
+    "zh": "附带・必然・强制（第84课）",
+    "en": "9. Without, Inevitability & Compulsion (Lesson 84)"
+   },
+   {
+    "number": 10,
+    "zh": "评价・判断（第85・86课）",
+    "en": "10. Evaluation & Judgement (Lessons 85–86)"
+   },
+   {
+    "number": 11,
+    "zh": "感情・强调（第87课）",
+    "en": "11. Emotion & Emphasis (Lesson 87)"
+   },
+   {
+    "number": 12,
+    "zh": "样子・状态（第88课）",
+    "en": "12. Manner & State (Lesson 88)"
+   },
+   {
+    "number": 13,
+    "zh": "并行・附带（第89课）",
+    "en": "13. Parallel & Accompanying Actions (Lesson 89)"
+   },
+   {
+    "number": 14,
+    "zh": "书面语・文语（第90课）",
+    "en": "14. Written & Classical Forms (Lesson 90)"
+   },
+   {
+    "number": 15,
+    "zh": "立场・对比・其他（第91课）",
+    "en": "15. Stance, Contrast & More (Lesson 91)"
+   },
+   {
+    "number": 16,
+    "zh": "重点辨析",
+    "en": "16. Key Comparisons"
+   },
+   {
+    "number": 17,
+    "zh": "N1考试策略",
+    "en": "17. N1 Exam Strategy Tips"
+   }
+  ]
+ }
+]

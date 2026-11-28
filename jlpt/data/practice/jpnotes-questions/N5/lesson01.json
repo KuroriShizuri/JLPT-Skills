@@ -1,0 +1,540 @@
+[
+  {
+    "id": "n5-l01-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson01#1"
+    ],
+    "difficulty": 1,
+    "stem": "A「たなかさんは 学生ですか。」\nB「いいえ、学生（　）。かいしゃいんです。」",
+    "options": [
+      "です",
+      "ではありません",
+      "ではありませんでした",
+      "じゃなかった"
+    ],
+    "answer": 1,
+    "full": "A「たなかさんは 学生ですか。」 B「いいえ、学生ではありません。かいしゃいんです。」",
+    "kj": "A「田中さんは学生ですか。」\nB「いいえ、学生ではありません。会社員です。」",
+    "tr": {
+      "zh": "A：田中是学生吗？ B：不，不是学生。是公司职员。",
+      "en": "A: Is Tanaka a student? B: No, he isn't a student. He's an office worker."
+    },
+    "why": {
+      "zh": "线索：B 先答「いいえ」，后面又说「かいしゃいんです」，讲的是田中现在的身份。\n规则：名词句现在时的否定是「名词＋ではありません」。",
+      "en": "Clue: B answers 「いいえ」 and then says 「かいしゃいんです」 — this is about what Tanaka is now.\nRule: The present negative of a noun sentence is noun ＋ 「ではありません」."
+    },
+    "wrong": [
+      {
+        "zh": "「です」是肯定，和前面的「いいえ」矛盾。",
+        "en": "「です」 is affirmative and contradicts 「いいえ」."
+      },
+      null,
+      {
+        "zh": "「ではありませんでした」是过去否定，但 A 问的是现在（「学生ですか」）。",
+        "en": "「ではありませんでした」 is past negative, but A asks about now (「学生ですか」)."
+      },
+      {
+        "zh": "「じゃなかった」是简体的过去否定，时态不对，也和后面的「会社員です」敬体不一致。",
+        "en": "「じゃなかった」 is plain past negative — wrong tense, and it clashes with the polite 「会社員です」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l01-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson01#1"
+    ],
+    "difficulty": 1,
+    "stem": "きのうは 日曜日（　）。今日は 月曜日です。",
+    "options": [
+      "ではありません",
+      "です",
+      "でした",
+      "ではありませんでした"
+    ],
+    "answer": 2,
+    "full": "きのうは 日曜日でした。今日は 月曜日です。",
+    "kj": "昨日は日曜日でした。今日は月曜日です。",
+    "tr": {
+      "zh": "昨天是星期天。今天是星期一。",
+      "en": "Yesterday was Sunday. Today is Monday."
+    },
+    "why": {
+      "zh": "线索：「きのうは」说的是过去；后一句「今日は 月曜日です」，可以推出昨天正好是星期天，是肯定。\n规则：名词句过去时的肯定是「名词＋でした」。",
+      "en": "Clue: 「きのうは」 puts it in the past, and since today is Monday (「今日は 月曜日です」), yesterday really was Sunday — a yes, not a no.\nRule: A past affirmative noun sentence ends in noun ＋ 「でした」."
+    },
+    "wrong": [
+      {
+        "zh": "「ではありません」是现在否定，和「昨日」的过去时间不符。",
+        "en": "「ではありません」 is present negative and doesn't fit the past 「昨日」."
+      },
+      {
+        "zh": "「です」是现在时，说“昨天”要用过去形「でした」。",
+        "en": "「です」 is present tense; 「昨日」 needs the past 「でした」."
+      },
+      null,
+      {
+        "zh": "今天是星期一，昨天就一定是星期天，说“昨天不是星期天”在逻辑上不成立。",
+        "en": "If today is Monday, yesterday must have been Sunday, so \"wasn't Sunday\" is impossible."
+      }
+    ]
+  },
+  {
+    "id": "n5-l01-003",
+    "type": "narabe",
+    "refs": [
+      "lesson01#1"
+    ],
+    "difficulty": 1,
+    "stem": "A「あの 人は 先生ですか。」\nB「いいえ、[_] [_] [★] [_]。学生です。」",
+    "options": [
+      "ありません",
+      "先生",
+      "あの 人は",
+      "では"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "A「あの 人は 先生ですか。」 B「いいえ、あの 人は 先生では ありません。学生です。」",
+    "kj": "A「あの人は先生ですか。」\nB「いいえ、あの人は先生ではありません。学生です。」",
+    "tr": {
+      "zh": "A：那个人是老师吗？ B：不，那个人不是老师。是学生。",
+      "en": "A: Is that person a teacher? B: No, that person isn't a teacher. They're a student."
+    },
+    "why": {
+      "zh": "线索：A 问「先生ですか」，B 答「いいえ」，所以 B 要说「〜は 先生では ありません」。\n怎么排：话题「あの 人は」放句首，接名词「先生」；「では ありません」是一个整体，「では」在前。顺序：あの 人は → 先生 → では → ありません，★ 是「では」。\n容易错：把「ありません」放到「では」前面。否定永远是「では＋ありません」这个顺序。",
+      "en": "Clue: A asks 「先生ですか」 and B says 「いいえ」, so B's sentence must be 「〜は 先生では ありません」.\nOrder: The topic 「あの 人は」 opens, then the noun 「先生」; 「では ありません」 is one unit with では first: あの 人は → 先生 → では → ありません. The ★ is 「では」.\nTrap: Putting 「ありません」 before 「では」. The negative is always では then ありません."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-l01-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson01#2"
+    ],
+    "difficulty": 1,
+    "stem": "はじめまして。わたし（　）リンです。中国から 来ました。どうぞ よろしく。",
+    "options": [
+      "が",
+      "は",
+      "を",
+      "の"
+    ],
+    "answer": 1,
+    "full": "はじめまして。わたしは リンです。中国から 来ました。どうぞ よろしく。",
+    "kj": "はじめまして。私はリンです。中国から来ました。どうぞよろしく。",
+    "tr": {
+      "zh": "初次见面。我是林。从中国来的。请多关照。",
+      "en": "Nice to meet you. I'm Lin. I came from China. Pleased to meet you."
+    },
+    "why": {
+      "zh": "线索：「はじめまして」「どうぞ よろしく」，这是初次见面的自我介绍。\n规则：自我介绍时“我”是话题，后面讲关于我的信息，用「は」：「わたしは〜です」。只有回答“谁是林？”时才说「わたしが リンです」。",
+      "en": "Clue: 「はじめまして」 and 「どうぞ よろしく」 frame a self-introduction.\nRule: Introducing yourself, \"I\" is the topic and the rest is information about you, so 「わたしは〜です」. 「わたしが リンです」 is only the answer to \"Which of you is Lin?\""
+    },
+    "wrong": [
+      {
+        "zh": "「私がリンです」是“（不是别人）我才是林”，只用于回答“谁是林”，不用于初次见面的自我介绍。",
+        "en": "「私がリンです」 means \"I'm the one who is Lin\" — an answer to \"who is Lin?\", not a self-introduction."
+      },
+      null,
+      {
+        "zh": "「を」标记动作的宾语，判断句「〜です」里没有宾语。",
+        "en": "「を」 marks the object of an action; a 「〜です」 sentence has no object."
+      },
+      {
+        "zh": "「私のリン」是“我的林”，句子就没有话题了，意思不通。",
+        "en": "「私のリン」 would mean \"my Lin\" — the sentence loses its topic and makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n5-l01-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson01#2"
+    ],
+    "difficulty": 2,
+    "stem": "にくは よく 食べますが、魚（　）あまり 食べません。",
+    "options": [
+      "も",
+      "に",
+      "が",
+      "は"
+    ],
+    "answer": 3,
+    "full": "にくは よく 食べますが、魚は あまり 食べません。",
+    "kj": "肉はよく食べますが、魚はあまり食べません。",
+    "tr": {
+      "zh": "肉经常吃，但鱼不怎么吃。",
+      "en": "I often eat meat, but I don't eat much fish."
+    },
+    "why": {
+      "zh": "线索：前半是「にくは よく 食べますが」，后半「あまり 食べません」，两半意思正相反。\n规则：把两样东西拿来对比，各自用「は」：「Aは〜が、Bは〜」。「も」（也）只能用在两边说的是同一件事的时候。",
+      "en": "Clue: The first half is 「にくは よく 食べますが」 and the second 「あまり 食べません」 — opposite statements.\nRule: When two things are set against each other, each takes 「は」: 「A は〜が、B は〜」. 「も」 (also) works only when both halves say the same thing."
+    },
+    "wrong": [
+      {
+        "zh": "「も」是“也”，但前半句是“吃”，后半句是“不吃”，不是同类，不能说“鱼也不吃”。",
+        "en": "「も」 means \"also\", but the first half says \"eat\" and the second \"don't eat\" — nothing is shared."
+      },
+      {
+        "zh": "「に」表示时间、地点或对象，「食べる」的对象不用「に」。",
+        "en": "「に」 marks a time, place or target; the thing you eat isn't marked with 「に」."
+      },
+      {
+        "zh": "「魚が食べません」变成“鱼不吃（东西）”，鱼成了吃的人。",
+        "en": "「魚が食べません」 would make the fish the eater: \"the fish doesn't eat\"."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-l01-006",
+    "type": "narabe",
+    "refs": [
+      "lesson01#2"
+    ],
+    "difficulty": 1,
+    "stem": "あの [_] [★] [_] [_] です。",
+    "options": [
+      "先生",
+      "わたしの",
+      "人",
+      "は"
+    ],
+    "okj": [
+      null,
+      "私の",
+      null,
+      null
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "あの 人は わたしの 先生です。",
+    "kj": "あの人は私の先生です。",
+    "tr": {
+      "zh": "那个人是我的老师。",
+      "en": "That person is my teacher."
+    },
+    "why": {
+      "zh": "线索：句首「あの」后面要接名词，句尾「です」前面也要一个名词。\n怎么排：「あの」直接接「人」，「あの 人」当话题加「は」；「わたしの」修饰「先生」，放在它前面。顺序：人 → は → わたしの → 先生，★ 是「は」。\n容易错：「わたしの」后面一定要跟名词，不能直接接「は」或「です」。",
+      "en": "Clue: 「あの」 at the start needs a noun right after it, and 「です」 at the end needs a noun before it.\nOrder: 「あの」 takes 「人」, and 「あの 人」 becomes the topic with 「は」; 「わたしの」 sits right before the noun it modifies, 「先生」: 人 → は → わたしの → 先生. The ★ is 「は」.\nTrap: 「わたしの」 must be followed by a noun; it can't go straight before 「は」 or 「です」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-l01-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson01#3"
+    ],
+    "difficulty": 1,
+    "stem": "A「だれ（　）来ましたか。」\nB「たなかさんが 来ました。」",
+    "options": [
+      "が",
+      "は",
+      "を",
+      "に"
+    ],
+    "answer": 0,
+    "full": "A「だれが 来ましたか。」 B「たなかさんが 来ました。」",
+    "kj": "A「だれが来ましたか。」\nB「田中さんが来ました。」",
+    "tr": {
+      "zh": "A：谁来了？ B：田中来了。",
+      "en": "A: Who came? B: Tanaka came."
+    },
+    "why": {
+      "zh": "线索：问句的主语是疑问词「だれ」（谁）；B 的回答「たなかさんが 来ました」也用「が」。\n规则：疑问词做主语时必须用「が」：「だれが」「何が」「どれが」。",
+      "en": "Clue: The subject of the question is the question word 「だれ」 (who), and B's reply 「たなかさんが 来ました」 uses 「が」 too.\nRule: A question word as subject always takes 「が」: 「だれが」「何が」「どれが」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "疑问词不能做「は」的话题，「だれは」是错误的。",
+        "en": "A question word can't be a 「は」 topic; 「だれは」 is wrong."
+      },
+      {
+        "zh": "「を」标记宾语，但「来る」没有宾语，来的人是主语。",
+        "en": "「を」 marks an object, but 「来る」 has none — the person who came is the subject."
+      },
+      {
+        "zh": "「だれに」是“到谁那里/对谁”，B 的回答「田中さんが」说明问的是谁来了。",
+        "en": "「だれに」 means \"to whom\"; B's 「田中さんが」 shows A asked who came."
+      }
+    ]
+  },
+  {
+    "id": "n5-l01-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson01#3"
+    ],
+    "difficulty": 2,
+    "stem": "マリアさんは 日本語（　）少し わかります。",
+    "options": [
+      "を",
+      "と",
+      "が",
+      "に"
+    ],
+    "answer": 2,
+    "full": "マリアさんは 日本語が 少し わかります。",
+    "kj": "マリアさんは日本語が少しわかります。",
+    "tr": {
+      "zh": "玛丽亚懂一点日语。",
+      "en": "Maria understands a little Japanese."
+    },
+    "why": {
+      "zh": "线索：空格后面的动词是「わかります」（懂）。\n规则：「わかる」懂的内容用「が」，不用「を」：「日本語が わかる」。「好きだ」「できる」也一样，对象用「が」。",
+      "en": "Clue: The verb after the blank is 「わかります」 (understand).\nRule: What you understand is marked with 「が」, not 「を」: 「日本語が わかる」. 「好きだ」 and 「できる」 work the same way."
+    },
+    "wrong": [
+      {
+        "zh": "「わかる」不是他动词，「日本語をわかります」是常见错误，标准说法是「日本語がわかります」。",
+        "en": "「わかる」 isn't transitive; 「日本語をわかります」 is a common mistake — standard Japanese uses 「が」."
+      },
+      {
+        "zh": "「と」是“和”，「日本語と」后面缺少另一个东西，意思不通。",
+        "en": "「と」 means \"and/with\"; 「日本語と」 leaves nothing to pair with."
+      },
+      null,
+      {
+        "zh": "「に」表示对象或地点，「わかる」的内容不用「に」。",
+        "en": "「に」 marks a target or place; what you understand isn't marked with 「に」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l01-009",
+    "type": "narabe",
+    "refs": [
+      "lesson01#3"
+    ],
+    "difficulty": 2,
+    "stem": "これは [_] [_] [★] [_] です。",
+    "options": [
+      "りょうり",
+      "母",
+      "つくった",
+      "が"
+    ],
+    "okj": [
+      "料理",
+      null,
+      "作った",
+      null
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "これは 母が つくった りょうりです。",
+    "kj": "これは母が作った料理です。",
+    "tr": {
+      "zh": "这是妈妈做的菜。",
+      "en": "This is a dish my mother made."
+    },
+    "why": {
+      "zh": "线索：「これは〜です」中间要一个名词，四块里只有「りょうり」能接「です」。\n怎么排：「りょうり」放最后；「母が つくった」（妈妈做的）修饰它，放在前面，「母」和「が」连在一起。顺序：母 → が → つくった → りょうり，★ 是「つくった」。\n容易错：把「りょうり」放到「つくった」前面。日语里修饰的部分总在名词前面。",
+      "en": "Clue: 「これは〜です」 needs a noun before 「です」, and of the four pieces only 「りょうり」 can be it.\nOrder: 「りょうり」 goes last, with its modifier 「母が つくった」 (that Mom made) before it, 母 and が together: 母 → が → つくった → りょうり. The ★ is 「つくった」.\nTrap: Putting 「りょうり」 before the verb. In Japanese the describing part always comes before the noun."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-l01-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson01#4",
+      "lesson01#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「どれが たなかさんの かばんですか。」\nB「その くろい かばん（　）たなかさんのです。」",
+    "options": [
+      "を",
+      "も",
+      "は",
+      "が"
+    ],
+    "answer": 3,
+    "full": "A「どれが たなかさんの かばんですか。」 B「その くろい かばんが たなかさんのです。」",
+    "kj": "A「どれが田中さんのかばんですか。」\nB「その黒いかばんが田中さんのです。」",
+    "tr": {
+      "zh": "A：哪个是田中的包？ B：那个黑色的包是田中的。",
+      "en": "A: Which one is Tanaka's bag? B: That black bag is Tanaka's."
+    },
+    "why": {
+      "zh": "线索：A 用「どれが」问“哪一个”，B 要从几个包里指出是哪一个。\n规则：回答疑问词主语的问题，被指出来的那个也用「が」：「どれが〜ですか」→「〜が〜です」。用「は」就成了在介绍这个包，没回答“哪个”。",
+      "en": "Clue: A asks 「どれが」 (which one), so B has to single out one bag.\nRule: The answer to a question-word subject keeps 「が」 on what it picks: 「どれが〜ですか」 → 「〜が〜です」. With 「は」, B would just be commenting on that bag, not answering \"which\"."
+    },
+    "wrong": [
+      {
+        "zh": "「を」标记动作的宾语，这是判断句「〜のです」，没有动作。",
+        "en": "「を」 marks an action's object; this is a 「〜のです」 sentence with no action."
+      },
+      {
+        "zh": "「も」是“也”，但前面没有提到别的包是田中的。",
+        "en": "「も」 means \"also\", but no other bag of Tanaka's has been mentioned."
+      },
+      {
+        "zh": "回答「どれが」这种疑问词主语的问题，被指认的部分要用「が」；用「は」就答非所问了。",
+        "en": "An answer to a 「どれが」 question marks the item picked out with 「が」; 「は」 doesn't answer \"which one\"."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-l01-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson01#4",
+      "lesson02#2"
+    ],
+    "difficulty": 2,
+    "stem": "わたしの まち（　）大きい こうえんが あります。",
+    "options": [
+      "では",
+      "には",
+      "を",
+      "が"
+    ],
+    "answer": 1,
+    "full": "わたしの まちには 大きい こうえんが あります。",
+    "kj": "私の町には大きい公園があります。",
+    "tr": {
+      "zh": "我住的镇上有一个大公园。",
+      "en": "There is a big park in my town."
+    },
+    "why": {
+      "zh": "线索：句尾是「こうえんが あります」，说的是某个地方有某样东西。\n规则：东西存在的地方用「に」：「〜に 〜が あります」；把这个地方提出来当话题时，在「に」后面加「は」，成「には」。",
+      "en": "Clue: The sentence ends in 「こうえんが あります」 — something exists somewhere.\nRule: The place where something exists takes 「に」 (「〜に 〜が あります」); when that place is also made the topic, 「は」 is added after it: 「には」."
+    },
+    "wrong": [
+      {
+        "zh": "「では」里的「で」表示动作发生的场所，「ある」说的是东西存在，地点要用「に」，成「には」。",
+        "en": "The 「で」 in 「では」 marks where an action happens; for something that exists (「ある」) the place takes 「に」, so 「には」."
+      },
+      null,
+      {
+        "zh": "「を」标记宾语，「町」不是动作的对象。",
+        "en": "「を」 marks an object; the town isn't the object of anything."
+      },
+      {
+        "zh": "后面已经有「公園が」，「町が」再用「が」，句子就有两个主语，意思不通。",
+        "en": "「公園が」 is already the subject; 「町が」 would give the sentence two subjects."
+      }
+    ]
+  },
+  {
+    "id": "n5-l01-012",
+    "type": "bunpou",
+    "refs": [
+      "lesson01#4",
+      "lesson01#3"
+    ],
+    "difficulty": 2,
+    "stem": "むかし むかし、ある むらに おじいさん（　）すんで いました。おじいさんは 毎日 山へ 行きました。",
+    "options": [
+      "が",
+      "を",
+      "で",
+      "は"
+    ],
+    "answer": 0,
+    "full": "むかし むかし、ある むらに おじいさんが すんで いました。おじいさんは 毎日 山へ 行きました。",
+    "kj": "昔々、ある村におじいさんが住んでいました。おじいさんは毎日山へ行きました。",
+    "tr": {
+      "zh": "很久很久以前，某个村子里住着一位老爷爷。老爷爷每天都上山。",
+      "en": "Long, long ago, an old man lived in a certain village. Every day the old man went to the mountains."
+    },
+    "why": {
+      "zh": "线索：「むかし むかし」是故事开头，老爷爷在这里第一次出场；下一句才说「おじいさんは」。\n规则：第一次出现的人或东西是新信息，用「が」；再次提到、大家已经知道的，换成「は」。",
+      "en": "Clue: 「むかし むかし」 opens a story; the old man appears here for the first time, and only the next sentence says 「おじいさんは」.\nRule: Someone or something new to the story takes 「が」; later mentions, once it's known, switch to 「は」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「を」标记宾语，「住む」没有宾语，老爷爷是住的人。",
+        "en": "「を」 marks an object; 「住む」 has none — the old man is the one living there."
+      },
+      {
+        "zh": "「で」表示场所或手段，「おじいさんで」意思不通。",
+        "en": "「で」 marks a place or means; 「おじいさんで」 makes no sense."
+      },
+      {
+        "zh": "第一次介绍新人物要用「が」；「は」是已知话题，用在第二句「おじいさんは」那样再次提到时。",
+        "en": "A character introduced for the first time takes 「が」; 「は」 is for a known topic, as in the second sentence."
+      }
+    ]
+  },
+  {
+    "id": "n5-l01-013",
+    "type": "narabe",
+    "refs": [
+      "lesson01#4"
+    ],
+    "difficulty": 2,
+    "stem": "この まち [_] [★] [_] [_]。",
+    "options": [
+      "こうえんが",
+      "あります",
+      "には",
+      "大きい"
+    ],
+    "okj": [
+      "公園が",
+      null,
+      null,
+      null
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "この まちには 大きい こうえんが あります。",
+    "kj": "この町には大きい公園があります。",
+    "tr": {
+      "zh": "这个镇上有一个大公园。",
+      "en": "There is a big park in this town."
+    },
+    "why": {
+      "zh": "线索：四块里有「には」「こうえんが」「あります」，是存在句「〜には 〜が あります」。\n怎么排：「には」直接接在「この まち」后面；「大きい」修饰公园，放在「こうえんが」前面；「あります」放句尾。顺序：には → 大きい → こうえんが → あります，★ 是「大きい」。\n容易错：把「大きい」放在「こうえんが」后面。形容词要放在它修饰的名词前面。",
+      "en": "Clue: The pieces 「には」「こうえんが」「あります」 make the existence pattern 「〜には 〜が あります」.\nOrder: 「には」 attaches to 「この まち」; 「大きい」 describes the park, so it goes right before 「こうえんが」; 「あります」 ends the sentence: には → 大きい → こうえんが → あります. The ★ is 「大きい」.\nTrap: Putting 「大きい」 after 「こうえんが」. An adjective goes before the noun it describes."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

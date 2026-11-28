@@ -1,0 +1,511 @@
+[
+  {
+    "id": "n2-l63-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#1"
+    ],
+    "difficulty": 1,
+    "stem": "開会（　）、一言ご挨拶を申し上げます。",
+    "options": [
+      "にわたり",
+      "にあたり",
+      "につき",
+      "によって"
+    ],
+    "answer": 1,
+    "full": "開会にあたり、一言ご挨拶を申し上げます。",
+    "tr": {
+      "zh": "值此开会之际，请允许我讲几句话。",
+      "en": "On the occasion of the opening, allow me to say a few words."
+    },
+    "why": {
+      "zh": "线索：「開会」是正式场合的重要时机，后面「一言ご挨拶を申し上げます」是在这个时机做的事，用的是很郑重的敬语。\n规则：「名词／动词辞书形＋にあたり（にあたって）」＝当……之际，用于重要、正式的时机，「にあたり」更书面。\n容易错：「にわたり」和「にあたり」只差一个音，选之前先看清楚。",
+      "en": "Clue: 「開会」 is an important moment on a formal occasion, and 「一言ご挨拶を申し上げます」, in very polite language, is what is done at that moment.\nRule: Noun or dictionary-form verb ＋ 「にあたり（にあたって）」 = on the occasion of…, for an important, formal moment; 「にあたり」 is more written.\nTrap: 「にわたり」 differs from 「にあたり」 by a single sound, so read the options carefully."
+    },
+    "wrong": [
+      {
+        "zh": "「にわたり」是“历经（时间、范围）”，接“三天、全国”等，不接「開会」。",
+        "en": "「にわたり」 (over a span) follows periods or areas like 三日間 or 全国, not 「開会」."
+      },
+      null,
+      {
+        "zh": "「につき」是“由于……／每……”，“由于开会而致辞”不是这里的意思。",
+        "en": "「につき」 (due to / per) doesn't give \"on the occasion of\"."
+      },
+      {
+        "zh": "「によって」表示手段、原因或被动的执行者，“通过开会来致辞”说不通。",
+        "en": "「によって」 marks a means, cause or agent; \"greeting by means of the opening\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l63-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#1"
+    ],
+    "difficulty": 2,
+    "stem": "海外に赴任する（　）、現地の法律や習慣について研修を受けた。",
+    "options": [
+      "からには",
+      "ついでに",
+      "うちに",
+      "にあたって"
+    ],
+    "answer": 3,
+    "full": "海外に赴任するにあたって、現地の法律や習慣について研修を受けた。",
+    "tr": {
+      "zh": "在赴海外任职之际，接受了有关当地法律和习惯的培训。",
+      "en": "In preparation for my overseas posting, I received training on local laws and customs."
+    },
+    "why": {
+      "zh": "线索：「海外に赴任する」是人生中的重要时机，后半句「研修を受けた」是为此做的准备。\n规则：动词辞书形（「赴任する」「始める」）＋「にあたって」＝在……之际，后半常接准备、决心、注意事项。",
+      "en": "Clue: 「海外に赴任する」 is a major moment in one's life, and 「研修を受けた」 is the preparation for it.\nRule: Dictionary-form verb (「赴任する」, 「始める」) ＋ 「にあたって」 = on the occasion of…; the second half often states a preparation, resolve or point to note."
+    },
+    "wrong": [
+      {
+        "zh": "「からには」是“既然……就应该”，后面接决心或义务，不接已经做过的研修。",
+        "en": "「からには」 means 'now that…, one must' and leads to a resolve, not a past training."
+      },
+      {
+        "zh": "「ついでに」是“顺便……”，海外赴任前接受研修不是顺便做的事。",
+        "en": "「ついでに」 means 'while (doing it) anyway'; pre-posting training isn't incidental."
+      },
+      {
+        "zh": "「うちに」是“趁……的时候”或“在……过程中不知不觉”，不能表示为赴任这件事做准备。",
+        "en": "「うちに」 means 'while (still)' or 'in the course of'; it can't present the training as preparation for the posting."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l63-003",
+    "type": "narabe",
+    "refs": [
+      "lesson63#1"
+    ],
+    "difficulty": 2,
+    "stem": "新しいシステムを [★] [_] [_] [_] 説明会を開きます。",
+    "options": [
+      "対象とした",
+      "にあたり",
+      "全社員を",
+      "導入する"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "新しいシステムを導入するにあたり全社員を対象とした説明会を開きます。",
+    "tr": {
+      "zh": "在引进新系统之际，将举办以全体员工为对象的说明会。",
+      "en": "On introducing the new system, we will hold a briefing for all employees."
+    },
+    "why": {
+      "zh": "线索：有「にあたり」，前面「新しいシステムを」要一个动词；还有「全社員を」和「対象とした」，组成「〜を対象とした」（以……为对象的）。\n怎么排：「導入する＋にあたり」（辞书形接「にあたり」）紧跟「システムを」；「全社員を＋対象とした」整个修饰后面的「説明会」，放在它前面。顺序：導入する → にあたり → 全社員を → 対象とした，★ 是「導入する」。\n容易错：把「対象とした」放到前面。它修饰「説明会」，要紧挨在名词前。",
+      "en": "Clue: 「にあたり」 is there, and 「新しいシステムを」 needs a verb; 「全社員を」 and 「対象とした」 make 「〜を対象とした」 (aimed at…).\nOrder: 「導入する ＋ にあたり」 (dictionary form ＋ 「にあたり」) follows 「システムを」; 「全社員を ＋ 対象とした」 as a whole describes 「説明会」 and goes right before it: 導入する → にあたり → 全社員を → 対象とした. The ★ is 「導入する」.\nTrap: Moving 「対象とした」 earlier. It describes 「説明会」, so it must sit right before that noun."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l63-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#2"
+    ],
+    "difficulty": 1,
+    "stem": "新製品の発売（　）、報道関係者向けの発表会が開かれた。",
+    "options": [
+      "に沿って",
+      "に先立ち",
+      "に応じて",
+      "に反して"
+    ],
+    "answer": 1,
+    "full": "新製品の発売に先立ち、報道関係者向けの発表会が開かれた。",
+    "tr": {
+      "zh": "在新产品发售之前，举办了面向媒体的发布会。",
+      "en": "Prior to the launch of the new product, a press presentation was held."
+    },
+    "why": {
+      "zh": "线索：「発売」是主要事件，「発表会」是在它之前先办的相关活动。\n规则：「名词＋に先立ち（に先立って）」＝在……之前先做……，比「前に」正式，多用于通知、报道。四个选项都是「に〜」，要靠意思来分。",
+      "en": "Clue: 「発売」 is the main event, and 「発表会」 is a related event held before it.\nRule: 「noun ＋ に先立ち（に先立って）」 = before…, first doing…; more formal than 「前に」, typical of notices and news. All four options are 「に〜」 forms, so meaning decides."
+    },
+    "wrong": [
+      {
+        "zh": "「に沿って」是“按照（方针、计划）”，“按照发售举办发布会”说不通。",
+        "en": "「に沿って」 (in line with a plan) makes no sense with 「発売」."
+      },
+      null,
+      {
+        "zh": "「に応じて」是“根据（需求、变化）”，“根据发售举办发布会”说不通。",
+        "en": "「に応じて」 (in response to) makes no sense with 「発売」."
+      },
+      {
+        "zh": "「に反して」是“与……相反”，“与发售相反”意思不通。",
+        "en": "「に反して」 (contrary to) makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n2-l63-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#2"
+    ],
+    "difficulty": 2,
+    "stem": "本番の公演（　）、関係者だけを招いてリハーサルが行われた。",
+    "options": [
+      "を機に",
+      "にわたって",
+      "に先立って",
+      "を通じて"
+    ],
+    "answer": 2,
+    "full": "本番の公演に先立って、関係者だけを招いてリハーサルが行われた。",
+    "tr": {
+      "zh": "在正式公演之前，只邀请了相关人员举行了彩排。",
+      "en": "Ahead of the actual performance, a rehearsal was held with only those involved invited."
+    },
+    "why": {
+      "zh": "线索：「本番の公演」是主要活动，「リハーサル」是在它之前先做的准备。\n规则：「名词＋に先立って」＝在正式的主要活动之前，先做准备或相关的事。",
+      "en": "Clue: 「本番の公演」 is the main event, and 「リハーサル」 is the preparation done before it.\nRule: 「noun ＋ に先立って」 = before a formal main event, first doing the preparation or a related step."
+    },
+    "wrong": [
+      {
+        "zh": "「を機に」是“以……为契机”，表示事情发生之后的变化，而彩排在公演之前。",
+        "en": "「を機に」 means 'taking… as a chance' and marks a change after the event; the rehearsal comes before."
+      },
+      {
+        "zh": "「にわたって」表示时间或范围的持续，「公演にわたって」意思不通。",
+        "en": "「にわたって」 marks a span of time or space; 「公演にわたって」 makes no sense."
+      },
+      null,
+      {
+        "zh": "「を通じて」是“通过……/在整个……期间”，不能表示“在……之前”。",
+        "en": "「を通じて」 means 'through / throughout', not 'before'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l63-006",
+    "type": "narabe",
+    "refs": [
+      "lesson63#2"
+    ],
+    "difficulty": 2,
+    "stem": "映画の [_] [_] [_] [★] 舞台挨拶が行われた。",
+    "options": [
+      "監督による",
+      "上映",
+      "主演俳優と",
+      "に先立って"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "映画の上映に先立って主演俳優と監督による舞台挨拶が行われた。",
+    "tr": {
+      "zh": "电影上映之前，主演和导演进行了登台致辞。",
+      "en": "Before the screening, the lead actor and the director gave a stage greeting."
+    },
+    "why": {
+      "zh": "线索：有「に先立って」，前面「映画の」要接一个名词，「上映」正好组成「映画の上映に先立って」（电影上映之前）。\n怎么排：「上映＋に先立って」先连好，接在「映画の」后面；句末「舞台挨拶が」前面放修饰它的「〜による」，「主演俳優と」并列在「監督」前面，组成「主演俳優と監督による」（由主演和导演进行的）。顺序：上映 → に先立って → 主演俳優と → 監督による，★ 是「監督による」。\n容易错：把「監督による」放到「上映」前面（「監督による上映」）。上映不是由导演“进行”的事，而且「〜による」要紧贴它修饰的「舞台挨拶」。",
+      "en": "Clue: 「に先立って」 is there, and 「映画の」 needs a noun; 「上映」 makes 「映画の上映に先立って」 (before the screening).\nOrder: 「上映 ＋ に先立って」 join first, after 「映画の」; 「舞台挨拶が」 at the end needs the 「〜による」 phrase describing it right before it, and 「主演俳優と」 joins 「監督」 to make 「主演俳優と監督による」 (given by the lead actor and the director): 上映 → に先立って → 主演俳優と → 監督による. The ★ is 「監督による」.\nTrap: Putting 「監督による」 before 「上映」 (「監督による上映」). A screening isn't something the director performs, and 「〜による」 has to sit right before the noun it describes, 「舞台挨拶」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 1
+  },
+  {
+    "id": "n2-l63-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#3"
+    ],
+    "difficulty": 1,
+    "stem": "定年退職（　）、夫婦で田舎に移り住むことにした。",
+    "options": [
+      "にもかかわらず",
+      "を機に",
+      "をよそに",
+      "にかけては"
+    ],
+    "answer": 1,
+    "full": "定年退職を機に、夫婦で田舎に移り住むことにした。",
+    "tr": {
+      "zh": "趁着退休的机会，决定夫妻俩搬到乡下住。",
+      "en": "Taking our retirement as the moment, my wife and I decided to move to the countryside."
+    },
+    "why": {
+      "zh": "线索：「定年退職」是人生的转折点，后面「田舎に移り住むことにした」是由此开始的新生活。\n规则：「名词＋を機に」＝趁……的机会、以……为转折点，开始新的行动或发生变化，比较正式，多用于结婚、退休、入学这类人生或组织的节点。",
+      "en": "Clue: 「定年退職」 is a turning point in life, and 「田舎に移り住むことにした」 is the new life that starts from it.\nRule: 「noun ＋ を機に」 = taking… as the moment, a turning point that starts a new action or change; fairly formal, typically for a milestone such as marriage, retirement or starting school."
+    },
+    "wrong": [
+      {
+        "zh": "「にもかかわらず」是“尽管……却”，“尽管退休了却搬到乡下”逻辑不通。",
+        "en": "「にもかかわらず」 (despite) gives \"despite retiring, we moved\", which doesn't follow."
+      },
+      null,
+      {
+        "zh": "「をよそに」是“不顾（别人的担心等）”，“不顾退休”说不通。",
+        "en": "「をよそに」 (ignoring others' concerns) makes no sense with retirement."
+      },
+      {
+        "zh": "「にかけては」是“在……方面（最拿手）”，后面要接能力评价。",
+        "en": "「にかけては」 (when it comes to) needs a statement about skill after it."
+      }
+    ]
+  },
+  {
+    "id": "n2-l63-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#3"
+    ],
+    "difficulty": 2,
+    "stem": "子どもが生まれた（　）、夫婦で生活習慣を見直した。",
+    "options": [
+      "とたんに",
+      "ばかりに",
+      "にもかかわらず",
+      "のをきっかけに"
+    ],
+    "answer": 3,
+    "full": "子どもが生まれたのをきっかけに、夫婦で生活習慣を見直した。",
+    "tr": {
+      "zh": "以孩子出生为契机，夫妻俩重新审视了生活习惯。",
+      "en": "When our child was born, we took it as a chance to rethink our habits."
+    },
+    "why": {
+      "zh": "线索：空格前是动词た形「生まれた」；后半句「生活習慣を見直した」是夫妻有意做出的改变。\n规则：「をきっかけに」＝以……为契机开始改变，直接接名词；接动词时要先加「の」：动词た形（「生まれた」）＋「のをきっかけに」。",
+      "en": "Clue: Before the blank is the た-form 「生まれた」; 「生活習慣を見直した」 is a change the couple made on purpose.\nRule: 「をきっかけに」 = taking… as the trigger for a change; it follows nouns directly, and after a verb it needs 「の」: た-form verb (「生まれた」) ＋ 「のをきっかけに」."
+    },
+    "wrong": [
+      {
+        "zh": "「たとたんに」表示“刚……就（意外地发生）”，后面不接“重新审视”这种有意的行为。",
+        "en": "「たとたんに」 means 'the moment… (something unexpected happened)', not a deliberate action like rethinking habits."
+      },
+      {
+        "zh": "「ばかりに」是“就因为……才（导致坏结果）”，重新审视生活习惯不是坏结果。",
+        "en": "「ばかりに」 means 'just because… (something bad)'; rethinking habits isn't a bad result."
+      },
+      {
+        "zh": "「にもかかわらず」是“尽管……”，表示逆接，与“以此为契机”不符。",
+        "en": "「にもかかわらず」 means 'despite', not 'taking it as a turning point'."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l63-009",
+    "type": "narabe",
+    "refs": [
+      "lesson63#3"
+    ],
+    "difficulty": 2,
+    "stem": "父が [_] [★] [_] [_] 気を遣うようになった。",
+    "options": [
+      "家族全員が健康に",
+      "きっかけに",
+      "倒れた",
+      "のを"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "父が倒れたのをきっかけに家族全員が健康に気を遣うようになった。",
+    "tr": {
+      "zh": "以父亲病倒为契机，全家人都开始注意健康了。",
+      "en": "After my father collapsed, the whole family started paying attention to their health."
+    },
+    "why": {
+      "zh": "线索：有「のを」「きっかけに」，后面「気を遣うようになった」是变化，组成「〜のをきっかけに」（以……为契机）。\n怎么排：「父が」后接动词「倒れた」；动词要加「の」才能接「をきっかけに」，所以「倒れた＋のを＋きっかけに」连在一起；变化的内容「家族全員が健康に」放在后面，连到「気を遣う」。顺序：倒れた → のを → きっかけに → 家族全員が健康に，★ 是「のを」。\n容易错：让「きっかけに」直接跟在「倒れた」后面，「のを」就没地方放了。",
+      "en": "Clue: 「のを」 and 「きっかけに」, with the change 「気を遣うようになった」 after them, make 「〜のをきっかけに」 (triggered by…).\nOrder: 「父が」 is followed by the verb 「倒れた」; a verb needs 「の」 to become a noun, so 「倒れた ＋ のを ＋ きっかけに」 go together; the change, 「家族全員が健康に」, follows and leads into 「気を遣う」: 倒れた → のを → きっかけに → 家族全員が健康に. The ★ is 「のを」.\nTrap: Putting 「きっかけに」 straight after 「倒れた」 leaves 「のを」 with nowhere to go."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l63-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#2"
+    ],
+    "difficulty": 2,
+    "stem": "新作映画の一般公開（　）、監督や出演者が出席する試写会が都内の劇場で行われ、多くのファンが集まった。",
+    "options": [
+      "につれて",
+      "に反して",
+      "に先立って",
+      "にしたがって"
+    ],
+    "answer": 2,
+    "full": "新作映画の一般公開に先立って、監督や出演者が出席する試写会が都内の劇場で行われ、多くのファンが集まった。",
+    "tr": {
+      "zh": "在新片正式公映之前，导演和演员出席的试映会在东京都内的剧场举行，聚集了很多影迷。",
+      "en": "Ahead of the new film's general release, a preview screening attended by the director and cast was held at a theatre in Tokyo and drew many fans."
+    },
+    "why": {
+      "zh": "线索：「一般公開」是正式的大事，「試写会」是在它之前办的活动。\n规则：「名词＋に先立って」＝在……之前（先做准备性的事），用于正式的活动、仪式。",
+      "en": "Clue: 「一般公開」 is the formal main event and 「試写会」 is something held before it.\nRule: noun ＋ 「に先立って」 = prior to, ahead of (doing something in preparation), used for formal events."
+    },
+    "wrong": [
+      {
+        "zh": "「〜につれて」是“随着……”，前面要接逐渐变化的事，「一般公開」不是变化。",
+        "en": "「〜につれて」 (as…) needs a gradual change before it; 「一般公開」 is not one."
+      },
+      {
+        "zh": "「〜に反して」是“与……相反”，前面接预想、期待，试映会并不和公映相反。",
+        "en": "「〜に反して」 (contrary to) follows an expectation or forecast; the preview isn't contrary to the release."
+      },
+      null,
+      {
+        "zh": "「〜にしたがって」是“随着……/按照……”，前面要接变化或规则、指示；「一般公開」两者都不是。",
+        "en": "「〜にしたがって」 (as… / in accordance with) follows a change or a rule; 「一般公開」 is neither."
+      }
+    ]
+  },
+  {
+    "id": "n2-l63-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#3"
+    ],
+    "difficulty": 2,
+    "stem": "子どもが生まれたの（　）、それまで住んでいた都心のマンションを売って、自然の多い郊外に引っ越すことにした。",
+    "options": [
+      "を機に",
+      "をもとに",
+      "を通じて",
+      "をめぐって"
+    ],
+    "answer": 0,
+    "full": "子どもが生まれたのを機に、それまで住んでいた都心のマンションを売って、自然の多い郊外に引っ越すことにした。",
+    "tr": {
+      "zh": "以孩子出生为契机，我们卖掉了之前住的市中心公寓，决定搬到自然环境好的郊外。",
+      "en": "With the birth of our child as the occasion, we sold the flat in the city centre where we had been living and decided to move to the greener suburbs."
+    },
+    "why": {
+      "zh": "线索：「子どもが生まれた」是人生中的一个转折点，后面是由此开始的新行动「引っ越すことにした」。\n规则：「名词／动词た形＋の＋を機に」＝以……为契机（开始新的事）。",
+      "en": "Clue: 「子どもが生まれた」 is a turning point in life, and what follows is a new step taken from it: 「引っ越すことにした」.\nRule: noun, or た-form ＋ 「の」, ＋ 「を機に」 = taking … as the occasion (to start something new)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「〜をもとに」是“以……为素材、依据”，后面接制作、判断，孩子出生不是搬家的“素材”。",
+        "en": "「〜をもとに」 (based on) is followed by making or judging something; a birth isn't material for moving."
+      },
+      {
+        "zh": "「〜を通じて」是“通过……（手段、媒介）/整个期间”，孩子出生不是手段。",
+        "en": "「〜を通じて」 (through, by way of) marks a means or a whole period; a birth is neither."
+      },
+      {
+        "zh": "「〜をめぐって」是“围绕……（争论、对立）”，后面接议论，不接搬家的决定。",
+        "en": "「〜をめぐって」 (over) is followed by debate or conflict, not a decision to move."
+      }
+    ]
+  },
+  {
+    "id": "n2-l63-012",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#4"
+    ],
+    "difficulty": 2,
+    "stem": "さっきまで晴れていたのに、西の空に黒い雲が出てきた（　）、あっという間に激しい雨になった。",
+    "options": [
+      "末に",
+      "かと思うと",
+      "上で",
+      "あげく"
+    ],
+    "answer": 1,
+    "full": "さっきまで晴れていたのに、西の空に黒い雲が出てきたかと思うと、あっという間に激しい雨になった。",
+    "tr": {
+      "zh": "刚才还是晴天，西边天空刚出现黑云，转眼间就下起了大雨。",
+      "en": "It had been sunny until a moment ago, but no sooner had black clouds appeared in the western sky than it was pouring."
+    },
+    "why": {
+      "zh": "线索：「出てきた」之后马上「あっという間に」变成大雨，是说话人看到的天气变化，一个紧接一个。\n规则：动词た形＋「かと思うと」＝刚……就……，描写眼前事物接连发生的（常常意外的）变化。\n辨析：「末に」「あげく」都表示经过长时间的过程才有结果，和「あっという間に」的快节奏矛盾。",
+      "en": "Clue: Right after 「出てきた」 it turns to heavy rain 「あっという間に」; it's a change in the weather the speaker watches, one right after another.\nRule: verb ta-form ＋ 「かと思うと」 = no sooner… than…, for quick (often surprising) changes one observes.\nContrast: 「末に」 and 「あげく」 both mean a result after a long process, which clashes with the speed of 「あっという間に」."
+    },
+    "wrong": [
+      {
+        "zh": "「末に」是“经过长时间……最终”，和「あっという間に」（转眼间）矛盾。",
+        "en": "「末に」 (after a long…) contradicts 「あっという間に」 (in an instant)."
+      },
+      null,
+      {
+        "zh": "「上で」是“在……之后再（做）”，后面要接人的有意动作，下雨不是。",
+        "en": "「上で」 (after doing…, then) needs a deliberate action after it; rain isn't one."
+      },
+      {
+        "zh": "「あげく」是“折腾了很久，最后（坏结果）”，云一出现就下雨不是长过程。",
+        "en": "「あげく」 (after much…, in the end) needs a long drawn-out process; clouds turning to rain isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n2-l63-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#4"
+    ],
+    "difficulty": 2,
+    "stem": "うちの猫は、ソファで気持ちよさそうに寝ていた（　）、急に起きて窓のほうへ走っていった。",
+    "options": [
+      "次第",
+      "ばかりか",
+      "かと思うと",
+      "あまり"
+    ],
+    "answer": 2,
+    "full": "うちの猫は、ソファで気持ちよさそうに寝ていたかと思うと、急に起きて窓のほうへ走っていった。",
+    "tr": {
+      "zh": "我家的猫刚才还在沙发上睡得正香，突然就起来跑向窗边了。",
+      "en": "Our cat had been sleeping happily on the sofa, when all of a sudden it got up and ran to the window."
+    },
+    "why": {
+      "zh": "线索：前面是「寝ていた」，后面是「急に起きて」，状态一下子变了，是说话人看着猫发生的变化。\n规则：「〜かと思うと」＝刚（还在）……，马上就……，前后往往是对比的两种状态。\n辨析：「次第」表示“一……就立刻去做”，后面接说话人的意志或请求，不能接猫突然的动作，而且接ます形。",
+      "en": "Clue: 「寝ていた」 comes before and 「急に起きて」 after: the state flips suddenly, a change the speaker watches in the cat.\nRule: 「〜かと思うと」 = one moment…, the next…; the two halves are often contrasting states.\nContrast: 「次第」 (as soon as…, I'll…) takes a masu-stem and is followed by the speaker's intention or a request, not a cat's sudden move."
+    },
+    "wrong": [
+      {
+        "zh": "「次第」接ます形（「着き次第」），后面接说话人的意志，不接猫的突然动作。",
+        "en": "「次第」 takes a masu-stem (「着き次第」) and leads to the speaker's intention, not a cat's sudden action."
+      },
+      {
+        "zh": "「ばかりか」是“不仅……而且”，前后要是同方向的叠加，睡觉和突然跑走是相反的变化。",
+        "en": "「ばかりか」 (not only… but also) stacks things in the same direction; sleeping and suddenly running off are opposites."
+      },
+      null,
+      {
+        "zh": "「あまり」是“过于……以致”，前面要接程度过头的事，“睡得太香所以跑了”说不通。",
+        "en": "「あまり」 (so… that) needs something taken too far; \"slept so well it ran off\" makes no sense."
+      }
+    ]
+  }
+]

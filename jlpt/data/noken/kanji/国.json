@@ -1,0 +1,56 @@
+{
+  "character": "国",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["país"],
+    "en": ["country"]
+  },
+  "onyomi": ["コク"],
+  "kunyomi": ["くに"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "国[くに]",
+      "meaning": {
+        "es": "país",
+        "en": "country"
+      }
+    },
+    {
+      "word": "外国[がいこく]",
+      "meaning": {
+        "es": "extranjero",
+        "en": "abroad, foreign"
+      }
+    },
+    {
+      "word": "中国[ちゅうごく]",
+      "meaning": {
+        "es": "China",
+        "en": "China"
+      }
+    },
+    {
+      "word": "雪国[ゆきぐに]",
+      "meaning": {
+        "es": "tierra de nieve",
+        "en": "snow country"
+      }
+    },
+    {
+      "word": "国民[こくみん]",
+      "meaning": {
+        "es": "ciudadanos",
+        "en": "citizens"
+      }
+    },
+    {
+      "word": "国際[こくさい]",
+      "meaning": {
+        "es": "internacional",
+        "en": "international"
+      }
+    }
+  ]
+}

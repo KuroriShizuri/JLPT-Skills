@@ -1,0 +1,57 @@
+{
+  "character": "時",
+  "level": "n5",
+  "lesson": 2,
+  "meanings": {
+    "es": ["hora", "tiempo"],
+    "en": ["hour, time", "time"]
+  },
+  "onyomi": ["ジ"],
+  "kunyomi": ["とき"],
+  "strokes": 10,
+  "examples": [
+    {
+      "word": "時間[じかん]",
+      "meaning": {
+        "es": "tiempo",
+        "en": "time"
+      }
+    },
+    {
+      "word": "一時[いちじ]",
+      "meaning": {
+        "es": "la una",
+        "en": "one o'clock"
+      }
+    },
+    {
+      "word": "時々[ときどき]",
+      "meaning": {
+        "es": "a veces",
+        "en": "sometimes"
+      }
+    },
+    {
+      "word": "時[とき]",
+      "meaning": {
+        "es": "hora, tiempo",
+        "en": "time"
+      }
+    },
+    {
+      "word": "五時[ごじ]",
+      "meaning": {
+        "es": "las cinco",
+        "en": "five o'clock"
+      }
+    },
+    {
+      "word": "時代[じだい]",
+      "meaning": {
+        "es": "era, período",
+        "en": "era, period"
+      }
+    }
+  ],
+  "similar": ["持", "待"]
+}

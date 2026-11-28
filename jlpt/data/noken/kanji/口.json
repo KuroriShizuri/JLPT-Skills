@@ -1,0 +1,56 @@
+{
+  "character": "口",
+  "level": "n5",
+  "lesson": 16,
+  "meanings": {
+    "es": ["boca", "entrada"],
+    "en": ["mouth", "entrance"]
+  },
+  "onyomi": ["コウ", "ク"],
+  "kunyomi": ["くち"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "口[くち]",
+      "meaning": {
+        "es": "boca",
+        "en": "mouth"
+      }
+    },
+    {
+      "word": "入口[いりぐち]",
+      "meaning": {
+        "es": "entrada",
+        "en": "entrance"
+      }
+    },
+    {
+      "word": "出口[でぐち]",
+      "meaning": {
+        "es": "salida",
+        "en": "exit"
+      }
+    },
+    {
+      "word": "火口[かこう]",
+      "meaning": {
+        "es": "cráter",
+        "en": "crater"
+      }
+    },
+    {
+      "word": "人口[じんこう]",
+      "meaning": {
+        "es": "población",
+        "en": "population"
+      }
+    },
+    {
+      "word": "口座[こうざ]",
+      "meaning": {
+        "es": "cuenta bancaria",
+        "en": "bank account"
+      }
+    }
+  ]
+}

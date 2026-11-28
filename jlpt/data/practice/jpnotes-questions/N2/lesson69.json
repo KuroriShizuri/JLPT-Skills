@@ -1,0 +1,945 @@
+[
+  {
+    "id": "n2-l69-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#1"
+    ],
+    "difficulty": 1,
+    "stem": "この道は川（　）続いているので、散歩にちょうどいい。",
+    "options": [
+      "を中心に",
+      "に沿って",
+      "を除いて",
+      "にわたって"
+    ],
+    "answer": 1,
+    "full": "この道は川に沿って続いているので、散歩にちょうどいい。",
+    "tr": {
+      "zh": "这条路沿着河延伸，很适合散步。",
+      "en": "This path runs along the river, so it's perfect for a walk."
+    },
+    "why": {
+      "zh": "线索：「川」是一条线，「道」顺着它「続いている」。\n规则：「名词＋に沿って」＝沿着一条路线（河、铁路）或按照方针、计划。",
+      "en": "Clue: 「川」 is a line, and the 「道」 「続いている」 follows it.\nRule: 「Noun ＋ に沿って」 = along a line (a river, a railway) or in line with a policy or plan."
+    },
+    "wrong": [
+      {
+        "zh": "「を中心に」是“以……为中心”，“道路以河为中心延伸”说不通，道路是沿着河走的。",
+        "en": "「を中心に」 means 'centred on'; the path runs along the river."
+      },
+      null,
+      {
+        "zh": "「を除いて」是“除了……”，“除了河以外路在延伸”说不通。",
+        "en": "「を除いて」 means \"except\"; \"the path continues except the river\" makes no sense."
+      },
+      {
+        "zh": "「にわたって」接时间或范围（「10キロにわたって」），不能接「川」表示沿线。",
+        "en": "「にわたって」 follows a span ('for 10 km'), not 「川」 to mean 'along'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#1"
+    ],
+    "difficulty": 2,
+    "stem": "今回ご提案するのは、お客様のご要望（　）プランです。",
+    "options": [
+      "に沿って",
+      "をめぐる",
+      "に沿った",
+      "に反した"
+    ],
+    "answer": 2,
+    "full": "今回ご提案するのは、お客様のご要望に沿ったプランです。",
+    "tr": {
+      "zh": "这次提议的是符合客户要求的方案。",
+      "en": "What we're proposing this time is a plan in line with your requests."
+    },
+    "why": {
+      "zh": "线索：空格后紧跟名词「プラン」，前面是「ご要望」。\n规则：「に沿って」修饰动词；要修饰名词，改成「に沿った＋名词」（或「に沿う＋名词」），意思是“符合……的”。",
+      "en": "Clue: The blank is followed directly by the noun 「プラン」, with 「ご要望」 before it.\nRule: 「に沿って」 modifies a verb; before a noun it becomes 「に沿った ＋ noun」 (or 「に沿う ＋ noun」), \"in line with\"."
+    },
+    "wrong": [
+      {
+        "zh": "空格后面直接是名词「プラン」，修饰名词要用「に沿った」；「に沿って」是修饰动词的形式。",
+        "en": "The blank sits right before the noun 「プラン」, which needs 「に沿った」; 「に沿って」 modifies a verb."
+      },
+      {
+        "zh": "「をめぐる」是“围绕……（争议）的”，向客户提议时不说“围绕您需求的方案”。",
+        "en": "「をめぐる」 means 'surrounding (a dispute)'; it doesn't describe a plan for a client."
+      },
+      null,
+      {
+        "zh": "「に反した」是“违背……的”，向客户提议违背其要求的方案不合常理。",
+        "en": "「に反した」 means 'going against'; no one proposes a plan that goes against the client's wishes."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-003",
+    "type": "narabe",
+    "refs": [
+      "lesson69#1"
+    ],
+    "difficulty": 2,
+    "stem": "来年度から、 [_] [_]、[★] [_] ことになった。",
+    "options": [
+      "新しい制度を",
+      "会社の方針に",
+      "導入する",
+      "沿って"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "来年度から、会社の方針に沿って、新しい制度を導入することになった。",
+    "tr": {
+      "zh": "从下一年度开始，决定按照公司方针引入新制度。",
+      "en": "From next fiscal year, a new system will be introduced in line with company policy."
+    },
+    "why": {
+      "zh": "线索：有「に」和「沿って」，先拼成「会社の方針に沿って」（按照公司方针）。\n怎么排：「方針に」后面紧接「沿って」，这个依据短语正好到逗号结束；「新しい制度を」是「導入する」的宾语，紧挨在它前面，「導入する」再接「ことになった」。顺序：会社の方針に → 沿って → 新しい制度を → 導入する，★ 是「新しい制度を」。\n容易错：先放「新しい制度を」也像通顺的句子，但那样逗号会落在「方針に」和「沿って」之间，把「に沿って」拆开。",
+      "en": "Clue: 「に」 and 「沿って」 join first: 「会社の方針に沿って」 (in line with company policy).\nOrder: 「方針に」 is followed straight by 「沿って」, and that phrase of basis ends at the comma; 「新しい制度を」, the object, sits right before 「導入する」, which leads into 「ことになった」: 会社の方針に → 沿って → 新しい制度を → 導入する. The ★ is 「新しい制度を」.\nTrap: Starting with 「新しい制度を」 also sounds fine, but then the comma would fall between 「方針に」 and 「沿って」 and split 「に沿って」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 1
+  },
+  {
+    "id": "n2-l69-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#2"
+    ],
+    "difficulty": 2,
+    "stem": "昨年の失敗（　）、今年は準備期間を長めに取ることにした。",
+    "options": [
+      "を踏まえて",
+      "に反して",
+      "に加えて",
+      "に先立って"
+    ],
+    "answer": 0,
+    "full": "昨年の失敗を踏まえて、今年は準備期間を長めに取ることにした。",
+    "tr": {
+      "zh": "基于去年的失败，今年决定把准备时间留长一点。",
+      "en": "Building on last year's failure, we decided to allow a longer preparation period this year."
+    },
+    "why": {
+      "zh": "线索：「昨年の失敗」是已经发生的经验，后半句是据此作出的新决定「準備期間を長めに取る」。\n规则：「名词＋を踏まえて」＝把前面的经验、事实、意见当作前提，在此基础上行动或判断，书面语。",
+      "en": "Clue: 「昨年の失敗」 is a past experience, and the second half is the new decision based on it, 「準備期間を長めに取る」.\nRule: 「Noun ＋ を踏まえて」 = taking prior experience, facts or opinions as the premise for an action or judgment; formal."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に反して」是“与……相反”，前面接预想、规定（「予想に反して」「規則に反して」）；去年的失败不是这类东西。",
+        "en": "「に反して」 means \"contrary to\" and follows an expectation or rule (「予想に反して」「規則に反して」); last year's failure is neither."
+      },
+      {
+        "zh": "「に加えて」是“除了去年的失败还……”，后句并不是追加的同类事。",
+        "en": "「に加えて」 adds something of the same kind; the decision isn't another failure."
+      },
+      {
+        "zh": "「に先立って」是“在……之前”，去年的失败已经发生，不能“在失败之前”。",
+        "en": "「に先立って」 means 'prior to'; last year's failure has already happened."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-005",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson69#2",
+      "lesson69#5"
+    ],
+    "difficulty": 2,
+    "stem": "アンケートの結果を（　）、来月の会議で最終決定をします。",
+    "options": [
+      "踏まえる上で",
+      "踏まえた上で",
+      "踏まえたところで",
+      "踏まえたあげく"
+    ],
+    "answer": 1,
+    "full": "アンケートの結果を踏まえた上で、来月の会議で最終決定をします。",
+    "tr": {
+      "zh": "在参考问卷结果的基础上，下个月的会议上做最终决定。",
+      "en": "Taking the survey results into account, we'll make the final decision at next month's meeting."
+    },
+    "why": {
+      "zh": "线索：前半句「結果を踏まえ…」是先做的事，后半句「来月の会議で最終決定をします」是之后的行动。\n规则：表示“先做A，在此基础上再做B”，用动词た形＋「上で」（「踏まえた上で」「相談した上で」）。",
+      "en": "Clue: The first half (taking the results into account) comes first; the second, 「来月の会議で最終決定をします」, is the next step.\nRule: \"Do A first, then B on that basis\" is the verb's ta-form ＋ 「上で」 (「踏まえた上で」, 「相談した上で」)."
+    },
+    "wrong": [
+      {
+        "zh": "辞书形＋「上で」是“在……方面／为了……”；这里是先参考结果再决定，要用た形＋「上で」。",
+        "en": "Dictionary form ＋ 「上で」 means \"in / for doing…\"; here the results come first and the decision after, so it takes ta-form ＋ 「上で」."
+      },
+      null,
+      {
+        "zh": "「たところで」是“即使……也（没用）”，后面要接否定的结果，这里是正常的工作流程。",
+        "en": "「たところで」 means 'even if… (it's no use)'; this is just the next step."
+      },
+      {
+        "zh": "「あげく」用于折腾半天结果不好，“参考调查结果后做决定”是正常顺序。",
+        "en": "「あげく」 marks a bad outcome after much trouble; this is a normal sequence."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-006",
+    "type": "narabe",
+    "refs": [
+      "lesson69#2"
+    ],
+    "difficulty": 3,
+    "stem": "専門家の [_] [_] [_] [★] 見直すべきだ。",
+    "options": [
+      "踏まえて",
+      "計画を",
+      "意見を",
+      "工事の"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "専門家の 意見を 踏まえて 工事の 計画を 見直すべきだ。",
+    "tr": {
+      "zh": "应该根据专家的意见重新审视工程计划。",
+      "en": "The construction plan should be reviewed in light of the experts' opinions."
+    },
+    "why": {
+      "zh": "线索：有「を」和「踏まえて」，「意見を踏まえて」是依据；句末「見直す」还需要一个宾语。\n怎么排：「専門家の」修饰「意見を」，后接「踏まえて」；「工事の」修饰「計画を」，「計画を」再接「見直すべきだ」。顺序：意見を → 踏まえて → 工事の → 計画を，★ 是「計画を」。\n容易错：让「踏まえて」的宾语变成「計画を」。要参考的是专家的意见，要重新审视的才是工程计划。",
+      "en": "Clue: 「意見を踏まえて」 is the basis; 「見直す」 at the end still needs an object.\nOrder: 「専門家の」 modifies 「意見を」, followed by 「踏まえて」; 「工事の」 modifies 「計画を」, which leads into 「見直すべきだ」: 意見を → 踏まえて → 工事の → 計画を. The ★ is 「計画を」.\nTrap: Making 「計画を」 the object of 「踏まえて」. What is taken into account is the experts' opinion; what gets reviewed is the construction plan."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l69-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#3"
+    ],
+    "difficulty": 1,
+    "stem": "この図書館は、月曜日（　）毎日開いています。",
+    "options": [
+      "に限って",
+      "に加えて",
+      "をはじめ",
+      "を除いて"
+    ],
+    "answer": 3,
+    "full": "この図書館は、月曜日を除いて毎日開いています。",
+    "tr": {
+      "zh": "这个图书馆除了周一每天都开。",
+      "en": "This library is open every day except Monday."
+    },
+    "why": {
+      "zh": "线索：后面是「毎日開いています」，「月曜日」是从“每天”里拿掉的那一天。\n规则：「名词＋を除いて」＝除了……以外，从整体中排除一部分，后面是其余部分的情况，书面语。",
+      "en": "Clue: The sentence goes on 「毎日開いています」, and 「月曜日」 is the day taken out of \"every day\".\nRule: 「Noun ＋ を除いて」 = except for; it removes one part from a whole and describes the rest; formal."
+    },
+    "wrong": [
+      {
+        "zh": "「に限って」是“唯独/偏偏……”，和后面「毎日」矛盾。",
+        "en": "「に限って」 means 'only (on)', which clashes with 「毎日」."
+      },
+      {
+        "zh": "「に加えて」是“加上周一”，可周一本来就包含在“每天”里，说不通。",
+        "en": "「に加えて」 (\"in addition to Monday\") makes no sense — Monday is already part of every day."
+      },
+      {
+        "zh": "「をはじめ」是“以……为首（还有……）”，“以周一为首每天开放”说不通，周一是闭馆日。",
+        "en": "「をはじめ」 means 'starting with'; Monday is the day it's closed, not the first example."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l69-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#3",
+      "lesson69#4"
+    ],
+    "difficulty": 2,
+    "stem": "今回の会議には、出張中の田中さん（　）、全員が出席した。",
+    "options": [
+      "に加えて",
+      "を除いて",
+      "をはじめ",
+      "に限って"
+    ],
+    "answer": 1,
+    "full": "今回の会議には、出張中の田中さんを除いて、全員が出席した。",
+    "tr": {
+      "zh": "这次会议，除了正在出差的田中，全员都出席了。",
+      "en": "Everyone attended this meeting except Mr. Tanaka, who is away on business."
+    },
+    "why": {
+      "zh": "线索：「出張中の」说明田中不在场，后面却是「全員が出席した」。\n规则：「を除いて」把一个人从“全员”里排除；后面说的是剩下的人。",
+      "en": "Clue: 「出張中の」 tells us Tanaka isn't there, yet the sentence says 「全員が出席した」.\nRule: 「を除いて」 removes one person from \"everyone\"; the rest of the sentence is about the others."
+    },
+    "wrong": [
+      {
+        "zh": "「に加えて」是“除了田中还有全员都出席”，可田中正在出差，不可能出席。",
+        "en": "「に加えて」 would count Tanaka as attending too, but he's away on business."
+      },
+      null,
+      {
+        "zh": "「をはじめ」是“以……为首都……”，田中在出差，不可能出席。",
+        "en": "「をはじめ」 means 'including first'; Tanaka is away on business, so he can't be among them."
+      },
+      {
+        "zh": "「に限って」是“唯独/偏偏……”，和「全員」矛盾。",
+        "en": "「に限って」 means 'only', which clashes with 「全員」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-009",
+    "type": "narabe",
+    "refs": [
+      "lesson69#3"
+    ],
+    "difficulty": 2,
+    "stem": "部長の指示で、昨日の会議は [_] [_] [★] [_] 行われた。",
+    "options": [
+      "だけで",
+      "除いた",
+      "メンバー",
+      "山田さんを"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "部長の指示で、昨日の会議は 山田さんを 除いた メンバー だけで 行われた。",
+    "tr": {
+      "zh": "按照部长的指示，昨天的会议只由除山田以外的成员参加。",
+      "en": "On the manager's instructions, yesterday's meeting was held with only the members other than Ms. Yamada."
+    },
+    "why": {
+      "zh": "线索：「除いた」是修饰名词的形式（「を除いた＋名词」），后面必须跟名词；「だけで」接在名词后面。\n怎么排：先拼「山田さんを＋除いた」，修饰名词「メンバー」；「メンバー」后接「だけで」，再接「行われた」。顺序：山田さんを → 除いた → メンバー → だけで，★ 是「メンバー」。\n容易错：把「だけで」放到「除いた」后面。「除いた」要直接修饰名词，中间不能插别的。",
+      "en": "Clue: 「除いた」 is the noun-modifying form (「を除いた ＋ noun」), so a noun must follow it; 「だけで」 attaches to a noun.\nOrder: 「山田さんを ＋ 除いた」 join and modify 「メンバー」; 「メンバー」 takes 「だけで」, then 「行われた」: 山田さんを → 除いた → メンバー → だけで. The ★ is 「メンバー」.\nTrap: Putting 「だけで」 right after 「除いた」. 「除いた」 must modify the noun directly, with nothing in between."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l69-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#4"
+    ],
+    "difficulty": 1,
+    "stem": "この仕事では、日本語の能力（　）、パソコンのスキルも求められる。",
+    "options": [
+      "を除いて",
+      "にかわって",
+      "に加えて",
+      "に比べて"
+    ],
+    "answer": 2,
+    "full": "この仕事では、日本語の能力に加えて、パソコンのスキルも求められる。",
+    "tr": {
+      "zh": "这份工作除了日语能力，还要求电脑技能。",
+      "en": "This job requires computer skills in addition to Japanese ability."
+    },
+    "why": {
+      "zh": "线索：后面是「パソコンのスキルも」，「も」说明前面的日语能力也要。\n规则：「名词＋に加えて」＝在A之上再加B，后面常用「も」呼应，书面语。",
+      "en": "Clue: The second half has 「パソコンのスキルも」; the 「も」 means Japanese is still required.\nRule: 「Noun ＋ に加えて」 = B on top of A, often answered by 「も」 later; formal."
+    },
+    "wrong": [
+      {
+        "zh": "「を除いて」是“除了日语能力不要求”，和「も」（也）的追加矛盾。",
+        "en": "「を除いて」 excludes Japanese, which clashes with 「も」 (also)."
+      },
+      {
+        "zh": "「にかわって」是“代替……”，后面「パソコンのスキルも」的「も」表示两者都要。",
+        "en": "「にかわって」 means 'in place of', but 「も」 says both are required."
+      },
+      null,
+      {
+        "zh": "「に比べて」用于比较程度，后面要接「より重視される」之类，和「も」不搭。",
+        "en": "「に比べて」 compares degrees; it doesn't go with 「も」 ('also')."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-011",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson69#4"
+    ],
+    "difficulty": 2,
+    "stem": "最近うちの会社は、人手不足（　）、資金も足りなくなってきた。",
+    "options": [
+      "に加え",
+      "に反し",
+      "に先立ち",
+      "を除き"
+    ],
+    "answer": 0,
+    "full": "最近うちの会社は、人手不足に加え、資金も足りなくなってきた。",
+    "tr": {
+      "zh": "最近我们公司除了人手不足，资金也开始不够了。",
+      "en": "Lately our company has been short of staff, and on top of that money is running short too."
+    },
+    "why": {
+      "zh": "线索：「資金も」的「も」，加上「人手不足」，两个同方向的问题叠在一起。\n规则：「名词＋に加え」就是「に加えて」去掉「て」的书面形式，意思不变：在A之上又有B。\n容易错：四个选项都是去掉「て」的形式，看着陌生就乱选。先在心里补回「て」（「に加えて」「に反して」「に先立って」「を除いて」），再看意思。",
+      "en": "Clue: The 「も」 in 「資金も」, added to 「人手不足」: two problems pointing the same way piled together.\nRule: 「Noun ＋ に加え」 is just the written form of 「に加えて」 without 「て」; same meaning, B on top of A.\nTrap: All four options drop the 「て」, which looks unfamiliar. Put the 「て」 back in your head (「に加えて」, 「に反して」, 「に先立って」, 「を除いて」) and then judge the meaning."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に反し」是“与……相反”，人手不足和资金不足是同方向的问题，不是相反。",
+        "en": "「に反し」 means 'contrary to'; both problems point the same way."
+      },
+      {
+        "zh": "「に先立ち」是“在……之前（先做某事）”，后面要接人的行动，不接问题的累加。",
+        "en": "「に先立ち」 means 'prior to' and leads to an action, not another problem."
+      },
+      {
+        "zh": "「を除き」是“除了……”，和后面「資金も」的「も」矛盾。",
+        "en": "「を除き」 means 'except', which clashes with 「資金も」 ('also funds')."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-012",
+    "type": "narabe",
+    "refs": [
+      "lesson69#4"
+    ],
+    "difficulty": 1,
+    "stem": "今日は朝から降り続いている [_] [★] [_] [_] 吹いている。",
+    "options": [
+      "風も",
+      "大雨に",
+      "強く",
+      "加えて"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "今日は朝から降り続いている 大雨に 加えて 風も 強く 吹いている。",
+    "tr": {
+      "zh": "今天从早上起就下个不停的大雨之外，风也刮得很大。",
+      "en": "On top of the heavy rain that has been falling since morning, the wind is blowing hard too."
+    },
+    "why": {
+      "zh": "线索：「に」和「加えて」拼成「大雨に加えて」；句末「吹いている」的主语是「風」。\n怎么排：「降り続いている」修饰名词「大雨」，所以「大雨に」在最前；接「加えて」后是追加的事「風も」；副词「強く」修饰「吹いている」，紧挨在它前面。顺序：大雨に → 加えて → 風も → 強く，★ 是「加えて」。\n容易错：把「強く」放到「風も」前面。「強く」说的是怎么刮，放在动词前最自然。",
+      "en": "Clue: 「に」 and 「加えて」 make 「大雨に加えて」; the subject of 「吹いている」 at the end is 「風」.\nOrder: 「降り続いている」 modifies the noun 「大雨」, so 「大雨に」 comes first; after 「加えて」 comes the added item 「風も」; the adverb 「強く」 describes 「吹いている」 and sits right before it: 大雨に → 加えて → 風も → 強く. The ★ is 「加えて」.\nTrap: Putting 「強く」 before 「風も」. 「強く」 says how it blows, so it belongs right before the verb."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l69-013",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson69#5"
+    ],
+    "difficulty": 1,
+    "stem": "契約書の内容をよく（　）、サインしてください。",
+    "options": [
+      "読んでからでないと",
+      "読むついでに",
+      "読んだとたんに",
+      "読んだ上で"
+    ],
+    "answer": 3,
+    "full": "契約書の内容をよく読んだ上で、サインしてください。",
+    "tr": {
+      "zh": "请仔细阅读合同内容之后再签字。",
+      "en": "Please read the contract carefully before you sign it."
+    },
+    "why": {
+      "zh": "线索：「よく」读合同和「サインしてください」是先后两步，而且强调先读仔细。\n规则：动词た形＋「上で」＝先认真做完A，在此基础上再做B；后面可以接请求「てください」。",
+      "en": "Clue: Reading 「よく」 and 「サインしてください」 are two steps in order, with weight on reading carefully first.\nRule: Verb ta-form ＋ 「上で」 = do A properly first, then B on that basis; a request like 「てください」 can follow."
+    },
+    "wrong": [
+      {
+        "zh": "「てからでないと」后面要接否定（“不……就不能……”），这里是「サインしてください」。",
+        "en": "「てからでないと」 needs a negative ending; this sentence ends 「サインしてください」."
+      },
+      {
+        "zh": "「ついでに」是“顺便……”，签合同不是读合同时顺手做的事，这里要先读再签。",
+        "en": "「ついでに」 means 'while you're at it'; signing comes after reading, not alongside it."
+      },
+      {
+        "zh": "「たとたんに」表示意外地紧接着发生，不能用于请求，也不接「てください」。",
+        "en": "「たとたんに」 is for a sudden, unplanned event and can't lead into a request."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l69-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#5"
+    ],
+    "difficulty": 2,
+    "stem": "外国で生活する（　）、その国の言葉は欠かせない。",
+    "options": [
+      "わりに",
+      "上で",
+      "ついでに",
+      "ことなく"
+    ],
+    "answer": 1,
+    "full": "外国で生活する上で、その国の言葉は欠かせない。",
+    "tr": {
+      "zh": "在国外生活，当地语言是不可缺少的。",
+      "en": "When living abroad, the local language is indispensable."
+    },
+    "why": {
+      "zh": "线索：「生活する」是辞书形，后面「その国の言葉は欠かせない」是对这件事的评价，不是下一步动作。\n规则：动词辞书形＋「上で」＝在做……这件事上／为了做好……，后面常接「大切だ」「欠かせない」「必要だ」。",
+      "en": "Clue: 「生活する」 is the dictionary form, and 「その国の言葉は欠かせない」 is a judgment about that activity, not a next step.\nRule: Dictionary form ＋ 「上で」 = in doing…, for doing… well; it is often followed by 「大切だ」, 「欠かせない」 or 「必要だ」."
+    },
+    "wrong": [
+      {
+        "zh": "「わりに」是“与……相比出乎意料”，后面要接与预想不同的结果，这里是“在国外生活需要当地语言”的条件。",
+        "en": "「わりに」 marks something unexpected; this states a requirement for living abroad."
+      },
+      null,
+      {
+        "zh": "「ついでに」是“顺便……”，“在国外生活顺便，语言不可缺”说不通。",
+        "en": "「ついでに」 means 'while doing'; it doesn't introduce a requirement."
+      },
+      {
+        "zh": "「ことなく」是“不……（而……）”，“不在国外生活，语言不可缺少”说不通。",
+        "en": "「ことなく」 (without ~ing) gives \"without living abroad, the language is essential\" — nonsense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-015",
+    "type": "narabe",
+    "refs": [
+      "lesson69#5"
+    ],
+    "difficulty": 1,
+    "stem": "進学するかどうかは、 [_] [_] [_] [★] つもりです。",
+    "options": [
+      "相談した",
+      "決める",
+      "両親と",
+      "上で"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "進学するかどうかは、 両親と 相談した 上で 決める つもりです。",
+    "tr": {
+      "zh": "升不升学，我打算和父母商量之后再决定。",
+      "en": "I plan to decide whether to go on to further study after talking it over with my parents."
+    },
+    "why": {
+      "zh": "线索：「相談した」是た形，「上で」接在它后面，是“先……再……”。\n怎么排：「両親と」接「相談した」，后面接「上で」；之后的动作「決める」接句末「つもりです」。顺序：両親と → 相談した → 上で → 決める，★ 是「決める」。\n容易错：排成「相談した→決める→上で」。「決める上で」会变成“在做决定方面”，句子就不通了；要先商量，再决定。",
+      "en": "Clue: 「相談した」 is the ta-form, and 「上で」 after it means \"first…, then…\".\nOrder: 「両親と」 goes with 「相談した」, then 「上で」; the later action 「決める」 leads into 「つもりです」: 両親と → 相談した → 上で → 決める. The ★ is 「決める」.\nTrap: Ordering it 相談した → 決める → 上で. 「決める上で」 means \"when it comes to deciding\", and the sentence falls apart; the point is talk first, then decide."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l69-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#6"
+    ],
+    "difficulty": 2,
+    "stem": "半年にわたる交渉（　）、ようやく契約がまとまった。",
+    "options": [
+      "の最中に",
+      "に加えて",
+      "のあげく",
+      "の末に"
+    ],
+    "answer": 3,
+    "full": "半年にわたる交渉の末に、ようやく契約がまとまった。",
+    "tr": {
+      "zh": "经过长达半年的谈判，合同终于谈妥了。",
+      "en": "After six months of negotiations, the contract was finally agreed."
+    },
+    "why": {
+      "zh": "线索：「半年にわたる」说过程长，「ようやく」说终于有了结果。\n规则：「名词＋の末に」「动词た形＋末に」＝经过漫长、辛苦的过程最后……，结果好坏都可以。",
+      "en": "Clue: 「半年にわたる」 says the process was long, and 「ようやく」 says a result finally came.\nRule: 「Noun ＋ の末に」 / 「verb ta-form ＋ 末に」 = after a long, hard process, finally…; the result can be good or bad."
+    },
+    "wrong": [
+      {
+        "zh": "「の最中に」是“正在……的时候”，后面接突然发生的事，和「ようやく」（终于）不符。",
+        "en": "「の最中に」 means 'in the middle of' and introduces an interruption, not 「ようやく」 ('at last')."
+      },
+      {
+        "zh": "「に加えて」是“加上谈判”，后面没有追加的同类事。",
+        "en": "「に加えて」 needs a second item of the same kind; there isn't one."
+      },
+      {
+        "zh": "「あげく」用于折腾后结果不好，“终于签成合同”是好结果，要用「末に」。",
+        "en": "「あげく」 marks a bad end after much trouble; finally closing the deal is a good outcome, so 「末に」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l69-017",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson69#6"
+    ],
+    "difficulty": 1,
+    "stem": "いろいろ悩んだ（　）、会社を辞めて留学することにした。",
+    "options": [
+      "とたん",
+      "きり",
+      "末",
+      "うえに"
+    ],
+    "answer": 2,
+    "full": "いろいろ悩んだ末、会社を辞めて留学することにした。",
+    "tr": {
+      "zh": "经过种种苦恼，决定辞职去留学。",
+      "en": "After much agonizing, I decided to quit my job and study abroad."
+    },
+    "why": {
+      "zh": "线索：「いろいろ悩んだ」是一段长时间的纠结，后面「留学することにした」是纠结后的决定。\n规则：动词た形＋「末（に）」＝经过一番……最后……；「に」可以省略。",
+      "en": "Clue: 「いろいろ悩んだ」 is a long struggle, and 「留学することにした」 is the decision it led to.\nRule: Verb ta-form ＋ 「末（に）」 = after a long stretch of…, finally; the 「に」 can be dropped."
+    },
+    "wrong": [
+      {
+        "zh": "「たとたん」表示紧接着发生意外的事，不能接“经过考虑做出的决定”。",
+        "en": "「たとたん」 is for a sudden event, not a decision reached after thought."
+      },
+      {
+        "zh": "「たきり」是“……之后就一直没……”，后面要接否定的持续状态。",
+        "en": "「たきり」 means 'and then never…' and needs a lasting negative state."
+      },
+      null,
+      {
+        "zh": "「うえに」是追加（“不仅……而且”），“烦恼”和“决定留学”是先后经过，不是追加。",
+        "en": "「うえに」 adds more of the same; worrying led to the decision, it isn't an addition."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-018",
+    "type": "narabe",
+    "refs": [
+      "lesson69#6"
+    ],
+    "difficulty": 2,
+    "stem": "何度も実験に失敗したが、 [_] [_] [★] [_] ついに新薬が完成した。",
+    "options": [
+      "末に",
+      "研究の",
+      "三年に",
+      "わたる"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "何度も実験に失敗したが、 三年に わたる 研究の 末に ついに新薬が完成した。",
+    "tr": {
+      "zh": "虽然实验失败了很多次，但经过三年的研究，新药终于研制成功了。",
+      "en": "The experiments failed many times, but after three years of research the new drug was finally completed."
+    },
+    "why": {
+      "zh": "线索：「末に」前面要名词＋「の」（「研究の末に」）；「に」和「わたる」拼成「にわたる」，修饰名词。\n怎么排：先拼「三年に＋わたる」，它修饰名词「研究」；「研究の」接「末に」，后面是结果「ついに新薬が完成した」。顺序：三年に → わたる → 研究の → 末に，★ 是「研究の」。\n容易错：把「末に」放在「研究の」前面。「末」是名词，要「研究の末に」，前面先说是经过什么的过程。",
+      "en": "Clue: 「末に」 needs noun ＋ 「の」 before it (「研究の末に」); 「に」 and 「わたる」 make 「にわたる」, which modifies a noun.\nOrder: 「三年に ＋ わたる」 join and modify 「研究」; 「研究の」 takes 「末に」, followed by the result 「ついに新薬が完成した」: 三年に → わたる → 研究の → 末に. The ★ is 「研究の」.\nTrap: Putting 「末に」 before 「研究の」. 「末」 is a noun, so it's 「研究の末に」 — first say what process it was the end of."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l69-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#5"
+    ],
+    "difficulty": 2,
+    "stem": "引っ越し先は急いで決めず、家賃や通勤時間などの条件をいくつかの物件で（　）と思っている。",
+    "options": [
+      "比較した上で決めよう",
+      "比較したとたん決めよう",
+      "比較したあげく決めよう",
+      "比較しつつも決めよう"
+    ],
+    "answer": 0,
+    "full": "引っ越し先は急いで決めず、家賃や通勤時間などの条件をいくつかの物件で比較した上で決めようと思っている。",
+    "tr": {
+      "zh": "搬去哪里我不打算急着定，想先把几处房子的房租、通勤时间等条件比较一下再决定。",
+      "en": "I'm not going to rush the choice of where to move; I plan to compare the rent, commuting time and other conditions of several places and then decide."
+    },
+    "why": {
+      "zh": "线索：「急いで決めず」＋句尾的意志「決めよう」：先比较，再在此基础上决定。\n规则：「动词た形＋上で」＝先做好A，以A的结果为前提再做B；后面常接有意识的行动（「決める」「返事する」「申し込む」）。",
+      "en": "Clue: 「急いで決めず」 plus the volitional ending 「決めよう」: compare first, then decide on that basis.\nRule: 「verb ta-form ＋ 上で」 = do A properly first, then do B based on its result; a deliberate action usually follows (「決める」「返事する」「申し込む」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たとたん」是“刚一……就（突然发生）”，后面是没料到的事，不能接意志「決めよう」，也和「急いで決めず」矛盾。",
+        "en": "「たとたん」 means \"the moment … (something suddenly happened)\"; it can't be followed by the volitional 「決めよう」, and it contradicts 「急いで決めず」."
+      },
+      {
+        "zh": "「たあげく」叙述折腾很久之后已经出现的（多为不好的）结果，后面不能接表示打算的「決めよう」。",
+        "en": "「たあげく」 reports a (usually bad) outcome that has already come after a long struggle; the intention 「決めよう」 can't follow it."
+      },
+      {
+        "zh": "「つつも」是“虽然……却”，表示转折；比较条件和做决定之间没有转折关系。",
+        "en": "「つつも」 means \"although … yet\", a concession; there is no such contrast between comparing the conditions and deciding."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#1"
+    ],
+    "difficulty": 2,
+    "stem": "駅前の再開発工事は当初の計画（　）進められており、予定どおり来年三月には完成する見込みだという。",
+    "options": [
+      "に際して",
+      "にわたって",
+      "に先立って",
+      "に沿って"
+    ],
+    "answer": 3,
+    "full": "駅前の再開発工事は当初の計画に沿って進められており、予定どおり来年三月には完成する見込みだという。",
+    "tr": {
+      "zh": "据说站前的再开发工程正按照最初的计划推进，预计将如期在明年三月完工。",
+      "en": "The redevelopment work in front of the station is reportedly proceeding in line with the original plan and is expected to be finished next March as scheduled."
+    },
+    "why": {
+      "zh": "线索：「計画」＋「進められており」，后面又说「予定どおり」：工程是照着计划走的。\n规则：「名词＋に沿って」＝不偏离某个方针、计划、要求来做事（「方針に沿って」「計画に沿って」「ご希望に沿って」）。",
+      "en": "Clue: 「計画」 with 「進められており」, and then 「予定どおり」: the work is following the plan.\nRule: 「noun ＋ に沿って」 = doing something without departing from a policy, plan or request (「方針に沿って」「計画に沿って」「ご希望に沿って」)."
+    },
+    "wrong": [
+      {
+        "zh": "「に際して」是“在……之际”，前面是开始、出发等时刻或事件，不表示“按照计划”。",
+        "en": "「に際して」 means \"on the occasion of\" and follows a moment or event such as a start or departure; it doesn't mean \"according to the plan\"."
+      },
+      {
+        "zh": "「にわたって」前面是时间、范围的长度（「三年にわたって」），「計画」不是范围。",
+        "en": "「にわたって」 follows a span of time or area (「三年にわたって」); 「計画」 is not a span."
+      },
+      {
+        "zh": "「に先立って」是“在……之前（先做准备）”，前面是将要进行的大事；“在计划之前推进工程”说不通。",
+        "en": "「に先立って」 means \"ahead of\", after a coming event; \"carrying out the work ahead of the plan\" makes no sense."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l69-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#7"
+    ],
+    "difficulty": 1,
+    "stem": "スマートフォンは、今や私たちの生活（　）道具になっている。",
+    "options": [
+      "に欠かせない",
+      "に過ぎない",
+      "に限らない",
+      "に越したことはない"
+    ],
+    "answer": 0,
+    "full": "スマートフォンは、今や私たちの生活に欠かせない道具になっている。",
+    "tr": {
+      "zh": "智能手机现在已经成了我们生活中不可或缺的工具。",
+      "en": "Smartphones have now become an indispensable part of our lives."
+    },
+    "why": {
+      "zh": "线索：「今や」（如今已经）表示地位变得很重要；后面修饰名词「道具」。\n规则：名词＋「に欠かせない」＝对……来说不可或缺，可直接修饰名词：「生活に欠かせない道具」。\n辨析：「に過ぎない」＝只不过是……，是贬低，和「今や」强调重要性的语气相反。",
+      "en": "Clue: 「今や」 (now, by now) signals how important it has become; the blank modifies the noun 「道具」.\nRule: noun ＋ 「に欠かせない」 = indispensable for…, and it can modify a noun directly: 「生活に欠かせない道具」.\nContrast: 「に過ぎない」 (nothing more than) belittles, the opposite of 「今や」's stress on importance."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に過ぎない」是“只不过是……”，“只不过是生活的工具”和「今や」强调重要的语气矛盾。",
+        "en": "「に過ぎない」 (nothing more than) clashes with 「今や」, which stresses importance."
+      },
+      {
+        "zh": "「に限らない」是“不限于……”，“不限于生活的工具”意思不通。",
+        "en": "「に限らない」 (not limited to) gives \"a tool not limited to our lives,\" which doesn't fit."
+      },
+      {
+        "zh": "「に越したことはない」是“最好……”，句末用，不能修饰「道具」。",
+        "en": "「に越したことはない」 (it's best to…) ends a sentence and can't modify 「道具」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#7"
+    ],
+    "difficulty": 2,
+    "stem": "新しい薬の開発（　）のは、長い時間と多額の費用だ。",
+    "options": [
+      "にほかならない",
+      "に当たらない",
+      "に欠かせない",
+      "に限る"
+    ],
+    "answer": 2,
+    "full": "新しい薬の開発に欠かせないのは、長い時間と多額の費用だ。",
+    "tr": {
+      "zh": "开发新药不可或缺的，是漫长的时间和巨额的费用。",
+      "en": "What developing a new drug requires is a long time and a great deal of money."
+    },
+    "why": {
+      "zh": "线索：句子结构是“对新药开发来说（　）的东西，是时间和费用”，说的是必需的条件。\n规则：「Aに欠かせないのはBだ」＝对A来说不可或缺的是B。\n辨析：「にほかならない」＝正是……，要放在句末断定（「Bにほかならない」），不能这样修饰「の」表示必需。",
+      "en": "Clue: The sentence says \"what is ( ) for developing a new drug is time and money\" — the things it needs.\nRule: 「Aに欠かせないのはBだ」 = what A can't do without is B.\nContrast: 「にほかならない」 (is none other than) asserts at the end of a sentence (「Bにほかならない」); it can't describe 「の」 as something needed."
+    },
+    "wrong": [
+      {
+        "zh": "「にほかならない」是“正是……”，用在句末断定，“正是新药开发的东西”意思不通。",
+        "en": "「にほかならない」 (none other than) asserts at the end of a sentence; here it makes no sense."
+      },
+      {
+        "zh": "「に当たらない」是“不值得……”，前面接「驚く」「非難する」等动词，不接「開発」。",
+        "en": "「に当たらない」 (no need to…) follows verbs like 「驚く」「非難する」, not 「開発」."
+      },
+      null,
+      {
+        "zh": "「に限る」是“……最好”，“开发新药最好的是时间和费用”说不通。",
+        "en": "「に限る」 (… is best) gives \"the best thing for drug development is time and money,\" which doesn't fit."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-023",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#8"
+    ],
+    "difficulty": 2,
+    "stem": "平日は電車、週末は自転車（　）、曜日によって通勤の方法を変えている。",
+    "options": [
+      "というより",
+      "というように",
+      "といっても",
+      "というと"
+    ],
+    "answer": 1,
+    "full": "平日は電車、週末は自転車というように、曜日によって通勤の方法を変えている。",
+    "tr": {
+      "zh": "工作日坐电车，周末骑自行车，像这样根据星期几改变通勤方式。",
+      "en": "Train on weekdays, bike on weekends — I change how I get to work depending on the day, like that."
+    },
+    "why": {
+      "zh": "线索：前面举了两个成对的例子「平日は電車、週末は自転車」，后面「曜日によって〜変えている」是对它们的归纳。\n规则：「AはX、BはY＋というように」＝像……这样，举例后接整体的说明。\n辨析：「というより」＝与其说……不如说，是比较两种说法，不是举例。",
+      "en": "Clue: Two paired examples, 「平日は電車、週末は自転車」, come first, and 「曜日によって〜変えている」 sums them up.\nRule: 「AはX、BはY ＋ というように」 = like…, giving examples before the overall statement.\nContrast: 「というより」 (rather than) compares two descriptions; it doesn't give examples."
+    },
+    "wrong": [
+      {
+        "zh": "「というより」是“与其说……不如说”，后面要接更贴切的说法，这里不是比较。",
+        "en": "「というより」 (rather than) needs a more fitting description after it; this isn't a comparison."
+      },
+      null,
+      {
+        "zh": "「といっても」是“虽说……但”，后面要接修正或保留，和后文的归纳接不上。",
+        "en": "「といっても」 (although I say…) needs a correction after it, not a summary."
+      },
+      {
+        "zh": "「というと」是“说到……”，用于引出联想的话题，不能归纳前面的例子。",
+        "en": "「というと」 (speaking of) brings up an association; it can't sum up the examples."
+      }
+    ]
+  },
+  {
+    "id": "n2-l69-024",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#8"
+    ],
+    "difficulty": 2,
+    "stem": "「おはよう」「お疲れさま」（　）、毎日のあいさつを大切にしている職場は、雰囲気がいい。",
+    "options": [
+      "というものの",
+      "というわけで",
+      "というように",
+      "というのに"
+    ],
+    "answer": 2,
+    "full": "「おはよう」「お疲れさま」というように、毎日のあいさつを大切にしている職場は、雰囲気がいい。",
+    "tr": {
+      "zh": "“早上好”“辛苦了”，像这样重视每天打招呼的职场，氛围都很好。",
+      "en": "Workplaces that value daily greetings like \"good morning\" and \"thanks for your hard work\" have a good atmosphere."
+    },
+    "why": {
+      "zh": "线索：「おはよう」「お疲れさま」是两个具体的问候语，后面「毎日のあいさつ」把它们归纳起来。\n规则：引用的话＋「というように」＝像……这样，举出具体说法作为例子。\n辨析：「というわけで」＝因此，是由前文得出结论，前面要有理由，而不是两句问候语。",
+      "en": "Clue: 「おはよう」 and 「お疲れさま」 are two specific greetings, and 「毎日のあいさつ」 gathers them up.\nRule: quoted words ＋ 「というように」 = like…, giving actual phrases as examples.\nContrast: 「というわけで」 (and so) draws a conclusion and needs a reason before it, not two greetings."
+    },
+    "wrong": [
+      {
+        "zh": "「というものの」是“虽说……但是”，后面要接和预期相反的内容，这里没有转折。",
+        "en": "「というものの」 (although…) needs an unexpected contrast after it; there's none here."
+      },
+      {
+        "zh": "「というわけで」是“因此”，前面要接理由，两句问候语不是理由。",
+        "en": "「というわけで」 (and so) needs a reason before it; two greetings aren't one."
+      },
+      null,
+      {
+        "zh": "「というのに」是“明明……却”，带不满的转折，和后文正面的评价不合。",
+        "en": "「というのに」 (even though) is a resentful contrast, which doesn't suit the positive comment that follows."
+      }
+    ]
+  }
+]

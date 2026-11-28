@@ -1,0 +1,49 @@
+{
+  "character": "家",
+  "level": "n5",
+  "meanings": {
+    "es": ["casa", "profesión"],
+    "en": ["house, home", "profession"]
+  },
+  "onyomi": ["カ"],
+  "kunyomi": ["いえ"],
+  "strokes": 10,
+  "examples": [
+    {
+      "word": "家[いえ]",
+      "meaning": {
+        "es": "casa",
+        "en": "house, home"
+      }
+    },
+    {
+      "word": "家族[かぞく]",
+      "meaning": {
+        "es": "familia",
+        "en": "family"
+      }
+    },
+    {
+      "word": "家事[かじ]",
+      "meaning": {
+        "es": "tareas domésticas",
+        "en": "housework"
+      }
+    },
+    {
+      "word": "画家[がか]",
+      "meaning": {
+        "es": "pintor",
+        "en": "painter"
+      }
+    },
+    {
+      "word": "漫画家[まんがか]",
+      "meaning": {
+        "es": "dibujante de manga",
+        "en": "manga artist"
+      }
+    }
+  ],
+  "similar": ["字"]
+}

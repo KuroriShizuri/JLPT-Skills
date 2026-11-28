@@ -1,0 +1,646 @@
+[
+  {
+    "id": "n4-l24-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#1"
+    ],
+    "difficulty": 1,
+    "stem": "あした 会議が あるので、これから 資料を コピーして（　）。",
+    "options": [
+      "あります",
+      "おきます",
+      "ばかりです",
+      "以来です"
+    ],
+    "answer": 1,
+    "full": "あした 会議が あるので、これから 資料を コピーして おきます。",
+    "kj": "明日会議があるので、これから資料をコピーしておきます。",
+    "tr": {
+      "zh": "明天要开会，所以现在先把资料复印好。",
+      "en": "There is a meeting tomorrow, so I will copy the materials now."
+    },
+    "why": {
+      "zh": "线索：「あした会議があるので」是目的，「これから」说的是我接下来要做的事。\n规则：为了以后的事提前做好准备，用「て形（コピーして）＋おく」。",
+      "en": "Clue: 「あした会議があるので」 gives the purpose, and 「これから」 makes it something I'm about to do.\nRule: Doing something now to be ready for later is て-form (コピーして) ＋ 「おく」."
+    },
+    "wrong": [
+      {
+        "zh": "「てある」是已经做好、留下来的结果状态（資料がコピーしてある），可「これから」说的是我接下来要去做的事。",
+        "en": "「てある」 describes a result that is already in place (資料がコピーしてある), but 「これから」 is about something I'm about to do."
+      },
+      null,
+      {
+        "zh": "「てばかりです」是“净是在复印”，带不满，和“为了明天开会做准备”对不上。",
+        "en": "「てばかりです」 complains about doing nothing but copying; it doesn't fit preparing for the meeting."
+      },
+      {
+        "zh": "「て以来」要接“自从……以来一直……”的后句，不能这样结句。",
+        "en": "「て以来」 needs a following clause (ever since…); it can't end the sentence like this."
+      }
+    ]
+  },
+  {
+    "id": "n4-l24-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#1"
+    ],
+    "difficulty": 2,
+    "stem": "あとで また 使うので、はさみは 机の 上に 置いて（　）ください。",
+    "options": [
+      "しまって",
+      "あって",
+      "おいて",
+      "ばかり"
+    ],
+    "answer": 2,
+    "full": "あとで また 使うので、はさみは 机の 上に 置いて おいて ください。",
+    "kj": "後でまた使うので、はさみは机の上に置いておいてください。",
+    "tr": {
+      "zh": "一会儿还要用，剪刀就先放在桌上吧。",
+      "en": "I'll use them again later, so please just leave the scissors on the desk."
+    },
+    "why": {
+      "zh": "线索：「あとでまた使うので」——现在不收起来，先让剪刀留在桌上。\n规则：「ておく」除了“事先做好”，还有“暂时保持原样”的意思；请别人这样做说「〜ておいてください」。\n容易错：「置いて おいて」看着像重复，其实是两部分：「置く」（放）＋「ておく」（先那样放着）。",
+      "en": "Clue: 「あとでまた使うので」: don't put the scissors away — leave them on the desk for now.\nRule: Besides \"do in advance\", 「ておく」 also means \"leave it as it is for now\"; asking someone to do that is 「〜ておいてください」.\nTrap: 「置いて おいて」 looks like a repeat, but it is two parts: 「置く」 (put) ＋ 「ておく」 (leave it that way)."
+    },
+    "wrong": [
+      {
+        "zh": "「置いてしまってください」是“干脆放掉/放完”，和“还要用、先放着”对不上。",
+        "en": "「置いてしまってください」 means \"go ahead and finish putting it away\", which doesn't fit \"I'll use it again\"."
+      },
+      {
+        "zh": "「てある」不能变成「てあってください」，不能用来请求别人。",
+        "en": "「てある」 has no request form 「てあってください」."
+      },
+      null,
+      {
+        "zh": "「置いてばかりください」不是日语的说法。",
+        "en": "「置いてばかりください」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n4-l24-003",
+    "type": "narabe",
+    "refs": [
+      "lesson24#1"
+    ],
+    "difficulty": 1,
+    "stem": "友だちが [_] [_] [_] [★] おこう。",
+    "options": [
+      "片付けて",
+      "来る",
+      "部屋を",
+      "前に"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "友だちが 来る 前に 部屋を 片付けて おこう。",
+    "kj": "友達が来る前に部屋を片付けておこう。",
+    "tr": {
+      "zh": "朋友来之前，先把房间收拾好吧。",
+      "en": "Let's tidy the room before my friend comes."
+    },
+    "why": {
+      "zh": "线索：句尾「おこう」是「ておく」的意向形（「〜ておこう」＝先……吧），它前面要接一个て形。\n怎么排：「片付けて」直接接「おこう」；「来る」接「前に」，组成时间「友だちが来る前に」；宾语「部屋を」紧挨动词「片付けて」。顺序：来る → 前に → 部屋を → 片付けて，★ 是「片付けて」。\n容易错：把「部屋を」放到最前面。「友だちが部屋を来る」说不通，「部屋を」是「片付けて」的宾语。",
+      "en": "Clue: The final 「おこう」 is the volitional of 「ておく」 (「〜ておこう」 = let's … first), so a て-form must come right before it.\nOrder: 「片付けて」 joins 「おこう」; 「来る」 joins 「前に」 to make the time phrase 「友だちが来る前に」; the object 「部屋を」 sits next to its verb 「片付けて」: 来る → 前に → 部屋を → 片付けて. The ★ is 「片付けて」.\nTrap: Putting 「部屋を」 first. 「友だちが部屋を来る」 makes no sense — 「部屋を」 is the object of 「片付けて」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n4-l24-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#2"
+    ],
+    "difficulty": 1,
+    "stem": "かべに きれいな ポスターが はって（　）。だれが はったのでしょう。",
+    "options": [
+      "おきます",
+      "あります",
+      "しまいます",
+      "みます"
+    ],
+    "answer": 1,
+    "full": "かべに きれいな ポスターが はって あります。だれが はったのでしょう。",
+    "kj": "壁にきれいなポスターが貼ってあります。誰が貼ったのでしょう。",
+    "tr": {
+      "zh": "墙上贴着一张漂亮的海报。是谁贴的呢？",
+      "en": "There's a nice poster up on the wall. I wonder who put it up."
+    },
+    "why": {
+      "zh": "线索：主语是「ポスターが」，后一句又问「だれがはったのでしょう」——说话人看到的是有人贴好后留下的样子。\n规则：看到有人有意做完后留下的状态，用「が＋他动词て形（はって）＋ある」。",
+      "en": "Clue: The subject is 「ポスターが」, and the next sentence asks 「だれがはったのでしょう」 — the speaker sees something someone has put up.\nRule: A state left by someone's deliberate action is 「が」 ＋ transitive て-form (はって) ＋ 「ある」."
+    },
+    "wrong": [
+      {
+        "zh": "「ておきます」是动作者（我）要事先做，主语不会是「ポスターが」。",
+        "en": "「ておきます」 is something I'll do in advance; its subject isn't 「ポスターが」."
+      },
+      null,
+      {
+        "zh": "「てしまいます」是“会贴完/会不小心贴上”，和看到海报、问是谁贴的对不上。",
+        "en": "「てしまいます」 means \"will finish / will end up putting up\" — it doesn't describe a poster you see."
+      },
+      {
+        "zh": "「てみます」是“试着贴”，主语也不会是「ポスターが」。",
+        "en": "「てみます」 means \"try putting up\", and 「ポスターが」 can't be its subject."
+      }
+    ]
+  },
+  {
+    "id": "n4-l24-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#2"
+    ],
+    "difficulty": 2,
+    "stem": "玄関の かぎは もう（　）ありますよ。安心して 寝て ください。",
+    "options": [
+      "かかって",
+      "かける",
+      "かけて",
+      "かかった"
+    ],
+    "answer": 2,
+    "full": "玄関の かぎは もう かけて ありますよ。安心して 寝て ください。",
+    "kj": "玄関の鍵はもうかけてありますよ。安心して寝てください。",
+    "tr": {
+      "zh": "玄关的门已经锁好了。放心睡吧。",
+      "en": "The front door is already locked. You can sleep easy."
+    },
+    "why": {
+      "zh": "线索：空格后是「あります」，要选一个て形；主语是「かぎ」，锁门说「かぎをかける」。\n规则：「てある」接他动词（かける、開ける）：「かぎがかけてある」＝有人锁好了。",
+      "en": "Clue: 「あります」 follows the blank, so a て-form is needed; the subject is 「かぎ」, and locking up is 「かぎをかける」.\nRule: 「てある」 takes transitive verbs (かける, 開ける): 「かぎがかけてある」 = someone has locked it."
+    },
+    "wrong": [
+      {
+        "zh": "「かかる」是自动词，自动词的状态用「かかっている」，不能说「かかってある」。",
+        "en": "「かかる」 is intransitive; its state is 「かかっている」, never 「かかってある」."
+      },
+      {
+        "zh": "「ある」要接て形，「かけるあります」不成立。",
+        "en": "「ある」 needs the て-form; 「かけるあります」 isn't Japanese."
+      },
+      null,
+      {
+        "zh": "「ある」要接て形，「かかったあります」不成立。",
+        "en": "「ある」 needs the て-form; 「かかったあります」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n4-l24-006",
+    "type": "narabe",
+    "refs": [
+      "lesson24#2"
+    ],
+    "difficulty": 1,
+    "stem": "黒板に [_] [★] [_] [_]。",
+    "options": [
+      "書いて",
+      "明日の",
+      "あります",
+      "予定が"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "黒板に 明日の 予定が 書いて あります。",
+    "kj": "黒板に明日の予定が書いてあります。",
+    "tr": {
+      "zh": "黑板上写着明天的安排。",
+      "en": "Tomorrow's schedule is written on the blackboard."
+    },
+    "why": {
+      "zh": "线索：碎片里有「書いて」「あります」和带「が」的「予定が」，是句型「Nが＋他动词て形＋ある」（写着……）。\n怎么排：「書いて＋あります」连在一起放最后；「明日の」修饰名词「予定」，放在「予定が」前面。顺序：明日の → 予定が → 書いて → あります，★ 是「予定が」。\n容易错：把「明日の」放到「書いて」前面。「の」后面要接名词，「明日の書いて」不成立。",
+      "en": "Clue: The pieces 「書いて」「あります」 and 「予定が」 with 「が」 make 「N が ＋ transitive て-form ＋ ある」 (… is written).\nOrder: 「書いて」 ＋ 「あります」 go together at the end; 「明日の」 describes the noun 「予定」, so it comes before 「予定が」: 明日の → 予定が → 書いて → あります. The ★ is 「予定が」.\nTrap: Putting 「明日の」 before 「書いて」. 「の」 needs a noun after it; 「明日の書いて」 doesn't work."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n4-l24-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#3"
+    ],
+    "difficulty": 1,
+    "stem": "あれ、電気が まだ ついて（　）よ。消して ください。",
+    "options": [
+      "おく",
+      "ある",
+      "しまう",
+      "いる"
+    ],
+    "answer": 3,
+    "full": "あれ、電気が まだ ついて いる よ。消して ください。",
+    "kj": "あれ、電気がまだついているよ。消してください。",
+    "tr": {
+      "zh": "咦，灯还亮着呢。请关掉。",
+      "en": "Hey, the light's still on. Please turn it off."
+    },
+    "why": {
+      "zh": "线索：「ついて」是自动词「つく」（灯亮）的て形，主语「電気が」，说的是灯现在还亮着。\n规则：自动词（つく、開く）的て形＋「いる」，描述现在的状态。\n辨析：「電気がついている」＝灯亮着（只说状态）；「電気がつけてある」＝有人特意开着（他动词「つける」）。",
+      "en": "Clue: 「ついて」 is the て-form of the intransitive 「つく」 (come on), with 「電気が」 as subject — the light is still on now.\nRule: An intransitive verb (つく, 開く) in て-form ＋ 「いる」 describes a present state.\nContrast: 「電気がついている」 = the light is on (just the state); 「電気がつけてある」 = someone has left it on (transitive 「つける」)."
+    },
+    "wrong": [
+      {
+        "zh": "「ておく」是动作者有目的地事先做，主语是「電気が」又是自动词，不成立。",
+        "en": "「ておく」 is something an agent does on purpose; it doesn't fit 「電気が」 with an intransitive verb."
+      },
+      {
+        "zh": "「てある」只接他动词，「ついてある」是错的，要说「つけてある」。",
+        "en": "「てある」 takes only transitive verbs; 「ついてある」 is wrong (it would be 「つけてある」)."
+      },
+      {
+        "zh": "「ついてしまう」是“会亮起来（遗憾）”，和「まだ」「消してください」对不上。",
+        "en": "「ついてしまう」 means \"will end up coming on\", which doesn't fit 「まだ」 and \"turn it off\"."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-l24-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#3"
+    ],
+    "difficulty": 2,
+    "stem": "あした お客さんが 来るから、今晩 ビール（　）。",
+    "options": [
+      "が 冷えて いる",
+      "を 冷やして おこう",
+      "が 冷やして ある",
+      "を 冷やして しまった"
+    ],
+    "answer": 1,
+    "full": "あした お客さんが 来るから、今晩 ビールを 冷やして おこう。",
+    "kj": "明日お客さんが来るから、今晩ビールを冷やしておこう。",
+    "tr": {
+      "zh": "明天有客人来，今晚先把啤酒冰上吧。",
+      "en": "Guests are coming tomorrow, so let's chill the beer tonight."
+    },
+    "why": {
+      "zh": "线索：「あしたお客さんが来るから」是目的，「今晩」是说话人接下来要做事的时间。\n规则：为以后提前准备，是动作者自己的事，用「を＋ておく」；说“先……吧”用意向形「ておこう」。",
+      "en": "Clue: 「あしたお客さんが来るから」 is the purpose, and 「今晩」 is when the speaker will act.\nRule: Getting something ready for later is the doer's act: 「を」 ＋ 「ておく」; \"let's … first\" is the volitional 「ておこう」."
+    },
+    "wrong": [
+      {
+        "zh": "「が冷えている」只描述啤酒现在是冰的，和“为了明天、今晚要做”的准备对不上。",
+        "en": "「が冷えている」 only describes the beer as cold now; it isn't something done tonight for tomorrow."
+      },
+      null,
+      {
+        "zh": "「が冷やしてある」是看到的现状（已经冰好了），和「今晩」（今晚要做）对不上。",
+        "en": "「が冷やしてある」 is a state you observe (already chilled), not something to do 「今晩」."
+      },
+      {
+        "zh": "「てしまった」是已经发生的完了或遗憾，“明天有客人所以今晚……”要的是准备。",
+        "en": "「てしまった」 is a finished or regretted act; the sentence calls for preparing ahead."
+      }
+    ]
+  },
+  {
+    "id": "n4-l24-009",
+    "type": "narabe",
+    "refs": [
+      "lesson24#3"
+    ],
+    "difficulty": 2,
+    "stem": "母が [_] [_] [★] [_] ので、すぐ 食べられます。",
+    "options": [
+      "くれた",
+      "作って",
+      "晩ご飯を",
+      "おいて"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "母が 晩ご飯を 作って おいて くれた ので、すぐ 食べられます。",
+    "kj": "母が晩ご飯を作っておいてくれたので、すぐ食べられます。",
+    "tr": {
+      "zh": "妈妈事先帮我做好了晚饭，所以马上就能吃。",
+      "en": "Mom made dinner ahead of time for me, so I can eat right away."
+    },
+    "why": {
+      "zh": "线索：「作って」「おいて」「くれた」能接成一串：「作っておいてくれた」（事先为我做好了）。\n怎么排：先是动作「作る」，再加「ておく」（事先），最外面加「てくれる」（为我）；宾语「晩ご飯を」在最前面。顺序：晩ご飯を → 作って → おいて → くれた，★ 是「おいて」。\n容易错：把「くれた」放到「おいて」前面。“为我”的「てくれる」放在最后：「作っておいてくれた」。",
+      "en": "Clue: 「作って」「おいて」「くれた」 chain into 「作っておいてくれた」 (made it in advance for me).\nOrder: First the action 「作る」, then 「ておく」 (in advance), and 「てくれる」 (for me) on the outside; the object 「晩ご飯を」 comes first: 晩ご飯を → 作って → おいて → くれた. The ★ is 「おいて」.\nTrap: Putting 「くれた」 before 「おいて」. The \"for me\" 「てくれる」 goes last: 「作っておいてくれた」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n4-l24-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#4"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは ゆうべ ビール（　）冷やして おいた。",
+    "options": [
+      "で",
+      "が",
+      "に",
+      "を"
+    ],
+    "answer": 3,
+    "full": "わたしは ゆうべ ビールを 冷やして おいた。",
+    "kj": "私はゆうべビールを冷やしておいた。",
+    "tr": {
+      "zh": "我昨晚把啤酒冰好了。",
+      "en": "I chilled the beer last night."
+    },
+    "why": {
+      "zh": "线索：句尾是「冷やしておいた」，主语是做这件事的「わたしは」。\n规则：「ておく」从动作者的角度说，宾语照常用「を」：「ビールを冷やしておいた」。",
+      "en": "Clue: The sentence ends in 「冷やしておいた」, and the subject 「わたしは」 is the one who did it.\nRule: 「ておく」 speaks from the doer's side, so the object takes 「を」 as usual: 「ビールを冷やしておいた」."
+    },
+    "wrong": [
+      {
+        "zh": "「で」表示场所或手段，“用啤酒冰”意思不通。",
+        "en": "「で」 marks a place or means; \"chill with beer\" makes no sense."
+      },
+      {
+        "zh": "「が」是「てある」的用法（ビールが冷やしてある），「ておく」的宾语要用「を」。",
+        "en": "「が」 belongs with 「てある」 (ビールが冷やしてある); 「ておく」 takes 「を」."
+      },
+      {
+        "zh": "「に」表示对象或场所，“冰到啤酒里”意思不通。",
+        "en": "「に」 marks a target or place; it makes no sense with the beer here."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-l24-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#4"
+    ],
+    "difficulty": 2,
+    "stem": "（部屋に 入って）あれ、（　）ある。だれが 開けたんだろう。",
+    "options": [
+      "窓を 開いて",
+      "窓が 開けて",
+      "窓が 開いて",
+      "窓に 開けて"
+    ],
+    "answer": 1,
+    "full": "（部屋に 入って）あれ、窓が 開けて ある。だれが 開けたんだろう。",
+    "kj": "（部屋に入って）あれ、窓が開けてある。誰が開けたんだろう。",
+    "tr": {
+      "zh": "（进了房间）咦，窗户被打开着。是谁开的呢？",
+      "en": "(Entering the room) Huh, the window's been left open. Who opened it?"
+    },
+    "why": {
+      "zh": "线索：后一句「だれが開けたんだろう」——说话人认为窗是有人开的。\n规则：「てある」是「Nが＋他动词て形＋ある」：主语用「が」，动词用他动词「開ける」，不用自动词「開く」。",
+      "en": "Clue: 「だれが開けたんだろう」 shows the speaker thinks someone opened the window.\nRule: 「てある」 is 「N が ＋ transitive て-form ＋ ある」: the subject takes 「が」 and the verb is the transitive 「開ける」, not the intransitive 「開く」."
+    },
+    "wrong": [
+      {
+        "zh": "「開く」读「あく」时是自动词，不能接「てある」；有人开过留下的状态是「窓が 開けて ある」。",
+        "en": "Read あく, 「開く」 is intransitive and can't take 「てある」; the state someone left is 「窓が 開けて ある」."
+      },
+      null,
+      {
+        "zh": "「開く」是自动词，「開いてある」是错的；「窓が開いている」只说窗开着，不带“有人开的”意思。",
+        "en": "「開く」 is intransitive, so 「開いてある」 is wrong; 「窓が開いている」 just says the window is open, with no one behind it."
+      },
+      {
+        "zh": "「てある」的主语用「が」，「窓に」不对。",
+        "en": "「てある」 marks its subject with 「が」; 「窓に」 is wrong."
+      }
+    ]
+  },
+  {
+    "id": "n4-l24-012",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#5"
+    ],
+    "difficulty": 1,
+    "stem": "日本に 来て（　）、一度も 国へ 帰って いません。",
+    "options": [
+      "ばかり",
+      "以来",
+      "ところ",
+      "までに"
+    ],
+    "answer": 1,
+    "full": "日本に 来て 以来、一度も 国へ 帰って いません。",
+    "kj": "日本に来て以来、一度も国へ帰っていません。",
+    "tr": {
+      "zh": "自从来了日本，一次都没回过国。",
+      "en": "Since coming to Japan, I haven't been home once."
+    },
+    "why": {
+      "zh": "线索：后半句「一度も国へ帰っていません」是从来日本起一直到现在的状态，空格前是て形「来て」。\n规则：「て形＋以来」＝自从……以后（一直到现在），后面接持续的状态。",
+      "en": "Clue: 「一度も国へ帰っていません」 is a state lasting from coming to Japan up to now, and the blank follows the て-form 「来て」.\nRule: て-form ＋ 「以来」 = ever since … (up to now), followed by a continuing state."
+    },
+    "wrong": [
+      {
+        "zh": "「来てばかり」是“净是来”；“刚来”要说「来たばかり」（た形），两者都不是“自从来了以后”。",
+        "en": "「来てばかり」 means \"doing nothing but come\"; \"just came\" would be 「来たばかり」 (た-form). Neither means \"since coming\"."
+      },
+      null,
+      {
+        "zh": "「ところ」不接て形，「来てところ」不成立。",
+        "en": "「ところ」 doesn't follow the て-form; 「来てところ」 isn't Japanese."
+      },
+      {
+        "zh": "「までに」不接て形，而且表示期限，和“一直没回”对不上。",
+        "en": "「までに」 doesn't follow the て-form and marks a deadline, which doesn't fit."
+      }
+    ]
+  },
+  {
+    "id": "n4-l24-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#5"
+    ],
+    "difficulty": 2,
+    "stem": "大学を 卒業して 以来、（　）。",
+    "options": [
+      "彼に 一度 会った",
+      "彼に 会いに 行こう",
+      "彼には 一度も 会って いない",
+      "彼に 会う ところだ"
+    ],
+    "answer": 2,
+    "full": "大学を 卒業して 以来、彼には 一度も 会って いない。",
+    "kj": "大学を卒業して以来、彼には一度も会っていない。",
+    "tr": {
+      "zh": "大学毕业以后，就一次都没见过他。",
+      "en": "I haven't seen him once since graduating from university."
+    },
+    "why": {
+      "zh": "线索：前半句是「卒業して以来」（自从毕业以后），要找一个从那时一直延续到现在的后半句。\n规则：「て以来」后面接从那时起持续到现在的状态，比如「〜ていない」「ずっと〜ている」。",
+      "en": "Clue: The first half is 「卒業して以来」 (ever since graduating), so the second half must be something lasting from then until now.\nRule: 「て以来」 is followed by a state that has continued since then, such as 「〜ていない」 or 「ずっと〜ている」."
+    },
+    "wrong": [
+      {
+        "zh": "「一度会った」是一次性的动作，「て以来」后面不接这种句子（要说「卒業してから」）。",
+        "en": "「一度会った」 is a one-off action; 「て以来」 isn't followed by that (you'd use 「てから」)."
+      },
+      {
+        "zh": "「会いに行こう」是意向，不是从过去延续到现在的状态。",
+        "en": "「会いに行こう」 is an intention, not a state continuing from the past."
+      },
+      null,
+      {
+        "zh": "「会うところだ」是“正要见”，说的是此刻，和「以来」的长期持续对不上。",
+        "en": "「会うところだ」 means \"about to meet\" right now, not something lasting since then."
+      }
+    ]
+  },
+  {
+    "id": "n4-l24-014",
+    "type": "narabe",
+    "refs": [
+      "lesson24#5"
+    ],
+    "difficulty": 2,
+    "stem": "わたしは 10年前に [★] [_] [_] [_] 東京に 住んで います。",
+    "options": [
+      "以来",
+      "日本へ",
+      "ずっと",
+      "来て"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "わたしは 10年前に 日本へ 来て 以来 ずっと 東京に 住んで います。",
+    "kj": "私は10年前に日本へ来て以来ずっと東京に住んでいます。",
+    "tr": {
+      "zh": "我10年前来到日本，从那以后一直住在东京。",
+      "en": "I came to Japan ten years ago and have lived in Tokyo ever since."
+    },
+    "why": {
+      "zh": "线索：碎片「来て」「以来」是句型「て形＋以来」（自从……以后），「ずっと」配句尾的「住んでいます」。\n怎么排：「日本へ」是「来て」的方向，放在它前面；「来て以来」连在一起；「ずっと」修饰后面的「住んでいます」，放在「以来」后面。顺序：日本へ → 来て → 以来 → ずっと，★ 是「日本へ」。\n容易错：把「ずっと」放到「来て」前面。「ずっと」说的是一直住着，要靠近「住んでいます」。",
+      "en": "Clue: The pieces 「来て」「以来」 make て-form ＋ 「以来」 (ever since), and 「ずっと」 goes with the final 「住んでいます」.\nOrder: 「日本へ」 is where 「来て」 goes, so it comes before it; 「来て以来」 stay together; 「ずっと」 describes 「住んでいます」, so it follows 「以来」: 日本へ → 来て → 以来 → ずっと. The ★ is 「日本へ」.\nTrap: Putting 「ずっと」 before 「来て」. 「ずっと」 is about living there all along, so it belongs next to 「住んでいます」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n4-l24-015",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#7"
+    ],
+    "difficulty": 1,
+    "stem": "ゆうべは つかれて いて、電気を（　）まま ねて しまいました。",
+    "options": [
+      "つけ",
+      "つける",
+      "つけた",
+      "つけて"
+    ],
+    "answer": 2,
+    "full": "ゆうべは つかれて いて、電気を つけたまま ねて しまいました。",
+    "kj": "昨夜は疲れていて、電気をつけたまま寝てしまいました。",
+    "tr": {
+      "zh": "昨晚太累了，开着灯就睡着了。",
+      "en": "Last night I was so tired I fell asleep with the light on."
+    },
+    "why": {
+      "zh": "线索：空格后是「まま」，后面是「ねて しまいました」——开灯这个动作做完后状态没变就睡了。\n规则：保持某个动作完成后的状态，用「动词た形＋まま」：「つけたまま」。",
+      "en": "Clue: The blank is followed by 「まま」 and 「ねて しまいました」 — the light was switched on and left that way while sleeping.\nRule: Keeping the state a finished action left is verb た-form ＋ 「まま」: 「つけたまま」."
+    },
+    "wrong": [
+      {
+        "zh": "「まま」前面的动词不用ます形词干，「つけまま」不成立。",
+        "en": "「まま」 doesn't take the bare stem; 「つけまま」 is not Japanese."
+      },
+      {
+        "zh": "「まま」表示已经形成的状态，前面用た形，不用辞书形「つける」。",
+        "en": "「まま」 describes a state already in place, so it takes the た-form, not dictionary 「つける」."
+      },
+      null,
+      {
+        "zh": "て形不能直接接「まま」，「つけてまま」不成立。",
+        "en": "The て-form can't go straight onto 「まま」; 「つけてまま」 is not Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n4-l24-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#7",
+      "lesson24#2"
+    ],
+    "difficulty": 2,
+    "stem": "日本の 家では、くつを（　）へやに 入っては いけません。",
+    "options": [
+      "はいたばかり",
+      "はいている",
+      "はいたまま",
+      "はいて おいて"
+    ],
+    "answer": 2,
+    "full": "日本の 家では、くつを はいたまま へやに 入っては いけません。",
+    "kj": "日本の家では、靴を履いたまま部屋に入ってはいけません。",
+    "tr": {
+      "zh": "在日本的家里，不能穿着鞋进房间。",
+      "en": "In a Japanese home you mustn't go into a room with your shoes on."
+    },
+    "why": {
+      "zh": "线索：「くつを（　）へやに 入る」——穿鞋这个状态没变，就进了房间。\n规则：「た形＋まま、〜する」表示保持着前面的状态做另一件事：「はいたまま入る」＝穿着鞋进。\n辨析：「〜ている」只描述现在的状态，不能连接后面的动作。",
+      "en": "Clue: 「くつを（　）へやに 入る」 — the shoes stay on while going into the room.\nRule: 「た-form ＋ まま、〜する」 means doing something with that state unchanged: 「はいたまま入る」 = go in with shoes on.\nContrast: 「〜ている」 only describes a current state; it can't link to the next action."
+    },
+    "wrong": [
+      {
+        "zh": "「はいたばかり」是“刚穿上”，后面要加「で」等才能接动作，而且意思也不是“穿着鞋进屋”。",
+        "en": "「はいたばかり」 means \"just put on\" and would need 「で」 to link on; it doesn't mean \"with shoes on\"."
+      },
+      {
+        "zh": "「はいている」是现在的状态，直接接「へや」就成了修饰名词“穿着鞋的房间”，意思不通。",
+        "en": "「はいている」 right before 「へや」 would describe the room (\"a room wearing shoes\"), which makes no sense."
+      },
+      null,
+      {
+        "zh": "「はいて おいて」是“事先穿好”，表示为以后做准备，和“不能穿着鞋进屋”意思不合。",
+        "en": "「はいて おいて」 means \"put on in advance\" as preparation — not the meaning here."
+      }
+    ]
+  }
+]

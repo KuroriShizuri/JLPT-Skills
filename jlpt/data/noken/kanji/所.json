@@ -1,0 +1,48 @@
+{
+  "character": "所",
+  "level": "n5",
+  "meanings": {
+    "es": ["sitio", "lugar"],
+    "en": ["place"]
+  },
+  "onyomi": ["ショ"],
+  "kunyomi": ["ところ"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "所[ところ]",
+      "meaning": {
+        "es": "sitio, lugar",
+        "en": "place, spot"
+      }
+    },
+    {
+      "word": "台所[だいどころ]",
+      "meaning": {
+        "es": "cocina",
+        "en": "kitchen"
+      }
+    },
+    {
+      "word": "場所[ばしょ]",
+      "meaning": {
+        "es": "lugar",
+        "en": "place"
+      }
+    },
+    {
+      "word": "住所[じゅうしょ]",
+      "meaning": {
+        "es": "dirección postal",
+        "en": "postal address"
+      }
+    },
+    {
+      "word": "便所[べんじょ]",
+      "meaning": {
+        "es": "servicios, lavabo",
+        "en": "toilet"
+      }
+    }
+  ]
+}

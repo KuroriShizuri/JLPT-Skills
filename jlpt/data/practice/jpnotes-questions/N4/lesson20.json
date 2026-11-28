@@ -1,0 +1,661 @@
+[
+  {
+    "id": "n4-l20-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「その かばん、すてきですね。」\nB「ありがとう。誕生日に 姉が 私に（　）んです。」",
+    "options": [
+      "くれた",
+      "あげた",
+      "もらった",
+      "やった"
+    ],
+    "answer": 0,
+    "full": "A「その かばん、すてきですね。」 B「ありがとう。誕生日に 姉が 私に くれたんです。」",
+    "kj": "A「そのかばん、すてきですね。」\nB「ありがとう。誕生日に姉が私にくれたんです。」",
+    "tr": {
+      "zh": "A：那个包真好看。 B：谢谢。是生日时姐姐送我的。",
+      "en": "A: That bag is lovely. B: Thanks. My sister gave it to me for my birthday."
+    },
+    "why": {
+      "zh": "线索：「姉が」是给的人，「私に」是收的人，包从姐姐到了我手上。\n规则：别人把东西给我（或我方），用「くれる」：姉が 私に くれた。我给别人才用「あげる」。",
+      "en": "Clue: 「姉が」 is the giver and 「私に」 the receiver — the bag went from my sister to me.\nRule: When someone gives something to me (or my side), use 「くれる」: 姉が 私に くれた. 「あげる」 is for me giving to others."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「あげる」是我（我方）给别人，不能用在“别人给我”。",
+        "en": "「あげる」 goes from me outward; it can't describe someone giving to me."
+      },
+      {
+        "zh": "「姉が私にもらった」是“姐姐从我这里得到”，那包就不会在 B 手上了。",
+        "en": "「姉が私にもらった」 would mean my sister got it from me — then B wouldn't have the bag."
+      },
+      {
+        "zh": "「やる」和「あげる」一样是给出去（对下或动植物），不能用于“给我”。",
+        "en": "「やる」, like 「あげる」, gives outward (to inferiors, plants, animals), never to me."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#1"
+    ],
+    "difficulty": 1,
+    "stem": "私は 先生（　）辞書を もらいました。",
+    "options": [
+      "に",
+      "が",
+      "を",
+      "へ"
+    ],
+    "answer": 0,
+    "full": "私は 先生に 辞書を もらいました。",
+    "kj": "私は先生に辞書をもらいました。",
+    "tr": {
+      "zh": "我从老师那里得到了一本辞典。",
+      "en": "I got a dictionary from my teacher."
+    },
+    "why": {
+      "zh": "线索：主语是「私は」，句尾是「もらいました」，空格前是给我辞典的老师。\n规则：「もらう」的主语是收东西的人，给的人用「に」（也可以用「から」）：先生に もらう。",
+      "en": "Clue: The subject is 「私は」, the sentence ends in 「もらいました」, and the blank follows the teacher who gave the dictionary.\nRule: With 「もらう」 the subject is the receiver, and the giver takes 「に」 (or 「から」): 先生に もらう."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「が」会让老师变成主语，可主语已经是「私は」。",
+        "en": "「が」 would make the teacher the subject, but 「私は」 already is."
+      },
+      {
+        "zh": "后面已经有「辞書を」，不能再用「を」标记人。",
+        "en": "「辞書を」 is already the object; the person can't take 「を」 too."
+      },
+      {
+        "zh": "「へ」表示方向（去……），不能标记东西从谁那里来。",
+        "en": "「へ」 marks direction toward something, not where a gift comes from."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-003",
+    "type": "narabe",
+    "refs": [
+      "lesson20#1"
+    ],
+    "difficulty": 1,
+    "stem": "これは 入学の お祝いに [★] [_] [_] [_]。",
+    "options": [
+      "時計",
+      "父が",
+      "です",
+      "くれた"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "これは 入学の お祝いに 父が くれた 時計です。",
+    "kj": "これは入学のお祝いに父がくれた時計です。",
+    "tr": {
+      "zh": "这是爸爸送我的入学贺礼手表。",
+      "en": "This is the watch my father gave me to celebrate my starting school."
+    },
+    "why": {
+      "zh": "线索：句子是「これは 〜です」，碎片里只有「時計」是名词，「父が くれた」可以修饰它。\n怎么排：「父が」和「くれた」连成“爸爸给我的”；这块修饰名词「時計」，放在它前面；「です」放最后。顺序：父が → くれた → 時計 → です，★ 是「父が」。\n容易错：照中文“这是……的手表”先放「時計」。日语的修饰语在名词前面：「父が くれた 時計」。",
+      "en": "Clue: The frame is 「これは 〜です」; 「時計」 is the only noun among the pieces, and 「父が くれた」 can describe it.\nOrder: 「父が」 and 「くれた」 join as \"that my father gave me\"; this phrase describes the noun 「時計」 and goes before it; 「です」 goes last: 父が → くれた → 時計 → です. The ★ is 「父が」.\nTrap: Putting 「時計」 first. In Japanese the describing phrase comes before the noun: 「父が くれた 時計」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n4-l20-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#2"
+    ],
+    "difficulty": 2,
+    "stem": "A「その 本、どうしたんですか。」\nB「卒業式の 日に 先生が（　）んです。」",
+    "options": [
+      "くださった",
+      "いただいた",
+      "さしあげた",
+      "あげた"
+    ],
+    "okj": [
+      null,
+      null,
+      "差し上げた",
+      null
+    ],
+    "answer": 0,
+    "full": "A「その 本、どうしたんですか。」 B「卒業式の 日に 先生が くださったんです。」",
+    "kj": "A「その本、どうしたんですか。」\nB「卒業式の日に先生がくださったんです。」",
+    "tr": {
+      "zh": "A：那本书是怎么来的？ B：是毕业典礼那天老师送给我的。",
+      "en": "A: Where did you get that book? B: My teacher gave it to me on graduation day."
+    },
+    "why": {
+      "zh": "线索：书现在在 B 手上，「先生が」是给的人，收的是 B（我）。\n规则：长辈、上级给我东西，用「くれる」的尊敬语「くださる」：先生が くださった。",
+      "en": "Clue: B now has the book; 「先生が」 is the giver, and the receiver is B (me).\nRule: When a superior or elder gives something to me, use 「くださる」, the honorific of 「くれる」: 先生が くださった."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「いただく」的主语是接受方（我），「先生がいただいた」变成“老师收到了”，书就不会在 B 手上。",
+        "en": "「いただく」 takes the receiver as subject; 「先生がいただいた」 would mean the teacher received it."
+      },
+      {
+        "zh": "「さしあげる」是我给长辈，主语是我，不能说「先生がさしあげた」来表示给我。",
+        "en": "「さしあげる」 is me giving to a superior; it can't describe the teacher giving to me."
+      },
+      {
+        "zh": "「あげる」是给出去，不能用在“老师给我”。",
+        "en": "「あげる」 gives outward; it can't mean the teacher gave it to me."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#2"
+    ],
+    "difficulty": 2,
+    "stem": "先生の 誕生日に、クラスの みんなで お金を 出して、先生に 花を（　）。",
+    "options": [
+      "さしあげました",
+      "くださいました",
+      "くれました",
+      "いただきました"
+    ],
+    "okj": [
+      "差し上げました",
+      null,
+      null,
+      null
+    ],
+    "answer": 0,
+    "full": "先生の 誕生日に、クラスの みんなで お金を 出して、先生に 花を さしあげました。",
+    "kj": "先生の誕生日に、クラスのみんなでお金を出して、先生に花を差し上げました。",
+    "tr": {
+      "zh": "老师生日那天，全班同学凑钱送了老师花。",
+      "en": "On our teacher's birthday, the whole class chipped in and gave her flowers."
+    },
+    "why": {
+      "zh": "线索：「クラスの みんなで お金を 出して」（全班凑钱），「先生に」是收花的人：我方给老师。\n规则：我方给长辈、上级东西，用「あげる」的谦让语「さしあげる」：先生に 花を さしあげる。",
+      "en": "Clue: 「クラスの みんなで お金を 出して」 (the whole class chipped in), and 「先生に」 receives the flowers: my side is giving to the teacher.\nRule: When my side gives something to a superior or elder, use 「さしあげる」, the humble form of 「あげる」: 先生に 花を さしあげる."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「くださる」是长辈给我方，可这里是我们凑钱送给老师。",
+        "en": "「くださる」 is a superior giving to my side, but we're the ones giving."
+      },
+      {
+        "zh": "「くれる」是别人给我方，方向反了。",
+        "en": "「くれる」 is someone giving to my side — the wrong direction."
+      },
+      {
+        "zh": "「いただく」是我方从长辈那里收到；我们凑了钱，是送花的一方。",
+        "en": "「いただく」 is receiving from a superior; we pooled money, so we're the givers."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-006",
+    "type": "narabe",
+    "refs": [
+      "lesson20#2",
+      "lesson20#3"
+    ],
+    "difficulty": 2,
+    "stem": "これは 先生に [_] [★] [_] [_]。",
+    "options": [
+      "です",
+      "手紙",
+      "書いて",
+      "いただいた"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "これは 先生に 書いて いただいた 手紙です。",
+    "kj": "これは先生に書いていただいた手紙です。",
+    "tr": {
+      "zh": "这是老师为我写的信。",
+      "en": "This is a letter my teacher kindly wrote for me."
+    },
+    "why": {
+      "zh": "线索：「先生に」加碎片「書いて」「いただいた」，是「先生に 〜て いただく」（请老师为我做）；「です」放句尾。\n怎么排：「書いて」和「いただいた」先连成「書いて いただいた」；这块修饰名词「手紙」，放在它前面；「手紙」后面接「です」。顺序：書いて → いただいた → 手紙 → です，★ 是「いただいた」。",
+      "en": "Clue: 「先生に」 plus the pieces 「書いて」 and 「いただいた」 is 「先生に 〜て いただく」 (have the teacher kindly do it for me); 「です」 goes last.\nOrder: 「書いて」 and 「いただいた」 join first as 「書いて いただいた」; this phrase describes the noun 「手紙」 and goes before it; 「手紙」 is followed by 「です」: 書いて → いただいた → 手紙 → です. The ★ is 「いただいた」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n4-l20-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「重そうですね。荷物を 持って（　）。」\nB「ありがとうございます。助かります。」",
+    "options": [
+      "あげましょうか",
+      "もらえますか",
+      "くれますか",
+      "ください"
+    ],
+    "answer": 0,
+    "full": "A「重そうですね。荷物を 持って あげましょうか。」 B「ありがとうございます。助かります。」",
+    "kj": "A「重そうですね。荷物を持ってあげましょうか。」\nB「ありがとうございます。助かります。」",
+    "tr": {
+      "zh": "A：看起来很重啊。要我帮你拿行李吗？ B：谢谢，帮大忙了。",
+      "en": "A: That looks heavy. Shall I carry your bag for you? B: Thank you, that helps a lot."
+    },
+    "why": {
+      "zh": "线索：A 先说「重そうですね」（看起来很重），B 回答「ありがとうございます。助かります」：A 是在主动提出帮忙。\n规则：主动提出为对方做某事，用「〜て あげましょうか」（要我帮你……吗）。",
+      "en": "Clue: A first says 「重そうですね」 (that looks heavy), and B replies 「ありがとうございます。助かります」 — A is offering to help.\nRule: Offering to do something for the other person is 「〜て あげましょうか」 (shall I … for you?)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「持ってもらえますか」是请 B 帮 A 拿，B 不会回答“谢谢，帮大忙了”。",
+        "en": "「持ってもらえますか」 asks B to carry it; B wouldn't reply with thanks."
+      },
+      {
+        "zh": "「持ってくれますか」也是请 B 帮忙，和 B 的道谢对不上。",
+        "en": "「持ってくれますか」 is also a request to B, which doesn't match B's thanks."
+      },
+      {
+        "zh": "「持ってください」是请 B 拿，不是 A 主动帮忙。",
+        "en": "「持ってください」 tells B to carry it — not an offer of help."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#3"
+    ],
+    "difficulty": 2,
+    "stem": "きのう 美容院で 美容師さんに 髪を 切って（　）。短く なって、気持ちが いいです。",
+    "options": [
+      "もらいました",
+      "くれました",
+      "あげました",
+      "いました"
+    ],
+    "answer": 0,
+    "full": "きのう 美容院で 美容師さんに 髪を 切って もらいました。短く なって、気持ちが いいです。",
+    "kj": "昨日美容院で美容師さんに髪を切ってもらいました。短くなって、気持ちがいいです。",
+    "tr": {
+      "zh": "昨天在美发店请美发师剪了头发。变短了，很舒服。",
+      "en": "Yesterday I had my hair cut by the stylist at the salon. It's short now and feels great."
+    },
+    "why": {
+      "zh": "线索：「美容師さんに」，剪头发的是美发师，头发变短、觉得舒服的是没写出来的我。\n规则：请别人为我做某事，主语是我，做事的人用「に」：「人に 〜て もらう」。花钱请人服务（剪发、修车）也常用「〜て もらう」。",
+      "en": "Clue: 「美容師さんに」 — the stylist did the cutting, and the unstated \"I\" is the one whose hair is now short and feels good.\nRule: Having someone do something for me makes me the subject, with the doer marked by 「に」: 「person に 〜て もらう」. Paid services (a haircut, a car repair) usually use 「〜て もらう」 too."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「くれる」的给予方用「が」或「は」（美容師さんが切ってくれた），不用「に」；这里是「美容師さんに」。",
+        "en": "With 「くれる」 the giver takes が or は (美容師さんが切ってくれた), not 「に」 as here."
+      },
+      {
+        "zh": "「美容師さんに切ってあげた」是“我给美发师剪头发”，和“（我的头发）变短了很舒服”不合。",
+        "en": "「美容師さんに切ってあげた」 would mean I cut the stylist's hair — not why my hair is short."
+      },
+      {
+        "zh": "「切っていました」是“正在剪”，「美容師さんに」接不上。",
+        "en": "「切っていました」 (was cutting) doesn't fit 「美容師さんに」."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-009",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#3"
+    ],
+    "difficulty": 2,
+    "stem": "道に 迷って いたら、知らない 人が 駅まで 連れて 行って（　）。",
+    "options": [
+      "くれました",
+      "もらいました",
+      "あげました",
+      "ください"
+    ],
+    "answer": 0,
+    "full": "道に 迷って いたら、知らない 人が 駅まで 連れて 行って くれました。",
+    "kj": "道に迷っていたら、知らない人が駅まで連れて行ってくれました。",
+    "tr": {
+      "zh": "我迷路的时候，一位陌生人把我带到了车站。",
+      "en": "When I was lost, a stranger took me to the station."
+    },
+    "why": {
+      "zh": "线索：「知らない 人が」是做事的人，受益的是迷路的我。\n规则：别人为我做某事，做事的人当主语，用「〜て くれる」：知らない 人が 連れて 行って くれた。",
+      "en": "Clue: 「知らない 人が」 is the one who acted, and the one helped is me, who was lost.\nRule: When someone does something for me with the doer as subject, use 「〜て くれる」: 知らない 人が 連れて 行って くれた."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「もらう」的主语是受益人（我），「知らない人が〜もらいました」主语不对。",
+        "en": "With 「もらう」 the beneficiary (me) is the subject; 「知らない人が」 doesn't fit."
+      },
+      {
+        "zh": "「あげる」是为别人做，陌生人帮的是我，方向反了。",
+        "en": "「あげる」 is doing for others; the stranger helped me, so it's the wrong direction."
+      },
+      {
+        "zh": "「ください」是请求，不能用来叙述已经发生的事。",
+        "en": "「ください」 is a request; it can't narrate what happened."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-010",
+    "type": "narabe",
+    "refs": [
+      "lesson20#3"
+    ],
+    "difficulty": 2,
+    "stem": "友達に [_] [_] [★] [_]。",
+    "options": [
+      "上手に なりました",
+      "教えて",
+      "日本語を",
+      "もらって"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "友達に 日本語を 教えて もらって 上手に なりました。",
+    "kj": "友達に日本語を教えてもらって上手になりました。",
+    "tr": {
+      "zh": "请朋友教我日语，我的日语变好了。",
+      "en": "My friend taught me Japanese, and I got better at it."
+    },
+    "why": {
+      "zh": "线索：句首「友達に」，碎片有「教えて」「もらって」，是「人に 〜て もらう」（请别人为我做）。\n怎么排：「教えて」和「もらって」先连成「教えて もらって」；宾语「日本語を」放在「教えて」前面；「もらって」是て形，后面接结果「上手に なりました」。顺序：日本語を → 教えて → もらって → 上手に なりました，★ 是「もらって」。\n容易错：把「上手に なりました」放到前面。它是学了以后的结果，放在最后一格。",
+      "en": "Clue: The sentence starts with 「友達に」, and the pieces include 「教えて」 and 「もらって」 — 「person に 〜て もらう」 (have someone do it for me).\nOrder: 「教えて」 and 「もらって」 join first as 「教えて もらって」; the object 「日本語を」 comes before 「教えて」; 「もらって」 is a て-form, followed by the result 「上手に なりました」: 日本語を → 教えて → もらって → 上手に なりました. The ★ is 「もらって」.\nTrap: Putting 「上手に なりました」 early. It is the result of being taught, so it takes the last slot."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n4-l20-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#4"
+    ],
+    "difficulty": 2,
+    "stem": "A「すみません、写真を 撮って（　）。」\nB「いいですよ。」",
+    "options": [
+      "もらえませんか",
+      "あげませんか",
+      "もらいませんか",
+      "くれましたか"
+    ],
+    "answer": 0,
+    "full": "A「すみません、写真を 撮って もらえませんか。」 B「いいですよ。」",
+    "kj": "A「すみません、写真を撮ってもらえませんか。」\nB「いいですよ。」",
+    "tr": {
+      "zh": "A：不好意思，能帮我拍张照吗？ B：好啊。",
+      "en": "A: Excuse me, could you take a photo for me? B: Sure."
+    },
+    "why": {
+      "zh": "线索：开头是「すみません」，B 回答「いいですよ」（好啊）：A 在请陌生人帮忙。\n规则：客气地请别人为我做，用「〜て もらえませんか」：「もらう」的可能形「もらえる」加否定疑问（能不能请你……）。",
+      "en": "Clue: It starts with 「すみません」 and B answers 「いいですよ」 (sure): A is asking a stranger for help.\nRule: A polite request for someone to do something for me is 「〜て もらえませんか」: the potential of もらう, 「もらえる」, as a negative question (could you …?)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「あげませんか」是提议“为别人做”，不是请对方帮我。",
+        "en": "「あげませんか」 suggests doing something for someone else, not asking for help."
+      },
+      {
+        "zh": "「もらいませんか」是邀请“要不要一起请人拍”，请求要用可能形「もらえませんか」。",
+        "en": "「もらいませんか」 is an invitation; a request needs the potential 「もらえませんか」."
+      },
+      {
+        "zh": "「くれましたか」是问过去的事，B 不会回答「いいですよ」。",
+        "en": "「くれましたか」 asks about the past; 「いいですよ」 doesn't answer it."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-012",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#4"
+    ],
+    "difficulty": 1,
+    "stem": "A「ねえ、この 箱を 運ぶの、ちょっと 手伝って（　）？」\nB「うん、いいよ。」",
+    "options": [
+      "くれない",
+      "もらった",
+      "あげなかった",
+      "くれなかった"
+    ],
+    "answer": 0,
+    "full": "A「ねえ、この 箱を 運ぶの、ちょっと 手伝って くれない？」 B「うん、いいよ。」",
+    "kj": "A「ねえ、この箱を運ぶの、ちょっと手伝ってくれない？」\nB「うん、いいよ。」",
+    "tr": {
+      "zh": "A：喂，能帮我搬一下这个箱子吗？ B：嗯，好啊。",
+      "en": "A: Hey, could you help me carry this box? B: Sure."
+    },
+    "why": {
+      "zh": "线索：「ねえ」「ちょっと」是朋友间的随意说法，B 回答「うん、いいよ」：A 在请 B 现在帮忙。\n规则：朋友之间请对方为我做，用简体的「〜て くれない？」（能帮我……吗）。请求说的是接下来的事，用「くれない」，不用过去形「くれなかった」。",
+      "en": "Clue: 「ねえ」 and 「ちょっと」 are casual talk between friends, and B answers 「うん、いいよ」: A is asking B for help now.\nRule: Between friends, asking someone to do something for me is the plain-form 「〜て くれない？」 (could you …?). A request is about what comes next, so it's 「くれない」, not the past 「くれなかった」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「手伝ってもらった？」是问过去“你请人帮忙了吗”，B 不会回答「うん、いいよ」。",
+        "en": "「手伝ってもらった？」 asks whether B got help; 「うん、いいよ」 doesn't answer that."
+      },
+      {
+        "zh": "「あげなかった？」是问过去“你没帮（别人）吗”，B 不会回答「うん、いいよ」。",
+        "en": "「あげなかった？」 asks whether B didn't help someone; 「うん、いいよ」 doesn't answer that."
+      },
+      {
+        "zh": "「くれなかった？」是过去时，问“你没帮我吗”，不是现在的请求。",
+        "en": "「くれなかった？」 is past tense — not a request for now."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-013",
+    "type": "narabe",
+    "refs": [
+      "lesson20#4"
+    ],
+    "difficulty": 2,
+    "stem": "すみません、駅までの [★] [_] [_] [_] か。",
+    "options": [
+      "いただけ",
+      "ません",
+      "行き方を",
+      "教えて"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "すみません、駅までの 行き方を 教えて いただけませんか。",
+    "kj": "すみません、駅までの行き方を教えていただけませんか。",
+    "tr": {
+      "zh": "不好意思，能告诉我去车站怎么走吗？",
+      "en": "Excuse me, could you tell me how to get to the station?"
+    },
+    "why": {
+      "zh": "线索：「すみません」开头、「か」结尾，碎片「教えて」「いただけ」「ません」组成最礼貌的请求「〜て いただけませんか」。\n怎么排：「いただけ」＋「ません」接句尾「か」；「教えて」在「いただけ」前面；「行き方を」是「教えて」的宾语。顺序：行き方を → 教えて → いただけ → ません，★ 是「行き方を」。\n容易错：「駅までの」的「の」后面要接名词，碎片里只有「行き方を」能接上，所以它在第一格。",
+      "en": "Clue: It opens with 「すみません」 and ends with 「か」, and the pieces 「教えて」「いただけ」「ません」 make the most polite request, 「〜て いただけませんか」.\nOrder: 「いただけ」 ＋ 「ません」 come before the final 「か」; 「教えて」 goes before 「いただけ」; 「行き方を」 is the object of 「教えて」: 行き方を → 教えて → いただけ → ません. The ★ is 「行き方を」.\nTrap: The 「の」 in 「駅までの」 must be followed by a noun, and only 「行き方を」 fits, so it takes the first slot."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n4-l20-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#5"
+    ],
+    "difficulty": 2,
+    "stem": "母は 隣の 人に りんごを（　）。隣の 人は「ありがとうございます」と 言いました。",
+    "options": [
+      "あげました",
+      "くれました",
+      "もらいました",
+      "くださいました"
+    ],
+    "answer": 0,
+    "full": "母は 隣の 人に りんごを あげました。隣の 人は「ありがとうございます」と 言いました。",
+    "kj": "母は隣の人にりんごをあげました。隣の人は「ありがとうございます」と言いました。",
+    "tr": {
+      "zh": "妈妈给了邻居苹果。邻居说了“谢谢”。",
+      "en": "My mother gave the neighbour some apples. The neighbour said “thank you”."
+    },
+    "why": {
+      "zh": "线索：邻居说了「ありがとうございます」，所以苹果是从妈妈到邻居；妈妈是我的家人。\n规则：说授受时，家人算“我方”（うち）。我方给外人东西用「あげる」：母は 隣の 人に あげた。",
+      "en": "Clue: The neighbour says 「ありがとうございます」, so the apples went from mother to the neighbour; mother is my family.\nRule: In giving and receiving, family counts as my side (うち). My side giving to an outsider is 「あげる」: 母は 隣の 人に あげた."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「くれる」是外人给我方；妈妈是我方，给邻居不能用「くれる」。",
+        "en": "「くれる」 is someone giving to my side; mother (my side) giving to a neighbour can't use it."
+      },
+      {
+        "zh": "「もらいました」是妈妈从邻居那里收到，那道谢的就不该是邻居。",
+        "en": "「もらいました」 would mean mother received them — then the neighbour wouldn't be the one saying thanks."
+      },
+      {
+        "zh": "「くださる」是长辈/外人给我方的尊敬说法，而且不能用来抬高自己的妈妈。",
+        "en": "「くださる」 is a superior giving to my side — and you don't use honorifics for your own mother."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-015",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#5"
+    ],
+    "difficulty": 2,
+    "stem": "となりの おばさんが 弟の 宿題を 手伝って（　）。母は おばさんに お礼を 言いました。",
+    "options": [
+      "くれました",
+      "もらいました",
+      "さしあげました",
+      "いただきました"
+    ],
+    "okj": [
+      null,
+      null,
+      "差し上げました",
+      null
+    ],
+    "answer": 0,
+    "full": "となりの おばさんが 弟の 宿題を 手伝って くれました。母は おばさんに お礼を 言いました。",
+    "kj": "隣のおばさんが弟の宿題を手伝ってくれました。母はおばさんにお礼を言いました。",
+    "tr": {
+      "zh": "隔壁的阿姨帮我弟弟做了作业。妈妈向阿姨道了谢。",
+      "en": "The lady next door helped my little brother with his homework. My mother thanked her."
+    },
+    "why": {
+      "zh": "线索：「となりの おばさんが」是做事的人，受益的是弟弟；妈妈还向阿姨道了谢。\n规则：家人算我方（うち）。外人为我方做事，做事的人当主语，用「〜て くれる」：おばさんが 手伝って くれた。",
+      "en": "Clue: 「となりの おばさんが」 is the one who helped, and the one helped is my brother; mother even thanked her.\nRule: Family counts as my side (うち). When an outsider does something for my side, with the doer as subject, use 「〜て くれる」: おばさんが 手伝って くれた."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「もらう」的主语是受益人，「おばさんが〜もらいました」变成阿姨受益了。",
+        "en": "「もらう」 takes the beneficiary as subject; 「おばさんが〜もらいました」 makes the lady the one helped."
+      },
+      {
+        "zh": "「さしあげる」是我方为长辈做，可这里是阿姨帮弟弟，方向反了。",
+        "en": "「さしあげる」 is my side giving to a superior; here the lady helped my brother — the wrong way round."
+      },
+      {
+        "zh": "「いただく」的主语也是受益人，和「おばさんが」不合。",
+        "en": "「いただく」 also takes the beneficiary as subject, so it doesn't fit 「おばさんが」."
+      }
+    ]
+  },
+  {
+    "id": "n4-l20-016",
+    "type": "narabe",
+    "refs": [
+      "lesson20#5",
+      "lesson20#3"
+    ],
+    "difficulty": 2,
+    "stem": "この 写真は 父の 友達が [★] [_] [_] [_]。",
+    "options": [
+      "ものです",
+      "撮って",
+      "結婚式で",
+      "くれた"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "この 写真は 父の 友達が 結婚式で 撮って くれた ものです。",
+    "kj": "この写真は父の友達が結婚式で撮ってくれたものです。",
+    "tr": {
+      "zh": "这张照片是爸爸的朋友在婚礼上帮我们拍的。",
+      "en": "This photo is one my father's friend took for us at the wedding."
+    },
+    "why": {
+      "zh": "线索：「父の 友達が」加碎片「撮って」「くれた」：外人为我方（爸爸、我们家）做事用「〜て くれる」。\n怎么排：「撮って」和「くれた」先连成「撮って くれた」；这块修饰「ものです」（……的东西），放在它前面；地点「結婚式で」放在动词「撮って」前面。顺序：結婚式で → 撮って → くれた → ものです，★ 是「結婚式で」。\n容易错：把「結婚式で」放到「ものです」前面。「で」是动作的地点，要放在动词「撮って」前面。",
+      "en": "Clue: 「父の 友達が」 plus the pieces 「撮って」 and 「くれた」: an outsider doing something for my side (father, our family) is 「〜て くれる」.\nOrder: 「撮って」 and 「くれた」 join first as 「撮って くれた」; this phrase describes 「ものです」 (a thing that …) and goes before it; the place 「結婚式で」 comes before the verb 「撮って」: 結婚式で → 撮って → くれた → ものです. The ★ is 「結婚式で」.\nTrap: Putting 「結婚式で」 right before 「ものです」. 「で」 marks where the action happened, so it goes before the verb 「撮って」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  }
+]

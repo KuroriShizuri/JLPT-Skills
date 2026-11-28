@@ -1,0 +1,2352 @@
+[
+  {
+    "id": "n2-mg-502",
+    "type": "youhou",
+    "refs": [
+      "lesson69#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<交渉>>",
+    "options": [
+      "給料を上げてもらえるよう、会社と交渉した。",
+      "道に迷ったので、近くの人に駅への行き方を交渉した。",
+      "久しぶりに会った友達と、昔の話を交渉して楽しんだ。",
+      "医者に交渉してもらったら、ただの風邪だと言われた。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "交渉：为达成协议而与对方商谈。正确句：为了让公司给我加薪，我和公司进行了交涉。",
+      "en": "交渉: negotiating to reach an agreement. Correct: I negotiated with the company to get a pay rise."
+    },
+    "why": {
+      "zh": "线索：正确句里有谈判对象「会社と」，目的是加薪，双方要谈条件。\n词义：「交渉」（こうしょう）＝为达成协议和对方谈判，用「〜と交渉する」，常说「値段を交渉する」「賃上げ交渉」。",
+      "en": "Clue: the right sentence has a party to deal with, 「会社と」, and a goal, a pay rise — terms to bargain over.\nMeaning: 「交渉」 (こうしょう) is negotiating to reach an agreement, 「〜と交渉する」: 「値段を交渉する」, 「賃上げ交渉」 (wage talks)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "问路是「尋ねた」「聞いた」。",
+        "en": "Asking the way is 「尋ねた」 or 「聞いた」."
+      },
+      {
+        "zh": "和朋友聊往事是「話して」，不是谈判。",
+        "en": "Chatting about old times is 「話して」, not negotiating."
+      },
+      {
+        "zh": "看病是「診察して」「診て」。",
+        "en": "Being examined by a doctor is 「診察して」 or 「診て」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-572",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<経過>>",
+    "options": [
+      "手術から一週間が経過して、ようやく自分で歩けるようになった。",
+      "彼女は留学の経過を生かして、今は通訳の仕事をしている。",
+      "この細い道を経過すると、駅まで五分ほど早く着ける。",
+      "ケーキを作るとき、経過を一つ間違えて、うまくふくらまなかった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "経過：（时间）经过、流逝；事情的进展。正确句：手术过了一周，终于能自己走路了。",
+      "en": "経過: time passing; the course of events. Correct: A week after the operation, I could finally walk on my own."
+    },
+    "why": {
+      "zh": "线索：正确句里是「一週間が経過して」——时间过去了。\n词义：「経過」（けいか）＝时间的流逝或事情的进展，常说「時間が経過する」「〜年が経過した」「経過を見る」「経過報告」。",
+      "en": "Clue: the right sentence has 「一週間が経過して」 — a span of time going by.\nMeaning: 「経過」 (けいか) is time elapsing or how something progresses: 「時間が経過する」, 「〜年が経過した」, 「経過を見る」, 「経過報告」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "留学获得的是「経験」，应说「留学の経験を生かして」。",
+        "en": "What study abroad gives you is 「経験」: 「留学の経験を生かして」."
+      },
+      {
+        "zh": "走某条路应说「通る」或「通って行く」，「経過」不用于走道路。",
+        "en": "Taking a road is 「通る」; 「経過」 isn't used for going along a road."
+      },
+      {
+        "zh": "做蛋糕的步骤是「手順」，应说「手順を一つ間違えて」。",
+        "en": "The steps of a recipe are 「手順」: 「手順を一つ間違えて」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-573",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<区切り>>",
+    "options": [
+      "仕事がひと区切りついたら、少しコーヒーでも飲みに行こう。",
+      "申し込みの区切りは今月末なので、早めに書類を出してください。",
+      "彼とは小学校からの区切りで、今でも月に一度は会っている。",
+      "この薬は一日三回、食事の区切りに水で飲んでください。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "区切り：段落、告一段落的地方。正确句：等工作告一段落，去喝杯咖啡吧。",
+      "en": "区切り: a break, a natural stopping point. Correct: Once I've got to a stopping point in my work, let's go for a coffee."
+    },
+    "why": {
+      "zh": "线索：正确句里是「ひと区切りつく」——事情做到一个可以停下来的段落。\n词义：「区切り」（くぎり）＝段落、分界，常说「ひと区切りつく」「区切りをつける」「区切りのいいところで」。",
+      "en": "Clue: the right sentence has 「ひと区切りつく」 — reaching a point where one can pause.\nMeaning: 「区切り」 (くぎり) is a break or dividing point: 「ひと区切りつく」, 「区切りをつける」, 「区切りのいいところで」 (at a good place to stop)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "报名的截止日期是「締め切り」，应说「申し込みの締め切り」。",
+        "en": "A deadline is 「締め切り」: 「申し込みの締め切り」."
+      },
+      {
+        "zh": "从小学就认识是「付き合い」，应说「小学校からの付き合い」。",
+        "en": "A long friendship is 「付き合い」: 「小学校からの付き合い」."
+      },
+      {
+        "zh": "吃药的时间应说「食後に」或「食事の間に」，没有「食事の区切り」。",
+        "en": "Medicine timing is 「食後に」 or 「食間に」; 「食事の区切り」 isn't said."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-505",
+    "type": "youhou",
+    "refs": [
+      "lesson69#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<方針>>",
+    "options": [
+      "新しい社長は、海外での事業を広げる方針を発表した。",
+      "台風の方針が急に東へ変わって、東京には来ないらしい。",
+      "説明書の方針に従って、本棚を組み立てた。",
+      "地図を見ながら、駅の方針に向かって歩いた。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "方針：（组织、个人）今后行事的方向、原则。正确句：新社长发布了扩大海外业务的方针。",
+      "en": "方針: the policy or course an organisation sets. Correct: The new president announced a policy of expanding business overseas."
+    },
+    "why": {
+      "zh": "线索：正确句里新社长「発表した」的是扩大海外业务这一今后的方向。\n词义：「方針」（ほうしん）＝组织或个人今后行事的方向、原则，常说「方針を立てる」「方針を決める」「教育方針」。",
+      "en": "Clue: in the right sentence what the new president 「発表した」 is the course the company will take — expanding overseas.\nMeaning: 「方針」 (ほうしん) is the policy or line an organisation or person follows: 「方針を立てる」, 「方針を決める」, 「教育方針」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "台风的路线是「進路」；「方針」是组织、人的行动方针。",
+        "en": "A typhoon's course is its 「進路」; 「方針」 is a policy of a person or organization."
+      },
+      {
+        "zh": "说明书上的步骤是「手順」，不是「方針」。",
+        "en": "Steps in instructions are 「手順」, not 「方針」."
+      },
+      {
+        "zh": "朝某处走是「方向」「方角」；「方針」不表示物理方向。",
+        "en": "Walking toward somewhere is 「方向」/「方角」; 「方針」 isn't a physical direction."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-506",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<中断>>",
+    "options": [
+      "激しい雨のため、試合は一時中断された。",
+      "雨が強くなりそうなので、明日の遠足は中断することにした。",
+      "信号のない所で道路を中断するのは危険だ。",
+      "彼は家族との関係を中断して、一人で暮らしている。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "中断：进行中的事情中途停下。正确句：因为大雨，比赛一度中断。",
+      "en": "中断: something in progress stopping partway. Correct: Because of the heavy rain, the match was suspended for a while."
+    },
+    "why": {
+      "zh": "线索：正确句里比赛已经在进行，因大雨「一時」停下，之后还可以继续。\n词义：「中断」（ちゅうだん）＝进行中的事中途停下，可说「試合が中断する」也可说「作業を中断する」；还没开始就取消多用「中止」（ちゅうし）。",
+      "en": "Clue: in the right sentence the match is already under way and stops 「一時」 for the heavy rain — it can resume.\nMeaning: 「中断」 (ちゅうだん) is something in progress stopping partway, both 「試合が中断する」 and 「作業を中断する」. Calling something off before it starts is usually 「中止」 (ちゅうし)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "还没开始的活动取消是「中止」；「中断」是进行中途暂停。",
+        "en": "Calling off an event that hasn't started is 「中止」; 「中断」 is stopping something midway."
+      },
+      {
+        "zh": "横穿马路是「横断する」。",
+        "en": "Crossing a road is 「横断する」."
+      },
+      {
+        "zh": "断绝关系是「断つ」「絶つ」，不说「中断」。",
+        "en": "Cutting off ties is 「断つ／絶つ」, not 「中断」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-507",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<辞退>>",
+    "options": [
+      "体調が悪かったので、大会への出場を辞退した。",
+      "手術から一週間で、祖父は病院を辞退した。",
+      "業績が悪化したため、その会社は海外市場から辞退した。",
+      "父は六十五歳で、長年勤めた会社を辞退した。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "辞退：推辞、谢绝（别人给的资格、邀请等）。正确句：因为身体不好，谢绝了比赛的出场资格。",
+      "en": "辞退: declining something offered (a place, an invitation). Correct: I wasn't well, so I withdrew from the tournament."
+    },
+    "why": {
+      "zh": "线索：正确句里放弃的是「大会への出場」这一已经得到的资格。\n词义：「辞退」（じたい）＝谢绝别人给的资格、奖项、邀请等，常说「出場を辞退する」「受賞を辞退する」「内定を辞退する」。",
+      "en": "Clue: in the right sentence what is given up is 「大会への出場」, a place already offered.\nMeaning: 「辞退」 (じたい) is declining something offered — a place, an award, an invitation: 「出場を辞退する」, 「受賞を辞退する」, 「内定を辞退する」 (turn down a job offer)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "出院是「退院」；「辞退」是谢绝邀请、资格等。",
+        "en": "Leaving hospital is 「退院」; 「辞退」 is declining an offer or entitlement."
+      },
+      {
+        "zh": "从市场撤出是「撤退」，不是「辞退」。",
+        "en": "Pulling out of a market is 「撤退」, not 「辞退」."
+      },
+      {
+        "zh": "退休、辞职是「退職した」「辞めた」，不说「会社を辞退」。",
+        "en": "Retiring is 「退職した」 or 「辞めた」; 「会社を辞退」 isn't said."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-508",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<生じる>>",
+    "options": [
+      "説明が足りなかったため、二人の間に誤解が生じた。",
+      "姉に女の子が生じて、私はおばになった。",
+      "この工場では、太陽の光を使って電気を生じている。",
+      "このドラマには、有名な俳優が何人も生じている。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "生じる：（问题、误会、变化等）产生、发生。正确句：因为说明不够，两人之间产生了误会。",
+      "en": "生じる: (a problem, misunderstanding, change) arising. Correct: Because the explanation was too short, a misunderstanding arose between the two."
+    },
+    "why": {
+      "zh": "线索：正确句的主语是「誤解」，因说明不足在两人之间产生，用「〜が生じる」。\n词义：「生じる」（しょうじる）＝问题、误会、变化等产生，多作自动词，多用于书面，常说「問題が生じる」「疑問が生じる」。",
+      "en": "Clue: the subject in the right sentence is 「誤解」, arising between two people, in 「〜が生じる」.\nMeaning: 「生じる」 (しょうじる) is (a problem, misunderstanding, change) arising — usually intransitive, mostly written: 「問題が生じる」, 「疑問が生じる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "生孩子是「生まれて」。",
+        "en": "A baby being born is 「生まれて」."
+      },
+      {
+        "zh": "「生じる」多作自动词（他动用法如「熱を生じる」很少见），工厂发电要说「発電する」「電気を起こす」。",
+        "en": "「生じる」 is usually intransitive (a transitive use like 「熱を生じる」 is rare); a plant generating power is 「発電する」/「電気を起こす」."
+      },
+      {
+        "zh": "演员参演是「出演」，不说「生じる」。",
+        "en": "Actors appearing in a drama is 「出演」, not 「生じる」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-574",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<薄める>>",
+    "options": [
+      "このジュースは濃いので、水で薄めてから飲んでください。",
+      "ダイエットのために、毎日の食事の量を少しずつ薄めている。",
+      "テレビの音がうるさいと言われたので、音量を薄めた。",
+      "かばんが重かったので、中身を半分ほど薄めてから出かけた。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "薄める：（加水等）稀释，把浓度调淡。正确句：这果汁很浓，请兑水冲淡后再喝。",
+      "en": "薄める: to dilute, make weaker (with water etc.). Correct: This juice is strong, so dilute it with water before drinking."
+    },
+    "why": {
+      "zh": "线索：正确句里是「濃いので、水で薄めて」——加水把浓的东西冲淡。\n词义：「薄める」（うすめる）＝稀释、冲淡（浓度、味道），常说「水で薄める」「味を薄める」；只用于液体的浓度，不表示量的减少。\n辨析：减少数量、降低音量都不用「薄める」，而用「減らす」「下げる」。",
+      "en": "Clue: the right sentence has 「濃いので、水で薄めて」 — adding water to weaken something strong.\nMeaning: 「薄める」 (うすめる) is to dilute, weaken (a concentration, a flavour): 「水で薄める」, 「味を薄める」; it's about strength, not reducing an amount.\nContrast: cutting an amount or the volume is 「減らす」 or 「下げる」, not 「薄める」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "减少饭量应说「量を減らしている」。",
+        "en": "Cutting down how much you eat is 「量を減らしている」."
+      },
+      {
+        "zh": "调低音量应说「音量を下げた」或「小さくした」。",
+        "en": "Turning the volume down is 「音量を下げた」 or 「小さくした」."
+      },
+      {
+        "zh": "减少包里的东西应说「中身を減らしてから」。",
+        "en": "Taking things out of a bag is 「中身を減らしてから」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-510",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<円満>>",
+    "options": [
+      "二人はよく話し合い、問題を円満に解決した。",
+      "今夜は月が円満で、とてもきれいだ。",
+      "このケーキは円満な形をしていてかわいい。",
+      "旅行のお金は円満にあるので、心配しなくていい。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "円満：圆满、和睦，没有纠纷。正确句：两人好好商量，圆满解决了问题。",
+      "en": "円満: amicable, without friction. Correct: The two talked it over and settled the problem amicably."
+    },
+    "why": {
+      "zh": "线索：正确句里两人好好商量，「円満に」修饰「解決した」，指没有闹翻、和和气气地解决。\n词义：「円満」（えんまん）＝关系或解决方式和睦、没有纠纷，常说「円満な家庭」「円満に解決する」；比中文“圆满”更偏“和睦”。",
+      "en": "Clue: in the right sentence the two talk it over and 「円満に」 describes how they 「解決した」 — without falling out.\nMeaning: 「円満」 (えんまん) is harmonious, free of friction, of relationships or settlements: 「円満な家庭」, 「円満に解決する」. The core idea is harmony, not perfection."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "月亮圆是「まん丸」或「満月」。",
+        "en": "A full round moon is 「まん丸」 or 「満月」."
+      },
+      {
+        "zh": "形状圆是「丸い」。",
+        "en": "A round shape is 「丸い」."
+      },
+      {
+        "zh": "钱足够是「十分に」。",
+        "en": "Having enough money is 「十分に」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-511",
+    "type": "youhou",
+    "difficulty": 1,
+    "stem": "<<上達>>",
+    "options": [
+      "毎日練習したおかげで、ピアノがずいぶん上達した。",
+      "物価が上達して、生活が苦しくなった。",
+      "新しい商品がよく売れて、会社の業績が大きく上達した。",
+      "彼は努力を重ねて、部長に上達した。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "上達：技艺、能力进步。正确句：多亏每天练习，钢琴进步了很多。",
+      "en": "上達: getting better at a skill. Correct: Thanks to daily practice, my piano playing has improved a lot."
+    },
+    "why": {
+      "zh": "线索：正确句里进步的是「ピアノ」这种靠练习掌握的技能，原因是每天练习。\n词义：「上達」（じょうたつ）＝技艺、本领通过练习变好，常说「日本語が上達する」「料理の腕が上達する」「上達が早い」。",
+      "en": "Clue: in the right sentence what improves is 「ピアノ」, a skill built by daily practice.\nMeaning: 「上達」 (じょうたつ) is getting better at a skill through practice: 「日本語が上達する」, 「料理の腕が上達する」, 「上達が早い」 (pick things up fast)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "物价上涨是「上がって」「上昇して」。",
+        "en": "Prices rising is 「上がって」 or 「上昇して」."
+      },
+      {
+        "zh": "业绩提高是「向上」「上がる」；「上達」只用于技能进步。",
+        "en": "Business results improve with 「向上」/「上がる」; 「上達」 is only for skills."
+      },
+      {
+        "zh": "升职是「昇進した」「なった」。",
+        "en": "Being promoted is 「昇進した」 or 「なった」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-512",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<心当たり>>",
+    "options": [
+      "彼がなぜ怒っているのか、まったく心当たりがない。",
+      "旅行中も、家に残してきた犬のことが心当たりだった。",
+      "困ったときは、いつでも心当たりしてください。",
+      "彼女は心当たりがいい人で、だれにでも優しい。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "心当たり：心里有数、能想到的线索。正确句：他为什么生气，我完全想不出原因。",
+      "en": "心当たり: having some idea (of a cause, a person, a place). Correct: I have no idea at all why he's angry."
+    },
+    "why": {
+      "zh": "线索：正确句是想不出他生气的原因，构成「心当たりがない」。\n词义：「心当たり」（こころあたり）＝对原因、人或去处心里有点线索，常说「心当たりがある／ない」「心当たりを探す」（到可能的地方去找）。",
+      "en": "Clue: the right sentence is about not being able to think why he's angry: 「心当たりがない」.\nMeaning: 「心当たり」 (こころあたり) is having some idea of a cause, a person or a place: 「心当たりがある／ない」, 「心当たりを探す」 (search the likely places)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "惦记、担心是「心配」；「心当たり」是想得到的线索。",
+        "en": "Worrying about something is 「心配」; 「心当たり」 is having an idea of the cause."
+      },
+      {
+        "zh": "找人商量是「相談して」。",
+        "en": "Asking someone for advice is 「相談して」."
+      },
+      {
+        "zh": "待人亲切随和是「人当たりがいい」。",
+        "en": "Being pleasant to deal with is 「人当たりがいい」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-513",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<打ち明ける>>",
+    "options": [
+      "長い間だれにも言えなかった悩みを、親友に打ち明けた。",
+      "来週の旅行の予定について、友人と電話で細かく打ち明けた。",
+      "彼は今、新しい研究に夢中で打ち明けている。",
+      "春の新作は、来月の発表会で初めて打ち明けられる。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "打ち明ける：把隐藏在心里的事坦白说出来。正确句：把长久以来对谁都说不出口的烦恼向好友倾诉了。",
+      "en": "打ち明ける: confiding something you've kept to yourself. Correct: I confided to my best friend a worry I hadn't been able to tell anyone for a long time."
+    },
+    "why": {
+      "zh": "线索：正确句的宾语是长期对谁都说不出口的「悩み」，对象是「親友に」。\n词义：「打ち明ける」（うちあける）＝把藏在心里的事坦白告诉别人，用「人に〜を打ち明ける」，常说「秘密を打ち明ける」「気持ちを打ち明ける」。",
+      "en": "Clue: in the right sentence the object is 「悩み」 kept from everyone for years, told 「親友に」.\nMeaning: 「打ち明ける」 (うちあける) is confiding what you've kept inside, 「人に〜を打ち明ける」: 「秘密を打ち明ける」, 「気持ちを打ち明ける」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "商量安排是「打ち合わせる」；「打ち明ける」是吐露心事、秘密。",
+        "en": "Arranging plans is 「打ち合わせる」; 「打ち明ける」 is confiding a secret or worry."
+      },
+      {
+        "zh": "专心投入是「打ち込む」，不是「打ち明ける」。",
+        "en": "Throwing oneself into work is 「打ち込む」, not 「打ち明ける」."
+      },
+      {
+        "zh": "新产品公开是「発表」「公開」；「打ち明ける」只对人讲秘密心事。",
+        "en": "Unveiling new products is 「発表」/「公開」; 「打ち明ける」 is for confiding to someone."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-514",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<取り組む>>",
+    "options": [
+      "市は、ごみを減らす問題に積極的に取り組んでいる。",
+      "事件のあと、家の周りをたくさんの記者が取り組んでいた。",
+      "雨が降りそうなので、急いで洗濯物を取り組んだ。",
+      "インターネットで、北海道から新鮮なカニを取り組んだ。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "取り組む：认真致力于（问题、工作）。正确句：市政府正在积极致力于减少垃圾的问题。",
+      "en": "取り組む: tackling a problem or task in earnest. Correct: The city is actively tackling the problem of reducing waste."
+    },
+    "why": {
+      "zh": "线索：正确句里「市」面对的是减少垃圾的「問題」，用「〜に取り組む」。\n词义：「取り組む」（とりくむ）＝认真着手解决课题、工作，常说「問題に取り組む」「研究に取り組む」；名词「取り組み」＝努力、举措。",
+      "en": "Clue: in the right sentence 「市」 faces the 「問題」 of cutting waste, in 「〜に取り組む」.\nMeaning: 「取り組む」 (とりくむ) is tackling a task or problem in earnest: 「問題に取り組む」, 「研究に取り組む」. The noun 「取り組み」 is an effort or initiative."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "团团围住是「取り囲む」，不是「取り組む」。",
+        "en": "Surrounding a house is 「取り囲む」, not 「取り組む」."
+      },
+      {
+        "zh": "收衣服是「取り込む」，不是「取り組む」。",
+        "en": "Bringing in the laundry is 「取り込む」, not 「取り組む」."
+      },
+      {
+        "zh": "从远处订购是「取り寄せる」，不是「取り組む」。",
+        "en": "Ordering from far away is 「取り寄せる」, not 「取り組む」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-515",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<なだらか>>",
+    "options": [
+      "この山は坂がなだらかなので、子どもでも登りやすい。",
+      "彼女はなだらかな性格で、怒ったところを見たことがない。",
+      "このスープはなだらかで、とても飲みやすい。",
+      "この布はなだらかで、肌ざわりがいい。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "なだらか：（坡度）平缓。正确句：这座山坡度平缓，连孩子都容易爬。",
+      "en": "なだらか: (of a slope) gentle. Correct: This mountain has gentle slopes, so even children can climb it easily."
+    },
+    "why": {
+      "zh": "线索：正确句形容的是山的「坂」，坡不陡，所以孩子也好爬。\n词义：「なだらか」＝坡度平缓、起伏柔和，用于地形、线条，常说「なだらかな坂」「なだらかな丘」。",
+      "en": "Clue: the right sentence describes the mountain's 「坂」 — not steep, so children can climb it.\nMeaning: 「なだらか」 is gently sloping, softly rolling, of land or lines: 「なだらかな坂」, 「なだらかな丘」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "性格温和是「穏やかな」。",
+        "en": "A mild temperament is 「穏やかな」."
+      },
+      {
+        "zh": "汤口感柔和是「まろやか」。",
+        "en": "A mellow soup is 「まろやか」."
+      },
+      {
+        "zh": "布料光滑是「なめらか」。",
+        "en": "Smooth cloth is 「なめらか」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-516",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<そそっかしい>>",
+    "options": [
+      "弟はそそっかしくて、よく忘れ物をする。",
+      "隣の部屋がそそっかしくて、勉強に集中できない。",
+      "朝は時間がなくて、そそっかしく朝ご飯を食べた。",
+      "兄はそそっかしい性格で、待たされるのが大嫌いだ。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "そそっかしい：冒失、粗心大意。正确句：弟弟很冒失，经常丢三落四。",
+      "en": "そそっかしい: careless, scatterbrained. Correct: My younger brother is scatterbrained and often leaves things behind."
+    },
+    "why": {
+      "zh": "线索：正确句说的是弟弟这个人，后面「よく忘れ物をする」是粗心的表现。\n词义：「そそっかしい」＝冒失、毛手毛脚，做事不沉着容易出错，用来形容人，常说「そそっかしい人」「そそっかしいところがある」。",
+      "en": "Clue: the right sentence describes the younger brother, and 「よく忘れ物をする」 shows the carelessness.\nMeaning: 「そそっかしい」 is hasty and careless, prone to slips — said of people: 「そそっかしい人」, 「そそっかしいところがある」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "隔壁吵是「騒がしくて」「うるさくて」。",
+        "en": "A noisy room next door is 「騒がしくて」 or 「うるさくて」."
+      },
+      {
+        "zh": "匆匆忙忙是「慌ただしく」「せわしなく」；「そそっかしい」指人粗心冒失。",
+        "en": "Eating in a rush is 「慌ただしく」; 「そそっかしい」 describes a careless person."
+      },
+      {
+        "zh": "讨厌等待的急性子是「せっかち」；「そそっかしい」是粗心大意。",
+        "en": "Someone who hates waiting is 「せっかち」; 「そそっかしい」 means careless."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-517",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<しみじみ>>",
+    "options": [
+      "久しぶりに故郷に帰って、家族のありがたさをしみじみ感じた。",
+      "時間をかけて、しみじみ煮込んだスープです。",
+      "彼はしみじみ遅刻するので、みんな困っている。",
+      "赤ちゃんがやっと寝たので、部屋のドアをしみじみ閉めて外に出た。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "しみじみ：深切地、由衷地（感受）。正确句：时隔很久回到故乡，深深感受到了家人的可贵。",
+      "en": "しみじみ: feeling something deeply. Correct: Back home for the first time in ages, I keenly felt how much my family means to me."
+    },
+    "why": {
+      "zh": "线索：正确句后接「感じた」，感受的是家人的可贵，是打心底里的体会。\n词义：「しみじみ」＝深切地、打心底里（感受、回味），常和「感じる」「思う」连用，如「しみじみ思う」「しみじみと語る」。",
+      "en": "Clue: in the right sentence it's followed by 「感じた」 — feeling deep down how precious family is.\nMeaning: 「しみじみ」 is deeply, from the heart (feeling or reflecting), often with 「感じる」 or 「思う」: 「しみじみ思う」, 「しみじみと語る」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "花时间慢慢炖是「じっくり」；「しみじみ」是深切地感受。",
+        "en": "Slow simmering is 「じっくり」; 「しみじみ」 is feeling something deeply."
+      },
+      {
+        "zh": "经常迟到是「しょっちゅう」「たびたび」。",
+        "en": "Often late is 「しょっちゅう」 or 「たびたび」."
+      },
+      {
+        "zh": "轻轻地关门是「そっと」，不是「しみじみ」。",
+        "en": "Closing a door quietly is 「そっと」, not 「しみじみ」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-518",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<いったん>>",
+    "options": [
+      "少し疲れたので、いったん休んでから続けよう。",
+      "彼とはまだいったん会ったことがない。",
+      "姉はいったん料理が上手で、何でも作れる。",
+      "ここから駅までは、歩いていったん十分ぐらいだ。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "いったん：暂且、先（停一下）；一旦。正确句：有点累了，先休息一下再继续吧。",
+      "en": "いったん: for now, for the moment; once. Correct: I'm a bit tired, so let's stop for a moment and then carry on."
+    },
+    "why": {
+      "zh": "线索：正确句是累了「休んでから続けよう」，先停一下，之后再接着做。\n词义：「いったん」（一旦）＝暂且先（之后再继续），如「いったん家に帰る」；「いったん〜たら」＝一旦……就，如「いったん決めたら最後までやる」。",
+      "en": "Clue: the right sentence is 「休んでから続けよう」 — stop for a bit, then carry on.\nMeaning: 「いったん」 (一旦) is for the moment (then resume): 「いったん家に帰る」. 「いったん〜たら」 is once …: 「いったん決めたら最後までやる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "从没见过是「一度も会ったことがない」。",
+        "en": "Never having met is 「一度も会ったことがない」."
+      },
+      {
+        "zh": "“非常擅长”是「とても」。",
+        "en": "\"Very good at\" is 「とても」."
+      },
+      {
+        "zh": "“大约十分钟”是「だいたい」。",
+        "en": "\"About ten minutes\" is 「だいたい」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-519",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<たくましい>>",
+    "options": [
+      "毎日の厳しい練習で、彼はたくましい体になった。",
+      "このコーヒーはたくましくて、飲むと目が覚める。",
+      "一晩中、たくましい雨が降り続いた。",
+      "引っ越しの荷物が、思ったよりたくましくなった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "たくましい：（身体）健壮；（意志）坚强。正确句：经过每天的严格训练，他练出了健壮的身体。",
+      "en": "たくましい: sturdy, robust (body); resilient (spirit). Correct: Daily hard training gave him a strong, sturdy body."
+    },
+    "why": {
+      "zh": "线索：正确句形容的是严格训练后练出的「体」，身体健壮。\n词义：「たくましい」（逞しい）＝身体健壮结实，或精神坚强、有生命力，常说「たくましい体」「たくましく生きる」。",
+      "en": "Clue: the right sentence describes the 「体」 built by hard training — strong and sturdy.\nMeaning: 「たくましい」 (逞しい) is sturdy and strong in body, or tough and resilient in spirit: 「たくましい体」, 「たくましく生きる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "咖啡浓是「濃くて」。",
+        "en": "Strong coffee is 「濃くて」."
+      },
+      {
+        "zh": "雨大是「激しい」。",
+        "en": "Heavy rain is 「激しい」."
+      },
+      {
+        "zh": "行李多是「多く」。",
+        "en": "More luggage is 「多く」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-520",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<普及>>",
+    "options": [
+      "スマートフォンが普及して、だれでも簡単に写真を撮れるようになった。",
+      "地震で壊れた鉄道の普及工事が、やっと終わった。",
+      "冬になってインフルエンザが普及し、市内の多くの学校が休みになった。",
+      "毎日練習して、テニスがずいぶん普及した。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "普及：（技术、产品等）广泛普及到大众。正确句：智能手机普及后，谁都能轻松拍照了。",
+      "en": "普及: (a technology or product) spreading to everyone. Correct: Now that smartphones have spread, anyone can take photos easily."
+    },
+    "why": {
+      "zh": "线索：正确句的主语是「スマートフォン」，普及之后人人都能拍照，说的是在社会上广泛传开。\n词义：「普及」（ふきゅう）＝技术、产品、思想广泛普及到大众，常说「インターネットの普及」「普及率」。",
+      "en": "Clue: the subject of the right sentence is 「スマートフォン」, which spread until everyone could take photos.\nMeaning: 「普及」 (ふきゅう) is a technology, product or idea spreading through society: 「インターネットの普及」, 「普及率」 (penetration rate)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "恢复原状是「復旧」；「普及」是广泛普及。",
+        "en": "Restoring service is 「復旧」; 「普及」 is spreading widely."
+      },
+      {
+        "zh": "疾病蔓延是「流行して」。",
+        "en": "A disease spreading is 「流行して」."
+      },
+      {
+        "zh": "技术进步是「上達した」「上手になった」。",
+        "en": "Getting better at tennis is 「上達した」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-521",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<引退>>",
+    "options": [
+      "その選手は、三十五歳で現役を引退した。",
+      "台風が近づいたので、海岸の住民は高台へ引退した。",
+      "予定が変わって、出発を一日引退した。",
+      "前の車との距離が近すぎたので、少し後ろに引退した。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "引退：（运动员、艺人等）退役、隐退。正确句：那位选手35岁退役了。",
+      "en": "引退: retiring from active life (an athlete, a performer). Correct: That player retired at thirty-five."
+    },
+    "why": {
+      "zh": "线索：正确句的主语是「選手」，宾语是「現役」，说的是从运动员生涯退下来。\n词义：「引退」（いんたい）＝运动员、艺人、政治家等从一线退下来，常说「現役を引退する」「引退試合」；公司员工退休多说「退職」。",
+      "en": "Clue: the right sentence has 「選手」 as subject and 「現役」 as object — leaving active play.\nMeaning: 「引退」 (いんたい) is retiring from the front line (sport, entertainment, politics): 「現役を引退する」, 「引退試合」. An employee leaving a company is usually 「退職」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "躲到安全的地方是「避難」；「引退」是从职业、现役上退下来。",
+        "en": "Moving to safety is 「避難」; 「引退」 is retiring from a career."
+      },
+      {
+        "zh": "推迟出发是「延ばした」「延期した」。",
+        "en": "Putting off a departure is 「延ばした」 or 「延期した」."
+      },
+      {
+        "zh": "往后退是「下がった」。",
+        "en": "Moving back is 「下がった」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-522",
+    "type": "youhou",
+    "refs": [
+      "lesson69#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<例外>>",
+    "options": [
+      "この店は全品二割引きだが、お酒だけは例外だ。",
+      "関係者例外は、この部屋に入れません。",
+      "調査の結果、彼は今回の検査の対象から例外された。",
+      "今年の夏は、例外な暑さが続いている。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "例外：不符合一般规则的情况。正确句：这家店全部商品打八折，只有酒除外。",
+      "en": "例外: an exception to a rule. Correct: Everything in this shop is 20% off — except alcohol."
+    },
+    "why": {
+      "zh": "线索：正确句前面说全部商品打折，「お酒だけは」不适用这条规则。\n词义：「例外」（れいがい）＝不符合一般规则的情况，是名词，常说「〜は例外だ」「例外なく」「例外として認める」。",
+      "en": "Clue: the right sentence says everything is discounted, and 「お酒だけは」 falls outside that rule.\nMeaning: 「例外」 (れいがい) is an exception, a noun: 「〜は例外だ」, 「例外なく」 (without exception), 「例外として認める」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「…之外」是「以外」，不是「例外」。",
+        "en": "'Except for…' is 「以外」, not 「例外」."
+      },
+      {
+        "zh": "从对象中排除是「除外」；「例外」是名词，不能作「される」。",
+        "en": "Being excluded is 「除外」; 「例外」 is a noun and doesn't take 「される」."
+      },
+      {
+        "zh": "异常的炎热是「異常な」。",
+        "en": "Unusual heat is 「異常な」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-575",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<熱中>>",
+    "options": [
+      "子どもたちはゲームに熱中して、夕飯の時間になったのにも気づかなかった。",
+      "暑い日は熱中で倒れないように、こまめに水を飲んでください。",
+      "彼女は熱中な先生で、放課後も生徒の質問に丁寧に答えている。",
+      "スープが冷めてしまったので、電子レンジで少し熱中した。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "熱中：热衷、入迷。正确句：孩子们玩游戏入了迷，到了晚饭时间都没发觉。",
+      "en": "熱中: being absorbed in, crazy about. Correct: The children were so absorbed in their game they didn't notice it was dinnertime."
+    },
+    "why": {
+      "zh": "线索：正确句里是「ゲームに熱中して」「気づかなかった」——全神贯注、入迷。\n词义：「熱中」（ねっちゅう）＝热衷于、专心投入，用「〜に熱中する」，常说「趣味に熱中する」「研究に熱中する」。",
+      "en": "Clue: the right sentence has 「ゲームに熱中して」 and 「気づかなかった」 — wholly absorbed.\nMeaning: 「熱中」 (ねっちゅう) is being absorbed in or crazy about, 「〜に熱中する」: 「趣味に熱中する」, 「研究に熱中する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "中暑是「熱中症」，应说「熱中症で倒れないように」。",
+        "en": "Heatstroke is 「熱中症」: 「熱中症で倒れないように」."
+      },
+      {
+        "zh": "「熱中」不是な形容词；认真负责的老师应说「熱心な先生」。",
+        "en": "「熱中」 isn't a な-adjective; a dedicated teacher is 「熱心な先生」."
+      },
+      {
+        "zh": "加热食物应说「温めた」。",
+        "en": "Heating food up is 「温めた」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-576",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<愛着>>",
+    "options": [
+      "十年以上使ってきたこの机には愛着があって、なかなか捨てられない。",
+      "母は毎朝、愛着をこめて家族の弁当を作ってくれる。",
+      "その犬は人に愛着で、だれにでもしっぽを振って近づいていく。",
+      "二人は大学時代に愛着して、来年の春に結婚することになった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "愛着：（对用惯的东西、住惯的地方）依恋、舍不得。正确句：这张书桌用了十多年，很有感情，怎么也舍不得扔。",
+      "en": "愛着: attachment (to things or places one has long known). Correct: I've used this desk for over ten years and I'm attached to it — I can't bring myself to throw it out."
+    },
+    "why": {
+      "zh": "线索：正确句里是「使ってきたこの机には愛着があって」「捨てられない」——对长期用的东西产生感情。\n词义：「愛着」（あいちゃく）＝对东西、地方的依恋，常说「〜に愛着がある」「愛着がわく」「愛着を持つ」。\n辨析：对人的爱是「愛情」（「愛情をこめて」），不是「愛着」。",
+      "en": "Clue: the right sentence has 「使ってきたこの机には愛着があって」 and 「捨てられない」 — feeling for something long used.\nMeaning: 「愛着」 (あいちゃく) is attachment to things or places: 「〜に愛着がある」, 「愛着がわく」, 「愛着を持つ」.\nContrast: love for people is 「愛情」 (「愛情をこめて」), not 「愛着」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "对家人的爱应说「愛情をこめて」。",
+        "en": "Love put into cooking for family is 「愛情をこめて」."
+      },
+      {
+        "zh": "对人亲近的狗应说「人なつっこくて」。",
+        "en": "A dog that's friendly with everyone is 「人なつっこくて」."
+      },
+      {
+        "zh": "两人相爱应说「付き合って」或「愛し合って」。",
+        "en": "A couple falling in love is 「付き合って」 or 「愛し合って」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-525",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<補う>>",
+    "options": [
+      "食事で足りない栄養を、サプリメントで補っている。",
+      "破れたズボンを、針と糸で補った。",
+      "先輩が仕事のやり方を丁寧に補ってくれた。",
+      "友達にお金を補ったが、まだ返してもらっていない。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "補う：补充不足的部分。正确句：用保健品补充饮食中不足的营养。",
+      "en": "補う: making up for what's lacking. Correct: I make up for the nutrients my diet lacks with supplements."
+    },
+    "why": {
+      "zh": "线索：正确句的宾语是饮食中「足りない栄養」，用保健品把缺的部分补上。\n词义：「補う」（おぎなう）＝补足不够的部分，宾语多是不足、缺点之类，常说「不足を補う」「欠点を補う」。",
+      "en": "Clue: the object in the right sentence is the 「足りない栄養」 in the diet, made up with supplements.\nMeaning: 「補う」 (おぎなう) is making up for a lack, usually with a shortfall or weakness as object: 「不足を補う」, 「欠点を補う」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "缝补衣服是「縫った」「繕った」。",
+        "en": "Mending clothes is 「縫った」 or 「繕った」."
+      },
+      {
+        "zh": "教工作方法是「教えて」。",
+        "en": "Showing someone how to do a job is 「教えて」."
+      },
+      {
+        "zh": "借钱给朋友是「貸した」。",
+        "en": "Lending money is 「貸した」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-526",
+    "rev": 2,
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<没頭>>",
+    "options": [
+      "疲れていたので、没頭して寝てしまい、地震に気がつかなかった。",
+      "彼は没頭な顔で、窓の外をぼんやり見ていた。",
+      "その歌手は今、若者たちの没頭の的だ。",
+      "彼は研究に没頭するあまり、食事をとるのも忘れてしまう。"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "没頭：埋头、专心致志。正确句：他埋头研究，连饭都忘了吃。",
+      "en": "没頭: absorbed in, immersed. Correct: He gets so absorbed in his research that he forgets to eat."
+    },
+    "why": {
+      "zh": "线索：正确句是埋头于「研究」，构成「〜に没頭する」。\n词义：「没頭」（ぼっとう）＝埋头、专心致志，用「〜に没頭する」：「仕事に没頭する」「読書に没頭する」。",
+      "en": "Clue: the right sentence has him buried in 「研究」, in 「〜に没頭する」.\nMeaning: 「没頭」 (ぼっとう) is to be absorbed in: 「〜に没頭する」 — 「仕事に没頭する」, 「読書に没頭する」."
+    },
+    "wrong": [
+      {
+        "zh": "睡得很熟是「ぐっすり寝る」，「没頭」不形容睡眠。",
+        "en": "Sleeping soundly is 「ぐっすり寝る」; 「没頭」 doesn't describe sleep."
+      },
+      {
+        "zh": "发呆的表情是「ぼんやりした顔」，「没頭」不接「な」。",
+        "en": "A vacant look is 「ぼんやりした顔」; 「没頭な顔」 isn't said."
+      },
+      {
+        "zh": "受崇拜的对象是「あこがれの的」，「没頭」是自己埋头做事，不能当对象。",
+        "en": "The object of admiration is 「あこがれの的」; 「没頭」 is one's own absorption, not a target."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-527",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<手頃>>",
+    "options": [
+      "彼は手頃にうそをつくので、信用できない。",
+      "電車が遅れたが、約束の時間に手頃に間に合った。",
+      "この店のランチは、手頃な値段でおいしい。",
+      "彼女は手頃な性格で、だれとでもすぐ仲良くなる。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "手頃：（价格、大小等）合适、不贵。正确句：这家店的午餐价格实惠又好吃。",
+      "en": "手頃: reasonable, handy (price, size). Correct: This restaurant's lunch is good and reasonably priced."
+    },
+    "why": {
+      "zh": "线索：正确句修饰的是午餐的「値段」，价格不贵、正合适。\n词义：「手頃」（てごろ）＝价格、大小、难度等正合适、好入手，常说「手頃な値段」「手頃な大きさ」。",
+      "en": "Clue: in the right sentence it describes the lunch's 「値段」 — not expensive, just right.\nMeaning: 「手頃」 (てごろ) is reasonable, just right in price, size or difficulty: 「手頃な値段」, 「手頃な大きさ」."
+    },
+    "wrong": [
+      {
+        "zh": "毫不在乎地撒谎是「平気でうそをつく」。",
+        "en": "Lying without a qualm is 「平気でうそをつく」."
+      },
+      {
+        "zh": "刚好赶上是「ぎりぎり間に合った」「ちょうど間に合った」。",
+        "en": "Only just making it is 「ぎりぎり間に合った」 or 「ちょうど間に合った」."
+      },
+      null,
+      {
+        "zh": "性格随和是「気さくな性格」，「手頃」不形容性格。",
+        "en": "An easygoing person is 「気さくな性格」; 「手頃」 doesn't describe personality."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-528",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<慌ただしい>>",
+    "options": [
+      "弟は慌ただしい性格なので、よく忘れ物をする。",
+      "この川は流れが慌ただしいので、泳ぐのは危ない。",
+      "引っ越しの準備で、今週は毎日慌ただしかった。",
+      "急に慌ただしい雨が降ってきて、洗濯物がぬれてしまった。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "慌ただしい：匆忙、忙乱。正确句：因为准备搬家，这周每天都忙得团团转。",
+      "en": "慌ただしい: hectic, rushed. Correct: With the move to prepare, every day this week was hectic."
+    },
+    "why": {
+      "zh": "线索：正确句的主语是因准备搬家而忙乱的这周的每一天。\n词义：「慌ただしい」（あわただしい）＝事情多、匆忙不得闲，形容时间、日子或气氛，常说「慌ただしい毎日」「慌ただしく出かける」。",
+      "en": "Clue: in the right sentence it's the days of this week, busy with the move, that are described.\nMeaning: 「慌ただしい」 (あわただしい) is hectic, rushed — of time, days or a mood: 「慌ただしい毎日」, 「慌ただしく出かける」."
+    },
+    "wrong": [
+      {
+        "zh": "冒失、丢三落四的性格是「そそっかしい」，「慌ただしい」不形容性格。",
+        "en": "A careless personality is 「そそっかしい」; 「慌ただしい」 doesn't describe character."
+      },
+      {
+        "zh": "水流急是「流れが速い」「流れが急だ」。",
+        "en": "A fast current is 「流れが速い」 or 「流れが急だ」."
+      },
+      null,
+      {
+        "zh": "下大雨是「激しい雨」，「慌ただしい」不形容雨。",
+        "en": "Heavy rain is 「激しい雨」; 「慌ただしい」 doesn't describe rain."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-529",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<引き止める>>",
+    "options": [
+      "信号が赤になったので、車を引き止めた。",
+      "会社を辞めようとしたが、上司に強く引き止められた。",
+      "大雨のため、試合は途中で引き止められた。",
+      "鼻血を引き止めるために、しばらく上を向いて座っていた。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "引き止める：挽留、劝阻（要离开的人）。正确句：我想辞职，但被上司极力挽留了。",
+      "en": "引き止める: to hold back someone who wants to leave. Correct: I tried to quit, but my boss strongly urged me to stay."
+    },
+    "why": {
+      "zh": "线索：正确句里被「引き止められた」的是想辞职、要离开的人。\n词义：「引き止める」（ひきとめる）＝挽留、拦住要走的人，常说「帰ろうとする客を引き止める」。",
+      "en": "Clue: in the right sentence the one 「引き止められた」 is a person trying to quit and leave.\nMeaning: 「引き止める」 (ひきとめる) is holding back someone who wants to leave: 「帰ろうとする客を引き止める」."
+    },
+    "wrong": [
+      {
+        "zh": "停车是「車を止めた」。",
+        "en": "Stopping a car is 「車を止めた」."
+      },
+      null,
+      {
+        "zh": "比赛中断是「中断された」「中止された」。",
+        "en": "A match being halted is 「中断された」 or 「中止された」."
+      },
+      {
+        "zh": "止鼻血是「鼻血を止める」。",
+        "en": "Stopping a nosebleed is 「鼻血を止める」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-530",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<心強い>>",
+    "options": [
+      "彼女は心強い人で、何があっても泣かない。",
+      "先輩が一緒に来てくれるので、とても心強い。",
+      "今日は心強い風が吹いていて、傘がさせない。",
+      "このロープは心強いので、重い荷物を運んでも切れない。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "心強い：（有依靠而）放心、胆壮。正确句：前辈陪我一起去，我心里很踏实。",
+      "en": "心強い: reassured by having support. Correct: My senior colleague is coming with me, which is very reassuring."
+    },
+    "why": {
+      "zh": "线索：正确句是前辈陪自己一起去，所以心里有底，原因是有了依靠。\n词义：「心強い」（こころづよい）＝因有依靠而放心、壮胆，常说「〜がいて心強い」「心強い味方」；反义是「心細い」。",
+      "en": "Clue: in the right sentence a senior colleague is coming along — having support is what reassures.\nMeaning: 「心強い」 (こころづよい) is reassured by having someone or something to rely on: 「〜がいて心強い」, 「心強い味方」 (a reliable ally). The opposite is 「心細い」."
+    },
+    "wrong": [
+      {
+        "zh": "性格坚强是「芯が強い」「強い人」；「気が強い」是好强、强势。",
+        "en": "A tough, resilient person is 「芯が強い」 or 「強い人」; 「気が強い」 means strong-willed, assertive."
+      },
+      null,
+      {
+        "zh": "风大是「強い風」。",
+        "en": "A strong wind is 「強い風」."
+      },
+      {
+        "zh": "绳子结实是「丈夫」。",
+        "en": "A strong rope is 「丈夫」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-531",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<中継>>",
+    "options": [
+      "昼休みなので、会議をいったん中継した。",
+      "成田空港で飛行機を中継して、ロンドンに向かった。",
+      "二人の間に入って話を中継し、けんかをやめさせた。",
+      "決勝戦は、テレビで全国に生中継された。"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "中継：转播。正确句：决赛通过电视向全国现场直播了。",
+      "en": "中継: relay broadcast. Correct: The final was broadcast live on TV nationwide."
+    },
+    "why": {
+      "zh": "线索：正确句是决赛通过「テレビ」向全国播放，「生中継」是现场直播。\n词义：「中継」（ちゅうけい）＝转播，常说「生中継」「テレビ中継」「試合を中継する」；也指中途接转，如「中継地点」。",
+      "en": "Clue: in the right sentence the final goes out nationwide on 「テレビ」; 「生中継」 is a live broadcast.\nMeaning: 「中継」 (ちゅうけい) is a relay broadcast: 「生中継」, 「テレビ中継」, 「試合を中継する」. It also means a relay point: 「中継地点」."
+    },
+    "wrong": [
+      {
+        "zh": "暂停会议是「中断」。",
+        "en": "Pausing a meeting is 「中断」."
+      },
+      {
+        "zh": "转机是「乗り継いで」。",
+        "en": "Changing planes is 「乗り継いで」."
+      },
+      {
+        "zh": "从中调停是「仲裁」「間を取り持つ」。",
+        "en": "Mediating between people is 「仲裁」 or 「間を取り持つ」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-532",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<解散>>",
+    "options": [
+      "会議の前に、参加者に資料を解散した。",
+      "砂糖をお湯に入れて、よく解散させた。",
+      "見学が終わると、グループは駅前で解散した。",
+      "強い風で雲が解散して、青空が見えてきた。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "解散：（集体）散开、解散。正确句：参观结束后，小组在车站前解散了。",
+      "en": "解散: (a group) breaking up, dispersing. Correct: After the tour, the group broke up in front of the station."
+    },
+    "why": {
+      "zh": "线索：正确句的主语是参观完的「グループ」，一行人在车站前散开。\n词义：「解散」（かいさん）＝聚集的人群、团体或组织散开、解散，常说「現地解散」「バンドが解散する」「国会を解散する」。",
+      "en": "Clue: the subject of the right sentence is the 「グループ」 after the tour, breaking up in front of the station.\nMeaning: 「解散」 (かいさん) is a gathering, group or body breaking up: 「現地解散」 (disband on site), 「バンドが解散する」, 「国会を解散する」."
+    },
+    "wrong": [
+      {
+        "zh": "分发资料是「配布した」「配った」。",
+        "en": "Handing out documents is 「配布した」 or 「配った」."
+      },
+      {
+        "zh": "使溶化是「溶かした」。",
+        "en": "Dissolving is 「溶かした」."
+      },
+      null,
+      {
+        "zh": "云散开是「雲が消えて」「雲が晴れて」，「解散」不用于云。",
+        "en": "Clouds clearing is 「雲が消えて」; 「解散」 isn't used of clouds."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-533",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<欠かす>>",
+    "options": [
+      "電車の中で財布を欠かして、困ってしまった。",
+      "祖父は、どんなに寒い日でも毎朝の散歩を欠かさない。",
+      "今日の会議は、メンバーが一人欠かしている。",
+      "満月を過ぎると、月は少しずつ欠かしていく。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "欠かす：缺、漏掉（该做的事），多用否定。正确句：无论多冷，祖父每天早上的散步从不落下。",
+      "en": "欠かす: to miss or skip (something you always do), usually negative. Correct: However cold it is, my grandfather never misses his morning walk."
+    },
+    "why": {
+      "zh": "线索：正确句的宾语是祖父每天早上的「散歩」，否定「欠かさない」表示一天不落。\n词义：「欠かす」（かかす）＝落下该做的事，是他动词，多用否定，常说「〜を欠かさない」「毎日欠かさず日記をつける」。",
+      "en": "Clue: the object in the right sentence is grandfather's morning 「散歩」, and the negative 「欠かさない」 means he doesn't miss a day.\nMeaning: 「欠かす」 (かかす) is to miss or skip, transitive, mostly negative: 「〜を欠かさない」, 「毎日欠かさず日記をつける」."
+    },
+    "wrong": [
+      {
+        "zh": "丢钱包是「なくして」「落として」。",
+        "en": "Losing a wallet is 「なくして」 or 「落として」."
+      },
+      null,
+      {
+        "zh": "少一个人是自动词「欠けている」。",
+        "en": "Being one person short is the intransitive 「欠けている」."
+      },
+      {
+        "zh": "月亏是自动词「欠けていく」。",
+        "en": "The moon waning is the intransitive 「欠けていく」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-534",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<はかどる>>",
+    "options": [
+      "静かな図書館だと、いつもより勉強がはかどる。",
+      "道がすいていて、バスがはかどったので早く着いた。",
+      "病気がはかどって、入院することになった。",
+      "一年で背がはかどって、去年の服が着られなくなった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "はかどる：（工作、学习）进展顺利。正确句：在安静的图书馆里，学习比平时更有效率。",
+      "en": "はかどる: (work, study) to make good progress. Correct: In a quiet library my studying goes better than usual."
+    },
+    "why": {
+      "zh": "线索：正确句的主语是「勉強」，在安静的图书馆里学习进展顺利。\n词义：「はかどる」（捗る）＝工作、学习等任务进展顺利，主语是要完成的事，常说「仕事がはかどる」「なかなかはかどらない」。",
+      "en": "Clue: the subject in the right sentence is 「勉強」, which goes well in a quiet library.\nMeaning: 「はかどる」 (捗る) is (work or study) making good progress — the subject is the task: 「仕事がはかどる」, 「なかなかはかどらない」 (it's slow going)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "车开得顺是「バスが順調に走った」。",
+        "en": "A bus making good time is 「バスが順調に走った」."
+      },
+      {
+        "zh": "病情加重是「悪化して」。",
+        "en": "An illness worsening is 「悪化して」."
+      },
+      {
+        "zh": "长个子是「背が伸びて」。",
+        "en": "Growing taller is 「背が伸びて」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-535",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<ふさわしい>>",
+    "options": [
+      "誠実な彼こそ、リーダーにふさわしい。",
+      "この靴はサイズが私の足にふさわしい。",
+      "計算がふさわしいかどうか、もう一度確かめた。",
+      "二人の意見がふさわしかったので、すぐに決まった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "ふさわしい：相称、适合（身份、场合）。正确句：诚实的他才配当领导。",
+      "en": "ふさわしい: suitable, befitting (a role, an occasion). Correct: Honest as he is, he's the right person to lead."
+    },
+    "why": {
+      "zh": "线索：正确句说诚实的他配当领导，用「〜にふさわしい」，说的是人与角色相称。\n词义：「ふさわしい」（相応しい）＝与身份、场合、角色相称，常说「〜にふさわしい」「その場にふさわしい服装」。",
+      "en": "Clue: the right sentence says an honest man suits the role of leader, in 「〜にふさわしい」.\nMeaning: 「ふさわしい」 (相応しい) is befitting a role, status or occasion: 「〜にふさわしい」, 「その場にふさわしい服装」 (clothes right for the occasion)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "尺寸合脚是「ぴったりだ」「合っている」。",
+        "en": "Shoes that fit are 「ぴったりだ」 or 「合っている」."
+      },
+      {
+        "zh": "计算是否正确是「正しい」。",
+        "en": "Whether a calculation is right is 「正しい」."
+      },
+      {
+        "zh": "意见一致是「一致した」。",
+        "en": "Opinions agreeing is 「一致した」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-536",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<着用>>",
+    "options": [
+      "駅に着用したら、すぐに電話をください。",
+      "新しいエアコンを、業者に頼んで部屋に着用した。",
+      "会議で、新人の彼が出した意見が着用された。",
+      "工事現場では、必ずヘルメットを着用すること。"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "着用：穿戴（衣服、装备）。正确句：在工地必须戴安全帽。",
+      "en": "着用: wearing (clothing, gear). Correct: Helmets must be worn on the building site."
+    },
+    "why": {
+      "zh": "线索：正确句的宾语是「ヘルメット」，在工地要戴上，是规定、告示的口吻。\n词义：「着用」（ちゃくよう）＝穿戴衣服、装备的正式说法，常见于规定，常说「シートベルトを着用する」「マスクの着用」。",
+      "en": "Clue: in the right sentence the object is 「ヘルメット」, to be worn on site — the wording of a rule or notice.\nMeaning: 「着用」 (ちゃくよう) is the formal word for wearing clothes or gear, common in rules: 「シートベルトを着用する」, 「マスクの着用」."
+    },
+    "wrong": [
+      {
+        "zh": "到达是「到着した」「着いた」。",
+        "en": "Arriving is 「到着した」 or 「着いた」."
+      },
+      {
+        "zh": "安装空调是「設置した」「取り付けた」。",
+        "en": "Installing an air conditioner is 「設置した」 or 「取り付けた」."
+      },
+      {
+        "zh": "意见被采纳是「採用された」。",
+        "en": "An idea being adopted is 「採用された」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-537",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<見晴らし>>",
+    "options": [
+      "彼は見晴らしがいいので、細かいことによく気がつく。",
+      "この部屋は高い階にあるので、見晴らしがいい。",
+      "景気が悪く、会社の将来の見晴らしは暗い。",
+      "この料理は、味はいいが見晴らしがよくない。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "見晴らし：（远眺的）景色、视野。正确句：这个房间在高层，视野很好。",
+      "en": "見晴らし: a view (from a height). Correct: This room is on a high floor, so it has a good view."
+    },
+    "why": {
+      "zh": "线索：正确句是房间在高楼层，从高处往远处看，视野开阔。\n词义：「見晴らし」（みはらし）＝从高处远眺的视野、景色，常说「見晴らしがいい」「見晴らしのいい丘」。",
+      "en": "Clue: the right sentence is a room on a high floor, looking out far from up high.\nMeaning: 「見晴らし」 (みはらし) is the view from a height: 「見晴らしがいい」, 「見晴らしのいい丘」."
+    },
+    "wrong": [
+      {
+        "zh": "善于察觉是「よく気が利く」「目が鋭い」。",
+        "en": "Being observant is 「よく気が利く」 or 「目が鋭い」."
+      },
+      null,
+      {
+        "zh": "前景是「見通し」「先行き」。",
+        "en": "Prospects are 「見通し」 or 「先行き」."
+      },
+      {
+        "zh": "料理的外观是「見た目」。",
+        "en": "How food looks is 「見た目」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-538",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<束ねる>>",
+    "options": [
+      "出かける前に、靴のひもをしっかり束ねた。",
+      "二つの会社が束ねて、新しい会社ができた。",
+      "古い新聞をひもで束ねて、資源ごみに出した。",
+      "シャツのボタンを、上まできちんと束ねた。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "束ねる：捆、扎（成一束）。正确句：把旧报纸用绳子捆好，作为可回收垃圾扔了。",
+      "en": "束ねる: to tie into a bundle. Correct: I tied the old newspapers in a bundle and put them out for recycling."
+    },
+    "why": {
+      "zh": "线索：正确句的宾语是一叠「古い新聞」，用「ひもで」捆在一起。\n词义：「束ねる」（たばねる）＝把许多东西扎成一束，常说「髪を束ねる」「ひもで束ねる」；也可指统领一群人，如「チームを束ねる」。",
+      "en": "Clue: the object in the right sentence is a pile of 「古い新聞」, tied together 「ひもで」.\nMeaning: 「束ねる」 (たばねる) is to tie many things into a bundle: 「髪を束ねる」, 「ひもで束ねる」. It can also mean to lead a group: 「チームを束ねる」."
+    },
+    "wrong": [
+      {
+        "zh": "系鞋带是「結んだ」。",
+        "en": "Tying shoelaces is 「結んだ」."
+      },
+      {
+        "zh": "公司合并是「合併して」。",
+        "en": "Companies merging is 「合併して」."
+      },
+      null,
+      {
+        "zh": "扣扣子是「留めた」「かけた」。",
+        "en": "Doing up buttons is 「留めた」 or 「かけた」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-539",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<交わす>>",
+    "options": [
+      "古いテレビを、新しいものに交わした。",
+      "試合の後、両チームの選手は握手を交わした。",
+      "駅で電車を交わして、会社に行った。",
+      "赤と青の絵の具を交わして、紫色を作った。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "交わす：互相（握手、问候、交谈）。正确句：比赛结束后，两队选手互相握手。",
+      "en": "交わす: to exchange (a handshake, greetings, words). Correct: After the match, the players of both teams shook hands."
+    },
+    "why": {
+      "zh": "线索：正确句的宾语是「握手」，主语是两队选手，双方互相做。\n词义：「交わす」（かわす）＝双方互相交换言语、动作等，常说「言葉を交わす」「挨拶を交わす」「契約を交わす」。",
+      "en": "Clue: in the right sentence the object is 「握手」, done mutually by the players of both teams.\nMeaning: 「交わす」 (かわす) is to exchange words or gestures with each other: 「言葉を交わす」, 「挨拶を交わす」, 「契約を交わす」 (sign a contract)."
+    },
+    "wrong": [
+      {
+        "zh": "换成新电视是「取り替えた」「買い替えた」。",
+        "en": "Replacing a TV is 「取り替えた」 or 「買い替えた」."
+      },
+      null,
+      {
+        "zh": "换乘电车是「乗り換えて」。",
+        "en": "Changing trains is 「乗り換えて」."
+      },
+      {
+        "zh": "混合颜料是「混ぜて」。",
+        "en": "Mixing paints is 「混ぜて」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-540",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<用途>>",
+    "options": [
+      "この道具は、いろいろな用途に使える。",
+      "明日は用途があるので、パーティーには行けない。",
+      "夏休みの旅行の用途を立てた。",
+      "この薬は、用途を守って飲んでください。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "用途：用途、用处。正确句：这个工具能用在很多地方。",
+      "en": "用途: a use, purpose. Correct: This tool can be used for many purposes."
+    },
+    "why": {
+      "zh": "线索：正确句说的是「道具」能用在什么地方，即东西的用处。\n词义：「用途」（ようと）＝东西的用处、使用目的，常说「用途が広い」「用途に応じて選ぶ」。",
+      "en": "Clue: the right sentence is about what the 「道具」 can be used for.\nMeaning: 「用途」 (ようと) is the use or purpose of a thing: 「用途が広い」 (versatile), 「用途に応じて選ぶ」 (choose to suit the purpose)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "有事是「用事がある」。",
+        "en": "Having something to do is 「用事がある」."
+      },
+      {
+        "zh": "订计划是「計画を立てた」。",
+        "en": "Making a plan is 「計画を立てた」."
+      },
+      {
+        "zh": "按规定的方法和量服药是「用法・用量を守って」。",
+        "en": "Following the dosage is 「用法・用量を守って」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-541",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<一変>>",
+    "options": [
+      "信号が一変して、青になった。",
+      "都合が悪くなったので、会議の日時を一変した。",
+      "駅ができてから、町の様子は一変した。",
+      "一万円札を、千円札に一変してもらった。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "一変：完全改变、彻底变样。正确句：车站建成后，镇上的样子完全变了。",
+      "en": "一変: to change completely. Correct: Since the station was built, the town has been transformed."
+    },
+    "why": {
+      "zh": "线索：正确句的主语是「町の様子」，车站建成后整个面貌彻底变了。\n词义：「一変」（いっぺん）＝情况、样子彻底改变，常说「態度が一変する」「生活が一変する」「状況を一変させる」。",
+      "en": "Clue: the subject in the right sentence is 「町の様子」, transformed after the station was built.\nMeaning: 「一変」 (いっぺん) is a complete change in a situation or appearance: 「態度が一変する」, 「生活が一変する」, 「状況を一変させる」."
+    },
+    "wrong": [
+      {
+        "zh": "信号灯变色是「変わって」。",
+        "en": "A traffic light changing is 「変わって」."
+      },
+      {
+        "zh": "改日期是「変更した」。",
+        "en": "Rescheduling is 「変更した」."
+      },
+      null,
+      {
+        "zh": "换零钱是「両替して」「くずして」。",
+        "en": "Changing a note is 「両替して」 or 「くずして」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-542",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<廃止>>",
+    "options": [
+      "利用者が減ったため、この路線バスは来月で廃止される。",
+      "古くなった家具を廃止して、新しいものを買った。",
+      "彼は会社を廃止して、故郷で農業を始めた。",
+      "宿題を廃止して、友達と遊びに出かけた。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "廃止：把已有的制度、设施、服务等取消不再实行。正确句：因为乘客减少，这条公交线路下个月起停运。",
+      "en": "廃止: ending an existing system, facility or service. Correct: Because ridership fell, this bus route will be discontinued next month."
+    },
+    "why": {
+      "zh": "线索：正确句里被「廃止される」的是整条路线，是制度、服务一类的东西。\n词义：「廃止」（はいし）＝取消、废除已有的制度或服务，常说「制度を廃止する」「死刑廃止」「路線の廃止」。",
+      "en": "Clue: in the right sentence what is 「廃止される」 is a whole route, a service.\nMeaning: 「廃止」 (はいし) is abolishing an existing system or service: 「制度を廃止する」, 「死刑廃止」, 「路線の廃止」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "扔旧家具是「処分して」「捨てて」。",
+        "en": "Getting rid of old furniture is 「処分して」 or 「捨てて」."
+      },
+      {
+        "zh": "辞掉公司是「辞めて」，关闭公司才用「閉鎖」。",
+        "en": "Leaving a company is 「辞めて」; closing one is 「閉鎖」."
+      },
+      {
+        "zh": "不做作业是「しないで」「サボって」。",
+        "en": "Skipping homework is 「せずに」 or 「サボって」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-543",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<和やか>>",
+    "options": [
+      "親戚が集まり、食事会は和やかな雰囲気で進んだ。",
+      "今日は和やかな天気で、海もとても静かだ。",
+      "この道は和やかな坂が続いていて、自転車でも楽だ。",
+      "彼は和やかな足取りで、駅に向かって歩いていった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "和やか：气氛、表情等温和融洽。正确句：亲戚们聚在一起，聚餐在融洽的气氛中进行。",
+      "en": "和やか: gentle and harmonious in mood or expression. Correct: The relatives got together and the meal went on in a warm atmosphere."
+    },
+    "why": {
+      "zh": "线索：正确句里「和やかな」修饰「雰囲気」，是人们相处融洽的气氛。\n词义：「和やか」（なごやか）＝气氛、表情温和融洽，常说「和やかな雰囲気」「和やかに話す」。",
+      "en": "Clue: in the right sentence 「和やかな」 modifies 「雰囲気」, a harmonious mood among people.\nMeaning: 「和やか」 (なごやか) is harmonious and relaxed: 「和やかな雰囲気」, 「和やかに話す」 (to talk amiably)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "天气、海面平静是「穏やか」。",
+        "en": "Calm weather or a calm sea is 「穏やか」."
+      },
+      {
+        "zh": "坡度缓是「緩やか」。",
+        "en": "A gentle slope is 「緩やか」."
+      },
+      {
+        "zh": "脚步悠闲是「ゆったりした」，「和やか」不修饰动作。",
+        "en": "A leisurely gait is 「ゆったりした」; 「和やか」 does not describe movement."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-544",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<素材>>",
+    "options": [
+      "この椅子は天然の木という素材でできている。",
+      "会議の素材を人数分コピーして、机に配った。",
+      "犬の散歩の素材をバッグに入れて、家を出た。",
+      "旅行から帰って、部屋の素材を片づけた。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "素材：制作物品的原料、材质。正确句：这把椅子是用天然木材这种材质做的。",
+      "en": "素材: the raw material something is made of. Correct: This chair is made of natural wood."
+    },
+    "why": {
+      "zh": "线索：正确句里「木という素材」说明椅子是用什么做的。\n词义：「素材」（そざい）＝制作东西的原料、材质，也指创作用的素材，常说「天然素材」「素材を生かす」。",
+      "en": "Clue: in the right sentence 「木という素材」 says what the chair is made of.\nMeaning: 「素材」 (そざい) is the material something is made from, or source material for creation: 「天然素材」, 「素材を生かす」 (to bring out the ingredient's qualities)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "会议用的纸张是「資料」。",
+        "en": "Paper for a meeting is 「資料」."
+      },
+      {
+        "zh": "遛狗要带的东西是「道具」「用具」。",
+        "en": "What you take to walk a dog is 「道具」 or 「用具」."
+      },
+      {
+        "zh": "收拾房间里的行李是「荷物」。",
+        "en": "Unpacking luggage is 「荷物」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-546",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<快い>>",
+    "options": [
+      "窓を開けると、快い風が入ってきた。",
+      "けがの具合が快くなって、来週から出社できる。",
+      "この辞書は快くて、どんな言葉でもすぐ見つかる。",
+      "昨日のテストは快くて、全員が満点だった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "快い：感觉舒服、愉快。正确句：一打开窗，舒服的风吹了进来。",
+      "en": "快い: pleasant, comfortable. Correct: When I opened the window, a pleasant breeze came in."
+    },
+    "why": {
+      "zh": "线索：正确句里「快い」修饰「風」，指吹着让人舒服。\n词义：「快い」（こころよい）＝舒服、愉快，也用于「快く引き受ける」（爽快地答应），常说「快い風」「快い音楽」。",
+      "en": "Clue: in the right sentence 「快い」 modifies 「風」, a breeze that feels good.\nMeaning: 「快い」 (こころよい) is pleasant; also 「快く引き受ける」 (to agree willingly): 「快い風」, 「快い音楽」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "伤势好转是「よくなって」。",
+        "en": "Injury getting better is 「よくなって」."
+      },
+      {
+        "zh": "方便好用是「便利で」。",
+        "en": "Handy to use is 「便利で」."
+      },
+      {
+        "zh": "考题简单是「簡単で」「易しくて」。",
+        "en": "An easy test is 「簡単で」 or 「易しくて」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-547",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<鮮明>>",
+    "options": [
+      "この新しいカメラは、暗い場所でも鮮明な写真が撮れる。",
+      "市場の魚は鮮明で、そのまま刺身で食べられる。",
+      "彼女は鮮明な性格で、誰とでもすぐ仲良くなる。",
+      "この果物は鮮明な甘さがあって、とてもおいしい。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "鮮明：清晰分明。正确句：这台新相机在暗处也能拍出清晰的照片。",
+      "en": "鮮明: clear and distinct. Correct: This new camera takes sharp photos even in the dark."
+    },
+    "why": {
+      "zh": "线索：正确句里「鮮明な」修饰「写真」，指画面清晰、轮廓分明。\n词义：「鮮明」（せんめい）＝清晰分明，常说「鮮明な画像」「鮮明に覚えている」「旗幟鮮明」。",
+      "en": "Clue: in the right sentence 「鮮明な」 modifies 「写真」: a photo with clear detail.\nMeaning: 「鮮明」 (せんめい) is clear and vivid: 「鮮明な画像」, 「鮮明に覚えている」 (to remember vividly)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "鱼新鲜是「新鮮」。",
+        "en": "Fresh fish is 「新鮮」."
+      },
+      {
+        "zh": "开朗的性格是「明るい」。",
+        "en": "A cheerful personality is 「明るい」."
+      },
+      {
+        "zh": "清爽的甜味是「さわやかな」。",
+        "en": "A refreshing sweetness is 「さわやかな」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-548",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<支持>>",
+    "options": [
+      "市民の多くが、この新しい計画を支持している。",
+      "重い荷物を一人で支持して、階段を上った。",
+      "母が体を支持してくれたので、ベッドから起き上がれた。",
+      "毎月、遠くに住む両親を経済的に支持している。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "支持：赞同并支援某人、某主张。正确句：许多市民支持这个新计划。",
+      "en": "支持: backing a person or an idea. Correct: Many citizens support this new plan."
+    },
+    "why": {
+      "zh": "线索：正确句里「支持」的对象是「計画」，表示赞成并拥护。\n词义：「支持」（しじ）＝赞成并支援（人、主张、政党），常说「支持を得る」「支持率」。",
+      "en": "Clue: in the right sentence the object of 「支持」 is a 「計画」: approving and backing it.\nMeaning: 「支持」 (しじ) is backing a person, idea or party: 「支持を得る」 (win support), 「支持率」 (approval rating)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "拿着重物是「持って」「運んで」。",
+        "en": "Carrying a heavy load is 「持って」 or 「運んで」."
+      },
+      {
+        "zh": "扶着身体是「支えて」。",
+        "en": "Holding someone up is 「支えて」."
+      },
+      {
+        "zh": "在经济上供养父母是「援助して」「仕送りして」。",
+        "en": "Supporting parents financially is 「援助して」 or 「仕送りして」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-549",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<温厚>>",
+    "options": [
+      "部長は温厚な人で、部下を怒鳴ることはまずない。",
+      "寒い日は、温厚なお茶を飲むと体が温まる。",
+      "今年の冬は温厚で、雪はほとんど降らなかった。",
+      "寒かったので、温厚なコートを着て出かけた。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "温厚：性格温和敦厚。正确句：部长是个温厚的人，几乎不会对下属大声吼叫。",
+      "en": "温厚: gentle and good-natured in character. Correct: The manager is a mild-mannered man who hardly ever shouts at his staff."
+    },
+    "why": {
+      "zh": "线索：正确句里「温厚な」修饰「人」，指性格温和、不爱发火。\n词义：「温厚」（おんこう）＝性格温和、厚道，常说「温厚な人柄」「温厚な性格」。",
+      "en": "Clue: in the right sentence 「温厚な」 modifies 「人」, a gentle, even-tempered person.\nMeaning: 「温厚」 (おんこう) is mild and kind in nature: 「温厚な人柄」, 「温厚な性格」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "热茶是「温かい」「熱い」。",
+        "en": "Hot tea is 「温かい」 or 「熱い」."
+      },
+      {
+        "zh": "冬天不冷是「暖かい」。",
+        "en": "A mild winter is 「暖かい」."
+      },
+      {
+        "zh": "保暖的外套是「暖かい」「厚手の」。",
+        "en": "A warm coat is 「暖かい」 or 「厚手の」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-551",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<解約>>",
+    "options": [
+      "使わなくなった携帯電話の契約を、店で解約した。",
+      "友達との旅行の約束を、急用ができて解約した。",
+      "むずかしい数学の問題を、一時間かけて解約した。",
+      "きつく結んであった荷物のひもを、はさみで解約した。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "解約：取消、终止已经签订的合同。正确句：把不用的手机合约在店里解约了。",
+      "en": "解約: terminating a contract already in force. Correct: I cancelled the contract for a phone I no longer used, at the shop."
+    },
+    "why": {
+      "zh": "线索：正确句里被解约的是「契約」，合同是可以解除的东西。\n词义：「解約」（かいやく）＝解除合同，常说「契約を解約する」「保険を解約する」「解約手数料」。",
+      "en": "Clue: in the right sentence what is cancelled is a 「契約」, something that can be terminated.\nMeaning: 「解約」 (かいやく) is cancelling a contract: 「契約を解約する」, 「保険を解約する」, 「解約手数料」 (cancellation fee)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "取消口头约定是「キャンセルした」「断った」。",
+        "en": "Calling off an arrangement is 「キャンセルした」 or 「断った」."
+      },
+      {
+        "zh": "解数学题是「解いた」。",
+        "en": "Solving a math problem is 「解いた」."
+      },
+      {
+        "zh": "解开绳子是「ほどいた」「切った」。",
+        "en": "Undoing a cord is 「ほどいた」 or 「切った」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-552",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<濁る>>",
+    "options": [
+      "大雨のあと、川の水が茶色く濁っている。",
+      "寒い部屋から出たら、眼鏡が濁って前が見えなかった。",
+      "夕方から空が濁ってきたので、傘を持って出かけた。",
+      "きれいに洗った窓ガラスを、もう一度濁った。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "濁る：液体、空气等变得不清澈。正确句：大雨之后，河水浑成了茶色。",
+      "en": "濁る: liquid or air becoming cloudy and impure. Correct: After the heavy rain the river water is muddy brown."
+    },
+    "why": {
+      "zh": "线索：正确句里变浑的是「川の水」，液体混进杂质变得不清。\n词义：「濁る」（にごる）＝液体等变浑浊、不清澈，常说「水が濁る」「濁った空気」「濁った目」。",
+      "en": "Clue: in the right sentence what turns murky is 「川の水」, a liquid mixed with impurities.\nMeaning: 「濁る」 (にごる) is to become cloudy or murky: 「水が濁る」, 「濁った空気」 (foul air), 「濁った目」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "眼镜起雾是「曇る」。",
+        "en": "Fogged-up glasses are 「曇る」."
+      },
+      {
+        "zh": "天空阴了是「曇る」。",
+        "en": "A clouding sky is 「曇る」."
+      },
+      {
+        "zh": "擦窗玻璃是「拭く」「磨く」；「濁る」是不及物动词。",
+        "en": "Wiping a window is 「拭く」 or 「磨く」; 「濁る」 is intransitive."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-553",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<縮む>>",
+    "options": [
+      "お気に入りのセーターを洗濯機で洗ったら、縮んでしまった。",
+      "歩きすぎて足が縮んでしまい、動けなかった。",
+      "風邪をひいたようで、喉が縮んで声が出ない。",
+      "靴を買う前に、店で足のサイズを縮んでもらった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "縮む：东西变小、变短。正确句：把最喜欢的毛衣放进洗衣机洗，缩水了。",
+      "en": "縮む: becoming smaller or shorter. Correct: I washed my favorite sweater in the machine and it shrank."
+    },
+    "why": {
+      "zh": "线索：正确句里变小的是毛衣，洗了以后尺寸变小。\n词义：「縮む」（ちぢむ）＝物体变小、变短，常说「服が縮む」「寿命が縮む」「縮み上がる」。",
+      "en": "Clue: in the right sentence what shrinks is a sweater, getting smaller after washing.\nMeaning: 「縮む」 (ちぢむ) is to shrink: 「服が縮む」, 「寿命が縮む」 (to shorten one's life), 「縮み上がる」 (to cower)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "走累了脚酸是「痛くなる」「棒になる」。",
+        "en": "Sore feet from walking are 「痛くなる」 or 「棒になる」."
+      },
+      {
+        "zh": "嗓子不舒服是「痛い」「かれる」。",
+        "en": "A bad throat is 「痛い」 or 「かれる」."
+      },
+      {
+        "zh": "量尺寸是「測る」。",
+        "en": "Taking a size is 「測る」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-555",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<荒れる>>",
+    "options": [
+      "台風の影響で、海が荒れていて船が出なかった。",
+      "彼は運転が荒れていて、同乗するのが怖い。",
+      "字が荒れていて、読むのに時間がかかった。",
+      "彼は気が荒れていて、すぐ人と喧嘩をする。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "荒れる：天气、海面、场所等变得粗暴、失控。正确句：因为台风，海上风浪大，船没有出港。",
+      "en": "荒れる: weather, sea or a place turning rough. Correct: Because of the typhoon the sea was rough and the ship didn't sail."
+    },
+    "why": {
+      "zh": "线索：正确句里「海が荒れて」是因台风而风浪汹涌。\n词义：「荒れる」（あれる）＝变得粗暴、不稳定，或荒废、皮肤粗糙，常说「海が荒れる」「肌が荒れる」「荒れた生活」。",
+      "en": "Clue: in the right sentence 「海が荒れて」 is a stormy sea caused by the typhoon.\nMeaning: 「荒れる」 (あれる) is to turn rough or run wild; also neglected, chapped: 「海が荒れる」, 「肌が荒れる」, 「荒れた生活」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "开车粗暴是「荒い」「乱暴だ」。",
+        "en": "Rough driving is 「荒い」 or 「乱暴だ」."
+      },
+      {
+        "zh": "字潦草是「雑だ」「乱雑だ」。",
+        "en": "Sloppy writing is 「雑だ」 or 「乱雑だ」."
+      },
+      {
+        "zh": "脾气暴躁是「気が荒い」。",
+        "en": "A hot temper is 「気が荒い」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-556",
+    "type": "youhou",
+    "difficulty": 1,
+    "stem": "<<作成>>",
+    "options": [
+      "会議で使う資料を作成して、部長にメールで送った。",
+      "母は朝から台所で、今夜の夕食を作成している。",
+      "庭に小さな花壇を作成して、花を植えた。",
+      "子どもの誕生日に、手作りのケーキを作成した。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "作成：制作文件、资料、计划等。正确句：做好开会用的资料，用邮件发给了部长。",
+      "en": "作成: drawing up documents, materials or plans. Correct: I prepared the materials for the meeting and emailed them to the manager."
+    },
+    "why": {
+      "zh": "线索：正确句里「作成」的对象是「資料」，是文件类的东西。\n词义：「作成」（さくせい）＝制作文件、表格、计划等，常说「書類を作成する」「報告書を作成する」「計画を作成する」。",
+      "en": "Clue: in the right sentence the object of 「作成」 is 「資料」, a document.\nMeaning: 「作成」 (さくせい) is drawing up documents, forms or plans: 「書類を作成する」, 「報告書を作成する」, 「計画を作成する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "做饭是「作って」「用意して」。",
+        "en": "Cooking is 「作って」 or 「用意して」."
+      },
+      {
+        "zh": "造花坛是「作って」。",
+        "en": "Building a flower bed is 「作って」."
+      },
+      {
+        "zh": "做蛋糕是「作った」「焼いた」。",
+        "en": "Making a cake is 「作った」 or 「焼いた」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-557",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<充満>>",
+    "options": [
+      "部屋にガスが充満していたので、すぐに窓を開けた。",
+      "ご飯をたくさん食べて、おなかが充満した。",
+      "このカップには、お茶が充満している。",
+      "ガソリンが充満になったので、そのまま出発した。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "充満：气体、气味等充满某个空间。正确句：房间里充满了煤气，我立刻打开了窗。",
+      "en": "充満: gas, smell or the like filling a space. Correct: The room was filled with gas, so I opened the window at once."
+    },
+    "why": {
+      "zh": "线索：正确句里「充満」的是「ガス」，在「部屋」这个空间里弥漫。\n词义：「充満」（じゅうまん）＝气体、气味等充满空间，常说「煙が充満する」「ガスが充満する」。",
+      "en": "Clue: in the right sentence what 「充満」es is 「ガス」, spreading through the space of a 「部屋」.\nMeaning: 「充満」 (じゅうまん) is gas, smoke or a smell filling a space: 「煙が充満する」, 「ガスが充満する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "吃饱是「いっぱいになった」。",
+        "en": "Being full is 「いっぱいになった」."
+      },
+      {
+        "zh": "杯里装满是「いっぱい入っている」。",
+        "en": "A cup full of tea is 「いっぱい入っている」."
+      },
+      {
+        "zh": "油箱加满是「満タン」。",
+        "en": "A full tank is 「満タン」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-558",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<続出>>",
+    "options": [
+      "新商品の発売後、不具合の報告が続出した。",
+      "連日の雨で、川の水が続出して橋が流された。",
+      "彼は三年続出で、全国大会に優勝した。",
+      "夜遅くまで、風が続出して眠れなかった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "続出：同类事情接连不断地出现。正确句：新产品上市后，故障的报告接连不断。",
+      "en": "続出: similar things appearing one after another. Correct: After the new product went on sale, reports of defects came in one after another."
+    },
+    "why": {
+      "zh": "线索：正确句里「報告が続出した」是同类的报告一个接一个出现。\n词义：「続出」（ぞくしゅつ）＝接连不断地出现，常说「不満が続出する」「被害者が続出する」。",
+      "en": "Clue: in the right sentence 「報告が続出した」 means reports kept appearing one after another.\nMeaning: 「続出」 (ぞくしゅつ) is appearing in succession: 「不満が続出する」 (complaints pile up), 「被害者が続出する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "水位上涨是「増えて」「あふれて」。",
+        "en": "Rising water is 「増えて」 or 「あふれて」."
+      },
+      {
+        "zh": "连续三年是「三年連続で」。",
+        "en": "Three years in a row is 「三年連続で」."
+      },
+      {
+        "zh": "风一直刮是「吹き続けて」。",
+        "en": "Wind blowing on is 「吹き続けて」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-559",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<鈍い>>",
+    "options": [
+      "刃が鈍くなったので、包丁を研いでもらった。",
+      "母は背が鈍いので、高い棚に手が届かない。",
+      "この店のカレーは味が鈍くて、水のようだった。",
+      "今日は湿度が高く、空気が鈍くて息苦しい。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "鈍い：刀刃不锋利、反应迟钝。正确句：刀刃钝了，请人把菜刀磨一磨。",
+      "en": "鈍い: dull, as a blade, or slow to react. Correct: The blade had gone dull, so I had the kitchen knife sharpened."
+    },
+    "why": {
+      "zh": "线索：正确句里「刃が鈍くなった」，所以要「研いで」，刀不快才用「鈍い」。\n词义：「鈍い」（にぶい）＝刀刃不锋利，或动作、感觉、头脑反应慢，常说「動きが鈍い」「鈍い音」「頭が鈍い」。",
+      "en": "Clue: in the right sentence 「刃が鈍くなった」 is why it needs sharpening: a blade that no longer cuts.\nMeaning: 「鈍い」 (にぶい) is dull, as a blade, or slow in movement, senses or wits: 「動きが鈍い」, 「鈍い音」 (a dull thud), 「頭が鈍い」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "个子矮是「低い」。",
+        "en": "Being short is 「低い」."
+      },
+      {
+        "zh": "味道淡是「薄い」。",
+        "en": "A weak, watery taste is 「薄い」."
+      },
+      {
+        "zh": "空气闷是「重い」「よどんで」。",
+        "en": "Heavy, stuffy air is 「重い」 or 「よどんで」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-560",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<栽培>>",
+    "options": [
+      "この地域は冬でも暖かいので、トマトの栽培がさかんだ。",
+      "わたしの家では、庭で犬を栽培している。",
+      "子どもを栽培するのは大変だが、やりがいがある。",
+      "毎朝、庭の木に水を栽培してから出勤している。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "栽培：种植、培育植物。正确句：这个地区冬天也暖和，所以番茄种植很兴盛。",
+      "en": "栽培: growing plants or crops. Correct: This area is warm even in winter, so tomato growing flourishes."
+    },
+    "why": {
+      "zh": "线索：正确句里「栽培」的对象是「トマト」，是植物。\n词义：「栽培」（さいばい）＝种植、培育植物，常说「野菜を栽培する」「有機栽培」「栽培面積」。",
+      "en": "Clue: in the right sentence the object of 「栽培」 is 「トマト」, a plant.\nMeaning: 「栽培」 (さいばい) is growing plants: 「野菜を栽培する」, 「有機栽培」 (organic farming), 「栽培面積」 (cultivated area)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "养狗是「飼って」。",
+        "en": "Keeping a dog is 「飼って」."
+      },
+      {
+        "zh": "养育孩子是「育てる」。",
+        "en": "Bringing up a child is 「育てる」."
+      },
+      {
+        "zh": "给树浇水是「水をやる」。",
+        "en": "Watering a tree is 「水をやる」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-562",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<さっさと>>",
+    "options": [
+      "宿題は遊びに行く前に、さっさと済ませてしまおう。",
+      "夜中から、雨がさっさと降って、道が川のようになった。",
+      "赤ちゃんは、ミルクを飲んでさっさと眠っている。",
+      "寒くて、指がさっさと動かず、字が書けなかった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "さっさと：毫不拖拉、迅速地做。正确句：作业在出去玩之前赶快做完吧。",
+      "en": "さっさと: promptly, without dawdling. Correct: Let's get the homework out of the way quickly before going out to play."
+    },
+    "why": {
+      "zh": "线索：正确句里「さっさと済ませてしまおう」是不拖延、赶紧做完。\n词义：「さっさと」＝不磨蹭、迅速地（做事），常说「さっさと帰る」「さっさと食べなさい」，多含催促。",
+      "en": "Clue: in the right sentence 「さっさと済ませてしまおう」 means finish it fast without dragging it out.\nMeaning: 「さっさと」 is briskly, without dawdling, often a bit of a push: 「さっさと帰る」, 「さっさと食べなさい」 (hurry up and eat)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "雨下得猛是「ざあざあ」。",
+        "en": "Pouring rain is 「ざあざあ」."
+      },
+      {
+        "zh": "睡得香是「ぐっすり」。",
+        "en": "Sleeping soundly is 「ぐっすり」."
+      },
+      {
+        "zh": "手指不灵活是「うまく」「思うように」。",
+        "en": "Fingers not obeying is 「うまく」 or 「思うように」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-563",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<大げさ>>",
+    "options": [
+      "小さなけがなのに、大げさに騒がないでほしい。",
+      "大げさな荷物を持って、旅行に出かけた。",
+      "広い部屋を借りたので、家賃が大げさだ。",
+      "この料理は大げさなので、全部は食べられない。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "大げさ：把事情说得、做得比实际夸张。正确句：只是点小伤，希望别小题大做地嚷嚷。",
+      "en": "大げさ: exaggerated, making more of something than it is. Correct: It's only a small injury; I wish you wouldn't make such a fuss."
+    },
+    "why": {
+      "zh": "线索：正确句里「小さなけが」与「大げさに騒ぐ」形成对比，反应超出实际。\n词义：「大げさ」（おおげさ）＝言行比实际夸张，常说「大げさに言う」「大げさな表現」。",
+      "en": "Clue: in the right sentence 「小さなけが」 contrasts with 「大げさに騒ぐ」: a reaction out of proportion.\nMeaning: 「大げさ」 (おおげさ) is exaggerated in word or deed: 「大げさに言う」, 「大げさな表現」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "行李多、体积大是「大きな」。",
+        "en": "A big load is 「大きな」."
+      },
+      {
+        "zh": "房租高是「高い」。",
+        "en": "High rent is 「高い」."
+      },
+      {
+        "zh": "量太多是「量が多い」。",
+        "en": "Too much to eat is 「量が多い」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-564",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<振り向く>>",
+    "options": [
+      "名前を呼ばれて、思わず後ろを振り向いた。",
+      "窓の外を振り向くと、雪が降り始めていた。",
+      "財布を落としたと思って、かばんの中を振り向いた。",
+      "疲れていたので、ベッドに振り向いて眠った。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "振り向く：转头向后看。正确句：被人叫了名字，不由得回过头去。",
+      "en": "振り向く: turning one's head to look behind. Correct: When my name was called, I turned around without thinking."
+    },
+    "why": {
+      "zh": "线索：正确句里被叫名字后「後ろを振り向いた」，是向后转头的动作。\n词义：「振り向く」（ふりむく）＝向后或向声音的方向转过头、身子，常说「振り向いて笑う」「後ろを振り向く」。",
+      "en": "Clue: in the right sentence, after being called, 「後ろを振り向いた」 is the act of turning to look back.\nMeaning: 「振り向く」 (ふりむく) is turning one's head or body round: 「振り向いて笑う」, 「後ろを振り向く」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "看窗外是「眺める」「見る」。",
+        "en": "Looking outside is 「眺める」 or 「見る」."
+      },
+      {
+        "zh": "翻找包里是「探す」。",
+        "en": "Searching a bag is 「探す」."
+      },
+      {
+        "zh": "扑到床上是「倒れ込む」。",
+        "en": "Flopping onto a bed is 「倒れ込む」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-565",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<役目>>",
+    "options": [
+      "新入社員の私の役目は、来客にお茶を出すことだった。",
+      "このバッグは役目が高くて、とても買えない。",
+      "地震のあと、橋の役目を調べに技術者が来た。",
+      "毎日練習したので、英語の役目が上手になった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "役目：分内应做的工作、职责。正确句：作为新员工，我的职责是给来客上茶。",
+      "en": "役目: one's assigned duty or role. Correct: As a new employee, my job was to serve tea to visitors."
+    },
+    "why": {
+      "zh": "线索：正确句里「役目は……ことだ」说明被分派去做的事，是一份职责。\n词义：「役目」（やくめ）＝应尽的职责、任务，常说「役目を果たす」「役目を務める」「重要な役目」。",
+      "en": "Clue: in the right sentence 「役目は……ことだ」 states a duty one has been assigned.\nMeaning: 「役目」 (やくめ) is a duty or part one must play: 「役目を果たす」 (fulfill one's duty), 「役目を務める」, 「重要な役目」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "价格高是「値段が高い」。",
+        "en": "A high price is 「値段が高い」."
+      },
+      {
+        "zh": "桥的状态是「様子」「状態」。",
+        "en": "The condition of a bridge is 「様子」 or 「状態」."
+      },
+      {
+        "zh": "英语水平是「力」「語学力」。",
+        "en": "Skill in English is 「力」 or 「語学力」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-567",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<生き生き>>",
+    "options": [
+      "趣味の話をするとき、彼はいつも生き生きとしている。",
+      "冷蔵庫の魚が生き生きしているうちに、早く食べた。",
+      "焼きたてのパンは生き生きとしていて、とてもおいしい。",
+      "疲れ切っていて、その夜は生き生きと眠ってしまった。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "生き生き：充满活力、精神饱满。正确句：说起兴趣爱好时，他总是神采奕奕。",
+      "en": "生き生き: full of life and energy. Correct: When he talks about his hobby, he always lights up."
+    },
+    "why": {
+      "zh": "线索：正确句里「生き生きとしている」写的是人说起爱好时精神饱满的样子。\n词义：「生き生き」（いきいき）＝充满活力，常说「生き生きとした表情」「生き生きと働く」。",
+      "en": "Clue: in the right sentence 「生き生きとしている」 describes a person full of energy when talking about a hobby.\nMeaning: 「生き生き」 (いきいき) is lively and vivid: 「生き生きとした表情」, 「生き生きと働く」 (to work with zest)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "鱼新鲜是「新鮮」。",
+        "en": "Fresh fish is 「新鮮」."
+      },
+      {
+        "zh": "面包松软是「ふわふわ」。",
+        "en": "Soft bread is 「ふわふわ」."
+      },
+      {
+        "zh": "睡得沉是「ぐっすり」。",
+        "en": "Deep sleep is 「ぐっすり」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-568",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<潰す>>",
+    "options": [
+      "電車で荷物の下になって、買った卵を潰してしまった。",
+      "大きな石を手で潰して、遠くへ投げた。",
+      "ごみ箱のふたを潰して、ごみを入れた。",
+      "シャツのボタンを潰して、前を留めた。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "潰す：用力压坏、压扁。正确句：在电车里被行李压着，把买来的鸡蛋压碎了。",
+      "en": "潰す: crushing something so it loses its shape. Correct: In the train the luggage was on top and I squashed the eggs I had bought."
+    },
+    "why": {
+      "zh": "线索：正确句里「卵を潰して」是东西被压得变形、破碎。\n词义：「潰す」（つぶす）＝压坏、压扁，也指使破产、打发时间，常说「箱を潰す」「顔をつぶす」「時間を潰す」。",
+      "en": "Clue: in the right sentence 「卵を潰して」 is something pressed out of shape or broken.\nMeaning: 「潰す」 (つぶす) is to crush or flatten; also to ruin or kill time: 「箱を潰す」, 「顔をつぶす」 (to disgrace), 「時間を潰す」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "扔石头前要先「持ち上げて」。",
+        "en": "Before throwing a stone you 「持ち上げて」 it."
+      },
+      {
+        "zh": "放垃圾要「開けて」盖子。",
+        "en": "To put rubbish in, 「開けて」 the lid."
+      },
+      {
+        "zh": "扣扣子是「掛けて」「留めて」。",
+        "en": "Fastening a button is 「掛けて」 or 「留めて」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-569",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<最寄り>>",
+    "options": [
+      "最寄りの駅から歩いて十分ほどの所に、新しい店ができた。",
+      "彼は会社でいちばん最寄りの上司で、何でも相談できる。",
+      "最寄りの日曜日に、町内の掃除をすることになった。",
+      "兄は最寄りの成績で、大学を卒業した。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "最寄り：离某处最近。正确句：在离最近的车站步行十分钟左右的地方，开了一家新店。",
+      "en": "最寄り: nearest to a place. Correct: A new shop opened about ten minutes' walk from the nearest station."
+    },
+    "why": {
+      "zh": "线索：正确句里「最寄りの駅」是距离所在地最近的车站。\n词义：「最寄り」（もより）＝离得最近，只用于距离，常说「最寄りの駅」「最寄りのコンビニ」。",
+      "en": "Clue: in the right sentence 「最寄りの駅」 is the station closest to the spot.\nMeaning: 「最寄り」 (もより) is nearest, used only for distance: 「最寄りの駅」, 「最寄りのコンビニ」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "最亲近的上司是「いちばん親しい」。",
+        "en": "The closest boss is 「いちばん親しい」."
+      },
+      {
+        "zh": "最近的星期日是「今度の」「次の」。",
+        "en": "The coming Sunday is 「今度の」 or 「次の」."
+      },
+      {
+        "zh": "最好的成绩是「最高の」「最も良い」。",
+        "en": "The best grades are 「最高の」 or 「最も良い」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-570",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<ふもと>>",
+    "options": [
+      "山のふもとにある小さな村で、毎年祭りが開かれる。",
+      "その木のふもとに、古いベンチが一つ置いてあった。",
+      "川のふもとで、子どもたちが魚を釣っていた。",
+      "机のふもとに、ペンが一本落ちていた。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "ふもと：山脚下。正确句：在山脚下的小村里，每年都举办庙会。",
+      "en": "ふもと: the foot of a mountain. Correct: A festival is held every year in a small village at the foot of the mountain."
+    },
+    "why": {
+      "zh": "线索：正确句里「山のふもと」，指山下靠近平地的地方。\n词义：「ふもと」（麓）＝山脚，常说「山のふもと」「富士山のふもと」，只用于山。",
+      "en": "Clue: in the right sentence 「山のふもと」 is the lower part of a mountain where it meets the plain.\nMeaning: 「ふもと」 (麓) is the foot of a mountain: 「山のふもと」, 「富士山のふもと」; it is used only for mountains."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "树下是「根元」。",
+        "en": "The base of a tree is 「根元」."
+      },
+      {
+        "zh": "河边是「ほとり」「岸」。",
+        "en": "A riverside is 「ほとり」 or 「岸」."
+      },
+      {
+        "zh": "桌脚边是「足もと」。",
+        "en": "By the foot of a desk is 「足もと」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-571",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<妥当>>",
+    "options": [
+      "経験を考えれば、この給料は妥当だと思う。",
+      "彼は妥当な人なので、約束を破ることはない。",
+      "今日は妥当な風が吹いて、散歩にちょうどいい。",
+      "昨日の試験は妥当で、全員が百点を取った。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "妥当：合情合理、恰当。正确句：考虑到经验，我认为这个工资是合理的。",
+      "en": "妥当: reasonable, appropriate. Correct: Considering the experience, I think this salary is fair."
+    },
+    "why": {
+      "zh": "线索：正确句里以「経験を考えれば」为依据，判断工资合不合理。\n词义：「妥当」（だとう）＝合理、恰当，常说「妥当な判断」「妥当な値段」「妥当性」。",
+      "en": "Clue: in the right sentence 「経験を考えれば」 is the ground for judging the pay reasonable.\nMeaning: 「妥当」 (だとう) is proper and reasonable: 「妥当な判断」, 「妥当な値段」, 「妥当性」 (validity)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "守信用的人是「誠実な」。",
+        "en": "A person who keeps promises is 「誠実な」."
+      },
+      {
+        "zh": "舒服的风是「心地よい」。",
+        "en": "A pleasant breeze is 「心地よい」."
+      },
+      {
+        "zh": "考试简单是「簡単な」。",
+        "en": "An easy exam is 「簡単な」."
+      }
+    ]
+  }
+]

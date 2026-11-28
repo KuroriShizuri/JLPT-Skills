@@ -1,0 +1,50 @@
+{
+  "character": "字",
+  "level": "n5",
+  "lesson": 9,
+  "meanings": {
+    "es": ["carácter", "letra"],
+    "en": ["character", "letter, character"]
+  },
+  "onyomi": ["ジ"],
+  "kunyomi": [],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "字[じ]",
+      "meaning": {
+        "es": "letra",
+        "en": "letter, character"
+      }
+    },
+    {
+      "word": "漢字[かんじ]",
+      "meaning": {
+        "es": "kanji",
+        "en": "kanji"
+      }
+    },
+    {
+      "word": "文字[もじ]",
+      "meaning": {
+        "es": "carácter",
+        "en": "character"
+      }
+    },
+    {
+      "word": "数字[すうじ]",
+      "meaning": {
+        "es": "número, cifra",
+        "en": "number, figure"
+      }
+    },
+    {
+      "word": "太字[ふとじ]",
+      "meaning": {
+        "es": "negrita",
+        "en": "bold type"
+      }
+    }
+  ],
+  "similar": ["学", "子"]
+}

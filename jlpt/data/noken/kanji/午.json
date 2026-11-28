@@ -1,0 +1,36 @@
+{
+  "character": "午",
+  "level": "n5",
+  "lesson": 4,
+  "meanings": {
+    "es": ["mediodía"],
+    "en": ["midday"]
+  },
+  "onyomi": ["ゴ"],
+  "kunyomi": [],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "午前[ごぜん]",
+      "meaning": {
+        "es": "de la mañana",
+        "en": "in the morning"
+      }
+    },
+    {
+      "word": "午後[ごご]",
+      "meaning": {
+        "es": "de la tarde",
+        "en": "in the afternoon"
+      }
+    },
+    {
+      "word": "正午[しょうご]",
+      "meaning": {
+        "es": "mediodía",
+        "en": "midday"
+      }
+    }
+  ],
+  "similar": ["年"]
+}

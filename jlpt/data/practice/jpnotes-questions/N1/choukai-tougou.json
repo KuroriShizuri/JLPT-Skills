@@ -1,0 +1,1746 @@
+[
+ {
+  "id": "n1-ck-601",
+  "type": "tougou",
+  "scene": "地方の鉄道会社で、営業部長と女の社員、新人の男の社員の三人が、新しい観光列車の宣伝について話しています。",
+  "lines": [
+   [
+    "M1",
+    "来月走り始める観光列車の宣伝なんだけど、予算が限られてるから、一つに絞りたいんだ。条件は二つ。若い人の目に触れること、それから、運行が始まる前に間に合うこと。"
+   ],
+   [
+    "F",
+    "新聞広告は年配の方向けですから、今回は外していいと思います。大手の旅行会社に頼んで、ツアーのパンフレットに載せてもらうのはどうでしょう。若い人もよく手に取りますし。"
+   ],
+   [
+    "M2",
+    "あとは、社長が地元のラジオで持っている、沿線の話をするコーナーですかね。ネットで後からも聞けるので、通学中の学生がよく聞いているそうですよ。"
+   ],
+   [
+    "F",
+    "それと、沿線の大学の近くにある小さな旅行会社に、チラシを置いてもらえないか頼んでみるとか。学生がよく寄るお店ですし。"
+   ],
+   [
+    "M1",
+    "ふむ。どれも悪くないな。"
+   ],
+   [
+    "M2",
+    "あ、ただ、大手のパンフレットって、次に出るのは春だって、この前、担当の方がおっしゃってました。"
+   ],
+   [
+    "F",
+    "え、そうなの。……それと、社長のコーナー、番組の改編で、来月から半年はお休みになるって聞いたけど。"
+   ],
+   [
+    "M2",
+    "あ、そうでした。"
+   ],
+   [
+    "M1",
+    "そうか……。じゃあ田中くん、悪いけど、来週、そのあたりのお店を回ってもらえるかな。チラシは今週中に刷っておくから。"
+   ]
+  ],
+  "question": "観光列車の宣伝は、どうすることになりましたか。",
+  "spokenOptions": true,
+  "options": [
+   "新聞に広告を出して、年配の客に知らせる",
+   "学生がよく行く店に、チラシを置いてもらう",
+   "社長が話している番組で、紹介してもらう",
+   "大手の旅行会社の冊子に、載せてもらう"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "地方铁路公司里，营业部长、一位女职员和一位新来的男职员三个人在商量新观光列车的宣传。",
+    "question": "观光列车的宣传最后决定怎么做？",
+    "lines": [
+     "下个月开始运行的观光列车的宣传，预算有限，想集中做一件事。条件有两个：要让年轻人看到，还有要在开始运行之前来得及。",
+     "报纸广告是面向年长的人的，这次可以不考虑。请大旅行社把它登在旅游团的宣传册上怎么样？年轻人也常拿来看。",
+     "另外还有社长在当地电台的那个讲沿线故事的栏目吧。网上也能回听，听说很多学生在上学路上听。",
+     "还有，可以去请沿线大学附近的小旅行社放我们的传单。那是学生常去的店。",
+     "嗯。都不错啊。",
+     "啊，不过，大旅行社的宣传册，听负责人前几天说，下一期要到春天才出。",
+     "啊，是吗。……还有，听说社长的栏目因为节目调整，从下个月起要停半年。",
+     "啊，对。",
+     "这样啊……那田中，麻烦你下周去那一带的店跑一趟吧。传单我这周内印好。"
+    ],
+    "options": [
+     "在报纸上登广告，告诉年长的乘客",
+     "请学生常去的店放传单",
+     "请社长出演的节目介绍",
+     "请大旅行社登在宣传册上"
+    ]
+   },
+   "en": {
+    "scene": "At a regional railway company, the sales manager, a woman employee and a new male employee are talking about promoting a new sightseeing train.",
+    "question": "What did they decide to do to promote the sightseeing train?",
+    "lines": [
+     "About promoting the sightseeing train that starts next month — the budget's limited, so I want to focus on one thing. Two conditions: young people have to see it, and it has to be ready before the service starts.",
+     "Newspaper ads are for older people, so I think we can leave them out this time. How about asking the big travel agencies to put it in their tour brochures? Young people pick those up too.",
+     "Then there's the president's slot on local radio about places along the line. You can listen later online, so apparently lots of students listen on their way to school.",
+     "And we could ask the small travel agencies near the universities along the line to display our flyers. Students drop in there a lot.",
+     "Hmm. None of those is bad.",
+     "Oh, but the person in charge said the other day that the big agencies' next brochure won't come out until spring.",
+     "Oh, really? ...And I heard the president's slot is going off air for six months from next month because of a schedule change.",
+     "Oh, that's right.",
+     "I see... Then, Tanaka, sorry, but could you go round the shops in that area next week? I'll have the flyers printed this week."
+    ],
+    "options": [
+     "Advertise in a newspaper for older passengers",
+     "Have shops students often visit display flyers",
+     "Have it introduced on the president's programme",
+     "Get it into the big travel agencies' brochure"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：部长对田中说：「じゃあ田中くん、悪いけど、来週、そのあたりのお店を回ってもらえるかな。」「そのあたりのお店」指女职员说的：「沿線の大学の近くにある小さな旅行会社に、チラシを置いてもらえないか頼んでみるとか。」\n推理：两个条件是「若い人の目に触れること」和「運行が始まる前に間に合うこと」。报纸面向年长的人，先被排除；大旅行社宣传册「次に出るのは春」，社长的栏目「来月から半年はお休み」，都赶不上开始运行。只剩学生常去的小旅行社放传单。",
+   "en": "Evidence: The manager tells Tanaka: 「じゃあ田中くん、悪いけど、来週、そのあたりのお店を回ってもらえるかな。」 'Those shops' are the ones the woman suggested: 「沿線の大学の近くにある小さな旅行会社に、チラシを置いてもらえないか頼んでみるとか。」\nReasoning: The two conditions are 「若い人の目に触れること」 and 「運行が始まる前に間に合うこと」. Newspapers reach older people and are dropped first; the big agencies' brochure — 「次に出るのは春」 — and the president's radio slot — 「来月から半年はお休み」 — both miss the launch. Only the flyers at the small agencies students visit remain."
+  },
+  "wrong": [
+   {
+    "zh": "女职员说报纸面向年长的人，这次不考虑。",
+    "en": "The woman says newspapers are for older people and can be left out."
+   },
+   null,
+   {
+    "zh": "社长的栏目从下个月起停播半年，赶不上开始运行。",
+    "en": "The president's slot is off air for six months from next month — too late."
+   },
+   {
+    "zh": "大旅行社的宣传册下一期要到春天，赶不上下个月开始运行。",
+    "en": "The next brochure isn't out until spring, after the service starts."
+   }
+  ],
+  "traps": [
+   "condition-conflict",
+   "not-possible",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-602",
+  "type": "tougou",
+  "scene": "植物園で、園長と男の職員、入り口の窓口を担当している女の人の三人が話しています。",
+  "lines": [
+   [
+    "F1",
+    "来園者が三年続けて減っていてね。来年度は、何か一つ新しいことを始めたいと思っているの。"
+   ],
+   [
+    "M",
+    "平日の夜、例えば金曜日だけでも、八時まで開けてはどうでしょう。仕事帰りの人が寄れるようになります。"
+   ],
+   [
+    "F1",
+    "気持ちは分かるけど、夜も照明をつけて、警備の人を置くとなると、それだけで予算のほとんどが消えてしまうのよ。"
+   ],
+   [
+    "M",
+    "そうですか……。では、温室の珍しい植物の写真を、毎日ネットで紹介するのはどうでしょう。うちの温室は質の割に知られていないので、知ってもらうきっかけになるかと。"
+   ],
+   [
+    "F1",
+    "それは前から考えてはいるんだけど、画面で見て満足して、かえって足を運ばなくなるという話も聞くし……。"
+   ],
+   [
+    "F2",
+    "あの、窓口でお客様とお話ししていて気づいたんですが、閉園の時間を聞かれることがとても多いんです。駅前の温泉に泊まりにいらした方が、夕食までの空いた時間に寄ってくださるんですけど、うちは五時に閉まるので、ゆっくり見られない、と。"
+   ],
+   [
+    "M",
+    "それなら、温泉の旅館と組んで、共通の割引券を作るのも手ですね。"
+   ],
+   [
+    "F1",
+    "それは先方との話し合いに時間がかかるから、来年度にはとても間に合わないわね。"
+   ],
+   [
+    "M",
+    "やっぱり、夜遅くまで開けるべきなんじゃないですか。"
+   ],
+   [
+    "F2",
+    "いえ、旅館の夕食はだいたい六時ごろからなので、そういうお客様は、それまでに見られれば十分なんです。ですから、一時間延ばすだけでも、ずいぶん違うと思うんです。"
+   ],
+   [
+    "F1",
+    "一時間なら、今の警備の人の勤務時間の中でやりくりできそうね。来年度の計画は、その方向で書き直してみるわ。割引券のほうは、再来年に向けて、先方に話だけしておきましょう。"
+   ]
+  ],
+  "question": "植物園は、来年度何をすることにしましたか。",
+  "spokenOptions": true,
+  "options": [
+   "閉める時刻を、夕食の前まで延ばす",
+   "金曜日に限って、夜八時まで開ける",
+   "珍しい植物の写真を、ネットで紹介する",
+   "温泉旅館と、共通の割引券を作る"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "植物园里，园长、一位男职员和负责入口窗口的女士三个人在谈话。",
+    "question": "植物园决定明年做什么？",
+    "lines": [
+     "入园人数连续三年在减少。明年我想开始做一件新的事情。",
+     "平日晚上，比如只在周五，开到八点怎么样？下班的人就能顺路来看了。",
+     "心情我理解，可晚上要开着照明、还要安排保安，光这一项就会用掉大部分预算。",
+     "这样啊……那每天在网上介绍温室里珍稀植物的照片怎么样？我们的温室质量不错却不太有名，可以成为让人知道的契机。",
+     "这个我以前就在考虑，但也听说有人在屏幕上看过就满足了，反而不来了……",
+     "那个，我在窗口和客人聊天时发现，被问闭馆时间的情况特别多。来站前温泉住宿的客人，会在晚饭前的空闲时间顺路过来，可我们五点就关门，他们说没法慢慢看。",
+     "那样的话，和温泉旅馆合作做联合优惠券也是个办法。",
+     "那个要和对方商量，很花时间，明年肯定来不及。",
+     "还是应该开到很晚吧？",
+     "不是的，旅馆的晚饭一般六点左右开始，那样的客人在那之前能看完就够了。所以我觉得哪怕只延长一个小时，也会很不一样。",
+     "一个小时的话，在现在保安的工作时间内应该能调配过来。明年的计划我就按这个方向重写一下。优惠券那边，为后年做准备，先跟对方打个招呼吧。"
+    ],
+    "options": [
+     "把关门时间延到晚饭之前",
+     "只在周五开到晚上八点",
+     "在网上介绍珍稀植物的照片",
+     "和温泉旅馆做联合优惠券"
+    ]
+   },
+   "en": {
+    "scene": "At a botanical garden, the director, a male staff member and the woman who works at the entrance counter are talking.",
+    "question": "What has the botanical garden decided to do next year?",
+    "lines": [
+     "Visitor numbers have fallen three years in a row. Next year I'd like to start one new thing.",
+     "How about staying open until eight on weekday evenings — say just Fridays? People could drop in on their way home from work.",
+     "I understand, but keeping the lights on and security staff at night would eat up most of the budget on its own.",
+     "I see... Then how about introducing photos of the rare plants in the greenhouse online every day? Our greenhouse is little known for its quality, so it could make people aware of it.",
+     "I've been thinking about that for a while, but I also hear people get satisfied seeing things on screen and stop coming...",
+     "Um, talking with visitors at the counter, I've noticed we get asked about closing time a lot. Guests staying at the hot spring by the station drop in during their free time before dinner, but since we close at five, they say they can't look properly.",
+     "Then teaming up with the inns for a joint discount ticket would be one option.",
+     "That needs talks with them and would take time — it'd never be ready for next year.",
+     "Shouldn't we stay open late after all?",
+     "No — inn dinners start around six, so those guests only need to be able to look until then. So I think extending by just one hour would make a big difference.",
+     "One hour we could manage within the security staff's current hours. I'll rewrite next year's plan along those lines. As for the discount ticket, let's just raise it with them, with the year after next in mind."
+    ],
+    "options": [
+     "Stay open until just before dinner time",
+     "Open until 8 p.m. on Fridays only",
+     "Introduce photos of rare plants online",
+     "Make a joint discount ticket with the inns"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：窗口的女士说：「一時間延ばすだけでも、ずいぶん違うと思うんです。」园长回应：「来年度の計画は、その方向で書き直してみるわ。」\n推理：开到晚上八点因照明和保安太花钱被否定；网上介绍怕人看了反而不来；优惠券「来年度にはとても間に合わない」。窗口的人指出温泉客人六点左右吃晚饭，五点关门延长一小时、到晚饭前就够了；园长说一小时能在现有保安的工作时间内调配，于是采用。",
+   "en": "Evidence: The counter clerk says: 「一時間延ばすだけでも、ずいぶん違うと思うんです。」 The director replies: 「来年度の計画は、その方向で書き直してみるわ。」\nReasoning: Opening till eight is rejected for the cost of lighting and security; online photos might keep people at home; the joint ticket is 「来年度にはとても間に合わない」. The clerk points out that hot-spring guests dine around six, so closing an hour later than five — before dinner — is enough, and the director says one hour fits the current guards' shifts, so it is adopted."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "这是职员最初的方案，但照明和保安费用太高被否定，最后只延长一个小时。",
+    "en": "The staff member's first idea, rejected because of lighting and security costs; they extend by only one hour."
+   },
+   {
+    "zh": "园长担心人们在网上看过就满足了，反而不来了，没有采用。",
+    "en": "The director worries people would be satisfied online and not come."
+   },
+   {
+    "zh": "优惠券明年来不及，只是为后年先跟对方打个招呼。",
+    "en": "The joint ticket can't be ready next year; they'll only sound out the inns for the year after."
+   }
+  ],
+  "traps": [
+   "twisted",
+   "condition-conflict",
+   "later"
+  ]
+ },
+ {
+  "id": "n1-ck-603",
+  "type": "tougou",
+  "scene": "漆器の工房で、親方と娘、若い弟子の三人が、ホテルからの大きな注文について話しています。",
+  "lines": [
+   [
+    "F",
+    "お父さん、例のホテルの件、来週までに返事をしなきゃいけないんだけど。来年三月の開業に合わせて、客室用のお椀を三百組。うちの今の人数だと、三月までに作れるのは、せいぜいその半分でしょう。"
+   ],
+   [
+    "M1",
+    "無理をして質を落とすくらいなら、断るしかないだろうな。"
+   ],
+   [
+    "F",
+    "でも、これだけの注文、もう二度と来ないかもしれないよ。数を半分に減らしてもらえないか、聞いてみようか。"
+   ],
+   [
+    "M1",
+    "向こうは、全部の部屋で同じ器を使いたいと言ってたんだろう。数を減らしたら、話の意味がなくなる。"
+   ],
+   [
+    "F",
+    "じゃあ、下地を塗るところだけでも、隣町の工房に手伝ってもらうのは？"
+   ],
+   [
+    "M1",
+    "下地は器の寿命を決める一番大事なところだ。よそに任せるわけにはいかん。"
+   ],
+   [
+    "M2",
+    "あの、ちょっと伺いたいんですが、そのホテルって、開業の日に全部の部屋を開けるんでしょうか。大きいホテルだと、少しずつ開けるところもあると聞いたので。"
+   ],
+   [
+    "F",
+    "え、ちょっと待って。打ち合わせのメモ……あ、本当だ。最初は本館だけで、新館は秋に開けるって書いてある。本館は、ちょうど全体の半分の部屋数。"
+   ],
+   [
+    "M2",
+    "それなら、三月までは本館の分だけで、残りは秋までに納めればいいことになりますね。"
+   ],
+   [
+    "M1",
+    "なるほどな。それなら、うちのやり方を変えずに済む。その線で先方に話してみてくれ。"
+   ]
+  ],
+  "question": "工房は、ホテルにどう返事をすることにしましたか。",
+  "spokenOptions": true,
+  "options": [
+   "質を守るために、今回は注文を断る",
+   "注文の数そのものを、半分に減らしてもらう",
+   "下地を塗る作業を、ほかの工房に任せる",
+   "器を納める時期を、二回に分けてもらう"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "漆器作坊里，师傅、他的女儿和年轻的徒弟三个人在商量酒店下的一笔大订单。",
+    "question": "作坊决定怎么答复酒店？",
+    "lines": [
+     "爸，那家酒店的事，下周之前得回复。配合明年三月开业，要三百套客房用的碗。按我们现在的人手，到三月最多也就能做一半吧。",
+     "与其勉强做、降低质量，还不如推掉。",
+     "可是这么大的订单，说不定再也不会有了。要不问问能不能把数量减到一半？",
+     "对方说过所有房间都想用同样的器皿吧。减了数量，这事就没意义了。",
+     "那至少打底漆那一步，请邻镇的作坊帮忙怎么样？",
+     "底漆是决定器皿寿命最关键的一步，不能交给别人。",
+     "那个，我想问一下，那家酒店开业那天是所有房间都开放吗？听说大酒店也有一点点分批开的。",
+     "啊，等一下。开会的记录……啊，真的。上面写着一开始只开主楼，新楼秋天再开。主楼正好是全部房间的一半。",
+     "那样的话，到三月只交主楼的部分，剩下的秋天之前交就行了。",
+     "原来如此。那样就不用改变我们的做法了。就按这个思路去跟对方谈吧。"
+    ],
+    "options": [
+     "为了保证质量，这次拒绝订单",
+     "请对方把订单数量本身减一半",
+     "把打底漆的工作交给别的作坊",
+     "请对方把交货分成两次"
+    ]
+   },
+   "en": {
+    "scene": "At a lacquerware workshop, the master, his daughter and a young apprentice are talking about a large order from a hotel.",
+    "question": "How did the workshop decide to answer the hotel?",
+    "lines": [
+     "Dad, about that hotel — we have to reply by next week. Three hundred sets of bowls for the guest rooms, in time for the opening next March. With the people we have, we can make half that by March at most.",
+     "Rather than force it and lower the quality, we'll just have to turn it down.",
+     "But an order this big might never come again. Shall I ask if they could cut it to half?",
+     "They said they want the same bowls in every room, didn't they? Cutting the number would defeat the purpose.",
+     "Then what about getting the workshop in the next town to help, just with the undercoat?",
+     "The undercoat decides how long a piece lasts — it's the most important part. We can't hand it to anyone else.",
+     "Um, may I ask — will the hotel open all its rooms on opening day? I've heard big hotels sometimes open bit by bit.",
+     "Oh, wait. My notes from the meeting... oh, you're right. It says only the main building opens first, and the new wing opens in autumn. The main building has exactly half the rooms.",
+     "Then we'd only need the main building's share by March, and the rest by autumn.",
+     "I see. Then we won't have to change how we work. Talk to them along those lines."
+    ],
+    "options": [
+     "Turn down the order to protect the quality",
+     "Have them cut the order itself in half",
+     "Have another workshop do the undercoat",
+     "Have them take delivery in two stages"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：弟子说：「それなら、三月までは本館の分だけで、残りは秋までに納めればいいことになりますね。」师傅说：「その線で先方に話してみてくれ。」\n推理：到三月只能做一半。推掉是师傅自己最初的想法，女儿舍不得；减少数量、把底漆交给别的作坊，都被师傅否定。弟子问酒店是否一次开放所有房间，女儿查记录发现先只开主楼（正好一半），新楼秋天开。于是三月先交一半、秋天交剩下的——交货分两次，总数不变。",
+   "en": "Evidence: The apprentice says: 「それなら、三月までは本館の分だけで、残りは秋までに納めればいいことになりますね。」 The master: 「その線で先方に話してみてくれ。」\nReasoning: Only half can be made by March. Declining was the master's own first thought, which his daughter resisted; cutting the number and outsourcing the undercoat are both rejected by the master. The apprentice asks whether the hotel opens every room at once; the daughter's notes show only the main building (exactly half) opens first and the new wing in autumn. So half goes in March and the rest by autumn — two deliveries, same total."
+  },
+  "wrong": [
+   {
+    "zh": "师傅一开始这么想，但发现可以分两次交货后，决定接下订单。",
+    "en": "The master's first thought, but once they can deliver in two stages they take the order."
+   },
+   {
+    "zh": "对方想所有房间用同样的器皿，减少数量没有意义。总数仍是三百套，只是三月先交一半。",
+    "en": "The hotel wants the same bowls in every room; the total stays 300, only half comes first."
+   },
+   {
+    "zh": "师傅说底漆最关键，不能交给别的作坊。",
+    "en": "The master says the undercoat is too important to hand to another workshop."
+   },
+   null
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-ck-604",
+  "type": "tougou",
+  "scene": "テレビ局で、プロデューサーの女の人と、ディレクターの男の人、取材を担当している若い女の人の三人が、ドキュメンタリー番組について話しています。",
+  "lines": [
+   [
+    "M",
+    "例の棚田の村の番組、やっぱり移住してきた若い夫婦を軸にしたいんですよ。都会から来て米作りを始めたっていうのは、見る人も共感しやすいですし。"
+   ],
+   [
+    "F1",
+    "移住者の話は、ここ何年か、どこの局もやり尽くしてるでしょう。今さら新鮮味はないわね。"
+   ],
+   [
+    "M",
+    "じゃあ、棚田を五十年守ってきた高橋さんはどうですか。あの方の言葉には重みがあります。"
+   ],
+   [
+    "F1",
+    "それは私も考えた。ただ、高橋さん、カメラを向けると急に口が重くなるって、前回の取材で聞いたわよ。一時間の番組を一人で引っ張ってもらうのは、ちょっと酷じゃない？"
+   ],
+   [
+    "F2",
+    "あの、取材していて気になったことがあるんです。村の中学校で、毎年、高橋さんが生徒に田植えから教えてるんですけど、そこだと高橋さん、すごくよく話すんですよ。生徒に聞かれると、昔の苦労とか、棚田をやめようと思った時期のことまで。"
+   ],
+   [
+    "M",
+    "へえ。カメラに向かってじゃなくて、子どもに向かって話すからですかね。"
+   ],
+   [
+    "F2",
+    "ええ。生徒の中には、将来村を出るかどうか、迷っている子もいるんです。"
+   ],
+   [
+    "F1",
+    "面白いじゃない。授業の場面を軸にすれば、高橋さんの言葉も無理なく引き出せるわね。それでいきましょう。"
+   ]
+  ],
+  "question": "番組で、中学校の授業を中心に取り上げることにしたのは、どうしてですか。",
+  "spokenOptions": true,
+  "options": [
+   "移住した夫婦の話より、見る人が共感しやすいから",
+   "口の重い人の言葉も、自然な形で引き出せるから",
+   "村に残ると決めた生徒たちの、思いを伝えられるから",
+   "高橋さんが、カメラの前でもよく話してくれるから"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "电视台里，女制片人、男导演和负责采访的年轻女性三个人在商量一档纪录片节目。",
+    "question": "节目为什么决定以中学的课为中心？",
+    "lines": [
+     "那个梯田村的节目，我还是想以搬来的年轻夫妇为主线。从城里来开始种稻，观众也容易产生共鸣。",
+     "移居者的故事，这几年各家台都拍烂了吧。现在再拍没有新鲜感了。",
+     "那守了梯田五十年的高桥先生怎么样？他的话很有分量。",
+     "这个我也想过。不过上次采访时听说，高桥先生一对着镜头就突然不爱说话了。让他一个人撑一小时的节目，有点难为他吧？",
+     "那个，我采访时注意到一件事。高桥先生每年在村里的中学从插秧开始教学生，在那里他特别能说。学生一问，连以前的辛苦、想放弃梯田的那段时期都会讲。",
+     "哦，是因为不是对着镜头，而是对着孩子说吧。",
+     "对。学生里也有正在犹豫将来要不要离开村子的孩子。",
+     "挺有意思啊。以上课的场面为主线，高桥先生的话也能自然地引出来。就这么定了。"
+    ],
+    "options": [
+     "因为比移居夫妇的故事更容易让观众共鸣",
+     "因为不爱说话的人的话也能自然地引出来",
+     "因为能传达决定留在村里的学生们的想法",
+     "因为高桥先生在镜头前也很能说"
+    ]
+   },
+   "en": {
+    "scene": "At a TV station, a woman producer, a male director and a young woman who does the research are talking about a documentary.",
+    "question": "Why did they decide to centre the programme on the classes at the junior high school?",
+    "lines": [
+     "For that programme on the terraced-rice-field village, I still want to build it around the young couple who moved there. Coming from the city and starting to grow rice — viewers can relate to that easily.",
+     "Every station has done migrant stories to death these past few years. There's nothing fresh about it now.",
+     "Then what about Mr Takahashi, who's kept the terraces going for fifty years? His words carry weight.",
+     "I thought of that too. But I heard on the last shoot that he suddenly clams up when a camera is pointed at him. Making him carry an hour-long programme alone seems a bit cruel, doesn't it?",
+     "Um, something caught my attention while researching. Every year Mr Takahashi teaches the pupils at the village junior high school, starting from rice planting, and there he talks a lot. When pupils ask, he tells them about past hardships, even the time he thought of giving up the terraces.",
+     "Huh. Maybe because he's talking to children, not to a camera.",
+     "Yes. Some of the pupils are also unsure whether to leave the village in the future.",
+     "That's interesting. If we build it around the classes, we can draw out Mr Takahashi's words without forcing it. Let's go with that."
+    ],
+    "options": [
+     "Viewers can relate to it more than to the migrant couple",
+     "It draws out the words of a reticent man naturally",
+     "It conveys the feelings of pupils who decided to stay",
+     "Mr Takahashi talks a lot even in front of the camera"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：制片人说：「授業の場面を軸にすれば、高橋さんの言葉も無理なく引き出せるわね。」\n推理：问的是为什么以课堂为中心。高桥先生「カメラを向けると急に口が重くなる」，但在中学对学生讲时特别能说。所以以上课为主线，就能自然地引出这位不爱说话的人的话——「無理なく」对应选项的“自然地”。",
+   "en": "Evidence: The producer says: 「授業の場面を軸にすれば、高橋さんの言葉も無理なく引き出せるわね。」\nReasoning: The question asks why the classes are the focus. Mr Takahashi 「カメラを向けると急に口が重くなる」, yet talks freely when teaching pupils at the school. Building the programme around the classes draws words out of this reticent man naturally — 「無理なく」 matches 'in a natural way' in the option."
+  },
+  "wrong": [
+   {
+    "zh": "「共感しやすい」是导演说移居夫妇时的理由，那个方案因为没有新鲜感被否定了。",
+    "en": "\"Easy to relate to\" was the director's reason for the migrant couple, rejected as stale."
+   },
+   null,
+   {
+    "zh": "学生是在犹豫要不要离开村子，并没有决定留下。",
+    "en": "The pupils are unsure whether to leave; none has decided to stay."
+   },
+   {
+    "zh": "正相反，高桥先生一对着镜头就不爱说话，他能说是在对学生讲的时候。",
+    "en": "The opposite — he clams up on camera; he talks freely only with pupils."
+   }
+  ],
+  "traps": [
+   "twisted",
+   "other-option-attribute",
+   "third-person-decides"
+  ]
+ },
+ {
+  "id": "n1-ck-605",
+  "type": "tougou",
+  "scene": "マンションの管理組合の集まりで、年配の理事長と女の理事、若い男の住民の三人が、自転車置き場について話しています。",
+  "lines": [
+   [
+    "M1",
+    "自転車置き場の件ですが、通路にまではみ出していて、この前の消防の点検でも注意されてしまいました。今日は、総会に出す案を一つ決めたいと思います。"
+   ],
+   [
+    "M2",
+    "あの、置き場を使う人から、利用料を取るのはどうでしょう。一台につき月百円とか。"
+   ],
+   [
+    "F",
+    "お金を取るとなると、反発が大きいんじゃないかしら。今までずっとただだったんですもの。それより、二段式の置き場に替えて、置ける台数を増やすほうが喜ばれますよ。"
+   ],
+   [
+    "M1",
+    "二段式は見積もりを取ったんですが、三百万円近くかかるんです。修繕のための積立金から出すとなると、ほかの工事が遅れてしまいます。"
+   ],
+   [
+    "F",
+    "そうですか……。じゃあ、持ち主のいない古い自転車を処分するとか。"
+   ],
+   [
+    "M1",
+    "それは去年やったんですよ。張り紙をして、名乗り出なかった分は全部片付けました。それでこの状態なんです。"
+   ],
+   [
+    "F",
+    "あら、そうでしたか。じゃあ、裏の駐車場を少し削って、置き場にするのは？"
+   ],
+   [
+    "M2",
+    "駐車場は、空くのを待っている人が何人もいるって聞きましたけど。"
+   ],
+   [
+    "F",
+    "そうなの？……でも、去年片付けたのにまたいっぱいってことは、持ち主はいても、乗らないまま置いている人が多いってことよね。毎朝見ていると、ほこりをかぶったままのも結構あるし。"
+   ],
+   [
+    "M2",
+    "ええ。ただだと、とりあえず置いておこうってなるんですよね。"
+   ],
+   [
+    "F",
+    "確かに、月に百円でもかかるとなれば、乗らない人は手放すかもしれない。さっきの案、案外悪くないわね。"
+   ],
+   [
+    "M1",
+    "集まったお金は、置き場の手入れにも回せますしね。では、それを総会に出しましょう。"
+   ]
+  ],
+  "question": "総会には、どんな案を出すことになりましたか。",
+  "spokenOptions": true,
+  "options": [
+   "二段式の置き場に替えて、置ける台数を増やす",
+   "持ち主のいない自転車を、まとめて片付ける",
+   "置き場を使う人から、毎月少しずつお金を取る",
+   "駐車場の一部を、自転車の置き場に変える"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "公寓业主管理委员会的会上，年长的理事长、一位女理事和一位年轻的男住户三个人在商量自行车停放处的事。",
+    "question": "决定向全体大会提出什么方案？",
+    "lines": [
+     "关于自行车停放处，车都停到通道上了，上次消防检查也被提醒了。今天想定下一个提交给全体大会的方案。",
+     "那个，向使用停车处的人收使用费怎么样？比如每辆每月一百日元。",
+     "要收钱的话，反对的人会很多吧。一直都是免费的嘛。还不如换成双层车架，增加能停的数量，大家会更高兴。",
+     "双层的我拿过报价，要将近三百万日元。从维修公积金里出的话，别的工程就要推迟了。",
+     "这样啊……那处理掉没有主人的旧自行车呢？",
+     "那个去年做过了。贴了告示，没人认领的全都清理了。结果还是这样。",
+     "哎呀，是吗。那把后面的停车场削掉一点，改成自行车停放处呢？",
+     "听说停车场有好几个人在等空位。",
+     "是吗？……不过，去年清理过又停满了，说明有很多人车有主，却一直不骑就放着。我每天早上看，落满灰的车也不少。",
+     "是的。免费的话，大家就想先放着再说。",
+     "确实，哪怕每月要花一百日元，不骑的人可能就会处理掉了。刚才那个方案，其实还不错。",
+     "收来的钱也可以用来维护停放处。那就把这个提交给大会吧。"
+    ],
+    "options": [
+     "换成双层停放架，增加能停的数量",
+     "把没有主人的自行车统一清理掉",
+     "向使用停放处的人每月收少量费用",
+     "把停车场的一部分改成自行车停放处"
+    ]
+   },
+   "en": {
+    "scene": "At a meeting of a condominium residents' association, the elderly chairman, a woman board member and a young male resident are talking about the bicycle parking.",
+    "question": "What proposal did they decide to put to the general meeting?",
+    "lines": [
+     "About the bicycle parking — bikes are spilling into the corridor, and we were warned about it at the last fire inspection. Today I'd like to settle on one proposal for the general meeting.",
+     "Um, how about charging the people who use it? Say a hundred yen a month per bike.",
+     "If we charge money, won't there be a lot of opposition? It's always been free. People would be happier if we switched to two-tier racks and fitted in more bikes.",
+     "I got a quote for two-tier racks — nearly three million yen. If it came out of the repair reserve fund, other work would be delayed.",
+     "I see... Then how about getting rid of old bikes with no owners?",
+     "We did that last year. We put up notices and cleared away every bike nobody claimed. And it's still like this.",
+     "Oh, really? Then what about cutting into the car park at the back a little and using that?",
+     "I heard several people are waiting for a car park space.",
+     "Are they? ...But if it filled up again after last year's clear-out, that means a lot of people own bikes but just leave them there without riding them. When I look each morning, quite a few are covered in dust.",
+     "Yes. When it's free, people think they'll just leave it there for now.",
+     "True — if it cost even a hundred yen a month, people who don't ride might let them go. That earlier idea isn't so bad after all.",
+     "And we could put the money towards maintaining the parking area. Then let's take that to the general meeting."
+    ],
+    "options": [
+     "Switch to two-tier racks to fit in more bikes",
+     "Clear away all ownerless bikes at once",
+     "Charge users a small amount every month",
+     "Turn part of the car park into bicycle parking"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女理事改口说：「さっきの案、案外悪くないわね。」理事长说：「では、それを総会に出しましょう。」\n推理：年轻住户先提议收费，女理事以「今までずっとただだった」反对。后来双层车架近三百万日元、清理去年做过、停车场有人排队，都不行。她想到占地方的是有主却不骑的车，「月に百円でもかかるとなれば、乗らない人は手放すかもしれない」，转而赞成最初的收费方案。",
+   "en": "Evidence: The woman changes her mind: 「さっきの案、案外悪くないわね。」 The chairman: 「では、それを総会に出しましょう。」\nReasoning: The young resident first proposes a fee, and the woman objects: 「今までずっとただだった」. Then two-tier racks cost nearly three million yen, the clear-out was done last year, and the car park has a waiting list. She realises the space is taken by bikes whose owners never ride them — 「月に百円でもかかるとなれば、乗らない人は手放すかもしれない」 — and comes round to the first idea."
+  },
+  "wrong": [
+   {
+    "zh": "女理事的提议，但要将近三百万日元，会推迟别的工程。",
+    "en": "The woman's idea, but it costs nearly three million yen and would delay other work."
+   },
+   {
+    "zh": "去年已经清理过了，可还是停满了。",
+    "en": "That was done last year, and it still filled up."
+   },
+   null,
+   {
+    "zh": "停车场有好几个人在等空位，不能减少。",
+    "en": "Several people are waiting for car park spaces, so it can't be reduced."
+   }
+  ],
+  "traps": [
+   "done-already",
+   "condition-conflict",
+   "not-possible"
+  ]
+ },
+ {
+  "id": "n1-ck-606",
+  "type": "tougou",
+  "scene": "コーヒー豆の店で、店の人が豆について説明しています。",
+  "lines": [
+   [
+    "F1",
+    "ただいま、こちらの四種類をおすすめしております。一つ目は、エチオピア産の浅煎りです。果物を思わせる華やかな酸味と香りが特徴ですが、ミルクを入れると、せっかくの風味が隠れてしまいますので、ぜひブラックでお楽しみください。二つ目は、深煎りのブレンドです。しっかりした苦みとこくがあって、ミルクに負けませんので、カフェオレにぴったりです。時間がたって冷めても、味が崩れにくいのも特徴です。三つ目は、季節限定の中煎りです。酸味と苦みのバランスがよく、どなたにも飲みやすい味ですが、冷めると酸味が立ちやすいので、いれたてをお楽しみください。来月までの販売です。四つ目は、カフェインを九割以上取り除いた豆です。すっきりした味わいで、夜遅い時間に飲まれる方にも、安心してお飲みいただけます。"
+   ],
+   [
+    "M",
+    "いろいろあるんだね。どれにしようかな。"
+   ],
+   [
+    "F2",
+    "あなた、最近、夜中に原稿を書きながら何杯も飲んでるでしょう。それで寝つきが悪いって言ってたじゃない。"
+   ],
+   [
+    "M",
+    "ああ、そうなんだよ。昼間はほとんど飲む暇がないから、どうしても夜になっちゃうんだ。季節限定っていうのも気になるけど、今回は、ぐっすり眠れるほうにしとくよ。君は？　酸っぱいの、好きだったよね。"
+   ],
+   [
+    "F2",
+    "うん、本当はああいう華やかなのが一番好きなんだけど、私が飲むのは、朝作ってミルクをたっぷり入れて、水筒で会社に持っていく分なの。お昼までちびちび飲むから、そういうのには向かないでしょう。"
+   ],
+   [
+    "M",
+    "じゃあ、今回はそっちに合わせたほうがいいね。"
+   ]
+  ],
+  "options": [
+   "浅煎りの豆",
+   "深煎りのブレンド",
+   "季節限定の豆",
+   "カフェインを抜いた豆"
+  ],
+  "questions": [
+   {
+    "question": "質問1：男の人は、どの豆を買いますか。",
+    "answer": 3,
+    "why": {
+     "zh": "依据：男的说：「今回は、ぐっすり眠れるほうにしとくよ。」\n推理：妻子提醒他半夜写稿时喝好几杯、因此睡不好；他说白天没空喝。能睡好觉的，就是去掉九成以上咖啡因、「夜遅い時間に飲まれる方にも、安心して」喝的第四种。季节限定的他只是「気になる」，用「けど」一转就放下了。",
+     "en": "Evidence: The man says: 「今回は、ぐっすり眠れるほうにしとくよ。」\nReasoning: His wife reminds him he drinks several cups while writing late at night and then sleeps badly, and he has no time to drink in the day. The one that lets him sleep is the fourth, with over 90% of the caffeine removed — 「夜遅い時間に飲まれる方にも、安心して」. The seasonal beans are only 「気になる」, dropped after 「けど」."
+    },
+    "wrong": [
+     {
+      "zh": "浅烘的豆子是女人最喜欢的口味，男人没打算买。",
+      "en": "The light roast is the woman's favourite taste; he doesn't consider it."
+     },
+     {
+      "zh": "深烘拼配适合加牛奶、凉了也不走味，是女人的选择。",
+      "en": "The dark blend suits milk and keeps its taste when cold — the woman's choice."
+     },
+     {
+      "zh": "季节限定的他只是有点感兴趣，但这次要选能睡好觉的。",
+      "en": "He's a little curious about the seasonal beans, but this time he wants the one that lets him sleep."
+     },
+     null
+    ]
+   },
+   {
+    "question": "質問2：女の人は、どの豆を買いますか。",
+    "answer": 1,
+    "why": {
+     "zh": "依据：女的说：「朝作ってミルクをたっぷり入れて、水筒で会社に持っていく分なの。」\n推理：她要加很多牛奶，还要「お昼までちびちび飲む」，也就是放凉了慢慢喝。深烘拼配「ミルクに負けません」，而且「冷めても、味が崩れにくい」，两个条件都满足。浅烘她最喜欢，但加牛奶会盖住风味；季节限定凉了酸味会变重。",
+     "en": "Evidence: The woman says: 「朝作ってミルクをたっぷり入れて、水筒で会社に持っていく分なの。」\nReasoning: She adds lots of milk and will 「お昼までちびちび飲む」, so it goes cold as she drinks. The dark blend 「ミルクに負けません」 and 「冷めても、味が崩れにくい」 — both needs met. The light roast is her favourite, but milk hides its flavour; the seasonal beans turn sour as they cool."
+    },
+    "wrong": [
+     {
+      "zh": "她其实最喜欢浅烘那种华丽的酸味，但加牛奶会掩盖风味，适合黑咖啡，不适合她的喝法。",
+      "en": "She loves the light roast's bright acidity, but milk hides its flavour — it's for black coffee, not her way of drinking."
+     },
+     null,
+     {
+      "zh": "季节限定的豆子凉了酸味会变重，要趁刚冲好喝，不适合她装进水壶慢慢喝到中午。",
+      "en": "The seasonal beans turn sour as they cool and are best freshly brewed — no good for sipping from a bottle until lunch."
+     },
+     {
+      "zh": "去掉咖啡因的豆子是男人的选择，因为他深夜喝。",
+      "en": "The decaf beans are the man's choice because he drinks late at night."
+     }
+    ]
+   }
+  ],
+  "tr": {
+   "zh": {
+    "scene": "咖啡豆店里，店员正在介绍咖啡豆。",
+    "questions": [
+     "问题1：男人买哪种豆子？",
+     "问题2：女人买哪种豆子？"
+    ],
+    "lines": [
+     "现在我们推荐这四种。第一种是埃塞俄比亚产的浅烘豆，特点是让人联想到水果的华丽酸味和香气，但一加牛奶，难得的风味就被盖住了，所以请一定喝黑咖啡。第二种是深烘拼配，苦味和醇厚感都很扎实，不会被牛奶压住，非常适合做咖啡欧蕾。放久了凉了，味道也不容易变，这也是它的特点。第三种是季节限定的中烘豆，酸味和苦味很平衡，谁都容易入口，不过凉了酸味容易变重，请趁刚冲好时品尝。只卖到下个月。第四种是去掉了九成以上咖啡因的豆子，口感清爽，深夜喝的人也可以放心饮用。",
+     "种类真多啊。选哪个呢？",
+     "你最近半夜写稿的时候一喝就是好几杯吧。你不是说因此睡不着吗？",
+     "啊，是啊。白天几乎没空喝，总是拖到晚上。季节限定的我也挺在意，不过这次还是选能睡好觉的吧。你呢？你喜欢酸一点的吧？",
+     "嗯，其实我最喜欢那种华丽的，可我喝的是早上做好、加很多牛奶、装进保温杯带去公司的。要一点一点喝到中午，那种不合适吧。",
+     "那这次还是配合那种喝法比较好。"
+    ],
+    "options": [
+     "浅烘的豆子",
+     "深烘拼配",
+     "季节限定的豆子",
+     "去掉咖啡因的豆子"
+    ]
+   },
+   "en": {
+    "scene": "At a coffee bean shop, a member of staff is describing the beans.",
+    "questions": [
+     "Question 1: Which beans will the man buy?",
+     "Question 2: Which beans will the woman buy?"
+    ],
+    "lines": [
+     "We're currently recommending these four. The first is a light roast from Ethiopia. It has a bright, fruity acidity and aroma, but milk hides that lovely flavour, so please enjoy it black. The second is a dark-roast blend. It has a solid bitterness and body that stand up to milk, so it's perfect for café au lait. Another feature is that its taste holds up even when it cools over time. The third is a seasonal medium roast. Acidity and bitterness are well balanced, so anyone finds it easy to drink, but it turns sour as it cools, so enjoy it freshly brewed. It's on sale until next month. The fourth is beans with over 90 percent of the caffeine removed. It has a clean taste, and those who drink coffee late at night can enjoy it without worry.",
+     "There are lots of kinds. Which shall I get?",
+     "Lately you've been drinking cup after cup in the middle of the night while writing, haven't you? And you said you can't get to sleep because of it.",
+     "Yeah, that's right. I hardly have time to drink any during the day, so it always ends up being at night. The seasonal one appeals too, but this time I'll go for the one that lets me sleep. What about you? You like the acidic ones, don't you?",
+     "Yes, I actually like that bright kind best, but what I drink is what I make in the morning with lots of milk and take to work in a flask. I sip it until lunch, so that kind won't suit it, will it?",
+     "Then you'd better go with what suits that this time."
+    ],
+    "options": [
+     "Light-roast beans",
+     "Dark-roast blend",
+     "Seasonal beans",
+     "Decaffeinated beans"
+    ]
+   }
+  },
+  "traps": [
+   "condition-conflict",
+   "someone-else",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-607",
+  "type": "tougou",
+  "scene": "会社の旅行で、自然公園に来ています。ビジターセンターの係の人が、散策のコースについて説明しています。",
+  "lines": [
+   [
+    "F1",
+    "本日は、四つのコースをご案内しております。一つ目は湿原コースです。木で作られた遊歩道を歩く、段差のない平らなコースで、一周一時間半ほどです。今はちょうど高山植物の花が見ごろで、写真を撮る方に人気ですが、日差しをさえぎるものがありませんので、帽子をお忘れなく。二つ目は尾根コースです。山頂まで往復四時間ほどで、晴れていれば遠くの海まで見渡せます。ただ、午後は霧が出やすいので、十時までには出発してください。三つ目は沢沿いのコースです。森の中を沢に沿って歩くので、一日中日陰になっていて、夏でもひんやりしています。往復二時間ほどですが、ぬれた岩の上を歩くところがありますので、滑りにくい靴が必要です。靴はこちらでお貸ししています。四つ目は野鳥観察のコースです。ガイドがご案内する一時間ほどのコースで、午後二時に出発します。鳥が逃げてしまいますので、歩いている間はおしゃべりを控えていただきます。"
+   ],
+   [
+    "M",
+    "集合は三時だったよね。せっかくだから、山頂から景色を見たかったんだけど。"
+   ],
+   [
+    "F2",
+    "もう十時半だよ。"
+   ],
+   [
+    "M",
+    "だよなあ。それにしても今日は暑いね。暑いのはほんとに苦手でさ。少しでも涼しいところを歩きたいよ。ただ、この靴、底がつるつるなんだよなあ……。まあ、借りればいいか。"
+   ],
+   [
+    "F2",
+    "私は、佐藤さんたちと一緒に回る約束をしてるの。佐藤さん、赤ちゃんを連れてきてて、ベビーカーなんだって。"
+   ],
+   [
+    "M",
+    "へえ。じゃあ、鳥を見るのはどう？　のんびり歩けそうだし。"
+   ],
+   [
+    "F2",
+    "赤ちゃんがいたら、静かにっていうのは無理でしょう。それに、二時まで待ってたら、お昼寝の時間とぶつかっちゃうし。"
+   ]
+  ],
+  "options": [
+   "湿原コース",
+   "尾根コース",
+   "沢沿いのコース",
+   "野鳥観察のコース"
+  ],
+  "questions": [
+   {
+    "question": "質問1：男の人は、どのコースを歩きますか。",
+    "answer": 2,
+    "why": {
+     "zh": "依据：男的说：「少しでも涼しいところを歩きたいよ。」又说鞋底滑：「まあ、借りればいいか。」\n推理：山脊路线要十点前出发，女的说「もう十時半だよ」，来不及了。他怕热想走凉快的地方，沿溪路线「一日中日陰」；他的鞋底滑，沿溪路线正需要防滑鞋，而「靴はこちらでお貸ししています」，所以他说借一双就行。",
+     "en": "Evidence: The man says: 「少しでも涼しいところを歩きたいよ。」 and, about his slippery soles: 「まあ、借りればいいか。」\nReasoning: The ridge needs a start before ten, and the woman says 「もう十時半だよ」 — too late. He hates the heat and wants somewhere cool; the streamside course is 「一日中日陰」. It needs non-slip shoes, and 「靴はこちらでお貸ししています」, which is why he says he'll just borrow a pair."
+    },
+    "wrong": [
+     {
+      "zh": "湿原路线没有遮挡阳光的地方，他怕热；这是女人选的。",
+      "en": "The wetland has no shade and he hates the heat; it's the woman's choice."
+     },
+     {
+      "zh": "他想从山顶看风景，但必须十点前出发，现在已经十点半了。",
+      "en": "He wanted the summit view, but you must set off by ten and it's already 10:30."
+     },
+     null,
+     {
+      "zh": "观鸟是他向女的提议的，不是给自己选的；他想走凉快的地方，还打算借防滑鞋，这只符合沿溪路线。",
+      "en": "He suggests birdwatching to the woman, not for himself; he wants somewhere cool and plans to borrow non-slip shoes, which only fits the streamside course."
+     }
+    ]
+   },
+   {
+    "question": "質問2：女の人は、どのコースを歩きますか。",
+    "answer": 0,
+    "why": {
+     "zh": "依据：女的说：「佐藤さん、赤ちゃんを連れてきてて、ベビーカーなんだって。」\n推理：推婴儿车要走平路，湿原路线是「段差のない平らなコース」。山脊已过十点；沿溪要走「ぬれた岩の上」；男的提议的观鸟要安静，她说带着宝宝「静かにっていうのは無理」，两点出发还会撞上午睡。",
+     "en": "Evidence: The woman says: 「佐藤さん、赤ちゃんを連れてきてて、ベビーカーなんだって。」\nReasoning: A pushchair needs level ground, and the wetland course is 「段差のない平らなコース」. It's past ten for the ridge; the streamside means 「ぬれた岩の上」; the birdwatching the man suggests needs quiet, and she says with a baby 「静かにっていうのは無理」 — and a 2 p.m. start clashes with the nap."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "山脊路线要十点前出发，现在已经来不及了。",
+      "en": "The ridge needed a start before ten, and it's already too late."
+     },
+     {
+      "zh": "沿溪路线要走湿的岩石，婴儿车过不去；这是男人选的。",
+      "en": "The streamside course has wet rocks — no good for a pushchair; it's the man's choice."
+     },
+     {
+      "zh": "男人建议去看鸟，但带着宝宝没法保持安静，而且两点出发会和午睡撞上。",
+      "en": "The man suggests birdwatching, but a baby can't keep quiet and the 2 p.m. start clashes with the nap."
+     }
+    ]
+   }
+  ],
+  "tr": {
+   "zh": {
+    "scene": "公司旅游来到了自然公园。游客中心的工作人员正在介绍散步路线。",
+    "questions": [
+     "问题1：男人走哪条路线？",
+     "问题2：女人走哪条路线？"
+    ],
+    "lines": [
+     "今天为大家介绍四条路线。第一条是湿原路线，走在木头搭的步道上，没有台阶，路很平，一圈大约一个半小时。现在正是高山植物开花的时候，很受拍照的人欢迎，不过没有遮挡阳光的地方，请别忘了带帽子。第二条是山脊路线，到山顶往返大约四个小时，天晴的话能一直望到远处的海。不过下午容易起雾，请在十点之前出发。第三条是沿溪路线，在森林里沿着小溪走，一整天都在树荫下，夏天也很凉爽。往返大约两个小时，不过有些地方要走在湿的岩石上，需要防滑的鞋。我们这里可以借鞋。第四条是观鸟路线，由导游带领，大约一个小时，下午两点出发。为了不把鸟吓跑，走的时候请尽量不要聊天。",
+     "集合是三点吧。难得来一趟，本来想从山顶看看风景的。",
+     "已经十点半了哦。",
+     "是啊。话说今天真热。我真的很怕热。想尽量走凉快的地方。不过我这双鞋鞋底很滑……算了，借一双就行。",
+     "我和佐藤他们约好了一起逛。佐藤带着宝宝来的，说是推着婴儿车。",
+     "哦。那去看鸟怎么样？好像能慢慢走。",
+     "带着宝宝，要安静是不可能的吧。而且等到两点的话，就和宝宝午睡的时间撞上了。"
+    ],
+    "options": [
+     "湿原路线",
+     "山脊路线",
+     "沿溪路线",
+     "观鸟路线"
+    ]
+   },
+   "en": {
+    "scene": "On a company trip to a nature park, a member of staff at the visitor centre is describing the walking courses.",
+    "questions": [
+     "Question 1: Which course will the man walk?",
+     "Question 2: Which course will the woman walk?"
+    ],
+    "lines": [
+     "Today we have four courses. The first is the wetland course: a flat walk with no steps along a wooden boardwalk, about an hour and a half round. The alpine flowers are at their best right now, so it's popular with photographers, but there's nothing to block the sun, so don't forget a hat. The second is the ridge course: about four hours there and back to the summit, and on a clear day you can see all the way to the sea. But fog tends to come in in the afternoon, so please set off by ten. The third is the streamside course. You walk through the forest along a stream, so it's in shade all day and cool even in summer. It's about two hours there and back, but there are places where you walk on wet rocks, so you need non-slip shoes. We lend shoes here. The fourth is the birdwatching course: about an hour with a guide, leaving at 2 p.m. The birds fly off otherwise, so we ask you to keep chatting to a minimum while walking.",
+     "We meet at three, right? Since we're here, I wanted to see the view from the summit.",
+     "It's already half past ten.",
+     "Yeah, I know. It's hot today, though. I really can't stand the heat. I'd like to walk somewhere at least a bit cool. Only, these shoes have really slippery soles... Well, I can borrow some.",
+     "I've promised to go round with Sato and the others. Sato's brought her baby — in a pushchair, apparently.",
+     "Oh. Then how about the birdwatching? It sounds like an easy walk.",
+     "You can't keep quiet with a baby around, can you? And waiting till two would clash with the baby's nap."
+    ],
+    "options": [
+     "Wetland course",
+     "Ridge course",
+     "Streamside course",
+     "Birdwatching course"
+    ]
+   }
+  },
+  "traps": [
+   "condition-conflict",
+   "not-possible",
+   "someone-else"
+  ]
+ },
+ {
+  "id": "n1-ck-608",
+  "type": "tougou",
+  "scene": "ラジオで、市民劇場の来月の公演を紹介しています。",
+  "lines": [
+   [
+    "F1",
+    "市民劇場の来月の公演をご紹介します。まずは能の公演です。始まる前に三十分、専門家による解説がありますので、初めての方でも筋がよく分かります。上演は、休憩なしで二時間ほど続きます。次は「はじめての落語会」。若手の落語家三人による、一時間半ほどの気軽な会です。ただ、落語の面白さは、テンポの速いやりとりにありますので、言葉をしっかり聞き取ることが大切です。三つ目は文楽です。人形と語りで物語を見せる伝統芸能で、今回は名場面だけを集めた、一時間の公演です。座席の前の小さな画面に、日本語と英語の字幕が出ます。最後は歌舞伎です。若手の役者を中心にした華やかな舞台で、上演時間は三時間半と長めですが、途中で二回休憩があります。英語のイヤホンガイドもご用意しています。公演はいずれも、日曜日の午後一時の開演です。"
+   ],
+   [
+    "M",
+    "来月、海外の取引先の人が来るんだけど、日曜の午後しか空いてなくてさ。何か日本らしいものを見せたいんだよね。ただ、三時には空港まで送っていかなきゃいけないんだ。"
+   ],
+   [
+    "F2",
+    "その人、日本語は？"
+   ],
+   [
+    "M",
+    "あいさつぐらいかな。歌舞伎の英語のガイド、よさそうなんだけどなあ。"
+   ],
+   [
+    "F2",
+    "それじゃ時間が全然足りないでしょう。"
+   ],
+   [
+    "M",
+    "だよね。じゃあ、英語が出てくるもう一つのほうにするよ。君はお義父さんを誘うんだっけ。落語、好きだったよね。"
+   ],
+   [
+    "F2",
+    "うん。でも、父、最近耳が遠くなって、テレビの声も聞き返してばかりなの。能は前に一緒に行ったら、途中でずっと寝てたし。それに、腰のこともあるから、ときどき立って体を伸ばさないとつらいみたい。"
+   ],
+   [
+    "M",
+    "人形のほうなら、一時間で終わるよ。"
+   ],
+   [
+    "F2",
+    "父は人形が苦手なのよ。役者の顔が見えないと、気持ちが入らないって。"
+   ]
+  ],
+  "options": [
+   "能",
+   "落語",
+   "文楽",
+   "歌舞伎"
+  ],
+  "questions": [
+   {
+    "question": "質問1：男の人は、どの公演に行きますか。",
+    "answer": 2,
+    "why": {
+     "zh": "依据：男的说：「三時には空港まで送っていかなきゃいけないんだ。」听了女的的话后又说：「じゃあ、英語が出てくるもう一つのほうにするよ。」\n推理：客人的日语只到打招呼，需要英语；有英语的是文乐（日英字幕）和歌舞伎（英语耳机导览）。歌舞伎三个半小时，一点开演，女的说「時間が全然足りない」。“另一个有英语的”就是一小时的文乐，三点前能送到机场。",
+     "en": "Evidence: The man says: 「三時には空港まで送っていかなきゃいけないんだ。」 and, after the woman's remark: 「じゃあ、英語が出てくるもう一つのほうにするよ。」\nReasoning: His guest knows only greetings in Japanese, so he needs English. 「文楽」 (Japanese and English subtitles) and 「歌舞伎」 (English earphone guide) offer it. 「歌舞伎」 runs three and a half hours from one o'clock, and the woman says 「時間が全然足りない」. 'The other one with English' is the one-hour 「文楽」, which gets him to the airport by three."
+    },
+    "wrong": [
+     {
+      "zh": "介绍能剧时没有提到英语服务，客人几乎不懂日语；而且一点开演、两小时不休息，三点前送不到机场。",
+      "en": "The announcement mentions nothing in English for 「能」, and his guest knows almost no Japanese; besides, it starts at one and runs two hours without a break, so he couldn't get him to the airport by three."
+     },
+     {
+      "zh": "落语靠听懂快节奏的对话，客人只会打招呼程度的日语。",
+      "en": "Rakugo depends on catching fast dialogue; his guest only knows greetings."
+     },
+     null,
+     {
+      "zh": "歌舞伎有英语导览，但要三个半小时，时间远远不够。",
+      "en": "Kabuki has an English guide but lasts three and a half hours — far too long."
+     }
+    ]
+   },
+   {
+    "question": "質問2：女の人は、どの公演に行きますか。",
+    "answer": 3,
+    "why": {
+     "zh": "依据：女的说父亲：「ときどき立って体を伸ばさないとつらいみたい。」又说：「役者の顔が見えないと、気持ちが入らないって。」\n推理：逐个排除：父亲耳背，听不清快节奏对话的落语；看能时一直在睡，而且两小时不休息；文乐是人偶，看不见演员的脸他就入不了戏。歌舞伎由演员表演，中途「二回休憩」，能站起来活动，只剩歌舞伎。",
+     "en": "Evidence: The woman says of her father: 「ときどき立って体を伸ばさないとつらいみたい。」 and 「役者の顔が見えないと、気持ちが入らないって。」\nReasoning: Rule them out one by one: he is hard of hearing, so the fast dialogue of 「落語」 is out; he slept through 「能」 before, and it has no break; 「文楽」 uses puppets, and without actors' faces he can't get into it. 「歌舞伎」 has actors and 「二回休憩」 to stand and stretch — only it is left."
+    },
+    "wrong": [
+     {
+      "zh": "父亲以前看能时一直在睡，而且两个小时不休息，他腰不好受不了。",
+      "en": "Her father slept through Noh before, and two hours without a break is hard on his back."
+     },
+     {
+      "zh": "父亲喜欢落语，但最近耳背，听不清快节奏的对话。",
+      "en": "He likes rakugo, but he's hard of hearing now and couldn't follow the fast dialogue."
+     },
+     {
+      "zh": "文乐一小时就结束，但父亲不喜欢看不见演员脸的人偶戏。这是男人的选择。",
+      "en": "Bunraku is short, but her father dislikes puppets; it's the man's choice."
+     },
+     null
+    ]
+   }
+  ],
+  "tr": {
+   "zh": {
+    "scene": "广播里正在介绍市民剧场下个月的演出。",
+    "questions": [
+     "问题1：男人去看哪场演出？",
+     "问题2：女人去看哪场演出？"
+    ],
+    "lines": [
+     "为大家介绍市民剧场下个月的演出。首先是能乐演出。开演前有专家三十分钟的讲解，第一次看的人也能很好地理解剧情。演出中间不休息，持续大约两个小时。其次是“第一次的落语会”，由三位年轻落语家表演，大约一个半小时，可以轻松欣赏。不过，落语的乐趣在于节奏很快的对话，所以听清楚每句话很重要。第三是文乐，这是用人偶和说唱来讲述故事的传统艺能，这次是只选名场面的一小时演出。座位前的小屏幕上会显示日语和英语字幕。最后是歌舞伎，以年轻演员为主的华丽舞台，演出时间较长，有三个半小时，不过中间有两次休息。还备有英语耳机导览。所有演出都在星期天下午一点开演。",
+     "下个月有海外客户要来，只有星期天下午有空。我想让他看点有日本特色的东西。不过三点之前得把他送到机场。",
+     "那个人会日语吗？",
+     "大概只会打招呼吧。歌舞伎的英语导览看起来挺不错的……",
+     "那时间根本不够吧。",
+     "也是。那就选另一个有英语的吧。你是要约你爸去吧？他喜欢落语吧。",
+     "嗯。不过我爸最近耳背，看电视也老是要再问一遍。以前一起去看能，他半路一直在睡。而且他腰不好，好像不时站起来伸伸身子才好受。",
+     "人偶那个的话，一个小时就结束了。",
+     "我爸不喜欢人偶。他说看不见演员的脸就入不了戏。"
+    ],
+    "options": [
+     "能",
+     "落语",
+     "文乐",
+     "歌舞伎"
+    ]
+   },
+   "en": {
+    "scene": "A radio programme is introducing next month's performances at the civic theatre.",
+    "questions": [
+     "Question 1: Which performance will the man go to?",
+     "Question 2: Which performance will the woman go to?"
+    ],
+    "lines": [
+     "Here are next month's performances at the civic theatre. First, Noh. Before it starts there's a thirty-minute talk by an expert, so even first-timers can follow the story. The performance runs for about two hours without a break. Next is \"Rakugo for Beginners\": an easygoing show of about an hour and a half by three young storytellers. But the fun of rakugo lies in the fast-paced exchanges, so it's important to catch every word. Third is bunraku, a traditional art that tells stories with puppets and chanting; this time it's a one-hour show of famous scenes only. Japanese and English subtitles appear on a small screen in front of your seat. Last is kabuki: a colourful show centred on young actors. At three and a half hours it's on the long side, but there are two intervals. An English earphone guide is also available. All performances start at 1 p.m. on Sunday.",
+     "A business contact from abroad is coming next month, and he's only free on Sunday afternoon. I'd like to show him something really Japanese. But I have to take him to the airport by three.",
+     "Does he speak Japanese?",
+     "Just greetings, I think. The English guide for the kabuki sounds good, though...",
+     "But there's nowhere near enough time for that.",
+     "True. Then I'll go with the other one that has English. You're inviting your dad, right? He likes rakugo, doesn't he?",
+     "Yes. But lately he's gone hard of hearing — he keeps asking what the TV just said. When I took him to Noh before, he slept through most of it. And with his back, it seems he needs to stand up and stretch now and then.",
+     "The puppet one finishes in an hour.",
+     "Dad doesn't like puppets. He says he can't get into it if he can't see the actors' faces."
+    ],
+    "options": [
+     "Noh",
+     "Rakugo",
+     "Bunraku",
+     "Kabuki"
+    ]
+   }
+  },
+  "traps": [
+   "condition-conflict",
+   "not-possible",
+   "done-already"
+  ]
+ },
+ {
+  "id": "n1-ck-609",
+  "type": "tougou",
+  "scene": "母親が一人で暮らしている実家のことで、兄と妹、弟の三人が話しています。",
+  "lines": [
+   [
+    "M1",
+    "母さん、先月、階段で転んだだろう。幸いけがは軽く済んだけど、これ以上あの家に一人で置いておくわけにはいかないよ。うちに来てもらおうと思ってるんだ。部屋も一つ空いてるし。"
+   ],
+   [
+    "F",
+    "気持ちはありがたいけど、お兄ちゃんのとこって、お母さんの知り合いが一人もいない町でしょう。昼間はみんな出かけちゃうし、一日中部屋にこもることになるよ。かえって弱っちゃうんじゃないかな。"
+   ],
+   [
+    "M1",
+    "じゃあ、どうしろって言うんだよ。"
+   ],
+   [
+    "F",
+    "実家の近くに、介護つきのホームが去年できたじゃない。あそこなら、今の友達とも会えるし。"
+   ],
+   [
+    "M1",
+    "見学には行ったよ。でも、空きを待ってる人が三十人以上いるって。いつ入れるか、見当もつかない。"
+   ],
+   [
+    "M2",
+    "あのさ、この前、母さんを病院に連れていったとき、それとなく聞いてみたんだけど、本人は、あの家を出る気はさらさらないみたいだよ。庭いじりが生きがいなんだって。"
+   ],
+   [
+    "F",
+    "やっぱりね。"
+   ],
+   [
+    "M2",
+    "それに、転んだのって、二階の寝室に上がる途中だったでしょう。一階の客間を寝室にして、お風呂とトイレに手すりをつければ、階段を使わずに済むんじゃないかな。手すりくらいなら、介護保険でほとんどまかなえるらしいし。"
+   ],
+   [
+    "F",
+    "でも、それだけだと、また何かあったとき、誰も気づかないよ。週に何回か、ヘルパーさんに来てもらったら？"
+   ],
+   [
+    "M1",
+    "それは前に一度勧めたんだよ。そしたら、よその人に台所をいじられるのはまっぴらだって、取りつく島もなくてさ。"
+   ],
+   [
+    "F",
+    "あー、言いそう。"
+   ],
+   [
+    "M2",
+    "様子を見るだけなら、毎晩、僕たち三人で交代で電話すればいいよ。出なかったら、お隣の山田さんにのぞいてもらえるよう、頼んでおくし。"
+   ],
+   [
+    "M1",
+    "まあ、本人がその気なら、それが一番か。じゃあ、まずは寝る部屋を下に移す方向で、今度の週末、母さんに話してみるよ。"
+   ]
+  ],
+  "question": "三人は、母親のことをどうすることにしましたか。",
+  "spokenOptions": true,
+  "options": [
+   "家を直して、一階だけで暮らせるようにする",
+   "兄の家に移って、一緒に暮らしてもらう",
+   "実家の近くの、介護つきの施設に入ってもらう",
+   "週に何回か、手伝いの人に来てもらう"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "关于母亲一个人住的老家，哥哥、妹妹和弟弟三个人在谈话。",
+    "question": "三个人决定怎样安排母亲？",
+    "lines": [
+     "妈上个月在楼梯上摔了一跤吧。幸好伤得不重，但不能再让她一个人住在那栋房子里了。我想让她搬到我家来。正好也空着一个房间。",
+     "你的心意很好，可是哥哥家那边，妈一个熟人都没有吧。白天大家都出门了，她就得整天闷在房间里。反而会把身体弄垮的吧。",
+     "那你说该怎么办？",
+     "老家附近去年不是开了一家带护理的养老院嘛。在那里的话，还能和现在的朋友见面。",
+     "我去参观过了。可是听说排队等空位的有三十多人。什么时候能进去，完全没个准。",
+     "那个，上次我带妈去医院的时候，旁敲侧击地问了问，她本人好像压根儿没打算离开那个家。她说摆弄院子就是她活着的乐趣。",
+     "果然是这样。",
+     "而且，她摔倒是在上二楼卧室的途中吧。把一楼的客房改成卧室，再在浴室和厕所装上扶手，不就不用走楼梯了嘛。扶手这种东西，听说护理保险基本都能报。",
+     "可是光这样的话，再出什么事也没人会发现呀。一周请护工来几次怎么样？",
+     "这个我以前劝过一次。结果她说，让外人动她的厨房，绝对不行，根本没商量的余地。",
+     "啊——她确实会这么说。",
+     "只是看看情况的话，我们三个每天晚上轮流打电话就行了。她要是不接，我去拜托隔壁的山田去看一眼。",
+     "嗯，既然她本人是那个意思，这样或许最好。那就先朝着把睡觉的房间搬到楼下这个方向，这个周末我去跟妈说说。"
+    ],
+    "options": [
+     "改造房子，让她只在一楼就能生活",
+     "让她搬到哥哥家一起住",
+     "让她住进老家附近带护理的机构",
+     "一周请几次人来帮忙"
+    ]
+   },
+   "en": {
+    "scene": "An elder brother, his sister and their younger brother are talking about their mother, who lives alone in the family home.",
+    "question": "What have the three decided to do about their mother?",
+    "lines": [
+     "Mum fell on the stairs last month. Luckily she wasn't badly hurt, but we can't leave her alone in that house any longer. I'm thinking she should come and live with us. We've got a spare room.",
+     "That's kind of you, but she doesn't know a soul in your town. You're all out during the day, so she'd be shut up in her room all day. She'd only get weaker.",
+     "Then what do you suggest?",
+     "A care home opened near the house last year, didn't it? There she could still see her friends.",
+     "I went to look round. But there are over thirty people waiting for a place. No telling when she'd get in.",
+     "Listen — when I took Mum to the hospital the other day, I sounded her out, and she has no intention whatsoever of leaving that house. Her garden is what she lives for, she says.",
+     "I thought so.",
+     "Besides, she fell on her way up to her bedroom on the first floor. If we make the ground-floor guest room her bedroom and put handrails in the bathroom and toilet, she won't need the stairs at all. Care insurance covers most of the cost of handrails, apparently.",
+     "But on its own, if something happens again, nobody will notice. Why not have a home helper come in a few times a week?",
+     "I suggested that once before. She said she'd never stand for strangers messing about in her kitchen — wouldn't even discuss it.",
+     "Oh, that sounds like her.",
+     "If it's just a matter of checking on her, the three of us can take turns ringing her every evening. And I'll ask Mr Yamada next door to look in if she doesn't answer.",
+     "Well, if that's what she wants, maybe that's best. Right — I'll talk to Mum this weekend about moving her bedroom downstairs, for a start."
+    ],
+    "options": [
+     "Adapt the house so she can live on the ground floor alone",
+     "Have her move in with the elder brother",
+     "Have her enter a care home near the family house",
+     "Have a helper come a few times a week"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：哥哥最后说：「まずは寝る部屋を下に移す方向で、今度の週末、母さんに話してみるよ。」\n推理：弟弟提出把一楼客房改成卧室、在浴室和厕所装扶手，这样就「階段を使わずに済む」。妹妹担心出事没人发现，这一点用三人每晚轮流打电话、再拜托邻居去看一眼解决了。",
+   "en": "Evidence: The elder brother ends: 「まずは寝る部屋を下に移す方向で、今度の週末、母さんに話してみるよ。」\nReasoning: The younger brother proposes making the ground-floor guest room her bedroom and fitting handrails in the bath and toilet, so 「階段を使わずに済む」. The sister's worry that no one would notice an accident is met by the three calling in turn every night and asking the neighbour to look in."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "母亲在哥哥家那边没有熟人，而且本人压根不想离开老家。",
+    "en": "She'd know nobody at her son's, and she has no wish at all to leave her house."
+   },
+   {
+    "zh": "养老院有三十多人在等空位，不知什么时候能进去。",
+    "en": "Over thirty people are waiting for the care home — no telling when she'd get in."
+   },
+   {
+    "zh": "请护工是妹妹提的，但母亲以前就断然拒绝让外人进厨房。",
+    "en": "The sister suggests a helper, but their mother flatly refused strangers in her kitchen before."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict",
+   "third-person-decides"
+  ]
+ },
+ {
+  "id": "n1-ck-610",
+  "type": "tougou",
+  "scene": "出版社で、編集長と若い男の編集者、営業担当の女の人の三人が、新しく出す本の題名について話しています。",
+  "lines": [
+   [
+    "M",
+    "先生の随筆集の題名なんですが、やっぱり「医者」という言葉は入れたいんですよ。お医者さんが書いた本だと分かれば、手に取ってもらいやすいですし。"
+   ],
+   [
+    "F1",
+    "医者が書いた本なんて、今は棚にあふれてるわよ。それに、これは健康法の本じゃなくて、患者さんとの思い出をつづった随筆でしょう。「医者」なんてつけたら、健康の棚に回されて、本当に読んでほしい人の目に留まらないわ。"
+   ],
+   [
+    "M",
+    "じゃあ、九十二歳っていう年齢を前に出しましょうか。九十代で現役のお医者さんというだけで、話題になりますし。"
+   ],
+   [
+    "F1",
+    "年齢を売りにした本は、ここ数年で山ほど出たからねえ。正直、もう食傷気味じゃない？"
+   ],
+   [
+    "F2",
+    "あの、書店を回っていてよく言われるんですけど、随筆って、題名だけでは中身が分からないので、棚に並べても素通りされやすいそうなんです。それが、年齢が目に入ると、お客さんが足を止める、と。ブームが落ち着いた今でも、六十代、七十代の女性には、まだまだ根強いらしいんです。"
+   ],
+   [
+    "M",
+    "この本の読者層、まさにそこですよね。"
+   ],
+   [
+    "F1",
+    "そう……。私の感覚のほうが、作る側の目に偏ってたのかもしれないわね。"
+   ],
+   [
+    "M",
+    "それなら、本の中にある「明日も白衣を着る」という一文を題名にして、年齢は帯に大きく入れるのはどうでしょう。"
+   ],
+   [
+    "F2",
+    "帯は、書店によっては外して並べられることもあるんです。それに、棚に差されたら、お客さんの目に入るのは背表紙だけですから。"
+   ],
+   [
+    "F1",
+    "だったら、題名から外すわけにはいかないわね。その線で、先生にご相談してみましょう。"
+   ]
+  ],
+  "question": "本の題名は、どうすることになりましたか。",
+  "spokenOptions": true,
+  "options": [
+   "医者が書いた本だと、一目で分かる題名にする",
+   "本の中の一文を題名にして、年齢は帯に入れる",
+   "題名からは、医者という言葉も年齢も外す",
+   "著者が九十二歳であることを、題名に入れる"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "在出版社，总编、年轻的男编辑和负责销售的女士三个人在讨论新书的书名。",
+    "question": "书名最后决定怎么定？",
+    "lines": [
+     "关于先生那本随笔集的书名，我还是想放进“医生”这个词。让人一看就知道是医生写的书，读者就更愿意拿起来看。",
+     "医生写的书现在书架上多得是。而且这不是讲健康法的书，是写和病人之间回忆的随笔吧。要是加上“医生”，就会被放到健康类的书架上，真正想让他们读的人反而看不到。",
+     "那就把九十二岁这个年龄突出出来吧。九十多岁还在行医，光这一点就能引起话题。",
+     "拿年龄当卖点的书，这几年出得太多了。说实话，大家不是已经有点腻了吗？",
+     "那个，我跑书店的时候常听人说，随笔光看书名不知道写的是什么，摆在书架上也很容易被人直接走过去。可要是看到了年龄，顾客就会停下脚步。说是热潮过去了的现在，对六七十岁的女性还是很有吸引力。",
+     "这本书的读者群正是这些人啊。",
+     "是吗……也许是我的感觉偏向了做书人的眼光吧。",
+     "那么，用书里“明天也穿上白大褂”这句话做书名，把年龄大大地印在腰封上，怎么样？",
+     "腰封有的书店会拿掉再上架。而且一旦插在书架上，顾客能看到的就只有书脊。",
+     "那就不能从书名里拿掉了。就按这个思路去和先生商量吧。"
+    ],
+    "options": [
+     "起一个一眼就能看出是医生写的书名",
+     "用书中的一句话做书名，年龄放在腰封上",
+     "书名里既不放“医生”也不放年龄",
+     "把作者九十二岁这一点放进书名"
+    ]
+   },
+   "en": {
+    "scene": "At a publisher's, the editor-in-chief, a young male editor and a woman from sales are discussing the title of a new book.",
+    "question": "What have they decided to do about the title?",
+    "lines": [
+     "About the title of the doctor's essay collection — I'd really like to have the word 'doctor' in it. If people can see a doctor wrote it, they're more likely to pick it up.",
+     "Shelves are overflowing with books by doctors these days. And this isn't a health guide — it's essays about memories of his patients. Put 'doctor' on it and it'll be shelved with the health books, where the people we really want to reach won't see it.",
+     "Then shall we put his age, ninety-two, up front? A doctor still practising in his nineties is a talking point in itself.",
+     "We've had heaps of books selling themselves on the author's age these last few years. Honestly, aren't people sick of them by now?",
+     "Um, the bookshops I visit often tell me that with essays you can't tell what's inside from the title alone, so people tend to walk straight past them on the shelf. But when they see an age, customers stop. Even now the boom has passed, it still has a strong pull with women in their sixties and seventies, apparently.",
+     "That's exactly who this book is for.",
+     "I see… Maybe my instincts were skewed by looking at it as the people who make books.",
+     "In that case, how about using the line 'Tomorrow I'll put on my white coat again' from the book as the title, and putting his age in big letters on the band?",
+     "Some bookshops take the band off before shelving. And once it's on the shelf spine-out, the spine is all customers see.",
+     "Then we can't leave it out of the title. Let's put that to the doctor."
+    ],
+    "options": [
+     "Give it a title that shows at a glance a doctor wrote it",
+     "Use a line from the book as the title and put his age on the band",
+     "Keep both the word 'doctor' and his age out of the title",
+     "Put the author's age, ninety-two, in the title"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：总编最后说：「だったら、題名から外すわけにはいかないわね。」\n推理：「外すわけにはいかない」的是年龄。总编起初以「食傷気味」反对突出年龄，但销售说书店反映，看到年龄顾客会停下脚步，对六七十岁女性仍然有吸引力，总编也承认自己的感觉有偏差。年龄放腰封又不行：腰封可能被拿掉，书架上只看得到书脊，所以年龄要放进书名。",
+   "en": "Evidence: The editor-in-chief ends: 「だったら、題名から外すわけにはいかないわね。」\nReasoning: What can't be left out is his age. She first dismissed putting the age forward as 「食傷気味」, but sales reports that customers stop when they see an age and that it still appeals to women in their sixties and seventies, and she admits her instincts were off. The band won't do either: bands get removed and only the spine shows on the shelf, so the age goes in the title."
+  },
+  "wrong": [
+   {
+    "zh": "总编说医生写的书太多，加“医生”会被放到健康书架，被否定了。",
+    "en": "She says doctor-authored books are everywhere and the word would land it on the health shelf — rejected."
+   },
+   {
+    "zh": "腰封可能被书店拿掉，书架上只看得到书脊，所以年龄不能只放在腰封上。",
+    "en": "Bands can be removed and only the spine shows, so the age can't go on the band alone."
+   },
+   {
+    "zh": "这是总编起初的想法，但听了销售的话以后改变了，决定把年龄放进书名。",
+    "en": "That was her first view, but after hearing from sales she decided the age goes in the title."
+   },
+   null
+  ],
+  "traps": [
+   "half-right",
+   "attitude-combo",
+   "third-person-decides"
+  ]
+ },
+ {
+  "id": "n1-ck-611",
+  "type": "tougou",
+  "scene": "アマチュアのオーケストラで、団長と女の団員、若い男の団員の三人が、来月の演奏会について話しています。",
+  "lines": [
+   [
+    "M1",
+    "指揮の先生が手術を受けることになって、来月の演奏会には間に合わないそうなんだ。どうするか、今日のうちに決めてしまいたい。"
+   ],
+   [
+    "F",
+    "延期するしかないんじゃないですか。先生あってのこの楽団ですし。"
+   ],
+   [
+    "M1",
+    "ホールに問い合わせたら、次に空いてるのは来年の秋だそうだ。それに、チケットはもう三百枚以上売れてしまってる。"
+   ],
+   [
+    "F",
+    "じゃあ、ほかの方に振っていただくとか。先生のお弟子さんで、プロの指揮者の方がいらっしゃいましたよね。"
+   ],
+   [
+    "M1",
+    "頼めば来てくださるだろうが、あの方にお願いするとなると、謝礼だけで今の予算の倍はかかる。"
+   ],
+   [
+    "M2",
+    "あの、曲目を変えるのはどうでしょう。指揮者がいなくても合わせられる、編成の小さい曲だけにして。"
+   ],
+   [
+    "F",
+    "今から？お客さんは、あの交響曲を聴きに来るのよ。それに、一か月で新しい曲なんて仕上がりっこないわ。"
+   ],
+   [
+    "M2",
+    "ですよね……。あ、そういえば、そのお弟子さん、先月練習を見にいらしたとき、お金のことは気にしなくていいから、いつでも声をかけてくれって、おっしゃってましたよ。先生への恩返しだからって。"
+   ],
+   [
+    "M1",
+    "本当か。それは心強いな。"
+   ],
+   [
+    "F",
+    "あの方なら、先生の解釈もよくご存じだし、私たちも安心して弾けるわね。"
+   ],
+   [
+    "M1",
+    "よし、お言葉に甘えさせてもらおう。ただ、謝礼はできるだけのことはしたい。足りない分は、団員の会費から少しずつ出せないか、みんなに相談してみよう。"
+   ]
+  ],
+  "question": "来月の演奏会は、どうすることになりましたか。",
+  "spokenOptions": true,
+  "options": [
+   "ホールが空くまで、演奏会を延期する",
+   "指揮者なしでできる、小さな曲に変える",
+   "先生の弟子に、指揮を引き受けてもらう",
+   "チケットを払い戻して、演奏会を取りやめる"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "在一个业余管弦乐团，团长、一位女团员和一位年轻的男团员三个人在讨论下个月的演奏会。",
+    "question": "下个月的演奏会决定怎么办？",
+    "lines": [
+     "指挥老师要做手术，听说赶不上下个月的演奏会了。怎么办，我想今天就定下来。",
+     "只能延期了吧。这个乐团是有了老师才有的。",
+     "我问了音乐厅，说下次空出来要到明年秋天。而且票已经卖出去三百多张了。",
+     "那就请别人来指挥吧。老师的弟子里，不是有一位职业指挥吗？",
+     "去求的话他应该会来，可是要请那位的话，光酬金就要现在预算的两倍。",
+     "那个，换曲目怎么样？只演不用指挥也能合得上的小编制曲子。",
+     "现在换？观众是来听那首交响曲的呀。而且一个月怎么可能练好新曲子。",
+     "也是啊……啊，说起来，那位弟子上个月来看排练的时候说过，钱的事不用在意，随时叫他就行。说是报答老师的恩情。",
+     "真的吗？那就放心多了。",
+     "要是那位的话，也很了解老师对曲子的理解，我们也能放心地演奏。",
+     "好，那就恭敬不如从命了。不过酬金我想尽量表示一下。不够的部分，跟大家商量一下能不能从团员的会费里各出一点。"
+    ],
+    "options": [
+     "延期到音乐厅有空档的时候",
+     "换成不用指挥也能演的小曲子",
+     "请老师的弟子担任指挥",
+     "退票，取消演奏会"
+    ]
+   },
+   "en": {
+    "scene": "In an amateur orchestra, the chairman, a woman member and a young male member are talking about next month's concert.",
+    "question": "What have they decided to do about next month's concert?",
+    "lines": [
+     "Our conductor has to have an operation and won't be ready in time for next month's concert. I'd like to decide what to do today.",
+     "Surely we'll have to postpone. This orchestra is nothing without him.",
+     "I asked the hall, and the next free date is next autumn. And we've already sold over three hundred tickets.",
+     "Then we could ask someone else to conduct. One of his former students is a professional conductor, isn't he?",
+     "He'd come if we asked, but engaging him would cost twice our budget in fees alone.",
+     "Um, what about changing the programme? Just small-scale pieces we can keep together without a conductor.",
+     "Now? The audience is coming to hear that symphony. And there's no way we could get new pieces ready in a month.",
+     "Right… Oh, come to think of it, when that former student came to watch rehearsal last month, he said not to worry about money and to call on him any time. He said it would be his way of repaying his teacher.",
+     "Really? That's reassuring.",
+     "He knows exactly how our conductor interprets the music, so we could play with confidence.",
+     "Right, we'll take him up on his kind offer. But I want to pay him as properly as we can. Let's ask everyone whether members could chip in a little from their fees to cover the shortfall."
+    ],
+    "options": [
+     "Postpone it until the hall is free",
+     "Switch to small pieces they can play without a conductor",
+     "Have the conductor's former student conduct",
+     "Refund the tickets and cancel the concert"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：团长最后说：「よし、お言葉に甘えさせてもらおう。」\n推理：「お言葉」指年轻团员转述的弟子的话：「お金のことは気にしなくていいから、いつでも声をかけてくれ」。请弟子指挥本来因为酬金要预算的两倍而被搁置，这句话解决了费用问题，女团员也说「安心して弾けるわね」。\n容易错：最后说从团员会费里凑钱，是为了付弟子的酬金，不是另一个方案。",
+   "en": "Evidence: The chairman ends: 「よし、お言葉に甘えさせてもらおう。」\nReasoning: The 'kind offer' is what the young member passed on from the former student: 「お金のことは気にしなくていいから、いつでも声をかけてくれ」. Asking him had been set aside because his fee was double the budget; this removes the cost problem, and the woman adds 「安心して弾けるわね」.\nTrap: the members chipping in at the end is to pay his fee, not another plan."
+  },
+  "wrong": [
+   {
+    "zh": "音乐厅下次空出来要到明年秋天，而且票已经卖出三百多张。",
+    "en": "The hall's next free date is next autumn, and over 300 tickets are sold."
+   },
+   {
+    "zh": "观众是来听交响曲的，而且一个月练不好新曲子。",
+    "en": "The audience is coming for the symphony, and new pieces can't be ready in a month."
+   },
+   null,
+   {
+    "zh": "没有人提议取消；票已经卖出去了，他们是在想办法照常举办。",
+    "en": "No one proposes cancelling; with tickets sold, they're finding a way to go ahead."
+   }
+  ],
+  "traps": [
+   "condition-conflict",
+   "not-possible",
+   "third-person-decides"
+  ]
+ },
+ {
+  "id": "n1-ck-612",
+  "type": "tougou",
+  "scene": "病院の健診センターで、係の人が人間ドックの検査について説明しています。",
+  "lines": [
+   [
+    "F1",
+    "人間ドックでは、基本の検査に加えて、こちらの四つのオプション検査をお選びいただけます。一つ目は脳の検査です。MRIという装置で、脳の血管や、記憶に関わる部分の状態を調べます。物忘れや頭痛が気になる方におすすめです。ただ、狭い筒の中で二十分ほどじっとしていただきますので、狭いところが苦手な方には、少しおつらいかもしれません。二つ目は胃の検査です。当センターでは、鼻から入れる細いカメラを使っておりますので、口から入れるものに比べて、楽に受けていただけます。ただし、前の日の夜九時以降は、何も召し上がらないでください。三つ目は骨の検査です。かかとを機械に乗せるだけで、数分で終わります。骨がもろくなっていないかが分かりますので、特に女性の方に人気です。四つ目は、血液で調べるがんの検査です。基本の検査の採血と一緒に行いますので、新たに針を刺すことはありません。結果は二週間ほどで、ご自宅に郵送いたします。"
+   ],
+   [
+    "M",
+    "僕、最近、物忘れがひどくてさ。人の名前がさっぱり出てこないんだ。脳のやつ、受けとこうかな。"
+   ],
+   [
+    "F2",
+    "でも、山田さん、この前の出張のとき、狭いエレベーターも苦手だって、八階まで階段で上がってたじゃない。"
+   ],
+   [
+    "M",
+    "ああ、そうか……。二十分も閉じ込められたら、それこそ途中で逃げ出しちゃうな。胃のほうは、前に口から入れるのをやって懲りたし、鼻からでも嫌だな……。じゃあ、採血のついでに済むっていうのにしとくよ。結果も家に届くし。"
+   ],
+   [
+    "F2",
+    "私は、ここのところ胃がもたれることが多いのよね。口からのは怖いけど、鼻からなら、なんとかなりそう。"
+   ],
+   [
+    "M",
+    "でも、検査の前の日って、確か部の飲み会じゃなかった？"
+   ],
+   [
+    "F2",
+    "あれ、来週に延びたのよ。それに、骨のほうは母にも勧められてるんだけど、去年、区の健診で測ってもらったばかりだし。今回は、鼻から入れるほうにする。"
+   ]
+  ],
+  "options": [
+   "脳の検査",
+   "胃の検査",
+   "骨の検査",
+   "血液の検査"
+  ],
+  "questions": [
+   {
+    "question": "質問1：男の人は、どの検査を受けますか。",
+    "answer": 3,
+    "why": {
+     "zh": "依据：男的说：「じゃあ、採血のついでに済むっていうのにしとくよ。」\n推理：抽血时顺便就能做的，是「基本の検査の採血と一緒に行います」的第四项血液检查，结果也会邮寄到家。他本想做脑部检查，但同事提醒他连狭窄的电梯都受不了，他也承认「二十分も閉じ込められたら……逃げ出しちゃう」；胃部检查他以前做过「懲りた」，「鼻からでも嫌だな」。",
+     "en": "Evidence: The man says: 「じゃあ、採血のついでに済むっていうのにしとくよ。」\nReasoning: The one done along with the blood sample is the fourth — 「基本の検査の採血と一緒に行います」 — with results posted home. He wanted the brain scan, but his colleague reminds him he can't even bear small lifts, and he admits 「二十分も閉じ込められたら……逃げ出しちゃう」; the stomach test he has had before and 「懲りた」, and 「鼻からでも嫌だな」."
+    },
+    "wrong": [
+     {
+      "zh": "他担心健忘想做脑部检查，但怕狭窄的地方，要在筒里待二十分钟，放弃了。",
+      "en": "He wanted the brain scan for his forgetfulness, but can't face twenty minutes in a narrow tube."
+     },
+     {
+      "zh": "胃部检查他以前从嘴做过已经怕了，又说「鼻からでも嫌だな」；这是女的选的。",
+      "en": "He swore off the stomach exam after having it through the mouth and says 「鼻からでも嫌だな」; it's the woman's choice."
+     },
+     {
+      "zh": "骨骼检查男的没有提到，是女的母亲劝她做的。",
+      "en": "The man never mentions the bone test; it's the one the woman's mother recommends."
+     },
+     null
+    ]
+   },
+   {
+    "question": "質問2：女の人は、どの検査を受けますか。",
+    "answer": 1,
+    "why": {
+     "zh": "依据：女的说：「今回は、鼻から入れるほうにする。」\n推理：从鼻子插入细镜头的是第二项胃部检查。她最近胃胀，从鼻子插入她觉得能行。男的担心前一天有聚餐、违反晚上九点以后不能吃东西的要求，但她说聚餐推迟到下周了。骨骼检查去年刚做过。",
+     "en": "Evidence: The woman says: 「今回は、鼻から入れるほうにする。」\nReasoning: The thin camera through the nose is the second test, the stomach exam. Her stomach has felt heavy and she thinks she can manage it through the nose. The man worries about the drinks the night before (nothing after nine), but she says it has moved to next week. She had her bones measured only last year."
+    },
+    "wrong": [
+     {
+      "zh": "脑部检查是男的起初想做的，女的没说自己要做。",
+      "en": "The brain scan is what the man first wanted; she never says she'll take it."
+     },
+     null,
+     {
+      "zh": "母亲劝她做骨骼检查，但她去年在区里的体检刚测过。",
+      "en": "Her mother recommends the bone test, but she had it done at the ward check-up last year."
+     },
+     {
+      "zh": "和基本检查的抽血一起做的血液检查是男的选的。",
+      "en": "The blood test done with the standard sample is the man's choice."
+     }
+    ]
+   }
+  ],
+  "tr": {
+   "zh": {
+    "scene": "在医院的体检中心，工作人员正在介绍人间体检的检查项目。",
+    "questions": [
+     "问题1：男人做哪项检查？",
+     "问题2：女人做哪项检查？"
+    ],
+    "lines": [
+     "人间体检除了基本项目之外，还可以从这四项自选检查中选择。第一项是脑部检查。用叫做MRI的装置，检查脑血管和与记忆有关部位的状态。推荐给担心健忘或头痛的人。不过要在狭窄的筒里一动不动地待二十分钟左右，怕狭窄地方的人可能会有点难受。第二项是胃部检查。本中心使用从鼻子插入的细镜头，和从嘴插入的相比，做起来轻松。不过，前一天晚上九点以后请不要吃任何东西。第三项是骨骼检查。只要把脚后跟放在机器上，几分钟就结束。可以知道骨头有没有变脆，特别受女性欢迎。第四项是用血液检查的癌症筛查。和基本检查的抽血一起做，所以不用另外扎针。结果两周左右邮寄到您家里。",
+     "我最近健忘得厉害。人名怎么都想不起来。要不做一下脑部那个吧。",
+     "可是山田，上次出差的时候，你说连狭窄的电梯都受不了，一路走楼梯上了八楼不是吗？",
+     "啊，也是……要被关二十分钟的话，我中途肯定要逃出来。胃那项，以前做过从嘴插入的，已经怕了，从鼻子插也不想……那我就选抽血时顺便就能做的那个吧。结果也会寄到家里。",
+     "我最近经常觉得胃胀。从嘴插入的我害怕，从鼻子的话，应该能行。",
+     "可是检查前一天，好像是部门聚餐吧？",
+     "那个推迟到下周了。而且骨骼那项我妈也劝我做，不过去年区里体检时刚测过。这次我就选从鼻子插的那个。"
+    ],
+    "options": [
+     "脑部检查",
+     "胃部检查",
+     "骨骼检查",
+     "血液检查"
+    ]
+   },
+   "en": {
+    "scene": "At a hospital's health check-up centre, a member of staff is describing the tests in the full check-up.",
+    "options": [
+     "The brain test",
+     "The stomach test",
+     "The bone test",
+     "The blood test"
+    ],
+    "questions": [
+     "Question 1: Which test will the man have?",
+     "Question 2: Which test will the woman have?"
+    ],
+    "lines": [
+     "With the full check-up, you can choose from these four optional tests in addition to the standard ones. The first is a brain scan. An MRI machine checks the blood vessels in the brain and the areas involved in memory. We recommend it if forgetfulness or headaches worry you. You do have to lie still inside a narrow tube for about twenty minutes, though, so it may be a little hard if you don't like confined spaces. The second is a stomach examination. Here we use a thin camera inserted through the nose, which is much easier than one through the mouth. Please don't eat anything after nine the night before, however. The third is a bone test. You just rest your heel on the machine, and it's over in a few minutes. It shows whether your bones have become brittle, so it's especially popular with women. The fourth is a blood test for cancer. It's done with the blood sample for the standard tests, so there's no extra needle. The results are posted to your home in about two weeks.",
+     "I've been so forgetful lately. People's names just won't come to me. Maybe I'll have the brain one.",
+     "But Yamada, on that business trip, you said you can't even stand small lifts and walked up to the eighth floor.",
+     "Oh, right… Shut in for twenty minutes, I'd be trying to escape halfway through. And I had the stomach one through the mouth once — never again, and I don't fancy it through the nose either… I'll go for the one they do with the blood sample, then. They post you the results, too.",
+     "My stomach's often been feeling heavy lately. I'd be scared of it through the mouth, but through the nose I think I could manage.",
+     "But isn't the department's drinks do the night before the check-up?",
+     "It's been put off till next week. And my mother keeps telling me to have the bone one, but I only had it measured at the ward check-up last year. This time I'll have the one through the nose."
+    ]
+   }
+  },
+  "traps": [
+   "not-possible",
+   "done-already",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n1-ck-613",
+  "type": "tougou",
+  "scene": "携帯電話の店で、店員が料金プランについて説明しています。",
+  "lines": [
+   [
+    "M1",
+    "ただいま、こちらの四つのプランをおすすめしております。まず「ギガ無制限」。データを好きなだけお使いいただけますので、動画をよくご覧になる方に人気です。ただ、月額は七千円台と、ほかに比べて高めになります。次に「通話定額ライト」。国内の通話が、時間も回数も気にせずかけ放題で、データは月三ギガまでとなっております。お仕事で電話をよくお使いになる方におすすめです。三つ目は「シニアプラン」。六十五歳以上の方が対象で、十分以内の通話が何度でも無料、店頭での使い方のご相談も無料で承ります。最後に「ユース割」。二十二歳以下の方が対象で、月三十ギガのプランが、最初の一年間は半額になります。二年目からは通常の料金に戻りますので、ご注意ください。"
+   ],
+   [
+    "F",
+    "お父さん、仕事の電話、ほとんど携帯からでしょう。"
+   ],
+   [
+    "M2",
+    "ああ。客先との電話は、どうしても長くなるからな。十分じゃとても収まらんよ。もっとも、シニアのほうは、来年の春まで待たないと入れないんだけどな。"
+   ],
+   [
+    "F",
+    "じゃあ、迷うまでもないじゃない。"
+   ],
+   [
+    "M2",
+    "動画なんか見ないしな。それにしとくよ。お前はどうする？若い人向けのがあるぞ。半額だって。"
+   ],
+   [
+    "F",
+    "私、この前の誕生日で二十三になったんだけど。"
+   ],
+   [
+    "M2",
+    "ああ、そうだったか。"
+   ],
+   [
+    "F",
+    "通学の電車で毎日ドラマを見てるから、三ギガじゃ一週間ももたないし……。高くつくけど、アルバイト代から払うから、いいよ。"
+   ]
+  ],
+  "options": [
+   "ギガ無制限",
+   "通話定額ライト",
+   "シニアプラン",
+   "ユース割"
+  ],
+  "questions": [
+   {
+    "question": "質問1：父親は、どのプランにしますか。",
+    "answer": 1,
+    "why": {
+     "zh": "依据：父亲说：「動画なんか見ないしな。それにしとくよ。」\n推理：「それ」指女儿说的「迷うまでもない」的那个。他工作电话多、每次都很长，「十分じゃとても収まらん」，所以只限十分钟的老年套餐不合适，而且要到明年春天才够年龄。通话不限时长的“通话包月轻量版”最合适，他又不看视频，三个G流量也够用。",
+     "en": "Evidence: The father says: 「動画なんか見ないしな。それにしとくよ。」\nReasoning: 「それ」 is the one his daughter says needs no thought. His work calls are many and long — 「十分じゃとても収まらん」 — so the senior plan's ten-minute calls don't suit him, and he isn't old enough until next spring anyway. Unlimited calls of any length on 'Call Flat Lite' fit, and since he doesn't watch videos, three gigabytes is plenty."
+    },
+    "wrong": [
+     {
+      "zh": "流量无限是女儿的选择；父亲说自己不看视频。",
+      "en": "Unlimited data is the daughter's choice; the father says he doesn't watch videos."
+     },
+     null,
+     {
+      "zh": "老年套餐只有十分钟以内免费，他的电话打不完；而且要到明年春天才够年龄。",
+      "en": "The senior plan only covers calls under ten minutes, too short for him — and he isn't eligible until next spring."
+     },
+     {
+      "zh": "青年优惠是给二十二岁以下的人的，父亲只是推荐给女儿。",
+      "en": "The youth discount is for 22 and under; he only suggests it to his daughter."
+     }
+    ]
+   },
+   {
+    "question": "質問2：娘は、どのプランにしますか。",
+    "answer": 0,
+    "why": {
+     "zh": "依据：女儿说：「三ギガじゃ一週間ももたないし……。高くつくけど、アルバイト代から払うから、いいよ。」\n推理：她每天在电车上看电视剧，流量用得多。青年优惠只到二十二岁，她已经二十三岁了；通话包月只有三个G，不够用。剩下的是贵一些但流量随便用的“流量无限”，「高くつくけど」正对上月费七千日元以上。",
+     "en": "Evidence: The daughter says: 「三ギガじゃ一週間ももたないし……。高くつくけど、アルバイト代から払うから、いいよ。」\nReasoning: She watches dramas on the train every day and uses a lot of data. The youth discount stops at 22 and she's 23; Call Flat Lite's three gigabytes won't do. That leaves the pricier unlimited plan — 「高くつくけど」 matches the 7,000-yen-plus fee."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "通话包月只有三个G，她说连一个星期都撑不了，这是父亲选的。",
+      "en": "Call Flat Lite has only 3 GB — she says it wouldn't last a week; it's her father's choice."
+     },
+     {
+      "zh": "老年套餐面向六十五岁以上，和她无关。",
+      "en": "The senior plan is for 65 and over — nothing to do with her."
+     },
+     {
+      "zh": "青年优惠只到二十二岁，她已经二十三岁了。",
+      "en": "The youth discount stops at 22, and she's already 23."
+     }
+    ]
+   }
+  ],
+  "tr": {
+   "zh": {
+    "scene": "在手机店，店员正在介绍资费套餐。",
+    "questions": [
+     "问题1：父亲选哪个套餐？",
+     "问题2：女儿选哪个套餐？"
+    ],
+    "lines": [
+     "现在我们主推这四种套餐。首先是“流量无限”。流量随便用，很受经常看视频的人欢迎。不过月费在七千日元以上，比其他的贵一些。其次是“通话包月轻量版”。国内通话不限时长和次数，随便打，流量每月最多三个G。推荐给工作上经常打电话的人。第三种是“老年套餐”。面向六十五岁以上的人，十分钟以内的通话不限次数免费，在店里咨询使用方法也免费。最后是“青年优惠”。面向二十二岁以下的人，每月三十G的套餐第一年半价。从第二年起恢复正常价格，请注意。",
+     "爸，你工作上的电话基本都是用手机打的吧。",
+     "嗯。跟客户打电话，总是会打很久。十分钟根本打不完。再说，老年套餐我得等到明年春天才能办。",
+     "那还用得着犹豫吗。",
+     "我又不看什么视频。就办那个吧。你呢？有面向年轻人的哦，说是半价。",
+     "我上次过生日已经二十三岁了。",
+     "啊，是吗。",
+     "我每天上学在电车上看电视剧，三个G连一个星期都撑不了……虽然贵一点，我用打工的钱付，没关系。"
+    ],
+    "options": [
+     "流量无限",
+     "通话包月轻量版",
+     "老年套餐",
+     "青年优惠"
+    ]
+   },
+   "en": {
+    "scene": "At a mobile phone shop, a member of staff is describing the price plans.",
+    "options": [
+     "Unlimited Data",
+     "Call Flat Lite",
+     "Senior Plan",
+     "Youth Discount"
+    ],
+    "questions": [
+     "Question 1: Which plan will the father choose?",
+     "Question 2: Which plan will the daughter choose?"
+    ],
+    "lines": [
+     "We're currently recommending these four plans. First, 'Unlimited Data'. You can use as much data as you like, so it's popular with people who watch a lot of video. It is pricier than the others, though — over seven thousand yen a month. Next, 'Call Flat Lite'. Domestic calls are unlimited, however long and however many, with up to three gigabytes of data a month. We recommend it for people who use the phone a lot for work. Third, the 'Senior Plan'. It's for customers aged sixty-five and over: any number of calls under ten minutes are free, and help with using your phone in store is free too. Lastly, 'Youth Discount'. It's for customers aged twenty-two and under: the thirty-gigabyte plan is half price for the first year. Please note it returns to the normal price from the second year.",
+     "Dad, you make nearly all your work calls on your mobile, don't you?",
+     "Yes. Calls with clients always run long. Ten minutes wouldn't come close. Mind you, I can't get the senior one till next spring anyway.",
+     "Then there's nothing to think about.",
+     "I don't watch videos or anything. I'll go with that. What about you? There's one for young people. Half price, they say.",
+     "I turned twenty-three on my last birthday, you know.",
+     "Oh, so you did.",
+     "I watch dramas on the train to university every day, so three gigabytes wouldn't last me a week… It costs more, but I'll pay out of my part-time wages, so it's fine."
+    ]
+   }
+  },
+  "traps": [
+   "condition-conflict",
+   "not-possible",
+   "someone-else"
+  ]
+ }
+]

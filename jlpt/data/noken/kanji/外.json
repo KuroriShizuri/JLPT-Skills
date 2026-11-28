@@ -1,0 +1,64 @@
+{
+  "character": "外",
+  "level": "n5",
+  "lesson": 10,
+  "meanings": {
+    "es": ["fuera", "exterior"],
+    "en": ["outside"]
+  },
+  "onyomi": ["ガイ", "ゲ"],
+  "kunyomi": ["そと"],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "外[そと]",
+      "meaning": {
+        "es": "fuera",
+        "en": "outside"
+      }
+    },
+    {
+      "word": "外国[がいこく]",
+      "meaning": {
+        "es": "extranjero",
+        "en": "abroad, foreign"
+      }
+    },
+    {
+      "word": "外国人[がいこくじん]",
+      "meaning": {
+        "es": "extranjero (persona)",
+        "en": "foreigner"
+      }
+    },
+    {
+      "word": "外人[がいじん]",
+      "meaning": {
+        "es": "extranjero",
+        "en": "abroad, foreign"
+      }
+    },
+    {
+      "word": "意外[いがい]",
+      "meaning": {
+        "es": "inesperado",
+        "en": "unexpected"
+      }
+    },
+    {
+      "word": "外出[がいしゅつ]",
+      "meaning": {
+        "es": "salida",
+        "en": "exit"
+      }
+    },
+    {
+      "word": "外科[げか]",
+      "meaning": {
+        "es": "cirugía",
+        "en": "surgery"
+      }
+    }
+  ],
+  "similar": ["多", "名"]
+}

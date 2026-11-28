@@ -1,0 +1,56 @@
+{
+  "character": "車",
+  "level": "n5",
+  "lesson": 2,
+  "meanings": {
+    "es": ["coche", "vehículo"],
+    "en": ["car", "vehicle"]
+  },
+  "onyomi": ["シャ"],
+  "kunyomi": ["くるま"],
+  "strokes": 7,
+  "examples": [
+    {
+      "word": "車[くるま]",
+      "meaning": {
+        "es": "coche",
+        "en": "car"
+      }
+    },
+    {
+      "word": "電車[でんしゃ]",
+      "meaning": {
+        "es": "tren",
+        "en": "train"
+      }
+    },
+    {
+      "word": "自転車[じてんしゃ]",
+      "meaning": {
+        "es": "bicicleta",
+        "en": "bicycle"
+      }
+    },
+    {
+      "word": "車椅子[くるまいす]",
+      "meaning": {
+        "es": "silla de ruedas",
+        "en": "wheelchair"
+      }
+    },
+    {
+      "word": "自動車[じどうしゃ]",
+      "meaning": {
+        "es": "automóvil",
+        "en": "car, automobile"
+      }
+    },
+    {
+      "word": "風車[ふうしゃ]",
+      "meaning": {
+        "es": "molino de viento",
+        "en": "windmill"
+      }
+    }
+  ]
+}

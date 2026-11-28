@@ -1,0 +1,48 @@
+{
+  "character": "空",
+  "level": "n5",
+  "meanings": {
+    "es": ["cielo", "vacío", "aire"],
+    "en": ["sky", "empty", "air"]
+  },
+  "onyomi": ["クウ"],
+  "kunyomi": ["そら", "から", "あ.く"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "空[そら]",
+      "meaning": {
+        "es": "cielo",
+        "en": "sky"
+      }
+    },
+    {
+      "word": "空手[からて]",
+      "meaning": {
+        "es": "kárate",
+        "en": "karate"
+      }
+    },
+    {
+      "word": "空[あ]き 缶[かん]",
+      "meaning": {
+        "es": "lata vacía",
+        "en": "empty can"
+      }
+    },
+    {
+      "word": "空気[くうき]",
+      "meaning": {
+        "es": "aire",
+        "en": "air"
+      }
+    },
+    {
+      "word": "空港[くうこう]",
+      "meaning": {
+        "es": "aeropuerto",
+        "en": "airport"
+      }
+    }
+  ]
+}

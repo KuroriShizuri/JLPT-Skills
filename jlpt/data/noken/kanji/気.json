@@ -1,0 +1,56 @@
+{
+  "character": "気",
+  "level": "n5",
+  "lesson": 8,
+  "meanings": {
+    "es": ["espíritu", "aire", "ánimo", "gas"],
+    "en": ["spirit", "air", "spirit, mood", "gas"]
+  },
+  "onyomi": ["キ", "ケ"],
+  "kunyomi": [],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "天気[てんき]",
+      "meaning": {
+        "es": "tiempo (clima)",
+        "en": "weather"
+      }
+    },
+    {
+      "word": "元気[げんき]",
+      "meaning": {
+        "es": "con ánimo",
+        "en": "cheerfully, energetically"
+      }
+    },
+    {
+      "word": "電気[でんき]",
+      "meaning": {
+        "es": "electricidad",
+        "en": "electricity"
+      }
+    },
+    {
+      "word": "勇気[ゆうき]",
+      "meaning": {
+        "es": "valor",
+        "en": "courage"
+      }
+    },
+    {
+      "word": "気温[きおん]",
+      "meaning": {
+        "es": "temperatura atmosférica",
+        "en": "air temperature"
+      }
+    },
+    {
+      "word": "気体[きたい]",
+      "meaning": {
+        "es": "gas, vapor",
+        "en": "gas, vapour"
+      }
+    }
+  ]
+}

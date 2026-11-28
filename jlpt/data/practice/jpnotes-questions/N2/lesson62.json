@@ -1,0 +1,787 @@
+[
+  {
+    "id": "n2-l62-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#1"
+    ],
+    "difficulty": 1,
+    "stem": "この漫画は子ども（　）、大人の読者にも広く愛されている。",
+    "options": [
+      "に限って",
+      "はもとより",
+      "をめぐって",
+      "に先立って"
+    ],
+    "answer": 1,
+    "full": "この漫画は子どもはもとより、大人の読者にも広く愛されている。",
+    "tr": {
+      "zh": "这部漫画在孩子中自不必说，在成年读者中也广受喜爱。",
+      "en": "This manga is loved not only by children, of course, but widely by adult readers too."
+    },
+    "why": {
+      "zh": "线索：后半句是「大人の読者にも」，「にも」把范围从孩子扩大到大人；漫画受孩子喜欢本来就是理所当然的。\n规则：「名词A＋はもとより、Bも〜」＝A自不必说，连B也……，A是当然的，B是更进一步的，书面语。",
+      "en": "Clue: The second half has 「大人の読者にも」, and 「にも」 widens the range from children to adults; children liking a manga goes without saying.\nRule: 「noun A ＋ はもとより、B も〜」 = A goes without saying, and B too; A is the obvious case, B the step beyond. Written style."
+    },
+    "wrong": [
+      {
+        "zh": "「に限って」是“偏偏……”，后面接意外的坏事，这里不是。",
+        "en": "「に限って」 (of all people) introduces something unexpectedly bad, which this isn't."
+      },
+      null,
+      {
+        "zh": "「をめぐって」是“围绕……（争论、问题）”，和“受喜爱”接不上。",
+        "en": "「をめぐって」 (over a dispute) doesn't fit \"loved by\"."
+      },
+      {
+        "zh": "「に先立って」是“在……之前”，接事件，不接“孩子”。",
+        "en": "「に先立って」 (prior to) follows an event, not 「子ども」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#1"
+    ],
+    "difficulty": 2,
+    "stem": "彼は英語（　）、アラビア語やスワヒリ語まで話せる。",
+    "options": [
+      "に比べて",
+      "にしては",
+      "はもとより",
+      "をきっかけに"
+    ],
+    "answer": 2,
+    "full": "彼は英語はもとより、アラビア語やスワヒリ語まで話せる。",
+    "tr": {
+      "zh": "他英语自不必说，连阿拉伯语和斯瓦希里语都会说。",
+      "en": "He speaks English, of course, and even Arabic and Swahili."
+    },
+    "why": {
+      "zh": "线索：后半句「アラビア語やスワヒリ語まで話せる」里的「まで」（连……都）表示更进一步；英语是最常见、会说也不奇怪的。\n规则：「名词＋はもとより」＝……自不必说，后半常接「も」「さえ」「まで」，把范围推得更远。",
+      "en": "Clue: 「まで」 (even) in 「アラビア語やスワヒリ語まで話せる」 marks a step further; English is the common one, no surprise there.\nRule: 「noun ＋ はもとより」 = not to mention…; the second half often has 「も」, 「さえ」 or 「まで」, pushing the range further out."
+    },
+    "wrong": [
+      {
+        "zh": "「に比べて」用于比较两者，后面应接比较的结果，不能接“连……都会说”。",
+        "en": "「に比べて」 compares two things; it can't lead to 'can even speak…'."
+      },
+      {
+        "zh": "「にしては」是“就……而言（出乎意料）”，与“英语就不用说了”的递进不符。",
+        "en": "「にしては」 means 'for a…, surprisingly', not 'let alone'."
+      },
+      null,
+      {
+        "zh": "「をきっかけに」是“以……为契机”，表示开始的原因，不是“……自不必说”。",
+        "en": "「をきっかけに」 means 'triggered by', not 'not to mention'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-003",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson62#1"
+    ],
+    "difficulty": 2,
+    "stem": "この地域は道が複雑で、初めて訪れる観光客（　）、地元の人でさえ迷うことがある。",
+    "options": [
+      "に限って",
+      "はもとより",
+      "に比べて",
+      "にとって"
+    ],
+    "answer": 1,
+    "full": "この地域は道が複雑で、初めて訪れる観光客はもとより、地元の人でさえ迷うことがある。",
+    "tr": {
+      "zh": "这个地区道路复杂，初次来访的游客自不必说，连当地人有时都会迷路。",
+      "en": "The streets here are a maze — first-time visitors aside, even locals sometimes get lost."
+    },
+    "why": {
+      "zh": "线索：后半句是「地元の人でさえ迷う」，「でさえ」是极端例子；初次来的游客迷路是理所当然的。\n规则：「AはもとよりBでさえ〜」＝A就不用说了，连B都……：A是当然的情况，B是最不该发生的情况。",
+      "en": "Clue: The second half is 「地元の人でさえ迷う」, and 「でさえ」 marks the extreme case; first-time tourists getting lost is to be expected.\nRule: 「A はもとより B でさえ〜」 = A goes without saying, even B…: A is the obvious case, B the least likely one."
+    },
+    "wrong": [
+      {
+        "zh": "「に限って」是“偏偏……/唯独……”，不能和「でさえ」构成递进。",
+        "en": "「に限って」 means 'of all people / only', and can't build up to 「でさえ」."
+      },
+      null,
+      {
+        "zh": "「に比べて」后面应接比较结果，「地元の人でさえ迷う」不是比较。",
+        "en": "「に比べて」 needs a comparison after it; 「地元の人でさえ迷う」 isn't one."
+      },
+      {
+        "zh": "「にとって」是“对……来说”，后面应接评价（“很难”等），不能接“连当地人都会迷路”。",
+        "en": "「にとって」 means 'for someone' and needs an evaluation after it, not 'even locals get lost'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-004",
+    "type": "narabe",
+    "refs": [
+      "lesson62#1"
+    ],
+    "difficulty": 2,
+    "stem": "この問題は [_] [_] [★] [_] 影響を与える。",
+    "options": [
+      "大きな",
+      "環境にも",
+      "経済",
+      "はもとより"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "この問題は経済はもとより環境にも大きな影響を与える。",
+    "tr": {
+      "zh": "这个问题对经济自不必说，对环境也会造成很大影响。",
+      "en": "This issue will have a major impact not only on the economy, of course, but on the environment too."
+    },
+    "why": {
+      "zh": "线索：有「はもとより」和带「も」的「環境にも」，组成「AはもとよりBにも」（A自不必说，B也）。\n怎么排：「経済＋はもとより」先连好，后面接B「環境にも」；「大きな」修饰「影響」，要紧挨在它前面。顺序：経済 → はもとより → 環境にも → 大きな，★ 是「環境にも」。\n容易错：把「大きな」放到前面去修饰「経済」。这里“大”说的是影响的程度（「大きな影響を与える」），所以「大きな」紧挨着句尾的「影響」。",
+      "en": "Clue: 「はもとより」 and 「環境にも」, with its 「も」, form 「A はもとより B にも」 (A, of course, and B too).\nOrder: 「経済 ＋ はもとより」 join first, followed by B, 「環境にも」; 「大きな」 describes 「影響」 and must sit right before it: 経済 → はもとより → 環境にも → 大きな. The ★ is 「環境にも」.\nTrap: Moving 「大きな」 up to describe 「経済」. What is big here is the impact (「大きな影響を与える」), so 「大きな」 sits right before 「影響」 at the end."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l62-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#2"
+    ],
+    "difficulty": 1,
+    "stem": "喫煙は本人（　）、周囲の人々の健康にも害を及ぼす。",
+    "options": [
+      "に限り",
+      "に代わって",
+      "にほかならず",
+      "のみならず"
+    ],
+    "answer": 3,
+    "full": "喫煙は本人のみならず、周囲の人々の健康にも害を及ぼす。",
+    "tr": {
+      "zh": "吸烟不仅危害本人，也危害周围人的健康。",
+      "en": "Smoking harms not only the smoker but also the health of the people around them."
+    },
+    "why": {
+      "zh": "线索：后半句「周囲の人々の健康にも」里的「にも」，说明害处不只在吸烟者本人，还扩展到旁人。\n规则：「名词＋のみならず、Bも〜」＝不仅A，B也……，是「だけでなく」的书面说法。",
+      "en": "Clue: 「にも」 in 「周囲の人々の健康にも」 shows the harm extends beyond the smoker to the people nearby.\nRule: 「noun ＋ のみならず、B も〜」 = not only A but B too; it's the written form of 「だけでなく」."
+    },
+    "wrong": [
+      {
+        "zh": "「に限り」是“仅限……”，与后面的「も」（也）矛盾。",
+        "en": "「に限り」 means 'only', which clashes with 「も」 (also)."
+      },
+      {
+        "zh": "「に代わって」是“代替……”，与“不仅本人，也……”的递进不符。",
+        "en": "「に代わって」 means 'in place of', not 'not only'."
+      },
+      {
+        "zh": "「にほかならず」是“正是……”，用于断定，不表示“不仅”。",
+        "en": "「にほかならず」 means 'is nothing other than', not 'not only'."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l62-006",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#2"
+    ],
+    "difficulty": 2,
+    "stem": "あの歌手は歌がうまい（　）、作詞や作曲の才能もある。",
+    "options": [
+      "わりに",
+      "くせに",
+      "のみならず",
+      "にしろ"
+    ],
+    "answer": 2,
+    "full": "あの歌手は歌がうまいのみならず、作詞や作曲の才能もある。",
+    "tr": {
+      "zh": "那位歌手不仅歌唱得好，还有作词作曲的才华。",
+      "en": "That singer not only sings well but also has a talent for writing lyrics and music."
+    },
+    "why": {
+      "zh": "线索：后半句「作詞や作曲の才能もある」用「も」再加一个优点，前面「歌がうまい」也是优点，是递进。\n规则：「のみならず」＝不仅……，除了名词，还能直接接动词、い形容词的简体（「うまい」「話せる」）；な形容词要用「である」：「上手であるのみならず」。\n容易错：以为「のみならず」只能接名词，不敢放在「うまい」后面。",
+      "en": "Clue: 「作詞や作曲の才能もある」 adds another strength with 「も」, on top of 「歌がうまい」; it's a build-up.\nRule: 「のみならず」 = not only…; besides nouns, it follows plain-form verbs and i-adjectives directly (「うまい」, 「話せる」); na-adjectives take 「である」: 「上手であるのみならず」.\nTrap: Thinking 「のみならず」 only follows nouns and hesitating to put it after 「うまい」."
+    },
+    "wrong": [
+      {
+        "zh": "「わりに」是“与……相比出乎意料”，后面应接相反的情况，而“还有作曲才能”是递进。",
+        "en": "「わりに」 means 'considering…, unexpectedly'; having composing talent too is an addition, not a surprise."
+      },
+      {
+        "zh": "「くせに」是“明明……却”，带责备语气，与称赞的内容不符。",
+        "en": "「くせに」 is reproachful; it doesn't fit praise."
+      },
+      null,
+      {
+        "zh": "「にしろ」是“即使……”，表示让步，后面应是转折。",
+        "en": "「にしろ」 means 'even if' and needs a contrast after it."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#2"
+    ],
+    "difficulty": 2,
+    "stem": "この地震は建物のみならず、道路や橋（　）大きな被害をもたらした。",
+    "options": [
+      "にも",
+      "には",
+      "では",
+      "にしか"
+    ],
+    "answer": 0,
+    "full": "この地震は建物のみならず、道路や橋にも大きな被害をもたらした。",
+    "tr": {
+      "zh": "这次地震不仅对建筑物，对道路和桥梁也造成了巨大损害。",
+      "en": "The earthquake caused severe damage not only to buildings but also to roads and bridges."
+    },
+    "why": {
+      "zh": "线索：前面有「建物のみならず」，“不仅建筑物”后面还要说出“……也”。\n规则：「AのみならずBも」，后面的B要带「も」。原来的助词保留：对象用「に」（「被害をもたらす」的对象），所以是「道路や橋に＋も」。",
+      "en": "Clue: 「建物のみならず」 (not only buildings) comes first, so the second item must carry \"also\".\nRule: In 「A のみならず B も」, B takes 「も」. The original particle stays: the thing damaged takes 「に」, so it's 「道路や橋に ＋ も」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「には」是对比，“对道路和桥梁（而言）”，丢掉了「のみならず」要求的递进。",
+        "en": "「には」 contrasts, losing the \"also\" that 「のみならず」 sets up."
+      },
+      {
+        "zh": "「では」表示场所或范围，“在道路和桥梁造成损害”和递进不符。",
+        "en": "「では」 marks a place or scope and loses the \"also\"."
+      },
+      {
+        "zh": "「にしか」要和否定呼应（只……没有），这里是肯定句。",
+        "en": "「にしか」 needs a negative verb; this sentence is affirmative."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-008",
+    "type": "narabe",
+    "refs": [
+      "lesson62#2"
+    ],
+    "difficulty": 2,
+    "stem": "この技術は [_] [_] [_] [★] 期待されている。",
+    "options": [
+      "農業への",
+      "応用も",
+      "のみならず",
+      "医療分野"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "full": "この技術は医療分野のみならず農業への応用も期待されている。",
+    "tr": {
+      "zh": "这项技术不仅在医疗领域，在农业上的应用也备受期待。",
+      "en": "This technology is expected to find uses not only in medicine but in agriculture too."
+    },
+    "why": {
+      "zh": "线索：有「のみならず」和带「も」的「応用も」，组成「AのみならずBも」（不仅A，B也）。\n怎么排：「医療分野＋のみならず」先连好；「農業への」修饰名词「応用」，要紧挨在它前面；「応用も」是「期待されている」的对象，放在最后。顺序：医療分野 → のみならず → 農業への → 応用も，★ 是「応用も」。\n容易错：把「農業への」接在「のみならず」前面。「〜への」要修饰名词，后面不能接「のみならず」。",
+      "en": "Clue: 「のみならず」 and 「応用も」, with its 「も」, form 「A のみならず B も」 (not only A but B too).\nOrder: 「医療分野 ＋ のみならず」 join first; 「農業への」 describes the noun 「応用」 and must sit right before it; 「応用も」, what is expected, goes last: 医療分野 → のみならず → 農業への → 応用も. The ★ is 「応用も」.\nTrap: Putting 「農業への」 before 「のみならず」. 「〜への」 has to modify a noun, so it can't be followed by 「のみならず」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l62-009",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#3"
+    ],
+    "difficulty": 1,
+    "stem": "駅前の新しい定食屋は、値段も（　）、量も多いので、学生に人気だ。",
+    "options": [
+      "安いくせに",
+      "安いうちに",
+      "安ければ",
+      "安いからといって"
+    ],
+    "answer": 2,
+    "full": "駅前の新しい定食屋は、値段も安ければ、量も多いので、学生に人気だ。",
+    "tr": {
+      "zh": "车站前新开的那家定食店价格便宜，分量也足，所以很受学生欢迎。",
+      "en": "The new set-meal place by the station is cheap and the portions are big, so it's popular with students."
+    },
+    "why": {
+      "zh": "线索：「値段も（　）、量も多い」，两个「も」各带一个优点，是「AもXば、BもY」（既……又……）的格局。\n规则：前一项的谓语变成「ば」形：い形容词去「い」加「ければ」（「安い」→「安ければ」），后一项照常结句。这里的「ば」只起并列作用。\n容易错：把「安ければ」读成条件“如果便宜”，觉得不通就不选。和「量も」成对出现时，它是并列，不是条件。",
+      "en": "Clue: 「値段も（　）、量も多い」: two 「も」, each with a strength, make the 「A も X ば、B も Y」 (both… and…) frame.\nRule: The first predicate goes into the ば-form: an i-adjective drops 「い」 and adds 「ければ」 (「安い」 → 「安ければ」); the second ends normally. This 「ば」 only links the two items.\nTrap: Reading 「安ければ」 as the condition \"if it's cheap\" and rejecting it. Paired with 「量も」, it lists; it isn't a condition."
+    },
+    "wrong": [
+      {
+        "zh": "「くせに」带有责备、不满，用在夸店的句子里不对。",
+        "en": "「くせに」 carries criticism, which doesn't fit praise for the shop."
+      },
+      {
+        "zh": "「うちに」是“趁着……”，后面要接动作，「量も多い」不是动作。",
+        "en": "「うちに」 (while still…) needs an action after it; 「量も多い」 isn't one."
+      },
+      null,
+      {
+        "zh": "「からといって」后面要接“并不一定……”的否定，这里是肯定。",
+        "en": "「からといって」 needs a \"doesn't necessarily…\" ending; this sentence is affirmative."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#3"
+    ],
+    "difficulty": 2,
+    "stem": "この町は交通も（　）、自然も豊かで、子育てにぴったりだ。",
+    "options": [
+      "便利なら",
+      "便利なばかりに",
+      "便利にしては",
+      "便利どころか"
+    ],
+    "answer": 0,
+    "full": "この町は交通も便利なら、自然も豊かで、子育てにぴったりだ。",
+    "tr": {
+      "zh": "这个小镇交通方便，自然环境也好，非常适合养育孩子。",
+      "en": "This town is well connected and surrounded by nature too — perfect for raising kids."
+    },
+    "why": {
+      "zh": "线索：「交通も（　）、自然も豊かで」，两个「も」各带一个优点，是「AもXなら、BもY」的并列格局。\n规则：な形容词放进这个格局时用「なら」（「便利」→「便利なら」），い形容词才用「ければ」。前后两项一般都是好事或都是坏事。",
+      "en": "Clue: 「交通も（　）、自然も豊かで」: two 「も」, each with a strength, make the 「A も X なら、B も Y」 frame.\nRule: A na-adjective takes 「なら」 in this frame (「便利」 → 「便利なら」); 「ければ」 is for i-adjectives. The two items usually point the same way, both good or both bad."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ばかりに」是“就因为……才导致坏结果”，后面是好事，不对。",
+        "en": "「ばかりに」 (only because… something bad happened) doesn't fit the good result here."
+      },
+      {
+        "zh": "「にしては」是“就……而言，出乎意料”，“交通方便却自然丰富”说不通。",
+        "en": "「にしては」 (surprisingly for…) makes no sense: being convenient doesn't make rich nature surprising."
+      },
+      {
+        "zh": "「どころか」是“别说……反而／甚至……”，要接相反或更进一步的内容，这里只是并列两个优点。",
+        "en": "「どころか」 (far from…) needs the opposite or a step further; here two good points are simply listed."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#3"
+    ],
+    "difficulty": 2,
+    "stem": "人生には楽しいこと（　）、つらいこともある。",
+    "options": [
+      "さえあれば",
+      "もあるのに",
+      "どころか",
+      "もあれば"
+    ],
+    "answer": 3,
+    "full": "人生には楽しいこともあれば、つらいこともある。",
+    "tr": {
+      "zh": "人生有快乐的事，也有痛苦的事。",
+      "en": "In life there are happy things and there are painful things."
+    },
+    "why": {
+      "zh": "线索：后半句是「つらいこともある」，前面是「楽しいこと」，两种相反的情况并列。\n规则：「AもあればBもある」是固定说法＝有A，也有B。这个说法里A和B可以是相反的两面，语气平静，只是说两种都有。",
+      "en": "Clue: The second half is 「つらいこともある」 and the first is 「楽しいこと」: two opposite situations side by side.\nRule: 「A もあれば B もある」 is a set phrase = there is A, and there is B. In this phrase A and B may be opposites; the tone is calm, just saying both exist."
+    },
+    "wrong": [
+      {
+        "zh": "「さえあれば」是“只要有……就”，“只要有快乐的事就有痛苦的事”说不通。",
+        "en": "「さえあれば」 (as long as there is…) gives \"as long as there are happy things, there are painful ones\" — nonsense."
+      },
+      {
+        "zh": "「のに」表示与预期相反的不满，这里只是平静地陈述两种情况都有。",
+        "en": "「のに」 expresses frustration at something unexpected; the sentence just states that both exist."
+      },
+      {
+        "zh": "「どころか」是“别说……，反而／甚至……”，会否定前项「楽しいこと」，而这句是平静地说两种情况都有。",
+        "en": "「どころか」 means \"far from…, (on the contrary / even)…\" and would deny 「楽しいこと」, but this sentence calmly says both kinds of things exist."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l62-012",
+    "type": "narabe",
+    "refs": [
+      "lesson62#3"
+    ],
+    "difficulty": 2,
+    "stem": "彼女は [_] [★] [_] [_]、まさに理想の上司だ。",
+    "options": [
+      "人柄も",
+      "よく",
+      "仕事も",
+      "できれば"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "彼女は仕事もできれば人柄もよく、まさに理想の上司だ。",
+    "tr": {
+      "zh": "她既能干，人品又好，简直是理想的上司。",
+      "en": "She's both capable and a good person — truly the ideal boss."
+    },
+    "why": {
+      "zh": "线索：有「仕事も」「人柄も」两个「も」，还有「ば」形「できれば」，是「AもXば、BもY」（既……又……）。\n怎么排：「仕事も＋できれば」是第一项，「人柄も＋よく」是第二项，「よく」用来连到后面的「まさに理想の上司だ」。顺序：仕事も → できれば → 人柄も → よく，★ 是「できれば」。\n容易错：把「よく」当副词“很”，放在「できれば」前面。这里的「よく」是「よい」的连接形，是「人柄も」的谓语。",
+      "en": "Clue: Two 「も」 (「仕事も」, 「人柄も」) plus the ば-form 「できれば」 make 「A も X ば、B も Y」 (both… and…).\nOrder: 「仕事も ＋ できれば」 is the first item and 「人柄も ＋ よく」 the second; 「よく」 links on to 「まさに理想の上司だ」: 仕事も → できれば → 人柄も → よく. The ★ is 「できれば」.\nTrap: Taking 「よく」 as the adverb \"well\" and putting it before 「できれば」. Here 「よく」 is the linking form of 「よい」, the predicate of 「人柄も」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l62-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#4"
+    ],
+    "difficulty": 1,
+    "stem": "この漢字は難しくて、日本人（　）正しく読めないことがある。",
+    "options": [
+      "ばかりか",
+      "でさえ",
+      "をはじめ",
+      "はもとより"
+    ],
+    "answer": 1,
+    "full": "この漢字は難しくて、日本人でさえ正しく読めないことがある。",
+    "tr": {
+      "zh": "这个汉字很难，连日本人有时都读不对。",
+      "en": "This kanji is so hard that even Japanese people sometimes can't read it correctly."
+    },
+    "why": {
+      "zh": "线索：「日本人」是最不该读错的人，句尾「正しく読めないことがある」是否定，前半句又说汉字很难。\n规则：「名词＋でさえ」＝连……都……，举一个最极端的例子，言外之意是“其他人就更不用说了”。「でさえ」多接在人、组织这类主语后面。",
+      "en": "Clue: 「日本人」 are the people least likely to misread it, the ending 「正しく読めないことがある」 is negative, and the first half says the kanji is hard.\nRule: 「noun ＋ でさえ」 = even…, giving the most extreme example, implying everyone else all the more. 「でさえ」 mostly follows a subject such as a person or group."
+    },
+    "wrong": [
+      {
+        "zh": "「ばかりか」是“不仅……而且……”，后面要再加一项（〜も），这里没有。",
+        "en": "「ばかりか」 (not only…) needs a second item with 「も」, which isn't there."
+      },
+      null,
+      {
+        "zh": "「をはじめ」是“以……为首”，后面要列举同类的其他人（〜など），这里没有。",
+        "en": "「をはじめ」 (starting with…) needs other members of the group listed after it (〜など); there are none."
+      },
+      {
+        "zh": "「はもとより」是“A自不必说，B也……”，后面要再接第二项（「〜も」「〜でさえ」），这里空格后没有第二项。",
+        "en": "「はもとより」 = A goes without saying, and B too; it needs a second item after it (「〜も」, 「〜でさえ」), and here nothing follows the blank."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#4"
+    ],
+    "difficulty": 1,
+    "stem": "仕事が忙しすぎて、家族とゆっくり話す時間（　）ない。",
+    "options": [
+      "まで",
+      "こそ",
+      "さえ",
+      "ほど"
+    ],
+    "answer": 2,
+    "full": "仕事が忙しすぎて、家族とゆっくり話す時間さえない。",
+    "tr": {
+      "zh": "工作太忙，连和家人好好说话的时间都没有。",
+      "en": "Work is so busy that I don't even have time to talk properly with my family."
+    },
+    "why": {
+      "zh": "线索：「忙しすぎて」，后面「家族とゆっくり話す時間（　）ない」是否定，和家人说话的时间是最起码的东西。\n规则：「名词＋さえ＋否定」＝连……都没有，「が」「を」被「さえ」替换：「時間がない」→「時間さえない」。",
+      "en": "Clue: 「忙しすぎて」, then the negative 「家族とゆっくり話す時間（　）ない」; time to talk with family is the bare minimum.\nRule: 「noun ＋ さえ ＋ negative」 = not even…; 「さえ」 replaces 「が」 or 「を」: 「時間がない」 → 「時間さえない」."
+    },
+    "wrong": [
+      {
+        "zh": "「まで」表示“甚至还……”的追加，多用于肯定，不用于“连最起码的都没有”。",
+        "en": "「まで」 adds \"even… on top\" in affirmative sentences, not \"lacking even the basics\"."
+      },
+      {
+        "zh": "「こそ」是强调“正是……”，「時間こそない」要接「が…」的转折，单独结句不自然。",
+        "en": "「こそ」 stresses \"it is X that…\"; 「時間こそない」 would need a following 「が…」 contrast."
+      },
+      null,
+      {
+        "zh": "「ほど」表示程度，「時間ほどない」不成立。",
+        "en": "「ほど」 marks degree; 「時間ほどない」 isn't a valid phrase."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-015",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#4"
+    ],
+    "difficulty": 2,
+    "stem": "何度も話しかけたのに、彼はこちらを見（　）しなかった。",
+    "options": [
+      "ても",
+      "ずに",
+      "ながら",
+      "さえ"
+    ],
+    "answer": 3,
+    "full": "何度も話しかけたのに、彼はこちらを見さえしなかった。",
+    "tr": {
+      "zh": "我跟他搭了好几次话，他却连看都没看我一眼。",
+      "en": "I spoke to him again and again, but he didn't even look my way."
+    },
+    "why": {
+      "zh": "线索：空格前是「見る」去掉「ます」的「見」，空格后是「しなかった」，前面还有「何度も話しかけたのに」。\n规则：动词去掉「ます」的形（「見」「謝り」）＋「さえしない」＝连……都不做，连最起码的动作都没有。",
+      "en": "Clue: Before the blank is 「見」, the stem of 「見る」 (its ます-form minus 「ます」); after it comes 「しなかった」, following 「何度も話しかけたのに」.\nRule: Verb ます-stem (「見」, 「謝り」) ＋ 「さえ」 ＋ 「しない」 = not even do…, not even the most basic action."
+    },
+    "wrong": [
+      {
+        "zh": "「見てもしなかった」不成立；「ても」后面要接独立的谓语。",
+        "en": "「見てもしなかった」 is ungrammatical; 「ても」 needs a predicate of its own after it."
+      },
+      {
+        "zh": "「ずに」是“不……而……”，「見ずにしなかった」不成立。",
+        "en": "「ずに」 (without…) gives 「見ずにしなかった」, which is ungrammatical."
+      },
+      {
+        "zh": "「ながら」表示同时进行，「見ながらしなかった」缺少动作，不成立。",
+        "en": "「ながら」 (while…) gives 「見ながらしなかった」 with no real action — ungrammatical."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l62-016",
+    "type": "narabe",
+    "refs": [
+      "lesson62#4"
+    ],
+    "difficulty": 2,
+    "stem": "大人なのに、[_] [_] [_] [★] 知らないなんて驚いた。",
+    "options": [
+      "知っている",
+      "ことを",
+      "小学生",
+      "でさえ"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "大人なのに、小学生でさえ知っていることを知らないなんて驚いた。",
+    "tr": {
+      "zh": "明明是大人，却连小学生都知道的事都不知道，真让人吃惊。",
+      "en": "I was surprised that a grown-up didn't know something even elementary school kids know."
+    },
+    "why": {
+      "zh": "线索：有「でさえ」和「知っている」，前面是「大人なのに」，在说连小学生都知道的事大人却不知道。\n怎么排：「小学生＋でさえ」先连好，作「知っている」的主语；「小学生でさえ知っている」整个修饰「こと」；「ことを」是后面「知らない」的宾语。顺序：小学生 → でさえ → 知っている → ことを，★ 是「ことを」。\n容易错：觉得「知っている」和「知らない」矛盾。前一个在修饰语里（小学生知道），后一个说的是这个大人。",
+      "en": "Clue: 「でさえ」 and 「知っている」, after 「大人なのに」: a grown-up doesn't know something even schoolchildren know.\nOrder: 「小学生 ＋ でさえ」 join first as the subject of 「知っている」; 「小学生でさえ知っている」 as a whole describes 「こと」; 「ことを」 is the object of 「知らない」: 小学生 → でさえ → 知っている → ことを. The ★ is 「ことを」.\nTrap: Feeling that 「知っている」 and 「知らない」 contradict each other. The first sits inside the modifier (what kids know); the second is about the adult."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l62-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#2"
+    ],
+    "difficulty": 2,
+    "stem": "今回の事故は一つの企業（　）、業界全体の信頼にかかわる問題であり、早急に対策を取る必要がある。",
+    "options": [
+      "のみならず",
+      "に限って",
+      "をめぐって",
+      "にかかわらず"
+    ],
+    "answer": 0,
+    "full": "今回の事故は一つの企業のみならず、業界全体の信頼にかかわる問題であり、早急に対策を取る必要がある。",
+    "tr": {
+      "zh": "这次事故不仅是一家企业的问题，还关系到整个行业的信誉，必须尽快采取对策。",
+      "en": "This accident is a matter affecting the credibility not only of one company but of the whole industry, and measures must be taken quickly."
+    },
+    "why": {
+      "zh": "线索：前面是范围小的「一つの企業」，后面是范围大的「業界全体」；文体是「であり」这样的书面语。\n规则：「名词＋のみならず」＝不仅……（连……也），书面语，后面追加范围更大的内容。",
+      "en": "Clue: The small scope 「一つの企業」 comes first and the large one, 「業界全体」, after it; the style is written (「であり」).\nRule: noun ＋ 「のみならず」 = not only… (but also), written style, with something wider added after it."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「〜に限って」是“偏偏……/只有……”，把范围缩小，和后面的「業界全体」矛盾。",
+        "en": "「〜に限って」 narrows things to \"only\", which contradicts 「業界全体」."
+      },
+      {
+        "zh": "「〜をめぐって」是“围绕……（争论）”，后面接议论、对立，不接「業界全体の信頼にかかわる」。",
+        "en": "「〜をめぐって」 (over, concerning) is followed by debate or conflict, not by this."
+      },
+      {
+        "zh": "「〜にかかわらず」是“不论……”，前面接有多种情况的词（年齢、晴雨），「一つの企業」不是。",
+        "en": "「〜にかかわらず」 (regardless of) follows a word covering various cases (age, weather); 「一つの企業」 isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-018",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#4"
+    ],
+    "difficulty": 2,
+    "stem": "A「来週の出張の準備は進んでいますか。」\nB「ええ。資料はそろったので、あとは（　）、いつでも出発できます。」",
+    "options": [
+      "切符を買ったからには",
+      "切符を買うくらいなら",
+      "切符を買うにあたって",
+      "切符を買いさえすれば"
+    ],
+    "answer": 3,
+    "full": "A「来週の出張の準備は進んでいますか。」\nB「ええ。資料はそろったので、あとは切符を買いさえすれば、いつでも出発できます。」",
+    "tr": {
+      "zh": "A：“下周出差的准备还顺利吗？”\nB：“嗯。资料都齐了，接下来只要把票买了，随时都能出发。”",
+      "en": "A: \"Is the preparation for next week's business trip coming along?\"\nB: \"Yes. The materials are all ready, so once I've bought the ticket I can leave any time.\""
+    },
+    "why": {
+      "zh": "线索：「あとは」＝剩下的只有……，后面是「いつでも出発できます」，说的是唯一还缺的条件。\n规则：「ます形（買い）＋さえすれば」＝只要……就……，表示满足这一个条件就够了。",
+      "en": "Clue: 「あとは」 = all that's left is…, followed by 「いつでも出発できます」: the one condition still missing.\nRule: ます-stem (「買い」) ＋ 「さえすれば」 = if only / as long as…, the single condition that is enough."
+    },
+    "wrong": [
+      {
+        "zh": "「〜たからには」是“既然……就……”，后面接决心、义务；票还没买，也接不上「あとは」。",
+        "en": "「〜たからには」 (now that…) leads to resolve or duty; the ticket isn't bought yet and it doesn't follow 「あとは」."
+      },
+      {
+        "zh": "「〜くらいなら」是“与其……不如……”，后面要接更好的选择，这里不是比较。",
+        "en": "「〜くらいなら」 (rather than…) needs a better alternative after it; nothing is being compared here."
+      },
+      {
+        "zh": "「〜にあたって」是“在……之际”，后面接为此所做的准备或郑重的行为，不接「いつでも出発できます」。",
+        "en": "「〜にあたって」 (on the occasion of) is followed by what one does for that occasion, not by 「いつでも出発できます」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l62-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#5"
+    ],
+    "difficulty": 2,
+    "stem": "この国で自動車（　）二番目に輸出額が多いのは、電子部品だ。",
+    "options": [
+      "に加えて",
+      "に次いで",
+      "をはじめ",
+      "に比べて"
+    ],
+    "answer": 1,
+    "full": "この国で自動車に次いで二番目に輸出額が多いのは、電子部品だ。",
+    "tr": {
+      "zh": "在这个国家，出口额仅次于汽车、排第二的是电子零件。",
+      "en": "In this country, the export with the second-highest value after cars is electronic parts."
+    },
+    "why": {
+      "zh": "线索：后面有「二番目に」，说的是排名。\n规则：名词＋「に次いで」＝仅次于……，表示在排名、规模上紧跟在它后面。\n辨析：「に加えて」只是追加（……之外还有），不能和「二番目に」连用表示排名。",
+      "en": "Clue: 「二番目に」 follows, so this is about ranking.\nRule: noun ＋ 「に次いで」 = next to…, coming right behind it in rank or size.\nContrast: 「に加えて」 only adds (on top of…); it can't combine with 「二番目に」 to show rank."
+    },
+    "wrong": [
+      {
+        "zh": "「に加えて」是“除了……还……”的追加，没有排名的意思，和「二番目に」接不上。",
+        "en": "「に加えて」 (in addition to) adds without ranking, so it doesn't fit 「二番目に」."
+      },
+      null,
+      {
+        "zh": "「をはじめ」是“以……为首”，举出代表后接“等很多”，不能说“以汽车为首第二多”。",
+        "en": "「をはじめ」 (starting with) names a leading example before \"and many others\"; it can't lead into \"second most.\""
+      },
+      {
+        "zh": "「に比べて」是“和……相比”，后面接比较结果（多・少），不接「二番目に」。",
+        "en": "「に比べて」 (compared with) is followed by a comparison like more/less, not 「二番目に」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l62-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson62#5"
+    ],
+    "difficulty": 3,
+    "stem": "今年の夏の平均気温は、観測史上最も暑かった昨年（　）、二番目の高さとなった。",
+    "options": [
+      "に先立って",
+      "をめぐって",
+      "に続いて",
+      "に次いで"
+    ],
+    "answer": 3,
+    "full": "今年の夏の平均気温は、観測史上最も暑かった昨年に次いで、二番目の高さとなった。",
+    "tr": {
+      "zh": "今年夏天的平均气温仅次于观测史上最热的去年，创下第二高。",
+      "en": "This summer's average temperature was the second highest on record, after last year, the hottest ever."
+    },
+    "why": {
+      "zh": "线索：去年是「最も暑かった」（第一），今年是「二番目の高さ」。\n规则：「AはBに次いで二番目」＝A仅次于B，排第二。\n辨析：「に続いて」只表示时间上接着发生（继……之后也……），不表示排名；说“继去年之后”，会变成今年也和去年一样，和“第一、第二”的排名对不上。",
+      "en": "Clue: Last year was 「最も暑かった」 (first) and this year is 「二番目の高さ」.\nRule: 「AはBに次いで二番目」 = A comes second, after B.\nContrast: 「に続いて」 only means \"following on from\" in time and says nothing about rank; \"following last year\" would suggest this year was the same as last year, not ranked below it."
+    },
+    "wrong": [
+      {
+        "zh": "「に先立って」是“在……之前（先做）”，用于准备、仪式，不用于排名。",
+        "en": "「に先立って」 (prior to) is about doing something beforehand, not about rank."
+      },
+      {
+        "zh": "「をめぐって」是“围绕……（争论）”，后面要接议论、对立。",
+        "en": "「をめぐって」 (over / surrounding) needs a dispute or debate after it."
+      },
+      {
+        "zh": "「に続いて」只表示时间上的先后（接着……），不表示“第一、第二”的排名。",
+        "en": "「に続いて」 only shows order in time (following…), not first and second place."
+      },
+      null
+    ]
+  }
+]

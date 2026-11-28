@@ -1,0 +1,49 @@
+{
+  "character": "変",
+  "level": "n5",
+  "meanings": {
+    "es": ["raro", "cambiar"],
+    "en": ["strange", "to change"]
+  },
+  "onyomi": ["ヘン"],
+  "kunyomi": ["か.わる"],
+  "strokes": 9,
+  "examples": [
+    {
+      "word": "変[か]わる",
+      "meaning": {
+        "es": "cambiar",
+        "en": "to change"
+      }
+    },
+    {
+      "word": "変[へん]",
+      "meaning": {
+        "es": "raro, extraño",
+        "en": "strange, odd"
+      }
+    },
+    {
+      "word": "変化[へんか]",
+      "meaning": {
+        "es": "cambio, transformación",
+        "en": "change, transformation"
+      }
+    },
+    {
+      "word": "大変[たいへん]",
+      "meaning": {
+        "es": "duro, difícil",
+        "en": "hard, tough"
+      }
+    },
+    {
+      "word": "変更[へんこう]",
+      "meaning": {
+        "es": "modificación",
+        "en": "change, modification"
+      }
+    }
+  ],
+  "similar": ["赤"]
+}

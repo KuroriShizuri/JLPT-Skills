@@ -1,0 +1,779 @@
+[
+  {
+    "id": "n1-l91-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#1"
+    ],
+    "difficulty": 1,
+    "stem": "休日も返上して働く父（　）、兄は昼過ぎまで寝てばかりいる。",
+    "options": [
+      "にもまして",
+      "にしては",
+      "にひきかえ",
+      "ともなると"
+    ],
+    "answer": 2,
+    "full": "休日も返上して働く父にひきかえ、兄は昼過ぎまで寝てばかりいる。",
+    "tr": {
+      "zh": "和休息日也不休息、照样工作的父亲相反，哥哥却总是睡到过了中午。",
+      "en": "Unlike my father, who works even on his days off, my brother does nothing but sleep till past noon."
+    },
+    "why": {
+      "zh": "线索：前面是休息日也照样工作的父亲，后面是睡到过了中午的哥哥，两人一勤一懒；句尾「寝てばかりいる」带着不满。\n规则：「名词＋にひきかえ」＝与……相反，把同类而性质相反的两件事对照，说话人带评价（常是对后者的不满）。",
+      "en": "Clue: First a father who works even on his days off, then a brother who sleeps till past noon: one hard-working, one idle, and 「寝てばかりいる」 sounds disapproving.\nRule: Noun ＋ 「にひきかえ」 = in contrast to…, setting two things of the same kind but opposite nature side by side, with the speaker's judgement (often displeasure with the second)."
+    },
+    "wrong": [
+      {
+        "zh": "「にもまして」是“比……更加……”，比的是程度高低；父亲和哥哥一勤一懒，方向相反。",
+        "en": "「にもまして」 is \"even more than …\", a difference in degree; the hard-working father and idle brother point in opposite directions."
+      },
+      {
+        "zh": "「にしては」是“就……而言（意外）”，用于和标准相比，「働く父にしては」与哥哥无关。",
+        "en": "「にしては」 is \"for a …\" (compared with a standard); it says nothing about the brother."
+      },
+      null,
+      {
+        "zh": "「ともなると」是“一到……的地步”，不能对照两个人。",
+        "en": "「ともなると」 is \"once it comes to …\"; it can't contrast two people."
+      }
+    ]
+  },
+  {
+    "id": "n1-l91-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#1"
+    ],
+    "difficulty": 2,
+    "stem": "隣の家の子どもたちは、会うたびに元気よく挨拶してくれる。それ（　）、うちの息子は近所の人に会っても目も合わせない。",
+    "options": [
+      "にひきかえ",
+      "ばかりか",
+      "と相まって",
+      "に則り"
+    ],
+    "answer": 0,
+    "full": "隣の家の子どもたちは、会うたびに元気よく挨拶してくれる。それにひきかえ、うちの息子は近所の人に会っても目も合わせない。",
+    "tr": {
+      "zh": "邻居家的孩子们每次见面都精神十足地向我打招呼。与此相反，我家儿子碰到邻居连眼都不对一下。",
+      "en": "The children next door greet me cheerfully every time we meet. My son, by contrast, won't even look the neighbours in the eye."
+    },
+    "why": {
+      "zh": "线索：空格前是「それ」，指前一句邻居孩子的好表现；后一句是自家儿子正相反的样子。\n规则：句首「それにひきかえ、〜」＝与此相反，承接前一句，把性质相反的两件事对照，常带说话人的不满或感叹。",
+      "en": "Clue: Before the blank is 「それ」, pointing back to the neighbours' children in the previous sentence; the next sentence shows one's own son doing the opposite.\nRule: Sentence-initial 「それにひきかえ、〜」 = by contrast, picking up the previous sentence and setting two opposite things side by side, often with displeasure or a sigh."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「そればかりか」是“不仅如此（还）”，用于递进，而后句与前句是相反的对照。",
+        "en": "「そればかりか」 (what's more) adds to the previous point; the next sentence is the opposite."
+      },
+      {
+        "zh": "「それと相まって」表示与之结合产生结果，邻居孩子的礼貌不会造成儿子不打招呼。",
+        "en": "「それと相まって」 means combining to produce a result; the neighbours' politeness doesn't cause this."
+      },
+      {
+        "zh": "「に則り」前面要接规则、传统等规范，「それに則り」意思不通。",
+        "en": "「に則り」 needs a rule or tradition before it; 「それに則り」 doesn't fit."
+      }
+    ]
+  },
+  {
+    "id": "n1-l91-003",
+    "type": "narabe",
+    "refs": [
+      "lesson91#1"
+    ],
+    "difficulty": 2,
+    "stem": "[_] [_] [★] [_] 、弟は黙々と家業を手伝っている。",
+    "options": [
+      "口ばかりで",
+      "兄に",
+      "何もしない",
+      "ひきかえ"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "full": "口ばかりで何もしない兄にひきかえ、弟は黙々と家業を手伝っている。",
+    "tr": {
+      "zh": "和光说不做的哥哥相反，弟弟默默地帮着家里干活。",
+      "en": "Unlike his brother, who is all talk and does nothing, the younger son quietly helps with the family business."
+    },
+    "why": {
+      "zh": "线索：「ひきかえ」前要有「に」，组成「〜にひきかえ」；逗号后的「弟は」和选项「兄に」正好成对。\n怎么排：先拼「兄に＋ひきかえ」；「口ばかりで何もしない」是修饰「兄」的定语，放在「兄に」前面，其中「口ばかりで」用「で」连到「何もしない」。顺序：口ばかりで → 何もしない → 兄に → ひきかえ，★ 是「兄に」。\n容易错：把「口ばかりで何もしない」放在「にひきかえ」后面。它描述的是哥哥，要放在「兄」前面；逗号后面才是弟弟的情况。",
+      "en": "Clue: 「ひきかえ」 needs 「に」 before it to make 「〜にひきかえ」, and 「弟は」 after the comma pairs with the piece 「兄に」.\nOrder: Build 「兄に ＋ ひきかえ」 first; 「口ばかりで何もしない」 describes 「兄」 and goes before 「兄に」, with 「口ばかりで」 linking through 「で」 to 「何もしない」: 口ばかりで → 何もしない → 兄に → ひきかえ. The ★ is 「兄に」.\nTrap: Putting 「口ばかりで何もしない」 after 「にひきかえ」. It describes the older brother, so it goes before 「兄」; the younger brother comes after the comma."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l91-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#2"
+    ],
+    "difficulty": 1,
+    "stem": "市民の安全を守るべき警察官（　）、飲酒運転で事故を起こすとは信じられない。",
+    "options": [
+      "たるもの",
+      "ともなると",
+      "にしては",
+      "ともあろう者が"
+    ],
+    "answer": 3,
+    "full": "市民の安全を守るべき警察官ともあろう者が、飲酒運転で事故を起こすとは信じられない。",
+    "tr": {
+      "zh": "堂堂应该守护市民安全的警察，竟然酒后驾车出了事故，真令人难以置信。",
+      "en": "That a police officer, of all people, whose job is to keep citizens safe, should cause an accident while drink-driving is unbelievable."
+    },
+    "why": {
+      "zh": "线索：前面是「市民の安全を守るべき警察官」，是受人信赖的身份；后面是酒驾出事，句尾「とは信じられない」。\n规则：「名词＋ともあろう者が」＝堂堂……竟然……：本应作表率的身份做了不相称的坏事；后项是已发生的具体事，常以「とは」「なんて」表示惊讶批评。",
+      "en": "Clue: Before the blank is 「市民の安全を守るべき警察官」, a trusted role; after it, a drink-driving accident and 「とは信じられない」.\nRule: Noun ＋ 「ともあろう者が」 = for a … of all people to…: someone whose role should set an example does something unworthy of it. The second half is a specific thing that happened, often ending in 「とは」「なんて」 for shock and criticism."
+    },
+    "wrong": [
+      {
+        "zh": "「たるもの」讲身份应有的规范，后接「べきだ」等，不用于批评已经发生的具体事件。",
+        "en": "「たるもの」 states the norm for a role (with 「べきだ」), not criticism of a specific incident."
+      },
+      {
+        "zh": "「ともなると」讲到了某个地位后的一般规律，不带批评，后面也不会接「とは信じられない」。",
+        "en": "「ともなると」 states a general rule at a certain level, without criticism."
+      },
+      {
+        "zh": "「にしては」是“就……而言（出乎意料）”，评价结果与预期不符，不用来对身份不相称的坏事表示惊讶批评。",
+        "en": "「にしては」 (for a …) judges a result against expectations; it doesn't express shock at misconduct by someone in a trusted role."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l91-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#2"
+    ],
+    "difficulty": 2,
+    "stem": "一国の首相ともあろう人が、記者の前であんな軽率な発言を（　）。",
+    "options": [
+      "すべきだ",
+      "するとは",
+      "するものだ",
+      "してもいい"
+    ],
+    "answer": 1,
+    "full": "一国の首相ともあろう人が、記者の前であんな軽率な発言をするとは。",
+    "tr": {
+      "zh": "堂堂一国首相，竟然在记者面前说出那么轻率的话。",
+      "en": "To think that the prime minister of a country should make such careless remarks in front of reporters!"
+    },
+    "why": {
+      "zh": "线索：主语是「一国の首相ともあろう人が」，后面是「あんな軽率な発言」，句子要以惊讶、批评收尾。\n规则：「ともあろう人が」后面接与身份不相称的具体行为，句尾常用「〜とは」；后面的「信じられない」「あきれる」可以省略，只留下惊讶的语气。",
+      "en": "Clue: The subject is 「一国の首相ともあろう人が」, followed by 「あんな軽率な発言」; the sentence should close on shock or criticism.\nRule: 「ともあろう人が」 is followed by a specific act unworthy of the role, often ending in 「〜とは」; the 「信じられない」 or 「あきれる」 after it can be left out, leaving just the tone of disbelief."
+    },
+    "wrong": [
+      {
+        "zh": "「ともあろう人が」后面是与身份不相称的事，“应该发表轻率的言论”自相矛盾。",
+        "en": "After 「ともあろう人が」 comes something unworthy; \"should make careless remarks\" is self-contradictory."
+      },
+      null,
+      {
+        "zh": "「ものだ」讲一般道理，而这里批评的是已经发生的具体发言。",
+        "en": "「ものだ」 states a general truth; here a specific remark is being criticised."
+      },
+      {
+        "zh": "「してもいい」是许可，与「ともあろう」的批评语气相反。",
+        "en": "「してもいい」 grants permission — the opposite of the criticism in 「ともあろう」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l91-006",
+    "type": "narabe",
+    "refs": [
+      "lesson91#2"
+    ],
+    "difficulty": 2,
+    "stem": "[_] [_] [_] [★] 患者の個人情報をネットに書き込むとは、言語道断だ。",
+    "options": [
+      "あろう者が",
+      "預かる",
+      "人の命を",
+      "医師とも"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "人の命を預かる医師ともあろう者が患者の個人情報をネットに書き込むとは、言語道断だ。",
+    "tr": {
+      "zh": "堂堂掌管人命的医生，竟然把患者的个人信息写到网上，简直岂有此理。",
+      "en": "For a doctor, entrusted with people's lives, to post a patient's personal details online is outrageous."
+    },
+    "why": {
+      "zh": "线索：「医師とも」和「あろう者が」拼起来是「医師ともあろう者が」；句尾「〜とは、言語道断だ」是批评。\n怎么排：先拼「医師とも＋あろう者が」；「人の命を預かる」是修饰「医師」的定语，「人の命を」是「預かる」的宾语，放在最前面。顺序：人の命を → 預かる → 医師とも → あろう者が，★ 是「あろう者が」。\n容易错：把「人の命を預かる」放在「あろう者が」后面。它说明是什么样的医生，要放在「医師」前面；「が」后面接的是他做的事「患者の個人情報を…」。",
+      "en": "Clue: 「医師とも」 and 「あろう者が」 together make 「医師ともあろう者が」, and the ending 「〜とは、言語道断だ」 is a condemnation.\nOrder: Build 「医師とも ＋ あろう者が」 first; 「人の命を預かる」 describes 「医師」, with 「人の命を」 as the object of 「預かる」, so it goes in front: 人の命を → 預かる → 医師とも → あろう者が. The ★ is 「あろう者が」.\nTrap: Putting 「人の命を預かる」 after 「あろう者が」. It says what kind of doctor, so it goes before 「医師」; after 「が」 comes what he did, 「患者の個人情報を…」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l91-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#3",
+      "lesson91#2"
+    ],
+    "difficulty": 1,
+    "stem": "裁判官（　）、いかなる圧力にも屈することなく、公正な判断を下さなければならない。",
+    "options": [
+      "ともあろう者が",
+      "たるもの",
+      "ではあるまいし",
+      "にひきかえ"
+    ],
+    "answer": 1,
+    "full": "裁判官たるもの、いかなる圧力にも屈することなく、公正な判断を下さなければならない。",
+    "tr": {
+      "zh": "身为法官，就必须不屈服于任何压力，做出公正的判决。",
+      "en": "Anyone who is a judge must give fair judgements without yielding to any pressure."
+    },
+    "why": {
+      "zh": "线索：后半句以「なければならない」结尾，讲法官应有的态度，不是已发生的事。\n规则：「名词＋たるもの、〜べきだ／なければならない」＝身为……就应该……，陈述某种身份应有的规范，语气庄重。",
+      "en": "Clue: The second half ends in 「なければならない」: how a judge ought to act, not something that already happened.\nRule: Noun ＋ 「たるもの、〜べきだ／なければならない」 = anyone who is a … should…, stating the norm for a role, in a solemn tone."
+    },
+    "wrong": [
+      {
+        "zh": "「ともあろう者が」批评已经发生的不相称行为，不能接「なければならない」这种规范。",
+        "en": "「ともあろう者が」 criticises a specific unworthy act; it can't lead to 「なければならない」."
+      },
+      null,
+      {
+        "zh": "「ではあるまいし」是“又不是……”，而主语正是法官，意思相反。",
+        "en": "「ではあるまいし」 is \"it's not as if you were …\", but the subject is a judge."
+      },
+      {
+        "zh": "「にひきかえ」对照两件相反的事，这里没有对照的对象。",
+        "en": "「にひきかえ」 contrasts two opposite things; there's nothing to contrast here."
+      }
+    ]
+  },
+  {
+    "id": "n1-l91-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#3"
+    ],
+    "difficulty": 2,
+    "stem": "彼の振る舞いは、一国の代表（　）人物にふさわしいものではなかった。",
+    "options": [
+      "たる",
+      "たるもの",
+      "ごとき",
+      "めいた"
+    ],
+    "answer": 0,
+    "full": "彼の振る舞いは、一国の代表たる人物にふさわしいものではなかった。",
+    "tr": {
+      "zh": "他的举止与一国代表的身份很不相称。",
+      "en": "His behaviour was not befitting a person who represents a nation."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「一国の代表」，后面直接接名词「人物」，句子里还有「ふさわしい」。\n规则：「名词A＋たる＋名词B」＝「AであるB」（身为A的B），书面语；常和「ふさわしい」连用：「代表たるにふさわしい」。",
+      "en": "Clue: Before the blank is the noun 「一国の代表」, right after it the noun 「人物」, and the sentence has 「ふさわしい」.\nRule: Noun A ＋ 「たる」 ＋ noun B = 「AであるB」 (a B who is A), written style, often with 「ふさわしい」: 「代表たるにふさわしい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たるもの」后面接逗号和规范句，不能直接修饰名词「人物」。",
+        "en": "「たるもの」 is followed by a comma and a norm; it can't modify the noun 「人物」."
+      },
+      {
+        "zh": "名词＋「ごとき」带轻视，和「ふさわしい」所要求的崇高身份矛盾。",
+        "en": "Noun ＋ 「ごとき」 is contemptuous, clashing with the high status 「ふさわしい」 implies."
+      },
+      {
+        "zh": "「めいた」接「謎」「冗談」「皮肉」等名词，表示“有……的气息”，「代表めいた」不成立。",
+        "en": "「めいた」 (after nouns like 「謎」「冗談」「皮肉」) means \"having a touch of…\"; 「代表めいた人物」 doesn't work here."
+      }
+    ]
+  },
+  {
+    "id": "n1-l91-009",
+    "type": "narabe",
+    "refs": [
+      "lesson91#3"
+    ],
+    "difficulty": 2,
+    "stem": "[★] [_] [_] [_] 、生徒の前で他人の悪口を言うべきではない。",
+    "options": [
+      "教師",
+      "導く",
+      "たるもの",
+      "子どもを"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "子どもを導く教師たるもの、生徒の前で他人の悪口を言うべきではない。",
+    "tr": {
+      "zh": "身为引导孩子的教师，不应该在学生面前说别人的坏话。",
+      "en": "Anyone who is a teacher, guiding children, should never speak ill of others in front of students."
+    },
+    "why": {
+      "zh": "线索：「教師」和「たるもの」拼成「教師たるもの」；句尾「言うべきではない」是规范，正是「たるもの」要的后项。\n怎么排：先拼「教師＋たるもの」；「子どもを導く」是修饰「教師」的定语，「子どもを」是「導く」的宾语，放在最前面。顺序：子どもを → 導く → 教師 → たるもの，★ 是「子どもを」。\n容易错：把「たるもの」放在「教師」前面。「たるもの」接在名词后面，「教師たるもの」之后才是逗号和规范句。",
+      "en": "Clue: 「教師」 and 「たるもの」 make 「教師たるもの」, and the ending 「言うべきではない」 is a norm, just what 「たるもの」 leads to.\nOrder: Build 「教師 ＋ たるもの」 first; 「子どもを導く」 describes 「教師」, with 「子どもを」 as the object of 「導く」, so it goes first: 子どもを → 導く → 教師 → たるもの. The ★ is 「子どもを」.\nTrap: Putting 「たるもの」 before 「教師」. 「たるもの」 follows the noun, and only after 「教師たるもの」 come the comma and the norm."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l91-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#4"
+    ],
+    "difficulty": 1,
+    "stem": "もう十年もこの仕事をしているんだろう。新人（　）、こんな基本的なミスをしてどうするんだ。",
+    "options": [
+      "のくせに",
+      "にひきかえ",
+      "たるもの",
+      "じゃあるまいし"
+    ],
+    "answer": 3,
+    "full": "もう十年もこの仕事をしているんだろう。新人じゃあるまいし、こんな基本的なミスをしてどうするんだ。",
+    "tr": {
+      "zh": "你干这份工作都十年了吧。又不是新人，犯这种低级错误像什么话。",
+      "en": "You've been doing this job for ten years, haven't you? You're not a newcomer — how could you make such a basic mistake?"
+    },
+    "why": {
+      "zh": "线索：前一句「もう十年もこの仕事をしているんだろう」说明对方根本不是新人；后面是责备「どうするんだ」。\n规则：「名词＋じゃあるまいし」＝又不是……：先举一个明显不符合事实的身份，再据此责备或劝告；是「ではあるまいし」的口语说法。",
+      "en": "Clue: The previous sentence, 「もう十年もこの仕事をしているんだろう」, shows the listener is anything but a newcomer; then comes the rebuke 「どうするんだ」.\nRule: Noun ＋ 「じゃあるまいし」 = it's not as if you were…: name a role that plainly isn't true, then scold or advise on that basis; it is the spoken form of 「ではあるまいし」."
+    },
+    "wrong": [
+      {
+        "zh": "「くせに」的前提A是事实，而对方已经干了十年，并不是新人。",
+        "en": "With 「くせに」, A is true — but the listener has ten years' experience, not a newcomer."
+      },
+      {
+        "zh": "「にひきかえ」对照两个性质相反的人或事，这里没有和新人对照的对象。",
+        "en": "「にひきかえ」 contrasts two opposite people or things; there's no such pair here."
+      },
+      {
+        "zh": "「新人たるもの」讲新人应有的规范，而对方并不是新人。",
+        "en": "「新人たるもの」 states a newcomer's duty, but the listener isn't one."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l91-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#4"
+    ],
+    "difficulty": 2,
+    "stem": "宇宙旅行に行くわけではあるまいし、（　）。",
+    "options": [
+      "彼は大きなスーツケースを三つも用意した",
+      "出発は来週の月曜日だ",
+      "そんなに大きな荷物はいらないだろう",
+      "旅の準備は楽しいものだ"
+    ],
+    "answer": 2,
+    "full": "宇宙旅行に行くわけではあるまいし、そんなに大きな荷物はいらないだろう。",
+    "tr": {
+      "zh": "又不是去太空旅行，用不着那么大的行李吧。",
+      "en": "It's not as if you're going to space — you don't need that much luggage."
+    },
+    "why": {
+      "zh": "线索：前半句是「宇宙旅行に行くわけではあるまいし」，先举一个明显不是事实的夸张情况。\n规则：「动词普通形＋わけではあるまいし」＝又不是……，后项是说话人据此提出的判断、劝告或批评（「〜なくてもいい」「〜だろう」）。",
+      "en": "Clue: The first half, 「宇宙旅行に行くわけではあるまいし」, sets up an exaggerated situation that plainly isn't true.\nRule: Plain verb ＋ 「わけではあるまいし」 = it's not as if…, followed by the speaker's judgement, advice or criticism based on that (「〜なくてもいい」「〜だろう」)."
+    },
+    "wrong": [
+      {
+        "zh": "“他准备了三个大行李箱”只是客观叙述；后项必须是说话人的主张（劝告、批评、判断）。",
+        "en": "\"He packed three big suitcases\" is a neutral report; the second half must be the speaker's own view (advice, criticism)."
+      },
+      {
+        "zh": "单纯叙述出发日期，不是基于“又不是去太空”提出的主张。",
+        "en": "Just stating the departure date isn't a conclusion drawn from \"it's not a space trip\"."
+      },
+      null,
+      {
+        "zh": "“准备旅行很开心”与“又不是去太空旅行”之间没有逻辑关系。",
+        "en": "\"Packing is fun\" doesn't follow from \"it's not as if you're going to space\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-l91-012",
+    "type": "narabe",
+    "refs": [
+      "lesson91#4"
+    ],
+    "difficulty": 2,
+    "stem": "[_] [★] [_] [_] 、来年のことなんて誰にも分からないよ。",
+    "options": [
+      "わけじゃ",
+      "あるまいし",
+      "見える",
+      "未来が"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "full": "未来が見えるわけじゃあるまいし、来年のことなんて誰にも分からないよ。",
+    "tr": {
+      "zh": "又不是能看见未来，明年的事谁也不知道啊。",
+      "en": "It's not as if anyone can see the future — nobody knows what next year will bring."
+    },
+    "why": {
+      "zh": "线索：「わけじゃ」和「あるまいし」拼成「わけじゃあるまいし」（又不是……），后面接说话人的判断。\n怎么排：先拼「わけじゃ＋あるまいし」，前面接动词「見える」；「未来が」是「見える」的主语。顺序：未来が → 見える → わけじゃ → あるまいし，★ 是「見える」。\n容易错：把「見える」直接接「あるまいし」。名词才直接接「じゃあるまいし」（「神様じゃあるまいし」），动词要先加「わけ」（或「の」）。",
+      "en": "Clue: 「わけじゃ」 and 「あるまいし」 make 「わけじゃあるまいし」 (it's not as if…), followed by the speaker's judgement.\nOrder: Build 「わけじゃ ＋ あるまいし」 first, with the verb 「見える」 before it; 「未来が」 is the subject of 「見える」: 未来が → 見える → わけじゃ → あるまいし. The ★ is 「見える」.\nTrap: Attaching 「見える」 straight to 「あるまいし」. A noun takes 「じゃあるまいし」 directly (「神様じゃあるまいし」); a verb first needs 「わけ」 (or 「の」)."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l91-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#5"
+    ],
+    "difficulty": 2,
+    "stem": "ビザ要件の緩和に円安（　）、今年の外国人観光客の数は過去最高を記録した。",
+    "options": [
+      "も相まって",
+      "に則って",
+      "にひきかえ",
+      "をもって"
+    ],
+    "answer": 0,
+    "full": "ビザ要件の緩和に円安も相まって、今年の外国人観光客の数は過去最高を記録した。",
+    "tr": {
+      "zh": "签证条件放宽，再加上日元贬值，今年的外国游客人数创下了历史新高。",
+      "en": "Eased visa requirements, coupled with the weak yen, brought a record number of foreign tourists this year."
+    },
+    "why": {
+      "zh": "线索：前面是「ビザ要件の緩和に円安」，两个因素用「に」串起来；后面是结果「過去最高を記録した」。\n规则：「名词Aに名词Bも相まって」＝A再加上B，两个因素共同作用，产生后面的结果；新闻里很常见。",
+      "en": "Clue: Before the blank, 「ビザ要件の緩和に円安」 strings two factors together with 「に」; after it comes the result, 「過去最高を記録した」.\nRule: Noun A ＋ 「に」 ＋ noun B ＋ 「も相まって」 = A, coupled with B: two factors work together and produce the result that follows; very common in the news."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に則って」前面要接法律、规则等规范，「円安に則って」意思不通。",
+        "en": "「に則って」 needs a rule or law; 「円安に則って」 makes no sense."
+      },
+      {
+        "zh": "「にひきかえ」对照两件相反的事，签证放宽和日元贬值并不相反，而是共同起作用。",
+        "en": "「にひきかえ」 contrasts opposites; easier visas and a weak yen work together."
+      },
+      {
+        "zh": "「をもって」表示手段或截止时间，「円安をもって」不能表示两个因素叠加。",
+        "en": "「をもって」 marks means or a cut-off date; it can't add a second factor."
+      }
+    ]
+  },
+  {
+    "id": "n1-l91-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#5"
+    ],
+    "difficulty": 2,
+    "stem": "美しい景観と豊かな食文化が（　）、この町は国内外から多くの観光客を引きつけている。",
+    "options": [
+      "相次いで",
+      "伴って",
+      "加えて",
+      "相まって"
+    ],
+    "answer": 3,
+    "full": "美しい景観と豊かな食文化が相まって、この町は国内外から多くの観光客を引きつけている。",
+    "tr": {
+      "zh": "美丽的景观加上丰富的饮食文化，使这座小镇吸引了大量国内外游客。",
+      "en": "Its beautiful scenery and rich food culture together draw many tourists to this town from home and abroad."
+    },
+    "why": {
+      "zh": "线索：前面是「AとBが」（「美しい景観と豊かな食文化が」），后面是结果「多くの観光客を引きつけている」。\n规则：「名词AとBが相まって」＝A和B相互结合、效果叠加，产生后面的结果；结合的是事物、特质，不是做事的人。\n辨析：「加えて」只是把一样东西加到另一样上；要表示两者结合、合力产生结果，用「相まって」。",
+      "en": "Clue: Before the blank is 「AとBが」 (「美しい景観と豊かな食文化が」), and after it the result, 「多くの観光客を引きつけている」.\nRule: 「AとBが相まって」 = A and B combine and reinforce each other, producing the result that follows; what combines are things or qualities, not people doing something.\nContrast: 「加えて」 just adds one thing to another; for two things combining to produce a result, it's 「相まって」."
+    },
+    "wrong": [
+      {
+        "zh": "「相次いで」是“接连发生”，景观和饮食文化不是接连发生的事件。",
+        "en": "「相次いで」 (one after another) is for events; scenery and food culture aren't events."
+      },
+      {
+        "zh": "「伴う」是“随之而来、（与……）相称”（「言葉と行動が伴わない」），不表示两种因素合力产生结果，这里不能用。",
+        "en": "「伴う」 means \"come with / match\" (「言葉と行動が伴わない」); it doesn't express two factors combining to produce a result, so it doesn't fit here."
+      },
+      {
+        "zh": "「加えて」用「AにBを加えて」或「Aに加えて」，「AとBが加えて」接续不对。",
+        "en": "「加えて」 is 「Aに加えて」; 「AとBが加えて」 is the wrong construction."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l91-015",
+    "type": "narabe",
+    "refs": [
+      "lesson91#5"
+    ],
+    "difficulty": 2,
+    "stem": "彼の誠実な [_] [_] [★] [_] 、顧客から厚い信頼を得ている。",
+    "options": [
+      "人柄は",
+      "技術と",
+      "相まって",
+      "高い"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "full": "彼の誠実な人柄は高い技術と相まって、顧客から厚い信頼を得ている。",
+    "tr": {
+      "zh": "他诚实的为人加上高超的技术，赢得了客户的深厚信赖。",
+      "en": "His honest character, combined with his high level of skill, has earned him his clients' deep trust."
+    },
+    "why": {
+      "zh": "线索：选项有「技術と」和「相まって」，是「AはBと相まって」；后面「厚い信頼を得ている」是结果。\n怎么排：「誠実な」后面接名词「人柄は」，作话题A；「高い」修饰「技術」，「高い技術と」再接「相まって」。顺序：人柄は → 高い → 技術と → 相まって，★ 是「技術と」。\n容易错：让「誠実な」去修饰「技術」。「誠実」说的是人品，「誠実な人柄」「高い技術」才搭配，所以「人柄は」紧跟在「誠実な」后面。",
+      "en": "Clue: 「技術と」 and 「相まって」 point to 「AはBと相まって」, and 「厚い信頼を得ている」 after it is the result.\nOrder: 「誠実な」 takes the noun 「人柄は」, topic A; 「高い」 modifies 「技術」, and 「高い技術と」 is followed by 「相まって」: 人柄は → 高い → 技術と → 相まって. The ★ is 「技術と」.\nTrap: Letting 「誠実な」 modify 「技術」. 「誠実」 is about character: the pairs are 「誠実な人柄」 and 「高い技術」, so 「人柄は」 follows 「誠実な」 directly."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l91-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#6"
+    ],
+    "difficulty": 1,
+    "stem": "事故の責任の所在については、法律（　）厳正に判断されるべきだ。",
+    "options": [
+      "に先立って",
+      "に則って",
+      "にひきかえ",
+      "と相まって"
+    ],
+    "answer": 1,
+    "full": "事故の責任の所在については、法律に則って厳正に判断されるべきだ。",
+    "tr": {
+      "zh": "关于事故责任的归属，应当依照法律严格判断。",
+      "en": "Responsibility for the accident should be judged strictly in accordance with the law."
+    },
+    "why": {
+      "zh": "线索：空格前是「法律」，后面是「厳正に判断されるべきだ」：以法律这一既定规范为标准来判断。\n规则：「名词＋に則って」＝遵照……，前面是法律、规则、传统、惯例等成文或公认的规范；语气郑重，多用于公文、新闻。",
+      "en": "Clue: Before the blank is 「法律」, after it 「厳正に判断されるべきだ」: judging by the law, an established norm.\nRule: Noun ＋ 「に則って」 = in accordance with…, after a written or recognised norm such as a law, rule, tradition or custom; formal, common in official texts and the news."
+    },
+    "wrong": [
+      {
+        "zh": "「に先立って」是“在……之前”，「法律に先立って判断」意思不通。",
+        "en": "「に先立って」 (prior to) makes no sense with 「法律」."
+      },
+      null,
+      {
+        "zh": "「にひきかえ」对照两件相反的事，这里没有对照。",
+        "en": "「にひきかえ」 contrasts two opposites; there's no contrast here."
+      },
+      {
+        "zh": "「と相まって」是两个因素叠加产生结果，「判断されるべきだ」是主张，不是结果。",
+        "en": "「と相まって」 combines factors into a result; 「判断されるべきだ」 is a demand, not a result."
+      }
+    ]
+  },
+  {
+    "id": "n1-l91-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#6"
+    ],
+    "difficulty": 2,
+    "stem": "過去十年分の気象データ（　）、市は新たな防災計画を策定した。",
+    "options": [
+      "に則って",
+      "にひきかえ",
+      "に基づいて",
+      "と相まって"
+    ],
+    "answer": 2,
+    "full": "過去十年分の気象データに基づいて、市は新たな防災計画を策定した。",
+    "tr": {
+      "zh": "市政府以过去十年的气象数据为依据，制定了新的防灾计划。",
+      "en": "Based on ten years of weather data, the city drew up a new disaster-prevention plan."
+    },
+    "why": {
+      "zh": "线索：空格前是「過去十年分の気象データ」，是数据、事实，后面是制定计划。\n规则：「名词＋に基づいて」＝以……为依据，前面是数据、事实、经验等，以此为基础做判断或定计划。",
+      "en": "Clue: Before the blank is 「過去十年分の気象データ」, data and facts; after it, a plan being drawn up.\nRule: Noun ＋ 「に基づいて」 = based on…, after data, facts or experience used as the ground for a judgement or plan."
+    },
+    "wrong": [
+      {
+        "zh": "「に則って」前面是法律、规则、传统等规范；数据是判断的依据，不是要遵照的规范。",
+        "en": "「に則って」 needs a norm (law, rule, tradition); data is a basis, not a norm to follow."
+      },
+      {
+        "zh": "「にひきかえ」对照两件相反的事，数据和计划不构成对照。",
+        "en": "「にひきかえ」 contrasts opposites; data and a plan aren't a contrast."
+      },
+      null,
+      {
+        "zh": "「と相まって」是两个事物、条件相互作用产生结果，句中没有和气象数据共同起作用的另一个因素。",
+        "en": "「と相まって」 is two factors acting together to produce a result; nothing here works together with the weather data."
+      }
+    ]
+  },
+  {
+    "id": "n1-l91-018",
+    "type": "narabe",
+    "refs": [
+      "lesson91#6"
+    ],
+    "difficulty": 2,
+    "stem": "選挙は法律で [_] [_] [★] [_] なければならない。",
+    "options": [
+      "行われ",
+      "定められた",
+      "則って",
+      "規則に"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "選挙は法律で定められた規則に則って行われなければならない。",
+    "tr": {
+      "zh": "选举必须依照法律规定的规则进行。",
+      "en": "Elections must be conducted in accordance with the rules laid down by law."
+    },
+    "why": {
+      "zh": "线索：「規則に」和「則って」拼成「規則に則って」（遵照规则）；句尾「なければならない」前要接「行われ」。\n怎么排：「法律で」后接「定められた」，修饰名词「規則」；「規則に＋則って」再修饰「行われ」，「行われ」接句尾「なければならない」。顺序：定められた → 規則に → 則って → 行われ，★ 是「則って」。\n容易错：把「定められた」放在「規則に則って」后面。「法律で定められた」说明是什么样的规则，修饰语要放在名词「規則」前面。",
+      "en": "Clue: 「規則に」 and 「則って」 make 「規則に則って」 (following the rules), and 「なければならない」 at the end needs 「行われ」 before it.\nOrder: 「法律で」 takes 「定められた」, which modifies the noun 「規則」; 「規則に ＋ 則って」 then modifies 「行われ」, which joins 「なければならない」: 定められた → 規則に → 則って → 行われ. The ★ is 「則って」.\nTrap: Putting 「定められた」 after 「規則に則って」. 「法律で定められた」 says what kind of rules, so it goes before the noun 「規則」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l91-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#3"
+    ],
+    "difficulty": 3,
+    "stem": "報道に携わる者たるもの、いかなる圧力を受けようとも、事実を曲げて伝えることだけは（　）。",
+    "options": [
+      "あっても差し支えあるまい",
+      "あるに越したことはない",
+      "ないとも限らないだろう",
+      "あってはならないのである"
+    ],
+    "answer": 3,
+    "full": "報道に携わる者たるもの、いかなる圧力を受けようとも、事実を曲げて伝えることだけはあってはならないのである。",
+    "tr": {
+      "zh": "作为从事新闻报道的人，无论受到怎样的压力，唯有歪曲事实进行报道是绝对不可以的。",
+      "en": "Anyone engaged in journalism, whatever pressure they come under, must never be found distorting the facts in their reporting."
+    },
+    "why": {
+      "zh": "线索：「〜たるもの」（作为……的人）后面要接这种身份应有的态度或义务；「〜だけは」又强调唯独这一点。\n规则：「名词＋たるもの（は）」＝身为……就应该……，后面常是「〜べきだ」「〜てはならない」「〜なければならない」。",
+      "en": "Clue: 「〜たるもの」 (anyone who is a …) must lead to the attitude or duty that goes with the role, and 「〜だけは」 stresses this one thing above all.\nRule: noun + 「たるもの（は）」 = one who is a … should …; typically followed by 「〜べきだ」「〜てはならない」「〜なければならない」."
+    },
+    "wrong": [
+      {
+        "zh": "「あっても差し支えあるまい」是“有也无妨吧”，和「たるもの」要求的职业操守相反。",
+        "en": "「あっても差し支えあるまい」 means \"it would probably do no harm\", the reverse of the professional duty 「たるもの」 calls for."
+      },
+      {
+        "zh": "「〜に越したことはない」是“最好……”，变成“歪曲事实最好”，意思反了。",
+        "en": "「〜に越したことはない」 means \"it is best to …\", giving \"it is best to distort the facts\" — the reverse."
+      },
+      {
+        "zh": "「〜ないとも限らない」是“说不定会……”，只是推测可能性，不是「たるもの」后面该有的义务，也和「だけは」不搭。",
+        "en": "「〜ないとも限らない」 means \"it may well …\", a guess about possibility, not the obligation that follows 「たるもの」; it also clashes with 「だけは」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l91-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#5"
+    ],
+    "difficulty": 2,
+    "stem": "急速な円安の進行は、原材料価格の世界的な高騰（　）、中小企業の経営を一段と圧迫している。",
+    "options": [
+      "と相まって",
+      "にひきかえ",
+      "に則って",
+      "をよそに"
+    ],
+    "answer": 0,
+    "full": "急速な円安の進行は、原材料価格の世界的な高騰と相まって、中小企業の経営を一段と圧迫している。",
+    "tr": {
+      "zh": "日元急速贬值的加剧，加上原材料价格在全球范围内的上涨，使中小企业的经营进一步受到挤压。",
+      "en": "The yen's rapid slide, combined with the worldwide surge in raw-material prices, is squeezing small and medium-sized businesses still harder."
+    },
+    "why": {
+      "zh": "线索：「円安の進行」和「原材料価格の高騰」是两个同方向的因素，后面的「一段と圧迫している」是它们共同造成的结果。\n规则：「名词＋と相まって」＝与……相结合、再加上……，两个因素互相作用，使结果更加明显。",
+      "en": "Clue: 「円安の進行」 and 「原材料価格の高騰」 are two factors pulling the same way, and 「一段と圧迫している」 is their joint result.\nRule: noun + 「と相まって」 = combined with …; two factors work together to make the result stronger."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「〜にひきかえ」表示两者正好相反，而日元贬值和原材料涨价是同一方向的因素。",
+        "en": "「〜にひきかえ」 sets two opposite things against each other, whereas a weak yen and dearer materials pull the same way."
+      },
+      {
+        "zh": "「〜に則って」是“遵照（规则、惯例）”，前面接「法律」「規則」「伝統」等，不接「高騰」。",
+        "en": "「〜に則って」 means \"in accordance with (rules, custom)\" and follows words like 「法律」「規則」「伝統」, not 「高騰」."
+      },
+      {
+        "zh": "「〜をよそに」是“不顾（担心、反对）”，“日元贬值不顾涨价”说不通，两者是叠加关系。",
+        "en": "「〜をよそに」 means \"ignoring (worries, opposition)\"; \"the weak yen ignores the price surge\" makes no sense — the two add up."
+      }
+    ]
+  }
+]

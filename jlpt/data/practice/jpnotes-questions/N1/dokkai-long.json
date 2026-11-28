@@ -1,0 +1,866 @@
+[
+  {
+    "id": "n1-dk-501",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "翻訳という仕事に長く携わっていると、「この言葉は訳せない」という嘆きをしばしば耳にする。日本語の「もったいない」や「よろしくお願いします」は、外国語に置き換えられない言葉の代表としてよく挙げられる。海外の翻訳者仲間と話していても、どの言語にも似たような「訳せない言葉」の一覧があるらしい。確かに、辞書に載っている訳語を当てはめただけでは、元の言葉が帯びている含みはこぼれ落ちてしまう。しかし私は、だからといって翻訳が不可能だとは考えていない。\nそもそも、一つの言語の中でさえ、言葉の意味は一つに定まっているわけではない。同じ「よろしく」でも、新しい同僚に向けるのと、無理な頼みごとを押しつけるときとでは、まるで響きが違う。「お元気で」も、旅立つ人への餞の言葉にもなれば、もう会うつもりのない相手への、やんわりとした別れの宣告にもなる。私たちは日々、相手や場面に応じて言葉の意味を読み取り、補いながら会話をしている。つまり、理解するという行為そのものが、すでに一種の翻訳なのである。\nそう考えると、翻訳者の仕事は、ある単語に対応する単語を探すことではない。その言葉がその場で何をしているのか、つまり挨拶なのか、遠慮なのか、圧力なのかを見極め、それと同じ働きをする表現を別の言語の中に探すことである。「よろしくお願いします」を一つの決まった訳語で済ませようとすれば、確かに訳せない。だが、場面ごとに「お会いできてうれしいです」とも「助かります」とも訳しうると考えれば、むしろ訳し方はいくらでもある。こう言うと、場面によって訳を変えるのは訳者の勝手な解釈にすぎない、という反論が返ってきそうだ。だが、辞書の訳語を機械的に当てはめることもまた一つの解釈であり、しかも場面を見ようとしないぶん、より粗雑な解釈なのである。\nもちろん、それで何も失われないわけではない。日本語の読者が「よろしく」の一語から感じ取る、これから続く関係への漠然とした期待のようなものまでは、なかなか移せない。翻訳には必ず何かが失われる。ただ、私はその喪失を嘆くより、失われたものが何であるかを自覚することの方が大切だと思っている。何が移せなかったかを知っている翻訳者は、注を付けたり、別の箇所でその含みを補ったりすることができるからだ。むしろ、失ったことにさえ気づかない翻訳こそが、本当の意味で原文を損なっているのだと言えよう。\n「訳せない」という言葉は、多くの場合、二つの言語の違いを言い当てているというより、一語に一語を対応させようとする発想の限界を示しているにすぎない。違いを嘆くのではなく、その違いを手がかりに相手の言葉の世界に分け入っていくこと。翻訳の面白さは、まさにそこにあると私は思う。",
+    "tr": {
+      "zh": "长期从事翻译工作，常常会听到「这个词没法翻译」的感叹。日语的「もったいない」和「よろしくお願いします」，常被举为无法换成外语的词的代表。和海外的译者同行聊天时发现，似乎每种语言都有类似的「没法翻译的词」清单。的确，只套用词典上的译词，原词所带的言外之意就会漏掉。但我并不因此认为翻译是不可能的。\n说到底，即便在同一种语言里，词的意思也并不是固定为一个的。同样是「よろしく」，对新同事说，和硬塞给别人一个无理的请求时说，听起来完全不同。「お元気で」既可以是送给远行之人的赠言，也可以是对不打算再见的人委婉的告别宣告。我们每天都在根据对象和场合解读、补全词语的意思来进行对话。也就是说，理解这一行为本身，已经是一种翻译了。\n这样想来，译者的工作并不是寻找与某个单词对应的单词，而是看清这个词在那个场合起什么作用——是寒暄、是客气，还是施压——再在另一种语言里寻找起同样作用的表达。如果想用一个固定的译词来对付「よろしくお願いします」，那确实译不出来。但如果想到它可以根据场合译成「很高兴见到您」，也可以译成「帮大忙了」，那么译法反而多得很。这么说，大概会有人反驳：根据场合改变译法，不过是译者随意的解读。但机械地套用词典上的译词同样是一种解读，而且因为不肯去看场合，是更粗糙的解读。\n当然，这并不意味着什么都不会丢失。日语读者从「よろしく」一个词中感受到的、对今后关系的那种模糊的期待，就很难移过去。翻译必然会丢失些什么。不过我认为，与其哀叹这种丧失，不如意识到丢失的是什么更重要。因为知道什么没能移过去的译者，可以加注，或在别处补上那层意思。倒不如说，连丢了东西都没察觉的翻译，才是真正损害了原文。\n「没法翻译」这句话，多数情况下与其说是道出了两种语言的差异，不如说只是显示了想用一个词对应一个词这种思路的局限。不是哀叹差异，而是以差异为线索，走进对方语言的世界。我认为翻译的乐趣正在于此。",
+      "en": "When you have worked in translation for a long time, you often hear the lament 'this word can't be translated'. Japanese mottainai and yoroshiku onegai shimasu are regularly cited as prime examples of words with no foreign equivalent. Talking with translator friends abroad, it seems every language has a similar list of 'untranslatable words'. It is true that if you simply plug in the dictionary equivalent, the overtones the original carries slip away. But that does not make me think translation is impossible.\nTo begin with, even within one language a word's meaning is not fixed. The same yoroshiku sounds completely different said to a new colleague and said while pushing an unreasonable request onto someone. O-genki de can be a send-off to someone setting out on a journey, or a gentle announcement of parting to someone you never mean to see again. Every day we read and fill in the meaning of words according to the person and the situation as we talk. In other words, the act of understanding is itself already a kind of translation.\nSeen this way, the translator's job is not to find the word that corresponds to a word. It is to make out what the word is doing in that situation — is it a greeting, a show of reserve, pressure? — and then to look in the other language for an expression that does the same work. Try to settle yoroshiku onegai shimasu with one fixed equivalent and it is indeed untranslatable. But once you see that, depending on the scene, it can be 'pleased to meet you' or 'that would really help', there are, if anything, countless ways to translate it. Say this, and someone is bound to object that changing the translation from scene to scene is merely the translator's arbitrary interpretation. But mechanically applying the dictionary equivalent is an interpretation too — and, since it refuses to look at the scene, a cruder one.\nOf course, that does not mean nothing is lost. The vague expectation about the relationship to come that a Japanese reader senses in the single word yoroshiku is hard to carry over. Something is always lost in translation. But rather than lament the loss, I think it matters more to be aware of what has been lost. A translator who knows what could not be carried over can add a note or make up for that nuance elsewhere. If anything, it is a translation that does not even notice what it has lost that truly damages the original.\nIn most cases, 'it can't be translated' does not so much pin down a difference between two languages as merely reveal the limits of trying to match one word with one word. Not lamenting the difference, but using it as a way into the world of the other language: that, I think, is exactly where the pleasure of translation lies."
+    },
+    "questions": [
+      {
+        "q": "筆者が「理解するという行為そのものが、すでに一種の翻訳なのである」と述べるのはなぜか。",
+        "tr": {
+          "zh": "作者为什么说「理解するという行為そのものが、すでに一種の翻訳なのである」？",
+          "en": "Why does the writer say 「理解するという行為そのものが、すでに一種の翻訳なのである」?"
+        },
+        "options": [
+          "外国語に触れるとき、人は無意識のうちに母語の枠組みに置き換えて意味をつかんでいるから",
+          "同じ言語の話し手どうしでも、相手や状況に合わせて言葉の意味を推し量り、補っているから",
+          "同じ「よろしく」でも相手によって響きが違い、日本人同士でも誤解が生じやすいから",
+          "辞書の訳語を当てはめるだけでは、元の言葉が帯びている含みが抜け落ちてしまうから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「私たちは日々、相手や場面に応じて言葉の意味を読み取り、補いながら会話をしている」\n推理：第二段先说「一つの言語の中でさえ、言葉の意味は一つに定まっているわけではない」，用「よろしく」「お元気で」举例，再用「つまり」收束成“理解即翻译”。「相手や場面に応じて」＝按对象和状况，「読み取り、補い」＝推测并补充意思，说的是同一语言内部。",
+          "en": "Evidence: 「私たちは日々、相手や場面に応じて言葉の意味を読み取り、補いながら会話をしている」.\nReasoning: Paragraph 2 opens with 「一つの言語の中でさえ、言葉の意味は一つに定まっているわけではない」, gives 「よろしく」 and 「お元気で」 as examples, then 「つまり」 wraps it up as \"understanding is translation\". 「相手や場面に応じて」 = according to the person and situation, 「読み取り、補い」 = inferring and filling in meaning, all within one language."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有谈接触外语时换成母语框架的事，说的是同一语言内部的理解。",
+            "en": "The text says nothing about converting into a native-language frame when meeting a foreign language; it is about understanding within one language."
+          },
+          null,
+          {
+            "zh": "「よろしく」随对象响应不同是文中的例子，但笔者没有说日本人之间容易产生误解；理由是人们会解读、补充意思，而不是会误解。",
+            "en": "The 「よろしく」 example is in the text, but the author never says Japanese speakers misunderstand each other; the point is that people read and fill in meaning, not that they get it wrong."
+          },
+          {
+            "zh": "词典译词会漏掉言外之意是第一段讲语言之间翻译的话，不是「理解即翻译」的理由。",
+            "en": "That dictionary equivalents lose overtones is paragraph one, about translating between languages — not the reason understanding counts as translation."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、翻訳者の仕事とはどのようなものか。",
+        "tr": {
+          "zh": "根据作者的说法，译者的工作是怎样的？",
+          "en": "According to the writer, what is a translator's work?"
+        },
+        "options": [
+          "言葉がその場で担っている役割を見定め、それに見合う表現を訳す側の言語に求めること",
+          "一つの単語に対し、場面ごとに使える訳語を辞書から正確に選び出して対応させること",
+          "原文の含みが一つもこぼれないよう、訳文に注を付けて細かく説明を補っていくこと",
+          "読者にわかりやすいよう、原文の言葉の働きよりも訳文の自然さを優先して書き換えること"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「翻訳者の仕事は、ある単語に対応する単語を探すことではない」；「その言葉がその場で何をしているのか、つまり挨拶なのか、遠慮なのか、圧力なのかを見極め、それと同じ働きをする表現を別の言語の中に探すことである」\n推理：「AではなくB」：A（找对应的单词）被否定，B才是笔者的定义。「その場で何をしているのか」「働き」＝在场合中承担的作用，「見極め」＝看准，「別の言語の中に探す」＝到译入语里去找。",
+          "en": "Evidence: 「翻訳者の仕事は、ある単語に対応する単語を探すことではない」; 「その言葉がその場で何をしているのか、つまり挨拶なのか、遠慮なのか、圧力なのかを見極め、それと同じ働きをする表現を別の言語の中に探すことである」.\nReasoning: 「AではなくB」: A (finding a matching word) is rejected; B is the writer's definition. 「その場で何をしているのか」 and 「働き」 = the role the words play there, 「見極め」 = pin down, 「別の言語の中に探す」 = look for it in the target language."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "即使按场合准备多个译词，仍是「ある単語に対応する単語を探すこと」，第三段开头明确否定了这种做法。",
+            "en": "Even with a different equivalent per scene, this is still 「ある単語に対応する単語を探すこと」, which paragraph three explicitly rejects."
+          },
+          {
+            "zh": "加注只是第四段提到的、补救已丢失部分的一种手段；笔者也承认「翻訳には必ず何かが失われる」，并不认为能一点不丢。",
+            "en": "Notes are one remedy for losses (paragraph four), not the job itself; and the author accepts 「翻訳には必ず何かが失われる」, so losing nothing isn't the aim."
+          },
+          {
+            "zh": "笔者的重点正是看清词语的「働き」，并没有主张为了通顺而轻视它、随意改写。",
+            "en": "The author's point is precisely to identify the word's 「働き」; nothing suggests sacrificing it for smoothness."
+          }
+        ]
+      },
+      {
+        "q": "翻訳で失われるものについて、筆者はどのように考えているか。",
+        "tr": {
+          "zh": "关于翻译中失去的东西，作者是怎么想的？",
+          "en": "What does the writer think about what is lost in translation?"
+        },
+        "options": [
+          "場面に応じて訳し分ければ、原文の含みも含めてほとんど失われずに移すことができる",
+          "失われるものが避けられない以上、訳しにくい言葉は原語のまま残しておくべきだ",
+          "何かが失われるのは避けがたいが、何を失ったかを自覚していれば補う手立てはある",
+          "失われたものを惜しみ、嘆く気持ちを持ち続けることが、よい翻訳の出発点になる"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「翻訳には必ず何かが失われる」；「何が移せなかったかを知っている翻訳者は、注を付けたり、別の箇所でその含みを補ったりすることができるからだ」\n推理：第四段开头「もちろん、それで何も失われないわけではない」承认丢失难以避免；「ただ」后是笔者的重点：比起叹息，更要「自覚すること」，因为知道丢了什么，就能加注或在别处补上，即“有补救的办法”。",
+          "en": "Evidence: 「翻訳には必ず何かが失われる」; 「何が移せなかったかを知っている翻訳者は、注を付けたり、別の箇所でその含みを補ったりすることができるからだ」.\nReasoning: Paragraph 4 opens with 「もちろん、それで何も失われないわけではない」, granting that loss can't be avoided; after 「ただ」 comes the writer's point: rather than lament, 「自覚すること」 matters, because knowing what was lost lets you add a note or make it up elsewhere, i.e. there is a remedy."
+        },
+        "wrong": [
+          {
+            "zh": "按场合分别翻译是第三段的主张，但第四段马上说「それで何も失われないわけではない」，如「よろしく」里对今后关系的期待就很难移过去。",
+            "en": "Translating scene by scene is paragraph three's advice, but paragraph four adds 「それで何も失われないわけではない」 — the sense of an ongoing relationship in 「よろしく」 is hard to carry over."
+          },
+          {
+            "zh": "前半「失去不可避免」符合原文，但笔者并没有因此主张保留原词，而是主张找起到同样作用的表达并加以补充。",
+            "en": "The first half matches the text, but the author draws no such conclusion; the advice is to find equivalents and compensate, not leave words untranslated."
+          },
+          null,
+          {
+            "zh": "正相反，笔者说「喪失を嘆くより」意识到丢了什么更重要。",
+            "en": "The opposite: 「喪失を嘆くより」 — being aware of the loss matters more than lamenting it."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "这篇文章中作者最想说的是什么？",
+          "en": "What is the writer's main point in this passage?"
+        },
+        "options": [
+          "日本語には場面によって響きの変わる言葉が多く、他の言語に比べて翻訳がとりわけ難しい",
+          "翻訳の面白さは、二つの言語の違いを正確に言い当て、それを読者に示すことにある",
+          "翻訳では必ず何かが失われるので、原文の含みよりも訳文の読みやすさを優先すべきだ",
+          "「訳せない」という嘆きの多くは、言語の差より、語と語を一対一で結ぼうとする発想から来る"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「「訳せない」という言葉は、多くの場合、二つの言語の違いを言い当てているというより、一語に一語を対応させようとする発想の限界を示しているにすぎない」\n推理：末段回应开头「この言葉は訳せない」的叹息，是全文结论。「AというよりB」把原因从“语言差异”移到“一词对一词的想法”，正确项正是这样。第二、三段（意思随场合变、找同样作用的表达）都在为这个结论铺路。",
+          "en": "Evidence: 「「訳せない」という言葉は、多くの場合、二つの言語の違いを言い当てているというより、一語に一語を対応させようとする発想の限界を示しているにすぎない」.\nReasoning: The last paragraph answers the 「この言葉は訳せない」 lament of the opening and is the conclusion. 「AというよりB」 moves the cause from the difference between languages to the one-word-for-one-word mindset, which is what the right option says. Paragraphs 2 and 3 (meaning shifts with the scene, find an expression doing the same job) build up to it."
+        },
+        "wrong": [
+          {
+            "zh": "笔者没有比较日语和其他语言的难度；第一段说「どの言語にも」都有类似的「不可译词」清单，词义随场合变化对任何语言都成立。",
+            "en": "The author never ranks Japanese as harder; paragraph one says 「どの言語にも」 has such lists, and meaning shifting with the scene holds for any language."
+          },
+          {
+            "zh": "末段说乐趣在于以差异为线索「分け入っていくこと」；「言い当てる」是笔者用来说明「訳せない」这句话并没做到的事。",
+            "en": "The pleasure lies in 「分け入っていくこと」 using the difference as a clue; 「言い当てる」 is what the word 'untranslatable' fails to do."
+          },
+          {
+            "zh": "「必ず何かが失われる」符合原文，但笔者由此得出的是要意识到丢失并补救，而不是放弃言外之意、只顾好读。",
+            "en": "「必ず何かが失われる」 is in the text, but the author concludes that losses should be noticed and made up for, not that nuance should yield to readability."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-502",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "祖父の店は、駅前の商店街のはずれにあった。間口が二間ほどの小さな時計店で、ガラス戸を開けると、壁に掛けられた何十もの時計が、少しずつずれた音で時を刻んでいた。店の奥からは、いつも機械油のかすかなにおいが漂っていた。子どもの私には、それがまるで店じゅうでひそひそと話し合っている声のように聞こえたものだ。\n祖父は無口な人だった。奥の作業台に向かい、片目に拡大鏡をはめて、何時間でも黙って小さな歯車をいじっていた。私が話しかけても、「ああ」とか「うん」とか生返事をするばかりで、顔を上げることはめったになかった。それでも私は、その背中を眺めているのが好きだった。\nある夏、私は祖父に尋ねたことがある。「壊れた時計なんて、新しいのを買えばいいのに、どうしてみんな直しに来るの」。祖父はしばらく手を止めて考えていたが、やがて一つの懐中時計を私の掌にのせた。裏蓋には、かすれた文字で誰かの名前と古い日付が彫られていた。「これはな、時間を知るための道具じゃないんだよ」。祖父が言ったのはそれだけだった。\n当時の私には、その意味がよくわからなかった。時計は時間を知るためのものに決まっている。そう思って首をかしげる私を見て、祖父はかすかに笑い、また作業台に向き直った。\n中学に上がると、私は部活動や友人との付き合いに忙しくなり、次第に店に寄りつかなくなった。たまに顔を出しても、祖父は相変わらず作業台に向かったまま、「来たか」と言うだけだった。高校を出て町を離れてからは、店の前を通ることさえなくなった。あの問いの続きを尋ねる機会は、とうとう訪れなかった。\n祖父が亡くなり、店が閉じられてから、もう二十年になる。片付けの日、作業台の引き出しから、修理を終えたまま持ち主が取りに来なかった時計がいくつも出てきた。どれにも、祖父の几帳面な字で、預かった日付と持ち主の名前を書いた小さな札が結びつけられていた。中には、日付が三十年近くも前のものもあった。持ち主がなぜ取りに来なかったのか、今となっては知るすべもない。それでも、どの時計もきれいに磨かれ、いつ持ち主が現れてもすぐに渡せるよう、柔らかい布にくるまれていた。母は処分しようと言ったが、私はそのうちの一つをもらい受けた。\n今、その時計は私の机の上にある。ねじを巻く者もないまま、針はとうに止まっていて、時間を知る役にはまったく立たない。けれども、ときどき手に取って札の文字を眺めていると、見知らぬ誰かがこの時計とともに過ごした年月や、それを預かった祖父の指先の確かさが、かすかに伝わってくるような気がする。あの夏の祖父の言葉の意味が、今になってようやくわかりかけている。",
+    "tr": {
+      "zh": "祖父的店在站前商店街的尽头。那是一家门面只有两间左右宽的小钟表店，一拉开玻璃门，墙上挂着的几十座钟表就以略微错开的声音嘀嗒走着。店的里间总是飘来淡淡的机油味。在还是孩子的我听来，那就像整个店里的东西在窃窃私语。\n祖父是个沉默寡言的人。他对着里间的工作台，一只眼睛戴着放大镜，可以几个小时一言不发地摆弄小齿轮。我跟他说话，他也只是「啊」「嗯」地随口应着，很少抬起头来。尽管如此，我还是喜欢看着他的背影。\n有一年夏天，我问过祖父：「坏了的表，买新的不就好了，为什么大家都拿来修呢？」祖父停下手想了一会儿，然后把一块怀表放在我的手心里。表的后盖上刻着已经模糊的字，是某个人的名字和一个很久以前的日期。「这个啊，不是用来看时间的工具。」祖父说的只有这一句。\n当时的我不太懂这句话的意思。钟表当然是用来看时间的。看到这么想而歪着头的我，祖父微微一笑，又转回了工作台。\n上了初中以后，我忙于社团活动和朋友交往，渐渐不去店里了。偶尔露个面，祖父也还是对着工作台，只说一句「来了啊」。高中毕业离开小镇以后，我连店门前都不再经过了。追问那个问题的机会，最终也没有到来。\n祖父去世、店关门已经二十年了。收拾店的那天，从工作台的抽屉里找出好几块已经修好、却没有主人来取的表。每一块上都系着小牌子，上面用祖父工整的字写着收下的日期和主人的名字。其中有的日期已是将近三十年前。主人为什么没来取，如今已无从知晓。即便如此，每一块表都擦得干干净净，用软布包着，好让主人无论什么时候出现都能马上交还。母亲说要处理掉，我要了其中的一块。\n现在，那块表就放在我的书桌上。没有人上弦，指针早已停了，完全起不到看时间的作用。可是，有时拿在手里看着牌子上的字，仿佛能隐约感受到某个素不相识的人和这块表一起度过的岁月，以及收下它的祖父那双稳当的手。那年夏天祖父那句话的意思，我到现在才终于开始明白。",
+      "en": "My grandfather's shop stood at the far end of the shopping street in front of the station. It was a small watch and clock shop, barely four metres wide, and when you opened the glass door dozens of clocks on the walls were ticking away, each slightly out of step with the others. A faint smell of machine oil always drifted from the back. To me as a child it sounded as if the whole shop were whispering among itself.\nMy grandfather was a man of few words. He would sit at the workbench at the back with a loupe in one eye and fiddle silently with tiny gears for hours. When I spoke to him he would only answer absently, 'Ah' or 'Mm', and seldom looked up. Even so, I loved watching his back.\nOne summer I asked him, 'Why does everyone bring broken watches to be fixed, when they could just buy a new one?' He stopped working and thought for a while, then placed a pocket watch in my palm. On the back cover, in worn letters, someone's name and an old date were engraved. 'This, you see, isn't a tool for telling the time.' That was all he said.\nAt the time I didn't really understand. Of course a watch was for telling the time. Seeing me tilt my head in puzzlement, he smiled faintly and turned back to his workbench.\nOnce I started junior high I was busy with club activities and friends, and gradually stopped going to the shop. When I did drop in, he would still be at his workbench and say only, 'So you came.' After I finished high school and left town, I no longer even passed the shop. The chance to ask him more about that question never came.\nIt has been twenty years since he died and the shop closed. On the day we cleared it out, several watches turned up in the workbench drawer, repaired but never collected by their owners. To each was tied a small tag with the date it had been left and the owner's name, in my grandfather's neat hand. Some of the dates were nearly thirty years old. Why the owners never came for them, there is no knowing now. Even so, every watch had been polished clean and wrapped in soft cloth, so that it could be handed over the moment its owner appeared. My mother wanted to throw them away, but I took one of them.\nThat watch now sits on my desk. With no one to wind it, its hands stopped long ago, and it is no use at all for telling the time. Yet when I pick it up now and then and look at the writing on the tag, I feel I can faintly sense the years some stranger spent with this watch, and the sureness of my grandfather's fingers as he took it in. Only now am I finally beginning to understand what he meant that summer."
+    },
+    "questions": [
+      {
+        "q": "「店じゅうでひそひそと話し合っている声」とは、何をたとえたものか。",
+        "tr": {
+          "zh": "「店じゅうでひそひそと話し合っている声」比喻的是什么？",
+          "en": "What does 「店じゅうでひそひそと話し合っている声」 describe figuratively?"
+        },
+        "options": [
+          "奥の作業台で祖父と客が、小声で修理の相談をしている様子",
+          "壁に掛けられた時計を前に、客たちが値段の話をしている様子",
+          "何十もの時計が、少しずつ違う調子で時を刻んでいる様子",
+          "祖父が拡大鏡をのぞきながら、小声で独り言を言っている様子"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「壁に掛けられた何十もの時計が、少しずつずれた音で時を刻んでいた」；「子どもの私には、それがまるで店じゅうでひそひそと話し合っている声のように聞こえたものだ」\n推理：「まるで」「のように聞こえた」是比喻，被比的是「それ」。能被“听”到的是前面几十只钟「少しずつずれた音」＝调子略有不同的走动声；中间关于机油气味的一句是闻到的，不是听到的，所以「それ」指钟声。",
+          "en": "Evidence: 「壁に掛けられた何十もの時計が、少しずつずれた音で時を刻んでいた」; 「子どもの私には、それがまるで店じゅうでひそひそと話し合っている声のように聞こえたものだ」.\nReasoning: 「まるで」 with 「のように聞こえた」 is a simile, and what is compared is 「それ」. What can be heard is the dozens of clocks ticking 「少しずつずれた音」, slightly out of step; the sentence in between about machine oil is a smell, not a sound, so 「それ」 is the ticking."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有写祖父和顾客小声商量修理；祖父总是独自在里面的工作台默默干活。",
+            "en": "The text never shows grandfather discussing repairs with customers; he works silently at the bench."
+          },
+          {
+            "zh": "店里没有出现谈价钱的顾客；比喻的对象是墙上的钟发出的声音。",
+            "en": "No customers discussing prices appear; the image is of the clocks on the wall."
+          },
+          null,
+          {
+            "zh": "祖父戴着放大镜干活是真的，但他「無口」，文中没有自言自语；而且「それ」指前面钟的声音。",
+            "en": "He does work with a loupe, but he is 「無口」 and never talks to himself; 「それ」 points back to the clocks' sound."
+          }
+        ]
+      },
+      {
+        "q": "祖父の人物像として、文章から読み取れるものはどれか。",
+        "tr": {
+          "zh": "从文章中可以读出的祖父的形象是哪一项？",
+          "en": "Which description of the grandfather can be read from the passage?"
+        },
+        "options": [
+          "無口ではあるが、孫の質問にはいつも言葉を尽くして答える人",
+          "言葉は少ないものの、預かった品を一つ一つ几帳面に扱う人",
+          "仕事に没頭するあまり、孫が話しかけても少しも相手にしない人",
+          "腕は確かだが気難しく、家族に対しても冷たく接していた人"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「祖父は無口な人だった」；「どれにも、祖父の几帳面な字で、預かった日付と持ち主の名前を書いた小さな札が結びつけられていた」\n推理：「無口」＝话少。没人来取的钟每一只都系着写明日期和主人的牌子，而且「どの時計もきれいに磨かれ」「柔らかい布にくるまれていた」，近三十年前的也一样，可见他认真对待每一件托付的东西。",
+          "en": "Evidence: 「祖父は無口な人だった」; 「どれにも、祖父の几帳面な字で、預かった日付と持ち主の名前を書いた小さな札が結びつけられていた」.\nReasoning: 「無口」 = a man of few words. Every unclaimed clock had a tag with the date and owner's name, and 「どの時計もきれいに磨かれ」, 「柔らかい布にくるまれていた」, even ones nearly thirty years old: he took care of each item left with him."
+        },
+        "wrong": [
+          {
+            "zh": "前半「無口」符合原文，但他回答孙子的问题时只说了「これはな、時間を知るための道具じゃないんだよ」，「祖父が言ったのはそれだけだった」，谈不上言辞详尽。",
+            "en": "「無口」 fits, but his answer was one line — 「祖父が言ったのはそれだけだった」 — hardly a full explanation."
+          },
+          null,
+          {
+            "zh": "他平时确实只回「ああ」「うん」，但孙子提问时他「手を止めて考え」、把怀表放到孙子手上并作答，不是完全不理睬。",
+            "en": "He usually just grunted, but when asked the question he 「手を止めて考え」, handed over a watch and answered — not ignoring the child at all."
+          },
+          {
+            "zh": "文中没有写他对家人冷淡；他看到孙子歪头时还「かすかに笑い」。",
+            "en": "Nothing says he was cold to his family; he 「かすかに笑い」 at the puzzled child."
+          }
+        ]
+      },
+      {
+        "q": "祖父の「これは時間を知るための道具じゃないんだよ」という言葉は、どのようなことを伝えようとしたものだと考えられるか。",
+        "tr": {
+          "zh": "祖父说的「これは時間を知るための道具じゃないんだよ」这句话，可以认为是想传达什么？",
+          "en": "What was the grandfather probably trying to convey with the words 「これは時間を知るための道具じゃないんだよ」?"
+        },
+        "options": [
+          "古い懐中時計は狂いやすいので、時間を正確に知るのには向かないということ",
+          "思い出のある時計でも、壊れたら新しいものに買い替える方が合理的だということ",
+          "時計の修理は、時間を忘れて一つ一つじっくり取り組むべき仕事だということ",
+          "持ち主にとって、時計はともに過ごした歳月の記憶が刻まれたものだということ"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「裏蓋には、かすれた文字で誰かの名前と古い日付が彫られていた」；「見知らぬ誰かがこの時計とともに過ごした年月」\n推理：祖父说这句话时，给孙子看的是刻着名字和日期的怀表，说明钟表连着某个人的经历。末段「私」握着停走的表，感到主人与它「ともに過ごした年月」，并说这时才开始懂祖父的话：钟表对主人来说承载着共同度过的岁月。",
+          "en": "Evidence: 「裏蓋には、かすれた文字で誰かの名前と古い日付が彫られていた」; 「見知らぬ誰かがこの時計とともに過ごした年月」.\nReasoning: When he said it, the grandfather handed over a pocket watch engraved with a name and a date: the watch is tied to someone's life. At the end, holding a stopped watch, the narrator senses the years someone spent 「ともに」 with it and says he is only now beginning to understand: to its owner, a watch holds the years lived with it."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说旧怀表走不准；祖父说的不是精度问题，而是钟表对主人的意义。",
+            "en": "Nothing says the old watch is inaccurate; the point is what the watch means to its owner, not precision."
+          },
+          {
+            "zh": "这是孩子提问时的想法（「新しいのを買えばいいのに」），祖父的回答恰恰是对它的回应，不是赞同。",
+            "en": "That is the child's own view (「新しいのを買えばいいのに」); grandfather's line answers it rather than agrees with it."
+          },
+          {
+            "zh": "祖父确实一连几个小时默默修理，但这句话是对「为什么大家都来修」的回答，讲的是钟表对主人的意义，不是修理的心得。",
+            "en": "He did work for hours, but the line answers 'why do people bring them to be fixed' — it concerns what watches mean to owners, not how to repair."
+          },
+          null
+        ]
+      },
+      {
+        "q": "「私」が、祖父の言葉の意味が「今になってようやくわかりかけている」のはなぜか。",
+        "tr": {
+          "zh": "「私」为什么对祖父那句话的意思「今になってようやくわかりかけている」？",
+          "en": "Why is 「私」 only 「今になってようやくわかりかけている」 the meaning of the grandfather's words?"
+        },
+        "options": [
+          "止まった時計を手元に置き、持ち主の歳月や祖父の手仕事を感じ取るようになったから",
+          "店を片付けた日に、母から祖父が生前その言葉に込めていた思いを聞かされたから",
+          "大人になって自分も時計を修理するようになり、祖父と同じ立場に立ったから",
+          "引き出しの時計に結ばれた札に、祖父がその言葉の意味を書き残していたから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「ときどき手に取って札の文字を眺めていると、見知らぬ誰かがこの時計とともに過ごした年月や、それを預かった祖父の指先の確かさが、かすかに伝わってくるような気がする」\n推理：「けれども」前说表停了，「時間を知る役にはまったく立たない」；后面说拿在手里能感到主人的岁月和祖父的手艺，紧接着是「今になってようやくわかりかけている」。所以是「私」把表放在身边、自己体会出来的。",
+          "en": "Evidence: 「ときどき手に取って札の文字を眺めていると、見知らぬ誰かがこの時計とともに過ごした年月や、それを預かった祖父の指先の確かさが、かすかに伝わってくるような気がする」.\nReasoning: Before 「けれども」, the watch has stopped and is 「時間を知る役にはまったく立たない」; after it, holding it brings a sense of the owner's years and the grandfather's skill, followed at once by 「今になってようやくわかりかけている」. The narrator worked it out himself by keeping the watch close."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "母亲在整理那天只是说要「処分しよう」，并没有解释祖父的话。",
+            "en": "On clearing day the mother only suggested disposing of the watches; she explained nothing."
+          },
+          {
+            "zh": "文中没有说「私」学了修表；表一直停着，「ねじを巻く者もない」。",
+            "en": "Nothing says the narrator took up repairs; the watch sits unwound — 「ねじを巻く者もない」."
+          },
+          {
+            "zh": "牌子上写的是「預かった日付と持ち主の名前」，不是那句话的意思；意思是「私」自己体会出来的。",
+            "en": "The tags hold 「預かった日付と持ち主の名前」, not an explanation; the narrator comes to the meaning alone."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-503",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "スマートフォンの地図アプリが普及して以来、私たちは見知らぬ土地でも迷うことが少なくなった。画面の矢印に従って歩けば、初めて訪れた街でも目的地にたどり着ける。便利になったことは疑いようがない。ところが、こうした道案内に頼る人ほど、通った道を後から思い出せないという研究結果がある。\nある実験では、参加者を二つのグループに分け、一方には地図アプリの音声案内に従って、もう一方には紙の地図だけを頼りに、同じ街を歩かせた。その後、歩いた経路を描かせたところ、紙の地図を使ったグループの方がはるかに正確に描けたという。目的地に着くまでの時間は、アプリを使ったグループの方が短かったにもかかわらず、である。実験後の聞き取りでも、アプリを使った参加者の多くは、途中で通ったはずの公園や交差点のことをほとんど覚えていなかったそうだ。\nこの結果は、考えてみれば当然かもしれない。紙の地図を使う人は、自分が今どこにいて、どちらを向いているのかを絶えず確かめなければならない。角の店や遠くに見える塔を目印にし、頭の中で地図と目の前の景色を照らし合わせる。その手間こそが、街の構造を記憶に刻む働きをしているのである。一方、案内に従うだけの人にとって、街は次の指示が出るまでの通路にすぎない。目的地には着いても、そこに至る空間は頭の中に残らない。カーナビに頼って何年も通っている道なのに、案内がなければ同じ場所へたどり着けないという話をよく耳にするが、それも同じ理屈で説明がつくだろう。\nでは、地図アプリを使うのをやめるべきなのだろうか。私はそうは思わない。道に迷う時間が減ったぶん、私たちは別のことに注意を向けられるようになった。初めての街でも、道順を気にせずに連れとの会話や景色を楽しめるのは、アプリがあってこそだ。もっとも、そうして浮いた注意が結局は画面に吸い寄せられているのだとしたら、得たものは見かけほど大きくない。問題は道具そのものではなく、道具に何を任せ、何を自分に残すかを意識しないまま使っていることにある。たとえば、出発前に地図全体を眺めて大まかな位置関係をつかんでおく。慣れてきたら案内を切って歩いてみる。画面ばかり見ずに、ときおり顔を上げて街並みを眺めるだけでもよい。それだけでも、街の見え方はずいぶん変わるはずだ。\nこれは地図に限った話ではない。電卓や予測変換を思い浮かべればわかるように、便利な道具は、私たちの能力を補う一方で、使わなくなった能力を静かに衰えさせることがある。しかもその衰えは、道具がある限り表に出ないため、気づきにくい。手間を省くことと、その手間が育てていたものを失うことは、しばしば表裏一体なのである。",
+    "tr": {
+      "zh": "自从智能手机的地图应用普及以来，我们即使在陌生的地方也很少迷路了。只要跟着屏幕上的箭头走，即使是第一次来的城市也能到达目的地。变方便了是毋庸置疑的。然而有研究结果表明，越是依赖这种导航的人，事后越想不起自己走过的路。\n在某项实验中，参与者被分成两组，一组跟着地图应用的语音导航，另一组只靠纸质地图，在同一座城市里步行。之后让他们画出走过的路线，结果用纸质地图的那组画得准确得多。尽管到达目的地所用的时间是用应用的那组更短。据说在实验后的访谈中，用应用的参与者大多也几乎不记得途中应该经过的公园和十字路口。\n仔细想想，这个结果也许理所当然。用纸质地图的人必须不断确认自己现在在哪里、朝着哪个方向。他们以街角的店铺或远处看得到的塔为标记，在脑中把地图和眼前的景色对照。正是这份功夫，起到了把城市的结构刻进记忆的作用。而对只跟着导航走的人来说，城市不过是下一条指示出现之前的通道。即使到了目的地，通往那里的空间也不会留在脑中。常听人说，靠车载导航跑了好几年的路，没有导航就到不了同一个地方，这也可以用同样的道理来解释吧。\n那么，应该停止使用地图应用吗？我不这么认为。迷路的时间少了，我们就能把注意力放到别的事情上。即使在初次到访的城市，也能不必操心路线、尽情享受和同伴的交谈与沿途风景，这正是有了应用才做得到的。不过，如果这样省下来的注意力最终又被屏幕吸走，那么得到的东西就没有看上去那么多。问题不在工具本身，而在于我们使用时没有意识到要把什么交给工具、把什么留给自己。比如，出发前先看一下整张地图，大致掌握位置关系；熟悉之后试着关掉导航走走。哪怕只是不一直盯着屏幕，时不时抬头看看街景也好。光是这样，城市在眼中的样子就会大不相同。\n这并不限于地图。想想计算器和输入法的联想功能就知道，便利的工具在弥补我们能力的同时，有时也会让不再使用的能力悄悄衰退。而且只要工具还在，这种衰退就不会显现，所以很难察觉。省去功夫和失去那份功夫所培养的东西，往往是一体两面的。",
+      "en": "Since map apps on smartphones became widespread, we get lost far less, even in unfamiliar places. Follow the arrow on the screen and you can reach your destination even in a city you are visiting for the first time. There is no doubt that things have become more convenient. Yet research has found that the more people rely on such guidance, the less they can recall afterwards the way they came.\nIn one experiment, participants were split into two groups and made to walk through the same town, one group following a map app's voice directions, the other relying only on a paper map. When they were then asked to draw the route they had walked, the paper-map group drew it far more accurately — even though the app group had reached the destination faster. In interviews afterwards, too, most of the app users reportedly remembered almost nothing of the park or the crossroads they must have passed on the way.\nOn reflection, this result is perhaps only natural. Someone using a paper map has to keep checking where they are and which way they are facing. They take the shop on the corner or a tower in the distance as landmarks and match the map in their head against the scene in front of them. It is precisely that effort that works to fix the layout of the town in memory. For someone who only follows directions, by contrast, the town is merely a passage until the next instruction. They arrive, but the space they passed through does not stay in their head. You often hear of people who cannot reach a place without the car navigation even though they have driven there for years; the same logic would explain that.\nShould we, then, stop using map apps? I don't think so. With less time spent lost, we can turn our attention to other things. Being able to enjoy the conversation and the scenery in a city you have never visited, without worrying about the way, is something we owe to the app. Then again, if the attention freed up this way ends up drawn back to the screen, we have gained less than it seems. The problem is not the tool itself but that we use it without being aware of what we hand over to it and what we keep for ourselves. For example, look over the whole map before setting out to get a rough sense of where things are; once you are used to a place, try walking with the guidance switched off. Even just looking up from the screen now and then to take in the streets helps. That alone should change how you see a town considerably.\nThis is not only about maps. As calculators and predictive text show, convenient tools, while making up for our abilities, can quietly weaken the abilities we no longer use. And because that decline does not show as long as the tool is there, it is hard to notice. Saving effort and losing what that effort used to build are often two sides of the same coin."
+    },
+    "questions": [
+      {
+        "q": "実験の結果について、文章の内容と合うものはどれか。",
+        "tr": {
+          "zh": "关于实验结果，与文章内容相符的是哪一项？",
+          "en": "Which statement about the results of the experiment matches the passage?"
+        },
+        "options": [
+          "紙の地図の組の方が早く着いたうえ、歩いた経路もより正確に描くことができた",
+          "アプリの組は早く着いたうえに、経路の描き方でも紙の地図の組と変わらなかった",
+          "両グループの所要時間は変わらなかったが、描いた経路の正確さには大きな差が出た",
+          "アプリの組は早く着いたものの、経路を描く正確さでは紙の地図の組に劣った"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「紙の地図を使ったグループの方がはるかに正確に描けたという」；「目的地に着くまでの時間は、アプリを使ったグループの方が短かったにもかかわらず、である」\n推理：两项结果分开看：时间上应用组短，即先到；画路线的准确度上纸质地图组远胜，即应用组不如对方。「にもかかわらず」表示“尽管更快，却记得更差”，正是正确项的让步关系。",
+          "en": "Evidence: 「紙の地図を使ったグループの方がはるかに正確に描けたという」; 「目的地に着くまでの時間は、アプリを使ったグループの方が短かったにもかかわらず、である」.\nReasoning: Take the two results separately: on time, the app group was quicker; on drawing the route, the paper-map group was far better, so the app group did worse. 「にもかかわらず」 = \"even though faster, remembered less\", the same concession the right option makes."
+        },
+        "wrong": [
+          {
+            "zh": "后半对，但先到的是用应用的一组，不是纸质地图组。",
+            "en": "The second half is right, but it was the app group that arrived sooner."
+          },
+          {
+            "zh": "前半对，但应用组画路线远不如纸质地图组准确。",
+            "en": "The first half is right, but the app group drew far less accurately."
+          },
+          {
+            "zh": "路线准确度差别很大是对的，但所需时间有差别：应用组更短。",
+            "en": "The accuracy gap is right, but the times did differ — the app group was faster."
+          },
+          null
+        ]
+      },
+      {
+        "q": "「その手間」とは、どのようなことか。",
+        "tr": {
+          "zh": "「その手間」指的是什么？",
+          "en": "What does 「その手間」 refer to?"
+        },
+        "options": [
+          "自分の位置と向きを確かめつつ、地図と実際の景色を突き合わせること",
+          "次の指示が出るまで、画面に表示される矢印から目を離さずに歩くこと",
+          "歩き終えたあとで、通った経路を紙に描き出して記憶を確かめること",
+          "出発する前に地図全体を眺め、大まかな位置関係を頭に入れておくこと"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「自分が今どこにいて、どちらを向いているのかを絶えず確かめなければならない」；「頭の中で地図と目の前の景色を照らし合わせる」\n推理：「その」指紧挨着的前文：用纸质地图的人要不断确认位置和朝向，以「角の店や遠くに見える塔」为标志，把地图和眼前景色对照。「照らし合わせる」＝对照、核对，「絶えず確かめ」＝边走边确认。",
+          "en": "Evidence: 「自分が今どこにいて、どちらを向いているのかを絶えず確かめなければならない」; 「頭の中で地図と目の前の景色を照らし合わせる」.\nReasoning: 「その」 points to what comes just before: a paper-map user keeps checking position and direction, uses 「角の店や遠くに見える塔」 as landmarks, and matches the map against the view. 「照らし合わせる」 = check one against the other, 「絶えず確かめ」 = keep checking while walking."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "这是只按导航走的人的做法；对他们来说街道只是「次の指示が出るまでの通路」，正是不费这份工夫的一方。",
+            "en": "That describes the app user, for whom the street is 「次の指示が出るまでの通路」 — the side that skips this effort."
+          },
+          {
+            "zh": "画路线是实验里事后的测试，不是行走时记住街道结构的那份工夫。",
+            "en": "Drawing the route was the test afterwards, not the effort that fixes the street layout in memory while walking."
+          },
+          {
+            "zh": "这是第四段笔者给用应用的人的建议，不是第三段「その手間」所指的内容。",
+            "en": "This is the author's tip for app users in paragraph four, not what 「その手間」 in paragraph three refers to."
+          }
+        ]
+      },
+      {
+        "q": "地図アプリを使うことについて、筆者はどのように考えているか。",
+        "tr": {
+          "zh": "关于使用地图应用，作者是怎么想的？",
+          "en": "What does the writer think about using map apps?"
+        },
+        "options": [
+          "空間を記憶する力が衰えるおそれがあるので、なるべく使うのを控えた方がいい",
+          "何を道具に任せ、何を自分に残すかを意識していれば、使ってかまわない",
+          "道に迷う時間が減ってほかに注意を向けられるので、案内に任せきって構わない",
+          "問題は道具の作りにあるので、記憶を助ける機能が加わるまでは控えた方がいい"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「私はそうは思わない」；「問題は道具そのものではなく、道具に何を任せ、何を自分に残すかを意識しないまま使っていることにある」\n推理：笔者自问「使うのをやめるべきなのだろうか」，答「そうは思わない」，可见不反对使用。问题在「意識しないまま」使用；反过来说，有意识地分清交给工具什么、自己留下什么，就可以用。\n容易错：第四段先讲了好处，但「もっとも」后笔者马上指出，省下的注意力可能又被屏幕吸走。",
+          "en": "Evidence: 「私はそうは思わない」; 「問題は道具そのものではなく、道具に何を任せ、何を自分に残すかを意識しないまま使っていることにある」.\nReasoning: The writer asks 「使うのをやめるべきなのだろうか」 and answers 「そうは思わない」, so he does not oppose using it. The problem is using it 「意識しないまま」; put the other way, if you are clear about what to hand over and what to keep, it is fine to use.\nTrap: Paragraph 4 lists benefits first, but right after 「もっとも」 the writer warns the freed attention may just go back to the screen."
+        },
+        "wrong": [
+          {
+            "zh": "空间记忆可能衰退符合文意，但被问到是否该停用时，笔者答「そうは思わない」，并不主张少用。",
+            "en": "The memory risk is in the text, but asked whether to stop, the author answers 「そうは思わない」; he doesn't advise cutting back."
+          },
+          null,
+          {
+            "zh": "能把注意力转向别处是笔者承认的好处，但他恰恰批评不加意识地全部交给工具，并建议出发前看全图、熟悉后关掉导航。",
+            "en": "Freeing attention is a benefit the author grants, but he criticises handing everything over unthinkingly and suggests checking the whole map or switching guidance off."
+          },
+          {
+            "zh": "笔者说「問題は道具そのものではなく」，问题在使用方式，不在工具的设计。",
+            "en": "The author says 「問題は道具そのものではなく」 — the issue is how it is used, not its design."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "这篇文章中作者最想说的是什么？",
+          "en": "What is the writer's main point in this passage?"
+        },
+        "options": [
+          "地図アプリに頼るより紙の地図を使う方が、街の構造を覚えられ、結局は早く着ける",
+          "道に迷い、手間をかける経験を重ねることでしか、空間を記憶する力は育たない",
+          "便利な道具で手間を省くと、その手間が育てていた力が気づかぬうちに衰えうる",
+          "道具による能力の衰えは表に出にくいので、地図アプリの使用は早めにやめるべきだ"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「便利な道具は、私たちの能力を補う一方で、使わなくなった能力を静かに衰えさせることがある」；「手間を省くことと、その手間が育てていたものを失うことは、しばしば表裏一体なのである」\n推理：末段「これは地図に限った話ではない」把地图的例子推广到计算器、预测输入，得出全文结论：省掉工夫的同时，会失去这份工夫培养的能力，而且「気づきにくい」＝不知不觉中衰退。",
+          "en": "Evidence: 「便利な道具は、私たちの能力を補う一方で、使わなくなった能力を静かに衰えさせることがある」; 「手間を省くことと、その手間が育てていたものを失うことは、しばしば表裏一体なのである」.\nReasoning: The last paragraph, 「これは地図に限った話ではない」, widens the map example to calculators and predictive text and states the conclusion: saving effort can cost the ability that effort was building, and the loss is 「気づきにくい」, i.e. it fades unnoticed."
+        },
+        "wrong": [
+          {
+            "zh": "纸质地图更能记住街道结构是对的，但实验中先到的是应用组，「早く着ける」与原文相反；这也只是例子，不是主旨。",
+            "en": "Remembering the layout better fits, but the app group arrived sooner, so 「早く着ける」 is wrong — and this is only the example, not the main point."
+          },
+          {
+            "zh": "笔者没有说只有迷路才能培养能力；他提出的看全图、关掉导航、抬头看街景也有效。",
+            "en": "The author never says getting lost is the only way; looking over the map, switching guidance off or just looking up also help."
+          },
+          null,
+          {
+            "zh": "「表に出にくい」符合原文，但笔者明确说不必停用地图应用，主张的是有意识地使用。",
+            "en": "「表に出にくい」 fits the text, but the author explicitly says not to give up the apps — only to use them consciously."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-504",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "「人に迷惑をかけるな」。子どもの頃から、繰り返しそう言われて育った。自分のことは自分でする、困っても簡単には人を頼らない。それが一人前の大人の条件だと、私も長く信じてきた。実際、この教えのおかげで、多くの人が責任感を持ち、他人の手を煩わせずに暮らしているのだろう。だが近年、この言葉が、本当に助けを必要としている人の口を閉ざしているのではないかと考えるようになった。\nきっかけは、数年前に父の介護を経験したことである。仕事を続けながら、週末ごとに実家に通い、食事や入浴の世話をした。周囲には何も言わなかった。同僚に話せば気を遣わせるし、行政の窓口に相談するほどのことでもないと思っていた。半年ほどして、私は体を壊した。後になって、職場には介護のための休暇制度があり、地域には相談に乗ってくれる窓口もあったことを知った。制度はあったのだ。足りなかったのは、それを使おうとする私の側の、「助けて」と言う力だった。\n人に頼ることは、迷惑をかけることと同じではない。むしろ、限界まで一人で抱え込み、倒れてしまうほうが、結果として周囲にはるかに大きな負担をかける。私が倒れたとき、急に仕事を引き継ぐことになった同僚は、「もっと早く言ってくれればよかったのに」と言った。その言葉は私を責めているのではなく、早く言ってもらえれば手の打ちようがあった、という意味だったのだと思う。\nもっとも、頼る力は、個人の心がけだけで身につくものではない。「助けて」と言った人が、「そのくらい自分で何とかしろ」と突き放される場所では、誰も二度と口を開かないだろう。頼る力は、頼られる側の受け止め方とともに育つ。助けを求める声を弱さの表れとして退けるのではなく、困りごとを早めに知らせてくれた行為として受け止める。そうした空気があってはじめて、人は困りごとを小さいうちに口にできるようになる。\n迷惑をかけるなという教えは、自立を促す点では意味があった。しかし、自立とは誰にも頼らないことではなく、頼れる先をいくつも持っていることなのではないか。そう考えるようになってから、私は困ったときには早めに人に話すよう心がけている。それは、いつか誰かが私に「助けて」と言ってくれたとき、それを受け止められる人でありたいと思うからでもある。",
+    "tr": {
+      "zh": "“不要给别人添麻烦。”我从小就是被反复这样叮嘱着长大的。自己的事自己做，遇到困难也不轻易依赖别人。我也长期相信，这是一个成熟的大人的条件。实际上，多亏了这个教诲，很多人才有责任感，不麻烦别人地生活着吧。但是近年来，我开始想，这句话是不是封住了真正需要帮助的人的嘴。\n起因是几年前照护父亲的经历。我一边继续工作，一边每个周末回老家，照顾父亲吃饭和洗澡。我对周围什么也没说。我想，跟同事说会让人家费心，也还没到要去行政窗口咨询的地步。大约半年后，我累垮了身体。后来我才知道，公司有照护假制度，社区也有可以提供咨询的窗口。制度是有的。缺少的，是我这一方想去利用制度的、说出“帮帮我”的能力。\n依靠别人，并不等于给别人添麻烦。倒不如说，一个人扛到极限然后倒下，结果给周围带来的负担要大得多。我倒下时，不得不突然接手我工作的同事说：“你要是早点说就好了。”我想，那句话不是在责备我，而是说如果早点告诉他们，本来是有办法应对的。\n不过，依靠的能力并不是光靠个人的心态就能养成的。在说出“帮帮我”的人会被推开说“这点事自己想办法”的地方，谁都不会再开口了吧。依靠的能力，是和被依靠一方的接纳方式一起成长的。不把求助的声音当作软弱的表现而拒之门外，而是把它当作及早告知困难的行为来接受。只有有了这样的氛围，人们才能在困难还小的时候说出来。\n“不要添麻烦”的教诲，在促进独立这一点上是有意义的。但是，独立不是不依靠任何人，而是拥有好几个可以依靠的对象，不是吗？自从这样想以后，我在遇到困难时会注意尽早跟人说。这也是因为，我希望将来有一天有人对我说“帮帮我”时，我能成为接得住的人。",
+      "en": "'Don't be a nuisance to others.' I grew up hearing it over and over. Do things for yourself; don't lean on others easily even when you're in trouble. For a long time I too believed that was what made a proper adult. And indeed, thanks to this teaching, many people live responsibly without troubling anyone. But lately I have come to wonder whether these words silence people who truly need help.\nIt began a few years ago, when I cared for my father. While keeping my job, I went to my parents' home every weekend to help him eat and bathe. I said nothing to anyone. Telling colleagues would only make them worry, and it didn't seem serious enough to consult the local authority. About six months later my health broke down. Only afterwards did I learn that my workplace had a care-leave scheme and that the area had a counselling service. The systems existed. What was missing, on my side, was the ability to say 'help' and use them.\nRelying on others is not the same as being a nuisance. If anything, carrying everything alone until you collapse puts a far heavier burden on those around you. When I fell ill, a colleague who suddenly had to take over my work said, 'I wish you'd told us sooner.' I think he wasn't blaming me; he meant that if I had told them earlier, something could have been done.\nThat said, the ability to rely on others is not acquired through personal resolve alone. Where someone who says 'help' is pushed away with 'sort that out yourself', nobody will ever speak up again. The ability to rely grows together with how those relied upon respond. Instead of dismissing a call for help as a sign of weakness, receive it as an act of letting you know about a problem early. Only in that kind of atmosphere can people mention their troubles while they are still small.\nThe teaching 'don't be a nuisance' had value in encouraging independence. But isn't independence not relying on nobody, but having many people and places to rely on? Since I began to think so, I try to talk to someone early when I'm in difficulty. That is also because I want to be someone who can take it in when, one day, somebody says 'help' to me."
+    },
+    "questions": [
+      {
+        "q": "筆者は、自分が体を壊した原因をどのように考えているか。",
+        "tr": {
+          "zh": "作者认为自己搞垮身体的原因是什么？",
+          "en": "What does the writer think caused the writer's own health to break down?"
+        },
+        "options": [
+          "職場に介護のための休暇制度がなく、仕事を休めなかったこと",
+          "同僚や行政に相談したものの、十分な助けが得られなかったこと",
+          "支える仕組みがあったのに、自分から助けを求めなかったこと",
+          "父の介護が予想以上に重く、仕事と両立できなくなったこと"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「制度はあったのだ。足りなかったのは、それを使おうとする私の側の、『助けて』と言う力だった」\n推理：休假制度和咨询窗口都有，笔者却「周囲には何も言わなかった」。笔者把原因归于自己没能开口求助。",
+          "en": "Evidence: 「制度はあったのだ。足りなかったのは、それを使おうとする私の側の、『助けて』と言う力だった」.\nReasoning: Leave and counselling existed, yet the writer 「周囲には何も言わなかった」. He puts it down to not asking for help."
+        },
+        "wrong": [
+          {
+            "zh": "文中说公司「介護のための休暇制度があり」，只是笔者后来才知道。",
+            "en": "The workplace did have care leave (「介護のための休暇制度があり」); he only learned of it later."
+          },
+          {
+            "zh": "笔者「周囲には何も言わなかった」，根本没有去咨询。",
+            "en": "He 「周囲には何も言わなかった」; he never asked."
+          },
+          null,
+          {
+            "zh": "照护确实辛苦，但笔者认为欠缺的是「『助けて』と言う力」，不是负担本身。",
+            "en": "The care was hard, but what he says was missing is 「『助けて』と言う力」, not the load itself."
+          }
+        ]
+      },
+      {
+        "q": "同僚の「もっと早く言ってくれればよかったのに」という言葉を、筆者はどのように受け止めたか。",
+        "tr": {
+          "zh": "对于同事说的「もっと早く言ってくれればよかったのに」，作者是怎样理解的？",
+          "en": "How did the writer take a colleague's words 「もっと早く言ってくれればよかったのに」?"
+        },
+        "options": [
+          "早く知らせてもらえれば、対応のしようがあったという意味",
+          "一人で抱え込んで倒れたことを、とがめる気持ちの表れ",
+          "急に仕事を引き継がされたことへの、不満の表れ",
+          "介護休暇の制度を教えなかったことへの、後悔の表れ"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「その言葉は私を責めているのではなく、早く言ってもらえれば手の打ちようがあった、という意味だったのだと思う」\n推理：「AではなくB」：笔者明确否定了“责备”的理解，「手の打ちようがあった」＝本来有办法应对。",
+          "en": "Evidence: 「その言葉は私を責めているのではなく、早く言ってもらえれば手の打ちようがあった、という意味だったのだと思う」.\nReasoning: 「AではなくB」 rules out blame; 「手の打ちようがあった」 = something could have been done."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "笔者说这句话「私を責めているのではなく」。",
+            "en": "The writer says it was 「私を責めているのではなく」."
+          },
+          {
+            "zh": "文中没有说同事对接手工作不满。",
+            "en": "Nothing suggests the colleague resented taking over."
+          },
+          {
+            "zh": "文中没有提到同事知道制度而没告诉笔者。",
+            "en": "Nothing says the colleague knew of the scheme and kept quiet."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、人が困りごとを小さいうちに口にできるようになるには、何が必要か。",
+        "tr": {
+          "zh": "根据作者的说法，人要能在烦恼还小的时候就说出口，需要什么？",
+          "en": "According to the writer, what do people need in order to be able to speak up about their troubles while they are still small?"
+        },
+        "options": [
+          "一人一人が、人に頼ることを恥ずかしがらない心がけを持つこと",
+          "行政が介護などの相談窓口を増やし、その存在を広く知らせること",
+          "困ったことは自分で何とかするよう、子どもの頃から教えること",
+          "助けを求める声を、弱さではなく早めの知らせとして受け止めること"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「助けを求める声を弱さの表れとして退けるのではなく、困りごとを早めに知らせてくれた行為として受け止める。そうした空気があってはじめて、人は困りごとを小さいうちに口にできるようになる」\n推理：「〜てはじめて」表示必要条件：要有被依靠一方这样接纳求助的氛围。",
+          "en": "Evidence: 「助けを求める声を弱さの表れとして退けるのではなく、困りごとを早めに知らせてくれた行為として受け止める。そうした空気があってはじめて、人は困りごとを小さいうちに口にできるようになる」.\nReasoning: 「〜てはじめて」 marks the necessary condition: an atmosphere in which those relied on receive calls for help this way."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说「頼る力は、個人の心がけだけで身につくものではない」。",
+            "en": "He says 「頼る力は、個人の心がけだけで身につくものではない」."
+          },
+          {
+            "zh": "笔者的情况是窗口本来就有，问题不在窗口数量。",
+            "en": "In his case the services already existed; their number isn't the issue."
+          },
+          {
+            "zh": "这正是让人闭口不言的「迷惑をかけるな」式教育。",
+            "en": "That's the 「迷惑をかけるな」 upbringing that keeps people silent."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者の考える自立とは、どのようなものか。",
+        "tr": {
+          "zh": "作者所认为的自立是怎样的？",
+          "en": "What does the writer think independence is?"
+        },
+        "options": [
+          "人に迷惑をかけず、自分のことはすべて自分で片付けること",
+          "困ったときに頼ることのできる相手や場所を、いくつも持つこと",
+          "人から頼られたときに、それをしっかり受け止められること",
+          "制度や窓口に頼らず、身近な人どうしで助け合っていくこと"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「自立とは誰にも頼らないことではなく、頼れる先をいくつも持っていることなのではないか」\n推理：「AではなくB」，B是笔者的定义：「頼れる先をいくつも」＝有好几个可依靠的对象。",
+          "en": "Evidence: 「自立とは誰にも頼らないことではなく、頼れる先をいくつも持っていることなのではないか」.\nReasoning: In 「AではなくB」, B is his definition: 「頼れる先をいくつも」 = many people and places to rely on."
+        },
+        "wrong": [
+          {
+            "zh": "这是旧的看法，笔者用「誰にも頼らないことではなく」否定了。",
+            "en": "That's the old view he rejects with 「誰にも頼らないことではなく」."
+          },
+          null,
+          {
+            "zh": "能接住别人的求助，是笔者希望成为的人，不是他对“自立”的定义。",
+            "en": "Being able to receive others' calls is what he hopes to be, not his definition of independence."
+          },
+          {
+            "zh": "笔者并不排斥制度，他后悔的正是没有利用制度。",
+            "en": "He doesn't reject the systems; he regrets not using them."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-505",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "近所の商店街に、小さな修理店がある。靴の踵の張り替えから、傘の骨の交換、時計の電池交換まで、何でも引き受けてくれる店だ。先日、十年近く使っている革の鞄の持ち手が切れたので、その店に持ち込んだ。店主は鞄を手に取ってしばらく眺めると、「いい鞄ですね。まだまだ使えますよ」と言った。修理代は新しい安物の鞄が買えるほどだったが、私は迷わず頼むことにした。\n物が壊れたら買い替える。それが当たり前になって久しい。修理を頼むより新品を買うほうが安く、早いことも多いのだから、無理もない。製品の側も、分解できないように作られていたり、部品の供給がすぐに打ち切られたりして、そもそも直すことを想定していないものが増えた。町から修理店が次々と姿を消していくのは、こうした流れの当然の帰結だろう。\nしかし、物を直して使うことには、値段の比較だけでは測れない意味があると私は思う。一週間後に戻ってきた鞄は、持ち手が新しい革で付け替えられていた。ところが、本体の擦り切れた角や、雨にぬれてできた染みは、そのまま残されていた。店主は「直すのは壊れたところだけ。あとはお客さんがつけてきた味ですから」と笑った。その言葉を聞いて、私はこの鞄を持って出かけた出張や旅行のことを思い出した。染みの一つ一つに、私の十年が刻まれているのである。新品に買い替えていたら、その時間ごと手放していただろう。\n直して使うとは、物に積み重なった時間を引き継ぐことなのだと思う。それは同時に、物との付き合い方を変えることでもある。いつか直せると思えば、扱いは自然と丁寧になる。どこが傷みやすいのか、どう手入れをすれば長持ちするのかにも目が向くようになる。使い捨てを前提にした暮らしでは、こうした関心はなかなか育たない。\nもちろん、何でも直して使えばよいと言うつもりはない。安全のために買い替えるべき物もあれば、新しい製品のほうがエネルギーの消費が少ないという場合もあるだろう。ただ、壊れたら買い替えるのが当然という前提を一度疑ってみることは、無駄ではないはずだ。店主の「まだまだ使えますよ」という言葉は、物だけでなく、私たちの暮らし方に向けられた問いかけのようにも聞こえる。",
+    "tr": {
+      "zh": "附近的商店街上有一家小修理店。从换鞋跟、换伞骨到给手表换电池，什么活都接。前几天，我用了将近十年的皮包提手断了，就拿到了那家店。店主拿起包端详了一会儿，说：“好包啊。还能用很久呢。”修理费足够买一个新的便宜包，但我毫不犹豫地决定请他修。\n东西坏了就换新的。这成为理所当然已经很久了。很多时候买新的比请人修理更便宜、更快，所以也难怪。产品方面，被做成无法拆开的、零件供应很快就停止的，本来就不打算让人修理的东西也多了。修理店一家接一家地从街上消失，也是这种潮流的必然结果吧。\n但是我认为，把东西修好再用，有着光靠比较价格衡量不了的意义。一周后取回的包，提手换上了新皮革。然而，包身磨破的角和被雨淋湿留下的污渍，却原样保留着。店主笑着说：“只修坏了的地方。其余的是您用出来的韵味嘛。”听了这话，我想起了带着这个包去出差和旅行的事。每一块污渍上，都刻着我的十年。如果换了新的，我大概就连同这段时间一起放手了。\n我想，修好再用，就是继承积累在物品上的时间。这同时也是在改变与物品相处的方式。想着总有一天能修，对待它自然就会小心。也会开始留意哪里容易坏、怎样保养才能用得长久。在以用完就扔为前提的生活中，这种关心很难培养起来。\n当然，我并不是说什么都应该修了再用。有为了安全应该换新的东西，也有新产品更省能源的情况吧。只是，对“坏了就换新是理所当然的”这一前提怀疑一次，应该不是没有意义的。店主那句“还能用很久呢”，听起来也像是不仅对物品，而且是对我们的生活方式提出的问题。",
+      "en": "There is a small repair shop in the shopping street near me. It takes on anything, from re-heeling shoes to replacing umbrella ribs and watch batteries. The other day the handle of the leather bag I have used for nearly ten years broke, so I took it there. The owner held the bag and looked it over for a while, then said, 'It's a good bag. Plenty of life in it yet.' The repair cost about as much as a cheap new bag, but I asked him to do it without hesitation.\nWhen something breaks, we replace it. That has long been taken for granted. Buying new is often cheaper and quicker than having something repaired, so it is understandable. Products, too, are increasingly made so they cannot be taken apart, or spare parts stop being supplied soon after, so they are not designed to be fixed at all. Repair shops vanishing one after another from our towns is the natural result of this trend.\nYet I believe repairing things and using them has a meaning that price comparisons cannot capture. When the bag came back a week later, the handle had been replaced with new leather. But the worn corners of the body and the stains left by rain had been left as they were. The owner laughed: 'I only fix what's broken. The rest is character you've given it.' Hearing that, I remembered the business trips and holidays I had carried the bag on. Each stain holds a part of my ten years. Had I bought a new one, I would have let go of all that time with it.\nTo repair and use something is, I think, to carry on the time built up in it. It also changes how we relate to things. If you think you can always repair it, you naturally handle it more carefully. You start to notice which parts wear easily and how to look after it so it lasts. In a life that assumes disposability, such interest is slow to grow.\nOf course, I'm not saying everything should be repaired. Some things should be replaced for safety, and sometimes a new product uses less energy. But questioning, just once, the assumption that broken things are naturally replaced cannot be a waste. The owner's 'plenty of life in it yet' sounds to me like a question aimed not only at the bag but at the way we live."
+    },
+    "questions": [
+      {
+        "q": "筆者によると、町から修理店が次々と姿を消していくのは、なぜか。",
+        "tr": {
+          "zh": "根据作者的说法，修理店为什么接连从街上消失？",
+          "en": "According to the writer, why are repair shops disappearing from town one after another?"
+        },
+        "options": [
+          "修理の技術を持つ職人が高齢になり、店を継ぐ人がいないから",
+          "新品のほうが安く早いうえに、直すことを想定しない製品が増えたから",
+          "商店街に客が来なくなり、店を続けることが難しくなったから",
+          "物を大切にする意識が薄れ、壊れた物をすぐ捨てる人が増えたから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「修理を頼むより新品を買うほうが安く、早いことも多い」；「そもそも直すことを想定していないものが増えた」；「こうした流れの当然の帰結だろう」\n推理：「こうした流れ」指前面两点：买新的更便宜更快，以及产品本身不打算让人修。修理店消失是这两点的结果。",
+          "en": "Evidence: 「修理を頼むより新品を買うほうが安く、早いことも多い」; 「そもそも直すことを想定していないものが増えた」; 「こうした流れの当然の帰結だろう」.\nReasoning: 「こうした流れ」 covers both points: new is cheaper and quicker, and products aren't made to be fixed. The shops' decline follows from these."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有谈到工匠老龄化或后继无人。",
+            "en": "Ageing craftsmen and successors aren't mentioned."
+          },
+          null,
+          {
+            "zh": "文中没有说商店街没有客人。",
+            "en": "Nothing says the shopping street has lost customers."
+          },
+          {
+            "zh": "笔者举的理由是价格、速度和产品设计，没有谈人们的惜物意识。",
+            "en": "The reasons given are price, speed and product design, not people's attitudes to things."
+          }
+        ]
+      },
+      {
+        "q": "店主が鞄の擦り切れた角や染みを直さなかったのは、なぜか。",
+        "tr": {
+          "zh": "店主为什么没有修补包上磨破的边角和污渍？",
+          "en": "Why did the shop owner not repair the worn corners and stains on the bag?"
+        },
+        "options": [
+          "修理代を安く抑えるために、必要な部分だけを直したから",
+          "革の状態が悪く、それ以上手を加えると鞄が傷んでしまうから",
+          "筆者から、持ち手だけを直してほしいと頼まれていたから",
+          "それは持ち主が使い込んできた跡で、直すものではないから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「直すのは壊れたところだけ。あとはお客さんがつけてきた味ですから」\n推理：店主把磨损和污渍看作主人用出来的「味」（韵味），不是需要修的损坏，所以保留下来。",
+          "en": "Evidence: 「直すのは壊れたところだけ。あとはお客さんがつけてきた味ですから」.\nReasoning: The owner sees the wear and stains as 「味」, character the owner gave it, not damage to be fixed, so he left them."
+        },
+        "wrong": [
+          {
+            "zh": "修理费本来就足够买个便宜新包，店主没有提到为省钱。",
+            "en": "The cost was already that of a cheap new bag; saving money isn't his reason."
+          },
+          {
+            "zh": "店主说包「まだまだ使えますよ」，没有说皮革状况不好。",
+            "en": "He says 「まだまだ使えますよ」; nothing about the leather being in poor shape."
+          },
+          {
+            "zh": "文中没有说笔者只要求修提手。",
+            "en": "Nothing says the writer asked for the handle only."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者によると、物を直して使うことで、どのような変化が生まれるか。",
+        "tr": {
+          "zh": "根据作者的说法，把东西修好再用会带来什么样的变化？",
+          "en": "According to the writer, what change comes from repairing things and continuing to use them?"
+        },
+        "options": [
+          "物を丁寧に扱うようになり、手入れの仕方にも関心が向く。",
+          "物を買う回数が減って、暮らしにかかる費用を抑えられる。",
+          "修理店に通ううちに、自分でも物を直せるようになっていく。",
+          "新しい製品の便利さにも、改めて気づかされるようになる。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「いつか直せると思えば、扱いは自然と丁寧になる。どこが傷みやすいのか、どう手入れをすれば長持ちするのかにも目が向くようになる」\n推理：「物との付き合い方を変える」的具体内容就是这两点：对待更小心，并开始关心保养。",
+          "en": "Evidence: 「いつか直せると思えば、扱いは自然と丁寧になる。どこが傷みやすいのか、どう手入れをすれば長持ちするのかにも目が向くようになる」.\nReasoning: These two points are what 「物との付き合い方を変える」 means: more careful handling and attention to upkeep."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "笔者说修理费不便宜，也没有谈节省生活费。",
+            "en": "He says repair isn't cheap and never mentions saving money."
+          },
+          {
+            "zh": "文中没有说自己学会修理。",
+            "en": "Learning to repair things oneself isn't mentioned."
+          },
+          {
+            "zh": "新产品只在最后作为例外提到，不是修理带来的变化。",
+            "en": "New products come up only as an exception at the end, not as a result of repairing."
+          }
+        ]
+      },
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者想法的是哪一项？",
+          "en": "Which matches the writer's view?"
+        },
+        "options": [
+          "安全や省エネルギーの面からも、物はできるだけ直して使うべきだ。",
+          "町の修理店を守るために、多少高くても修理を頼むようにすべきだ。",
+          "壊れたら買い替えるのが当然という前提を、一度疑ってみる価値がある。",
+          "長く使った物ほど価値があるので、新しい製品は買わないほうがよい。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「壊れたら買い替えるのが当然という前提を一度疑ってみることは、無駄ではないはずだ」\n推理：笔者先用「もちろん」承认有些东西该换新，再提出主张：至少要对“坏了就换”的前提怀疑一次。",
+          "en": "Evidence: 「壊れたら買い替えるのが当然という前提を一度疑ってみることは、無駄ではないはずだ」.\nReasoning: With 「もちろん」 he grants that some things should be replaced, then makes his point: at least question the assumption once."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说安全和节能正是可能需要「買い替えるべき」的理由。",
+            "en": "He gives safety and energy as reasons one might need to 「買い替える」."
+          },
+          {
+            "zh": "笔者没有为了保护修理店而号召修理。",
+            "en": "He doesn't urge repairs to save the shops."
+          },
+          null,
+          {
+            "zh": "笔者说「何でも直して使えばよいと言うつもりはない」，并不反对买新的。",
+            "en": "He says 「何でも直して使えばよいと言うつもりはない」; he doesn't oppose buying new."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-506",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "辞書の編集に携わっていると、読者から「この言葉の使い方は間違っているのに、なぜ辞書に載せたのか」というお叱りを受けることがある。たとえば、本来とは異なる意味で広く使われるようになった言葉について、新しい意味を書き加えると、「辞書が誤用を認めるのか」という声が寄せられる。辞書は正しい日本語を示すものだという期待が、それだけ強いのだろう。\nだが、辞書の仕事は、言葉の正しさを決めることではないと私は考えている。辞書が行っているのは、実際にどのような言葉が、どのような意味で使われているかを、できる限り正確に記録することである。私たちは新聞や雑誌、小説、さらには放送や会話の記録まで、膨大な用例を集め、ある意味がどの程度定着しているかを見極めたうえで、項目を書き改める。新しい意味を載せるのは、それを勧めるためではなく、それが現に使われているという事実を示すためなのだ。\nこう言うと、それでは辞書は何の手本にもならないのか、と問われるかもしれない。そうではない。多くの辞書は、新しい意味を載せる際に、「本来は誤り」「改まった場面では避けたほうがよい」といった注記を添えている。読者はそれを見て、その言葉を使うかどうか、どの場面なら使えるかを自分で判断することができる。辞書が示すのは、従うべき規則ではなく、判断のための材料なのである。\n実のところ、言葉の「正しさ」は、時代とともに移り変わってきた。今日、誰もが当たり前に使っている言葉の中にも、かつては誤用だと非難されていたものが少なくない。もし辞書が、ある時点の正しさを固定し、それ以外を一切認めなかったとしたら、辞書はたちまち現実の言葉から離れ、誰にも引かれない書物になってしまうだろう。\nもちろん、記録に徹すると言っても、編集者が何の判断もしていないわけではない。どの用例を重く見るか、どこまで広まれば「定着した」とみなすか。そこには常に編集者の判断が入り込む。だからこそ私たちは、自分たちの判断が言葉の使い手に影響を与えうることを自覚し、慎重でなければならない。辞書は言葉を裁く場所ではなく、言葉の今を映す鏡でありたい。ただし、鏡を作る手もまた、映る像を少しずつ変えてしまうことを、忘れてはならないと思う。",
+    "tr": {
+      "zh": "从事词典编辑工作，有时会受到读者的批评：“这个词的用法明明是错的，为什么要收进词典？”比如，对于一些开始被广泛用于不同于原义的意思的词，一旦添上新的释义，就会收到“词典竟然承认误用吗”的意见。大概是人们对“词典是展示正确日语的东西”的期待就是这么强烈吧。\n但是我认为，词典的工作不是决定语言的对错。词典所做的，是尽可能准确地记录实际上什么样的词在以什么意思被使用。我们从报纸、杂志、小说，乃至广播和对话的记录中收集大量用例，判断某个意思已经固定到什么程度，然后改写词条。收录新的意思，不是为了推荐它，而是为了展示它实际上正在被使用这一事实。\n这么一说，也许会有人问：那么词典就什么榜样都算不上了吗？并非如此。很多词典在收录新义时，会附上“原本是错误的”“在正式场合最好避免”之类的注释。读者看了这些，就能自己判断要不要用这个词、在什么场合可以用。词典展示的不是必须遵守的规则，而是用于判断的材料。\n其实，语言的“正确性”一直随着时代变迁。今天谁都理所当然使用的词语中，也有不少过去曾被指责为误用。如果词典把某一时期的正确性固定下来，其他一概不承认，那么词典马上就会脱离现实中的语言，变成没人查的书吧。\n当然，虽说要彻底做记录，编辑也并不是没有做任何判断。重视哪些用例，传播到什么程度才算“固定下来了”，这里面总是会掺入编辑的判断。正因为如此，我们必须意识到自己的判断可能影响语言的使用者，必须慎重。我希望词典不是裁判语言的地方，而是映照语言现状的镜子。只是，不能忘记，制造镜子的手，也会一点点改变映出的影像。",
+      "en": "Working on dictionaries, I sometimes get scolded by readers: 'This usage is wrong — why did you put it in the dictionary?' For example, when we add a new sense to a word that has come to be widely used in a meaning different from its original one, we hear, 'Is the dictionary approving a mistake?' The expectation that a dictionary shows correct Japanese must be that strong.\nBut I don't think a dictionary's job is to decide what is correct. What a dictionary does is record, as accurately as possible, which words are actually used and in what senses. We collect vast numbers of examples from newspapers, magazines and novels, and even from broadcasts and records of conversation, judge how established a sense has become, and then revise the entry. We include a new sense not to recommend it but to show the fact that it is in use.\nSomeone may then ask whether a dictionary is no model at all. Not so. Many dictionaries add notes to new senses, such as 'originally an error' or 'best avoided in formal settings'. Seeing these, readers can decide for themselves whether to use the word and in what situations. What a dictionary offers is not rules to be obeyed but material for making judgements.\nIn fact, the 'correctness' of words has shifted over time. Among words everyone uses without thinking today, quite a few were once condemned as misuse. If a dictionary fixed the correctness of one moment and recognised nothing else, it would quickly drift away from real language and become a book nobody consults.\nOf course, devoting ourselves to recording does not mean editors make no judgements. Which examples to weigh most, how widespread a usage must be to count as 'established' — editors' judgement always enters there. That is exactly why we must be aware that our judgements can influence those who use the language, and be careful. I want the dictionary to be not a court that judges words but a mirror that reflects language as it is now. Yet we must not forget that the hands that make the mirror also change, little by little, the image it shows."
+    },
+    "questions": [
+      {
+        "q": "読者から「辞書が誤用を認めるのか」という声が寄せられるのは、なぜだと筆者は考えているか。",
+        "tr": {
+          "zh": "作者认为，读者为什么会寄来「辞書が誤用を認めるのか」这样的意见？",
+          "en": "Why does the writer think readers send in comments like 「辞書が誤用を認めるのか」?"
+        },
+        "options": [
+          "辞書が、新しい意味を本来の意味よりも先に載せているから",
+          "辞書が、誤りだという注記を付けずに新しい意味を載せたから",
+          "辞書に載せる言葉を、編集者が自分の好みで選んでいるから",
+          "辞書には正しい日本語を示してほしいという期待が強いから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「辞書は正しい日本語を示すものだという期待が、それだけ強いのだろう」\n推理：「それだけ」承接前面的批评：读者批评得这么厉害，正说明他们对词典“展示正确日语”的期待很强。",
+          "en": "Evidence: 「辞書は正しい日本語を示すものだという期待が、それだけ強いのだろう」.\nReasoning: 「それだけ」 links to the complaints: their strength shows how strongly readers expect a dictionary to show correct Japanese."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有谈释义的排列顺序。",
+            "en": "The order of senses isn't discussed."
+          },
+          {
+            "zh": "文中说很多词典都会「注記を添えている」，没有说这些批评是因为缺少注释。",
+            "en": "Many dictionaries 「注記を添えている」; the complaints aren't blamed on missing notes."
+          },
+          {
+            "zh": "编辑是根据用例判断「定着」的程度，不是凭个人喜好。",
+            "en": "Editors judge how 「定着」 a usage is from examples, not by taste."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者によると、辞書に新しい意味を載せるのは、何のためか。",
+        "tr": {
+          "zh": "根据作者的说法，在词典中收录新的意思是为了什么？",
+          "en": "According to the writer, what is the purpose of putting new meanings in a dictionary?"
+        },
+        "options": [
+          "新しい意味での使い方を、読者に広く勧めるため",
+          "その意味が実際に使われているという事実を示すため",
+          "どの意味が正しいかについて、編集者の判断を示すため",
+          "本来の意味が誤りだったことを、明らかにするため"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「新しい意味を載せるのは、それを勧めるためではなく、それが現に使われているという事実を示すためなのだ」\n推理：「AではなくB」直接回答了目的：B＝展示它「現に使われている」这一事实。",
+          "en": "Evidence: 「新しい意味を載せるのは、それを勧めるためではなく、それが現に使われているという事実を示すためなのだ」.\nReasoning: 「AではなくB」 states the purpose outright: B, to show it is 「現に使われている」."
+        },
+        "wrong": [
+          {
+            "zh": "文中明说「それを勧めるためではなく」。",
+            "en": "The text says 「それを勧めるためではなく」."
+          },
+          null,
+          {
+            "zh": "笔者说「辞書の仕事は、言葉の正しさを決めることではない」。",
+            "en": "He says 「辞書の仕事は、言葉の正しさを決めることではない」."
+          },
+          {
+            "zh": "文中没有说原义是错的；注释里写的反而是新义「本来は誤り」。",
+            "en": "Nothing says the original sense was wrong; notes call the new sense 「本来は誤り」."
+          }
+        ]
+      },
+      {
+        "q": "「判断のための材料」とは、具体的にはどのようなものか。",
+        "tr": {
+          "zh": "「判断のための材料」具体指的是什么？",
+          "en": "What, concretely, is meant by 「判断のための材料」?"
+        },
+        "options": [
+          "新聞や小説などから集められた、膨大な数の用例",
+          "ある時点で正しいとされた、従うべき言葉の規則",
+          "新しい意味に添えられた、使う場面についての注記",
+          "かつて誤用とされた言葉の、移り変わりの記録"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「『本来は誤り』『改まった場面では避けたほうがよい』といった注記を添えている。読者はそれを見て…自分で判断することができる」\n推理：读者是看了「注記」才能判断用不用、在什么场合用，所以“材料”指这些注释。",
+          "en": "Evidence: 「『本来は誤り』『改まった場面では避けたほうがよい』といった注記を添えている。読者はそれを見て…自分で判断することができる」.\nReasoning: Readers decide whether and where to use a word by looking at the 「注記」, so the 'material' is these notes."
+        },
+        "wrong": [
+          {
+            "zh": "用例是编辑用来修改词条的，读者判断时依据的是注释。",
+            "en": "The examples are what editors use to revise entries; readers rely on the notes."
+          },
+          {
+            "zh": "文中说词典展示的「従うべき規則ではなく」。",
+            "en": "The text says it is 「従うべき規則ではなく」."
+          },
+          null,
+          {
+            "zh": "词义变迁是第四段的另一个论点，不是“材料”所指。",
+            "en": "Changing correctness is a separate point in paragraph four, not what 'material' refers to."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "这篇文章中作者最想说的是什么？",
+          "en": "What is the writer's main point in this passage?"
+        },
+        "options": [
+          "辞書は言葉の今を記録するものだが、編集の判断も影響しうると自覚すべきだ。",
+          "辞書は時代の変化に合わせて、正しい言葉の規則を作り直していくべきだ。",
+          "辞書の編集者は、自分の判断を交えず、用例の記録だけに徹するべきだ。",
+          "言葉の正しさは時代とともに変わるので、誤用を気にする必要はない。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「辞書は言葉を裁く場所ではなく、言葉の今を映す鏡でありたい」；「自分たちの判断が言葉の使い手に影響を与えうることを自覚し、慎重でなければならない」\n推理：全文主张词典记录而不裁判，最后一段补充：记录中也有编辑判断，要有自觉。两点合起来是主旨。",
+          "en": "Evidence: 「辞書は言葉を裁く場所ではなく、言葉の今を映す鏡でありたい」; 「自分たちの判断が言葉の使い手に影響を与えうることを自覚し、慎重でなければならない」.\nReasoning: The essay argues that dictionaries record rather than judge, and the last paragraph adds that editors' judgement still enters and must be handled with awareness. Both together are the main point."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "笔者认为词典不提供「従うべき規則」，也不是重新制定规则。",
+            "en": "He says dictionaries don't give 「従うべき規則」, new or old."
+          },
+          {
+            "zh": "笔者说编辑「何の判断もしていないわけではない」，判断无法避免。",
+            "en": "He says editors are not 「何の判断もしていない」; judgement can't be avoided."
+          },
+          {
+            "zh": "笔者没有说不用在意误用；注释正是帮读者判断的。",
+            "en": "He doesn't say misuse doesn't matter; the notes help readers judge it."
+          }
+        ]
+      }
+    ]
+  }
+]

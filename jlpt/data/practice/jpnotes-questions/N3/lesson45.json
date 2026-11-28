@@ -1,0 +1,393 @@
+[
+  {
+    "id": "n3-l45-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson45#1"
+    ],
+    "difficulty": 1,
+    "stem": "料理をたくさん作りすぎてしまって、二人ではとても食べ（　）。",
+    "options": [
+      "きれない",
+      "きった",
+      "かねない",
+      "ようとしない"
+    ],
+    "answer": 0,
+    "full": "料理をたくさん作りすぎてしまって、二人ではとても食べきれない。",
+    "tr": {
+      "zh": "菜做得太多了，两个人根本吃不完。",
+      "en": "I made far too much food — the two of us can't possibly finish it."
+    },
+    "why": {
+      "zh": "线索：「作りすぎてしまって」（做得太多）、「二人では」，还有和否定连用的「とても」（根本……不）。\n规则：ます形词干（「食べ」「使い」）＋「きれない」＝量太多，没法全部做完。",
+      "en": "Clue: 「作りすぎてしまって」 (made too much), 「二人では」, and 「とても」, which pairs with a negative (not … at all).\nRule: ます-stem (「食べ」「使い」) ＋ 「きれない」 = there's too much to get through it all."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「食べきった」是“全部吃完了”，和“做得太多”以及表示否定的「とても」（根本……不）都接不上。",
+        "en": "「食べきった」 means \"we ate it all,\" which clashes with \"made far too much\" and with 「とても」, which here needs a negative."
+      },
+      {
+        "zh": "「かねない」是担心坏事发生，「食べかねない」意思不通。",
+        "en": "「かねない」 warns of a bad outcome; 「食べかねない」 makes no sense here."
+      },
+      {
+        "zh": "「食べようとしない」是“不肯吃”，和“做得太多”这个原因接不上。",
+        "en": "「食べようとしない」 means \"won't even try to eat,\" which doesn't follow from making too much."
+      }
+    ]
+  },
+  {
+    "id": "n3-l45-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson45#1"
+    ],
+    "difficulty": 2,
+    "stem": "足が痛かったが、42キロのマラソンを最後まで走り（　）。ゴールしたときは本当にうれしかった。",
+    "options": [
+      "きった",
+      "っこない",
+      "えない",
+      "かねた"
+    ],
+    "answer": 0,
+    "full": "足が痛かったが、42キロのマラソンを最後まで走りきった。ゴールしたときは本当にうれしかった。",
+    "tr": {
+      "zh": "虽然脚疼，还是把42公里的马拉松跑完了。冲过终点时真的很高兴。",
+      "en": "My legs hurt, but I ran the whole 42 km marathon. I was so happy when I crossed the finish line."
+    },
+    "why": {
+      "zh": "线索：「足が痛かったが」「最後まで」，后面又说「ゴールしたときは本当にうれしかった」——坚持跑到了终点。\n规则：ます形词干＋「きる」＝彻底做完、坚持到最后，过去说「きった」。",
+      "en": "Clue: 「足が痛かったが」 and 「最後まで」, and then 「ゴールしたときは本当にうれしかった」 — the runner made it to the finish.\nRule: ます-stem ＋ 「きる」 = to do completely, see it through to the end; past 「きった」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「走りっこない」是“绝对跑不完”，和“冲过终点”矛盾。",
+        "en": "「走りっこない」 means \"no way I'll make it,\" contradicting crossing the finish line."
+      },
+      {
+        "zh": "「走りえない」是“不可能跑”，和后面跑完、高兴的内容矛盾。",
+        "en": "「走りえない」 means \"it's impossible to run,\" contradicting the happy finish."
+      },
+      {
+        "zh": "「かねた」是“难以做到”，「走りかねた」不表示跑完，和“冲过终点”不符。",
+        "en": "「かねた」 means \"found it hard to\"; 「走りかねた」 doesn't say the race was finished."
+      }
+    ]
+  },
+  {
+    "id": "n3-l45-003",
+    "type": "narabe",
+    "refs": [
+      "lesson45#1"
+    ],
+    "difficulty": 1,
+    "stem": "毎日夜遅くまで残業が続いて、[★] [_] [_] [_]。",
+    "options": [
+      "いる",
+      "疲れ",
+      "もう",
+      "きって"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "毎日夜遅くまで残業が続いて、もう疲れきっている。",
+    "tr": {
+      "zh": "每天都加班到深夜，已经筋疲力尽了。",
+      "en": "I've been working overtime late every night, and I'm completely exhausted."
+    },
+    "why": {
+      "zh": "线索：「疲れ」「きって」「いる」能连成「疲れきっている」（筋疲力尽）；前面「残業が続いて」是原因。\n怎么排：ます形词干「疲れ」＋「きって」＋「いる」表示极度疲劳的状态；副词「もう」放在最前面。顺序：もう → 疲れ → きって → いる，★ 是「もう」。\n容易错：把「もう」插到「疲れ」和「きって」中间。「疲れきっている」是一个整体，副词放在它前面。",
+      "en": "Clue: 「疲れ」, 「きって」 and 「いる」 make 「疲れきっている」 (completely worn out); 「残業が続いて」 before them is the cause.\nOrder: The ます-stem 「疲れ」 ＋ 「きって」 ＋ 「いる」 describes a state of total exhaustion; the adverb 「もう」 goes first: もう → 疲れ → きって → いる. The ★ is 「もう」.\nTrap: Slipping 「もう」 between 「疲れ」 and 「きって」. 「疲れきっている」 is one unit, and the adverb goes before it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l45-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson45#2"
+    ],
+    "difficulty": 2,
+    "stem": "A「この仕事、明日までに全部できる？」\nB「無理だよ。あと一日じゃでき（　）よ。」",
+    "options": [
+      "っこない",
+      "うる",
+      "ようとする",
+      "ざるを得ない"
+    ],
+    "answer": 0,
+    "full": "A「この仕事、明日までに全部できる？」 B「無理だよ。あと一日じゃできっこないよ。」",
+    "tr": {
+      "zh": "A：这些工作明天之前能全部做完吗？ B：不行啊。只剩一天，根本不可能做完。",
+      "en": "A: Can you finish all this work by tomorrow? B: No way. There's no way I can do it in one day."
+    },
+    "why": {
+      "zh": "线索：B先说「無理だよ」，再加上口语的「じゃ」和句尾「よ」——朋友间强烈地说“做不到”。\n规则：ます形词干（「でき」「勝て」）＋「っこない」＝绝对不可能，口语，语气很强。",
+      "en": "Clue: B opens with 「無理だよ」, then casual 「じゃ」 and a final 「よ」 — a friend saying firmly \"can't be done\".\nRule: ます-stem (「でき」「勝て」) ＋ 「っこない」 = there's no way …; casual and emphatic."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「できうる」是“有可能做到”，和「無理だよ」矛盾，语气也是书面的。",
+        "en": "「できうる」 means \"it's possible,\" which contradicts 「無理だよ」, and it's bookish."
+      },
+      {
+        "zh": "「できる」不是意志动作，不能接「〜ようとする」，「できようとする」不成立。",
+        "en": "「できる」 isn't a deliberate action, so it can't take 「〜ようとする」; 「できようとする」 isn't said."
+      },
+      {
+        "zh": "「できざるを得ない」是“不得不做到”，和「無理だよ」矛盾。",
+        "en": "「できざるを得ない」 means \"have no choice but to manage,\" contradicting 「無理だよ」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l45-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson45#2"
+    ],
+    "difficulty": 2,
+    "stem": "あんな強い相手に、うちのチームが（　）っこないよ。",
+    "options": [
+      "勝て",
+      "勝つ",
+      "勝った",
+      "勝たない"
+    ],
+    "answer": 0,
+    "full": "あんな強い相手に、うちのチームが勝てっこないよ。",
+    "tr": {
+      "zh": "对手那么强，我们队根本不可能赢。",
+      "en": "Against an opponent that strong, there's no way our team can win."
+    },
+    "why": {
+      "zh": "线索：空格后是「っこない」，前面「あんな強い相手に」——说的是“赢不了”。\n规则：「っこない」接ます形词干。“能赢”是可能形「勝てる」，去掉「る」得「勝て」，「勝てっこない」＝根本不可能赢。",
+      "en": "Clue: 「っこない」 follows the blank, and 「あんな強い相手に」 points to \"can't win\".\nRule: 「っこない」 takes the ます-stem. \"Can win\" is the potential 「勝てる」, whose stem is 「勝て」: 「勝てっこない」 = no way we can win."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「っこない」不接辞书形，「勝つっこない」不成立。",
+        "en": "「っこない」 doesn't take the dictionary form; 「勝つっこない」 is wrong."
+      },
+      {
+        "zh": "「っこない」不接过去形，「勝ったっこない」不成立。",
+        "en": "「っこない」 doesn't take the past form; 「勝ったっこない」 is wrong."
+      },
+      {
+        "zh": "「っこない」本身已经是否定，前面不再加「ない」，不接ない形。",
+        "en": "「っこない」 is already negative, so no extra 「ない」 goes before it; it doesn't follow a ない-form."
+      }
+    ]
+  },
+  {
+    "id": "n3-l45-006",
+    "type": "narabe",
+    "refs": [
+      "lesson45#2"
+    ],
+    "difficulty": 1,
+    "stem": "一日で単語を千個も [_] [★] [_] [_]。",
+    "options": [
+      "なんて",
+      "っこない",
+      "覚える",
+      "でき"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "一日で単語を千個も覚えるなんてできっこない。",
+    "tr": {
+      "zh": "一天记住一千个单词，根本不可能。",
+      "en": "Memorizing a thousand words in one day? There's no way you can do that."
+    },
+    "why": {
+      "zh": "线索：「でき」「っこない」连成「できっこない」（根本不可能）；「なんて」接在一件事后面，表示“……什么的”，带着不相信。\n怎么排：「覚える」接「なんて」，「千個も覚えるなんて」是被评价的事；「できっこない」放在句尾。顺序：覚える → なんて → でき → っこない，★ 是「なんて」。\n容易错：把「でき」直接接在「覚える」后面。先用「なんて」把“记一千个单词”这件事提出来，再评价它“不可能”。",
+      "en": "Clue: 「でき」 and 「っこない」 make 「できっこない」 (no way); 「なんて」 after a clause means \"the idea of …\", with disbelief.\nOrder: 「覚える」 takes 「なんて」, making 「千個も覚えるなんて」 the thing being judged; 「できっこない」 ends the sentence: 覚える → なんて → でき → っこない. The ★ is 「なんて」.\nTrap: Putting 「でき」 right after 「覚える」. First 「なんて」 raises the idea of learning a thousand words, then 「できっこない」 judges it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l45-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson45#3"
+    ],
+    "difficulty": 2,
+    "stem": "大きな地震はいつでも起こり（　）。だから日頃の準備が大切なのだ。",
+    "options": [
+      "うる",
+      "えない",
+      "きれない",
+      "っこない"
+    ],
+    "answer": 0,
+    "full": "大きな地震はいつでも起こりうる。だから日頃の準備が大切なのだ。",
+    "tr": {
+      "zh": "大地震随时都有可能发生。所以平时的准备很重要。",
+      "en": "A big earthquake can happen at any time. That's why everyday preparation matters."
+    },
+    "why": {
+      "zh": "线索：「いつでも」，后一句「だから日頃の準備が大切なのだ」——正因为可能发生，才要准备。\n规则：ます形词干＋「得る」＝理论上有可能，偏书面；肯定读「うる」或「える」，否定只读「えない」。",
+      "en": "Clue: 「いつでも」, and the next sentence, 「だから日頃の準備が大切なのだ」 — it's because it can happen that you prepare.\nRule: ます-stem ＋ 「得る」 = can happen in principle; fairly formal. The positive is read 「うる」 or 「える」, the negative only 「えない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「起こりえない」是“不可能发生”，那就不需要准备了，和「だから」矛盾。",
+        "en": "「起こりえない」 says it can't happen — then no preparation is needed, which contradicts 「だから」."
+      },
+      {
+        "zh": "「きれない」是“无法全部做完”，「起こりきれない」意思不通。",
+        "en": "「きれない」 means \"can't finish doing\"; 「起こりきれない」 makes no sense."
+      },
+      {
+        "zh": "「起こりっこない」是“绝对不会发生”，和「だから準備が大切」矛盾。",
+        "en": "「起こりっこない」 means \"it'll never happen,\" contradicting \"that's why preparation matters.\""
+      }
+    ]
+  },
+  {
+    "id": "n3-l45-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson45#3"
+    ],
+    "difficulty": 2,
+    "stem": "あのまじめな彼が会社のお金を盗むなんて、あり（　）。何かの間違いだろう。",
+    "options": [
+      "えない",
+      "うる",
+      "きる",
+      "かねる"
+    ],
+    "answer": 0,
+    "full": "あのまじめな彼が会社のお金を盗むなんて、ありえない。何かの間違いだろう。",
+    "tr": {
+      "zh": "那么老实的他竟然偷公司的钱，不可能。一定是哪里搞错了。",
+      "en": "Him — that honest guy — stealing company money? Impossible. It must be some mistake."
+    },
+    "why": {
+      "zh": "线索：「まじめな彼が…盗むなんて」带着不相信，后面又说「何かの間違いだろう」。\n规则：「ある」的ます形词干「あり」＋「得ない」＝「ありえない」，“不可能有这种事”，口语里也很常用。",
+      "en": "Clue: 「まじめな彼が…盗むなんて」 expresses disbelief, and the speaker adds 「何かの間違いだろう」.\nRule: The ます-stem of 「ある」, 「あり」, ＋ 「得ない」 = 「ありえない」, \"that can't be\"; very common in speech too."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ありうる」是“有可能”，和“一定是搞错了”矛盾。",
+        "en": "「ありうる」 means \"it's possible,\" which contradicts \"it must be a mistake.\""
+      },
+      {
+        "zh": "「きる」是把动作做到底，「ある」不能这样用，「ありきる」不成立。",
+        "en": "「きる」 means doing an action all the way through; 「ある」 can't take it, so 「ありきる」 isn't a real expression."
+      },
+      {
+        "zh": "「かねる」接意志动作表示“难以做到”，「ありかねる」不成立。",
+        "en": "「かねる」 goes with deliberate actions (\"find it hard to\"); 「ありかねる」 isn't said."
+      }
+    ]
+  },
+  {
+    "id": "n3-l45-009",
+    "type": "narabe",
+    "refs": [
+      "lesson45#3"
+    ],
+    "difficulty": 2,
+    "stem": "工場で [★] [_] [_] [_] 起き、生産が止まった。",
+    "options": [
+      "事態が",
+      "予想し",
+      "誰も",
+      "えない"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "工場で誰も予想しえない事態が起き、生産が止まった。",
+    "tr": {
+      "zh": "工厂里发生了谁都无法预料的情况，生产停了。",
+      "en": "Something nobody could have foreseen happened at the factory, and production stopped."
+    },
+    "why": {
+      "zh": "线索：「予想し」「えない」连成「予想しえない」（无法预料）；空格后是「起き」，前面要有主语「事態が」。\n怎么排：「誰も予想しえない」整个修饰名词「事態」，「事態が」是「起き」的主语。顺序：誰も → 予想し → えない → 事態が，★ 是「誰も」。\n容易错：把「事態が」放在最前面。修饰语要放在名词前面，「誰も予想しえない」说明是什么样的「事態」。",
+      "en": "Clue: 「予想し」 and 「えない」 make 「予想しえない」 (unforeseeable); 「起き」 follows the blanks, so its subject 「事態が」 has to come right before it.\nOrder: 「誰も予想しえない」 as a whole modifies the noun 「事態」, and 「事態が」 is the subject of 「起き」: 誰も → 予想し → えない → 事態が. The ★ is 「誰も」.\nTrap: Putting 「事態が」 first. The modifier goes before the noun: 「誰も予想しえない」 tells what kind of 「事態」 it was."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l45-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson45#1"
+    ],
+    "difficulty": 2,
+    "stem": "この小説は千ページ以上もあるので、休みの間に全部読みたいが、一週間では（　）と思う。",
+    "options": [
+      "読み出さない",
+      "読み直さない",
+      "読み続けない",
+      "読みきれない"
+    ],
+    "answer": 3,
+    "full": "この小説は千ページ以上もあるので、休みの間に全部読みたいが、一週間では読みきれないと思う。",
+    "tr": {
+      "zh": "这部小说有一千多页，虽然想在假期里全部读完，但我想一个星期读不完。",
+      "en": "This novel is over a thousand pages long, so although I'd like to read all of it over the holiday, I don't think I can finish it in a week."
+    },
+    "why": {
+      "zh": "线索：「千ページ以上もある」「全部読みたいが」「一週間では」：想全部读，但量太多、时间不够。\n规则：「动词ます形＋きれない」＝不能全部……完，表示量太多或时间不够，做不完（「食べきれない」「数えきれない」）。",
+      "en": "Clue: 「千ページ以上もある」, 「全部読みたいが」, 「一週間では」: the speaker wants to read it all, but there is too much for the time.\nRule: Verb ます-stem + 「きれない」 = \"can't … completely\": there is too much, or too little time (「食べきれない」, 「数えきれない」)."
+    },
+    "wrong": [
+      {
+        "zh": "「読み出す」是“开始读”，“想全部读，但一个星期不会开始读”前后接不上。",
+        "en": "「読み出す」 means \"start reading\"; \"I want to read it all, but in a week I won't start\" doesn't hold together."
+      },
+      {
+        "zh": "「読み直す」是“重新读一遍”，这里说的是第一遍能不能读完，不是重读。",
+        "en": "「読み直す」 means \"read again\"; the point here is whether the first reading can be finished, not rereading."
+      },
+      {
+        "zh": "「読み続けない」是“不继续读下去”，是自己的决定，和「全部読みたい」矛盾。",
+        "en": "「読み続けない」 means \"won't go on reading\", a decision that contradicts 「全部読みたい」."
+      },
+      null
+    ]
+  }
+]

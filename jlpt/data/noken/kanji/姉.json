@@ -1,0 +1,49 @@
+{
+  "character": "姉",
+  "level": "n5",
+  "meanings": {
+    "es": ["hermana mayor"],
+    "en": ["older sister"]
+  },
+  "onyomi": ["シ"],
+  "kunyomi": ["あね", "ねえ"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "姉[あね]",
+      "meaning": {
+        "es": "hermana mayor",
+        "en": "older sister"
+      }
+    },
+    {
+      "word": "お 姉[ねえ]さん",
+      "meaning": {
+        "es": "hermana mayor",
+        "en": "older sister"
+      }
+    },
+    {
+      "word": "姉妹[しまい]",
+      "meaning": {
+        "es": "hermanas",
+        "en": "sisters"
+      }
+    },
+    {
+      "word": "姉妹都市[しまいとし]",
+      "meaning": {
+        "es": "ciudades hermanadas",
+        "en": "twin cities"
+      }
+    },
+    {
+      "word": "義姉[ぎし]",
+      "meaning": {
+        "es": "hermanastra mayor",
+        "en": "older stepsister"
+      }
+    }
+  ],
+  "similar": ["妹", "始"]
+}

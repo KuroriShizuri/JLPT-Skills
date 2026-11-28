@@ -1,0 +1,272 @@
+[
+ {
+  "id": "n2-m1-ck-602",
+  "type": "tougou",
+  "scene": "会社で、課長と社員二人が、取引先へのお祝いについて話しています。",
+  "lines": [
+   [
+    "F1",
+    "大川商事さん、来月で創立五十周年なんだって。お祝い、何をお贈りしようか。"
+   ],
+   [
+    "M",
+    "やっぱり花じゃないですか。大きいのを受付に飾っていただければ、目立ちますし。"
+   ],
+   [
+    "F2",
+    "でも、そういう日って、いろんな会社から花が届くので、置く場所に困るって聞きますよ。お菓子なら、社員の皆さんで分けていただけますし。"
+   ],
+   [
+    "F1",
+    "お菓子ね……。でも、五十周年にお菓子だけっていうのも、ちょっと軽い気がするなあ。"
+   ],
+   [
+    "M",
+    "じゃあ、会社の名前を入れた置き時計に、花を添えるのはどうですか。記念に残りますよ。"
+   ],
+   [
+    "F2",
+    "名前を入れると、届くまで一か月かかるんです。お祝いの日に間に合いません。"
+   ],
+   [
+    "F1",
+    "そうか……。じゃあ、最初に出た二つの案を、合わせちゃうのはどう？　一つは、場所を取らない程度のものにして。それなら、どっちの心配もなくなるでしょう。"
+   ],
+   [
+    "M",
+    "ああ、いいですね。"
+   ],
+   [
+    "F2",
+    "じゃあ、さっそく手配しておきます。"
+   ]
+  ],
+  "question": "お祝いに何を贈ることにしましたか。",
+  "spokenOptions": true,
+  "options": [
+   "大きな花を贈る",
+   "時計に花を添えて贈る",
+   "お菓子だけを贈る",
+   "花とお菓子を一緒に贈る"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "公司里，科长和两名职员在商量给客户送的贺礼。",
+    "question": "决定送什么作为贺礼？",
+    "lines": [
+     "大川商事下个月就创立五十周年了。贺礼送什么好呢？",
+     "还是送花吧。大的摆在前台，很显眼。",
+     "可是那种日子，各家公司都会送花来，听说都没地方放。点心的话，可以让员工们分着吃。",
+     "点心啊……不过五十周年只送点心，感觉有点太轻了。",
+     "那在刻了公司名字的座钟上配束花怎么样？能留作纪念。",
+     "刻名字的话，送到要一个月。赶不上庆祝的日子。",
+     "这样啊……那把最开始提的两个方案合在一起怎么样？其中一个弄成不占地方的程度。这样两边的担心就都没了吧。",
+     "啊，不错啊。",
+     "那我马上去安排。"
+    ],
+    "options": [
+     "送大束的花",
+     "送座钟配花",
+     "只送点心",
+     "花和点心一起送"
+    ]
+   },
+   "en": {
+    "scene": "At a company, a section chief and two employees are discussing a congratulatory gift for a client.",
+    "question": "What have they decided to send as a gift?",
+    "lines": [
+     "Okawa Trading is celebrating its fiftieth anniversary next month. What should we send them?",
+     "Flowers, surely. A big arrangement on their reception desk would really stand out.",
+     "But on days like that, flowers arrive from all sorts of companies and I hear they run out of space. Sweets could be shared among their staff.",
+     "Sweets... But just sweets for a fiftieth anniversary feels a little casual.",
+     "Then how about a desk clock engraved with their company name, with some flowers? It would be a lasting memento.",
+     "With engraving, it takes a month to arrive. It wouldn't be in time for the celebration.",
+     "I see... Then how about combining the first two ideas? With one of them kept small enough not to take up space. That would take care of both worries, wouldn't it?",
+     "Oh, that's good.",
+     "Then I'll arrange it right away."
+    ],
+    "options": [
+     "Send a large flower arrangement",
+     "Send a clock with flowers",
+     "Send sweets only",
+     "Send flowers and sweets together"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：科长说：「最初に出た二つの案を、合わせちゃうのはどう？」又说：「一つは、場所を取らない程度のものにして。」\n推理：最初两个方案是男职员的花和女职员的点心。大花没地方放，只送点心对五十周年「ちょっと軽い」，刻名字的座钟要一个月、赶不上。把花和点心一起送，花弄成不占地方的大小，两边的担心都没了。\n容易错：「最初に出た二つの案」要往前找；座钟方案也带花，但因赶不上被否定。",
+   "en": "Evidence: The section chief says: 「最初に出た二つの案を、合わせちゃうのはどう？」 and 「一つは、場所を取らない程度のものにして。」\nReasoning: The first two ideas were the man's flowers and the woman's sweets. Big flowers have nowhere to go, sweets alone feel 「ちょっと軽い」 for a fiftieth anniversary, and the engraved clock takes a month — too late. Sending flowers and sweets together, with the flowers kept small, removes both worries.\nTrap: 「最初に出た二つの案」 sends you back to the start; the clock idea also had flowers, but it was rejected for timing."
+  },
+  "wrong": [
+   {
+    "zh": "那天会收到很多花，「置く場所に困る」。",
+    "en": "They'll receive lots of flowers and run out of space."
+   },
+   {
+    "zh": "刻名字要一个月，「間に合いません」。",
+    "en": "The engraving takes a month — too late."
+   },
+   {
+    "zh": "科长觉得五十周年只送点心「ちょっと軽い」。",
+    "en": "The chief thinks sweets alone are too casual for a fiftieth anniversary."
+   },
+   null
+  ],
+  "traps": [
+   "half-right",
+   "not-possible"
+  ]
+ },
+ {
+  "id": "n2-m1-ck-603",
+  "type": "tougou",
+  "scene": "ホテルのフロントで、係の人が空港への行き方を説明しています。そのあと、出張で来ている男の人と女の人が話しています。",
+  "lines": [
+   [
+    "F1",
+    "空港へは、四つの行き方がございます。一つ目は、当ホテルの無料のシャトルバスです。朝七時から一時間おきに出ておりまして、空港まで五十分ほどです。前の日までに、フロントでご予約ください。二つ目は電車です。駅まで歩いて五分、途中二回乗り換えがありますが、四十分ほどで着きます。三つ目は、駅前から出ているリムジンバスです。朝六時から三十分おきに出ておりまして、乗り換えなしで一時間ほどです。料金は千五百円です。四つ目はタクシーで、三十分ほどですが、一万円近くかかります。"
+   ],
+   [
+    "M",
+    "俺、明日は八時の便なんだよね。一時間前には空港に着いてたいから……。"
+   ],
+   [
+    "F2",
+    "じゃあ、シャトルバスは間に合わないね。電車は？"
+   ],
+   [
+    "M",
+    "見本の入った箱があるから、二回も乗り換えるのはきついよ。タクシーは、一人だと会社がお金を出してくれないし。"
+   ],
+   [
+    "F2",
+    "じゃあ、一番早いのに乗れば、ちょうどいいんじゃない？"
+   ],
+   [
+    "M",
+    "そうだね。そうする。そっちは午後の便でしょ？"
+   ],
+   [
+    "F2",
+    "うん、二時。急がないから、お金がかからないのがいいな。電車も安いけど、乗り換え、苦手なんだよね。"
+   ],
+   [
+    "M",
+    "じゃあ、今日中にフロントで頼んどかないと。"
+   ],
+   [
+    "F2",
+    "あ、そうだね。あとで言っとく。"
+   ]
+  ],
+  "options": [
+   "シャトルバス",
+   "電車",
+   "リムジンバス",
+   "タクシー"
+  ],
+  "questions": [
+   {
+    "question": "質問1：男の人は何で空港へ行きますか。",
+    "answer": 2,
+    "why": {
+     "zh": "依据：男的说：「俺、明日は八時の便なんだよね。」女的建议：「じゃあ、一番早いのに乗れば、ちょうどいいんじゃない？」前台介绍机场大巴：「朝六時から三十分おきに出ておりまして、乗り換えなしで一時間ほどです。」\n推理：他想提前一小时，即七点前到机场。班车七点才开始，赶不上；带着样品箱，换乘两次的电车太累；一个人坐出租车公司不报销。最早六点的机场大巴约一小时，七点左右到，正好。\n容易错：要用时刻表的数字推算；「一番早いの」要和介绍对上，是机场大巴。",
+     "en": "Evidence: The man says: 「俺、明日は八時の便なんだよね。」 The woman suggests: 「じゃあ、一番早いのに乗れば、ちょうどいいんじゃない？」 The clerk said of the limousine bus: 「朝六時から三十分おきに出ておりまして、乗り換えなしで一時間ほどです。」\nReasoning: He wants to be at the airport an hour early, by seven. The shuttle only starts at seven; the train has two changes, too hard with his sample box; a solo taxi isn't paid for by his company. The first limousine bus at six takes about an hour, arriving around seven.\nTrap: you have to work it out from the timetable numbers; 「一番早いの」 must be matched to the limousine bus."
+    },
+    "wrong": [
+     {
+      "zh": "班车早上七点才开始，赶不上他八点的航班。",
+      "en": "The shuttle starts at seven, too late for his eight o'clock flight."
+     },
+     {
+      "zh": "他带着装样品的箱子，换乘两次「きつい」。",
+      "en": "Changing twice with his box of samples would be too hard."
+     },
+     null,
+     {
+      "zh": "一个人坐出租车「会社がお金を出してくれない」。",
+      "en": "The company won't pay for a taxi if he's alone."
+     }
+    ]
+   },
+   {
+    "question": "質問2：女の人は何で空港へ行きますか。",
+    "answer": 0,
+    "why": {
+     "zh": "依据：女的说：「急がないから、お金がかからないのがいいな。」前台介绍：「一つ目は、当ホテルの無料のシャトルバスです。」\n推理：她是下午两点的航班，不赶时间，想要不花钱的。免费的只有酒店班车；电车虽便宜，但她「乗り換え、苦手」。班车要前一天预约，所以男的提醒她「今日中にフロントで頼んどかないと」。\n容易错：便宜不等于免费；机场大巴是男的坐的。",
+     "en": "Evidence: The woman says: 「急がないから、お金がかからないのがいいな。」 The clerk said: 「一つ目は、当ホテルの無料のシャトルバスです。」\nReasoning: Her flight is at two, so she's in no hurry and wants something free. Only the hotel shuttle is free; the train is cheap, but she says 「乗り換え、苦手」. The shuttle must be booked the day before, so the man reminds her: 「今日中にフロントで頼んどかないと」.\nTrap: cheap isn't free; the limousine bus is the man's choice."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "电车便宜，但她「乗り換え、苦手」。",
+      "en": "The train is cheap, but she dislikes changing trains."
+     },
+     {
+      "zh": "机场大巴要一千五百日元，她想要不花钱的；坐最早一班的是男人。",
+      "en": "The limousine costs 1,500 yen and she wants a free option; it's the man who takes the first bus."
+     },
+     {
+      "zh": "出租车将近一万日元，她想要不花钱的。",
+      "en": "A taxi costs nearly 10,000 yen; she wants something free."
+     }
+    ]
+   }
+  ],
+  "tr": {
+   "zh": {
+    "scene": "酒店前台，工作人员在介绍去机场的方法。之后，来出差的一男一女在说话。",
+    "questions": [
+     "问题1：男人怎么去机场？",
+     "问题2：女人怎么去机场？"
+    ],
+    "lines": [
+     "去机场有四种方式。第一种是本酒店的免费班车，早上七点开始每小时一班，到机场大约五十分钟。请在前一天之前到前台预约。第二种是电车，走到车站五分钟，中途要换乘两次，大约四十分钟到。第三种是从车站前发车的机场大巴，早上六点开始每三十分钟一班，不用换乘，大约一个小时。票价一千五百日元。第四种是出租车，大约三十分钟，不过要将近一万日元。",
+     "我明天是八点的航班。想提前一个小时到机场……",
+     "那班车就赶不上了。电车呢？",
+     "我带着装样品的箱子，换乘两次太累了。出租车的话，一个人坐公司不给报销。",
+     "那坐最早的那班不就正好吗？",
+     "也是。就这样。你是下午的航班吧？",
+     "嗯，两点。不赶时间，最好是不花钱的。电车也便宜，不过我不擅长换乘。",
+     "那今天之内得去前台订好。",
+     "啊，对哦。待会儿去说。"
+    ],
+    "options": [
+     "酒店班车",
+     "电车",
+     "机场大巴",
+     "出租车"
+    ]
+   },
+   "en": {
+    "scene": "At a hotel front desk, a clerk explains how to get to the airport. Then a man and a woman on a business trip talk.",
+    "questions": [
+     "Question 1: How will the man get to the airport?",
+     "Question 2: How will the woman get to the airport?"
+    ],
+    "lines": [
+     "There are four ways to get to the airport. The first is our hotel's free shuttle bus. It runs every hour from seven a.m. and takes about fifty minutes. Please book at the front desk by the day before. The second is the train: five minutes' walk to the station, two changes on the way, and about forty minutes in all. The third is the airport limousine bus from in front of the station. It runs every thirty minutes from six a.m., with no changes, and takes about an hour. The fare is 1,500 yen. The fourth is a taxi, about thirty minutes, but it costs nearly 10,000 yen.",
+     "My flight tomorrow is at eight. I want to be at the airport an hour before...",
+     "Then the shuttle won't make it. What about the train?",
+     "I've got the box of samples, so changing twice would be tough. And the company won't pay for a taxi if it's just me.",
+     "Then if you catch the very first one, that should be just right, shouldn't it?",
+     "Yeah. I'll do that. Your flight's in the afternoon, right?",
+     "Yes, at two. I'm in no hurry, so something that doesn't cost anything would be nice. The train's cheap too, but I'm hopeless at changing trains.",
+     "Then you'll need to book it at the front desk today.",
+     "Oh, right. I'll tell them later."
+    ],
+    "options": [
+     "Shuttle bus",
+     "Train",
+     "Limousine bus",
+     "Taxi"
+    ]
+   }
+  },
+  "traps": [
+   "condition-conflict",
+   "number"
+  ]
+ }
+]

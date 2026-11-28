@@ -1,0 +1,21 @@
+=== metrik.py (jlpt v2.0) — target: N4 (kanji ~245, kosakata ~1.500) ===
+karakter total: 113
+kalimat: 4
+panjang kalimat rata-rata: 27.0 karakter
+panjang kalimat simpangan baku: 14.0
+kalimat panjang (>60 karakter): 0 (0.0%)
+kalimat pendek (<15 karakter): 0 (0.0%)
+rasio kanji: 41.0% (kanji 43 / kana+kanji 105)
+私は: 2 (17.70 per 1000 karakter)
+penghubung formal: 1 (1.00 per paragraf)
+partikel akhir kalimat (ね/よ/かな/さ/な): 0 {'ね': 0, 'よ': 0, 'かな': 0, 'さ': 0, 'な': 0}
+
+--- pola N3+ terdeteksi (target: 0) ---
+  1x N3: 曖昧 -> はっきりしない
+  1x N3: 妥協 -> ゆずる / がまんする
+  1x N3: 実施する -> 行う / する
+  1x N3: 不可欠 -> 大切 / 必要
+total temuan di atas N4: 4
+
+Catatan: semua angka di atas adalah diagnostik tanpa ambang lolos/gagal.
+Keputusan akhir ada di tangan pembaca (lihat SKILL.md Langkah 5-6).

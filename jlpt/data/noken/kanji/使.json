@@ -1,0 +1,49 @@
+{
+  "character": "使",
+  "level": "n5",
+  "meanings": {
+    "es": ["utilizar", "enviar"],
+    "en": ["to use", "to send"]
+  },
+  "onyomi": ["シ"],
+  "kunyomi": ["つか.う"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "使[つか]う",
+      "meaning": {
+        "es": "utilizar",
+        "en": "to use"
+      }
+    },
+    {
+      "word": "使用[しよう]",
+      "meaning": {
+        "es": "uso",
+        "en": "use"
+      }
+    },
+    {
+      "word": "行使[こうし]",
+      "meaning": {
+        "es": "empleo, ejercicio",
+        "en": "use, exercise"
+      }
+    },
+    {
+      "word": "天使[てんし]",
+      "meaning": {
+        "es": "ángel",
+        "en": "angel"
+      }
+    },
+    {
+      "word": "使者[ししゃ]",
+      "meaning": {
+        "es": "emisario",
+        "en": "envoy"
+      }
+    }
+  ],
+  "similar": ["作", "仕"]
+}

@@ -1,0 +1,49 @@
+{
+  "character": "六",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["seis"],
+    "en": ["six"]
+  },
+  "onyomi": ["ロク"],
+  "kunyomi": ["む.つ", "むっ.つ"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "六[ろく]",
+      "meaning": {
+        "es": "seis",
+        "en": "six"
+      }
+    },
+    {
+      "word": "六[むっ]つ",
+      "meaning": {
+        "es": "seis cosas",
+        "en": "six things"
+      }
+    },
+    {
+      "word": "六月[ろくがつ]",
+      "meaning": {
+        "es": "junio",
+        "en": "June"
+      }
+    },
+    {
+      "word": "第六感[だいろっかん]",
+      "meaning": {
+        "es": "sexto sentido",
+        "en": "sixth sense"
+      }
+    },
+    {
+      "word": "六日[むいか]",
+      "meaning": {
+        "es": "día 6",
+        "en": "6th day"
+      }
+    }
+  ]
+}

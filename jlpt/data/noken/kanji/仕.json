@@ -1,0 +1,35 @@
+{
+  "character": "仕",
+  "level": "n5",
+  "meanings": {
+    "es": ["servir", "hacer"],
+    "en": ["to serve", "to do, to make"]
+  },
+  "onyomi": ["シ"],
+  "kunyomi": [],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "仕事[しごと]",
+      "meaning": {
+        "es": "trabajo",
+        "en": "work, job"
+      }
+    },
+    {
+      "word": "仕方[しかた]",
+      "meaning": {
+        "es": "modo de hacer",
+        "en": "way of doing"
+      }
+    },
+    {
+      "word": "仕上[しあ]げ",
+      "meaning": {
+        "es": "acabado, finalización",
+        "en": "finish, completion"
+      }
+    }
+  ],
+  "similar": ["使"]
+}

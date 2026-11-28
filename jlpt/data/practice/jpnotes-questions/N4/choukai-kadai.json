@@ -1,0 +1,4823 @@
+[
+ {
+  "id": "n4-ck-101",
+  "type": "kadai",
+  "scene": "会社で 男の 人と 女の 人が 話しています。",
+  "question": "男の 人は 何時に 会社を 出ますか。",
+  "lines": [
+   [
+    "M",
+    "きょうは 3時に おきゃくさんの 会社へ 行きます。電車で 30分ぐらいですから、2時半に 出ます。"
+   ],
+   [
+    "F",
+    "あの 会社は 入る 前に うけつけで 名前を 書かなければ なりませんから、やくそくの 15分前には 着いて いた ほうが いいですよ。"
+   ],
+   [
+    "M",
+    "そうですか。じゃあ、2時に 出ましょうか。"
+   ],
+   [
+    "F",
+    "そんなに 早くなくても だいじょうぶですよ。"
+   ],
+   [
+    "M",
+    "分かりました。じゃあ、2時半より 15分 早く 出ます。"
+   ]
+  ],
+  "options": [
+   "2時",
+   "2時15分",
+   "2時半",
+   "2時45分"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "公司里一个男人和一个女人在说话。",
+    "question": "男人几点离开公司？",
+    "lines": [
+     "今天3点要去客户的公司。坐电车30分钟左右，所以两点半出发。",
+     "那家公司进去之前要在前台写名字，所以最好在约定时间的15分钟前就到。",
+     "是吗。那我2点出发吧？",
+     "不用那么早也没关系。",
+     "知道了。那我比两点半早15分钟出发。"
+    ],
+    "options": [
+     "2点",
+     "2点15分",
+     "两点半",
+     "2点45分"
+    ]
+   },
+   "en": {
+    "scene": "A man and a woman are talking at the office.",
+    "question": "What time will the man leave the office?",
+    "lines": [
+     "I'm visiting a client's company at three today. It's about thirty minutes by train, so I'll leave at two thirty.",
+     "At that company you have to write your name at reception before you go in, so you'd better be there fifteen minutes before the appointment.",
+     "I see. Then should I leave at two?",
+     "You don't need to leave that early.",
+     "OK. Then I'll leave fifteen minutes earlier than two thirty."
+    ],
+    "options": [
+     "2:00",
+     "2:15",
+     "2:30",
+     "2:45"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的最后说：「じゃあ、2時半より 15分 早く 出ます。」\n推理：原计划「2時半に 出ます」；女的说要在约定的15分钟前到。男的提出「2時に 出ましょうか」，又被「そんなに 早くなくても だいじょうぶ」否定，最后定为比两点半早15分钟，即2点15分。",
+   "en": "Evidence: The man finally says: 「じゃあ、2時半より 15分 早く 出ます。」\nReasoning: His plan was 「2時半に 出ます」; she says he should arrive 15 minutes before the appointment. His idea 「2時に 出ましょうか」 is turned down with 「そんなに 早くなくても だいじょうぶ」, so he leaves 15 minutes earlier than 2:30, at 2:15."
+  },
+  "wrong": [
+   {
+    "zh": "2点是男人自己提的，女人说「そんなに 早くなくても だいじょうぶ」。",
+    "en": "Two o'clock was his idea; she says he doesn't need to leave that early."
+   },
+   null,
+   {
+    "zh": "两点半是一开始的打算，没有算上提前15分钟。",
+    "en": "2:30 was his first plan, before the 15 minutes early were added."
+   },
+   {
+    "zh": "2点45分是应该到达的时间（3点的15分钟前），不是出发的时间。",
+    "en": "2:45 is when he should arrive (15 minutes before 3:00), not when he leaves."
+   }
+  ],
+  "traps": [
+   "condition-conflict",
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-102",
+  "type": "kadai",
+  "scene": "大学で 女の 学生と 男の 学生が 話しています。",
+  "question": "二人は 何曜日に 図書館へ 行きますか。",
+  "lines": [
+   [
+    "F",
+    "レポートの 本を さがしに、いっしょに 図書館へ 行かない？ 月曜日は どう？"
+   ],
+   [
+    "M",
+    "月曜日は 図書館が 休みだよ。"
+   ],
+   [
+    "F",
+    "あ、そうか。じゃあ、火曜日は？"
+   ],
+   [
+    "M",
+    "火曜日は アルバイトが あるんだ。水曜日の 午後なら あいてるけど。"
+   ],
+   [
+    "F",
+    "水曜日は わたしが だめなの。じゅぎょうが 夜まで あるから。木曜日か 金曜日は？"
+   ],
+   [
+    "M",
+    "金曜日は 図書館が 早く しまるから、木曜日に しよう。"
+   ]
+  ],
+  "options": [
+   "月曜日",
+   "火曜日",
+   "水曜日",
+   "木曜日"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "大学里一个女学生和一个男学生在说话。",
+    "question": "两个人星期几去图书馆？",
+    "lines": [
+     "一起去图书馆找写报告用的书吧？星期一怎么样？",
+     "星期一图书馆休息哦。",
+     "啊，对哦。那星期二呢？",
+     "星期二我要打工。星期三下午的话有空。",
+     "星期三我不行，课一直上到晚上。星期四或者星期五呢？",
+     "星期五图书馆关门早，就定星期四吧。"
+    ],
+    "options": [
+     "星期一",
+     "星期二",
+     "星期三",
+     "星期四"
+    ]
+   },
+   "en": {
+    "scene": "A female student and a male student are talking at university.",
+    "question": "On which day will the two of them go to the library?",
+    "lines": [
+     "Want to go to the library together to look for books for the report? How about Monday?",
+     "The library is closed on Mondays.",
+     "Oh, right. Then what about Tuesday?",
+     "I've got my part-time job on Tuesday. I'm free on Wednesday afternoon, though.",
+     "Wednesday's no good for me — I have classes until the evening. Thursday or Friday?",
+     "The library closes early on Fridays, so let's make it Thursday."
+    ],
+    "options": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的最后说：「金曜日は 図書館が 早く しまるから、木曜日に しよう。」\n推理：每提一天都被否定：星期一「図書館が 休み」，星期二男的「アルバイトが ある」，星期三女的「わたしが だめなの」；剩下星期四和星期五，星期五关门早，所以定星期四。",
+   "en": "Evidence: The man finally says: 「金曜日は 図書館が 早く しまるから、木曜日に しよう。」\nReasoning: Each day is ruled out: on Monday 「図書館が 休み」, on Tuesday he has 「アルバイトが ある」, on Wednesday she says 「わたしが だめなの」. Of Thursday and Friday, Friday closes early, so Thursday."
+  },
+  "wrong": [
+   {
+    "zh": "星期一图书馆「休み」。",
+    "en": "The library is closed on Monday."
+   },
+   {
+    "zh": "星期二男学生要打工。",
+    "en": "He has his part-time job on Tuesday."
+   },
+   {
+    "zh": "星期三男学生有空，但女学生「じゅぎょうが 夜まで ある」。",
+    "en": "He's free on Wednesday, but she has classes until the evening."
+   },
+   null
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n4-ck-103",
+  "type": "kadai",
+  "scene": "店で 女の 人と 店の 人が 話しています。",
+  "question": "女の 人は いくら はらいますか。",
+  "lines": [
+   [
+    "F",
+    "すみません、この セーターは 5000円ですか。"
+   ],
+   [
+    "M",
+    "はい。でも 今週は セールで、1000円 安く なって おります。"
+   ],
+   [
+    "F",
+    "そうですか。それから、この 500円びきの クーポンも 使えますか。"
+   ],
+   [
+    "M",
+    "もうしわけ ございません。そちらは 5000円 以上 お買い物を された 方の クーポンでございます。"
+   ],
+   [
+    "F",
+    "あ、セールの ねだんだと 5000円に なりませんね。"
+   ],
+   [
+    "M",
+    "はい、もうしわけ ございません。"
+   ],
+   [
+    "F",
+    "いいえ。じゃあ、これを ください。"
+   ]
+  ],
+  "options": [
+   "3500円",
+   "4000円",
+   "4500円",
+   "5000円"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "店里一个女人和店员在说话。",
+    "question": "女人付多少钱？",
+    "lines": [
+     "请问，这件毛衣是5000日元吗？",
+     "是的。不过这周打折，便宜1000日元。",
+     "是吗。另外，这张减500日元的优惠券也能用吗？",
+     "非常抱歉。那张优惠券是购物满5000日元以上才能用的。",
+     "啊，按打折的价格就不到5000日元了呢。",
+     "是的，非常抱歉。",
+     "没关系。那我要这件。"
+    ],
+    "options": [
+     "3500日元",
+     "4000日元",
+     "4500日元",
+     "5000日元"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a shop assistant are talking in a shop.",
+    "question": "How much will the woman pay?",
+    "lines": [
+     "Excuse me, is this sweater 5,000 yen?",
+     "Yes. But it's on sale this week, 1,000 yen off.",
+     "I see. And can I use this 500-yen-off coupon too?",
+     "I'm very sorry. That coupon is for purchases of 5,000 yen or more.",
+     "Ah, at the sale price it doesn't come to 5,000 yen.",
+     "No, I'm very sorry.",
+     "That's all right. I'll take this, then."
+    ],
+    "options": [
+     "3,500 yen",
+     "4,000 yen",
+     "4,500 yen",
+     "5,000 yen"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「あ、セールの ねだんだと 5000円に なりませんね。」\n推理：原价5000日元，这周「1000円 安く なって」，是4000日元；优惠券要买「5000円 以上」才能用，打折后的价格不够，所以用不了，付4000日元。",
+   "en": "Evidence: The woman says: 「あ、セールの ねだんだと 5000円に なりませんね。」\nReasoning: The 5,000-yen sweater is 「1000円 安く なって」 this week, so 4,000 yen. The coupon needs a purchase of 「5000円 以上」, and the sale price falls short, so it can't be used: she pays 4,000 yen."
+  },
+  "wrong": [
+   {
+    "zh": "3500日元是打折后又用了优惠券，但优惠券用不了。",
+    "en": "3,500 yen assumes the coupon too, but it can't be used."
+   },
+   null,
+   {
+    "zh": "4500日元是只用了优惠券、没算打折。",
+    "en": "4,500 yen takes off the coupon instead of the sale discount."
+   },
+   {
+    "zh": "5000日元是打折前的价格。",
+    "en": "5,000 yen is the price before the sale."
+   }
+  ],
+  "traps": [
+   "condition-conflict",
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-104",
+  "type": "kadai",
+  "scene": "日本語学校で 女の 先生と 男の 学生が 話しています。",
+  "question": "男の 学生は しゅくだいで どこを しますか。",
+  "lines": [
+   [
+    "F",
+    "きょうの しゅくだいは テキストの 35ページ、1ばんから 4ばんまでです。"
+   ],
+   [
+    "M",
+    "先生、35ページは 先週 やりましたよ。"
+   ],
+   [
+    "F",
+    "あ、ごめんなさい。45ページでした。45ページの 1ばんから 4ばんまでです。"
+   ],
+   [
+    "M",
+    "4ばんは まだ ならって いない ぶんぽうですが……。"
+   ],
+   [
+    "F",
+    "そうですね。じゃあ、4ばんは 来週 じゅぎょうで やりましょう。それから、2ばんは 今から クラスで いっしょに やります。"
+   ],
+   [
+    "M",
+    "じゃあ、しゅくだいは のこりの 二つですね。"
+   ]
+  ],
+  "options": [
+   "35ページの 1ばんと 3ばん",
+   "45ページの 1ばんと 2ばん",
+   "45ページの 1ばんと 3ばん",
+   "45ページの 1ばんから 4ばん"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "日语学校里女老师和男学生在说话。",
+    "question": "男学生作业做哪里？",
+    "lines": [
+     "今天的作业是课本第35页，第1题到第4题。",
+     "老师，第35页上周做过了。",
+     "啊，对不起。是第45页。第45页的第1题到第4题。",
+     "第4题是还没学过的语法……",
+     "是啊。那第4题下周在课上做吧。还有，第2题现在在班上一起做。",
+     "那作业就是剩下的两道题了。"
+    ],
+    "options": [
+     "第35页的第1题和第3题",
+     "第45页的第1题和第2题",
+     "第45页的第1题和第3题",
+     "第45页的第1题到第4题"
+    ]
+   },
+   "en": {
+    "scene": "A female teacher and a male student are talking at a Japanese language school.",
+    "question": "Which part will the male student do for homework?",
+    "lines": [
+     "Today's homework is page 35 of the textbook, exercises 1 to 4.",
+     "Sensei, we did page 35 last week.",
+     "Oh, sorry. It's page 45. Page 45, exercises 1 to 4.",
+     "Exercise 4 uses grammar we haven't learned yet...",
+     "That's true. Then we'll do exercise 4 in class next week. And we'll do exercise 2 together in class right now.",
+     "So the homework is the remaining two."
+    ],
+    "options": [
+     "Page 35, exercises 1 and 3",
+     "Page 45, exercises 1 and 2",
+     "Page 45, exercises 1 and 3",
+     "Page 45, exercises 1 to 4"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的确认：「じゃあ、しゅくだいは のこりの 二つですね。」\n推理：老师先说35页，被提醒「35ページは 先週 やりましたよ」后改成45页第1到第4题；接着第4题「来週 じゅぎょうで」做，第2题「今から クラスで」做，剩下的是第1题和第3题。",
+   "en": "Evidence: The student confirms: 「じゃあ、しゅくだいは のこりの 二つですね。」\nReasoning: The teacher first says page 35; after 「35ページは 先週 やりましたよ」 she corrects it to page 45, exercises 1 to 4. Then exercise 4 is done 「来週 じゅぎょうで」 and exercise 2 「今から クラスで」, leaving exercises 1 and 3."
+  },
+  "wrong": [
+   {
+    "zh": "第35页上周已经做过了，老师改成了第45页。",
+    "en": "Page 35 was done last week; the teacher corrects it to page 45."
+   },
+   {
+    "zh": "第2题「今から クラスで」做，不是作业。",
+    "en": "Exercise 2 is done in class now, not as homework."
+   },
+   null,
+   {
+    "zh": "第4题下周在课上做，第2题现在做，不是4道题都做。",
+    "en": "Exercise 4 is next week and 2 is done now — not all four."
+   }
+  ],
+  "traps": [
+   "done-already",
+   "later",
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-105",
+  "type": "kadai",
+  "scene": "大学で 男の 学生と 女の 学生が 話しています。",
+  "question": "男の 学生は これから なんがいへ 行きますか。",
+  "lines": [
+   [
+    "M",
+    "ねえ、山田先生の 研究室、3階だよね。"
+   ],
+   [
+    "F",
+    "前は 3階だったけど、今年から 5階に かわったよ。でも 先生、今は 研究室に いないと 思う。3時まで 2階の 教室で じゅぎょうだから。"
+   ],
+   [
+    "M",
+    "じゃあ、2階の 教室の 前で 待とうかな。"
+   ],
+   [
+    "F",
+    "あ、先生、きょうは じゅぎょうの あと、すぐ 1階の じむしつに 行くって 言ってたよ。"
+   ],
+   [
+    "M",
+    "そうか。じゃあ、そっちで 待つよ。ありがとう。"
+   ]
+  ],
+  "options": [
+   "1階",
+   "2階",
+   "3階",
+   "5階"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "大学里一个男学生和一个女学生在说话。",
+    "question": "男学生接下来去几楼？",
+    "lines": [
+     "喂，山田老师的研究室是在3楼吧？",
+     "以前在3楼，今年起换到5楼了。不过老师现在应该不在研究室，他3点前在2楼的教室上课。",
+     "那我在2楼教室门口等吧。",
+     "啊，老师说今天下课后马上要去1楼的办公室。",
+     "这样啊。那我去那边等。谢谢。"
+    ],
+    "options": [
+     "1楼",
+     "2楼",
+     "3楼",
+     "5楼"
+    ]
+   },
+   "en": {
+    "scene": "A male student and a female student are talking at university.",
+    "question": "Which floor will the male student go to now?",
+    "lines": [
+     "Hey, Professor Yamada's office is on the third floor, right?",
+     "It used to be on the third, but it moved to the fifth this year. But I don't think he's in his office now — he's teaching in a second-floor classroom until three.",
+     "Then maybe I'll wait outside the second-floor classroom.",
+     "Oh, he said that today he's going straight to the office on the first floor after class.",
+     "I see. Then I'll wait there. Thanks."
+    ],
+    "options": [
+     "The first floor",
+     "The second floor",
+     "The third floor",
+     "The fifth floor"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「あ、先生、きょうは じゅぎょうの あと、すぐ 1階の じむしつに 行くって 言ってたよ。」男的答「じゃあ、そっちで 待つよ。」\n推理：研究室从3楼搬到了5楼，但老师现在不在；男的本想「2階の 教室の 前で 待とう」，女的用「あ」补充老师下课后马上去1楼，男的就改去「そっち」，即1楼等。",
+   "en": "Evidence: The woman says: 「あ、先生、きょうは じゅぎょうの あと、すぐ 1階の じむしつに 行くって 言ってたよ。」, and he replies 「じゃあ、そっちで 待つよ。」\nReasoning: The office moved from the third to the fifth floor, but the teacher isn't there now. He plans 「2階の 教室の 前で 待とう」, but with 「あ」 she adds that the teacher goes straight to the first floor after class, so he waits 「そっち」, on the first floor."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "2楼的教室是老师上课的地方，但下课后老师马上去1楼，所以男学生改去1楼等。",
+    "en": "The second floor is where he's teaching, but he'll go straight to the first floor afterwards, so the student waits there instead."
+   },
+   {
+    "zh": "研究室以前在3楼，今年换到5楼了。",
+    "en": "The office used to be on the third floor; it's on the fifth now."
+   },
+   {
+    "zh": "5楼是现在的研究室，但老师现在不在研究室。",
+    "en": "The fifth floor is the office now, but the professor isn't there."
+   }
+  ],
+  "traps": [
+   "condition-conflict",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n4-ck-106",
+  "type": "kadai",
+  "scene": "家で 女の 人と 男の 人が 話しています。",
+  "question": "男の 人は ジュースを なんぼん 買いますか。",
+  "lines": [
+   [
+    "F",
+    "あしたの パーティー、10人 来るから、ジュースを 10本 買って きて くれる？"
+   ],
+   [
+    "M",
+    "いいよ。でも れいぞうこに 4本 あるから、6本で いいんじゃない？"
+   ],
+   [
+    "F",
+    "あ、あれは 弟の だから、使わないで。"
+   ],
+   [
+    "M",
+    "分かった。あ、そうだ。田中さんと 木下さんは、あした 来られないって 言ってたよ。"
+   ],
+   [
+    "F",
+    "あ、そうだった。じゃあ、来る 人の かずだけ 買って きて。"
+   ],
+   [
+    "M",
+    "うん、分かった。"
+   ]
+  ],
+  "options": [
+   "4本",
+   "6本",
+   "8本",
+   "10本"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "家里一个女人和一个男人在说话。",
+    "question": "男人买几瓶果汁？",
+    "lines": [
+     "明天的聚会有10个人来，你能去买10瓶果汁吗？",
+     "好啊。不过冰箱里有4瓶，买6瓶就行了吧？",
+     "啊，那是我弟弟的，别动。",
+     "知道了。啊，对了，田中和木下说明天来不了。",
+     "啊，对哦。那就按来的人数买吧。",
+     "嗯，知道了。"
+    ],
+    "options": [
+     "4瓶",
+     "6瓶",
+     "8瓶",
+     "10瓶"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking at home.",
+    "question": "How many bottles of juice will the man buy?",
+    "lines": [
+     "Ten people are coming to the party tomorrow — could you buy ten bottles of juice?",
+     "Sure. But there are four in the fridge, so six should do, right?",
+     "Oh, those are my brother's, so don't use them.",
+     "Got it. Oh, right — Tanaka-san and Kinoshita-san said they can't come tomorrow.",
+     "Oh, that's right. Then just buy as many as there are people coming.",
+     "OK, got it."
+    ],
+    "options": [
+     "Four",
+     "Six",
+     "Eight",
+     "Ten"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「じゃあ、来る 人の かずだけ 買って きて。」\n推理：本来10人买10瓶；冰箱里的4瓶「弟の だから、使わないで」，不能扣掉；田中和木下「来られない」，来的是8个人，所以买8瓶。",
+   "en": "Evidence: The woman says: 「じゃあ、来る 人の かずだけ 買って きて。」\nReasoning: Ten people means ten bottles at first. The four in the fridge are off limits: 「弟の だから、使わないで」. Tanaka and Kinoshita are 「来られない」, so eight people come and he buys eight."
+  },
+  "wrong": [
+   {
+    "zh": "4瓶是冰箱里弟弟的果汁，不能用。",
+    "en": "Four is the number in the fridge, and those are her brother's."
+   },
+   {
+    "zh": "6瓶是男人想用冰箱里的4瓶时的数，但那是弟弟的。",
+    "en": "Six assumes using the four in the fridge, but they're her brother's."
+   },
+   null,
+   {
+    "zh": "10瓶是一开始的人数，后来知道有两个人来不了。",
+    "en": "Ten was the first head count; two people can't come."
+   }
+  ],
+  "traps": [
+   "someone-else",
+   "condition-conflict",
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-107",
+  "type": "kadai",
+  "scene": "うちで お母さんと 男の 子が 話しています。",
+  "question": "男の 子は まず 何を しますか。",
+  "lines": [
+   [
+    "F",
+    "たけし、きょう おばあちゃんが 来るから、手つだって くれる？ まず スーパーで ぎゅうにゅうと たまごを 買って きて。"
+   ],
+   [
+    "M",
+    "いいよ。あ、でも その 前に へやの そうじ しなくて いい？"
+   ],
+   [
+    "F",
+    "へやは きのう お父さんが して くれたから、だいじょうぶ。"
+   ],
+   [
+    "M",
+    "そっか。じゃあ、すぐ 買い物に 行って くるね。"
+   ],
+   [
+    "F",
+    "あ、待って。スーパーは 10時からだから、まだ 開いて ないわ。先に にわの 花に 水を やって くれる？ りょうりは お母さんが するから。"
+   ],
+   [
+    "M",
+    "わかった。"
+   ]
+  ],
+  "options": [
+   "へやを そうじする",
+   "買い物に 行く",
+   "花に 水を やる",
+   "りょうりを 作る"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "家里，妈妈和男孩在说话。",
+    "question": "男孩首先要做什么？",
+    "lines": [
+     "小武，今天奶奶要来，能帮个忙吗？先去超市买牛奶和鸡蛋回来。",
+     "好啊。啊，不过在那之前不用打扫房间吗？",
+     "房间昨天爸爸已经打扫过了，没问题。",
+     "这样啊。那我马上去买东西。",
+     "啊，等一下。超市十点才开门，现在还没开呢。你先给院子里的花浇水吧？饭妈妈来做。",
+     "知道了。"
+    ],
+    "options": [
+     "打扫房间",
+     "去买东西",
+     "给花浇水",
+     "做饭"
+    ]
+   },
+   "en": {
+    "scene": "A mother and her son are talking at home.",
+    "question": "What will the boy do first?",
+    "lines": [
+     "Takeshi, Grandma's coming today, so can you help? First go to the supermarket and get milk and eggs.",
+     "Sure. Oh, but shouldn't I clean my room before that?",
+     "Dad cleaned the room yesterday, so it's fine.",
+     "OK. Then I'll go shopping right away.",
+     "Oh, wait. The supermarket opens at ten, so it isn't open yet. Can you water the flowers in the garden first? I'll do the cooking.",
+     "Got it."
+    ],
+    "options": [
+     "Clean the room",
+     "Go shopping",
+     "Water the flowers",
+     "Cook"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：妈妈说：「先に にわの 花に 水を やって くれる？」\n推理：妈妈先说「まず スーパーで」买东西，又用「あ、待って」改口：超市「10時からだから、まだ 開いて ない」，所以先浇花。房间爸爸昨天打扫过，饭由妈妈做。",
+   "en": "Evidence: The mother says: 「先に にわの 花に 水を やって くれる？」\nReasoning: She first says 「まず スーパーで」 for shopping, then corrects herself with 「あ、待って」: the supermarket is 「10時からだから、まだ 開いて ない」, so watering comes first. Dad cleaned the room yesterday, and she does the cooking."
+  },
+  "wrong": [
+   {
+    "zh": "房间昨天爸爸已经打扫过了。",
+    "en": "Dad already cleaned the room yesterday."
+   },
+   {
+    "zh": "超市十点才开门，买东西放在浇花之后。",
+    "en": "The supermarket opens at ten, so shopping comes after watering."
+   },
+   null,
+   {
+    "zh": "做饭是妈妈来做。",
+    "en": "His mother will do the cooking."
+   }
+  ],
+  "traps": [
+   "done-already",
+   "not-possible",
+   "someone-else"
+  ]
+ },
+ {
+  "id": "n4-ck-108",
+  "type": "kadai",
+  "scene": "映画館で 男の 学生と 女の 学生が 話しています。",
+  "question": "二人で いくら はらいますか。",
+  "lines": [
+   [
+    "M",
+    "大人は 1800円で、学生は 1200円だって。"
+   ],
+   [
+    "F",
+    "わたしたち、二人とも 学生だから、2400円だね。"
+   ],
+   [
+    "M",
+    "あっ、ぼく、がくせいしょうを 家に わすれちゃった。"
+   ],
+   [
+    "F",
+    "えっ、じゃあ、学生の ねだんで 買えないね。"
+   ],
+   [
+    "M",
+    "うん、ごめん。ぼくは 大人の ねだんで 買うよ。"
+   ],
+   [
+    "F",
+    "しかたないね。わたしは がくせいしょう、持ってるから だいじょうぶ。"
+   ]
+  ],
+  "options": [
+   "1800円",
+   "2400円",
+   "3000円",
+   "3600円"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "电影院里一个男学生和一个女学生在说话。",
+    "question": "两个人一共付多少钱？",
+    "lines": [
+     "说是成人1800日元，学生1200日元。",
+     "我们俩都是学生，那就是2400日元。",
+     "啊，我把学生证忘在家里了。",
+     "诶，那就不能按学生价买了。",
+     "嗯，对不起。我按成人价买。",
+     "没办法。我带着学生证，没问题。"
+    ],
+    "options": [
+     "1800日元",
+     "2400日元",
+     "3000日元",
+     "3600日元"
+    ]
+   },
+   "en": {
+    "scene": "A male student and a female student are talking at a cinema.",
+    "question": "How much will the two of them pay altogether?",
+    "lines": [
+     "It says adults are 1,800 yen and students 1,200.",
+     "We're both students, so that's 2,400 yen.",
+     "Oh no, I left my student ID at home.",
+     "What? Then you can't get the student price.",
+     "Yeah, sorry. I'll pay the adult price.",
+     "Can't be helped. I've got my student ID, so I'm fine."
+    ],
+    "options": [
+     "1,800 yen",
+     "2,400 yen",
+     "3,000 yen",
+     "3,600 yen"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「ぼくは 大人の ねだんで 買うよ。」女的说：「わたしは がくせいしょう、持ってるから だいじょうぶ。」\n推理：女的先算的「2400円」是两人都按学生价；男的「がくせいしょうを 家に わすれちゃった」，只能按成人价1800日元，女的按学生价1200日元，合计3000日元。",
+   "en": "Evidence: The man says: 「ぼくは 大人の ねだんで 買うよ。」 The woman says: 「わたしは がくせいしょう、持ってるから だいじょうぶ。」\nReasoning: Her first total 「2400円」 is two student tickets. But he says 「がくせいしょうを 家に わすれちゃった」, so he pays the adult 1,800 yen and she the student 1,200 yen: 3,000 yen."
+  },
+  "wrong": [
+   {
+    "zh": "1800日元只是男学生一个人的票价。",
+    "en": "1,800 yen is only his ticket."
+   },
+   {
+    "zh": "2400日元是两人都按学生价，但男学生忘了学生证。",
+    "en": "2,400 yen is two student tickets, but he forgot his ID."
+   },
+   null,
+   {
+    "zh": "3600日元是两人都按成人价，但女学生带着学生证。",
+    "en": "3,600 yen is two adult tickets, but she has her ID."
+   }
+  ],
+  "traps": [
+   "condition-conflict",
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-109",
+  "type": "kadai",
+  "scene": "店で 女の 人と 店の 人が 話しています。",
+  "question": "ソファは 何日に とどきますか。",
+  "lines": [
+   [
+    "M",
+    "ありがとうございました。ソファは 15日に お家に おとどけします。"
+   ],
+   [
+    "F",
+    "15日は 出かけて いて、家に いないんです。16日は どうですか。"
+   ],
+   [
+    "M",
+    "16日は 日曜日なので、はいたつが できないんです。"
+   ],
+   [
+    "F",
+    "じゃあ、19日に おねがいします。"
+   ],
+   [
+    "M",
+    "19日ですね。……もうしわけ ございません。19日は もう よやくが いっぱいで……。その つぎの 日でしたら だいじょうぶですが。"
+   ],
+   [
+    "F",
+    "じゃあ、その 日で おねがいします。"
+   ]
+  ],
+  "options": [
+   "15日",
+   "16日",
+   "19日",
+   "20日"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "店里一个女人和店员在说话。",
+    "question": "沙发几号送到？",
+    "lines": [
+     "谢谢惠顾。沙发15号送到您家。",
+     "15号我出门，不在家。16号可以吗？",
+     "16号是星期天，不能配送。",
+     "那就请19号送。",
+     "19号是吧。……非常抱歉，19号已经约满了。再下一天的话可以。",
+     "那就那天吧。"
+    ],
+    "options": [
+     "15号",
+     "16号",
+     "19号",
+     "20号"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a shop assistant are talking in a shop.",
+    "question": "On what date will the sofa be delivered?",
+    "lines": [
+     "Thank you very much. We'll deliver the sofa to your home on the 15th.",
+     "I'll be out on the 15th, so I won't be home. How about the 16th?",
+     "The 16th is a Sunday, so we can't deliver.",
+     "Then the 19th, please.",
+     "The 19th... I'm very sorry, the 19th is already full. The day after that would be fine, though.",
+     "Then that day, please."
+    ],
+    "options": [
+     "The 15th",
+     "The 16th",
+     "The 19th",
+     "The 20th"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：店员说：「その つぎの 日でしたら だいじょうぶですが。」女的答：「じゃあ、その 日で おねがいします。」\n推理：15号女的不在家，16号星期天不配送，19号「もう よやくが いっぱい」；「その つぎの 日」指19号的下一天，也就是20号。\n容易错：女的最后说出口的是19号，但那天已约满；答案的日期没有直接说出来。",
+   "en": "Evidence: The clerk says: 「その つぎの 日でしたら だいじょうぶですが。」 She replies: 「じゃあ、その 日で おねがいします。」\nReasoning: She is out on the 15th, there are no Sunday deliveries on the 16th, and the 19th is 「もう よやくが いっぱい」. 「その つぎの 日」 is the day after the 19th, the 20th.\nTrap: the last date she names is the 19th, which is full; the answer date is never said aloud."
+  },
+  "wrong": [
+   {
+    "zh": "15号女人不在家。",
+    "en": "She won't be home on the 15th."
+   },
+   {
+    "zh": "16号是星期天，不能配送。",
+    "en": "The 16th is a Sunday; no deliveries."
+   },
+   {
+    "zh": "19号已经约满了。",
+    "en": "The 19th is already full."
+   },
+   null
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict",
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-110",
+  "type": "kadai",
+  "scene": "女の 人と 男の 人が 電話で 話しています。",
+  "question": "二人は あした 何時に 駅で 会いますか。",
+  "lines": [
+   [
+    "F",
+    "あしたの 映画、10時半からだよね。駅で 10時に 会おうか。"
+   ],
+   [
+    "M",
+    "駅から 映画館まで 歩いて 20分 かかるよ。チケットも 買わなきゃ いけないし、10時じゃ おそいと 思う。"
+   ],
+   [
+    "F",
+    "そっか。じゃあ、9時半は どう？"
+   ],
+   [
+    "M",
+    "うーん、9時半は ちょっと 早いなあ。チケットは 今夜 インターネットで 買って おくよ。"
+   ],
+   [
+    "F",
+    "ありがとう。じゃあ、10時より 20分 早く 会おう。"
+   ],
+   [
+    "M",
+    "うん、そう しよう。"
+   ]
+  ],
+  "options": [
+   "9時半",
+   "9時40分",
+   "10時",
+   "10時半"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "一个女人和一个男人在打电话。",
+    "question": "两个人明天几点在车站见面？",
+    "lines": [
+     "明天的电影是10点半开始吧。10点在车站见吧？",
+     "从车站走到电影院要20分钟。还得买票，10点我觉得太晚了。",
+     "这样啊。那9点半怎么样？",
+     "嗯……9点半有点早。票我今晚在网上买好。",
+     "谢谢。那就比10点早20分钟见吧。",
+     "嗯，就这样。"
+    ],
+    "options": [
+     "9点半",
+     "9点40分",
+     "10点",
+     "10点半"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking on the phone.",
+    "question": "What time will the two of them meet at the station tomorrow?",
+    "lines": [
+     "Tomorrow's film starts at ten thirty, right? Shall we meet at the station at ten?",
+     "It's a twenty-minute walk from the station to the cinema. And we have to buy tickets, so I think ten is too late.",
+     "Right. Then how about nine thirty?",
+     "Hmm, nine thirty's a bit early. I'll buy the tickets online tonight.",
+     "Thanks. Then let's meet twenty minutes earlier than ten.",
+     "Yeah, let's do that."
+    ],
+    "options": [
+     "9:30",
+     "9:40",
+     "10:00",
+     "10:30"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「じゃあ、10時より 20分 早く 会おう。」\n推理：10点见面男的说「10時じゃ おそい」，女的提的9点半又「ちょっと 早い」；男的说票「今夜 インターネットで 買って おく」，所以提前20分钟就够，10点减20分钟是9点40分。\n容易错：答案的时间没有直接说出来，要自己用10点减20分钟。",
+   "en": "Evidence: The woman says: 「じゃあ、10時より 20分 早く 会おう。」\nReasoning: He says 「10時じゃ おそい」, and her 9:30 is 「ちょっと 早い」. He will buy the tickets 「今夜 インターネットで 買って おく」, so 20 minutes earlier is enough: ten minus twenty minutes is 9:40.\nTrap: the answer time is never said; you have to take 20 minutes off ten yourself."
+  },
+  "wrong": [
+   {
+    "zh": "9点半男人觉得「ちょっと 早い」。",
+    "en": "He thinks 9:30 is a bit early."
+   },
+   null,
+   {
+    "zh": "10点要走20分钟又要买票，男人说太晚了。",
+    "en": "Ten is too late with the 20-minute walk and buying tickets."
+   },
+   {
+    "zh": "10点半是电影开始的时间。",
+    "en": "10:30 is when the film starts."
+   }
+  ],
+  "traps": [
+   "condition-conflict",
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-111",
+  "type": "kadai",
+  "scene": "男の 人と 女の 人が 話しています。",
+  "question": "男の 人は あした 何を 着て 行きますか。",
+  "lines": [
+   [
+    "M",
+    "あしたの 会社の バーベキュー、スーツで 行った ほうが いいかな。"
+   ],
+   [
+    "F",
+    "スーツは いらないよ。みんな ふだんの 服で 来るから。"
+   ],
+   [
+    "M",
+    "じゃあ、Tシャツで いいね。"
+   ],
+   [
+    "F",
+    "うーん、川の 近くは 夜 さむく なるし、むしも 多いから、長い そでの ほうが いいよ。"
+   ],
+   [
+    "M",
+    "じゃあ、セーターは？"
+   ],
+   [
+    "F",
+    "セーターは あついよ。まだ 9月だから。"
+   ],
+   [
+    "M",
+    "そうだね。じゃあ、長そでの シャツに するよ。"
+   ]
+  ],
+  "options": [
+   "スーツ",
+   "セーター",
+   "Tシャツ",
+   "長そでの シャツ"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. The same young man in all four panels, standing facing the viewer, full body. He is wearing a business suit with a jacket and a necktie.",
+   "Simple black-and-white line drawing, no text. The same young man in all four panels, standing facing the viewer, full body. He is wearing a thick, chunky knitted sweater with long sleeves.",
+   "Simple black-and-white line drawing, no text. The same young man in all four panels, standing facing the viewer, full body. He is wearing a plain T-shirt with short sleeves (bare forearms clearly visible).",
+   "Simple black-and-white line drawing, no text. The same young man in all four panels, standing facing the viewer, full body. He is wearing a plain button-up shirt with long sleeves down to the wrists, no jacket, no tie."
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "一个男人和一个女人在说话。",
+    "question": "男人明天穿什么去？",
+    "lines": [
+     "明天公司的烧烤，穿西装去比较好吧？",
+     "不用穿西装啦。大家都穿平时的衣服来。",
+     "那穿T恤就行了吧。",
+     "嗯……河边晚上会变冷，虫子也多，还是穿长袖的好。",
+     "那毛衣呢？",
+     "毛衣太热了。现在才9月。",
+     "也是。那我穿长袖衬衫。"
+    ],
+    "options": [
+     "西装",
+     "毛衣",
+     "T恤",
+     "长袖衬衫"
+    ]
+   },
+   "en": {
+    "scene": "A man and a woman are talking.",
+    "question": "What will the man wear tomorrow?",
+    "lines": [
+     "For the company barbecue tomorrow, should I go in a suit?",
+     "You don't need a suit. Everyone comes in ordinary clothes.",
+     "Then a T-shirt is fine.",
+     "Hmm, it gets cold by the river at night and there are lots of insects, so long sleeves are better.",
+     "Then what about a sweater?",
+     "A sweater's too hot. It's still September.",
+     "True. I'll go with a long-sleeved shirt, then."
+    ],
+    "options": [
+     "A suit",
+     "A sweater",
+     "A T-shirt",
+     "A long-sleeved shirt"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的最后说：「じゃあ、長そでの シャツに するよ。」\n推理：西装被「スーツは いらないよ」否定；男的想穿「Tシャツ」，女的说河边夜里冷、虫子多，「長い そでの ほうが いい」；毛衣又因为「まだ 9月だから」太热，剩下长袖衬衫。",
+   "en": "Evidence: The man finally says: 「じゃあ、長そでの シャツに するよ。」\nReasoning: The suit is ruled out with 「スーツは いらないよ」. He suggests a 「Tシャツ」, but it gets cold and buggy by the river at night, so 「長い そでの ほうが いい」. A sweater is too hot, 「まだ 9月だから」. That leaves the long-sleeved shirt."
+  },
+  "wrong": [
+   {
+    "zh": "女人说「スーツは いらない」。",
+    "en": "She says a suit isn't needed."
+   },
+   {
+    "zh": "现在才9月，毛衣「あつい」。",
+    "en": "It's still September; a sweater is too hot."
+   },
+   {
+    "zh": "河边晚上冷、虫子多，要穿长袖，T恤不行。",
+    "en": "It's cold and buggy by the river, so long sleeves, not a T-shirt."
+   },
+   null
+  ],
+  "traps": [
+   "condition-conflict",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n4-ck-112",
+  "type": "kadai",
+  "scene": "駅の 前で 女の 人と 男の 人が 話しています。",
+  "question": "女の 人は どうやって 病院へ 行きますか。",
+  "lines": [
+   [
+    "F",
+    "すみません、さくら病院へ 行きたいんですが、バスは どこから 乗れますか。"
+   ],
+   [
+    "M",
+    "バスは あそこから 出ますが、さっき 出た ところなので、つぎは 30分 あとですよ。"
+   ],
+   [
+    "F",
+    "30分ですか。2時の よやくに 間に合いません。タクシーは ありますか。"
+   ],
+   [
+    "M",
+    "タクシーは 今 20人ぐらい 待って いますね。あそこに 自転車を かす 店も ありますよ。"
+   ],
+   [
+    "F",
+    "わたし、自転車には 乗れないんです。"
+   ],
+   [
+    "M",
+    "じゃあ、歩いて 行っても 15分ぐらいですよ。この 道を まっすぐです。"
+   ],
+   [
+    "F",
+    "15分なら 間に合いますね。そう します。"
+   ]
+  ],
+  "options": [
+   "歩いて 行く",
+   "バスで 行く",
+   "タクシーで 行く",
+   "自転車で 行く"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. The same woman in all four panels, seen from the side. She is walking along a pavement on foot.",
+   "Simple black-and-white line drawing, no text. The same woman in all four panels, seen from the side. She is stepping up into the front door of a city bus.",
+   "Simple black-and-white line drawing, no text. The same woman in all four panels, seen from the side. She is getting into the back seat of a taxi through its open door.",
+   "Simple black-and-white line drawing, no text. The same woman in all four panels, seen from the side. She is riding a bicycle."
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "车站前一个女人和一个男人在说话。",
+    "question": "女人怎么去医院？",
+    "lines": [
+     "请问，我想去樱花医院，在哪里坐公交车？",
+     "公交车从那边发车，不过刚走了一班，下一班要30分钟以后。",
+     "30分钟啊。赶不上2点的预约了。有出租车吗？",
+     "出租车现在大概有20个人在等。那边也有租自行车的店。",
+     "我不会骑自行车。",
+     "那走路去也就15分钟左右。沿这条路一直走。",
+     "15分钟的话来得及。就这样吧。"
+    ],
+    "options": [
+     "走路去",
+     "坐公交车去",
+     "坐出租车去",
+     "骑自行车去"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking in front of a station.",
+    "question": "How will the woman get to the hospital?",
+    "lines": [
+     "Excuse me, I want to go to Sakura Hospital. Where can I get the bus?",
+     "The bus leaves from over there, but one just left, so the next is in thirty minutes.",
+     "Thirty minutes? I won't make my two o'clock appointment. Are there taxis?",
+     "About twenty people are waiting for taxis right now. There's also a shop over there that rents bicycles.",
+     "I can't ride a bicycle.",
+     "Well, it's only about fifteen minutes on foot. Straight down this road.",
+     "Fifteen minutes — then I'll make it. I'll do that."
+    ],
+    "options": [
+     "On foot",
+     "By bus",
+     "By taxi",
+     "By bicycle"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说「歩いて 行っても 15分ぐらいですよ」，女的答：「15分なら 間に合いますね。そう します。」\n推理：公交车下一班要「30分 あと」，赶不上2点的预约；出租车「20人ぐらい 待って います」；自行车她「乗れないんです」；只有走路15分钟来得及。",
+   "en": "Evidence: The man says 「歩いて 行っても 15分ぐらいですよ」, and she replies: 「15分なら 間に合いますね。そう します。」\nReasoning: The next bus is 「30分 あと」, too late for her 2:00 appointment; for taxis 「20人ぐらい 待って います」; she says of bikes 「乗れないんです」. Only walking, 15 minutes, gets her there in time."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "下一班公交车30分钟以后，赶不上2点的预约。",
+    "en": "The next bus is in 30 minutes; she'd miss her 2:00 appointment."
+   },
+   {
+    "zh": "出租车有20个人左右在等。",
+    "en": "About 20 people are waiting for taxis."
+   },
+   {
+    "zh": "女人「自転車には 乗れない」。",
+    "en": "She can't ride a bicycle."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n4-ck-113",
+  "type": "kadai",
+  "scene": "店で 女の 人と 男の 人が 話しています。",
+  "question": "男の 人は まず 何を しますか。",
+  "lines": [
+   [
+    "F",
+    "お店を 開ける 前に、テーブルを ふいて、おさらを 洗って、店の 前を そうじして ください。"
+   ],
+   [
+    "M",
+    "はい。外の 花に 水も やりましょうか。"
+   ],
+   [
+    "F",
+    "きょうは 午後から 雨が ふるそうだから、水は いいですよ。"
+   ],
+   [
+    "M",
+    "分かりました。じゃあ、まず テーブルを ふきます。"
+   ],
+   [
+    "F",
+    "あ、テーブルは さっき わたしが ふきました。それから、おさらは あとで まとめて 洗いますから、先に 店の 前の そうじを おねがいします。"
+   ],
+   [
+    "M",
+    "はい、分かりました。"
+   ]
+  ],
+  "options": [
+   "テーブルを ふく",
+   "おさらを 洗う",
+   "店の 前を そうじする",
+   "花に 水を やる"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. The same young male waiter wearing an apron in all four panels. He is wiping a table top with a cloth.",
+   "Simple black-and-white line drawing, no text. The same young male waiter wearing an apron in all four panels. He is washing plates at a kitchen sink.",
+   "Simple black-and-white line drawing, no text. The same young male waiter wearing an apron in all four panels. He is sweeping the ground outside a shop entrance with a broom.",
+   "Simple black-and-white line drawing, no text. The same young male waiter wearing an apron in all four panels. He is watering potted flowers with a watering can."
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "店里一个女人和一个男人在说话。",
+    "question": "男人首先做什么？",
+    "lines": [
+     "开店之前，请擦桌子、洗盘子、打扫店门口。",
+     "好的。外面的花也浇点水吗？",
+     "听说今天下午开始下雨，水就不用浇了。",
+     "知道了。那我先擦桌子。",
+     "啊，桌子刚才我擦过了。还有，盘子之后一起洗，请先打扫店门口。",
+     "好的，知道了。"
+    ],
+    "options": [
+     "擦桌子",
+     "洗盘子",
+     "打扫店门口",
+     "给花浇水"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking in a restaurant.",
+    "question": "What will the man do first?",
+    "lines": [
+     "Before we open, please wipe the tables, wash the plates and clean in front of the shop.",
+     "Sure. Shall I water the flowers outside too?",
+     "It's supposed to rain this afternoon, so no need to water them.",
+     "OK. Then I'll wipe the tables first.",
+     "Oh, I wiped the tables just now. And we'll wash the plates all together later, so please sweep the front of the shop first.",
+     "OK, got it."
+    ],
+    "options": [
+     "Wipe the tables",
+     "Wash the plates",
+     "Clean in front of the shop",
+     "Water the flowers"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「先に 店の 前の そうじを おねがいします。」\n推理：男的说「まず テーブルを ふきます」，女的用「あ」打断：桌子「さっき わたしが ふきました」，盘子「あとで まとめて 洗います」，所以先打扫店门口；下午要下雨，花不用浇。",
+   "en": "Evidence: The woman says: 「先に 店の 前の そうじを おねがいします。」\nReasoning: He says 「まず テーブルを ふきます」, but she cuts in with 「あ」: the tables 「さっき わたしが ふきました」 and the plates 「あとで まとめて 洗います」, so he cleans the front first. It will rain, so no watering."
+  },
+  "wrong": [
+   {
+    "zh": "桌子「さっき わたしが ふきました」。",
+    "en": "She already wiped the tables."
+   },
+   {
+    "zh": "盘子「あとで まとめて 洗います」。",
+    "en": "The plates will be washed together later."
+   },
+   null,
+   {
+    "zh": "下午要下雨，女的说「水は いい」，不用浇花。",
+    "en": "It will rain this afternoon, so she says the flowers don't need watering."
+   }
+  ],
+  "traps": [
+   "done-already",
+   "someone-else",
+   "later",
+   "order"
+  ]
+ },
+ {
+  "id": "n4-ck-114",
+  "type": "kadai",
+  "scene": "女の 人と 男の 人が 話しています。",
+  "question": "女の 人は 何を 持って いきますか。",
+  "lines": [
+   [
+    "F",
+    "あした 山田さんの おみまいに 行くんだけど、花を 持って いこうかな。"
+   ],
+   [
+    "M",
+    "あの 病院は、花を 持って 入っちゃ いけないんだって。"
+   ],
+   [
+    "F",
+    "そうなんだ。じゃあ、ケーキは？"
+   ],
+   [
+    "M",
+    "山田さん、今は 食べる 物に 気を つけなければ いけないって 言ってたよ。"
+   ],
+   [
+    "F",
+    "じゃあ、くだものも だめだね。何が いいかな。"
+   ],
+   [
+    "M",
+    "毎日 ひまで こまってるって 言ってたから、本は どう？"
+   ],
+   [
+    "F",
+    "いいね。じゃあ、山田さんが すきそうな 本を 買って いく。"
+   ]
+  ],
+  "options": [
+   "花",
+   "本",
+   "ケーキ",
+   "くだもの"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A bouquet of flowers wrapped in paper, lying on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. Two hardcover books stacked on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A whole round cake on a plate, on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A basket of fruit (apples and bananas) on a plain table. Nothing else."
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "一个女人和一个男人在说话。",
+    "question": "女人带什么去？",
+    "lines": [
+     "明天我要去探望山田，带花去吧。",
+     "听说那家医院不能带花进去。",
+     "这样啊。那蛋糕呢？",
+     "山田说他现在吃东西得注意。",
+     "那水果也不行了。带什么好呢？",
+     "他说每天闲得发慌，带书怎么样？",
+     "好主意。那我买本山田可能喜欢的书带去。"
+    ],
+    "options": [
+     "花",
+     "书",
+     "蛋糕",
+     "水果"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking.",
+    "question": "What will the woman take with her?",
+    "lines": [
+     "I'm visiting Yamada-san in hospital tomorrow. Maybe I'll take flowers.",
+     "I heard you're not allowed to bring flowers into that hospital.",
+     "Really? Then what about a cake?",
+     "Yamada-san said he has to be careful about what he eats right now.",
+     "Then fruit's out too. What would be good?",
+     "He said he's bored stiff every day, so how about a book?",
+     "Good idea. I'll buy a book he'd probably like and take it."
+    ],
+    "options": [
+     "Flowers",
+     "A book",
+     "A cake",
+     "Fruit"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的提议「本は どう？」，女的说：「いいね。じゃあ、山田さんが すきそうな 本を 買って いく。」\n推理：花因为「花を 持って 入っちゃ いけない」被排除；山田「食べる 物に 気を つけなければ いけない」，蛋糕和水果都不行；他「毎日 ひまで こまってる」，所以带书。",
+   "en": "Evidence: The man suggests 「本は どう？」, and she says: 「いいね。じゃあ、山田さんが すきそうな 本を 買って いく。」\nReasoning: Flowers are out: 「花を 持って 入っちゃ いけない」. Yamada 「食べる 物に 気を つけなければ いけない」, so no cake or fruit. He is 「毎日 ひまで こまってる」, so a book."
+  },
+  "wrong": [
+   {
+    "zh": "那家医院不能带花进去。",
+    "en": "Flowers aren't allowed in that hospital."
+   },
+   null,
+   {
+    "zh": "山田吃东西要注意，蛋糕不合适。",
+    "en": "He has to be careful about food, so no cake."
+   },
+   {
+    "zh": "女人自己说「くだものも だめ」。",
+    "en": "She herself says fruit is out too."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n4-ck-115",
+  "type": "kadai",
+  "scene": "会社で 女の 人と 男の 人が 話しています。",
+  "question": "男の 人は あした 何を 持って いきますか。",
+  "lines": [
+   [
+    "F",
+    "あしたの 工場見学ですが、お昼ご飯は 工場の 食堂で 食べられますから、おべんとうは いりません。"
+   ],
+   [
+    "M",
+    "分かりました。カメラは 持って いっても いいですか。"
+   ],
+   [
+    "F",
+    "工場の 中では 写真を とっては いけないんです。"
+   ],
+   [
+    "M",
+    "そうですか。じゃあ、カメラは おいて いきます。メモを する ノートは いりますか。"
+   ],
+   [
+    "F",
+    "ノートは 工場で もらえますよ。それから、中は 歩く ところが 多いので、運動ぐつを 持って きて ください。工場に 着いたら 運動ぐつに かえて もらいます。"
+   ],
+   [
+    "M",
+    "はい、分かりました。"
+   ]
+  ],
+  "options": [
+   "おべんとう",
+   "カメラ",
+   "ノート",
+   "運動ぐつ"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A plastic lunch box with its lid closed, on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A compact camera on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A closed spiral notebook on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A pair of sports sneakers on a plain table. Nothing else."
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "公司里一个女人和一个男人在说话。",
+    "question": "男人明天带什么去？",
+    "lines": [
+     "关于明天参观工厂，午饭可以在工厂食堂吃，所以不用带便当。",
+     "知道了。可以带相机去吗？",
+     "工厂里面不能拍照。",
+     "是吗。那相机就不带了。记笔记用的本子需要吗？",
+     "笔记本在工厂可以领到。还有，里面要走很多路，请带运动鞋来。到了工厂请换上运动鞋。",
+     "好的，知道了。"
+    ],
+    "options": [
+     "便当",
+     "相机",
+     "笔记本",
+     "运动鞋"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking at the office.",
+    "question": "What will the man take tomorrow?",
+    "lines": [
+     "About tomorrow's factory visit: you can eat lunch in the factory canteen, so you don't need a packed lunch.",
+     "OK. May I bring a camera?",
+     "You're not allowed to take photos inside the factory.",
+     "I see. Then I'll leave the camera. Do I need a notebook for notes?",
+     "You'll get a notebook at the factory. And there's a lot of walking inside, so please bring sneakers. You'll change into them when we get there.",
+     "OK, got it."
+    ],
+    "options": [
+     "A packed lunch",
+     "A camera",
+     "A notebook",
+     "Sneakers"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「運動ぐつを 持って きて ください。」\n推理：午饭在食堂吃，便当「いりません」；工厂里不能拍照，相机「おいて いきます」；笔记本「工場で もらえます」；只有运动鞋要自己带。",
+   "en": "Evidence: The woman says: 「運動ぐつを 持って きて ください。」\nReasoning: Lunch is in the canteen, so a packed lunch 「いりません」; no photos inside, so the camera 「おいて いきます」; notebooks 「工場で もらえます」. Only sneakers must be brought."
+  },
+  "wrong": [
+   {
+    "zh": "午饭在工厂食堂吃，便当「いりません」。",
+    "en": "Lunch is in the canteen; no packed lunch needed."
+   },
+   {
+    "zh": "工厂里不能拍照，男人说相机「おいて いきます」。",
+    "en": "No photos inside, so he leaves the camera."
+   },
+   {
+    "zh": "笔记本「工場で もらえます」。",
+    "en": "He'll get a notebook at the factory."
+   },
+   null
+  ],
+  "traps": [
+   "not-possible",
+   "someone-else"
+  ]
+ },
+ {
+  "id": "n4-ck-116",
+  "type": "kadai",
+  "scene": "店で 女の 人と 店の 人が 話しています。",
+  "question": "女の 人は どの かばんを 買いますか。",
+  "lines": [
+   [
+    "F",
+    "すみません、仕事で 使う かばんが ほしいんですが。"
+   ],
+   [
+    "M",
+    "こちらの 大きい かばんは いかがですか。パソコンも 入りますよ。"
+   ],
+   [
+    "F",
+    "ちょっと 重いですね。毎日 1時間ぐらい 持って 歩くので、もう 少し かるい ほうが……。"
+   ],
+   [
+    "M",
+    "では、こちらの 小さい かばんは いかがでしょうか。とても かるいですよ。"
+   ],
+   [
+    "F",
+    "でも、それだと パソコンが 入りませんね。"
+   ],
+   [
+    "M",
+    "でしたら、この かたに かける かばんは どうですか。パソコンも 入って、かるいです。リュックも ございますが。"
+   ],
+   [
+    "F",
+    "リュックは 仕事の 服に 合わないので……。じゃあ、かたに かける ほうに します。"
+   ]
+  ],
+  "options": [
+   "リュック",
+   "大きい かばん",
+   "かたに かける かばん",
+   "小さい かばん"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A backpack with two shoulder straps, standing on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A large, boxy briefcase with a short top handle, standing on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A medium-sized bag with one long shoulder strap, standing on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A very small handbag with a short handle, standing on a plain table. Nothing else."
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "店里一个女人和店员在说话。",
+    "question": "女人买哪个包？",
+    "lines": [
+     "请问，我想要一个上班用的包。",
+     "这个大包怎么样？电脑也能放进去。",
+     "有点重啊。我每天要拎着走一个小时左右，想要轻一点的……",
+     "那这个小包怎么样？非常轻。",
+     "可是那个放不下电脑。",
+     "那这个挎在肩上的包怎么样？能放电脑，也很轻。也有双肩包。",
+     "双肩包和上班的衣服不搭……那我要挎肩的这个。"
+    ],
+    "options": [
+     "双肩包",
+     "大包",
+     "挎肩的包",
+     "小包"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a shop assistant are talking in a shop.",
+    "question": "Which bag will the woman buy?",
+    "lines": [
+     "Excuse me, I'm looking for a bag for work.",
+     "How about this large bag? It holds a computer too.",
+     "It's a bit heavy. I carry it for about an hour every day, so something a little lighter...",
+     "Then how about this small bag? It's very light.",
+     "But a computer won't fit in that.",
+     "In that case, how about this shoulder bag? It holds a computer and it's light. We also have backpacks.",
+     "A backpack doesn't go with my work clothes... I'll take the shoulder bag."
+    ],
+    "options": [
+     "A backpack",
+     "The large bag",
+     "The shoulder bag",
+     "The small bag"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「じゃあ、かたに かける ほうに します。」\n推理：大包「ちょっと 重い」；小包「パソコンが 入りません」；店员又推荐挎肩包和双肩包，双肩包「仕事の 服に 合わない」，所以选挎肩包。",
+   "en": "Evidence: The woman says: 「じゃあ、かたに かける ほうに します。」\nReasoning: The big bag is 「ちょっと 重い」; with the small one 「パソコンが 入りません」. The clerk then offers a shoulder bag or a backpack; the backpack 「仕事の 服に 合わない」, so she takes the shoulder bag."
+  },
+  "wrong": [
+   {
+    "zh": "双肩包「仕事の 服に 合わない」。",
+    "en": "A backpack doesn't go with her work clothes."
+   },
+   {
+    "zh": "大包「ちょっと 重い」，每天要拎一个小时。",
+    "en": "The large bag is too heavy to carry for an hour a day."
+   },
+   null,
+   {
+    "zh": "小包放不下电脑。",
+    "en": "A computer won't fit in the small bag."
+   }
+  ],
+  "traps": [
+   "condition-conflict",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n4-ck-117",
+  "type": "kadai",
+  "scene": "レストランで 男の 人と 女の 人が 話しています。",
+  "question": "男の 人は 何を 食べますか。",
+  "lines": [
+   [
+    "M",
+    "何に しようかな。この カレー、おいしそうだね。"
+   ],
+   [
+    "F",
+    "ここの カレー、すごく からいよ。からいの、だめでしょう？"
+   ],
+   [
+    "M",
+    "うん、からいのは ちょっと……。じゃあ、ラーメンに しようかな。"
+   ],
+   [
+    "F",
+    "あ、ラーメンは 夜だけだって。ほら、ここに 書いて あるよ。"
+   ],
+   [
+    "M",
+    "ほんとうだ。じゃあ、すしか サンドイッチだね。"
+   ],
+   [
+    "F",
+    "わたしは すしに する。いっしょに する？"
+   ],
+   [
+    "M",
+    "すしは きのうの 夜 食べたから、きょうは サンドイッチに するよ。"
+   ]
+  ],
+  "options": [
+   "サンドイッチ",
+   "カレー",
+   "ラーメン",
+   "すし"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A plate of sandwiches cut into triangles on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A plate of curry and rice on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A bowl of ramen noodles with chopsticks resting on it, on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A plate of nigiri sushi on a plain table. Nothing else."
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "餐厅里一个男人和一个女人在说话。",
+    "question": "男人吃什么？",
+    "lines": [
+     "吃什么好呢。这个咖喱看起来很好吃。",
+     "这家的咖喱很辣哦。你不能吃辣吧？",
+     "嗯，辣的有点……那吃拉面吧。",
+     "啊，拉面只有晚上才有。你看，这里写着呢。",
+     "真的。那就是寿司或者三明治了。",
+     "我吃寿司。你也一起吗？",
+     "寿司昨天晚上吃过了，今天吃三明治。"
+    ],
+    "options": [
+     "三明治",
+     "咖喱",
+     "拉面",
+     "寿司"
+    ]
+   },
+   "en": {
+    "scene": "A man and a woman are talking in a restaurant.",
+    "question": "What will the man eat?",
+    "lines": [
+     "What should I have? This curry looks good.",
+     "The curry here is really spicy. You can't do spicy, right?",
+     "Yeah, spicy's not for me... Then maybe ramen.",
+     "Oh, ramen is evenings only. Look, it says so here.",
+     "So it does. Then it's sushi or sandwiches.",
+     "I'm having sushi. Want the same?",
+     "I had sushi last night, so today I'll have sandwiches."
+    ],
+    "options": [
+     "Sandwiches",
+     "Curry",
+     "Ramen",
+     "Sushi"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「きょうは サンドイッチに するよ。」\n推理：咖喱「すごく からい」，他不能吃辣；拉面「夜だけ」；剩下寿司和三明治，寿司他「きのうの 夜 食べた」，所以吃三明治。",
+   "en": "Evidence: The man says: 「きょうは サンドイッチに するよ。」\nReasoning: The curry is 「すごく からい」 and he can't take spicy food; ramen is 「夜だけ」. Of sushi and sandwiches, he 「きのうの 夜 食べた」 sushi, so sandwiches."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "咖喱「すごく からい」，男人不能吃辣。",
+    "en": "The curry is very spicy, and he can't handle spicy food."
+   },
+   {
+    "zh": "拉面「夜だけ」。",
+    "en": "Ramen is evenings only."
+   },
+   {
+    "zh": "寿司是女人点的，男人昨晚吃过了。",
+    "en": "Sushi is her order; he had it last night."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "done-already"
+  ]
+ },
+ {
+  "id": "n4-ck-118",
+  "type": "kadai",
+  "scene": "家で 女の 人と 男の 人が 話しています。",
+  "question": "男の 人は 何を 買って きますか。",
+  "lines": [
+   [
+    "F",
+    "ゆうたが ねつを 出したの。くすりやで かぜの くすりを 買って きて くれない？"
+   ],
+   [
+    "M",
+    "いいよ。ねつを はかる ものも いる？"
+   ],
+   [
+    "F",
+    "それは 家に あるから だいじょうぶ。……あ、やっぱり、くすりは いいや。これから 病院に つれて いくから、病院で もらう。"
+   ],
+   [
+    "M",
+    "そうか。じゃあ、何も 買わなくて いい？"
+   ],
+   [
+    "F",
+    "マスクが もう ないから、それを 買って きて。"
+   ],
+   [
+    "M",
+    "分かった。スポーツドリンクも 買って こようか。"
+   ],
+   [
+    "F",
+    "それは きのう 買ったのが まだ あるから いいよ。"
+   ]
+  ],
+  "options": [
+   "かぜの くすり",
+   "ねつを はかる もの",
+   "スポーツドリンク",
+   "マスク"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A small box of medicine tablets on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A digital thermometer on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A tall plastic sports-drink bottle with a sports cap, its label showing a simple drawing of a running shoe (no letters) on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A folded disposable face mask on a plain table. Nothing else."
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "家里一个女人和一个男人在说话。",
+    "question": "男人买什么回来？",
+    "lines": [
+     "雄太发烧了。你能去药店买感冒药吗？",
+     "好啊。量体温的东西也要吗？",
+     "那个家里有，没关系。……啊，药还是算了。我现在带他去医院，在医院拿药。",
+     "这样啊。那什么都不用买了？",
+     "口罩已经没有了，买口罩回来吧。",
+     "知道了。运动饮料也买点回来吧？",
+     "那个昨天买的还有，不用了。"
+    ],
+    "options": [
+     "感冒药",
+     "体温计",
+     "运动饮料",
+     "口罩"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking at home.",
+    "question": "What will the man buy?",
+    "lines": [
+     "Yuta has a fever. Could you go to the pharmacy and buy some cold medicine?",
+     "Sure. Do we need a thermometer too?",
+     "We have one at home, so that's fine. ...Oh, actually, forget the medicine. I'm taking him to the doctor now, so we'll get some there.",
+     "I see. So I don't need to buy anything?",
+     "We're out of masks, so buy those.",
+     "OK. Should I get a sports drink too?",
+     "We still have some from yesterday, so no."
+    ],
+    "options": [
+     "Cold medicine",
+     "A thermometer",
+     "A sports drink",
+     "Masks"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「マスクが もう ないから、それを 買って きて。」\n推理：女的先让买感冒药，又用「やっぱり、くすりは いいや」改口，药「病院で もらう」；体温计「家に ある」；运动饮料「きのう 買ったのが まだ ある」；只需要买口罩。",
+   "en": "Evidence: The woman says: 「マスクが もう ないから、それを 買って きて。」\nReasoning: She first asks for cold medicine, then takes it back with 「やっぱり、くすりは いいや」: they will 「病院で もらう」. A thermometer is 「家に ある」, and of the sports drink 「きのう 買ったのが まだ ある」. Only masks."
+  },
+  "wrong": [
+   {
+    "zh": "女人改口说药「病院で もらう」。",
+    "en": "She changes her mind: they'll get medicine at the hospital."
+   },
+   {
+    "zh": "体温计「家に ある」。",
+    "en": "They have a thermometer at home."
+   },
+   {
+    "zh": "运动饮料昨天买的还有。",
+    "en": "There's still some sports drink from yesterday."
+   },
+   null
+  ],
+  "traps": [
+   "done-already",
+   "someone-else",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n4-ck-119",
+  "type": "kadai",
+  "scene": "会社で 女の 人と 男の 人が 話しています。",
+  "question": "男の 人は これから 何を しますか。",
+  "lines": [
+   [
+    "F",
+    "木下さん、あしたの 会議が 3時からに かわったので、みなさんに メールで 知らせて ください。"
+   ],
+   [
+    "M",
+    "はい。会議の しりょうの コピーも しましょうか。"
+   ],
+   [
+    "F",
+    "コピーは さっき 山田さんが して くれました。"
+   ],
+   [
+    "M",
+    "じゃあ、すぐ メールを 書きます。"
+   ],
+   [
+    "F",
+    "あ、待って。メールの 前に、おきゃくさんに 3時で だいじょうぶか、電話で 聞いて ください。だめなら また 時間が かわりますから。"
+   ],
+   [
+    "M",
+    "分かりました。会議室の いすも ならべて おきましょうか。"
+   ],
+   [
+    "F",
+    "それは あしたの 朝で いいです。"
+   ]
+  ],
+  "options": [
+   "メールを 書く",
+   "おきゃくさんに 電話する",
+   "しりょうを コピーする",
+   "いすを ならべる"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. The same man in a shirt and tie in all four panels. He is sitting at a desk typing on a computer keyboard, looking at the screen.",
+   "Simple black-and-white line drawing, no text. The same man in a shirt and tie in all four panels. He is sitting at a desk holding a telephone receiver to his ear and talking.",
+   "Simple black-and-white line drawing, no text. The same man in a shirt and tie in all four panels. He is standing at a large photocopier, putting paper into it.",
+   "Simple black-and-white line drawing, no text. The same man in a shirt and tie in all four panels. He is lining up folding chairs in an empty room."
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "公司里一个女人和一个男人在说话。",
+    "question": "男人接下来做什么？",
+    "lines": [
+     "木下，明天的会议改到3点开始了，请发邮件通知大家。",
+     "好的。会议资料也要复印吗？",
+     "复印刚才山田已经帮忙做了。",
+     "那我马上写邮件。",
+     "啊，等一下。发邮件之前，请先打电话问问客户3点行不行。不行的话时间还会变。",
+     "知道了。会议室的椅子也要摆好吗？",
+     "那个明天早上弄就行。"
+    ],
+    "options": [
+     "写邮件",
+     "给客户打电话",
+     "复印资料",
+     "摆椅子"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking at the office.",
+    "question": "What will the man do now?",
+    "lines": [
+     "Kinoshita-san, tomorrow's meeting has moved to three o'clock, so please let everyone know by email.",
+     "Sure. Shall I copy the meeting papers too?",
+     "Yamada-san already made the copies.",
+     "Then I'll write the email right away.",
+     "Oh, wait. Before the email, please phone the client and ask if three is OK. If not, the time will change again.",
+     "OK. Shall I set out the chairs in the meeting room too?",
+     "That can wait until tomorrow morning."
+    ],
+    "options": [
+     "Write the email",
+     "Phone the client",
+     "Copy the papers",
+     "Set out the chairs"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「メールの 前に、おきゃくさんに 3時で だいじょうぶか、電話で 聞いて ください。」\n推理：男的说「すぐ メールを 書きます」，女的用「あ、待って」插进一步：发邮件之前先打电话问客户。复印山田「さっき」已经做了，椅子「あしたの 朝で いい」。",
+   "en": "Evidence: The woman says: 「メールの 前に、おきゃくさんに 3時で だいじょうぶか、電話で 聞いて ください。」\nReasoning: He says 「すぐ メールを 書きます」, but with 「あ、待って」 she adds a step: phone the client before the email. Yamada made the copies 「さっき」, and the chairs are 「あしたの 朝で いい」."
+  },
+  "wrong": [
+   {
+    "zh": "邮件要在给客户打完电话之后再发。",
+    "en": "The email comes after the phone call to the client."
+   },
+   null,
+   {
+    "zh": "复印山田已经做了。",
+    "en": "Yamada already made the copies."
+   },
+   {
+    "zh": "椅子「あしたの 朝で いい」。",
+    "en": "The chairs can wait until tomorrow morning."
+   }
+  ],
+  "traps": [
+   "order",
+   "done-already",
+   "someone-else",
+   "later"
+  ]
+ },
+ {
+  "id": "n4-ck-120",
+  "type": "kadai",
+  "scene": "女の 人と 男の 人が 話しています。",
+  "question": "女の 人は あした どの くつで 行きますか。",
+  "lines": [
+   [
+    "F",
+    "あしたの ハイキング、どの くつで 行こうかな。この サンダルは どう？"
+   ],
+   [
+    "M",
+    "山の 道は いしが 多いから、サンダルは あぶないよ。運動ぐつが いいよ。"
+   ],
+   [
+    "F",
+    "運動ぐつは きのうの 雨で まだ ぬれて いるんだ。会社に 行く ときの くつは どう？"
+   ],
+   [
+    "M",
+    "あれは すべるから だめだよ。うちの 妹の 運動ぐつを かそうか。サイズ 同じだったよね。"
+   ],
+   [
+    "F",
+    "うん、同じ。でも、山に のぼる ための くつを 買った ほうが いいかな。"
+   ],
+   [
+    "M",
+    "あしたは 高い 山じゃないから、いらないよ。"
+   ],
+   [
+    "F",
+    "じゃあ、妹さんのを かりるね。"
+   ]
+  ],
+  "options": [
+   "運動ぐつ",
+   "サンダル",
+   "会社の くつ",
+   "山に のぼる くつ"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A pair of sneakers with laces on a plain floor. Nothing else.",
+   "Simple black-and-white line drawing, no text. A pair of open sandals with straps on a plain floor. Nothing else.",
+   "Simple black-and-white line drawing, no text. A pair of plain women's office pumps with low heels on a plain floor. Nothing else.",
+   "Simple black-and-white line drawing, no text. A pair of high-topped hiking boots with thick soles on a plain floor. Nothing else."
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "一个女人和一个男人在说话。",
+    "question": "女人明天穿哪双鞋去？",
+    "lines": [
+     "明天远足穿哪双鞋去呢？这双凉鞋怎么样？",
+     "山路石头多，凉鞋很危险。运动鞋比较好。",
+     "运动鞋被昨天的雨淋湿了，还没干。上班穿的鞋呢？",
+     "那个容易滑，不行。我把我妹妹的运动鞋借给你吧？尺码一样吧。",
+     "嗯，一样。不过是不是买双登山鞋比较好？",
+     "明天不是高山，不需要。",
+     "那我借你妹妹的。"
+    ],
+    "options": [
+     "运动鞋",
+     "凉鞋",
+     "上班穿的鞋",
+     "登山鞋"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking.",
+    "question": "Which shoes will the woman wear tomorrow?",
+    "lines": [
+     "Which shoes should I wear for the hike tomorrow? How about these sandals?",
+     "Mountain paths are full of stones, so sandals are dangerous. Sneakers are best.",
+     "My sneakers are still wet from yesterday's rain. What about my work shoes?",
+     "Those are slippery — no good. Shall I lend you my sister's sneakers? You're the same size, right?",
+     "Yes, the same. But maybe I should buy proper hiking boots?",
+     "It's not a high mountain tomorrow, so you don't need them.",
+     "Then I'll borrow your sister's."
+    ],
+    "options": [
+     "Sneakers",
+     "Sandals",
+     "Her work shoes",
+     "Hiking boots"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「じゃあ、妹さんのを かりるね。」\n推理：凉鞋「あぶない」；她自己的运动鞋「まだ ぬれて いる」；上班的鞋「すべるから だめ」；登山鞋「いらない」；最后借男的妹妹的运动鞋。\n容易错：她自己的运动鞋不能穿，但答案仍是运动鞋（借来的）。",
+   "en": "Evidence: The woman says: 「じゃあ、妹さんのを かりるね。」\nReasoning: Sandals are 「あぶない」; her own sneakers are 「まだ ぬれて いる」; work shoes are 「すべるから だめ」; hiking boots are 「いらない」. She borrows his sister's sneakers.\nTrap: her own sneakers are out, but the answer is still sneakers (borrowed ones)."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "山路石头多，凉鞋「あぶない」。",
+    "en": "Stony paths make sandals dangerous."
+   },
+   {
+    "zh": "上班的鞋「すべるから だめ」。",
+    "en": "Her work shoes are slippery."
+   },
+   {
+    "zh": "不是高山，登山鞋「いらない」。",
+    "en": "It's not a high mountain, so hiking boots aren't needed."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n4-ck-121",
+  "type": "kadai",
+  "scene": "女の 人と びよういんの 人が 電話で 話しています。",
+  "question": "女の 人は 土曜日の 何時に びよういんへ 行きますか。",
+  "lines": [
+   [
+    "F",
+    "もしもし、土曜日の 10時に カットを おねがいしたいんですが。"
+   ],
+   [
+    "M",
+    "すみません、土曜日の 10時は もう いっぱいなんです。11時か 3時なら 空いて いますが。"
+   ],
+   [
+    "F",
+    "そうですか。12時に 友だちと 会う やくそくが あるんですが、カットは どのぐらい かかりますか。"
+   ],
+   [
+    "M",
+    "1時間ぐらいですね。"
+   ],
+   [
+    "F",
+    "1時間…。じゃあ、3時に…あ、3時は 子どもが 学校から 帰って くる 時間でした。"
+   ],
+   [
+    "M",
+    "では、ほかの 日に しましょうか。"
+   ],
+   [
+    "F",
+    "いえ、土曜日が いいです。友だちには 少し おくれると 言って おきます。"
+   ]
+  ],
+  "options": [
+   "10時",
+   "11時",
+   "12時",
+   "3時"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "女人和美发店的人在打电话。",
+    "question": "女人星期六几点去美发店？",
+    "lines": [
+     "喂，我想预约星期六十点剪头发。",
+     "不好意思，星期六十点已经约满了。十一点或者三点的话还有空。",
+     "这样啊。我十二点和朋友约好了见面，剪头发大概要多长时间？",
+     "一个小时左右吧。",
+     "一个小时……那就三点……啊，三点是孩子放学回家的时间。",
+     "那改到别的日子吧？",
+     "不用，星期六好。我跟朋友说一声会晚一点到。"
+    ],
+    "options": [
+     "10点",
+     "11点",
+     "12点",
+     "3点"
+    ]
+   },
+   "en": {
+    "scene": "A woman is talking on the phone with someone at a hair salon.",
+    "question": "What time on Saturday will the woman go to the salon?",
+    "lines": [
+     "Hello, I'd like to book a haircut for ten on Saturday.",
+     "I'm sorry, ten on Saturday is already full. Eleven or three are free.",
+     "I see. I'm meeting a friend at twelve. How long does a cut take?",
+     "About an hour.",
+     "An hour... Then three... oh, three is when my child comes home from school.",
+     "Shall we make it another day, then?",
+     "No, Saturday is good. I'll tell my friend I'll be a little late."
+    ],
+    "options": [
+     "10:00",
+     "11:00",
+     "12:00",
+     "3:00"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的最后说：「友だちには 少し おくれると 言って おきます。」\n推理：空着的只有十一点和三点。三点孩子回家，不行；十一点剪一个小时会赶不上十二点的约，但她决定告诉朋友会晚到，所以还是十一点。\n容易错：最后一句没有说时间，要自己推出来。",
+   "en": "Evidence: Her last line: 「友だちには 少し おくれると 言って おきます。」\nReasoning: Only eleven and three are free. Three clashes with her child coming home; eleven plus an hour's cut runs into her twelve o'clock meeting, but she decides to tell her friend she'll be late, so it's eleven.\nTrap: the last line never says the time; you have to work it out."
+  },
+  "wrong": [
+   {
+    "zh": "十点已经「いっぱい」，约不上。",
+    "en": "Ten is already full."
+   },
+   null,
+   {
+    "zh": "十二点是和朋友见面的时间，不是去美发店的时间。",
+    "en": "Twelve is when she meets her friend."
+   },
+   {
+    "zh": "三点是孩子放学回家的时间，她放弃了。",
+    "en": "Three is when her child gets home, so she drops it."
+   }
+  ],
+  "traps": [
+   "condition-conflict",
+   "not-possible",
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-122",
+  "type": "kadai",
+  "scene": "バスていで 女の 人と 男の 人が 話しています。",
+  "question": "女の 人は 何番の バスに 乗りますか。",
+  "lines": [
+   [
+    "F",
+    "すみません、どうぶつえんへ 行きたいんですが、2番の バスで いいですか。"
+   ],
+   [
+    "M",
+    "2番は 反対の ほうへ 行きますよ。どうぶつえんなら 4番が いちばん 近くまで 行きます。でも、4番は 土曜日と 日曜日は 走って いないんです。"
+   ],
+   [
+    "F",
+    "え、きょうは 土曜日ですね。"
+   ],
+   [
+    "M",
+    "ええ。じゃあ、6番か 8番ですね。8番は どうぶつえんの 前に 止まりますが、1時間に 1本しか ないんです。"
+   ],
+   [
+    "F",
+    "次の 8番は 何時ですか。"
+   ],
+   [
+    "M",
+    "ええと…さっき 出た ばかりですね。6番なら すぐ 来ます。どうぶつえんの 一つ 前で おりて、10分ぐらい 歩きますけど。"
+   ],
+   [
+    "F",
+    "10分なら 歩けます。ありがとう ございます。"
+   ]
+  ],
+  "options": [
+   "2番",
+   "4番",
+   "6番",
+   "8番"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "公交车站，一个女人和一个男人在说话。",
+    "question": "女人坐几路公交车？",
+    "lines": [
+     "不好意思，我想去动物园，坐2路车可以吗？",
+     "2路是往反方向开的。去动物园的话，4路能开到最近的地方。不过4路星期六和星期天不开。",
+     "啊，今天是星期六呢。",
+     "是啊。那就是6路或8路了。8路停在动物园门口，可是一个小时只有一班。",
+     "下一班8路是几点？",
+     "嗯……刚开走。6路的话马上就来。在动物园前一站下车，要走十分钟左右。",
+     "十分钟的话我能走。谢谢您。"
+    ],
+    "options": [
+     "2路",
+     "4路",
+     "6路",
+     "8路"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking at a bus stop.",
+    "question": "Which bus will the woman take?",
+    "lines": [
+     "Excuse me, I want to go to the zoo. Is the number 2 bus OK?",
+     "The 2 goes the other way. For the zoo, the 4 gets you closest. But the 4 doesn't run on Saturdays and Sundays.",
+     "Oh, today is Saturday.",
+     "Right. Then it's the 6 or the 8. The 8 stops right in front of the zoo, but there's only one an hour.",
+     "When is the next 8?",
+     "Let's see... one just left. A 6 will come soon. You get off one stop before the zoo and walk about ten minutes, though.",
+     "Ten minutes is fine. Thank you."
+    ],
+    "options": [
+     "No. 2",
+     "No. 4",
+     "No. 6",
+     "No. 8"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「6番なら すぐ 来ます。」女的回答：「10分なら 歩けます。」\n推理：2路方向相反，4路周末不开，8路刚开走、一小时一班；6路马上来，只是要走十分钟，她说能走，所以坐6路。\n容易错：8路停在动物园门口，听起来最方便，但刚走。",
+   "en": "Evidence: The man: 「6番なら すぐ 来ます。」 She replies: 「10分なら 歩けます。」\nReasoning: The 2 goes the wrong way, the 4 doesn't run at weekends, and the 8 just left and runs hourly. The 6 comes soon and only means a ten-minute walk, which she accepts.\nTrap: the 8 stops at the zoo gate and sounds best, but it has just gone."
+  },
+  "wrong": [
+   {
+    "zh": "2路「反対の ほうへ 行きます」。",
+    "en": "The 2 goes the other way."
+   },
+   {
+    "zh": "4路星期六、星期天不开，今天是星期六。",
+    "en": "The 4 doesn't run on weekends, and today is Saturday."
+   },
+   null,
+   {
+    "zh": "8路刚开走，一小时才一班。",
+    "en": "An 8 just left, and there's only one an hour."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict",
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-123",
+  "type": "kadai",
+  "scene": "会社で 女の 人と 男の 人が 話しています。",
+  "question": "男の 人は しりょうを 何まい コピーしますか。",
+  "lines": [
+   [
+    "F",
+    "あしたの 会議の しりょう、12まい コピーして もらえますか。"
+   ],
+   [
+    "M",
+    "はい。12人ですね。じゃあ、1まい 多く して、13まい コピーします。"
+   ],
+   [
+    "F",
+    "あ、それから 森さんと 林さんは 出張で 出られないそうです。"
+   ],
+   [
+    "M",
+    "じゃあ、10人ですね。1まい 多く して、11まい コピーします。あ、ほかの 会社の 方も 一人 来るんじゃ なかったですか。"
+   ],
+   [
+    "F",
+    "ええ。でも、その 方は 12人に 入って いません。その 方の しりょうは 部長が もう 用意して います。それと、多く コピーしなくて いいですよ。いつも あまって しまうので。"
+   ],
+   [
+    "M",
+    "分かりました。じゃあ、出る 人の 分だけに します。"
+   ]
+  ],
+  "options": [
+   "10まい",
+   "11まい",
+   "12まい",
+   "13まい"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "公司里，一个女人和一个男人在说话。",
+    "question": "男人复印几份资料？",
+    "lines": [
+     "明天开会的资料，能帮我复印12份吗？",
+     "好的。12个人对吧。那我多印一份，印13份。",
+     "啊，还有，森先生和林先生出差，来不了。",
+     "那就是10个人了。多印一份，印11份。啊，不是还有一位别的公司的人要来吗？",
+     "是的。不过那位不在这12个人里面。那位的资料部长已经准备好了。还有，不用多印，每次都会剩下。",
+     "知道了。那就只印参会的人的份。"
+    ],
+    "options": [
+     "10份",
+     "11份",
+     "12份",
+     "13份"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking at the office.",
+    "question": "How many copies of the handout will the man make?",
+    "lines": [
+     "Could you make twelve copies of the handout for tomorrow's meeting?",
+     "Sure. Twelve people, then. I'll make one extra, so thirteen.",
+     "Oh, and Mr. Mori and Mr. Hayashi are on a business trip and can't come.",
+     "Then that's ten people. One extra makes eleven. Oh, wasn't someone from another company coming too?",
+     "Yes, but that person isn't one of the twelve, and the manager has already prepared their copy. Also, no need for extras. They always end up left over.",
+     "Got it. Just enough for the people attending, then."
+    ],
+    "options": [
+     "10",
+     "11",
+     "12",
+     "13"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「じゃあ、10人ですね。」女的说：「多く コピーしなくて いいですよ。」\n推理：12人里有两人出差来不了，剩10人；客人不在12人里，资料部长也准备好了；不用多印一份，所以印10份。",
+   "en": "Evidence: He says 「じゃあ、10人ですね。」 and she says 「多く コピーしなくて いいですよ。」\nReasoning: Two of the twelve can't come, leaving ten. The guest isn't one of the twelve and the manager has their copy. No extra is wanted, so ten."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "11份是10人再多印一份，女的说不用多印。",
+    "en": "Eleven is ten plus an extra copy she says isn't needed."
+   },
+   {
+    "zh": "12份是一开始的人数，后来有两人来不了。",
+    "en": "Twelve was the first headcount; two can't come."
+   },
+   {
+    "zh": "13份是男的一开始想多印一份的数字。",
+    "en": "Thirteen was his first plan, with an extra copy."
+   }
+  ],
+  "traps": [
+   "number",
+   "someone-else",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n4-ck-124",
+  "type": "kadai",
+  "scene": "家で 女の 人と 男の 人が 話しています。",
+  "question": "男の 人は あした 何時に 起きますか。",
+  "lines": [
+   [
+    "F",
+    "あしたは 何時に 起きるの？ 6時？"
+   ],
+   [
+    "M",
+    "飛行機が 9時だから、7時に 家を 出れば いいんだ。だから 6時で いいよ。"
+   ],
+   [
+    "F",
+    "あした、日曜日でしょう？ 日曜日の 朝は 電車が 少ないから、6時半には 出た ほうが いいよ。"
+   ],
+   [
+    "M",
+    "そうか。じゃあ、5時に 起きて、シャワーを あびて、朝ごはんを 食べて…。"
+   ],
+   [
+    "F",
+    "シャワーは 今夜 あびて おけば？ 朝ごはんも 空港で 食べれば いいし。"
+   ],
+   [
+    "M",
+    "そうだね。じゃあ、出る 1時間前に 起きるよ。"
+   ]
+  ],
+  "options": [
+   "5時",
+   "5時半",
+   "6時",
+   "6時半"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "家里，一个女人和一个男人在说话。",
+    "question": "男人明天几点起床？",
+    "lines": [
+     "你明天几点起？六点？",
+     "飞机是九点，七点出门就行。所以六点就可以。",
+     "明天是星期天吧？星期天早上电车少，最好六点半就出门。",
+     "这样啊。那就五点起，洗个澡，吃个早饭……",
+     "澡今晚先洗好嘛？早饭也可以在机场吃。",
+     "也是。那我出门前一个小时起床。"
+    ],
+    "options": [
+     "5点",
+     "5点半",
+     "6点",
+     "6点半"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking at home.",
+    "question": "What time will the man get up tomorrow?",
+    "lines": [
+     "What time are you getting up tomorrow? Six?",
+     "The flight's at nine, so I just need to leave home at seven. Six is fine.",
+     "Tomorrow's Sunday, isn't it? There are fewer trains on Sunday mornings, so you'd better leave by six thirty.",
+     "I see. Then I'll get up at five, take a shower, have breakfast...",
+     "Why not shower tonight? You can have breakfast at the airport, too.",
+     "True. Then I'll get up an hour before I leave."
+    ],
+    "options": [
+     "5:00",
+     "5:30",
+     "6:00",
+     "6:30"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的最后说：「出る 1時間前に 起きるよ。」\n推理：女的说星期天电车少，要「6時半には 出た ほうが いい」，所以六点半出门；出门前一小时起床，就是五点半。",
+   "en": "Evidence: His last line: 「出る 1時間前に 起きるよ。」\nReasoning: She says there are few trains on Sunday, so 「6時半には 出た ほうが いい」. He leaves at six thirty and gets up an hour earlier: five thirty."
+  },
+  "wrong": [
+   {
+    "zh": "五点是要在家洗澡、吃早饭时的打算，后来这两件事都不在早上做了。",
+    "en": "Five was for showering and eating at home, which he drops."
+   },
+   null,
+   {
+    "zh": "六点是按七点出门算的，但要改成六点半出门。",
+    "en": "Six assumed leaving at seven; he now leaves at six thirty."
+   },
+   {
+    "zh": "六点半是出门的时间。",
+    "en": "Six thirty is when he leaves."
+   }
+  ],
+  "traps": [
+   "number",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n4-ck-125",
+  "type": "kadai",
+  "scene": "ホテルで 男の 人と ホテルの 人が 話しています。",
+  "question": "男の 人は 何号室に とまりますか。",
+  "lines": [
+   [
+    "M",
+    "予約した 田中です。"
+   ],
+   [
+    "F",
+    "田中様ですね。お部屋は 305号室です。"
+   ],
+   [
+    "M",
+    "あのう、去年 来た ときは 503号室で、まどから 山が よく 見えたんです。今年も 山が 見える 部屋が いいんですが。"
+   ],
+   [
+    "F",
+    "申し訳ありません。503号室は きょうは ほかの お客様が お使いです。510号室なら 山が 見えますが、千円 高く なります。"
+   ],
+   [
+    "M",
+    "千円ですか…。305号室からは 何が 見えますか。"
+   ],
+   [
+    "F",
+    "305号室は 駅の ほうなので、山は 見えません。310号室も 同じです。"
+   ],
+   [
+    "M",
+    "そうですか。千円ぐらいなら かまいません。せっかく 山を 見に 来たので。"
+   ]
+  ],
+  "options": [
+   "305号室",
+   "310号室",
+   "503号室",
+   "510号室"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "酒店里，一个男人和酒店的人在说话。",
+    "question": "男人住几号房间？",
+    "lines": [
+     "我是预约过的田中。",
+     "田中先生是吧。您的房间是305号。",
+     "那个，去年来的时候住的是503号，从窗户能清楚地看到山。今年也想要能看到山的房间。",
+     "非常抱歉。503号今天有别的客人在住。510号能看到山，不过要贵一千日元。",
+     "一千日元啊……305号能看到什么？",
+     "305号朝着车站那边，看不到山。310号也一样。",
+     "这样啊。一千日元的话没关系。难得是来看山的。"
+    ],
+    "options": [
+     "305号房",
+     "310号房",
+     "503号房",
+     "510号房"
+    ]
+   },
+   "en": {
+    "scene": "A man and a hotel clerk are talking at a hotel.",
+    "question": "Which room will the man stay in?",
+    "lines": [
+     "I'm Tanaka. I have a reservation.",
+     "Mr. Tanaka. Your room is 305.",
+     "Um, last year I was in 503 and could see the mountains clearly from the window. I'd like a room with a mountain view again.",
+     "I'm very sorry. Another guest is using 503 today. Room 510 has a mountain view, but it's a thousand yen more.",
+     "A thousand yen... What can you see from 305?",
+     "305 faces the station, so you can't see the mountains. 310 is the same.",
+     "I see. A thousand yen is fine. I came all this way to see the mountains."
+    ],
+    "options": [
+     "Room 305",
+     "Room 310",
+     "Room 503",
+     "Room 510"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「千円ぐらいなら かまいません。せっかく 山を 見に 来たので。」\n推理：能看到山的只有503和510。503今天有人住，510贵一千日元，他说一千日元没关系，所以住510。",
+   "en": "Evidence: He says 「千円ぐらいなら かまいません。せっかく 山を 見に 来たので。」\nReasoning: Only 503 and 510 face the mountains. 503 is taken today; 510 costs a thousand yen more, which he accepts, so 510."
+  },
+  "wrong": [
+   {
+    "zh": "305号朝车站，看不到山。",
+    "en": "305 faces the station; no mountain view."
+   },
+   {
+    "zh": "310号和305号一样看不到山。",
+    "en": "310 has no mountain view either."
+   },
+   {
+    "zh": "503号是去年住的，今天有别的客人在住。",
+    "en": "503 was last year's room and is taken today."
+   },
+   null
+  ],
+  "traps": [
+   "condition-conflict",
+   "not-possible",
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-126",
+  "type": "kadai",
+  "scene": "女の 人と にもつを とどける 会社の 人が 電話で 話しています。",
+  "question": "女の 人は いつ にもつを 受け取りますか。",
+  "lines": [
+   [
+    "M",
+    "もしもし、山田さんですか。きょうの 昼、にもつを とどけに 行きましたが、るすでしたので お電話しました。きょうの 夜 7時から 9時なら、もう 一度 行けますが。"
+   ],
+   [
+    "F",
+    "すみません、今夜は 仕事で 帰りが 9時すぎに なりそうなんです。あしたの 午前は どうですか。"
+   ],
+   [
+    "M",
+    "はい、だいじょうぶですよ。"
+   ],
+   [
+    "F",
+    "あ、ごめんなさい。あしたは 朝から 出かけるんでした。あしたの 夜は？"
+   ],
+   [
+    "M",
+    "あしたの 夜は もう いっぱいなんです。あさっての 午前なら 行けますが。"
+   ],
+   [
+    "F",
+    "じゃあ、あさってで おねがいします。"
+   ],
+   [
+    "M",
+    "あのう、この にもつは アイスクリームなので、あさってまでは ちょっと…。"
+   ],
+   [
+    "F",
+    "そうですか。じゃあ、きょうは 仕事を 早く 終わらせて 帰る ことに します。"
+   ]
+  ],
+  "options": [
+   "きょうの 夜",
+   "あしたの 午前",
+   "あしたの 夜",
+   "あさっての 午前"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "女人和送货公司的人在打电话。",
+    "question": "女人什么时候收货？",
+    "lines": [
+     "喂，是山田女士吗？今天中午去给您送货，您不在家，所以给您打电话。今天晚上七点到九点的话，可以再送一次。",
+     "不好意思，今晚因为工作，大概要九点以后才能回家。明天上午怎么样？",
+     "好的，可以。",
+     "啊，对不起。明天我一早就要出门。明天晚上呢？",
+     "明天晚上已经排满了。后天上午的话可以送。",
+     "那就麻烦后天吧。",
+     "那个，这件货物是冰淇淋，放到后天恐怕不行……",
+     "这样啊。那我今天早点把工作做完回家。"
+    ],
+    "options": [
+     "今天晚上",
+     "明天上午",
+     "明天晚上",
+     "后天上午"
+    ]
+   },
+   "en": {
+    "scene": "A woman is talking on the phone with someone from a delivery company.",
+    "question": "When will the woman receive the package?",
+    "lines": [
+     "Hello, is this Ms. Yamada? I came to deliver a package at noon today, but no one was home, so I'm calling. I can come again tonight between seven and nine.",
+     "Sorry, I'll probably be home after nine tonight because of work. How about tomorrow morning?",
+     "Yes, that's fine.",
+     "Oh, sorry. I'm going out early tomorrow. What about tomorrow evening?",
+     "Tomorrow evening is already full. I could come the morning after tomorrow.",
+     "Then the day after tomorrow, please.",
+     "Um, this package is ice cream, so waiting until the day after tomorrow is a bit...",
+     "I see. Then I'll finish work early today and go home."
+    ],
+    "options": [
+     "Tonight",
+     "Tomorrow morning",
+     "Tomorrow evening",
+     "The morning after tomorrow"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的最后说：「きょうは 仕事を 早く 終わらせて 帰る ことに します。」\n推理：货是冰淇淋，不能等到后天；明天上午她出门，明天晚上排满了；只剩一开始说的今晚七点到九点，所以她决定早点下班回家收。\n容易错：她已经说了「あさってで おねがいします」，但后来被推翻了。",
+   "en": "Evidence: Her last line: 「きょうは 仕事を 早く 終わらせて 帰る ことに します。」\nReasoning: It's ice cream, so it can't wait two days; she's out tomorrow morning and tomorrow evening is full. That leaves tonight, seven to nine, the slot she first turned down.\nTrap: she had already said 「あさってで おねがいします」, but that is overturned."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "明天她「朝から 出かける」，不在家。",
+    "en": "She's going out early tomorrow."
+   },
+   {
+    "zh": "明天晚上「もう いっぱい」，送不了。",
+    "en": "Tomorrow evening is already full."
+   },
+   {
+    "zh": "货是冰淇淋，不能等到后天。",
+    "en": "It's ice cream, so it can't wait two days."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n4-ck-127",
+  "type": "kadai",
+  "scene": "女の 人と 男の 人が 電話で 話しています。",
+  "question": "二人は どこで 会いますか。",
+  "lines": [
+   [
+    "M",
+    "もしもし、今 ちゅうしゃじょうに 着いたよ。どこに いる？"
+   ],
+   [
+    "F",
+    "2階の 本屋。こっちまで 来て くれる？"
+   ],
+   [
+    "M",
+    "本屋か。ちゅうしゃじょうから ちょっと 遠いんだよね。1階の 入り口の 前で 会わない？"
+   ],
+   [
+    "F",
+    "入り口は 人が 多くて、見つけにくいと 思う。入り口の となりの きっさてんは？"
+   ],
+   [
+    "M",
+    "あそこ、きょうは 休みみたいだよ。シャッターが しまってる。"
+   ],
+   [
+    "F",
+    "そう。じゃあ、わたしが 車の ところまで 行くよ。にもつも 多いし。"
+   ],
+   [
+    "M",
+    "分かった。車の 中で 待ってるね。"
+   ]
+  ],
+  "options": [
+   "ちゅうしゃじょう",
+   "2階の 本屋",
+   "1階の 入り口",
+   "きっさてん"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "一个女人和一个男人在打电话。",
+    "question": "两个人在哪里见面？",
+    "lines": [
+     "喂，我刚到停车场。你在哪儿？",
+     "二楼的书店。你能到这边来吗？",
+     "书店啊。离停车场有点远。在一楼入口前面见吧？",
+     "入口人多，我觉得不好找。入口旁边的咖啡店呢？",
+     "那家今天好像休息，卷帘门关着。",
+     "这样啊。那我去车那儿吧。东西也多。",
+     "好的。我在车里等你。"
+    ],
+    "options": [
+     "停车场",
+     "二楼的书店",
+     "一楼的入口",
+     "咖啡店"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking on the phone.",
+    "question": "Where will the two of them meet?",
+    "lines": [
+     "Hello, I've just got to the car park. Where are you?",
+     "At the bookshop on the second floor. Can you come here?",
+     "The bookshop? It's a bit far from the car park. Shall we meet in front of the ground-floor entrance?",
+     "The entrance is crowded, so I think it'd be hard to find each other. What about the café next to the entrance?",
+     "It looks closed today. The shutter's down.",
+     "OK. Then I'll come to the car. I've got a lot of bags anyway.",
+     "Got it. I'll wait in the car."
+    ],
+    "options": [
+     "The car park",
+     "The second-floor bookshop",
+     "The ground-floor entrance",
+     "The café"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「わたしが 車の ところまで 行くよ。」男的说：「車の 中で 待ってるね。」\n推理：男的刚到停车场，车就在停车场，所以两人在停车场见面。\n容易错：选项里没有「车」这个词，要把「車の ところ」和第一句的「ちゅうしゃじょう」联系起来。",
+   "en": "Evidence: She says 「わたしが 車の ところまで 行くよ。」 and he says 「車の 中で 待ってるね。」\nReasoning: He has just arrived at the car park, where the car is, so they meet there.\nTrap: the option never says “car”; link 「車の ところ」 to 「ちゅうしゃじょう」 in his first line."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "书店是女的现在在的地方，男的嫌远。",
+    "en": "The bookshop is where she is now; he finds it too far."
+   },
+   {
+    "zh": "入口人多，女的觉得不好找。",
+    "en": "She thinks the crowded entrance is a bad place to find each other."
+   },
+   {
+    "zh": "咖啡店今天休息。",
+    "en": "The café is closed today."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n4-ck-128",
+  "type": "kadai",
+  "scene": "スポーツクラブで 女の 人と うけつけの 人が 話しています。",
+  "question": "女の 人は どの クラスに 入りますか。",
+  "lines": [
+   [
+    "F",
+    "水泳の クラスに 入りたいんですが、初めてでも だいじょうぶですか。"
+   ],
+   [
+    "M",
+    "はい。初めての 方の クラスは、月曜日の 朝と 土曜日の 午後です。"
+   ],
+   [
+    "F",
+    "月曜日の 朝は 仕事なので、土曜日が いいです。"
+   ],
+   [
+    "M",
+    "土曜日の 午後は 子どもが 多い クラスですが、よろしいですか。"
+   ],
+   [
+    "F",
+    "子どもと いっしょは ちょっと…。土曜日の 朝の クラスは？"
+   ],
+   [
+    "M",
+    "朝は もう 泳げる 方の クラスなんです。あ、来月から 水曜日の 夜にも 初めての 方の クラスが できますよ。7時からです。"
+   ],
+   [
+    "F",
+    "7時なら、仕事の あとで 来られます。"
+   ]
+  ],
+  "options": [
+   "月曜日の 朝",
+   "土曜日の 朝",
+   "土曜日の 午後",
+   "水曜日の 夜"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "体育俱乐部里，一个女人和前台的人在说话。",
+    "question": "女人参加哪个班？",
+    "lines": [
+     "我想参加游泳班，第一次学也可以吗？",
+     "可以。初学者的班在星期一早上和星期六下午。",
+     "星期一早上我要上班，星期六比较好。",
+     "星期六下午的班小孩比较多，您介意吗？",
+     "和小孩一起有点……星期六早上的班呢？",
+     "早上是已经会游泳的人的班。啊，下个月开始星期三晚上也有初学者班了，七点开始。",
+     "七点的话，下班以后能来。"
+    ],
+    "options": [
+     "星期一早上",
+     "星期六早上",
+     "星期六下午",
+     "星期三晚上"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a receptionist are talking at a sports club.",
+    "question": "Which class will the woman join?",
+    "lines": [
+     "I'd like to join a swimming class. Is it OK if I'm a complete beginner?",
+     "Yes. The beginners' classes are Monday morning and Saturday afternoon.",
+     "I work on Monday mornings, so Saturday would be better.",
+     "The Saturday afternoon class has a lot of children. Is that all right?",
+     "Being with children is a bit... What about the Saturday morning class?",
+     "The morning one is for people who can already swim. Oh, from next month there'll also be a beginners' class on Wednesday evenings. It starts at seven.",
+     "Seven, I can come after work."
+    ],
+    "options": [
+     "Monday morning",
+     "Saturday morning",
+     "Saturday afternoon",
+     "Wednesday evening"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「7時なら、仕事の あとで 来られます。」\n推理：七点是下个月开始的星期三晚上初学者班。星期一早上要上班，星期六下午小孩多她不想去，星期六早上是会游泳的人的班。",
+   "en": "Evidence: She says 「7時なら、仕事の あとで 来られます。」\nReasoning: Seven o'clock is the new Wednesday evening beginners' class. She works Monday mornings, doesn't want the Saturday afternoon class full of children, and Saturday morning is for swimmers."
+  },
+  "wrong": [
+   {
+    "zh": "星期一早上她要上班。",
+    "en": "She works on Monday mornings."
+   },
+   {
+    "zh": "星期六早上是「もう 泳げる 方」的班，她是初学者。",
+    "en": "Saturday morning is for people who can already swim."
+   },
+   {
+    "zh": "星期六下午小孩多，她不想和小孩一起。",
+    "en": "Saturday afternoon is full of children, which she doesn't want."
+   },
+   null
+  ],
+  "traps": [
+   "condition-conflict",
+   "not-possible"
+  ]
+ },
+ {
+  "id": "n4-ck-129",
+  "type": "kadai",
+  "scene": "うちで 男の 子と お母さんが 話しています。",
+  "question": "男の 子は 何を 買いますか。",
+  "lines": [
+   [
+    "M",
+    "お母さん、あしたの じゅぎょうで、はさみと のりと いろえんぴつが いるんだって。"
+   ],
+   [
+    "F",
+    "のりは つくえの 引き出しに あるでしょう。"
+   ],
+   [
+    "M",
+    "うん、のりは ある。でも、はさみは 前のが こわれちゃった。"
+   ],
+   [
+    "F",
+    "はさみなら、お母さんのを 使って いいわよ。いろえんぴつは？"
+   ],
+   [
+    "M",
+    "いろえんぴつは 赤と 青が なくなっちゃった。"
+   ],
+   [
+    "F",
+    "じゃあ、それは 新しいのを 買いに 行こう。ノートは だいじょうぶ？"
+   ],
+   [
+    "M",
+    "ノートは まだ 3さつ あるよ。"
+   ]
+  ],
+  "options": [
+   "はさみ",
+   "いろえんぴつ",
+   "のり",
+   "ノート"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A pair of scissors on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A box of colored pencils, the pencils fanned out a little, on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A stick of glue with its cap on, on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A closed school notebook on a plain table. Nothing else."
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "家里，男孩和妈妈在说话。",
+    "question": "男孩买什么？",
+    "lines": [
+     "妈妈，明天上课说要用剪刀、胶水和彩色铅笔。",
+     "胶水在桌子的抽屉里吧。",
+     "嗯，胶水有。可是剪刀以前那把坏了。",
+     "剪刀的话，用妈妈的就行。彩色铅笔呢？",
+     "彩色铅笔红的和蓝的没有了。",
+     "那就去买套新的吧。本子够吗？",
+     "本子还有三本呢。"
+    ],
+    "options": [
+     "剪刀",
+     "彩色铅笔",
+     "胶水",
+     "本子"
+    ]
+   },
+   "en": {
+    "scene": "A boy and his mother are talking at home.",
+    "question": "What will the boy buy?",
+    "lines": [
+     "Mum, I need scissors, glue and colored pencils for class tomorrow.",
+     "The glue is in your desk drawer, isn't it?",
+     "Yeah, I have glue. But my old scissors broke.",
+     "You can use my scissors. What about colored pencils?",
+     "I've run out of the red and the blue.",
+     "Then let's go and buy new ones. Are you OK for notebooks?",
+     "I still have three notebooks."
+    ],
+    "options": [
+     "Scissors",
+     "Colored pencils",
+     "Glue",
+     "A notebook"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：妈妈说：「じゃあ、それは 新しいのを 買いに 行こう。」\n推理：「それ」指前一句的彩色铅笔（红色和蓝色没有了）。胶水在抽屉里有，剪刀用妈妈的，本子还有三本。",
+   "en": "Evidence: His mother says 「じゃあ、それは 新しいのを 買いに 行こう。」\nReasoning: 「それ」 is the colored pencils he just mentioned (red and blue are gone). The glue is in the drawer, he'll use her scissors, and he has three notebooks."
+  },
+  "wrong": [
+   {
+    "zh": "剪刀坏了，但妈妈说「お母さんのを 使って いい」。",
+    "en": "His scissors broke, but he can use his mother's."
+   },
+   null,
+   {
+    "zh": "胶水在抽屉里有。",
+    "en": "He has glue in his drawer."
+   },
+   {
+    "zh": "本子「まだ 3さつ ある」。",
+    "en": "He still has three notebooks."
+   }
+  ],
+  "traps": [
+   "done-already",
+   "someone-else"
+  ]
+ },
+ {
+  "id": "n4-ck-130",
+  "type": "kadai",
+  "scene": "マンションで 女の 人と となりの 男の 人が 話しています。",
+  "question": "男の 人は 来週 何を しますか。",
+  "lines": [
+   [
+    "F",
+    "山田さん、来週 一週間 旅行に 行くんですが、毎朝 ポストの 新聞を 取って いただけませんか。"
+   ],
+   [
+    "M",
+    "いいですよ。でも、新聞は 店に 電話すれば、止めて もらえますよ。"
+   ],
+   [
+    "F",
+    "あ、そうですね。じゃあ、そう します。それから、金魚の ごはんですが、一週間ぐらいは 食べなくても だいじょうぶだと 店の 人が 言って いました。"
+   ],
+   [
+    "M",
+    "でも、一週間は 長いですね。二日に 一回ぐらい、ぼくが あげましょうか。ねこは どうするんですか。"
+   ],
+   [
+    "F",
+    "ありがとう ございます、助かります。ねこは 母の 家に つれて 行きます。"
+   ],
+   [
+    "M",
+    "にもつが とどいたら、受け取って おきましょうか。"
+   ],
+   [
+    "F",
+    "ありがとう ございます。でも、何も 来ないと 思います。"
+   ]
+  ],
+  "options": [
+   "新聞を 取る",
+   "ねこの せわを する",
+   "金魚に ごはんを やる",
+   "にもつを 受け取る"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. The same man in a cardigan in all four panels. He is taking a folded newspaper out of a mailbox by a door.",
+   "Simple black-and-white line drawing, no text. The same man in a cardigan in all four panels. He is crouching and putting a bowl of food in front of a cat.",
+   "Simple black-and-white line drawing, no text. The same man in a cardigan in all four panels. He is sprinkling fish food into a round glass bowl with a goldfish in it.",
+   "Simple black-and-white line drawing, no text. The same man in a cardigan in all four panels. He is standing at a door, taking a cardboard box from a delivery man."
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "公寓里，一个女人和隔壁的男人在说话。",
+    "question": "男人下星期做什么？",
+    "lines": [
+     "山田先生，我下星期要去旅行一个星期，能请您每天早上帮我把信箱里的报纸取出来吗？",
+     "可以啊。不过报纸的话，给报社打个电话就能让他们停送。",
+     "啊，也是。那我就这么办。还有金鱼吃的东西，店里的人说一个星期左右不吃也没关系。",
+     "不过一个星期挺长的。我大概两天喂一次吧？猫怎么办呢？",
+     "谢谢，帮大忙了。猫我带到我妈妈家去。",
+     "要是有快递到了，我帮您收着吧？",
+     "谢谢您。不过我想应该不会有东西寄来。"
+    ],
+    "options": [
+     "取报纸",
+     "照顾猫",
+     "给金鱼喂食",
+     "收快递"
+    ]
+   },
+   "en": {
+    "scene": "A woman and the man next door are talking in their apartment building.",
+    "question": "What will the man do next week?",
+    "lines": [
+     "Mr. Yamada, I'm going away for a week next week. Could you take the newspaper out of my mailbox every morning?",
+     "Sure. But if you phone the newspaper shop, they'll stop delivering it.",
+     "Oh, that's true. I'll do that, then. And about feeding the goldfish, the shop told me they'll be fine without food for about a week.",
+     "Still, a week is long. Shall I feed them about every other day? What about your cat?",
+     "Thank you, that's a big help. I'm taking the cat to my mother's.",
+     "If a package comes, shall I take it in for you?",
+     "Thank you. But I don't think anything will come."
+    ],
+    "options": [
+     "Take in the newspaper",
+     "Look after the cat",
+     "Feed the goldfish",
+     "Take in a package"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「二日に 一回ぐらい、ぼくが あげましょうか。」女的说：「助かります。」\n推理：「あげる」的是金鱼的食物（「金魚の ごはん」）。报纸打电话停送，猫带到妈妈家，快递她说不会来。\n容易错：女的先说金鱼「食べなくても だいじょうぶ」，但男的主动提出喂，她接受了。",
+   "en": "Evidence: He offers 「二日に 一回ぐらい、ぼくが あげましょうか。」 and she says 「助かります。」\nReasoning: What he'll give is the goldfish's food (「金魚の ごはん」). The paper will be stopped, the cat goes to her mother's, and she expects no packages.\nTrap: she first says the fish 「食べなくても だいじょうぶ」, but accepts his offer."
+  },
+  "wrong": [
+   {
+    "zh": "报纸她会打电话让店里停送。",
+    "en": "She'll phone to stop the newspaper."
+   },
+   {
+    "zh": "猫她带到妈妈家去。",
+    "en": "She's taking the cat to her mother's."
+   },
+   null,
+   {
+    "zh": "男的提出代收快递，但她说「何も 来ないと 思います」，不用收。",
+    "en": "He offers to take in packages, but she says nothing will come."
+   }
+  ],
+  "traps": [
+   "someone-else",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n4-ck-131",
+  "type": "kadai",
+  "scene": "男の 人と 女の 人が 話しています。",
+  "question": "男の 人は 何を 習いますか。",
+  "lines": [
+   [
+    "M",
+    "何か 新しい ことを 習いたいんだけど、何が いいかな。テニスは どう 思う？"
+   ],
+   [
+    "F",
+    "いいね。でも、ラケットとか くつとか、最初に お金が かかるよ。"
+   ],
+   [
+    "M",
+    "そうか…。じゃあ、水泳は？"
+   ],
+   [
+    "F",
+    "プールは 駅の 向こうだから、ちょっと 遠いよね。ピアノは？ 子どもの とき、少し ひいてたんでしょう？"
+   ],
+   [
+    "M",
+    "うん。でも、うちは せまくて ピアノを 置く ところが ないんだ。料理は 去年 習ったし…。"
+   ],
+   [
+    "F",
+    "あ、そう いえば、駅前の テニス教室は ラケットを 貸して くれるって。くつだけ 買えば いいみたい。"
+   ],
+   [
+    "M",
+    "へえ、それなら 始めやすいね。"
+   ]
+  ],
+  "options": [
+   "テニス",
+   "水泳",
+   "ピアノ",
+   "料理"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. The same young man in all four panels. He is hitting a ball with a tennis racket.",
+   "Simple black-and-white line drawing, no text. The same young man in all four panels. He is swimming in a pool, wearing swimming goggles.",
+   "Simple black-and-white line drawing, no text. The same young man in all four panels. He is sitting at a piano, playing it.",
+   "Simple black-and-white line drawing, no text. The same young man in all four panels. He is wearing an apron and cutting vegetables in a kitchen."
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "一个男人和一个女人在说话。",
+    "question": "男人要学什么？",
+    "lines": [
+     "我想学点新东西，学什么好呢？你觉得网球怎么样？",
+     "不错啊。不过球拍啊鞋啊，一开始要花钱。",
+     "这样啊……那游泳呢？",
+     "游泳池在车站那边，有点远吧。钢琴呢？你小时候弹过一点吧？",
+     "嗯。可是我家太小，没地方放钢琴。料理去年学过了……",
+     "啊，说起来，车站前的网球班会借球拍，好像只要买鞋就行。",
+     "哦，那样的话很容易开始呢。"
+    ],
+    "options": [
+     "网球",
+     "游泳",
+     "钢琴",
+     "料理"
+    ]
+   },
+   "en": {
+    "scene": "A man and a woman are talking.",
+    "question": "What will the man learn?",
+    "lines": [
+     "I want to learn something new. What would be good? What do you think about tennis?",
+     "Nice. But a racket, shoes and so on cost money at the start.",
+     "I see... Then how about swimming?",
+     "The pool is on the other side of the station, so it's a bit far. Piano? You played a little as a kid, didn't you?",
+     "Yeah. But my place is too small; there's nowhere to put a piano. And I learned cooking last year...",
+     "Oh, come to think of it, the tennis school in front of the station lends out rackets. It seems you only need to buy shoes.",
+     "Oh, that makes it easy to start."
+    ],
+    "options": [
+     "Tennis",
+     "Swimming",
+     "Piano",
+     "Cooking"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「駅前の テニス教室は ラケットを 貸して くれるって。」男的说：「それなら 始めやすいね。」\n推理：网球一开始因为要花钱被放下，后来知道球拍可以借，只要买鞋，就又回到网球。游泳池远，家里放不下钢琴，料理去年学过。\n容易错：最先被否定的选项，最后又成了答案。",
+   "en": "Evidence: She says 「駅前の テニス教室は ラケットを 貸して くれるって。」 He answers 「それなら 始めやすいね。」\nReasoning: Tennis was set aside for the cost, but rackets can be borrowed and only shoes are needed, so he goes back to it. The pool is far, there's no room for a piano, and he learned cooking last year.\nTrap: the first idea rejected ends up as the answer."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "游泳池在车站那边，太远。",
+    "en": "The pool is too far away."
+   },
+   {
+    "zh": "家里小，「ピアノを 置く ところが ない」。",
+    "en": "There's no room at home for a piano."
+   },
+   {
+    "zh": "料理「去年 習った」。",
+    "en": "He learned cooking last year."
+   }
+  ],
+  "traps": [
+   "condition-conflict",
+   "not-possible",
+   "done-already"
+  ]
+ },
+ {
+  "id": "n4-ck-132",
+  "type": "kadai",
+  "scene": "家で 女の 人と 男の 人が 話しています。",
+  "question": "男の 人は まず 何を しますか。",
+  "lines": [
+   [
+    "F",
+    "じゃあ、行って きます。せんたくものを 干して、ごみを 出して おいてね。それから、帰りに 牛乳を 買って きて。"
+   ],
+   [
+    "M",
+    "分かった。おさらも 洗って おこうか。"
+   ],
+   [
+    "F",
+    "おさらは 夜 わたしが まとめて 洗うから いいよ。"
+   ],
+   [
+    "M",
+    "じゃあ、せんたくものから 干すね。"
+   ],
+   [
+    "F",
+    "せんたくきは あと 40分 かかるよ。ごみは 8時半までに 出さないと いけないの。"
+   ],
+   [
+    "M",
+    "え、もう 8時だ。"
+   ]
+  ],
+  "options": [
+   "せんたくものを 干す",
+   "ごみを 出す",
+   "牛乳を 買う",
+   "おさらを 洗う"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. The same man in a T-shirt in all four panels. He is hanging wet clothes on a clothesline on a balcony.",
+   "Simple black-and-white line drawing, no text. The same man in a T-shirt in all four panels. He is carrying a tied garbage bag out to a garbage collection spot on the street.",
+   "Simple black-and-white line drawing, no text. The same man in a T-shirt in all four panels. He is at a shop counter, buying a carton of milk.",
+   "Simple black-and-white line drawing, no text. The same man in a T-shirt in all four panels. He is washing dishes at a kitchen sink."
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "家里，一个女人和一个男人在说话。",
+    "question": "男人首先做什么？",
+    "lines": [
+     "那我走了。把洗好的衣服晾上，把垃圾扔了。还有，回来的时候买瓶牛奶。",
+     "知道了。盘子我也洗了吧？",
+     "盘子晚上我一起洗，不用了。",
+     "那我先晾衣服。",
+     "洗衣机还要四十分钟呢。垃圾得在八点半之前扔。",
+     "啊，已经八点了。"
+    ],
+    "options": [
+     "晾衣服",
+     "扔垃圾",
+     "买牛奶",
+     "洗盘子"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking at home.",
+    "question": "What will the man do first?",
+    "lines": [
+     "Right, I'm off. Hang up the washing and put the rubbish out, OK? And buy some milk on your way home.",
+     "OK. Shall I wash the dishes too?",
+     "I'll do the dishes all together tonight, so don't worry.",
+     "Then I'll hang up the washing first.",
+     "The washing machine has another forty minutes to go. And the rubbish has to go out by eight thirty.",
+     "What, it's already eight."
+    ],
+    "options": [
+     "Hang up the washing",
+     "Put the rubbish out",
+     "Buy milk",
+     "Wash the dishes"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「せんたくきは あと 40分 かかるよ。ごみは 8時半までに 出さないと いけないの。」男的说：「もう 8時だ。」\n推理：衣服还要洗四十分钟，现在没法晾；垃圾八点半前要扔，现在已经八点，所以先扔垃圾。牛奶是回来时买，盘子女的晚上洗。",
+   "en": "Evidence: She says 「せんたくきは あと 40分 かかるよ。ごみは 8時半までに 出さないと いけないの。」 He says 「もう 8時だ。」\nReasoning: The washing isn't done for forty minutes, and the rubbish must go out by 8:30 — it's already eight — so the rubbish comes first. Milk is on the way home; she'll do the dishes tonight."
+  },
+  "wrong": [
+   {
+    "zh": "男的说「せんたくものから 干す」，但洗衣机还要四十分钟，现在晾不了。",
+    "en": "He says he'll start with the washing, but the machine has forty minutes to go."
+   },
+   null,
+   {
+    "zh": "牛奶是「帰りに」买的，不是现在。",
+    "en": "The milk is bought on the way home, not now."
+   },
+   {
+    "zh": "盘子晚上女的一起洗。",
+    "en": "She'll wash the dishes tonight."
+   }
+  ],
+  "traps": [
+   "order",
+   "not-possible",
+   "later",
+   "someone-else"
+  ]
+ },
+ {
+  "id": "n4-ck-133",
+  "type": "kadai",
+  "scene": "女の 人と 男の 人が 話しています。",
+  "question": "二人は 日曜日に 何を しますか。",
+  "lines": [
+   [
+    "F",
+    "日曜日、公園で ピクニックしない？ おべんとう 作るよ。"
+   ],
+   [
+    "M",
+    "いいね。でも、天気よほうでは、日曜日は 雨だって。"
+   ],
+   [
+    "F",
+    "えー、ざんねん。じゃあ、映画は？ 見たいって 言ってた 映画、もう 始まった？"
+   ],
+   [
+    "M",
+    "あれは 来週からなんだ。買い物は？ 新しい くつが ほしいって 言ってたよね。"
+   ],
+   [
+    "F",
+    "くつは きのう 会社の 帰りに 買っちゃった。じゃあ、うちで ケーキを 作ろうか。作り方、教えて あげるよ。"
+   ],
+   [
+    "M",
+    "いいね。あ、ちょっと 待って。今 天気よほうを 見たら、雨は 朝だけで、午後は 晴れるって。"
+   ],
+   [
+    "F",
+    "ほんと？ じゃあ、やっぱり 午後から 公園に 行こうよ。ケーキは また 今度ね。"
+   ],
+   [
+    "M",
+    "うん。おべんとう、楽しみに して いるよ。"
+   ]
+  ],
+  "options": [
+   "映画を 見る",
+   "買い物に 行く",
+   "ピクニックを する",
+   "ケーキを 作る"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. The same young man and young woman in all four panels. They are sitting side by side in cinema seats, looking at a big screen.",
+   "Simple black-and-white line drawing, no text. The same young man and young woman in all four panels. They are walking in a shopping street, each carrying shopping bags.",
+   "Simple black-and-white line drawing, no text. The same young man and young woman in all four panels. They are sitting on a picnic blanket on the grass in a park, with a lunch box between them.",
+   "Simple black-and-white line drawing, no text. The same young man and young woman in all four panels. They are standing in a kitchen, mixing cake batter in a bowl together."
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "一个女人和一个男人在说话。",
+    "question": "两个人星期天做什么？",
+    "lines": [
+     "星期天去公园野餐吧？我做便当。",
+     "好啊。不过天气预报说星期天下雨。",
+     "啊，真可惜。那看电影呢？你说想看的那部电影已经上映了吗？",
+     "那部下星期才上映。去买东西呢？你说过想要新鞋吧。",
+     "鞋昨天下班回来的路上已经买了。那在家做蛋糕吧？我教你怎么做。",
+     "好啊。啊，等一下。我刚看了天气预报，说只有早上下雨，下午就晴了。",
+     "真的？那还是下午去公园吧。蛋糕下次再做。",
+     "嗯。我很期待你的便当。"
+    ],
+    "options": [
+     "看电影",
+     "去买东西",
+     "野餐",
+     "做蛋糕"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking.",
+    "question": "What will the two of them do on Sunday?",
+    "lines": [
+     "How about a picnic in the park on Sunday? I'll make lunch.",
+     "Sounds good. But the forecast says it'll rain on Sunday.",
+     "Oh, what a shame. Then a film? Has that film you wanted to see started yet?",
+     "That starts next week. How about shopping? You said you wanted new shoes.",
+     "I already bought shoes yesterday on the way home from work. Then shall we make a cake at home? I'll show you how.",
+     "Great. Oh, wait. I just checked the forecast: it's only raining in the morning, and it'll clear up in the afternoon.",
+     "Really? Then let's go to the park after all, in the afternoon. The cake can wait till next time.",
+     "OK. I'm looking forward to your lunch."
+    ],
+    "options": [
+     "See a film",
+     "Go shopping",
+     "Have a picnic",
+     "Make a cake"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「雨は 朝だけで、午後は 晴れるって。」女的说：「やっぱり 午後から 公園に 行こうよ。ケーキは また 今度ね。」\n推理：一开始因为下雨放弃了野餐，后来知道只有早上下雨，就回到了最初的野餐计划。电影下星期才上映，鞋昨天已经买了。",
+   "en": "Evidence: He says 「雨は 朝だけで、午後は 晴れるって。」 and she says 「やっぱり 午後から 公園に 行こうよ。ケーキは また 今度ね。」\nReasoning: The picnic was dropped because of rain, but rain only in the morning brings them back to the first plan. The film starts next week and she bought the shoes yesterday."
+  },
+  "wrong": [
+   {
+    "zh": "想看的电影「来週から」才上映。",
+    "en": "The film only starts next week."
+   },
+   {
+    "zh": "鞋「きのう 買っちゃった」。",
+    "en": "She already bought the shoes yesterday."
+   },
+   null,
+   {
+    "zh": "知道下午会晴以后，女的说「ケーキは また 今度」。",
+    "en": "Once they hear it'll clear up, she says 「ケーキは また 今度」 — another time."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "later",
+   "done-already",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n4-ck-134",
+  "type": "kadai",
+  "scene": "大学で 女の 学生と 男の 学生が 話しています。",
+  "question": "男の 学生は 夏休みに 何の アルバイトを しますか。",
+  "lines": [
+   [
+    "F",
+    "夏休み、アルバイト するの？"
+   ],
+   [
+    "M",
+    "うん。駅前の コンビニが 人を さがしてるんだけど、夜だけなんだ。夜は ねむく なるから、ちょっと…。"
+   ],
+   [
+    "F",
+    "じゃあ、わたしが はたらいてる レストランは？ 今 人が 足りないの。でも、土曜日と 日曜日も 来られる 人が いいって。"
+   ],
+   [
+    "M",
+    "週末は サッカーの 練習が あるからなあ。子どもに 英語を 教える アルバイトも あるって 聞いたけど。"
+   ],
+   [
+    "F",
+    "あれは もう 人が 決まったよ。引っこしの 手伝いは？ 一日だけでも できるよ。"
+   ],
+   [
+    "M",
+    "先月 一回 やったけど、たいへんすぎて、もう いいよ。"
+   ],
+   [
+    "F",
+    "そう。じゃあ、どうするの？"
+   ],
+   [
+    "M",
+    "夜でも いいや。ねむく ならないように、昼に ねて おくよ。"
+   ]
+  ],
+  "options": [
+   "レストランで はたらく",
+   "引っこしを 手伝う",
+   "子どもに 英語を 教える",
+   "コンビニで はたらく"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. The same young man in all four panels. He is a waiter in an apron, carrying plates of food on a tray in a restaurant.",
+   "Simple black-and-white line drawing, no text. The same young man in all four panels. He is carrying a big cardboard box out of a house toward a moving truck.",
+   "Simple black-and-white line drawing, no text. The same young man in all four panels. He is sitting at a desk beside a small child, pointing at an open picture book with English letters drawn only as squiggles.",
+   "Simple black-and-white line drawing, no text. The same young man in all four panels. He is standing behind a convenience store counter at night, the window behind him dark."
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "大学里，一个女生和一个男生在说话。",
+    "question": "男生暑假做什么打工？",
+    "lines": [
+     "暑假你打工吗？",
+     "嗯。车站前的便利店在招人，不过只有晚上的班。晚上会犯困，有点……",
+     "那我打工的餐厅呢？现在人手不够。不过他们想要星期六、星期天也能来的人。",
+     "周末我有足球训练啊。我还听说有教小孩英语的打工。",
+     "那个已经招到人了。帮人搬家呢？只干一天也行。",
+     "上个月干过一次，太累了，不想再干了。",
+     "这样啊。那你怎么办？",
+     "晚上也行吧。为了不犯困，我白天先睡一觉。"
+    ],
+    "options": [
+     "在餐厅打工",
+     "帮人搬家",
+     "教小孩英语",
+     "在便利店打工"
+    ]
+   },
+   "en": {
+    "scene": "A female student and a male student are talking at university.",
+    "question": "What part-time job will the male student do over the summer?",
+    "lines": [
+     "Are you going to work part-time over the summer?",
+     "Yeah. The convenience store by the station is looking for people, but it's nights only. I get sleepy at night, so...",
+     "Then how about the restaurant where I work? We're short of staff. But they want people who can come on Saturdays and Sundays too.",
+     "I've got football practice at weekends... I also heard there's a job teaching English to kids.",
+     "That's already been filled. How about helping people move house? You can do just one day.",
+     "I did it once last month. It was way too hard. Never again.",
+     "I see. So what will you do?",
+     "Nights are fine, I guess. I'll sleep in the daytime so I don't get sleepy."
+    ],
+    "options": [
+     "Work at a restaurant",
+     "Help people move house",
+     "Teach English to children",
+     "Work at a convenience store"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的最后说：「夜でも いいや。ねむく ならないように、昼に ねて おくよ。」\n推理：只有晚上班的是一开始说的便利店。餐厅要周末上班，他周末有足球训练；教英语已经招到人；搬家上个月干过，太累。\n容易错：便利店一开始被他自己否定了，最后又回到它；最后一句没说「コンビニ」。",
+   "en": "Evidence: His last line: 「夜でも いいや。ねむく ならないように、昼に ねて おくよ。」\nReasoning: The night-only job is the convenience store from his first line. The restaurant needs weekends (he has football), the English job is filled, and moving was too hard last month.\nTrap: he rejected the store first and comes back to it; the last line never says 「コンビニ」."
+  },
+  "wrong": [
+   {
+    "zh": "餐厅要周末也能上班，他周末有足球训练。",
+    "en": "The restaurant needs weekend work, and he has football then."
+   },
+   {
+    "zh": "搬家上个月干过，「たいへんすぎて、もう いい」。",
+    "en": "He tried moving work last month and found it too hard."
+   },
+   {
+    "zh": "教英语的打工「もう 人が 決まった」。",
+    "en": "The English-teaching job is already filled."
+   },
+   null
+  ],
+  "traps": [
+   "condition-conflict",
+   "not-possible",
+   "done-already"
+  ]
+ },
+ {
+  "id": "n4-ck-135",
+  "type": "kadai",
+  "scene": "家で 男の 人と 女の 人が 話しています。",
+  "question": "二人は 何を かう ことに しましたか。",
+  "lines": [
+   [
+    "M",
+    "何か 動物を かいたいね。犬は どう？"
+   ],
+   [
+    "F",
+    "この アパートは 犬は だめなのよ。"
+   ],
+   [
+    "M",
+    "そうか。じゃあ、ねこは？"
+   ],
+   [
+    "F",
+    "ねこは かわいいけど、わたし、ねこが いると くしゃみが 出るの。"
+   ],
+   [
+    "M",
+    "じゃあ、鳥は？ 小さい 鳥。"
+   ],
+   [
+    "F",
+    "鳥は 朝 うるさいでしょう。となりの 人に わるいよ。魚の ほうが しずかで いいんじゃない？"
+   ],
+   [
+    "M",
+    "魚は 見て いるだけだから、つまらないよ。それに、ペットの 店の 人が、小さい 鳥なら 声も 小さいって 言ってたよ。"
+   ],
+   [
+    "F",
+    "そうなの。それなら いいかな。"
+   ]
+  ],
+  "options": [
+   "犬",
+   "鳥",
+   "ねこ",
+   "魚"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A small dog sitting on a plain floor. Nothing else.",
+   "Simple black-and-white line drawing, no text. A small bird sitting on a perch inside a birdcage. Nothing else.",
+   "Simple black-and-white line drawing, no text. A cat sitting on a plain floor. Nothing else.",
+   "Simple black-and-white line drawing, no text. A fish swimming in a small glass tank. Nothing else."
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "家里，一个男人和一个女人在说话。",
+    "question": "两个人决定养什么？",
+    "lines": [
+     "好想养个小动物啊。狗怎么样？",
+     "这栋公寓不能养狗。",
+     "这样啊。那猫呢？",
+     "猫是可爱，可是有猫在我就会打喷嚏。",
+     "那鸟呢？小鸟。",
+     "鸟早上很吵吧。对邻居不好意思。鱼不是更安静吗？",
+     "鱼只能看着，没意思。而且宠物店的人说，小鸟的话叫声也小。",
+     "是吗。那样的话还行吧。"
+    ],
+    "options": [
+     "狗",
+     "鸟",
+     "猫",
+     "鱼"
+    ]
+   },
+   "en": {
+    "scene": "A man and a woman are talking at home.",
+    "question": "What pet have they decided to get?",
+    "lines": [
+     "I'd like to have a pet. How about a dog?",
+     "Dogs aren't allowed in this apartment.",
+     "I see. A cat, then?",
+     "Cats are cute, but I start sneezing when there's a cat around.",
+     "Then a bird? A small one.",
+     "Birds are noisy in the morning, aren't they? It wouldn't be fair on the neighbours. Wouldn't a fish be better? They're quiet.",
+     "Fish are boring; you just look at them. Besides, the man at the pet shop said small birds have quiet voices.",
+     "Really? Then I suppose that's OK."
+    ],
+    "options": [
+     "A dog",
+     "A bird",
+     "A cat",
+     "A fish"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「小さい 鳥なら 声も 小さいって 言ってたよ。」女的说：「それなら いいかな。」\n推理：女的担心鸟早上吵，男的说小鸟叫声小，女的同意了。狗公寓不让养，有猫她就打喷嚏，鱼男的觉得没意思。\n容易错：「かう」在这里是「飼う」（养），不是「買う」。",
+   "en": "Evidence: He says 「小さい 鳥なら 声も 小さいって 言ってたよ。」 and she says 「それなら いいかな。」\nReasoning: Her worry about noise is answered, so she agrees to the bird. Dogs aren't allowed, cats make her sneeze, and he finds fish boring.\nTrap: 「かう」 here is 飼う (keep a pet), not 買う."
+  },
+  "wrong": [
+   {
+    "zh": "公寓「犬は だめ」。",
+    "en": "Dogs aren't allowed in the apartment."
+   },
+   null,
+   {
+    "zh": "有猫在，女的就会打喷嚏。",
+    "en": "Cats make her sneeze."
+   },
+   {
+    "zh": "鱼是女的提议的，但男的觉得「つまらない」，最后养了小鸟。",
+    "en": "She suggests fish, but he finds them boring."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n4-ck-136",
+  "type": "kadai",
+  "scene": "ホテルで 男の 人と ホテルの 人が 話しています。",
+  "question": "男の 人は 何を 借りますか。",
+  "lines": [
+   [
+    "M",
+    "すみません、自転車を 借りたいんですが。お寺まで 行きたいので。"
+   ],
+   [
+    "F",
+    "申し訳ありません。雨の 日は 自転車を お貸しして いないんです。"
+   ],
+   [
+    "M",
+    "そうですか。じゃあ、歩いて 行きます。かさは ありますか。"
+   ],
+   [
+    "F",
+    "はい、こちらを どうぞ。お寺までの 地図も ありますが、いかがですか。"
+   ],
+   [
+    "M",
+    "地図は けいたいで 見られるから、だいじょうぶです。"
+   ],
+   [
+    "F",
+    "ながぐつも お貸しできますよ。道が ぬれて いますから。"
+   ],
+   [
+    "M",
+    "いえ、20分ぐらいですよね。この くつで 行きます。"
+   ]
+  ],
+  "options": [
+   "自転車",
+   "地図",
+   "かさ",
+   "ながぐつ"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A bicycle standing on a plain floor. Nothing else.",
+   "Simple black-and-white line drawing, no text. A folded paper map, half open, on a plain table. Nothing else.",
+   "Simple black-and-white line drawing, no text. A closed long umbrella leaning against a plain wall. Nothing else.",
+   "Simple black-and-white line drawing, no text. A pair of tall rubber rain boots on a plain floor. Nothing else."
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "酒店里，一个男人和酒店的人在说话。",
+    "question": "男人借什么？",
+    "lines": [
+     "不好意思，我想借辆自行车。想去寺庙那儿。",
+     "非常抱歉。下雨天我们不出借自行车。",
+     "这样啊。那我走着去。有伞吗？",
+     "有的，请用这把。还有到寺庙的地图，您需要吗？",
+     "地图我用手机能看，不用了。",
+     "雨靴也可以借给您。路上是湿的。",
+     "不用了，大概二十分钟吧？我就穿这双鞋去。"
+    ],
+    "options": [
+     "自行车",
+     "地图",
+     "伞",
+     "雨靴"
+    ]
+   },
+   "en": {
+    "scene": "A man and a hotel clerk are talking at a hotel.",
+    "question": "What will the man borrow?",
+    "lines": [
+     "Excuse me, I'd like to borrow a bicycle. I want to go to the temple.",
+     "I'm very sorry. We don't lend bicycles on rainy days.",
+     "I see. Then I'll walk. Do you have an umbrella?",
+     "Yes, here you are. We also have a map to the temple. Would you like one?",
+     "I can look at a map on my phone, so I'm fine.",
+     "We can lend you rain boots as well. The streets are wet.",
+     "No, it's about twenty minutes, isn't it? I'll go in these shoes."
+    ],
+    "options": [
+     "A bicycle",
+     "A map",
+     "An umbrella",
+     "Rain boots"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问「かさは ありますか」，女的说「はい、こちらを どうぞ」。\n推理：雨天不借自行车；地图他用手机看；雨靴他说「この くつで 行きます」，不要。借的只有伞。",
+   "en": "Evidence: He asks 「かさは ありますか」 and she says 「はい、こちらを どうぞ」.\nReasoning: No bikes on rainy days, the map is on his phone, and he turns down the boots with 「この くつで 行きます」. The umbrella is the only thing he borrows."
+  },
+  "wrong": [
+   {
+    "zh": "雨天「自転車を お貸しして いない」。",
+    "en": "Bikes aren't lent on rainy days."
+   },
+   {
+    "zh": "地图他「けいたいで 見られる」，不用借。",
+    "en": "He can use the map on his phone."
+   },
+   null,
+   {
+    "zh": "雨靴他不要，穿自己的鞋去。",
+    "en": "He declines the boots and wears his own shoes."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n4-ck-137",
+  "type": "kadai",
+  "scene": "ケーキ屋で 女の 人と 店の 人が 話しています。",
+  "question": "女の 人は 何を 買いますか。",
+  "lines": [
+   [
+    "F",
+    "すみません、いちごの ケーキを 一つ ください。友だちの 家に 持って いくんです。"
+   ],
+   [
+    "M",
+    "はい。きょうは りんごの パイも 焼いた ばかりで、おいしいですよ。"
+   ],
+   [
+    "F",
+    "じゃあ、ケーキは やめて、パイに します。あ、でも、友だちの 子どもは りんごが 食べられないんでした。"
+   ],
+   [
+    "M",
+    "そうですか。では、チョコレートの クッキーは いかがですか。"
+   ],
+   [
+    "F",
+    "クッキーは 先週 持って いったんです。プリンは ありますか。"
+   ],
+   [
+    "M",
+    "すみません、プリンは もう 売れて しまいました。"
+   ],
+   [
+    "F",
+    "そうですか。じゃあ、やっぱり いちごの ケーキを おねがいします。"
+   ]
+  ],
+  "options": [
+   "いちごの ケーキ",
+   "りんごの パイ",
+   "チョコレートの クッキー",
+   "プリン"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "蛋糕店里，一个女人和店员在说话。",
+    "question": "女人买什么？",
+    "lines": [
+     "不好意思，请给我一个草莓蛋糕。我要带去朋友家。",
+     "好的。今天的苹果派也是刚烤好的，很好吃哦。",
+     "那蛋糕不要了，换成派吧。啊，不过朋友的孩子不能吃苹果。",
+     "这样啊。那巧克力曲奇怎么样？",
+     "曲奇上周带过了。有布丁吗？",
+     "对不起，布丁已经卖完了。",
+     "这样啊。那还是要草莓蛋糕吧。"
+    ],
+    "options": [
+     "草莓蛋糕",
+     "苹果派",
+     "巧克力曲奇",
+     "布丁"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a shop clerk are talking at a cake shop.",
+    "question": "What will the woman buy?",
+    "lines": [
+     "Excuse me, one strawberry cake, please. I'm taking it to a friend's house.",
+     "Certainly. The apple pie is fresh out of the oven today too, and it's delicious.",
+     "Then I'll drop the cake and take the pie. Oh, but my friend's child can't eat apples.",
+     "I see. Then how about the chocolate cookies?",
+     "I took cookies last week. Do you have pudding?",
+     "I'm sorry, the pudding is already sold out.",
+     "I see. Then I'll have the strawberry cake after all, please."
+    ],
+    "options": [
+     "A strawberry cake",
+     "An apple pie",
+     "Chocolate cookies",
+     "Pudding"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的最后说：「じゃあ、やっぱり いちごの ケーキを おねがいします。」\n推理：她先要蛋糕，又说「ケーキは やめて、パイに します」，但朋友的孩子不能吃苹果；曲奇上周带过，布丁卖完了。「やっぱり」表示回到最初的选择。\n容易错：「ケーキは やめて」之后还有两次变化，要听到最后一句。",
+   "en": "Evidence: Her last line: 「じゃあ、やっぱり いちごの ケーキを おねがいします。」\nReasoning: She orders the cake, then says 「ケーキは やめて、パイに します」, but the friend's child can't eat apples; she took cookies last week and the pudding is sold out. 「やっぱり」 marks the return to her first choice.\nTrap: after 「ケーキは やめて」 the choice changes twice more — listen to the end."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "说了「パイに します」，但马上想起朋友的孩子「りんごが 食べられない」。",
+    "en": "She says 「パイに します」 but then remembers the child can't eat apples."
+   },
+   {
+    "zh": "曲奇「先週 持って いった」，这次不买。",
+    "en": "She took cookies last week, so not this time."
+   },
+   {
+    "zh": "布丁「もう 売れて しまいました」，买不到。",
+    "en": "The pudding is sold out."
+   }
+  ],
+  "traps": [
+   "done-already",
+   "not-possible"
+  ]
+ },
+ {
+  "id": "n4-ck-138",
+  "type": "kadai",
+  "scene": "日本語学校で 先生が 学生に 話しています。",
+  "question": "学生は きょう 家で 何を しますか。",
+  "lines": [
+   [
+    "F",
+    "みなさん、あしたの 予定が 変わりました。あしたは 漢字の テストを すると 言いましたが、工場の 見学に 行く ことに なりましたので、テストは 来週の 月曜日に します。"
+   ],
+   [
+    "F",
+    "ですから、きょうは 漢字の 勉強を しなくても いいです。その かわりに、工場の 人に 聞きたい 質問を 三つ 考えて きて ください。"
+   ],
+   [
+    "F",
+    "作文は 金曜日までですから、きょうで なくても かまいません。教科書の 20ページは、あさって 授業で いっしょに 読みます。"
+   ]
+  ],
+  "options": [
+   "漢字の 勉強を する",
+   "質問を 考える",
+   "作文を 書く",
+   "教科書を 読む"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "日语学校里，老师在对学生说话。",
+    "question": "学生今天在家做什么？",
+    "lines": [
+     "各位，明天的安排变了。之前说明天考汉字，但是改成去工厂参观了，所以考试放到下周一。",
+     "因此今天不用复习汉字。作为代替，请想好三个想问工厂的人的问题再来。",
+     "作文周五交，所以不是今天写也没关系。课本第20页，后天上课时一起读。"
+    ],
+    "options": [
+     "复习汉字",
+     "想问题",
+     "写作文",
+     "读课本"
+    ]
+   },
+   "en": {
+    "scene": "A teacher is talking to students at a Japanese language school.",
+    "question": "What will the students do at home today?",
+    "lines": [
+     "Everyone, tomorrow's schedule has changed. I said we'd have a kanji test tomorrow, but we're going on a factory visit instead, so the test will be next Monday.",
+     "So you don't have to study kanji today. Instead, please think of three questions you'd like to ask the people at the factory.",
+     "The composition is due Friday, so it doesn't have to be today. We'll read page 20 of the textbook together in class the day after tomorrow."
+    ],
+    "options": [
+     "Study kanji",
+     "Think of questions",
+     "Write a composition",
+     "Read the textbook"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：老师说：「その かわりに、工場の 人に 聞きたい 質問を 三つ 考えて きて ください。」\n推理：汉字考试改到下周一，所以「きょうは 漢字の 勉強を しなくても いい」；作文周五交，「きょうで なくても かまいません」；课本后天上课一起读。今天要做的只有想问题。",
+   "en": "Evidence: The teacher says: 「その かわりに、工場の 人に 聞きたい 質問を 三つ 考えて きて ください。」\nReasoning: The kanji test moves to next Monday, so 「きょうは 漢字の 勉強を しなくても いい」; the composition is due Friday and 「きょうで なくても かまいません」; the textbook is read in class the day after tomorrow. Only the questions are for today."
+  },
+  "wrong": [
+   {
+    "zh": "考试改到下周一，老师说今天「漢字の 勉強を しなくても いい」。",
+    "en": "The test moved to next Monday; she says no kanji study is needed today."
+   },
+   null,
+   {
+    "zh": "作文周五交，不必今天写。",
+    "en": "The composition is due Friday, not today."
+   },
+   {
+    "zh": "课本第20页是后天上课一起读，不是在家读。",
+    "en": "Page 20 is read together in class the day after tomorrow."
+   }
+  ],
+  "traps": [
+   "later",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n4-ck-139",
+  "type": "kadai",
+  "scene": "大学で 男の 学生と 女の 学生が 話しています。",
+  "question": "男の 学生は これから どこで 勉強しますか。",
+  "lines": [
+   [
+    "M",
+    "あしたの 試験の 勉強、図書館で しようと 思ったんだけど、きょうは 休みだったよ。"
+   ],
+   [
+    "F",
+    "そう。駅前の きっさてんは？ しずかだよ。"
+   ],
+   [
+    "M",
+    "コーヒーが 高いから、ちょっと……。自分の 部屋に 帰ろうかな。"
+   ],
+   [
+    "F",
+    "でも、となりの 部屋が 工事で うるさいって 言って いたでしょう。"
+   ],
+   [
+    "M",
+    "そうなんだ。こまったなあ。"
+   ],
+   [
+    "F",
+    "学校の 食堂は どう？ 昼ごはんの 時間が 終わったら、人が 少ないよ。"
+   ],
+   [
+    "M",
+    "ああ、いいね。そう するよ。"
+   ]
+  ],
+  "options": [
+   "きっさてん",
+   "自分の 部屋",
+   "図書館",
+   "学校の 食堂"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "大学里，一个男生和一个女生在说话。",
+    "question": "男生接下来在哪里学习？",
+    "lines": [
+     "明天考试的复习，我本来想在图书馆做，结果今天闭馆。",
+     "这样啊。车站前的咖啡店呢？很安静的。",
+     "咖啡太贵了，有点……要不回自己房间吧。",
+     "可是你不是说隔壁房间在施工，很吵吗？",
+     "是啊。真伤脑筋。",
+     "学校食堂怎么样？午饭时间过了以后人很少。",
+     "啊，不错。就这么办。"
+    ],
+    "options": [
+     "咖啡店",
+     "自己的房间",
+     "图书馆",
+     "学校食堂"
+    ]
+   },
+   "en": {
+    "scene": "A male student and a female student are talking at university.",
+    "question": "Where will the male student study now?",
+    "lines": [
+     "I was going to study for tomorrow's exam in the library, but it's closed today.",
+     "Oh. How about the coffee shop in front of the station? It's quiet.",
+     "The coffee is expensive, so… maybe I'll go back to my room.",
+     "But didn't you say the room next door is under construction and noisy?",
+     "That's right. What should I do…",
+     "How about the school cafeteria? Once lunchtime is over, there aren't many people.",
+     "Oh, good idea. I'll do that."
+    ],
+    "options": [
+     "A coffee shop",
+     "His own room",
+     "The library",
+     "The school cafeteria"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说「学校の 食堂は どう？」，男的回答：「ああ、いいね。そう するよ。」\n推理：他原来打算去图书馆，但「きょうは 休みだった」；咖啡店咖啡贵；自己房间隔壁施工很吵。最后接受了食堂。",
+   "en": "Evidence: She asks 「学校の 食堂は どう？」 and he answers 「ああ、いいね。そう するよ。」\nReasoning: He planned on the library, but it was closed today; coffee at the coffee shop is expensive; his room has noisy construction next door. He accepts the cafeteria."
+  },
+  "wrong": [
+   {
+    "zh": "他说咖啡店「コーヒーが 高いから、ちょっと……」，不去。",
+    "en": "He turns it down: the coffee is expensive."
+   },
+   {
+    "zh": "隔壁房间施工很吵，在自己房间学不了。",
+    "en": "The room next door is noisy with construction."
+   },
+   {
+    "zh": "图书馆是原来的打算，但今天闭馆。",
+    "en": "The library was his plan, but it's closed today."
+   },
+   null
+  ],
+  "traps": [
+   "not-possible",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n4-ck-140",
+  "type": "kadai",
+  "scene": "男の 人が 友だちの 電話に メッセージを 残して います。",
+  "question": "メッセージを 聞いた 人は あした 何を 持って いきますか。",
+  "lines": [
+   [
+    "M",
+    "もしもし、森です。あしたの バーベキューの ことなんだけど、肉は ぼくが 買って いく つもりだったんだ。"
+   ],
+   [
+    "M",
+    "でも、さっき 川田さんから 電話が あって、肉は 川田さんが 用意して くれる ことに なったよ。それで、ぼくは 野菜を 持って いくね。"
+   ],
+   [
+    "M",
+    "飲み物は 向こうの 店で 買えるから、いらないよ。悪いけど、紙の 皿だけ おねがい。じゃあ、あした。"
+   ]
+  ],
+  "options": [
+   "肉",
+   "野菜",
+   "紙の 皿",
+   "飲み物"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "一个男人在朋友的电话上留言。",
+    "question": "听留言的人明天带什么去？",
+    "lines": [
+     "喂，我是森。关于明天的烧烤，肉本来打算我买了带去的。",
+     "不过刚才川田来电话，说肉由川田准备。所以我带蔬菜去。",
+     "饮料在那边的店里能买到，不用带。不好意思，只麻烦你带纸盘子。那明天见。"
+    ],
+    "options": [
+     "肉",
+     "蔬菜",
+     "纸盘子",
+     "饮料"
+    ]
+   },
+   "en": {
+    "scene": "A man is leaving a message on his friend's phone.",
+    "question": "What will the person who hears the message take tomorrow?",
+    "lines": [
+     "Hello, it's Mori. About tomorrow's barbecue: I was going to buy the meat and bring it.",
+     "But Kawada-san just called, and Kawada-san is going to get the meat. So I'll bring vegetables.",
+     "We can buy drinks at the shop over there, so we don't need any. Sorry to ask, but could you just bring paper plates? See you tomorrow."
+    ],
+    "options": [
+     "Meat",
+     "Vegetables",
+     "Paper plates",
+     "Drinks"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「悪いけど、紙の 皿だけ おねがい。」\n推理：问的是听留言的人。肉由川田准备，蔬菜是森自己带，饮料在那边买、不用带。拜托对方的只有纸盘子。\n容易错：「〜つもりだった」表示原来的打算，后来改了。",
+   "en": "Evidence: He says: 「悪いけど、紙の 皿だけ おねがい。」\nReasoning: The question is about the listener. Kawada gets the meat, Mori himself brings vegetables, and drinks are bought there. The only thing asked of the listener is paper plates.\nTrap: 「〜つもりだった」 is a plan that was later changed."
+  },
+  "wrong": [
+   {
+    "zh": "肉由川田准备，不是听留言的人带。",
+    "en": "Kawada is getting the meat, not the listener."
+   },
+   {
+    "zh": "蔬菜是留言的森自己带。",
+    "en": "Mori, the caller, brings the vegetables himself."
+   },
+   null,
+   {
+    "zh": "饮料「向こうの 店で 買える」，不用带。",
+    "en": "Drinks can be bought there, so none are needed."
+   }
+  ],
+  "traps": [
+   "someone-else"
+  ]
+ },
+ {
+  "id": "n4-ck-141",
+  "type": "kadai",
+  "scene": "大学で 女の 学生と 男の 学生が 話しています。",
+  "question": "男の 学生は きょう 何を しますか。",
+  "lines": [
+   [
+    "F",
+    "木村くん、きょうも テニスの 練習に 行くの？"
+   ],
+   [
+    "M",
+    "行きたかったんだけど、きのう 足に けがを して しまって、できないんだ。"
+   ],
+   [
+    "F",
+    "そう。じゃあ、うちで ゆっくり 休むの？"
+   ],
+   [
+    "M",
+    "それが、あしたまでの レポートが まだ 終わって いないんだ。図書館で 書こうと 思って。"
+   ],
+   [
+    "F",
+    "え、図書館は きょう 休みだよ。"
+   ],
+   [
+    "M",
+    "あ、そうだった。じゃあ、パソコンの 教室で 書くよ。アルバイトは 休むと 店長に 連絡して あるし。"
+   ]
+  ],
+  "options": [
+   "テニスの 練習を する",
+   "レポートを 書く",
+   "うちで 休む",
+   "アルバイトに 行く"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "大学里，一个女生和一个男生在说话。",
+    "question": "男生今天做什么？",
+    "lines": [
+     "木村，今天也去练网球吗？",
+     "本来想去的，可是昨天脚受伤了，练不了。",
+     "这样啊。那在家好好休息？",
+     "其实明天要交的报告还没写完。我想在图书馆写。",
+     "咦，图书馆今天闭馆哦。",
+     "啊，对了。那我在电脑教室写。打工也已经跟店长联系说请假了。"
+    ],
+    "options": [
+     "练网球",
+     "写报告",
+     "在家休息",
+     "去打工"
+    ]
+   },
+   "en": {
+    "scene": "A female student and a male student are talking at university.",
+    "question": "What will the male student do today?",
+    "lines": [
+     "Kimura-kun, are you going to tennis practice again today?",
+     "I wanted to, but I hurt my leg yesterday, so I can't.",
+     "Oh. So you'll take it easy at home?",
+     "Well, I still haven't finished the report due tomorrow. I was thinking of writing it in the library.",
+     "Oh, the library is closed today.",
+     "Ah, that's right. Then I'll write it in the computer room. I've already told my manager I'm taking the day off from my part-time job, too."
+    ],
+    "options": [
+     "Practice tennis",
+     "Write a report",
+     "Rest at home",
+     "Go to his part-time job"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「あしたまでの レポートが まだ 終わって いない」「パソコンの 教室で 書くよ」。\n推理：网球「行きたかったんだけど」脚受伤去不了；在家休息是女的猜的；图书馆闭馆只是换了地方，写报告这件事没变；打工已经请假。",
+   "en": "Evidence: He says 「あしたまでの レポートが まだ 終わって いない」 and 「パソコンの 教室で 書くよ」.\nReasoning: He wanted to play tennis but hurt his leg; resting at home is her guess; the library being closed only changes the place, not the task; he has already taken the day off work."
+  },
+  "wrong": [
+   {
+    "zh": "想去，但脚受伤「できない」。",
+    "en": "He wanted to go, but he hurt his leg and can't."
+   },
+   null,
+   {
+    "zh": "这是女的猜的；男的说报告还没写完。",
+    "en": "That's her guess; he says the report isn't finished."
+   },
+   {
+    "zh": "打工已经跟店长说了请假。",
+    "en": "He has already told the manager he's taking the day off."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n4-ck-142",
+  "type": "kadai",
+  "scene": "レストランで 店長と アルバイトの 女の 人が 話しています。",
+  "question": "女の 人は 土曜日、何時に 店へ 来ますか。",
+  "lines": [
+   [
+    "M",
+    "山口さん、今度の 土曜日も アルバイト、おねがいしますね。"
+   ],
+   [
+    "F",
+    "はい。いつもと 同じで、10時からですね。"
+   ],
+   [
+    "M",
+    "それが、土曜日は 昼に 30人の パーティーが あるんです。じゅんびが ありますから、いつもより 1時間 早く 来て もらえませんか。"
+   ],
+   [
+    "F",
+    "分かりました。終わるのも 早く なりますか。"
+   ],
+   [
+    "M",
+    "いえ、終わるのは いつもの 4時です。お客さんは 11時に いらっしゃいますから、おくれないで くださいね。"
+   ],
+   [
+    "F",
+    "はい、だいじょうぶです。"
+   ]
+  ],
+  "options": [
+   "9時",
+   "10時",
+   "11時",
+   "4時"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "餐厅里，店长和打工的女人在说话。",
+    "question": "女人星期六几点来店里？",
+    "lines": [
+     "山口，这个星期六也拜托你来打工。",
+     "好的。和平时一样，10点开始对吧。",
+     "其实星期六中午有个30人的聚会。因为要准备，你能比平时早一个小时来吗？",
+     "知道了。结束也会提早吗？",
+     "不，结束还是平时的4点。客人11点到，请不要迟到。",
+     "好的，没问题。"
+    ],
+    "options": [
+     "9点",
+     "10点",
+     "11点",
+     "4点"
+    ]
+   },
+   "en": {
+    "scene": "A restaurant manager and a woman who works there part-time are talking.",
+    "question": "What time will the woman come to the restaurant on Saturday?",
+    "lines": [
+     "Yamaguchi-san, I'm counting on you again this Saturday.",
+     "Sure. Same as always, from ten, right?",
+     "Actually, there's a party of thirty at lunchtime on Saturday. There's preparation to do, so could you come an hour earlier than usual?",
+     "All right. Will I finish earlier too?",
+     "No, you'll finish at four as usual. The guests arrive at eleven, so please don't be late.",
+     "Yes, no problem."
+    ],
+    "options": [
+     "9:00",
+     "10:00",
+     "11:00",
+     "4:00"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说「いつもと 同じで、10時から」，店长说：「いつもより 1時間 早く 来て もらえませんか。」\n推理：平时10点，这次早一个小时，所以是9点。9点这个时间对话里没有直接说出来，要自己算。",
+   "en": "Evidence: She says 「いつもと 同じで、10時から」 and the manager asks: 「いつもより 1時間 早く 来て もらえませんか。」\nReasoning: Usually ten, this time an hour earlier: nine. Nine o'clock is never said outright; you have to work it out."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "10点是平时的时间，这次要早一个小时。",
+    "en": "Ten is the usual time; this Saturday is an hour earlier."
+   },
+   {
+    "zh": "11点是客人到店的时间。",
+    "en": "Eleven is when the guests arrive."
+   },
+   {
+    "zh": "4点是打工结束的时间。",
+    "en": "Four is when her shift ends."
+   }
+  ],
+  "traps": [
+   "number",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n4-ck-143",
+  "type": "kadai",
+  "scene": "水泳教室で コーチが 子どもたちに 話しています。",
+  "question": "子どもたちは 来週 どこに 集まりますか。",
+  "lines": [
+   [
+    "M",
+    "みなさん、来週の 練習に ついて お知らせします。いつもは プールの 前に 集まって いますが、来週は プールの そうじが あって、使えません。"
+   ],
+   [
+    "M",
+    "それで、来週は となりの 体育館で 運動を します。体育館の 入口は せまいですから、入口では なく、2階に 上がって、そこで 待って いて ください。"
+   ],
+   [
+    "M",
+    "車で 送って もらう 人は、体育館の ちゅうしゃじょうが 使えます。みずぎは いりません。動きやすい 服で 来て ください。"
+   ]
+  ],
+  "options": [
+   "プールの 前",
+   "ちゅうしゃじょう",
+   "体育館の 入口",
+   "体育館の 2階"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "游泳班上，教练在对孩子们说话。",
+    "question": "孩子们下周在哪里集合？",
+    "lines": [
+     "各位，说一下下周的练习。平时是在游泳池前面集合，但下周游泳池要打扫，不能用。",
+     "所以下周在旁边的体育馆做运动。体育馆的入口很窄，所以不要在入口，请上到2楼，在那里等。",
+     "坐车来的人可以用体育馆的停车场。不需要泳衣。请穿方便活动的衣服来。"
+    ],
+    "options": [
+     "游泳池前面",
+     "停车场",
+     "体育馆入口",
+     "体育馆2楼"
+    ]
+   },
+   "en": {
+    "scene": "A coach is talking to children at a swimming class.",
+    "question": "Where will the children gather next week?",
+    "lines": [
+     "Everyone, here's some news about next week's practice. We usually gather in front of the pool, but next week the pool is being cleaned and can't be used.",
+     "So next week we'll exercise in the gym next door. The gym entrance is narrow, so not at the entrance — please go up to the second floor and wait there.",
+     "Those who are driven here can use the gym's parking lot. You won't need swimsuits. Please come in clothes that are easy to move in."
+    ],
+    "options": [
+     "In front of the pool",
+     "The parking lot",
+     "The gym entrance",
+     "The second floor of the gym"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：教练说：「入口では なく、2階に 上がって、そこで 待って いて ください。」\n推理：「いつもは プールの 前」，但下周游泳池打扫不能用，改在体育馆；入口窄，明确说「入口では なく」；停车场只是说坐车来的人可以停车。",
+   "en": "Evidence: The coach says: 「入口では なく、2階に 上がって、そこで 待って いて ください。」\nReasoning: 「いつもは プールの 前」, but the pool is being cleaned next week, so it's the gym; the entrance is narrow and explicitly ruled out with 「入口では なく」; the parking lot is only where cars may park."
+  },
+  "wrong": [
+   {
+    "zh": "游泳池前面是平时的集合地点，下周游泳池不能用。",
+    "en": "That's the usual place; the pool can't be used next week."
+   },
+   {
+    "zh": "停车场是坐车来的人停车的地方，不是集合地点。",
+    "en": "The parking lot is for cars, not the meeting place."
+   },
+   {
+    "zh": "教练说入口窄，「入口では なく」。",
+    "en": "The coach says the entrance is narrow: 「入口では なく」."
+   },
+   null
+  ],
+  "traps": [
+   "not-possible",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n4-ck-144",
+  "type": "kadai",
+  "scene": "男の 人が レストランの 人と 電話で 話しています。",
+  "question": "男の 人は 何人で 予約しますか。",
+  "lines": [
+   [
+    "M",
+    "もしもし、金曜日の 夜に 予約を おねがいしたいんですが。10人です。"
+   ],
+   [
+    "F",
+    "10人ですね。広い 部屋を ご用意します。12人まで 入れますよ。"
+   ],
+   [
+    "M",
+    "ありがとうございます。あ、すみません、二人 来られなく なったんでした。"
+   ],
+   [
+    "F",
+    "では、8人で よろしいですか。"
+   ],
+   [
+    "M",
+    "ええと、部長の 奥さんも いらっしゃるので、もう 一人 多く なります。"
+   ],
+   [
+    "F",
+    "はい、分かりました。では、金曜日に お待ちして います。"
+   ]
+  ],
+  "options": [
+   "8人",
+   "9人",
+   "10人",
+   "12人"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "一个男人和餐厅的人在打电话。",
+    "question": "男人订几个人的位子？",
+    "lines": [
+     "喂，我想订星期五晚上的位子。10个人。",
+     "10位是吧。给您准备大房间，最多能坐12个人。",
+     "谢谢。啊，对不起，有两个人来不了了。",
+     "那么8位可以吗？",
+     "嗯……部长的夫人也要来，所以再多一个人。",
+     "好的，明白了。那星期五恭候您光临。"
+    ],
+    "options": [
+     "8个人",
+     "9个人",
+     "10个人",
+     "12个人"
+    ]
+   },
+   "en": {
+    "scene": "A man is talking on the phone with someone at a restaurant.",
+    "question": "For how many people does the man make the reservation?",
+    "lines": [
+     "Hello, I'd like to make a reservation for Friday evening. For ten people.",
+     "Ten people. We'll prepare the large room. It holds up to twelve.",
+     "Thank you. Oh, sorry, two people can't come any more.",
+     "So eight people, then?",
+     "Well, the department manager's wife is coming too, so it's one more.",
+     "Yes, certainly. We'll be expecting you on Friday."
+    ],
+    "options": [
+     "8 people",
+     "9 people",
+     "10 people",
+     "12 people"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说「二人 来られなく なった」，又说：「部長の 奥さんも いらっしゃるので、もう 一人 多く なります。」\n推理：10人减2人是8人，再加部长夫人1人，是9人。店员最后没有再说人数，9人要自己算。",
+   "en": "Evidence: He says 「二人 来られなく なった」 and then 「部長の 奥さんも いらっしゃるので、もう 一人 多く なります。」\nReasoning: Ten minus two is eight, plus the manager's wife makes nine. The clerk never restates the number, so nine has to be worked out."
+  },
+  "wrong": [
+   {
+    "zh": "8人是减掉两个人后的数字，之后又加了部长夫人。",
+    "en": "Eight is after two drop out, before the manager's wife is added."
+   },
+   null,
+   {
+    "zh": "10人是一开始说的人数，后来改了。",
+    "en": "Ten is the first number, later corrected."
+   },
+   {
+    "zh": "12人是房间最多能坐的人数。",
+    "en": "Twelve is how many the room holds."
+   }
+  ],
+  "traps": [
+   "number"
+  ]
+ },
+ {
+  "id": "n4-ck-145",
+  "type": "kadai",
+  "scene": "クリーニングの 店で 女の 人と 店の 人が 話しています。",
+  "question": "女の 人は 何曜日に コートを 取りに 来ますか。",
+  "lines": [
+   [
+    "F",
+    "すみません、この コートを おねがいします。いつ できますか。"
+   ],
+   [
+    "M",
+    "きょうは 水曜日ですから、あさっての 夕方には できます。"
+   ],
+   [
+    "F",
+    "あさってですか。その 日は 仕事で おそく なるので、来られません。次の 日でも いいですか。"
+   ],
+   [
+    "M",
+    "はい。ただ、その 日は 午前だけ 開いて います。日曜日は 休みですから、気を つけて ください。"
+   ],
+   [
+    "F",
+    "分かりました。じゃあ、午前中に 取りに 来ます。"
+   ]
+  ],
+  "options": [
+   "水曜日",
+   "金曜日",
+   "土曜日",
+   "日曜日"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "洗衣店里，一个女人和店员在说话。",
+    "question": "女人星期几来取大衣？",
+    "lines": [
+     "不好意思，这件大衣麻烦洗一下。什么时候能好？",
+     "今天是星期三，后天傍晚就能好。",
+     "后天啊。那天我工作要到很晚，来不了。第二天也可以吗？",
+     "可以。不过那天只开上午。星期天休息，请注意。",
+     "知道了。那我上午来取。"
+    ],
+    "options": [
+     "星期三",
+     "星期五",
+     "星期六",
+     "星期天"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a clerk are talking at a dry cleaner's.",
+    "question": "On what day will the woman come to pick up the coat?",
+    "lines": [
+     "Excuse me, I'd like this coat cleaned. When will it be ready?",
+     "Today is Wednesday, so it'll be ready the day after tomorrow, in the evening.",
+     "The day after tomorrow? I'll be working late that day, so I can't come. Is the next day all right?",
+     "Yes. But we're only open in the morning that day. And we're closed on Sunday, so please be careful.",
+     "I see. Then I'll come and get it in the morning."
+    ],
+    "options": [
+     "Wednesday",
+     "Friday",
+     "Saturday",
+     "Sunday"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：店员说「きょうは 水曜日ですから、あさっての 夕方には できます」，女的说：「次の 日でも いいですか。」\n推理：星期三的后天是星期五，那天她来不了；「次の 日」是星期六，只开上午，所以她说上午来取。",
+   "en": "Evidence: The clerk says 「きょうは 水曜日ですから、あさっての 夕方には できます」, and she asks: 「次の 日でも いいですか。」\nReasoning: Two days after Wednesday is Friday, when she can't come; 「次の 日」 is Saturday, open only in the morning, so she'll come in the morning."
+  },
+  "wrong": [
+   {
+    "zh": "星期三是今天，送洗的日子。",
+    "en": "Wednesday is today, when she brings the coat in."
+   },
+   {
+    "zh": "星期五（后天）洗好，但她那天工作到很晚，来不了。",
+    "en": "It's ready Friday (the day after tomorrow), but she works late that day."
+   },
+   null,
+   {
+    "zh": "星期天店休息。",
+    "en": "The shop is closed on Sunday."
+   }
+  ],
+  "traps": [
+   "number",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n4-ck-146",
+  "type": "kadai",
+  "scene": "市役所で 男の 人と 市役所の 人が 話しています。",
+  "question": "男の 人は このあと まず 何を しますか。",
+  "lines": [
+   [
+    "M",
+    "すみません、引っ越して きたので、住所を 変えたいんですが。"
+   ],
+   [
+    "F",
+    "では、こちらの 紙に お名前と 新しい 住所を 書いて ください。"
+   ],
+   [
+    "M",
+    "はい。あ、ペンを 持って いないんですが、借りられますか。"
+   ],
+   [
+    "F",
+    "ペンは そちらの つくえに あります。あ、その 前に、番号の 紙は お取りに なりましたか。入口の きかいで 取れます。"
+   ],
+   [
+    "M",
+    "いいえ、まだです。"
+   ],
+   [
+    "F",
+    "では、先に そちらを おねがいします。書くのは、いすに すわって 待って いる 間で いいですよ。"
+   ]
+  ],
+  "options": [
+   "紙に 住所を 書く",
+   "ペンを 借りる",
+   "番号の 紙を 取る",
+   "いすに すわって 待つ"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "市政府里，一个男人和工作人员在说话。",
+    "question": "男人接下来先做什么？",
+    "lines": [
+     "不好意思，我刚搬过来，想改一下住址。",
+     "那请在这张纸上写上姓名和新住址。",
+     "好的。啊，我没带笔，可以借吗？",
+     "笔在那边的桌子上。啊，在那之前，您取号了吗？在入口的机器上可以取。",
+     "没有，还没取。",
+     "那请先去取号。填表在坐着等的时候填就可以。"
+    ],
+    "options": [
+     "在纸上写住址",
+     "借笔",
+     "取号",
+     "坐在椅子上等"
+    ]
+   },
+   "en": {
+    "scene": "A man and a city hall clerk are talking at city hall.",
+    "question": "What will the man do first after this?",
+    "lines": [
+     "Excuse me, I've just moved here and I'd like to change my address.",
+     "Then please write your name and new address on this form.",
+     "All right. Oh, I don't have a pen. Could I borrow one?",
+     "There are pens on the desk over there. Oh, before that, have you taken a number? You can get one from the machine at the entrance.",
+     "No, not yet.",
+     "Then please do that first. You can fill in the form while you sit and wait."
+    ],
+    "options": [
+     "Write his address on the form",
+     "Borrow a pen",
+     "Take a number",
+     "Sit on a chair and wait"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：工作人员说：「その 前に、番号の 紙は お取りに なりましたか」「では、先に そちらを おねがいします。」\n推理：一开始让他填表，但他还没取号，所以「先に」去入口的机器取号；填表和用笔是之后坐着等的时候做的。\n容易错：最先听到的「書いて ください」不是最先做的事。",
+   "en": "Evidence: The clerk says 「その 前に、番号の 紙は お取りに なりましたか」 and 「では、先に そちらを おねがいします。」\nReasoning: He is first told to fill in the form, but he hasn't taken a number, so that comes 「先に」; writing (and the pen) is for while he sits and waits afterwards.\nTrap: the first thing you hear, 「書いて ください」, isn't the first thing he does."
+  },
+  "wrong": [
+   {
+    "zh": "填表是取号以后、等的时候做的。",
+    "en": "He fills in the form after taking a number, while waiting."
+   },
+   {
+    "zh": "笔是填表时才用的，要先取号。",
+    "en": "The pen is for writing the form, which comes after the number."
+   },
+   null,
+   {
+    "zh": "坐着等是取了号以后的事。",
+    "en": "Sitting and waiting comes after he has a number."
+   }
+  ],
+  "traps": [
+   "order"
+  ]
+ }
+]

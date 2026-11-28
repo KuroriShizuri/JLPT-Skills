@@ -1,0 +1,1670 @@
+[
+  {
+    "id": "n2-dk-301",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "日本に住んで十年になるアメリカ人の友人が、「日本人はお礼を言うべき場面で『すみません』と言う」と不思議がっていた。たとえば、電車で席を譲ってもらったとき、多くの日本人は「ありがとうございます」ではなく「すみません」と言う。友人には、それが何も悪いことをしていないのに謝っているように聞こえるのだという。「英語なら、そういうときは迷わず『サンキュー』だよ」と彼は笑った。\n言われてみれば、確かにそうだ。私自身、店員に落とし物を拾ってもらったときなど、ほとんど無意識に「すみません」と口にしている。考えてみると、この「すみません」には、相手に手間をかけさせてしまったことへの申し訳なさと、親切に対する感謝の両方が込められているのではないだろうか。相手が自分のためにしてくれたことを、相手に負担をかけたという面から表現しているのである。自分のことより先に相手のことを考える、日本語らしい言い方だと言えるかもしれない。\nただ、この言葉は便利な分、気持ちが伝わりにくいこともある。謝罪にも感謝にも、ちょっとしたあいさつにも使えるため、どの意味で言っているのか、相手にははっきりしないからだ。友人の話を聞いてから、私は意識して「ありがとう」と言うようにしてみた。すると、相手の表情が少し明るくなるように感じた。中には「どういたしまして」と笑顔で返してくれる人もいた。謝られるより感謝されるほうが、親切にした側もうれしいのかもしれない。",
+    "tr": {
+      "zh": "一位在日本住了十年的美国朋友曾觉得不可思议：“日本人在该道谢的场合却说‘すみません’。”比如，在电车上别人给自己让座时，很多日本人说的不是“谢谢”，而是“すみません”。朋友说，在他听来，这像是明明什么坏事都没做却在道歉。他笑着说：“换成英语，这种时候毫不犹豫就是‘Thank you’。”\n被他这么一说，确实如此。我自己在店员帮我捡起掉落的东西时，也几乎是下意识地说“すみません”。想一想，这个“すみません”里，大概同时包含了让对方费事的歉意和对其好意的感谢吧。也就是从“给对方添了负担”的角度，来表达对方为自己做的事。这或许可以说是一种先考虑对方再考虑自己、很有日语特色的说法。\n不过，这个词正因为方便，有时也难以传达心意。因为它既能用来道歉、道谢，也能用来随口打招呼，对方并不清楚你是哪个意思。听了朋友的话之后，我试着有意识地说“谢谢”。结果，我感觉对方的表情变得开朗了一些。其中还有人笑着回我一句“不客气”。比起被道歉，被感谢或许更让做了好事的一方高兴。",
+      "en": "An American friend who has lived in Japan for ten years once wondered why \"Japanese people say 「すみません」 when they should be saying thank you.\" For example, when someone gives up their seat on the train, many Japanese say 「すみません」 rather than 「ありがとうございます」. To my friend, it sounds like apologising when you've done nothing wrong. \"In English you'd just say 'thank you' without thinking,\" he laughed.\nNow that he mentions it, it's true. I myself say 「すみません」 almost unconsciously, for instance when a shop assistant picks up something I've dropped. Thinking about it, this 「すみません」 probably contains both regret for having put the other person to trouble and gratitude for their kindness. It expresses what someone did for you from the angle of having burdened them. You might call it a very Japanese way of speaking, one that puts the other person before yourself.\nBut because the word is so handy, it can also fail to get your feelings across. It can be used to apologise, to thank, or as a passing greeting, so the other person can't tell which you mean. After hearing my friend, I tried consciously saying 「ありがとう」. Then I felt the other person's face brighten a little. Some even smiled and answered 「どういたしまして」. Perhaps the person who was kind is happier to be thanked than apologised to."
+    },
+    "questions": [
+      {
+        "q": "友人は、なぜ不思議がっていたのか。",
+        "tr": {
+          "zh": "朋友为什么感到不可思议？",
+          "en": "Why was the writer's friend puzzled?"
+        },
+        "difficulty": 1,
+        "options": [
+          "日本人が、謝るべき場面で「ありがとう」と言っているから",
+          "感謝を伝える場面で、日本人が謝罪の言葉を口にするから",
+          "日本人が、自分が悪いときにも「すみません」と言わないから",
+          "落とし物を拾ってもらっても、客が何もお礼を言わないから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「日本人はお礼を言うべき場面で『すみません』と言う」；「何も悪いことをしていないのに謝っているように聞こえる」。\n推理：「お礼を言うべき場面」＝选项的「感謝を伝える場面」；「すみません」在朋友听来是「謝っている」＝「謝罪の言葉」。让朋友不解的是“该道谢时却在道歉”这个错位。",
+          "en": "Evidence: 「日本人はお礼を言うべき場面で『すみません』と言う」; 「何も悪いことをしていないのに謝っているように聞こえる」.\nReasoning: 「お礼を言うべき場面」 = the option's 「感謝を伝える場面」, and to the friend 「すみません」 sounds like 「謝っている」 = 「謝罪の言葉」. What puzzles him is the mismatch: apologising where thanks are due."
+        },
+        "wrong": [
+          {
+            "zh": "正好相反：是在该道谢的场面说「すみません」。",
+            "en": "Reversed: it's 「すみません」 where thanks are due."
+          },
+          null,
+          {
+            "zh": "文中没有说日本人做错事时不道歉。",
+            "en": "Nothing says Japanese people don't apologise when at fault."
+          },
+          {
+            "zh": "捡失物是作者自己的例子，而且作者说的是「すみません」，不是什么都不说。",
+            "en": "The dropped-item case is the writer's own, and he does say 「すみません」."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、この「すみません」にはどのような気持ちが込められているか。",
+        "tr": {
+          "zh": "根据作者的说法，这里的「すみません」包含了怎样的心情？",
+          "en": "According to the writer, what feeling does this 「すみません」 express?"
+        },
+        "options": [
+          "自分が悪いことをしたと反省する気持ちと、おわびの気持ち",
+          "親切にしてくれた相手への感謝と、親しみを伝えたい気持ち",
+          "感謝を口にするのは照れくさいので、ごまかしたい気持ち",
+          "相手に負担をかけたおわびと、親切に対する感謝の気持ち"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「相手に手間をかけさせてしまったことへの申し訳なさと、親切に対する感謝の両方が込められている」。\n推理：「両方」说明有两种心情：「手間をかけさせてしまったことへの申し訳なさ」＝选项「負担をかけたおわび」，「親切に対する感謝」原样对应。下一句「負担をかけたという面から表現している」也用了“负担”这个说法。",
+          "en": "Evidence: 「相手に手間をかけさせてしまったことへの申し訳なさと、親切に対する感謝の両方が込められている」.\nReasoning: 「両方」 signals two feelings: 「手間をかけさせてしまったことへの申し訳なさ」 = the option's 「負担をかけたおわび」, and 「親切に対する感謝」 carries over as is. The next sentence, 「負担をかけたという面から表現している」, uses the same idea of a burden."
+        },
+        "wrong": [
+          {
+            "zh": "作者认为其中既有歉意也有感谢；只说反省和道歉，漏掉了感谢的一面，而且对方并没有做错什么。",
+            "en": "The writer sees both regret and thanks; this drops the gratitude, and no one has done anything wrong."
+          },
+          {
+            "zh": "感谢是对的，但另一半是给对方添麻烦的歉意，不是亲近感。",
+            "en": "Gratitude is right, but the other half is regret for the trouble, not friendliness."
+          },
+          {
+            "zh": "文中没有说日本人觉得道谢难为情。",
+            "en": "Nothing says saying thanks feels embarrassing."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者が「ありがとう」と言うようにしてみて、思ったことは何か。",
+        "tr": {
+          "zh": "作者试着改说「ありがとう」之后，有了什么想法？",
+          "en": "What did the writer think after trying to say 「ありがとう」 instead?"
+        },
+        "options": [
+          "謝られるより感謝されるほうが、親切にした人もうれしいのだろう。",
+          "「すみません」のほうが、申し訳なさと感謝の両方が伝わってよい。",
+          "「ありがとう」と言われても、相手は特に表情を変えなかった。",
+          "お礼を言うべき場面で謝ると、かえって相手に失礼になってしまう。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「すると、相手の表情が少し明るくなるように感じた」；「謝られるより感謝されるほうが、親切にした側もうれしいのかもしれない」。\n推理：「すると」引出改说「ありがとう」之后的变化：对方表情变亮；作者据此用「〜のかもしれない」推测。选项「親切にした人」＝「親切にした側」，句末「〜のだろう」也是推测语气。",
+          "en": "Evidence: 「すると、相手の表情が少し明るくなるように感じた」; 「謝られるより感謝されるほうが、親切にした側もうれしいのかもしれない」.\nReasoning: 「すると」 brings in what happened after switching to 「ありがとう」: the other person brightened, and from that the author guesses with 「〜のかもしれない」. The option's 「親切にした人」 = 「親切にした側」, and its 「〜のだろう」 keeps the guess."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者说「すみません」方便，但「気持ちが伝わりにくいこともある」，所以才改说「ありがとう」。",
+            "en": "The writer finds 「すみません」 handy but says 「気持ちが伝わりにくいこともある」 — that's why he switched."
+          },
+          {
+            "zh": "相反，作者觉得「相手の表情が少し明るくなる」。",
+            "en": "The opposite: 「相手の表情が少し明るくなる」."
+          },
+          {
+            "zh": "作者只说感谢可能更让人高兴，没有说道歉失礼。",
+            "en": "He only suggests thanks may please people more; he never says apologising is rude."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-302",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "私の勤める会社では、年に一度、避難訓練が行われる。毎年同じ日の同じ時刻に非常ベルが鳴り、社員は決められた階段を使って外に出る。エレベーターは使わず、ハンカチで口を押さえて歩くことになっている。全員が集まるまでの時間を担当者が計り、「去年より一分早くなりました」と報告して終わる。正直なところ、多くの社員にとって、それは仕事の合間の決まった行事にすぎなかった。ベルが鳴る時刻が近づくと、仕事の手を止めて、階段の近くで待っている人さえいた。\nところが今年は、事前の知らせなしに訓練が行われ、しかも「東側の階段は使えない」という条件がつけられた。いつもの階段に向かった社員たちは、そこで初めて立ち止まり、どこへ行けばいいのか分からず混乱した。反対側の階段がどこにあるのかさえ知らない人も少なくなかった。外に全員が集まるまでに、例年の倍以上の時間がかかった。\n訓練のあと、担当者は「本当の災害は、予定どおりには起きません」と話した。その言葉を聞いて、私は、これまでの訓練で身につけていたのは逃げる力ではなく、決められた手順をなぞる習慣だったのだと気づいた。\nそれ以来、私は会議室や食堂など、普段いる場所から非常口までの道を、二通り以上確かめておくようにしている。出張先のホテルでも、部屋に入ったらまず非常口の場所を見ておく。訓練の目的は、手順を覚えることではなく、思いがけない状況でも自分で判断できるようにしておくことなのだろう。",
+    "tr": {
+      "zh": "我工作的公司每年举行一次疏散演习。每年都是同一天的同一时刻警铃响起，员工从规定的楼梯走到外面。规定不能乘电梯，要用手帕捂住口鼻走。负责人计算全员集合所用的时间，报告一句“比去年快了一分钟”就结束了。说实话，对很多员工来说，那只不过是工作间隙的一项例行活动。临近警铃响起的时刻，甚至有人停下手头的工作，在楼梯附近等着。\n可是今年，演习在没有事先通知的情况下进行，而且附加了“东侧楼梯不能使用”的条件。走向平时那个楼梯的员工们，在那里才第一次停下脚步，不知道该往哪里去，一片混乱。连另一侧的楼梯在哪儿都不知道的人也不在少数。直到全员在外面集合，花了往年两倍以上的时间。\n演习之后，负责人说：“真正的灾害不会按计划发生。”听了这句话，我意识到，以往的演习中我们学会的不是逃生的能力，而是照着规定步骤走一遍的习惯。\n从那以后，我会事先确认从会议室、食堂等平时所在的地方到紧急出口的两条以上的路线。出差住酒店时，进房间后也会先看好紧急出口的位置。演习的目的，大概不是记住步骤，而是让自己在意想不到的情况下也能自己做出判断。",
+      "en": "At the company where I work, an evacuation drill is held once a year. Every year the alarm rings on the same day at the same time, and staff go outside by the designated stairs. We are not to use the lifts, and we walk with a handkerchief over our mouths. The person in charge times how long it takes for everyone to gather, reports \"That was a minute faster than last year,\" and that's the end of it. Honestly, for many staff it was nothing more than a routine event in the middle of work. As the time for the alarm approached, some people even stopped working and waited near the stairs.\nThis year, however, the drill was held without notice, and with the condition that \"the east stairs can't be used.\" Staff who headed for the usual stairs stopped there for the first time, not knowing where to go, and were thrown into confusion. Quite a few didn't even know where the stairs on the other side were. It took more than twice the usual time for everyone to gather outside.\nAfter the drill, the person in charge said, \"Real disasters don't happen on schedule.\" Hearing that, I realised that what we had picked up from past drills was not the ability to escape but the habit of tracing a fixed procedure.\nSince then, I've made sure to check two or more routes from the places I usually am, such as meeting rooms and the canteen, to the emergency exits. Even in hotels on business trips, the first thing I do on entering the room is look for the emergency exits. The purpose of a drill, I suppose, is not to memorise a procedure but to be able to judge for yourself even in an unexpected situation."
+    },
+    "questions": [
+      {
+        "q": "「それは仕事の合間の決まった行事にすぎなかった」とあるが、「それ」は何か。",
+        "tr": {
+          "zh": "文中说「それは仕事の合間の決まった行事にすぎなかった」，「それ」指的是什么？",
+          "en": "The text says 「それは仕事の合間の決まった行事にすぎなかった」. What does 「それ」 refer to?"
+        },
+        "difficulty": 1,
+        "options": [
+          "非常ベルが鳴ったあとの通常の仕事",
+          "東側の階段を使ってはいけないという条件",
+          "毎年同じ日の同じ時刻に行われる避難訓練",
+          "担当者が去年と今年の時間を比べた報告"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「私の勤める会社では、年に一度、避難訓練が行われる」；「毎年同じ日の同じ時刻に非常ベルが鳴り、社員は決められた階段を使って外に出る」。\n推理：第一段从「避難訓練が行われる」开始，接着写每年同日同时刻响铃、走固定楼梯、计时报告，都是这个演习的流程。「それ」概括整个演习，「決まった行事」也呼应“每年同一天同一时刻”。",
+          "en": "Evidence: 「私の勤める会社では、年に一度、避難訓練が行われる」; 「毎年同じ日の同じ時刻に非常ベルが鳴り、社員は決められた階段を使って外に出る」.\nReasoning: Paragraph one opens with 「避難訓練が行われる」 and then walks through the drill: the bell at the same time each year, the set stairs, the timing and the report. 「それ」 sums up the whole drill, and 「決まった行事」 echoes the same day and time every year."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有谈到警铃后的日常工作，「仕事の合間」是指演习发生在工作间隙。",
+            "en": "Normal work after the alarm isn't discussed; 「仕事の合間」 says when the drill happens."
+          },
+          {
+            "zh": "东侧楼梯的条件是今年才加的，第一段说的是往年的情况。",
+            "en": "The east-stairs condition was added only this year; paragraph one is about earlier years."
+          },
+          null,
+          {
+            "zh": "报告只是演习的最后一个环节，不能称为“行事”，「それ」指的是整个演习。",
+            "en": "The report is only the last step; 「それ」 is the whole drill, the 「行事」."
+          }
+        ]
+      },
+      {
+        "q": "今年の訓練で時間がかかったのはなぜか。",
+        "tr": {
+          "zh": "今年的训练为什么花了很长时间？",
+          "en": "Why did this year's drill take a long time?"
+        },
+        "options": [
+          "非常ベルの音が小さく、訓練が始まったことに気づかなかったから",
+          "いつもの階段が使えず、どこへ行けばいいか分からなかったから",
+          "担当者が、全員の時間を正確に計らなかったから",
+          "例年より、訓練に参加した社員が多かったから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「しかも「東側の階段は使えない」という条件がつけられた」；「いつもの階段に向かった社員たちは、そこで初めて立ち止まり、どこへ行けばいいのか分からず混乱した」。\n推理：今年平时用的楼梯不能用，大家走到那里才停下、不知该往哪去；紧接着就是「例年の倍以上の時間がかかった」。选项「いつもの階段が使えず」「どこへ行けばいいか分からなかった」逐一对应。",
+          "en": "Evidence: 「しかも「東側の階段は使えない」という条件がつけられた」; 「いつもの階段に向かった社員たちは、そこで初めて立ち止まり、どこへ行けばいいのか分からず混乱した」.\nReasoning: This year the usual stairs were closed, so staff stopped there not knowing where to go, and right after comes 「例年の倍以上の時間がかかった」. The option's 「いつもの階段が使えず」 and 「どこへ行けばいいか分からなかった」 match point by point."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有提到警铃声音小，员工都走向了楼梯。",
+            "en": "Nothing mentions a quiet alarm; staff did head for the stairs."
+          },
+          null,
+          {
+            "zh": "文中没有说计时不准确。",
+            "en": "Nothing says the timing was inaccurate."
+          },
+          {
+            "zh": "文中没有提到参加人数的变化。",
+            "en": "Nothing mentions more participants."
+          }
+        ]
+      },
+      {
+        "q": "筆者の考えに合うものはどれか。",
+        "tr": {
+          "zh": "哪一项符合作者的想法？",
+          "en": "Which of the following matches the writer's view?"
+        },
+        "options": [
+          "避難訓練では、毎年同じ手順をくり返して体に覚えさせることが大切だ。",
+          "全員が集まるまでの時間を縮めることが、訓練の最も大きな目的だ。",
+          "混乱を防ぐため、訓練の日時と条件は前もって知らせておくべきだ。",
+          "訓練では、思わぬ事態でも自分で判断できる力をつけることが大切だ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「訓練の目的は、手順を覚えることではなく、思いがけない状況でも自分で判断できるようにしておくことなのだろう」。\n推理：「AではなくB」：否定A“记住步骤”，肯定B“意外情况下也能自己判断”。选项「思わぬ事態」＝「思いがけない状況」，「判断できる力」＝「判断できるようにしておく」。前文「逃げる力ではなく、決められた手順をなぞる習慣」也是同一思路。",
+          "en": "Evidence: 「訓練の目的は、手順を覚えることではなく、思いがけない状況でも自分で判断できるようにしておくことなのだろう」.\nReasoning: 「AではなくB」 rejects A (memorising steps) and affirms B (judging for yourself when the unexpected happens). The option's 「思わぬ事態」 = 「思いがけない状況」, 「判断できる力」 = 「判断できるようにしておく」. The earlier 「逃げる力ではなく、決められた手順をなぞる習慣」 makes the same point."
+        },
+        "wrong": [
+          {
+            "zh": "作者认为以前的演习只养成了「決められた手順をなぞる習慣」，训练的目的「手順を覚えることではなく」。",
+            "en": "The writer says past drills only built 「決められた手順をなぞる習慣」; the aim is 「手順を覚えることではなく」."
+          },
+          {
+            "zh": "缩短时间只是负责人每年报告的内容，作者认为真正的目的在于自己判断。",
+            "en": "The time is just what the organiser reported each year; the real aim is judging for yourself."
+          },
+          {
+            "zh": "正是没有预告的演习让作者意识到了问题，作者并没有主张提前通知。",
+            "en": "The unannounced drill is what opened his eyes; he doesn't call for advance notice."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-303",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "祖父から譲り受けた腕時計が止まってしまい、駅前の小さな時計店に持って行った。電池ではなく、ねじを巻いて動かす古い型の時計で、今ではそれを直せる店も少なくなったと聞いていた。店主は時計を開けて中を見ると、「部品を取り寄せるので、一か月ほどかかります。費用は新しい時計が一本買えるくらいになりますが、それでもいいですか」と言った。\n正直、迷った。同じ金額を出せば、もっと正確で便利な時計が手に入る。スマートフォンがあれば時間は分かるのだから、そもそも腕時計など要らないとも言える。しかし結局、私は修理を頼んだ。その時計には、祖父が四十年間毎日身につけていたことによる小さな傷がいくつもあり、それを手放す気にはなれなかったのだ。子どものころ、祖父の腕でこの時計が光っていたのを、今でもよく覚えている。\n一か月後、戻ってきた時計を受け取るとき、店主は「この時計は、これからもまだ何十年も動きますよ」と言った。その言葉を聞いて、私はこの時計を、いつか自分の子どもに渡したいと思った。祖父から私へ、私から子どもへと、同じ時計が時を刻み続けるのだ。\n物が壊れたら新しい物を買うのが当たり前になって久しい。そのほうが安く済むことも多いし、性能もよくなる。私もこれまで、壊れた家電や靴を、迷わず買い替えてきた。ただ、修理して使い続けた物には、値段や性能では測れない価値が少しずつ積み重なっていく。その価値は、新しい物をいくら買っても手に入らないものだ。",
+    "tr": {
+      "zh": "从祖父那里继承来的手表停了，我把它拿到车站前一家小钟表店。那是一块不用电池、靠上发条走动的老式表，听说如今能修这种表的店已经不多了。店主打开表看了看里面，说：“要调零件，大概需要一个月。费用差不多够买一块新表，这样也可以吗？”\n说实话，我犹豫了。花同样的钱，就能买到一块更准、更方便的表。况且有智能手机就能看时间，甚至可以说根本不需要手表。但最终我还是请他修了。那块表上有好几处祖父四十年来每天戴着留下的小划痕，我实在舍不得放手。小时候这块表在祖父手腕上闪闪发亮的样子，我至今记得很清楚。\n一个月后，取回修好的表时，店主说：“这块表今后还能走几十年呢。”听了这话，我想总有一天要把这块表交给自己的孩子。从祖父到我，再从我到孩子，同一块表会一直走下去。\n东西坏了就买新的，这早已成了理所当然的事。那样往往更便宜，性能也更好。我自己以前也是，家电、鞋子坏了就毫不犹豫地换新的。只是，修理后继续使用的东西上，会一点一点积累起无法用价格和性能衡量的价值。这种价值，无论买多少新东西都得不到。",
+      "en": "The wristwatch I inherited from my grandfather stopped, so I took it to a small watch shop in front of the station. It was an old wind-up watch, not a battery one, and I had heard that few shops could repair that kind any more. The owner opened it, looked inside and said, \"I'll have to order parts, so it'll take about a month. The cost will be about what a new watch costs — is that all right?\"\nHonestly, I hesitated. For the same money I could get a more accurate, more convenient watch. And with a smartphone to tell the time, you could argue I didn't need a wristwatch at all. In the end, though, I asked him to repair it. The watch had several small scratches from my grandfather wearing it every day for forty years, and I couldn't bring myself to part with it. I still clearly remember it shining on my grandfather's wrist when I was a child.\nA month later, when I collected the watch, the owner said, \"This watch will keep going for decades yet.\" Hearing that, I decided I'd like to hand it on to my own child one day. From my grandfather to me, and from me to my child, the same watch would go on ticking.\nIt has long been normal to buy something new when things break. That is often cheaper, and the performance is better too. I too have always replaced broken appliances and shoes without a second thought. But things you repair and keep using gradually build up a value that price and performance can't measure. That value is something you can't get however many new things you buy."
+    },
+    "questions": [
+      {
+        "q": "筆者が修理を頼むかどうか迷ったのはなぜか。",
+        "tr": {
+          "zh": "作者为什么犹豫要不要请人修理？",
+          "en": "Why was the writer unsure whether to have it repaired?"
+        },
+        "options": [
+          "修理代と同じくらいの金額で、もっと便利な時計が買えるから",
+          "修理に一か月もかかり、その間は時計が使えなくなってしまうから",
+          "店主に、修理してもあまり長くは動かないだろうと言われたから",
+          "祖父の時計には、小さな傷がいくつもついていて見栄えが悪いから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「正直、迷った。同じ金額を出せば、もっと正確で便利な時計が手に入る」。\n推理：「迷った」后面紧跟的一句就是理由：修理费是店主说的「新しい時計が一本買えるくらい」，花同样的钱能买到更准、更方便的新表。选项「修理代と同じくらいの金額」对应「同じ金額」。",
+          "en": "Evidence: 「正直、迷った。同じ金額を出せば、もっと正確で便利な時計が手に入る」.\nReasoning: The sentence right after 「迷った」 is the reason: the repair costs 「新しい時計が一本買えるくらい」, and the same money buys a more accurate, handier watch. The option's 「修理代と同じくらいの金額」 matches 「同じ金額」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中提到需要一个月，但作者犹豫的理由是花同样的钱能买到更好的表。",
+            "en": "A month is mentioned, but he hesitated because the same money would buy a better watch."
+          },
+          {
+            "zh": "店主说的正相反：「まだ何十年も動きますよ」，而且是修好之后才说的。",
+            "en": "The owner says the opposite — 「まだ何十年も動きますよ」 — and only after the repair."
+          },
+          {
+            "zh": "划痕是作者舍不得放手的理由，不是犹豫的理由。",
+            "en": "The scratches are why he couldn't let it go, not why he hesitated."
+          }
+        ]
+      },
+      {
+        "q": "筆者が最終的に修理を頼んだのはなぜか。",
+        "tr": {
+          "zh": "作者最终为什么请人修理了？",
+          "en": "Why did the writer finally have it repaired?"
+        },
+        "options": [
+          "新しい時計を買うより、修理するほうが費用が安く済んだから",
+          "店主から、修理すればこれからも何十年も動くと聞いたから",
+          "祖父の使い込んだ跡が残る時計を、手放したくなかったから",
+          "前から、この時計をいつか自分の子どもに渡すと決めていたから"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「その時計には、祖父が四十年間毎日身につけていたことによる小さな傷がいくつもあり、それを手放す気にはなれなかったのだ」。\n推理：「しかし結局、私は修理を頼んだ」之后用「〜のだ」说明理由。祖父四十年每天戴着留下的划痕＝选项「使い込んだ跡」，「手放す気にはなれなかった」＝「手放したくなかった」。",
+          "en": "Evidence: 「その時計には、祖父が四十年間毎日身につけていたことによる小さな傷がいくつもあり、それを手放す気にはなれなかったのだ」.\nReasoning: After 「しかし結局、私は修理を頼んだ」, the 「〜のだ」 sentence gives the reason. Scratches from forty years of the grandfather wearing it daily = the option's 「使い込んだ跡」; 「手放す気にはなれなかった」 = 「手放したくなかった」."
+        },
+        "wrong": [
+          {
+            "zh": "店主说费用「新しい時計が一本買えるくらい」，修理并不便宜。",
+            "en": "The repair costs 「新しい時計が一本買えるくらい」 — it isn't cheaper."
+          },
+          {
+            "zh": "这句话是一个月后取表时听到的，是在决定修理之后。",
+            "en": "He heard that when collecting the watch a month later, after he had decided."
+          },
+          null,
+          {
+            "zh": "想传给孩子是听了店主的话之后才产生的想法，不是「前から」决定的。",
+            "en": "Wanting to pass it on came after the owner's remark, not beforehand."
+          }
+        ]
+      },
+      {
+        "q": "「その価値」とは何か。",
+        "tr": {
+          "zh": "「その価値」指的是什么？",
+          "en": "What is 「その価値」?"
+        },
+        "options": [
+          "新しい物に買い替えることで手に入る、より高い性能という価値",
+          "直しながら使い続けるうちに物に加わる、お金では測れない価値",
+          "壊れた物を安く直すことで得られる、お金を節約できるという価値",
+          "古い時計が持つ、骨董品として高い値段で取り引きされる価値"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「修理して使い続けた物には、値段や性能では測れない価値が少しずつ積み重なっていく」。\n推理：「その価値」指前一句的「価値」。「修理して使い続けた」＝选项「直しながら使い続ける」，「少しずつ積み重なっていく」＝「加わる」，「値段や性能では測れない」＝「お金では測れない」。",
+          "en": "Evidence: 「修理して使い続けた物には、値段や性能では測れない価値が少しずつ積み重なっていく」.\nReasoning: 「その価値」 is the 「価値」 of the sentence before. 「修理して使い続けた」 = the option's 「直しながら使い続ける」, 「少しずつ積み重なっていく」 = 「加わる」, and 「値段や性能では測れない」 = 「お金では測れない」."
+        },
+        "wrong": [
+          {
+            "zh": "作者承认买新的性能更好，但「その価値」是新东西「いくら買っても手に入らない」的。",
+            "en": "Performance comes with new things, but 「その価値」 is what new things can never give."
+          },
+          null,
+          {
+            "zh": "修理费和买新表差不多，并不省钱；而且这种价值「値段…では測れない」。",
+            "en": "The repair wasn't cheap, and this value 「値段…では測れない」."
+          },
+          {
+            "zh": "文中没有提到旧表能卖高价；这种价值恰恰不能用价格衡量。",
+            "en": "Nothing about resale value; this value is exactly what price can't measure."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-304",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "講演会や会議の最後に「何か質問はありますか」と聞かれても、会場が静まりかえってしまうことはよくある。私も長い間、質問をしない側の一人だった。内容がよく分からなかったわけではない。ただ、こんな基本的なことを聞いたら恥ずかしい、ほかの人はもう分かっているに違いない、と考えてしまうのだ。\nところが、ある研修で講師が面白い方法を試した。質問を口に出す代わりに、全員に紙を配り、名前を書かずに提出させたのである。集まった紙を講師が読み上げると、驚いたことに、私が聞きたかったのと同じ質問がいくつも書かれていた。分かっていないのは自分だけではなかったのだ。\n講師はそのあと、「一人が質問すれば、同じ疑問を持っている何人もが助かります。質問は自分のためだけのものではありません」と言った。この言葉で、私の中で質問の意味が変わった。それまでは、質問とは自分の理解不足を人に見せることだと思っていた。しかし、それは実は、その場にいる全員の理解を深める手伝いでもあるのだ。\n今では、会議で分からないことがあれば、できるだけ最初に手を挙げるようにしている。私の質問のあとで、ほかの人からも次々と質問が出ることが少なくない。",
+    "tr": {
+      "zh": "在讲座或会议的最后被问到“有什么问题吗”，会场却一片寂静，这种情况很常见。我也曾长期是不提问的人之一。并不是内容没太听懂，只是会想：问这么基础的问题太丢人了，别人一定早就懂了。\n可是，在一次培训中，讲师尝试了一个有趣的方法。他不让大家开口提问，而是给每人发一张纸，让大家不写名字交上去。讲师把收上来的纸念出来，让我吃惊的是，上面写着好几个和我想问的一样的问题。不懂的并不只是我一个人。\n讲师之后说：“一个人提问，有同样疑问的好几个人都能得到帮助。提问不只是为了自己。”这句话改变了提问在我心中的意义。在那之前，我一直认为提问就是把自己理解不足的地方暴露给别人。但其实，它也是在帮助在场所有人加深理解。\n现在，开会时如果有不懂的地方，我会尽量第一个举手。在我提问之后，其他人也接连提问的情况并不少见。",
+      "en": "At the end of a lecture or meeting, when asked \"Are there any questions?\", the room often falls silent. For a long time I too was one of those who didn't ask. It wasn't that I didn't understand the content. I just couldn't help thinking that it would be embarrassing to ask something so basic, and that everyone else must already understand.\nAt one training session, however, the instructor tried an interesting method. Instead of having us ask aloud, he handed everyone a sheet of paper and had us hand in our questions without writing our names. When he read out the sheets, to my surprise there were several questions the same as the one I had wanted to ask. I wasn't the only one who didn't understand.\nThe instructor then said, \"When one person asks a question, several others who have the same doubt are helped. A question isn't just for yourself.\" Those words changed what questions meant to me. Until then I had thought that asking a question meant showing others my lack of understanding. But in fact, it is also a way of helping everyone present understand more deeply.\nNow, if there's something I don't understand in a meeting, I try to be the first to raise my hand. After my question, it's not unusual for others to ask one after another."
+    },
+    "questions": [
+      {
+        "q": "筆者が以前、質問をしなかったのはなぜか。",
+        "tr": {
+          "zh": "作者以前为什么不提问？",
+          "en": "Why did the writer not ask questions before?"
+        },
+        "options": [
+          "講演や会議の内容が、難しくてほとんど理解できなかったから",
+          "会議では、質問できる時間が最後の数分しかなかったから",
+          "ほかの人の質問を先に聞いてから、質問しようと思ったから",
+          "初歩的なことを尋ねて、恥ずかしい思いをしたくなかったから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「内容がよく分からなかったわけではない」；「こんな基本的なことを聞いたら恥ずかしい、ほかの人はもう分かっているに違いない、と考えてしまうのだ」。\n推理：先用「〜わけではない」排除“听不懂”，再用「ただ」给出真正的原因：怕问太基础的问题丢人。「基本的なこと」＝选项「初歩的なこと」，「恥ずかしい」对应「恥ずかしい思いをしたくなかった」。",
+          "en": "Evidence: 「内容がよく分からなかったわけではない」; 「こんな基本的なことを聞いたら恥ずかしい、ほかの人はもう分かっているに違いない、と考えてしまうのだ」.\nReasoning: 「〜わけではない」 first rules out not understanding; then 「ただ」 gives the real reason: fear of embarrassment over a basic question. 「基本的なこと」 = the option's 「初歩的なこと」, and 「恥ずかしい」 matches 「恥ずかしい思いをしたくなかった」."
+        },
+        "wrong": [
+          {
+            "zh": "文中说「内容がよく分からなかったわけではない」。",
+            "en": "「内容がよく分からなかったわけではない」 — he did follow the content."
+          },
+          {
+            "zh": "提问时间在最后只是场景描写，不是他不提问的原因。",
+            "en": "Questions coming at the end is just the setting, not his reason."
+          },
+          {
+            "zh": "文中没有说他在等别人先问；他是怕「基本的なこと」被人笑。",
+            "en": "Nothing says he waited for others; he feared asking 「基本的なこと」."
+          },
+          null
+        ]
+      },
+      {
+        "q": "「しかし、それは実は」の「それ」は何を指すか。",
+        "tr": {
+          "zh": "「しかし、それは実は」中的「それ」指的是什么？",
+          "en": "In 「しかし、それは実は」, what does 「それ」 refer to?"
+        },
+        "options": [
+          "質問をすること",
+          "講師が紙を配ったこと",
+          "会場が静まりかえること",
+          "同じ質問がいくつも書かれていたこと"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「それまでは、質問とは自分の理解不足を人に見せることだと思っていた。しかし、それは実は、その場にいる全員の理解を深める手伝いでもあるのだ」。\n推理：前一句的话题是「質問とは」，「しかし」后用「それは実は」开头、「でもある」结尾，重新定义同一个话题：以前以为提问是暴露自己不懂，其实也在帮大家理解。所以「それ」＝提问。",
+          "en": "Evidence: 「それまでは、質問とは自分の理解不足を人に見せることだと思っていた。しかし、それは実は、その場にいる全員の理解を深める手伝いでもあるのだ」.\nReasoning: The sentence before is about 「質問とは」; after 「しかし」, a sentence opening with 「それは実は」 and ending in 「でもある」 redefines the same topic: asking, once seen as showing your own gaps, also helps everyone understand. So 「それ」 = asking a question."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "发纸是讲师的方法，而这一句是在重新定义“提问”的意义。",
+            "en": "Handing out paper was the method; this sentence redefines what asking a question is."
+          },
+          {
+            "zh": "会场安静是不提问的结果，不会“帮助大家加深理解”。",
+            "en": "A silent room is the result of no one asking; it doesn't help anyone understand."
+          },
+          {
+            "zh": "写着相同问题是作者发现的事实，前一句的话题是“提问是什么”。",
+            "en": "The repeated questions were what he discovered; the sentence before is about what asking is."
+          }
+        ]
+      },
+      {
+        "q": "筆者の考えに合うものはどれか。",
+        "tr": {
+          "zh": "哪一项符合作者的想法？",
+          "en": "Which of the following matches the writer's view?"
+        },
+        "options": [
+          "質問は、名前を書かずに紙で出すほうがいい。",
+          "基本的な質問は、会議のあとで個人的にするべきだ。",
+          "質問をすることは、ほかの参加者の役にも立つ。",
+          "分からないことがあっても、ほかの人の質問を待つほうがいい。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「質問は自分のためだけのものではありません」；「それは実は、その場にいる全員の理解を深める手伝いでもあるのだ」。\n推理：讲师的话让「私の中で質問の意味が変わった」，作者接受了这个看法：提问也在帮在场所有人加深理解＝选项「ほかの参加者の役にも立つ」。最后一段作者先举手、别人跟着提问，也是例证。",
+          "en": "Evidence: 「質問は自分のためだけのものではありません」; 「それは実は、その場にいる全員の理解を深める手伝いでもあるのだ」.\nReasoning: The lecturer's words mean 「私の中で質問の意味が変わった」: the author adopts the view that a question helps everyone present understand = the option's 「ほかの参加者の役にも立つ」. The last paragraph, where others follow the author's question, backs it up."
+        },
+        "wrong": [
+          {
+            "zh": "作者现在是「最初に手を挙げる」，主张当场开口提问，而不是用纸。",
+            "en": "He now tries to be 「最初に手を挙げる」 — asking aloud, not on paper."
+          },
+          {
+            "zh": "文中没有这种主张；作者认为基础问题也能帮到其他人。",
+            "en": "The text never says this; he thinks even basic questions help others."
+          },
+          null,
+          {
+            "zh": "作者现在尽量第一个提问，和“等别人问”相反。",
+            "en": "He now tries to ask first — the opposite of waiting for others."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-305",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "「日本の一世帯あたりの平均貯蓄額は千八百万円」といったニュースを見て、自分はそんなに持っていないと不安になった人もいるのではないだろうか。私も初めてこの数字を見たときには、自分の家だけが遅れているような気がしたものだ。しかし、この数字を見て、多くの家庭がそのくらい持っていると考えるのは早すぎる。\n平均というのは、全員の金額を足して人数で割ったものだ。そのため、ごく一部に何億円も持っている人がいると、平均は大きく引き上げられる。たとえば、貯蓄が百万円の家庭が九つと、十億円の家庭が一つあれば、平均は一億円を超えてしまう。実際、こうした調査で平均より多く貯蓄している世帯は、全体の三分の一程度にすぎないことが多い。データを小さい順に並べたとき、ちょうど真ん中に来る「中央値」を見ると、平均の半分ほどになることも珍しくない。\n数字は客観的に見えるため、私たちはそれをそのまま信じてしまいがちだ。だが、同じデータでも、どの数字を選んで示すかによって、受ける印象は大きく変わる。平均だけを見せれば豊かな社会に見え、中央値を見せれば違う姿が見えてくる。「平均」という言葉を目にしたら、それが実際にどのような人々の姿を表しているのか、一度立ち止まって考える必要があるだろう。それは貯蓄に限らず、収入や年齢など、ほかの数字についても同じことだ。数字を疑うことは、数字を否定することではない。数字を正しく理解するための第一歩なのである。",
+    "tr": {
+      "zh": "看到“日本每户家庭的平均储蓄额为1800万日元”之类的新闻，有人可能会因为自己没有那么多而感到不安吧。我第一次看到这个数字时，也曾觉得好像只有自己家落在了后面。但是，看到这个数字就认为很多家庭都有那么多，还为时过早。\n平均数是把所有人的金额加起来再除以人数得到的。因此，只要有极少数人拥有几亿日元，平均数就会被大幅拉高。比如，有九户储蓄一百万日元的家庭和一户储蓄十亿日元的家庭，平均数就会超过一亿日元。实际上，在这类调查中，储蓄多于平均数的家庭往往只占全体的三分之一左右。看看把数据从小到大排列时正好位于中间的“中位数”，它只有平均数的一半左右的情况也不少见。\n数字看起来很客观，所以我们往往会照单全收。但是，即使是同样的数据，根据选择展示哪个数字，给人的印象也会大不相同。只给出平均数，社会看起来很富裕；给出中位数，看到的又是另一番景象。看到“平均”这个词时，有必要停下来想一想，它实际上反映的是什么样的人的样子。这不只限于储蓄，收入、年龄等其他数字也是一样。怀疑数字并不是否定数字，而是正确理解数字的第一步。",
+      "en": "Some people who see news like \"Average household savings in Japan: 18 million yen\" may well feel anxious because they don't have that much. When I first saw the figure, I too felt as if my household alone had fallen behind. But it's too early to conclude from this figure that most households have about that much.\nAn average is everyone's amounts added together and divided by the number of people. So if a tiny few have hundreds of millions of yen, the average is pulled up a great deal. For example, with nine households that have one million yen saved and one with a billion, the average comes to over a hundred million. In fact, in such surveys the households that save more than the average are often only about a third of the total. If you look at the \"median\" — the value that comes exactly in the middle when the data are lined up from smallest to largest — it's not unusual for it to be about half the average.\nBecause numbers look objective, we tend to believe them as they are. But even with the same data, the impression you get changes greatly depending on which figure is chosen and shown. Show only the average and society looks well off; show the median and a different picture appears. When you see the word \"average,\" you need to stop for a moment and think about what kind of people it really describes. The same goes not only for savings but for other figures such as income and age. Doubting numbers is not rejecting them. It is the first step to understanding them correctly."
+    },
+    "questions": [
+      {
+        "q": "「考えるのは早すぎる」とあるが、なぜか。",
+        "tr": {
+          "zh": "文中说「考えるのは早すぎる」，为什么？",
+          "en": "The text says 「考えるのは早すぎる」. Why?"
+        },
+        "options": [
+          "ニュースで発表される平均の数字は、計算を誤っていることが多いから",
+          "少数の大金持ちが平均を押し上げ、多くの家庭の実態とずれるから",
+          "平均の金額は調査の年によって変わり、すぐに古くなってしまうから",
+          "平均より多く貯蓄している家庭が、実際には半分以上いるから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「ごく一部に何億円も持っている人がいると、平均は大きく引き上げられる」；「平均より多く貯蓄している世帯は、全体の三分の一程度にすぎないことが多い」。\n推理：第二段用「そのため」说明：极少数富人把平均值拉高，高于平均的家庭只有三分之一左右，所以平均值不代表多数家庭＝选项「多くの家庭の実態とずれる」；「引き上げられる」＝「押し上げ」。",
+          "en": "Evidence: 「ごく一部に何億円も持っている人がいると、平均は大きく引き上げられる」; 「平均より多く貯蓄している世帯は、全体の三分の一程度にすぎないことが多い」.\nReasoning: Paragraph two explains with 「そのため」: a few very rich households pull the average up, and only about a third sit above it, so the average doesn't describe most families = the option's 「多くの家庭の実態とずれる」; 「引き上げられる」 = 「押し上げ」."
+        },
+        "wrong": [
+          {
+            "zh": "作者没有说数字算错了，问题在于平均值反映的是什么。",
+            "en": "The figure isn't miscalculated; the issue is what an average represents."
+          },
+          null,
+          {
+            "zh": "文中没有谈到数字随调查年份变化。",
+            "en": "Nothing is said about the figure changing from year to year."
+          },
+          {
+            "zh": "相反，高于平均的家庭只有「全体の三分の一程度」。",
+            "en": "The opposite: only about a third — 「全体の三分の一程度」."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、「中央値」とはどのようなものか。",
+        "tr": {
+          "zh": "根据作者的说法，「中央値」是什么样的东西？",
+          "en": "According to the writer, what is 「中央値」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "全世帯の金額を合計し、世帯の数で割って出した値",
+          "最も多い金額と最も少ない金額の、ちょうど中間の値",
+          "平均から、ごく一部の大金持ちの分を除いて出した値",
+          "金額を低い順に並べて、ちょうど真ん中に来る値"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「データを小さい順に並べたとき、ちょうど真ん中に来る「中央値」」。\n推理：「並べたとき、ちょうど真ん中に来る」是修饰「中央値」的定义部分；「小さい順に」＝选项「低い順に」。",
+          "en": "Evidence: 「データを小さい順に並べたとき、ちょうど真ん中に来る「中央値」」.\nReasoning: 「並べたとき、ちょうど真ん中に来る」 is the defining phrase in front of 「中央値」; 「小さい順に」 = the option's 「低い順に」."
+        },
+        "wrong": [
+          {
+            "zh": "这是「平均」的定义。",
+            "en": "That is how the average (「平均」) is defined."
+          },
+          {
+            "zh": "中位数是排好顺序后位于正中间的那一个，不是最大值和最小值的中间。",
+            "en": "The median is the middle item once sorted, not halfway between the highest and lowest amounts."
+          },
+          {
+            "zh": "文中只说中位数常常只有平均的一半左右，没有说是去掉富人后算出来的。",
+            "en": "The text only says it is often about half the average; it isn't the average minus the rich."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者最想说的是什么？",
+          "en": "What is the writer's main point?"
+        },
+        "options": [
+          "数字を見たら、それが実際に何を表しているかを考えるべきだ。",
+          "平均は誤解を生みやすいので、ニュースでは中央値を示すべきだ。",
+          "数字は客観的に見えても、信用せずに疑い続けることが大切だ。",
+          "貯蓄が平均より少なくても、多くの家庭は同じなので心配ない。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「「平均」という言葉を目にしたら、それが実際にどのような人々の姿を表しているのか、一度立ち止まって考える必要があるだろう」；「数字を疑うことは、数字を否定することではない」。\n推理：第三段先用「だが」指出同一数据选哪个数字会改变印象，再用「〜必要があるだろう」提出主张：看到数字要想想它实际代表什么。最后两句说怀疑是为了正确理解。",
+          "en": "Evidence: 「「平均」という言葉を目にしたら、それが実際にどのような人々の姿を表しているのか、一度立ち止まって考える必要があるだろう」; 「数字を疑うことは、数字を否定することではない」.\nReasoning: Paragraph three first notes with 「だが」 that the figure you pick changes the impression, then states the claim with 「〜必要があるだろう」: ask what a number actually represents. The last two sentences add that doubting serves understanding."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者举中位数是为了说明平均值不代表多数家庭，并没有主张改用中位数。",
+            "en": "The median illustrates the point; the writer doesn't demand it replace the average."
+          },
+          {
+            "zh": "作者说「数字を疑うことは、数字を否定することではない」，怀疑是为了正确理解，不是一直不信。",
+            "en": "「数字を疑うことは、数字を否定することではない」 — doubt is for understanding, not lasting distrust."
+          },
+          {
+            "zh": "这只是从例子能推出的一点，不是作者最想说的；作者谈的是怎样看数字。",
+            "en": "That follows from the example but isn't the main point, which is how to read numbers."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-306",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "三年前、東京の会社を辞めて、瀬戸内海の小さな島に移り住んだ。都会の満員電車にうんざりしていたし、海の近くでのんびり暮らしたいという気持ちもあった。仕事はインターネットでできるものを選び、古い一軒家を借りた。\n移住する前は、島の人たちに受け入れてもらえるかが一番の心配だった。しかし、実際に困ったのは別のことだった。島の人たちは親切で、引っ越した翌日には野菜や魚を持って次々に訪ねてきてくれた。ありがたかったが、私がいつ起きて、どこへ出かけたかまで、すぐに島中に知られてしまう。ある朝、少し遠くの浜まで散歩しただけなのに、昼には「今朝は北の浜にいたね」と声をかけられた。都会での一人暮らしに慣れていた私には、それがなかなか息苦しかった。\nところが、去年の冬、私が熱を出して寝込んだとき、そのことを知った近所の人が、何も言わなくても薬や食事を届けてくれた。いつもの時間に私の姿を港で見かけなかったので、様子がおかしいと思ったのだという。そのとき、私が息苦しいと感じていたものは、ここでは人を守る仕組みでもあるのだと気づいた。互いの生活をよく知っているからこそ、誰かの異変にすぐ気づけるのだ。\n今でも、すべてを知られることに抵抗がないわけではない。一人になりたい日には、誰にも会わない時間を選んで出かけることもある。それでも、都会で手に入れた自由と引きかえに、私は何かを失っていたのかもしれないと思うようになった。",
+    "tr": {
+      "zh": "三年前，我辞掉东京公司的工作，搬到了濑户内海的一座小岛上。我受够了城市里的满员电车，也想在海边悠闲地生活。我选了能在网上做的工作，租了一栋老房子。\n搬来之前，我最担心的是岛上的人能不能接纳我。但实际让我为难的却是另一件事。岛上的人很热情，搬来的第二天就接二连三地带着蔬菜和鱼来看我。我很感激，可我几点起床、去了哪里，很快就会传遍全岛。有一天早上，我只是散步走到稍远的海滩，到了中午就有人跟我说：“今天早上你在北边海滩吧。”对习惯了城市独居生活的我来说，这让我相当喘不过气。\n然而去年冬天，我发烧卧床时，得知此事的邻居什么都没说就给我送来了药和饭。据说是因为平常那个时间在港口没看到我，觉得不对劲。那时我才意识到，我觉得让人喘不过气的东西，在这里也是保护人的机制。正因为彼此很了解对方的生活，才能很快察觉到谁出了异常。\n到现在，我也并不是对一切都被人知道毫无抵触。想一个人待着的日子，我有时会挑碰不到人的时间出门。尽管如此，我开始觉得，以在城市得到的自由为代价，我也许失去了某些东西。",
+      "en": "Three years ago I quit my job at a Tokyo company and moved to a small island in the Seto Inland Sea. I was fed up with packed city trains, and I also wanted to live a relaxed life near the sea. I chose work I could do online and rented an old house.\nBefore moving, my biggest worry was whether the islanders would accept me. But what actually troubled me was something else. The islanders were kind; the day after I moved in, one after another they came round with vegetables and fish. I was grateful, but even what time I got up and where I went soon became known all over the island. One morning I merely walked to a beach a little further off, and by noon someone said to me, \"You were on the north beach this morning, weren't you?\" Used to living alone in the city, I found that quite suffocating.\nLast winter, though, when I was in bed with a fever, neighbours who had heard brought me medicine and meals without my saying a word. They said they'd thought something was wrong because they hadn't seen me at the harbour at my usual time. Then I realised that what I had found suffocating is, here, also a system that protects people. It is precisely because they know each other's lives so well that they notice at once when something is wrong with someone.\nEven now, I'm not entirely comfortable with everything about me being known. On days when I want to be alone, I sometimes choose a time to go out when I won't meet anyone. Still, I've come to think that in exchange for the freedom I gained in the city, I may have been losing something."
+    },
+    "questions": [
+      {
+        "q": "移住した後、筆者が実際に困ったことは何か。",
+        "tr": {
+          "zh": "移居之后，作者实际感到困扰的是什么？",
+          "en": "After moving, what actually caused the writer trouble?"
+        },
+        "options": [
+          "自分の生活の様子が、すぐに周りの人に知られてしまうこと",
+          "島の人たちが、なかなか筆者を受け入れてくれなかったこと",
+          "島の人たちが毎日訪ねてきて、一人の時間がなくなったこと",
+          "店や病院が少なく、島での生活が思ったより不便だったこと"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「しかし、実際に困ったのは別のことだった」；「私がいつ起きて、どこへ出かけたかまで、すぐに島中に知られてしまう」。\n推理：「しかし」把移居前的担心（能否被接受）和实际的困扰分开。实际的困扰是自己的作息、行踪马上传遍全岛＝选项「生活の様子が、すぐに周りの人に知られてしまう」，作者觉得「息苦しかった」。",
+          "en": "Evidence: 「しかし、実際に困ったのは別のことだった」; 「私がいつ起きて、どこへ出かけたかまで、すぐに島中に知られてしまう」.\nReasoning: 「しかし」 separates the worry before moving (being accepted) from the real problem: when the author got up and where they went spread round the island at once = the option's 「生活の様子が、すぐに周りの人に知られてしまう」, which felt 「息苦しかった」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "这是移居前的担心，实际上岛民很热情。",
+            "en": "That was his worry before moving; in fact the islanders were kind."
+          },
+          {
+            "zh": "岛民是搬来第二天来访，文中没说每天都来；让他为难的是消息传得快。",
+            "en": "They called the day after he arrived, not every day; the trouble was how fast news spread."
+          },
+          {
+            "zh": "文中没有提到生活不便。",
+            "en": "Inconvenience isn't mentioned."
+          }
+        ]
+      },
+      {
+        "q": "「人を守る仕組み」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「人を守る仕組み」，这是什么意思？",
+          "en": "The text says 「人を守る仕組み」. What does this mean?"
+        },
+        "options": [
+          "島に病院がないので、近所の人が薬を用意しておく決まりがあること",
+          "互いの暮らしを知っているため、誰かに何かあればすぐに分かること",
+          "移住してきた人の生活を、島の人たちが交代で毎日見回っていること",
+          "何でもすぐ島中に伝わるので、悪いことをする人がいないこと"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「互いの生活をよく知っているからこそ、誰かの異変にすぐ気づけるのだ」。\n推理：画线句后紧跟的一句用「からこそ〜のだ」解释“保护人的机制”：正因为互相了解生活，谁有状况马上就能发现。「異変」＝选项「何かあれば」，「すぐ気づける」＝「すぐに分かる」。前面发烧时邻居送药就是例子。",
+          "en": "Evidence: 「互いの生活をよく知っているからこそ、誰かの異変にすぐ気づけるのだ」.\nReasoning: The sentence right after the underline explains it with 「からこそ〜のだ」: because people know each other's lives, anyone in trouble is noticed at once. 「異変」 = the option's 「何かあれば」, 「すぐ気づける」 = 「すぐに分かる」. The neighbours bringing medicine during the fever is the example."
+        },
+        "wrong": [
+          {
+            "zh": "邻居送药是出于好意，文中没说岛上有这样的规定，也没说没有医院。",
+            "en": "The neighbours brought medicine out of kindness; no rule or lack of a hospital is mentioned."
+          },
+          null,
+          {
+            "zh": "文中没有说岛民轮流巡视。",
+            "en": "Nobody is said to patrol in turns."
+          },
+          {
+            "zh": "文中说的是能察觉别人生病等异常，与防止坏事无关。",
+            "en": "The point is noticing when someone is unwell, not deterring wrongdoing."
+          }
+        ]
+      },
+      {
+        "q": "筆者の考えに合うものはどれか。",
+        "tr": {
+          "zh": "哪一项符合作者的想法？",
+          "en": "Which of the following matches the writer's view?"
+        },
+        "options": [
+          "島の暮らしは息苦しいので、いつか都会に戻りたい。",
+          "都会の自由な暮らしでは得られないものが、島にはある。",
+          "島の人たちに生活を知られることにも、今ではすっかり慣れた。",
+          "移住する前に、島の人たちと親しくなっておくべきだった。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「それでも、都会で手に入れた自由と引きかえに、私は何かを失っていたのかもしれないと思うようになった」。\n推理：「それでも」前面承认仍有抵触，后面是作者的结论：在城市得到自由的同时失去了某种东西，也就是前一段那种互相照应的生活。这就是选项说的“城市的自由生活里得不到、岛上有的东西”。",
+          "en": "Evidence: 「それでも、都会で手に入れた自由と引きかえに、私は何かを失っていたのかもしれないと思うようになった」.\nReasoning: Before 「それでも」 the author admits some unease remains; after it comes the conclusion: city freedom cost something, namely the mutual watching-over of the previous paragraph. That is the option's something the island has that free city life lacks."
+        },
+        "wrong": [
+          {
+            "zh": "作者没有说想回城市，反而重新看待了岛上的生活。",
+            "en": "He never says he wants to go back; he has come to see island life differently."
+          },
+          null,
+          {
+            "zh": "正好相反：「抵抗がないわけではない」，仍有些抵触。",
+            "en": "The opposite: 「抵抗がないわけではない」 — he still minds a little."
+          },
+          {
+            "zh": "作者没有说后悔移居前没和岛民搞好关系；他担心的接纳问题实际上并没有发生。",
+            "en": "He never regrets not befriending the islanders first; the acceptance he worried about was never the problem."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-307",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "昼食の後、午後の会議中に眠くなってしまった経験は、誰にでもあるだろう。こうした眠気を我慢しながら仕事を続けるより、短い昼寝をしたほうが、かえって仕事の効率が上がると言われている。最近では、社員が昼休みに眠れるよう、専用の部屋を用意する会社も出てきた。ある会社では、昼寝を取り入れてから、午後の仕事でのミスが減ったという。\nただし、昼寝なら何でもよいというわけではない。大切なのは長さである。眠る時間が三十分を超えると、深い眠りに入ってしまい、起きた後もしばらく頭がぼんやりする。また、夜に眠れなくなる原因にもなる。十五分から二十分程度が適当だとされているのは、そのためだ。\n意外なことに、昼寝の前にコーヒーを飲むのもよいそうだ。コーヒーに含まれる成分は、飲んでから効き始めるまでに二十分ほどかかる。そのため、飲んですぐに眠れば、ちょうど起きるころに効果が現れ、すっきりと目覚められるのである。\nとはいえ、昼寝が効果的だと分かっていても、職場で眠ることに抵抗を感じる人はまだ多い。昼寝を「怠けている」と見るのではなく、午後の仕事のための準備だと考える意識の変化が、まず必要なのかもしれない。",
+    "tr": {
+      "zh": "午饭后，下午开会时犯困的经历，谁都有过吧。据说，与其一边忍着困意一边继续工作，不如睡个短短的午觉，工作效率反而会提高。最近，还出现了为让员工午休时能睡觉而准备专用房间的公司。据说某公司引入午睡后，下午工作中的失误减少了。\n不过，并不是什么样的午睡都好。重要的是时长。睡眠超过三十分钟，就会进入深度睡眠，醒来后头脑也会昏昏沉沉一阵子。而且还会成为晚上睡不着的原因。之所以认为十五到二十分钟左右比较合适，就是这个缘故。\n出人意料的是，午睡前喝咖啡似乎也不错。咖啡中所含的成分，从喝下到开始起作用大约需要二十分钟。因此，喝完马上睡，正好在快醒的时候发挥效果，就能神清气爽地醒来。\n话虽如此，即使知道午睡有效，对在职场睡觉感到抵触的人仍然很多。也许首先需要的是意识的转变：不把午睡看成“偷懒”，而是看作为下午工作所做的准备。",
+      "en": "Everyone has probably had the experience of getting sleepy in an afternoon meeting after lunch. It's said that rather than fighting the drowsiness and carrying on working, taking a short nap actually makes you work more efficiently. Recently some companies have even set aside special rooms so that staff can sleep during the lunch break. At one company, mistakes in afternoon work reportedly fell after naps were introduced.\nBut not just any nap will do. What matters is the length. If you sleep for more than thirty minutes, you fall into deep sleep and your head stays foggy for a while after waking. It can also stop you sleeping at night. That's why fifteen to twenty minutes is considered about right.\nSurprisingly, drinking coffee before a nap is apparently good too. The substance in coffee takes about twenty minutes after you drink it to start working. So if you sleep straight after drinking it, the effect appears just as you wake, and you wake up refreshed.\nEven so, although naps are known to work, many people still feel uneasy about sleeping at work. What may be needed first is a change in attitude: seeing a nap not as 'slacking off' but as preparation for the afternoon's work."
+    },
+    "questions": [
+      {
+        "q": "筆者によると、昼寝が三十分を超えるとどうなるか。",
+        "tr": {
+          "zh": "根据作者的说法，午睡超过三十分钟会怎么样？",
+          "en": "According to the writer, what happens if a nap lasts more than thirty minutes?"
+        },
+        "options": [
+          "眠気が残るので、起きてすぐにコーヒーを飲む必要がある。",
+          "深く眠ってしまい、起きてもすぐには頭がはっきりしない。",
+          "午後の仕事でのミスは減るが、夜は眠れなくなってしまう。",
+          "深く眠れるので疲れがよく取れ、午後の仕事の効率が上がる。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「眠る時間が三十分を超えると、深い眠りに入ってしまい、起きた後もしばらく頭がぼんやりする」。\n推理：「深い眠りに入ってしまい」＝选项「深く眠ってしまい」，「しばらく頭がぼんやりする」＝「すぐには頭がはっきりしない」，两处都是换说法。",
+          "en": "Evidence: 「眠る時間が三十分を超えると、深い眠りに入ってしまい、起きた後もしばらく頭がぼんやりする」.\nReasoning: 「深い眠りに入ってしまい」 = the option's 「深く眠ってしまい」, and 「しばらく頭がぼんやりする」 = 「すぐには頭がはっきりしない」: both are rewordings."
+        },
+        "wrong": [
+          {
+            "zh": "咖啡是睡前喝的，文中没有说醒后要喝。",
+            "en": "The coffee is drunk before the nap, not after waking."
+          },
+          null,
+          {
+            "zh": "“晚上睡不着”对，但失误减少是关于午睡的一般效果，不是超过三十分钟的结果。",
+            "en": "Trouble sleeping at night is right, but fewer mistakes is the general effect of napping, not of napping over thirty minutes."
+          },
+          {
+            "zh": "正好相反：睡过三十分钟反而头脑昏沉。",
+            "en": "The opposite: past thirty minutes you wake up foggy."
+          }
+        ]
+      },
+      {
+        "q": "昼寝の前にコーヒーを飲むとよいのはなぜか。",
+        "tr": {
+          "zh": "为什么午睡前喝咖啡比较好？",
+          "en": "Why is it good to drink coffee before a nap?"
+        },
+        "options": [
+          "コーヒーを飲むと、短い時間でも深く眠れるから",
+          "コーヒーを飲めば、夜に眠れなくなるのを防げるから",
+          "コーヒーの効果が、目が覚めるころに出てくるから",
+          "コーヒーの効果で、昼寝が三十分を超えずに済むから"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「コーヒーに含まれる成分は、飲んでから効き始めるまでに二十分ほどかかる」；「飲んですぐに眠れば、ちょうど起きるころに効果が現れ」。\n推理：「そのため」连接因果：咖啡约二十分钟后才起效，正好是合适的午睡长度，喝完马上睡，醒来时刚好起作用。「起きるころに効果が現れ」＝选项「目が覚めるころに出てくる」。",
+          "en": "Evidence: 「コーヒーに含まれる成分は、飲んでから効き始めるまでに二十分ほどかかる」; 「飲んですぐに眠れば、ちょうど起きるころに効果が現れ」.\nReasoning: 「そのため」 links cause and effect: coffee takes about twenty minutes to work, about the right nap length, so if you sleep right after drinking it, it kicks in as you wake. 「起きるころに効果が現れ」 = the option's 「目が覚めるころに出てくる」."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说咖啡帮助深睡；深睡反而不好。",
+            "en": "Coffee isn't said to deepen sleep — and deep sleep is what to avoid."
+          },
+          {
+            "zh": "晚上睡不着是午睡过长造成的，文中没说咖啡能防止。",
+            "en": "Sleeping badly at night comes from long naps; coffee isn't said to prevent it."
+          },
+          null,
+          {
+            "zh": "文中只说醒时神清气爽，没说咖啡能控制午睡时长。",
+            "en": "The text says you wake refreshed, not that coffee keeps the nap under thirty minutes."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、職場で昼寝が広まるために、まず何が必要だと考えているか。",
+        "tr": {
+          "zh": "作者认为，要让午睡在职场普及，首先需要什么？",
+          "en": "What does the writer think is needed first for napping to spread in the workplace?"
+        },
+        "options": [
+          "会社が、社員が昼休みに眠れる部屋を用意すること",
+          "昼寝の効果を確かめる研究を、もっと多く行うこと",
+          "昼寝を、怠けではなく仕事の準備だと捉えること",
+          "昼寝の時間を、十五分から二十分と決めること"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「昼寝を「怠けている」と見るのではなく、午後の仕事のための準備だと考える意識の変化が、まず必要なのかもしれない」。\n推理：题干的「まず」对应原文的「まず必要」。「AではなくB」：不把午睡看成偷懒，而是当作下午工作的准备＝选项「怠けではなく仕事の準備だと捉える」。",
+          "en": "Evidence: 「昼寝を「怠けている」と見るのではなく、午後の仕事のための準備だと考える意識の変化が、まず必要なのかもしれない」.\nReasoning: The stem's 「まず」 points to 「まず必要」 in the text. 「AではなくB」: see a nap not as slacking but as preparing for the afternoon = the option's 「怠けではなく仕事の準備だと捉える」."
+        },
+        "wrong": [
+          {
+            "zh": "有的公司已经准备了房间，但作者说首先需要的是观念的转变。",
+            "en": "Some companies already provide rooms, but the writer says attitudes must change first."
+          },
+          {
+            "zh": "文中没有说需要更多研究。",
+            "en": "More research isn't called for."
+          },
+          null,
+          {
+            "zh": "十五到二十分钟是合适的时长，但不是作者认为“首先需要”的东西。",
+            "en": "Fifteen to twenty minutes is the right length, but not what the writer says is needed first."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-308",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "旅行先で食事をする店を選ぶとき、私はいつもインターネットの口コミを参考にしている。店は星の数で評価されているので、数字の高い店を選べば失敗しないと思っていたのだ。\nところが先日、星が三つの店と四つ半の店で迷い、時間の都合で仕方なく三つの店に入ったところ、これが驚くほどおいしかった。後で口コミを読み返してみると、星が少ない理由は、「店が狭い」「駅から遠い」「店主が無口だ」といったものばかりで、料理そのものの評価はむしろ高かった。\n考えてみれば、星の数は、料理の味だけでなく、店の雰囲気や接客、さらには書いた人がその店に何を期待していたかによっても変わる。にぎやかに食事を楽しみたい人と、静かにおいしいものを食べたい人とでは、同じ店でも評価が違って当然だ。つまり、星の数は、多くの人の満足度を平均したものにすぎず、私にとってよい店かどうかを示しているわけではないのである。\nそれ以来、私は星の数よりも、口コミの中身を読むようにしている。誰が、何に満足し、何に不満を持ったのか。それを自分の好みと照らし合わせれば、数字だけを見ていたときには見落としていた店に、出会えるかもしれない。",
+    "tr": {
+      "zh": "在旅行地选择吃饭的店时，我总是参考网上的评价。店家是用星级来评分的，所以我一直以为只要选分数高的店就不会失败。\n可是前几天，我在三星的店和四星半的店之间犹豫，因为时间关系不得已进了三星的那家，结果出乎意料地好吃。事后重读评价才发现，星级低的理由全都是“店面窄”“离车站远”“店主不爱说话”之类的，对菜品本身的评价反而很高。\n想想看，星级不仅取决于菜的味道，还取决于店的氛围和服务，甚至写评价的人对那家店抱有什么期待。想热热闹闹吃饭的人和想安安静静吃好吃的东西的人，对同一家店的评价不同也是理所当然的。也就是说，星级只不过是许多人满意度的平均，并不表示对我来说是不是一家好店。\n从那以后，比起星级，我更注重去读评价的内容。是谁、对什么满意、对什么不满？把这些和自己的喜好对照一下，也许就能遇到只看数字时错过的店。",
+      "en": "When choosing where to eat on a trip, I always refer to online reviews. Restaurants are rated with stars, so I thought that if I chose one with a high number I couldn't go wrong.\nThe other day, though, I was torn between a three-star place and a four-and-a-half-star one, and for lack of time I reluctantly went into the three-star one — and it was astonishingly good. When I reread the reviews afterwards, the reasons for the low rating were all things like 'the place is cramped', 'it's far from the station' and 'the owner doesn't talk much'; the food itself was, if anything, rated highly.\nCome to think of it, the number of stars varies not only with the taste of the food but with the atmosphere and service, and even with what the reviewer expected of the place. Someone who wants a lively meal and someone who wants to eat good food quietly will naturally rate the same restaurant differently. In other words, the star rating is merely an average of many people's satisfaction; it doesn't show whether a place is good for me.\nSince then, I read what the reviews say rather than the number of stars. Who was satisfied with what, and who was unhappy about what? If I compare that with my own tastes, I may come across restaurants I'd have missed when I looked only at the numbers."
+    },
+    "questions": [
+      {
+        "q": "星が三つの店について、筆者が後で分かったことは何か。",
+        "tr": {
+          "zh": "关于那家三颗星的店，作者后来明白了什么？",
+          "en": "What did the writer later find out about the three-star shop?"
+        },
+        "options": [
+          "料理の味より、店の雰囲気を高く評価する人が多かったこと",
+          "料理以外の点が理由で、評価が低くなっていたこと",
+          "口コミを書いた人の多くが、料理に不満を持っていたこと",
+          "いつも混んでいるので、評価が実際より低かったこと"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「星が少ない理由は、「店が狭い」「駅から遠い」「店主が無口だ」といったものばかりで、料理そのものの評価はむしろ高かった」。\n推理：差评理由全是店小、离车站远、店主话少，都和菜无关；「むしろ」表明菜本身的评价反而高。所以星少是因为「料理以外の点」。",
+          "en": "Evidence: 「星が少ない理由は、「店が狭い」「駅から遠い」「店主が無口だ」といったものばかりで、料理そのものの評価はむしろ高かった」.\nReasoning: The complaints are all about a small shop, distance from the station and a quiet owner, none about the food; 「むしろ」 shows the food itself was rated rather highly. So the low rating came from 「料理以外の点」."
+        },
+        "wrong": [
+          {
+            "zh": "正好相反：被批评的是店的环境，菜品评价反而高。",
+            "en": "The opposite: the setting was criticised; the food was rated highly."
+          },
+          null,
+          {
+            "zh": "正好相反：「料理そのものの評価はむしろ高かった」。",
+            "en": "The opposite: 「料理そのものの評価はむしろ高かった」."
+          },
+          {
+            "zh": "理由是店面窄、离车站远，文中没有说店里拥挤。",
+            "en": "The reasons were a cramped room and the distance from the station, not crowds."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、星の数とはどのようなものか。",
+        "tr": {
+          "zh": "根据作者的说法，星星的数量是什么样的东西？",
+          "en": "According to the writer, what is the number of stars?"
+        },
+        "options": [
+          "料理の味だけを、多くの人が正確に評価したもの",
+          "期待の違う多くの人の満足度を、まとめて表したもの",
+          "店の雰囲気や接客を中心に、書いた人が評価したもの",
+          "自分にとってよい店かどうかを、確かめるためのもの"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「星の数は、料理の味だけでなく、店の雰囲気や接客、さらには書いた人がその店に何を期待していたかによっても変わる」；「つまり、星の数は、多くの人の満足度を平均したものにすぎず」。\n推理：星数还随写评价的人期待什么而变，「つまり」总结：它只是许多人满意度的平均。选项「期待の違う多くの人」＋「まとめて表した」＝「平均したもの」。",
+          "en": "Evidence: 「星の数は、料理の味だけでなく、店の雰囲気や接客、さらには書いた人がその店に何を期待していたかによっても変わる」; 「つまり、星の数は、多くの人の満足度を平均したものにすぎず」.\nReasoning: Ratings also shift with what each reviewer expected, and 「つまり」 sums up: they are just an average of many people's satisfaction. The option's 「期待の違う多くの人」 plus 「まとめて表した」 = 「平均したもの」."
+        },
+        "wrong": [
+          {
+            "zh": "正好相反：星级「料理の味だけでなく」也受氛围等影响。",
+            "en": "The opposite: stars reflect 「料理の味だけでなく」 other things too."
+          },
+          null,
+          {
+            "zh": "氛围和服务只是影响因素之一，文中没说以它们为中心。",
+            "en": "Atmosphere and service are among the factors, not the main basis."
+          },
+          {
+            "zh": "正好相反：星级「私にとってよい店かどうかを示しているわけではない」。",
+            "en": "The opposite: stars 「私にとってよい店かどうかを示しているわけではない」."
+          }
+        ]
+      },
+      {
+        "q": "筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者最想说的是什么？",
+          "en": "What is the writer's main point?"
+        },
+        "options": [
+          "口コミは当てにならないので、自分の足で店を探したほうがいい。",
+          "星の数が少ない店のほうが、実際にはおいしいことが多い。",
+          "口コミの中身を自分の好みと比べると、合う店が見つけやすい。",
+          "口コミを書くときは、料理の味だけを評価するべきだ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「それ以来、私は星の数よりも、口コミの中身を読むようにしている」；「それを自分の好みと照らし合わせれば、数字だけを見ていたときには見落としていた店に、出会えるかもしれない」。\n推理：最后一段是作者的结论：比起星数要读评价内容，把内容和自己的喜好对照，就能遇到以前错过的店。「照らし合わせれば」＝选项「比べると」，「出会えるかもしれない」＝「見つけやすい」。",
+          "en": "Evidence: 「それ以来、私は星の数よりも、口コミの中身を読むようにしている」; 「それを自分の好みと照らし合わせれば、数字だけを見ていたときには見落としていた店に、出会えるかもしれない」.\nReasoning: The last paragraph is the conclusion: read what reviews say rather than the stars, and checking it against your own taste can lead to shops you used to miss. 「照らし合わせれば」 = the option's 「比べると」, 「出会えるかもしれない」 = 「見つけやすい」."
+        },
+        "wrong": [
+          {
+            "zh": "作者仍然读评价，只是改读内容，没有说评价不可信。",
+            "en": "He still uses reviews — he reads their content instead of the stars."
+          },
+          {
+            "zh": "只是一次经历，作者没有说星少的店通常更好吃。",
+            "en": "That was one experience; he doesn't claim low-rated places are usually better."
+          },
+          null,
+          {
+            "zh": "文中没有谈怎样写评价。",
+            "en": "How to write reviews isn't discussed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-309",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "入社五年目の春、初めて新入社員の指導を任された。正直に言えば、気が重かった。自分の仕事だけでも手一杯なのに、人に教える時間まで取られるのは損だと思ったからだ。教えるというのは、自分がすでに持っている知識を相手に分けてやることで、与える側には何も残らない。そう考えていたのである。\nところが、教え始めてすぐ、私は言葉に詰まった。注文を受けたら必ず在庫を二度確認する、という手順を説明したとき、新人に「一度ではいけないのですか」と聞かれたのだ。答えられなかった。先輩に教わったとおりに続けてきただけで、理由を考えたことがなかったからである。古い記録を調べてみると、十年ほど前に、確認の漏れから取引先に大きな損害を与えたことがあり、それ以来の決まりだと分かった。\n同じようなことは、その後も何度もあった。そのたびに調べたり考えたりしているうちに、ばらばらに覚えていた手順が互いにつながり、仕事の全体が見えるようになってきた。分かっているつもりだったことが、説明しようとして初めて、分かっていなかったと明らかになる。新人の素朴な質問は、私の知識の穴を照らしてくれたのだ。\n一年が過ぎた今、あの指導でいちばん多くを学んだのは、新人ではなく私自身だったと思う。教えることは、知識を一方的に渡すことではない。相手の疑問を借りて、自分の理解を作り直すことなのである。後輩の指導を負担としか感じられない人には、ぜひそう伝えたい。",
+    "tr": {
+      "zh": "进公司第五年的春天，我第一次被安排指导新员工。说实话，心情很沉重。光是自己的工作就已经忙不过来了，连教人的时间都要被占去，我觉得很吃亏。所谓教，就是把自己已经有的知识分给对方，给的一方什么也留不下。我当时就是这么想的。\n可是，刚开始教，我就说不出话来了。在说明“接到订单后一定要确认两次库存”这个步骤时，新人问我：“一次不行吗？”我答不上来。因为我只是照着前辈教的一直做下来，从来没有想过理由。查了旧的记录才知道，大约十年前，曾因为确认上的疏漏给客户造成过很大的损失，这是从那以后定下的规矩。\n类似的事后来又有过好多次。每次去查、去想，原来零零散散记住的步骤就互相连了起来，渐渐看得见工作的全貌了。自以为懂的事情，要到想说明的时候才第一次发现其实并不懂。新人朴素的提问，照出了我知识上的漏洞。\n一年过去了，现在我觉得，在那次指导中学到最多的，不是新人，而是我自己。教，并不是单方面地把知识交出去，而是借对方的疑问，重新建立自己的理解。对那些只把指导后辈看成负担的人，我很想把这一点告诉他们。",
+      "en": "In the spring of my fifth year at the company, I was put in charge of training a new employee for the first time. To be honest, my heart was heavy. I had my hands full with my own work, and having the time to teach someone taken from me as well seemed a loss. Teaching means handing out to someone else the knowledge you already have, and nothing is left for the giver. That was how I thought.\nBut soon after I began teaching, I was lost for words. When I explained the procedure of always checking the stock twice on receiving an order, the newcomer asked, 'Isn't once enough?' I couldn't answer. I had simply carried on as my seniors taught me and had never thought about the reason. Looking through old records, I found that about ten years earlier a missed check had caused a client great damage, and that the rule dated from then.\nThe same sort of thing happened many times afterwards. As I looked things up and thought them through each time, procedures I had memorised separately linked up with one another, and I came to see the work as a whole. Things I thought I understood turn out, only when I try to explain them, not to have been understood. The newcomer's simple questions lit up the holes in my knowledge.\nNow that a year has passed, I think the one who learned most from that training was not the newcomer but me. Teaching is not handing knowledge over one way. It is rebuilding your own understanding by borrowing the other person's questions. To those who can feel training a junior only as a burden, I very much want to say so."
+    },
+    "questions": [
+      {
+        "q": "「そう考えていた」とあるが、筆者はどう考えていたのか。",
+        "tr": {
+          "zh": "文中说「そう考えていた」，作者是怎么想的？",
+          "en": "The text says 「そう考えていた」. What did the writer think?"
+        },
+        "options": [
+          "新入社員の指導は、もっと経験の長い社員がするべきだ",
+          "人に教えても、教える側が得るものは何もない",
+          "自分の知識は、まだ人に教えられるほど多くはない",
+          "教える時間を減らせば、自分の仕事も早く終わる"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「教えるというのは、自分がすでに持っている知識を相手に分けてやることで、与える側には何も残らない。そう考えていたのである」。\n推理：「そう」指紧接在前面的一句：教只是把知识分给对方，给的一方什么也留不下。「与える側には何も残らない」＝选项的「教える側が得るものは何もない」。\n容易错：把前面「手一杯」的心情当成「そう」的内容；那是觉得“吃亏”的背景，不是对“教”的看法。",
+          "en": "Evidence: 「教えるというのは、自分がすでに持っている知識を相手に分けてやることで、与える側には何も残らない。そう考えていたのである」.\nReasoning: 「そう」 points to the sentence just before it: teaching only hands knowledge out, and the giver keeps nothing. 「与える側には何も残らない」 = the option's 「教える側が得るものは何もない」.\nTrap: Taking the earlier 「手一杯」 as what 「そう」 refers to; that is the background to feeling it a loss, not a view of teaching."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说应该由谁来指导。",
+            "en": "The text never says who ought to do the training."
+          },
+          null,
+          {
+            "zh": "正好相反：作者以为教就是把「すでに持っている知識」分出去，并不觉得自己知识不够。",
+            "en": "The opposite: the writer saw teaching as handing out 「すでに持っている知識」, with no doubt about having enough."
+          },
+          {
+            "zh": "作者只是觉得时间被占去「損だ」，没有考虑减少教的时间。",
+            "en": "The writer only felt losing the time was 「損だ」; cutting teaching time isn't considered."
+          }
+        ]
+      },
+      {
+        "q": "筆者が新人の質問に答えられなかったのはなぜか。",
+        "tr": {
+          "zh": "作者为什么没能回答新人的问题？",
+          "en": "Why could the writer not answer the new employee's question?"
+        },
+        "options": [
+          "手順を教わったばかりで、まだよく覚えていなかったから",
+          "十年前の記録が、会社にはもう残っていなかったから",
+          "教わった手順に従うだけで、理由を考えてこなかったから",
+          "質問の内容が、自分の担当する仕事と関係がなかったから"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「答えられなかった。先輩に教わったとおりに続けてきただけで、理由を考えたことがなかったからである」。\n推理：紧接在「答えられなかった」后面的「…からである」直接说了理由：只是照前辈教的做下来，从没想过为什么。「教わったとおりに続けてきただけ」＝选项的「教わった手順に従うだけ」。",
+          "en": "Evidence: 「答えられなかった。先輩に教わったとおりに続けてきただけで、理由を考えたことがなかったからである」.\nReasoning: The 「…からである」 right after 「答えられなかった」 gives the reason: the writer had just carried on as taught and never asked why. 「教わったとおりに続けてきただけ」 = the option's 「教わった手順に従うだけ」."
+        },
+        "wrong": [
+          {
+            "zh": "作者是「続けてきた」，步骤早已熟悉，不知道的是理由。",
+            "en": "The writer had 「続けてきた」 the procedure and knew it well; what was missing was the reason."
+          },
+          {
+            "zh": "正好相反：作者查了旧记录，才知道规矩的由来。",
+            "en": "The opposite: the writer looked through the old records and found where the rule came from."
+          },
+          null,
+          {
+            "zh": "问的正是作者自己在说明的步骤。",
+            "en": "The question was about the very procedure the writer was explaining."
+          }
+        ]
+      },
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "哪一项符合作者的想法？",
+          "en": "Which of the following matches the writer's view?"
+        },
+        "options": [
+          "教えることは、自分の理解を見直して深める機会になる",
+          "新人の指導は負担が大きいので、会社が時間を与えるべきだ",
+          "仕事の手順は、理由が分からなくても守ることが大切だ",
+          "知識の多い人ほど、新人に分かりやすく教えることができる"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「教えることは、知識を一方的に渡すことではない。相手の疑問を借りて、自分の理解を作り直すことなのである」。\n推理：最后一段是结论：学得最多的是自己，教是借对方的疑问重新建立自己的理解。「自分の理解を作り直す」＝选项的「自分の理解を見直して深める」。\n容易错：第一段“教是负担、给的一方什么也留不下”是作者以前的想法，后面被自己推翻了。",
+          "en": "Evidence: 「教えることは、知識を一方的に渡すことではない。相手の疑問を借りて、自分の理解を作り直すことなのである」.\nReasoning: The last paragraph is the conclusion: the writer learned the most, and teaching rebuilds your own understanding through the other person's questions. 「自分の理解を作り直す」 = the option's 「自分の理解を見直して深める」.\nTrap: The first paragraph's view (a burden, nothing left for the giver) is what the writer used to think and later overturned."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者想对只把指导看成负担的人说它有收获，没有要求公司给时间。",
+            "en": "The writer wants to tell those who see training only as a burden that it pays off; no demand is made of the company."
+          },
+          {
+            "zh": "作者正是因为不知道理由而答不上来，去查了理由之后才看见工作的全貌。",
+            "en": "Not knowing the reason is exactly what left the writer unable to answer; finding the reasons brought the whole job into view."
+          },
+          {
+            "zh": "文中没有说知识多的人教得好；作者反而发现了自己知识的漏洞。",
+            "en": "Nothing says knowledgeable people teach better; the writer instead found holes in their own knowledge."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-310",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "スーパーで牛乳を買うとき、私は長い間、棚の奥に手を伸ばしていた。奥にあるものほど期限の日付が新しいからだ。同じ値段なら少しでも新しいほうが得だと考えるのは、買い物をする者として当然の知恵だと思っていた。\nその習慣を見直すきっかけになったのは、近所の店でアルバイトをしている学生の話である。彼によると、手前に並べた商品は期限が近づいても売れ残りやすく、閉店後に毎日かなりの量を捨てているという。まだ十分に食べられるものばかりだそうだ。「奥から取っていくお客さんは、今日飲む分でも奥から取るんです」と彼は苦笑いした。私は耳が痛かった。牛乳は二、三日で飲み切ってしまうのに、一週間も先の日付を選んでいたのは、まさに私だったからだ。\n食品が大量に捨てられている問題について、私はこれまで、作りすぎる企業や、売れ残りを出す店の責任だと考えていた。しかし、店が多めに商品を並べるのは、棚が空いていると客が離れてしまうからであり、期限の近いものが残るのは、客がそれを避けるからである。捨てられる食品の山は、私たち一人一人の小さな選択が積み重なったものでもあったのだ。そう考えると、店や企業だけを責めることはできなくなった。\n今は、すぐに使うものは手前から取るようにしている。もちろん、それだけで問題が解決するとは思わない。それでも、誰かを責める前に、自分の「当然の知恵」を疑ってみることから始めたいのである。",
+    "tr": {
+      "zh": "在超市买牛奶的时候，我长期以来都是把手伸到货架的里面去拿。因为越靠里面的，保质期的日期越新。同样的价钱，哪怕新一点也更划算——我一直以为这样想是买东西的人理所当然的智慧。\n让我重新审视这个习惯的，是在附近店里打工的一个学生说的话。据他说，摆在前面的商品即使快到期了也容易卖剩下，每天关门以后要扔掉相当多，而且据说全是还完全可以吃的东西。他苦笑着说：“从里面拿的客人，就算是今天要喝的也从里面拿。”我听了很惭愧。因为牛奶明明两三天就喝完了，却去挑一个星期以后的日期的，正是我自己。\n关于食品被大量扔掉的问题，我以前一直认为是生产过多的企业和卖剩下的商店的责任。但是，商店之所以多摆商品，是因为货架空着客人就会走掉；快到期的东西之所以剩下，是因为客人避开它。被扔掉的食品堆成的山，也是我们每一个人小小的选择累积起来的。这样一想，就没法只责备商店和企业了。\n现在，马上要用的东西我都尽量从前面拿。当然，我并不认为光靠这个问题就能解决。即便如此，在责备别人之前，我还是想从怀疑自己那“理所当然的智慧”开始。",
+      "en": "When buying milk at the supermarket, I used for a long time to reach to the back of the shelf, because the further back an item is, the later its date. I thought that reckoning the fresher one a better deal at the same price was the natural wisdom of a shopper.\nWhat made me rethink the habit was something said by a student who works part-time at a shop nearby. According to him, the items placed at the front tend to go unsold even as their date approaches, and quite a lot are thrown away every day after closing, all of it still perfectly good to eat, he says. 'Customers who take from the back take from the back even when they'll drink it today,' he said with a wry smile. It stung to hear. Although I finish milk in two or three days, the one choosing a date a whole week ahead was none other than me.\nAs for the problem of food being thrown away in large amounts, I had until then thought it the responsibility of companies that make too much and shops that are left with unsold stock. But shops put out plenty of goods because customers drift away when shelves are empty, and the items near their date are left because customers avoid them. The mountain of discarded food was also the piling up of small choices by each one of us. Seeing it that way, I could no longer blame only the shops and companies.\nNow I take things I will use soon from the front. Of course, I don't think that alone will solve the problem. Even so, before blaming anyone, I want to begin by doubting my own 'natural wisdom'."
+    },
+    "questions": [
+      {
+        "q": "「私は耳が痛かった」とあるが、なぜか。",
+        "tr": {
+          "zh": "文中说「私は耳が痛かった」，为什么？",
+          "en": "The text says 「私は耳が痛かった」. Why?"
+        },
+        "options": [
+          "学生が店の客について、失礼な言い方をしたと感じたから",
+          "店で毎日捨てられている量が、想像よりずっと多かったから",
+          "期限の近い牛乳を買って、飲めずに捨てたことがあったから",
+          "すぐ飲むのに新しい日付の物を選ぶ客が、自分だったから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「牛乳は二、三日で飲み切ってしまうのに、一週間も先の日付を選んでいたのは、まさに私だったからだ」。\n推理：「耳が痛い」是别人的话正好说中自己的缺点、听着难受的意思。紧接着的「…からだ」说明了理由：学生说的那种“今天喝也从里面拿”的客人，正是作者自己。",
+          "en": "Evidence: 「牛乳は二、三日で飲み切ってしまうのに、一週間も先の日付を選んでいたのは、まさに私だったからだ」.\nReasoning: 「耳が痛い」 means someone's words hit your own fault and are painful to hear. The following 「…からだ」 gives the reason: the customer the student described, taking from the back even for milk drunk today, was the writer."
+        },
+        "wrong": [
+          {
+            "zh": "作者没有觉得学生失礼，而是觉得说的正是自己。",
+            "en": "The writer didn't find the student rude; the remark fitted the writer exactly."
+          },
+          {
+            "zh": "扔掉的量多是学生说的事实，但「耳が痛かった」的理由在后面的「まさに私だったからだ」。",
+            "en": "The amount discarded is a fact the student reports, but the reason for 「耳が痛かった」 is the following 「まさに私だったからだ」."
+          },
+          {
+            "zh": "文中只说作者的牛奶「二、三日で飲み切ってしまう」，没有提到喝不完扔掉。",
+            "en": "The text only says the writer's milk is 「二、三日で飲み切ってしまう」; it never mentions throwing any away."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者によると、店が商品を多めに並べるのはなぜか。",
+        "tr": {
+          "zh": "根据作者的说法，店铺为什么要多摆一些商品？",
+          "en": "According to the writer, why do shops put out more goods than needed?"
+        },
+        "options": [
+          "期限の近い商品を、新しい商品の奥に置いておきたいから",
+          "棚に商品が少ないと、客が来なくなってしまうから",
+          "多く仕入れたほうが、一つあたりの値段が安くなるから",
+          "売れ残りが出ても、店が損をすることはないから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「店が多めに商品を並べるのは、棚が空いていると客が離れてしまうからであり」。\n推理：「…のは…からであり」直接给出理由：货架空着客人就会走掉。「棚が空いている」＝选项的「棚に商品が少ない」，「客が離れてしまう」＝「客が来なくなってしまう」。",
+          "en": "Evidence: 「店が多めに商品を並べるのは、棚が空いていると客が離れてしまうからであり」.\nReasoning: 「…のは…からであり」 states the reason outright: customers drift away when the shelves are empty. 「棚が空いている」 = the option's 「棚に商品が少ない」; 「客が離れてしまう」 = 「客が来なくなってしまう」."
+        },
+        "wrong": [
+          {
+            "zh": "正好相反：快到期的商品摆在「手前」，里面的是日期新的。",
+            "en": "The opposite: items near their date are at the 「手前」; the newer ones are at the back."
+          },
+          null,
+          {
+            "zh": "文中没有提到进货的价格。",
+            "en": "Purchase prices are never mentioned."
+          },
+          {
+            "zh": "文中没有说商店不受损失，只说每天要扔掉相当多。",
+            "en": "The text doesn't say shops lose nothing, only that a good deal is thrown away daily."
+          }
+        ]
+      },
+      {
+        "q": "食品が捨てられる問題について、筆者はどのように考えているか。",
+        "tr": {
+          "zh": "关于食品被丢弃的问题，作者是怎么想的？",
+          "en": "What does the writer think about the problem of food being thrown away?"
+        },
+        "options": [
+          "作りすぎる企業と売れ残りを出す店に、すべての責任がある",
+          "客が手前の商品から買うようにすれば、問題はなくなる",
+          "消費者である自分の買い方を見直すことから始めるべきだ",
+          "期限の日付を見えなくすれば、捨てられる食品は減るはずだ"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「捨てられる食品の山は、私たち一人一人の小さな選択が積み重なったものでもあったのだ」；「誰かを責める前に、自分の「当然の知恵」を疑ってみることから始めたいのである」。\n推理：作者以前认为是企业和商店的责任，「しかし」之后发现消费者的选择也是原因，所以结论是先从怀疑自己的习惯做起。「自分の「当然の知恵」を疑ってみる」＝选项的「自分の買い方を見直す」。",
+          "en": "Evidence: 「捨てられる食品の山は、私たち一人一人の小さな選択が積み重なったものでもあったのだ」; 「誰かを責める前に、自分の「当然の知恵」を疑ってみることから始めたいのである」.\nReasoning: The writer used to blame companies and shops, but after 「しかし」 sees shoppers' choices as a cause too, and so concludes by starting with doubt about their own habit. 「自分の「当然の知恵」を疑ってみる」 = the option's 「自分の買い方を見直す」."
+        },
+        "wrong": [
+          {
+            "zh": "这是作者「これまで」的想法，「しかし」之后认识到消费者的选择也有份。",
+            "en": "This is what the writer thought 「これまで」; after 「しかし」 shoppers' choices are seen to share in it."
+          },
+          {
+            "zh": "与「それだけで問題が解決するとは思わない」相反。",
+            "en": "This contradicts 「それだけで問題が解決するとは思わない」."
+          },
+          null,
+          {
+            "zh": "文中没有提出不显示日期的办法。",
+            "en": "Hiding the dates is never proposed in the text."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-311",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "財布を持たずに出かけるようになって、二年ほどになる。支払いはすべてスマートフォンで済ませている。小銭を数えて後ろの人を待たせることもなく、いくら使ったかも自動で記録されるので、現金よりずっと合理的だと満足していた。\nところが、年末に一年分の記録をまとめて見て、驚いた。食費も交際費も、現金を使っていたころより二割近く増えていたのである。何か特別に高い物を買った覚えもない。給料が上がったわけでも、生活を変えたわけでもない。思い当たるのは、支払いの方法だけだった。\n現金で払うときには、財布から札を出し、それが目の前で人の手に渡っていく。財布が薄くなるのを見れば、今月は使いすぎたと嫌でも感じる。この小さな痛みが、次の買い物の前に私を立ち止まらせていたのだろう。スマートフォンを軽くかざすだけの支払いには、それがない。記録は確かに残るが、わざわざ開かなければ目に入らない。記録されていることと、自分で分かっていることは、別だったのである。\nでは、現金に戻るべきだろうか。私はそうは思わない。便利さを捨てるのは現実的ではないし、問題は道具そのものにあるのではないからだ。そこで、毎週日曜の夜に、その週の支払いを必ず見直すことにした。道具が痛みを消してくれるのなら、立ち止まるきっかけは自分で作るしかない。技術が便利になればなるほど、それをどう使うかを決める手間は、かえって使う側に残されるのだと思う。",
+    "tr": {
+      "zh": "不带钱包出门，已经有两年左右了。付款全部用智能手机解决。不会因为数零钱让后面的人等，花了多少也会自动记录下来，所以我一直很满意，觉得比现金合理得多。\n可是，年底把一年的记录汇总起来一看，我吃了一惊。伙食费也好，交际费也好，都比用现金的时候增加了将近两成。我也不记得买过什么特别贵的东西。工资并没有涨，生活也没有改变。能想到的，只有付款的方式。\n用现金付款的时候，要从钱包里拿出钞票，眼看着它交到别人手里。看到钱包变薄，不想感觉也会感觉到这个月花多了。大概就是这小小的痛感，让我在下一次买东西之前停下来想一想。而把手机轻轻一靠的付款里，没有这个。记录确实留着，但不特意打开就看不到。有记录和自己心里有数，原来是两回事。\n那么，应该回到现金吗？我不这么认为。舍弃方便不现实，而且问题并不在工具本身。于是，我决定每个星期天晚上一定把那一周的支出重新看一遍。既然工具替我消除了痛感，那么停下来的契机只能自己去创造。我想，技术越是方便，决定怎样使用它的工夫，反而越是留给了使用的一方。",
+      "en": "It has been about two years since I started going out without a wallet. I make every payment with my smartphone. I never keep the people behind me waiting while I count coins, and how much I spent is recorded automatically, so I was satisfied that it was far more rational than cash.\nBut at the end of the year, when I looked at a year's records together, I was surprised. Both my food and my social spending had risen nearly twenty per cent compared with when I used cash. I had no memory of buying anything especially expensive. My pay had not gone up, nor had I changed how I live. The only thing I could think of was the way I paid.\nWhen you pay in cash, you take notes out of your wallet and they pass into someone's hand before your eyes. Seeing the wallet grow thin, you feel, like it or not, that you have spent too much this month. That small pain was probably what made me stop before the next purchase. A payment made by lightly holding up a smartphone has none of it. The record does remain, but it doesn't meet your eye unless you go and open it. Being recorded and knowing it yourself were two different things.\nShould I go back to cash, then? I don't think so. Giving up convenience isn't realistic, and the problem doesn't lie in the tool itself. So I decided to go over the week's payments every Sunday night without fail. If the tool removes the pain, I have to make the occasion to stop myself. The more convenient technology becomes, I think, the more the trouble of deciding how to use it is, on the contrary, left to the user."
+    },
+    "questions": [
+      {
+        "q": "「それがない」とあるが、何がないのか。",
+        "tr": {
+          "zh": "文中说「それがない」，没有的是什么？",
+          "en": "The text says 「それがない」. What is missing?"
+        },
+        "options": [
+          "お金が減っていくことを実感させる、小さな痛み",
+          "支払った金額が自動的に残される、正確な記録",
+          "次の買い物を早くしたいと思う、強い気持ち",
+          "店の人と直接言葉を交わす、ほんの短いやりとり"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「この小さな痛みが、次の買い物の前に私を立ち止まらせていたのだろう。スマートフォンを軽くかざすだけの支払いには、それがない」。\n推理：「それ」指前一句的「この小さな痛み」，也就是看到钱包变薄、感到花多了的那种感觉。用现金有、用手机没有的，就是这个。",
+          "en": "Evidence: 「この小さな痛みが、次の買い物の前に私を立ち止まらせていたのだろう。スマートフォンを軽くかざすだけの支払いには、それがない」.\nReasoning: 「それ」 points to 「この小さな痛み」 in the sentence before: the feeling of having overspent on seeing the wallet grow thin. That is what cash has and phone payment lacks."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "正好相反：手机支付「記録は確かに残る」。",
+            "en": "The opposite: with phone payment 「記録は確かに残る」."
+          },
+          {
+            "zh": "痛感是让人在下次买东西前「立ち止まらせ」的东西，文中没有说想快点买。",
+            "en": "The pain is what made the writer stop before the next purchase; a wish to buy sooner isn't mentioned."
+          },
+          {
+            "zh": "文中没有提到和店员的交谈。",
+            "en": "Talking with shop staff is never mentioned."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、支出が増えた原因は何だと考えているか。",
+        "tr": {
+          "zh": "作者认为支出增加的原因是什么？",
+          "en": "What does the writer think caused the spending to increase?"
+        },
+        "options": [
+          "給料が上がって、生活に少し余裕ができたこと",
+          "支払いの記録が、実際より少なく表示されていたこと",
+          "外食や人との付き合いの機会が、以前より増えたこと",
+          "使った額を意識しにくい方法で払うようになったこと"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「給料が上がったわけでも、生活を変えたわけでもない。思い当たるのは、支払いの方法だけだった」；「記録されていることと、自分で分かっていることは、別だったのである」。\n推理：作者排除了工资和生活的变化，剩下的只有付款方式；第三段说明这种方式没有“痛感”，不特意打开记录就意识不到花了多少。所以原因是用了不容易意识到金额的付款方式。",
+          "en": "Evidence: 「給料が上がったわけでも、生活を変えたわけでもない。思い当たるのは、支払いの方法だけだった」; 「記録されていることと、自分で分かっていることは、別だったのである」.\nReasoning: Pay and lifestyle are ruled out, leaving only the way of paying; the third paragraph explains that it carries no 'pain' and the amount isn't noticed unless the record is opened. So the cause is paying in a way that makes spending hard to notice."
+        },
+        "wrong": [
+          {
+            "zh": "与「給料が上がったわけでも…ない」相反。",
+            "en": "This contradicts 「給料が上がったわけでも…ない」."
+          },
+          {
+            "zh": "记录是准确留下的，问题是不打开就「目に入らない」。",
+            "en": "The record is kept accurately; the trouble is that unless opened it 「目に入らない」."
+          },
+          {
+            "zh": "与「生活を変えたわけでもない」相反。",
+            "en": "This contradicts 「生活を変えたわけでもない」."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "哪一项符合作者的想法？",
+          "en": "Which of the following matches the writer's view?"
+        },
+        "options": [
+          "使いすぎを防ぐには、現金での支払いに戻るのが最もよい",
+          "便利な道具ほど、使い方を自分で工夫する必要がある",
+          "記録が自動で残るので、お金の管理は機械に任せればよい",
+          "技術がさらに進歩すれば、使いすぎの問題は自然になくなる"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「道具が痛みを消してくれるのなら、立ち止まるきっかけは自分で作るしかない。技術が便利になればなるほど、それをどう使うかを決める手間は、かえって使う側に残されるのだと思う」。\n推理：作者不回到现金，而是自己定下每周回顾支出的规矩，并总结说：技术越方便，怎么用就越要使用者自己来决定。「どう使うかを決める手間は…使う側に残される」＝选项的「使い方を自分で工夫する必要がある」。",
+          "en": "Evidence: 「道具が痛みを消してくれるのなら、立ち止まるきっかけは自分で作るしかない。技術が便利になればなるほど、それをどう使うかを決める手間は、かえって使う側に残されるのだと思う」.\nReasoning: Rather than return to cash, the writer sets a rule of reviewing spending weekly and concludes that the more convenient the technology, the more its use is for the user to decide. 「どう使うかを決める手間は…使う側に残される」 = the option's 「使い方を自分で工夫する必要がある」."
+        },
+        "wrong": [
+          {
+            "zh": "对「現金に戻るべきだろうか」，作者回答「私はそうは思わない」。",
+            "en": "To 「現金に戻るべきだろうか」 the writer answers 「私はそうは思わない」."
+          },
+          null,
+          {
+            "zh": "正好相反：有记录不等于自己心里有数，所以作者决定自己每周回顾。",
+            "en": "The opposite: being recorded is not the same as knowing, so the writer reviews the spending personally each week."
+          },
+          {
+            "zh": "正好相反：作者认为技术越方便，留给使用者的工夫反而越多。",
+            "en": "The opposite: the writer thinks the more convenient technology gets, the more is left to the user."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-312",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "入社して二年目、部の会議で議事録を取る係になった。会議の内容を記録して、後で全員に配る仕事である。最初のうちは、発言をできるだけそのまま書き留めようとした。聞き漏らしてはいけないと思い、パソコンの画面から顔を上げる余裕もなかった。ところが、できあがった議事録を読んだ課長に、「これでは何が決まったのか分からない」と言われてしまった。\n確かに、読み返してみると、誰が何を言ったかは細かく書いてあるのに、結論も、次に誰が何をするのかも、どこにも書かれていなかった。私は言葉を記録することに必死で、話し合いの流れを追っていなかったのだ。\nそれからは、書き方を変えた。発言を全部書くのはやめ、議題ごとに、決まったこと、決まらなかったこと、次の会議までに誰が何をするか、の三つだけを書くようにした。そのためには、話がどこに向かっているのかを考えながら聞かなければならない。結論があいまいなまま次の話題に移りそうになると、「今の件は、木村さんが来週までに調べるということでよろしいですか」と確認するようにもなった。\n不思議なことに、そうしているうちに、会議そのものが短くなった。決まったことと決まっていないことがその場ではっきりするので、同じ話を何度も繰り返さずに済むようになったのである。議事録を取る係は、ただ記録するだけの人ではない。会議を前に進める役も担っているのだと、今は思う。",
+    "tr": {
+      "zh": "进公司第二年，我成了部门会议上做会议记录的人。这份工作是记录会议内容，之后发给所有人。一开始，我尽量把发言原样记下来。我怕漏听，连从电脑屏幕上抬起头的空都没有。可是，读了我做好的会议记录的科长对我说：“这样根本看不出决定了什么。”\n的确，重读一遍发现，谁说了什么写得很细，可结论、下一步谁做什么，哪里都没写。我拼命记录话语，却没有跟上讨论的走向。\n从那以后，我改变了写法。不再把发言全部写下来，而是每个议题只写三点：决定了的事、没决定的事、下次会议前谁做什么。为此，必须一边想着话题朝哪里发展一边听。眼看结论还模糊就要转到下一个话题时，我也开始确认：“刚才这件事，就由木村先生在下周之前调查，可以吗？”\n不可思议的是，这样做着做着，会议本身变短了。因为决定了和没决定的事当场就清楚了，同样的话就不用反复说了。做会议记录的人不只是记录的人。现在我认为，他也承担着推动会议前进的角色。",
+      "en": "In my second year at the company, I was made the minute-taker for our department's meetings: the job of recording what is said and later distributing it to everyone. At first I tried to write down every remark as it was said. Afraid of missing something, I couldn't even look up from my computer screen. But my section chief, after reading the finished minutes, told me, 'With this, I can't tell what was decided.'\nIndeed, reading them again, I saw that who said what was written in detail, but neither the conclusions nor who would do what next appeared anywhere. I had been so desperate to record words that I hadn't followed the flow of the discussion.\nAfter that I changed how I wrote. I stopped writing every remark and, for each agenda item, wrote only three things: what was decided, what wasn't, and who would do what by the next meeting. To do that, I had to listen while thinking about where the discussion was heading. When it looked as if we'd move on with a conclusion still vague, I began checking: 'On this point, is it agreed that Mr Kimura will look into it by next week?'\nStrangely, as I did this, the meetings themselves got shorter. Because what was and wasn't decided became clear on the spot, we no longer had to go over the same ground again and again. The minute-taker is not just someone who records. I now think they also play a part in moving the meeting forward."
+    },
+    "questions": [
+      {
+        "q": "課長に「これでは何が決まったのか分からない」と言われたのはなぜか。",
+        "tr": {
+          "zh": "为什么被科长说「これでは何が決まったのか分からない」？",
+          "en": "Why did the section manager say 「これでは何が決まったのか分からない」?"
+        },
+        "options": [
+          "発言を全部書いたので、議事録が長くなりすぎていたから。",
+          "誰がどの発言をしたのかが、議事録に書かれていなかったから。",
+          "会議が終わってから、議事録を配るまでに時間がかかったから。",
+          "発言は細かく記録してあったが、結論が書かれていなかったから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「誰が何を言ったかは細かく書いてあるのに、結論も、次に誰が何をするのかも、どこにも書かれていなかった」。\n推理：紧接着科长的话，作者重读后发现了原因：发言记得很细，却没有结论。「〜のに」前后的对比正是选项的两半。",
+          "en": "Evidence: 「誰が何を言ったかは細かく書いてあるのに、結論も、次に誰が何をするのかも、どこにも書かれていなかった」.\nReasoning: Right after the chief's remark, the writer rereads and finds why: remarks in detail, no conclusions. The two sides of 「〜のに」 are the option's two halves."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说记录太长，问题在于没写结论。",
+            "en": "Length isn't the complaint; the missing conclusions are."
+          },
+          {
+            "zh": "文中说「誰が何を言ったかは細かく書いてある」，恰恰写了。",
+            "en": "「誰が何を言ったかは細かく書いてある」: that part was there."
+          },
+          {
+            "zh": "文中没有提到分发得晚，科长批评的是内容。",
+            "en": "Late distribution isn't mentioned; the chief criticised the content."
+          },
+          null
+        ]
+      },
+      {
+        "q": "書き方を変えてから、筆者は会議をどのように聞くようになったか。",
+        "tr": {
+          "zh": "改变写法之后，作者开始怎样听会议？",
+          "en": "After changing the way of writing, how did the writer start listening in meetings?"
+        },
+        "options": [
+          "話がどこに向かっているのかを考えながら聞くようになった。",
+          "発言を聞き漏らさないように、画面を見ながら聞くようになった。",
+          "自分の意見を言うために、他の人の話をよく聞くようになった。",
+          "課長が何を言うかに、特に注意しながら聞くようになった。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「そのためには、話がどこに向かっているのかを考えながら聞かなければならない」。\n推理：新写法只记「決まったこと、決まらなかったこと、誰が何をするか」三点，「そのためには」说明为此要一边想讨论的方向一边听。",
+          "en": "Evidence: 「そのためには、話がどこに向かっているのかを考えながら聞かなければならない」.\nReasoning: The new method records only the three items; 「そのためには」 says this requires listening while tracking where the talk is going."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "这是改写法以前的做法：「聞き漏らしてはいけないと思い、パソコンの画面から顔を上げる余裕もなかった」。",
+            "en": "That was the old way: 「聞き漏らしてはいけないと思い、パソコンの画面から顔を上げる余裕もなかった」."
+          },
+          {
+            "zh": "作者开口是为了「確認」结论和分工，不是发表自己的意见。",
+            "en": "The writer speaks up to 「確認」 decisions, not to give opinions."
+          },
+          {
+            "zh": "文中没有说特别注意科长的发言，而是关注整个讨论的方向。",
+            "en": "Nothing about focusing on the chief; the writer follows the whole discussion."
+          }
+        ]
+      },
+      {
+        "q": "議事録を取る係について、筆者はどのように考えているか。",
+        "tr": {
+          "zh": "关于做会议记录的工作，作者是怎么想的？",
+          "en": "What does the writer think about the job of taking the minutes?"
+        },
+        "options": [
+          "発言をそのまま記録することが、最も大切な仕事である。",
+          "会議を短くするために、議題の数を減らす役目がある。",
+          "記録するだけでなく、会議を進めることにも関わっている。",
+          "経験のある社員が担当しないと、うまくいかない仕事である。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「議事録を取る係は、ただ記録するだけの人ではない。会議を前に進める役も担っているのだと、今は思う」。\n推理：结尾「ただ〜だけではない」「〜も担っている」就是选项的「記録するだけでなく、…にも関わっている」。",
+          "en": "Evidence: 「議事録を取る係は、ただ記録するだけの人ではない。会議を前に進める役も担っているのだと、今は思う」.\nReasoning: The closing 「ただ〜だけではない」 and 「〜も担っている」 match the option's 「記録するだけでなく、…にも関わっている」."
+        },
+        "wrong": [
+          {
+            "zh": "原样记录发言是作者一开始的做法，正是被科长批评的。",
+            "en": "Recording remarks verbatim was the writer's first approach, the one criticised."
+          },
+          {
+            "zh": "会议变短是因为结论当场明确、「同じ話を何度も繰り返さずに済む」，不是减少议题。",
+            "en": "Meetings got shorter because things were settled on the spot (「同じ話を何度も繰り返さずに済む」), not because items were cut."
+          },
+          null,
+          {
+            "zh": "作者自己入职第二年就担任这个工作，文中没有说必须有经验。",
+            "en": "The writer did it in their second year; experience isn't said to be required."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-313",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "一人で焼き肉店やカラオケに行く人が増えているという。以前なら、一人で焼き肉を食べている姿は、寂しい人と見られがちだった。ところが最近では、一人用の席や一人前から注文できるメニューを用意する店が増え、「一人で楽しむ」ことが、ごく普通の過ごし方として受け入れられつつある。\nその背景には、働き方や暮らし方の変化があるのだろう。仕事の終わる時間は人によってばらばらで、友人と予定を合わせるのは簡単ではない。また、一人暮らしの人も年々増えている。誰かを誘って断られたらどうしようと気をつかうより、行きたいときに行きたい店へ一人で行くほうが気楽だと感じる人が多いのは、自然なことだ。\n私自身も、最近は一人で映画を見に行くことが多い。見たい作品を選ぶのにも、見た後の感想にも、誰にも遠慮しなくていい。終わった後、一人で静かに余韻にひたる時間も好きだ。\nただ、一人の楽しみに慣れすぎることには、少し不安もある。誰かと一緒に出かけると、自分では選ばない店に連れて行かれたり、思いがけない意見を聞かされたりする。面倒に感じることもあるが、そこから新しい好みが生まれることも多い。一人の気楽さは大切にしながらも、ときには人に合わせてみる。そのくらいのバランスがちょうどいいのではないかと思う。",
+    "tr": {
+      "zh": "据说一个人去烤肉店或卡拉OK的人越来越多。以前，一个人吃烤肉的样子往往会被看作是寂寞的人。可是最近，准备了单人座位和可以点一人份菜单的店越来越多，“一个人享受”正逐渐被接受为一种非常普通的度过时间的方式。\n其背景大概是工作方式和生活方式的变化。下班时间因人而异，和朋友约时间并不容易。另外，独居的人也逐年增加。与其担心约了别人被拒绝怎么办，不如想去的时候一个人去想去的店更轻松——很多人这样觉得，也是很自然的。\n我自己最近也常常一个人去看电影。选想看的片子也好，看完后的感想也好，都不用顾忌任何人。看完后一个人静静地沉浸在余韵中的时间我也喜欢。\n不过，对于过于习惯一个人的乐趣，我也有些不安。和别人一起出去，会被带到自己不会选的店，或者听到意想不到的意见。有时会觉得麻烦，但新的喜好也常常从中产生。在珍惜一个人的轻松的同时，偶尔也试着配合别人。我觉得这样的平衡正好。",
+      "en": "More people, it seems, are going to yakiniku restaurants or karaoke on their own. In the past, someone eating yakiniku alone tended to be seen as lonely. Recently, though, more places offer single seats and menus you can order from in single portions, and 'enjoying things alone' is coming to be accepted as a perfectly ordinary way to spend time.\nBehind this, presumably, are changes in how we work and live. People finish work at all different times, and fitting plans around friends isn't easy. The number of people living alone is also rising year by year. It's natural that many feel it easier to go alone to the place they want when they want than to fret over what to do if someone turns them down.\nI myself often go to films alone these days. Neither in choosing what to see nor in my impressions afterwards do I have to defer to anyone. I also like the time afterwards, quietly savouring the afterglow by myself.\nStill, I feel a little uneasy about getting too used to solitary pleasures. When you go out with someone, you get taken to places you'd never choose yourself and hear opinions you didn't expect. It can feel like a nuisance, but new tastes often come from it. Valuing the ease of being alone while sometimes going along with others — I think that kind of balance is about right."
+    },
+    "questions": [
+      {
+        "q": "一人で楽しむ人が増えている背景として、筆者が述べているのはどれか。",
+        "tr": {
+          "zh": "作为独自享乐的人越来越多的背景，作者提到的是哪一项？",
+          "en": "Which of the following does the writer give as the background to more people enjoying things alone?"
+        },
+        "options": [
+          "一人で食事をするほうが、健康によいと考えられるようになったこと",
+          "友人と予定を合わせにくく、一人で暮らす人も増えていること",
+          "店が、二人以上で来る客をあまり歓迎しなくなってきたこと",
+          "一人で利用するほうが、料金が安く設定されていること"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「仕事の終わる時間は人によってばらばらで、友人と予定を合わせるのは簡単ではない。また、一人暮らしの人も年々増えている」。\n推理：「その背景には」之后列出两点：下班时间不同、难以约朋友；独居者增加。选项把这两点合在一起。",
+          "en": "Evidence: 「仕事の終わる時間は人によってばらばらで、友人と予定を合わせるのは簡単ではない。また、一人暮らしの人も年々増えている」.\nReasoning: After 「その背景には」 come two points: schedules that don't match and more people living alone. The option combines them."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有提到健康，背景是工作方式和生活方式的变化。",
+            "en": "Health isn't mentioned; the background is changes in work and living."
+          },
+          null,
+          {
+            "zh": "店家是增加了单人座位和一人份菜单，并没有不欢迎多人客。",
+            "en": "Shops added single seats and portions; they didn't turn groups away."
+          },
+          {
+            "zh": "文中没有比较价格。",
+            "en": "Prices aren't compared anywhere."
+          }
+        ]
+      },
+      {
+        "q": "筆者が一人で映画を見に行くことが多いのはなぜか。",
+        "tr": {
+          "zh": "作者为什么经常一个人去看电影？",
+          "en": "Why does the writer often go to the cinema alone?"
+        },
+        "options": [
+          "一人用の席は、料金が安くて見やすいから。",
+          "友人を誘っても、いつも断られてしまうから。",
+          "一人で見たほうが、内容がよく理解できるから。",
+          "作品選びや感想で、人に遠慮しなくていいから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「見たい作品を選ぶのにも、見た後の感想にも、誰にも遠慮しなくていい」。\n推理：作者谈自己一个人看电影的好处：选片和感想都不用顾忌别人。「遠慮しなくていい」与选项一致。",
+          "en": "Evidence: 「見たい作品を選ぶのにも、見た後の感想にも、誰にも遠慮しなくていい」.\nReasoning: The writer's reason: no need to defer to anyone in choosing or reacting. 「遠慮しなくていい」 matches the option."
+        },
+        "wrong": [
+          {
+            "zh": "单人座位是第一段讲餐厅的事，作者没有谈电影票价。",
+            "en": "Single seats are about restaurants in paragraph 1; film prices aren't discussed."
+          },
+          {
+            "zh": "「断られたらどうしよう」是一般人的顾虑，作者没说自己总被拒绝。",
+            "en": "「断られたらどうしよう」 is people's general worry; the writer never says they're always refused."
+          },
+          {
+            "zh": "文中没有说一个人看更能理解内容，作者喜欢的是不用顾忌和余韵。",
+            "en": "Understanding better isn't claimed; the writer likes not deferring and the afterglow."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "哪一项符合作者的想法？",
+          "en": "Which of the following matches the writer's view?"
+        },
+        "options": [
+          "一人の気楽さを大切にしつつ、ときには人と出かけるのがよい。",
+          "一人で楽しむことに慣れると、周りから寂しい人と思われる。",
+          "人と出かけるのは面倒なので、できるだけ一人で過ごしたい。",
+          "新しい好みを見つけるには、一人で色々な店に行くべきだ。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「一人の気楽さは大切にしながらも、ときには人に合わせてみる。そのくらいのバランスがちょうどいいのではないかと思う」。\n推理：最后一段「ただ」转折后给出结论：珍惜一个人的轻松，偶尔也配合别人。选项是这句的改写。",
+          "en": "Evidence: 「一人の気楽さは大切にしながらも、ときには人に合わせてみる。そのくらいのバランスがちょうどいいのではないかと思う」.\nReasoning: After 「ただ」 in the last paragraph comes the conclusion: value solitude but sometimes go along with others."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "被看作寂寞是「以前なら」的看法，现在已经变成普通的方式。",
+            "en": "Being seen as lonely was the view 「以前なら」; it's now ordinary."
+          },
+          {
+            "zh": "作者承认有时麻烦，但认为「新しい好みが生まれることも多い」，主张偶尔和人一起。",
+            "en": "The writer admits it's a nuisance but says 「新しい好みが生まれることも多い」, so recommends going with others sometimes."
+          },
+          {
+            "zh": "新的喜好是在和别人一起出去时产生的，不是一个人去。",
+            "en": "New tastes come from going out with others, not alone."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-314",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "四十歳を過ぎて、ピアノを習い始めた。子どものころから弾いてみたいと思っていたが、なかなかきっかけがなかったのだ。近所の教室には、私のような大人の生徒も何人かいると聞き、思い切って申し込んだ。\n始めてみて、まず思い知らされたのは、上達の遅さである。右手と左手が別々の動きをするというだけで、頭が混乱する。先生のお手本を聞いて、自分にも弾けそうだと思っても、指が全く思いどおりに動かない。発表会で、私より後に始めた小学生が、すらすらと曲を弾くのを見たときには、正直、落ち込んだ。\nしかし、ある日、先生にこう言われた。「大人の方は、すぐに上手に弾こうとしすぎるんです。子どもは、間違えても気にせずに、何度でも弾いて楽しんでいますよ」。言われてみれば、私は練習のたびに、間違えずに弾けたかどうかばかり気にしていた。うまく弾けない自分にいらいらして、楽しむことを忘れていたのである。\nそれからは、練習の目標を変えることにした。一曲を完璧に弾くことではなく、昨日より一小節でも多く弾けるようになることを目指す。そう決めると、毎日の練習が少しずつ楽しみになってきた。相変わらず上達は遅いが、それでかまわない。誰かと競うために始めたわけではないのだから。",
+    "tr": {
+      "zh": "过了四十岁，我开始学钢琴。从小就想弹弹看，但一直没有契机。听说附近的琴行里也有几个像我这样的成年学生，我便下决心报了名。\n开始以后，首先让我深切体会到的是进步之慢。光是左右手做不同的动作，脑子就乱了。听了老师的示范，觉得自己也能弹，手指却完全不听使唤。在汇报演出上，看到比我晚开始的小学生流畅地弹奏曲子时，说实话，我很沮丧。\n但是有一天，老师对我说：“大人总是太想马上弹好了。孩子们即使弹错了也不在意，弹多少遍都很开心。”经她这么一说，我才发现自己每次练习都只在意有没有弹错。我对弹不好的自己感到烦躁，忘记了享受。\n从那以后，我决定改变练习的目标。不是把一首曲子弹得完美，而是争取比昨天多弹好哪怕一小节。这样决定之后，每天的练习渐渐成了一种乐趣。进步依旧很慢，但这没关系。毕竟我并不是为了和谁比赛才开始的。",
+      "en": "After turning forty, I started learning the piano. I'd wanted to try playing since I was a child but had never found the occasion. Hearing that the school nearby had several adult students like me, I took the plunge and signed up.\nOnce I began, the first thing brought home to me was how slowly I improved. Just having my right and left hands move differently threw my head into confusion. I'd listen to my teacher's demonstration and think I could play it too, but my fingers wouldn't move as I wanted at all. At a recital, when I saw a primary-school child who had started after me play a piece fluently, I honestly felt down.\nBut one day my teacher told me, 'Adults try too hard to play well straight away. Children don't mind mistakes; they play over and over and enjoy it.' Now that she said it, I realised that every time I practised I cared only about whether I'd played without mistakes. Irritated with myself for playing badly, I had forgotten to enjoy it.\nAfter that I decided to change the goal of my practice. Not to play a piece perfectly, but to be able to play even one bar more than yesterday. Once I'd decided that, daily practice gradually became something to look forward to. I still improve slowly, but that's fine. After all, I didn't start in order to compete with anyone."
+    },
+    "questions": [
+      {
+        "q": "筆者が「落ち込んだ」のはなぜか。",
+        "tr": {
+          "zh": "作者为什么「落ち込んだ」？",
+          "en": "Why did the writer feel 「落ち込んだ」?"
+        },
+        "options": [
+          "自分より後に始めた子どもが、上手に弾くのを見たから。",
+          "発表会で、練習した曲を間違えて弾いてしまったから。",
+          "先生から、上達が遅すぎると何度も注意されたから。",
+          "大人の生徒は自分しかいないことが、分かったから。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「発表会で、私より後に始めた小学生が、すらすらと曲を弾くのを見たときには、正直、落ち込んだ」。\n推理：「落ち込んだ」的直接原因就在同一句：比自己晚开始的小学生弹得很流畅。「すらすらと」＝选项的「上手に」。",
+          "en": "Evidence: 「発表会で、私より後に始めた小学生が、すらすらと曲を弾くのを見たときには、正直、落ち込んだ」.\nReasoning: The cause is in the same sentence: a child who started later played fluently. 「すらすらと」 = 「上手に」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有说作者在汇报演出上弹错，让他沮丧的是看到小学生弹得好。",
+            "en": "The writer doesn't say they made mistakes at the recital; what upset them was the child's playing."
+          },
+          {
+            "zh": "老师说的是大人「すぐに上手に弾こうとしすぎる」，并没有批评进步慢。",
+            "en": "The teacher said adults 「すぐに上手に弾こうとしすぎる」, not that the writer was too slow."
+          },
+          {
+            "zh": "文中说教室里「大人の生徒も何人かいる」。",
+            "en": "The school has 「大人の生徒も何人かいる」."
+          }
+        ]
+      },
+      {
+        "q": "先生の言葉を聞いて、筆者はどのようなことに気づいたか。",
+        "tr": {
+          "zh": "听了老师的话，作者意识到了什么？",
+          "en": "What did the writer realise after hearing the teacher's words?"
+        },
+        "options": [
+          "子どもと同じように、毎日長い時間練習する必要があること",
+          "右手と左手を、別々に練習したほうが早く上達すること",
+          "間違えないことばかり気にして、楽しむのを忘れていたこと",
+          "大人のほうが子どもより、曲を理解する力があること"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「私は練習のたびに、間違えずに弾けたかどうかばかり気にしていた。…楽しむことを忘れていたのである」。\n推理：「言われてみれば」引出老师的话让作者意识到的事：只在意是否弹错，忘了享受。与选项一致。",
+          "en": "Evidence: 「私は練習のたびに、間違えずに弾けたかどうかばかり気にしていた。…楽しむことを忘れていたのである」.\nReasoning: 「言われてみれば」 introduces what the teacher's words made the writer see: obsessing over mistakes and forgetting to enjoy."
+        },
+        "wrong": [
+          {
+            "zh": "老师说孩子「何度でも弾いて楽しんで」，重点是享受，不是练习时间长。",
+            "en": "The teacher's point about children is enjoyment (「楽しんで」), not long hours."
+          },
+          {
+            "zh": "左右手的困难是第二段的事，和老师的话无关。",
+            "en": "Hand coordination is from paragraph 2, unrelated to the teacher's words."
+          },
+          null,
+          {
+            "zh": "文中没有比较大人和孩子理解曲子的能力。",
+            "en": "Adults' and children's understanding of music isn't compared."
+          }
+        ]
+      },
+      {
+        "q": "筆者は今、ピアノの練習についてどう考えているか。",
+        "tr": {
+          "zh": "作者现在对练钢琴是怎么想的？",
+          "en": "How does the writer now think about piano practice?"
+        },
+        "options": [
+          "一曲を完璧に弾けるようになるまで、同じ曲を続けたい。",
+          "小学生に負けないように、もっと早く上達したい。",
+          "上達が遅いので、教室や先生を変えることも考えたい。",
+          "少しずつでも進歩できれば、上達が遅くてもかまわない。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「昨日より一小節でも多く弾けるようになることを目指す」；「相変わらず上達は遅いが、それでかまわない」。\n推理：作者把目标改为每天多弹好一小节，并接受进步慢。选项「少しずつでも進歩できれば」对应「一小節でも多く」。",
+          "en": "Evidence: 「昨日より一小節でも多く弾けるようになることを目指す」; 「相変わらず上達は遅いが、それでかまわない」.\nReasoning: The goal is now one more bar a day, and slow progress is accepted. 「少しずつでも進歩できれば」 matches 「一小節でも多く」."
+        },
+        "wrong": [
+          {
+            "zh": "作者明确说目标「一曲を完璧に弾くことではなく」。",
+            "en": "The goal is explicitly 「一曲を完璧に弾くことではなく」."
+          },
+          {
+            "zh": "作者说「誰かと競うために始めたわけではない」。",
+            "en": "The writer says 「誰かと競うために始めたわけではない」."
+          },
+          {
+            "zh": "文中没有考虑换老师，反而是老师的话让作者改变了想法。",
+            "en": "Changing teachers isn't considered; the teacher's words helped the writer."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-315",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "新しくできたパン屋の前に、毎朝長い行列ができている。先日、私も並んでみた。三十分待って買ったパンは確かにおいしかったが、近所の別の店のパンと比べて、それほど違うとは思えなかった。それなのに、私はなぜか満足していた。\n心理学では、人は他の多くの人が選んでいるものを、よいものだと判断しやすいと言われる。自分で一つ一つ比べて選ぶのは手間がかかるので、行列を「この店なら間違いない」という目印として使うのだ。さらに、長い時間待ったという事実そのものが、商品の価値を高く感じさせるという。三十分も並んだのだからおいしいはずだ、いや、おいしくなければ困る、という気持ちが働くのである。私が満足していたのも、そのためかもしれない。\nこうした心理を利用して、わざと行列ができるようにしている店もあると聞く。例えば、注文を受けてから一つずつ作る、店内の席を少なくする、といった方法だ。もちろん、それがすべて悪いわけではない。行列が話題になれば、多くの人が店を知るきっかけにもなる。\nただ、行列を見かけたとき、自分が本当にその店のものを食べたいのか、それとも行列そのものに引きつけられているのかは、一度考えてみてもいいのではないだろうか。待つ時間も、使えるお金も限られている。その使い道は、他人の判断ではなく、自分の舌で決めたいものだ。",
+    "tr": {
+      "zh": "新开的面包店门前，每天早上都排着长队。前几天，我也去排了一下。等了三十分钟买到的面包确实好吃，但和附近另一家店的面包比，我并不觉得有多大差别。尽管如此，我不知为何很满足。\n心理学上说，人容易把其他很多人选择的东西判断为好东西。自己一个个比较着选很费工夫，所以把排队当作“这家店肯定没错”的标志。而且，据说等了很长时间这一事实本身，就会让人觉得商品的价值更高。会产生这样的心理：排了三十分钟队，应该好吃——不，不好吃可就麻烦了。我之所以满足，也许也是因为这个。\n听说也有店利用这种心理，故意让人排队。比如，接到订单后一个个现做，减少店内座位等方法。当然，这并不全是坏事。排队成为话题的话，也会成为很多人知道这家店的契机。\n不过，看到排队时，不妨想一想：自己是真的想吃那家店的东西，还是被排队本身吸引了？等待的时间和能花的钱都是有限的。它们的用途，我希望不是靠别人的判断，而是用自己的舌头来决定。",
+      "en": "Every morning a long queue forms in front of a newly opened bakery. The other day I joined it too. The bread I bought after waiting thirty minutes was certainly good, but compared with bread from another shop nearby, I didn't think it was all that different. Even so, for some reason I was satisfied.\nIn psychology it is said that people readily judge something chosen by many others to be good. Comparing and choosing everything yourself takes effort, so we use a queue as a sign that 'this shop can't go wrong'. What's more, the very fact of having waited a long time reportedly makes a product feel more valuable. The feeling kicks in: I queued for thirty minutes, so it must be good — no, it had better be good. Perhaps that is why I was satisfied.\nI hear some shops exploit this psychology and deliberately create queues, for example by making items one at a time after taking the order, or by having few seats inside. Of course, that isn't all bad. If the queue becomes a talking point, it gives many people a chance to learn about the shop.\nStill, when you see a queue, it might be worth stopping to ask whether you really want to eat that shop's food or whether you are drawn by the queue itself. Our time for waiting and the money we can spend are both limited. I'd like to decide how to use them not by other people's judgement but with my own tongue."
+    },
+    "questions": [
+      {
+        "q": "「そのため」とは、どのようなことか。",
+        "tr": {
+          "zh": "「そのため」指的是什么？",
+          "en": "What does 「そのため」 refer to?"
+        },
+        "options": [
+          "そのパン屋のパンが、近所の店のパンより特においしかったこと",
+          "長い時間並んだことで、パンの価値を高く感じたこと",
+          "行列に並んでいる間に、他の客と楽しく話ができたこと",
+          "店の人が、注文を受けてから一つずつ作ってくれたこと"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「長い時間待ったという事実そのものが、商品の価値を高く感じさせるという。三十分も並んだのだからおいしいはずだ…という気持ちが働くのである」。\n推理：「そのため」紧接在这段心理说明之后，指的是“等了很久，所以觉得东西更有价值”，解释了作者为什么明明差别不大却很满足。",
+          "en": "Evidence: 「長い時間待ったという事実そのものが、商品の価値を高く感じさせるという。三十分も並んだのだからおいしいはずだ…という気持ちが働くのである」.\nReasoning: 「そのため」 follows this explanation directly: having waited long makes the item feel more valuable, which explains satisfaction despite little real difference."
+        },
+        "wrong": [
+          {
+            "zh": "作者说和附近的店比「それほど違うとは思えなかった」。",
+            "en": "The writer found it 「それほど違うとは思えなかった」 from the nearby shop's."
+          },
+          null,
+          {
+            "zh": "文中没有提到排队时和别人聊天。",
+            "en": "Chatting in the queue isn't mentioned."
+          },
+          {
+            "zh": "现做是第三段介绍的故意制造排队的方法，不是作者满足的原因。",
+            "en": "Made-to-order is a queue-making tactic in paragraph 3, not the reason for the writer's satisfaction."
+          }
+        ]
+      },
+      {
+        "q": "わざと行列ができるようにしている店について、筆者はどのように述べているか。",
+        "tr": {
+          "zh": "关于故意让人排队的店，作者是怎么说的？",
+          "en": "What does the writer say about shops that deliberately create queues?"
+        },
+        "options": [
+          "客の心理を利用しているので、なるべく利用しないほうがよい。",
+          "席を増やして、客をあまり待たせないようにするべきだ。",
+          "悪いことばかりではなく、店が知られるきっかけにもなる。",
+          "そのような店のパンは、たいていそれほどおいしくない。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「もちろん、それがすべて悪いわけではない。行列が話題になれば、多くの人が店を知るきっかけにもなる」。\n推理：「すべて悪いわけではない」是部分否定：不全是坏事；后面举出好处——让很多人知道这家店。选项与此一致。",
+          "en": "Evidence: 「もちろん、それがすべて悪いわけではない。行列が話題になれば、多くの人が店を知るきっかけにもなる」.\nReasoning: 「すべて悪いわけではない」 is a partial denial: not all bad; the upside follows — people get to know the shop."
+        },
+        "wrong": [
+          {
+            "zh": "作者说这「すべて悪いわけではない」，没有劝人别去。",
+            "en": "The writer says it's 「すべて悪いわけではない」 and doesn't tell readers to avoid such shops."
+          },
+          {
+            "zh": "减少座位只是举的例子，作者没有要求店家增加座位。",
+            "en": "Few seats is just an example; the writer doesn't demand more seats."
+          },
+          null,
+          {
+            "zh": "作者只说自己买的面包和别家差别不大，没有说这类店的面包大多不好吃。",
+            "en": "The writer only found their bread similar to another shop's; no claim that such shops' bread is usually bad."
+          }
+        ]
+      },
+      {
+        "q": "筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者最想说的是什么？",
+          "en": "What is the writer's main point?"
+        },
+        "options": [
+          "行列ができる店には、一度は並んでみる価値がある。",
+          "行列に並ぶ前に、本当に自分が食べたいのか考えたい。",
+          "行列ができないように、店は作り方を工夫するべきだ。",
+          "多くの人が選ぶ店を選べば、失敗することは少ない。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「自分が本当にその店のものを食べたいのか、それとも行列そのものに引きつけられているのかは、一度考えてみてもいいのではないだろうか」；「他人の判断ではなく、自分の舌で決めたい」。\n推理：最后一段「ただ」之后是主张：排队前想想自己是否真的想吃，用自己的舌头决定。",
+          "en": "Evidence: 「自分が本当にその店のものを食べたいのか、それとも行列そのものに引きつけられているのかは、一度考えてみてもいいのではないだろうか」; 「他人の判断ではなく、自分の舌で決めたい」.\nReasoning: After 「ただ」 comes the point: before queuing, ask whether you really want it, and decide with your own tongue."
+        },
+        "wrong": [
+          {
+            "zh": "作者自己排过一次，但结论是要想清楚再排，并不是推荐去排。",
+            "en": "The writer queued once, but the conclusion is to think first, not a recommendation to queue."
+          },
+          null,
+          {
+            "zh": "作者没有向店家提要求，话题是顾客自己的判断。",
+            "en": "The writer makes no demand of shops; the point is about customers' own judgement."
+          },
+          {
+            "zh": "“选多数人选的店”正是作者说的心理倾向，结论是要用「自分の舌」而不是「他人の判断」。",
+            "en": "Following the crowd is the tendency described; the conclusion favours 「自分の舌」 over 「他人の判断」."
+          }
+        ]
+      }
+    ]
+  }
+]

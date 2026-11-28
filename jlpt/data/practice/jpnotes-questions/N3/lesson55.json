@@ -1,0 +1,779 @@
+[
+  {
+    "id": "n3-l55-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「どうして部長は田中さんにだけあんなに厳しいんですか。」\nB「田中さんに期待している（　）、厳しくするんですよ。」",
+    "options": [
+      "からこそ",
+      "くせに",
+      "のに",
+      "ものの"
+    ],
+    "answer": 0,
+    "full": "A「どうして部長は田中さんにだけあんなに厳しいんですか。」 B「田中さんに期待しているからこそ、厳しくするんですよ。」",
+    "tr": {
+      "zh": "A：为什么部长只对田中那么严厉？ B：正因为对田中有期待，才对他严厉啊。",
+      "en": "A: Why is the manager so strict with Tanaka alone? B: It's precisely because he expects a lot of Tanaka that he's strict with him."
+    },
+    "why": {
+      "zh": "线索：A问「どうして」，B要说原因；而且“期待”和“严厉”乍看相反，B在强调这正是原因。\n规则：普通形（「期待している」）＋「からこそ」＝“正因为……才……”，比「から」更强调就是这个原因；像这样理由和结果乍看不搭时很常用。",
+      "en": "Clue: A asks 「どうして」, so B gives a reason — and since \"expecting a lot\" and \"being strict\" look like opposites, B stresses that one is exactly the cause of the other.\nRule: plain form (「期待している」) ＋ 「からこそ」 = \"precisely because…\", stronger than 「から」; common when the reason and result seem not to match at first."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「くせに」是“明明……却……”，带责备语气，不是在回答原因。",
+        "en": "「くせに」 means \"even though…\" with blame; it doesn't give the reason A asked for."
+      },
+      {
+        "zh": "「のに」是“虽然……却……”的转折，回答不了“为什么”。",
+        "en": "「のに」 is a contrast (\"although…\"); it doesn't answer \"why\"."
+      },
+      {
+        "zh": "「ものの」是“虽然……但是”，表示转折，和问原因的对话对不上。",
+        "en": "「ものの」 means \"although\"; a concession doesn't answer a why-question."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#1"
+    ],
+    "difficulty": 2,
+    "stem": "本当の友達（　）、言いにくいこともはっきり言うのだ。",
+    "options": [
+      "だからこそ",
+      "だからといって",
+      "なのに",
+      "にしては"
+    ],
+    "answer": 0,
+    "full": "本当の友達だからこそ、言いにくいこともはっきり言うのだ。",
+    "tr": {
+      "zh": "正因为是真正的朋友，才会把难以开口的话也说清楚。",
+      "en": "It's precisely because we're real friends that I say even the hard things plainly."
+    },
+    "why": {
+      "zh": "线索：「本当の友達」和后面「はっきり言う」是因果关系，句尾「のだ」在说明理由；空格前是名词。\n规则：名词＋「だからこそ」＝“正因为是……才……”，强调前面就是理由。名词和な形容词要先加「だ」：「友達だからこそ」。",
+      "en": "Clue: 「本当の友達」 and 「はっきり言う」 are cause and effect, and 「のだ」 at the end explains a reason; before the blank is a noun.\nRule: noun ＋ 「だからこそ」 = \"precisely because it's…\", stressing that this is the reason. Nouns and na-adjectives take 「だ」 first: 「友達だからこそ」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「だからといって」后面要接否定（不一定……），而句子是肯定的“会说清楚”。",
+        "en": "「だからといって」 needs a denial after it (\"doesn't mean…\"), but the sentence is positive."
+      },
+      {
+        "zh": "「なのに」是逆接，“是好朋友”和“说真话”不矛盾，句末「のだ」也是在说明原因。",
+        "en": "「なのに」 is \"even though\", but being real friends and speaking plainly don't clash; 「のだ」 explains a reason."
+      },
+      {
+        "zh": "「にしては」是“作为……来说出乎意料”，和“正因为是朋友”的意思不符。",
+        "en": "「にしては」 is \"surprisingly, for a…\", not \"precisely because\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-003",
+    "type": "narabe",
+    "refs": [
+      "lesson55#1"
+    ],
+    "difficulty": 2,
+    "stem": "何度も [_] [_] [★] [_] ある。",
+    "options": [
+      "から",
+      "今の私が",
+      "失敗した",
+      "こそ"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "何度も失敗したからこそ今の私がある。",
+    "tr": {
+      "zh": "正因为失败过很多次，才有了今天的我。",
+      "en": "It's precisely because I failed so many times that I am who I am today."
+    },
+    "why": {
+      "zh": "线索：「から」「こそ」合起来是「からこそ」（正因为）；句尾「ある」需要主语，「今の私が」正好接它：「今の私がある」（有了今天的我）。\n怎么排：「失敗した＋から＋こそ」是理由，「何度も」修饰「失敗した」；后半是「今の私が＋ある」。顺序：失敗した → から → こそ → 今の私が，★ 是「こそ」。\n容易错：写成「こそから」。「こそ」接在「から」后面，强调这个原因。",
+      "en": "Clue: 「から」 ＋ 「こそ」 make 「からこそ」 (precisely because); 「ある」 at the end needs a subject, and 「今の私が」 fits: 「今の私がある」 (the person I am today exists).\nOrder: 失敗した ＋ から ＋ こそ is the reason, with 「何度も」 describing 「失敗した」; the second half is 今の私が ＋ ある: 失敗した → から → こそ → 今の私が. The ★ is 「こそ」.\nTrap: Writing 「こそから」. 「こそ」 follows 「から」 to stress the reason."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l55-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#2"
+    ],
+    "difficulty": 2,
+    "stem": "このアパートは駅から近い（　）、部屋が狭くて暗い。",
+    "options": [
+      "ことは近いが",
+      "ことは近くて",
+      "ことも近いが",
+      "ことが近いが"
+    ],
+    "answer": 0,
+    "full": "このアパートは駅から近いことは近いが、部屋が狭くて暗い。",
+    "tr": {
+      "zh": "这间公寓离车站近是近，但房间又小又暗。",
+      "en": "This flat is close to the station, sure, but the rooms are small and dark."
+    },
+    "why": {
+      "zh": "线索：空格前是「近い」，后面「部屋が狭くて暗い」是缺点——先承认优点，再转到缺点。\n规则：「A ことは A が」＝“A是A，但……”：同一个词重复两次，中间用「ことは」，第二个后面接转折的「が／けど」。い形容词直接重复：「近いことは近いが」。",
+      "en": "Clue: Before the blank is 「近い」, and after it 「部屋が狭くて暗い」 is a drawback: first grant the good point, then turn to the bad.\nRule: 「A ことは A が」 = \"A, sure, but…\": the same word twice with 「ことは」 between, and the second followed by a contrastive 「が／けど」. An i-adjective repeats as is: 「近いことは近いが」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "这个格式后半要用转折的「が／けど」，「近くて」是て形，接不出“但是”。",
+        "en": "The pattern ends in a contrast 「が／けど」; the te-form 「近くて」 gives no \"but\"."
+      },
+      {
+        "zh": "格式是「ことは」，不是「ことも」。",
+        "en": "The pattern uses 「ことは」, not 「ことも」."
+      },
+      {
+        "zh": "格式是「ことは」，用「ことが」不成立。",
+        "en": "The pattern uses 「ことは」; 「ことが」 doesn't form it."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#2"
+    ],
+    "difficulty": 2,
+    "stem": "新しい店員は丁寧なことは（　）、仕事が遅い。",
+    "options": [
+      "丁寧だが",
+      "丁寧だから",
+      "丁寧なら",
+      "丁寧なので"
+    ],
+    "answer": 0,
+    "full": "新しい店員は丁寧なことは丁寧だが、仕事が遅い。",
+    "tr": {
+      "zh": "新来的店员礼貌是礼貌，但干活慢。",
+      "en": "The new shop assistant is polite, all right, but slow at the job."
+    },
+    "why": {
+      "zh": "线索：前面已经有「丁寧なことは」，后面「仕事が遅い」是缺点，需要转折。\n规则：な形容词用「Aなことは Aだが」：第一个带「な」修饰「こと」，第二个变成「だ」再接「が」，例如「有名なことは有名だが」。",
+      "en": "Clue: 「丁寧なことは」 is already there, and 「仕事が遅い」 after it is a drawback, so a contrast is needed.\nRule: With a na-adjective the pattern is 「Aなことは Aだが」: the first takes 「な」 to describe 「こと」, the second becomes 「だ」 plus 「が」, as in 「有名なことは有名だが」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「から」表示原因，“因为礼貌所以干活慢”说不通，「〜ことは〜」后面要接转折。",
+        "en": "「から」 gives a reason; \"polite, so slow\" doesn't follow, and 「〜ことは〜」 needs a \"but\"."
+      },
+      {
+        "zh": "「なら」是假设，店员礼貌是已知的事，后面也要接转折。",
+        "en": "「なら」 is \"if\", but the assistant is known to be polite, and a \"but\" must follow."
+      },
+      {
+        "zh": "「ので」也是原因，“因为礼貌所以慢”不合逻辑，缺少转折。",
+        "en": "「ので」 is also a reason; \"polite, so slow\" doesn't follow and there's no \"but\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-006",
+    "type": "narabe",
+    "refs": [
+      "lesson55#2"
+    ],
+    "difficulty": 2,
+    "stem": "このアプリは [★] [_] [_] [_] 、広告が多すぎる。",
+    "options": [
+      "便利だ",
+      "ことは",
+      "けれど",
+      "便利な"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "このアプリは便利なことは便利だけれど、広告が多すぎる。",
+    "tr": {
+      "zh": "这个应用方便是方便，但广告太多了。",
+      "en": "This app is handy, sure, but there are far too many ads."
+    },
+    "why": {
+      "zh": "线索：「便利な」「便利だ」重复出现，还有「ことは」「けれど」，就是「Aなことは Aだが」的格式（「が」换成「けれど」）。\n怎么排：带「な」的「便利な」修饰「こと」，放在前面；「便利だ」接转折的「けれど」，后面接缺点「広告が多すぎる」。顺序：便利な → ことは → 便利だ → けれど，★ 是「便利な」。\n容易错：把两个「便利」弄反，变成「便利だことは便利なけれど」。修饰「こと」要用「な」，接「けれど」要用「だ」。",
+      "en": "Clue: 「便利な」 and 「便利だ」 repeat, alongside 「ことは」 and 「けれど」: it's the 「Aなことは Aだが」 pattern with 「けれど」 for 「が」.\nOrder: 「便利な」, with 「な」, describes 「こと」 and comes first; 「便利だ」 takes the contrastive 「けれど」, followed by the drawback 「広告が多すぎる」: 便利な → ことは → 便利だ → けれど. The ★ is 「便利な」.\nTrap: Swapping the two, giving 「便利だことは便利なけれど」. Before 「こと」 it's 「な」; before 「けれど」 it's 「だ」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l55-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#3"
+    ],
+    "difficulty": 2,
+    "stem": "うちの会社の規則では、休みを取るときは一週間前までに上司に申請する（　）。",
+    "options": [
+      "ことになっている",
+      "ことにしている",
+      "ことがある",
+      "ような気がする"
+    ],
+    "answer": 0,
+    "full": "うちの会社の規則では、休みを取るときは一週間前までに上司に申請することになっている。",
+    "tr": {
+      "zh": "按我们公司的规定，请假要在一周前向上司申请。",
+      "en": "Under our company's rules, you have to apply to your boss a week before you take leave."
+    },
+    "why": {
+      "zh": "线索：句首「うちの会社の規則では」，说的是公司的规定，不是个人的想法。\n规则：辞书形或ない形（「申請する」「使わない」）＋「ことになっている」＝按规定、惯例或已定的安排要这样做，决定的是外部（学校、公司等）。",
+      "en": "Clue: The sentence opens with 「うちの会社の規則では」 — company rules, not a personal choice.\nRule: dictionary or ない-form (「申請する」, 「使わない」) ＋ 「ことになっている」 = this is what the rules, custom or an existing arrangement say; someone outside (a school, a company) decided it."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことにしている」是自己给自己定的习惯，和“公司规定”对不上。",
+        "en": "「ことにしている」 is a habit I set for myself; it clashes with \"the company's rules\"."
+      },
+      {
+        "zh": "「ことがある」是“有时会”，规定不会是“有时申请”。",
+        "en": "「ことがある」 means \"sometimes\"; a rule isn't something that happens now and then."
+      },
+      {
+        "zh": "「ような気がする」是模糊的感觉，和明确的规定矛盾。",
+        "en": "「ような気がする」 is a vague feeling, which contradicts a written rule."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#3"
+    ],
+    "difficulty": 2,
+    "stem": "来月から大阪の支店で働く（　）ので、今引っ越しの準備をしています。",
+    "options": [
+      "ことになっている",
+      "ことにしている",
+      "ことがある",
+      "ような気がする"
+    ],
+    "answer": 0,
+    "full": "来月から大阪の支店で働くことになっているので、今引っ越しの準備をしています。",
+    "tr": {
+      "zh": "下个月起要去大阪分店工作（已经定了），所以现在在准备搬家。",
+      "en": "I'm due to start at the Osaka branch next month, so I'm getting ready to move."
+    },
+    "why": {
+      "zh": "线索：「来月から」是将来的安排，后面「今引っ越しの準備をしています」说明这件事已经定了；调去哪个分店一般由公司决定。\n规则：「〜ことになっている」除了规则，也可以表示已经定好的预定安排（「来年東京に転勤することになっている」）。",
+      "en": "Clue: 「来月から」 is a future arrangement, and 「今引っ越しの準備をしています」 shows it's settled; which branch you work at is usually the company's call.\nRule: Besides rules, 「〜ことになっている」 can describe a plan that has been fixed (「来年東京に転勤することになっている」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことにしている」表示长期习惯，不用于“下个月起调去大阪”这种一次性的安排。",
+        "en": "「ことにしている」 is an ongoing habit, not a one-off arrangement like a transfer from next month."
+      },
+      {
+        "zh": "「ことがある」是“有时会”，和“下个月起”、为此搬家对不上。",
+        "en": "「ことがある」 means \"sometimes\"; it doesn't fit \"from next month\" or moving house for it."
+      },
+      {
+        "zh": "只是“总觉得”的话，不会为此开始准备搬家。",
+        "en": "Nobody starts packing to move on a mere hunch (「ような気がする」)."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-009",
+    "type": "narabe",
+    "refs": [
+      "lesson55#3"
+    ],
+    "difficulty": 1,
+    "stem": "この図書館では、館内で [_] [_] [★] [_] 。",
+    "options": [
+      "ことに",
+      "飲み物を",
+      "なっています",
+      "飲まない"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "この図書館では、館内で飲み物を飲まないことになっています。",
+    "tr": {
+      "zh": "这个图书馆规定馆内不能喝饮料。",
+      "en": "In this library, you're not supposed to drink anything inside."
+    },
+    "why": {
+      "zh": "线索：「ことに」「なっています」合起来是「ことになっている」（规定）；句首「この図書館では」说的是图书馆的规则。\n怎么排：「飲まない＋ことに＋なっています」连成一块，前面是ない形「飲まない」；宾语「飲み物を」放在「飲まない」前。顺序：飲み物を → 飲まない → ことに → なって います，★ 是「ことに」。\n容易错：把「飲み物を」放到「ことに」后面。「飲み物を」是「飲まない」的宾语，要贴在它前面。",
+      "en": "Clue: 「ことに」 ＋ 「なっています」 make 「ことになっている」 (it's the rule); 「この図書館では」 at the start is about the library's rules.\nOrder: 飲まない ＋ ことに ＋ なっています form one block, with the ない-form 「飲まない」 first; its object 「飲み物を」 goes in front of it: 飲み物を → 飲まない → ことに → なって います. The ★ is 「ことに」.\nTrap: Putting 「飲み物を」 after 「ことに」. 「飲み物を」 is the object of 「飲まない」 and sits right before it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l55-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#4"
+    ],
+    "difficulty": 2,
+    "stem": "あの人とはどこかで会った（　）けど、名前が思い出せない。",
+    "options": [
+      "ような気がする",
+      "ことにしている",
+      "ことになっている",
+      "はずがない"
+    ],
+    "answer": 0,
+    "full": "あの人とはどこかで会ったような気がするけど、名前が思い出せない。",
+    "tr": {
+      "zh": "总觉得在哪儿见过那个人，但想不起名字。",
+      "en": "I feel like I've met that person somewhere, but I can't remember their name."
+    },
+    "why": {
+      "zh": "线索：「どこかで」（在某个地方）说明记忆模糊，后面「名前が思い出せない」也说明拿不准。\n规则：普通形（「会った」「降る」）＋「ような気がする」＝“总觉得……”，表达说不清依据的主观感觉，比「と思う」更不确定。",
+      "en": "Clue: 「どこかで」 (somewhere) shows a hazy memory, and 「名前が思い出せない」 confirms the speaker isn't sure.\nRule: plain form (「会った」, 「降る」) ＋ 「ような気がする」 = \"I have a feeling…\", a subjective impression without clear grounds, vaguer than 「と思う」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことにしている」是自己的习惯，“见过”不是习惯。",
+        "en": "「ことにしている」 is a habit; having met someone isn't one."
+      },
+      {
+        "zh": "「ことになっている」是规定或安排，和“见过某人”无关。",
+        "en": "「ことになっている」 is a rule or arrangement; it has nothing to do with having met someone."
+      },
+      {
+        "zh": "「はずがない」是“不可能见过”，后面再说“想不起名字”就矛盾了。",
+        "en": "「はずがない」 says we can't have met — then \"I can't recall the name\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#4"
+    ],
+    "difficulty": 1,
+    "stem": "最近体が重い。少し太った（　）気がする。",
+    "options": [
+      "ような",
+      "ように",
+      "そうな",
+      "らしい"
+    ],
+    "answer": 0,
+    "full": "最近体が重い。少し太ったような気がする。",
+    "tr": {
+      "zh": "最近身体发沉，总觉得胖了一点。",
+      "en": "I've been feeling heavy lately. I have a feeling I've put on a bit of weight."
+    },
+    "why": {
+      "zh": "线索：空格后是名词「気」（「気がする」），空格要填能修饰名词的形式；前面是た形「太った」。\n规则：「〜ような気がする」是固定说法，「ような」是「ようだ」修饰名词的形式，接在普通形（「太った」）后。",
+      "en": "Clue: After the blank is the noun 「気」 (「気がする」), so the blank needs a noun-modifying form; before it is the た-form 「太った」.\nRule: 「〜ような気がする」 is a set expression; 「ような」 is the noun-modifying form of 「ようだ」, attached to the plain form (「太った」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ように」是副词形，不能修饰名词「気」。",
+        "en": "「ように」 is adverbial; it can't modify the noun 「気」."
+      },
+      {
+        "zh": "「た形＋そうだ」是传闻“听说”，不能变成「そうな」修饰「気」。",
+        "en": "After the ta-form 「そうだ」 is hearsay and has no 「そうな」 form to modify 「気」."
+      },
+      {
+        "zh": "「らしい」不能这样直接接「気がする」。",
+        "en": "「らしい」 doesn't combine with 「気がする」 like this."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-012",
+    "type": "narabe",
+    "refs": [
+      "lesson55#4"
+    ],
+    "difficulty": 1,
+    "stem": "なんだか大事なことを [_] [_] [★] [_] 。",
+    "options": [
+      "気が",
+      "忘れている",
+      "する",
+      "ような"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "なんだか大事なことを忘れているような気がする。",
+    "tr": {
+      "zh": "总觉得忘了什么重要的事。",
+      "en": "I have a feeling I've forgotten something important."
+    },
+    "why": {
+      "zh": "线索：「なんだか」（不知为什么、总觉得）提示主观的模糊感觉；「ような」「気が」「する」合起来是「ような気がする」。\n怎么排：「ような＋気が＋する」是固定的一块，前面接普通形「忘れている」；「大事なことを」是「忘れている」的宾语。顺序：忘れて いる → ような → 気が → する，★ 是「気が」。\n容易错：把「ような」放到「気が」后面。「ような」修饰名词「気」，要放在它前面：「〜ような気」。",
+      "en": "Clue: 「なんだか」 (somehow) signals a vague, subjective feeling; 「ような」, 「気が」 and 「する」 make 「ような気がする」.\nOrder: ような ＋ 気が ＋ する is a fixed block, preceded by the plain form 「忘れている」, whose object is 「大事なことを」: 忘れて いる → ような → 気が → する. The ★ is 「気が」.\nTrap: Putting 「ような」 after 「気が」. 「ような」 describes the noun 「気」, so it comes before it: 「〜ような気」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l55-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#5"
+    ],
+    "difficulty": 1,
+    "stem": "値段が高い物が必ずしも質がいい（　）。",
+    "options": [
+      "とは限らない",
+      "に違いない",
+      "に決まっている",
+      "はずだ"
+    ],
+    "answer": 0,
+    "full": "値段が高い物が必ずしも質がいいとは限らない。",
+    "tr": {
+      "zh": "价格贵的东西质量未必好。",
+      "en": "Expensive things aren't necessarily good quality."
+    },
+    "why": {
+      "zh": "线索：句中有「必ずしも」（未必），它后面一般要接否定的说法。\n规则：普通形＋「とは限らない」＝“未必……”“不一定……”，否定“百分之百都是这样”的看法，常和「必ずしも」一起用。",
+      "en": "Clue: The sentence contains 「必ずしも」 (not necessarily), which normally needs a negative ending.\nRule: plain form ＋ 「とは限らない」 = \"not necessarily…\", denying that something is true 100% of the time; often paired with 「必ずしも」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に違いない」是“一定是”，和要求否定的「必ずしも」不搭。",
+        "en": "「に違いない」 (must be) is positive; 「必ずしも」 needs a negative."
+      },
+      {
+        "zh": "「に決まっている」是“肯定是”，和「必ずしも」矛盾。",
+        "en": "「に決まっている」 (of course it is) contradicts 「必ずしも」."
+      },
+      {
+        "zh": "「はずだ」是肯定的推测，「必ずしも」后面不能接肯定。",
+        "en": "「はずだ」 is a positive expectation; 「必ずしも」 can't take a positive."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#5"
+    ],
+    "difficulty": 2,
+    "stem": "日本人だ（　）、敬語が上手に使えるとは限らない。",
+    "options": [
+      "からといって",
+      "からこそ",
+      "おかげで",
+      "ものの"
+    ],
+    "answer": 0,
+    "full": "日本人だからといって、敬語が上手に使えるとは限らない。",
+    "tr": {
+      "zh": "不能因为是日本人，就一定会用好敬语。",
+      "en": "Being Japanese doesn't necessarily mean you can use keigo well."
+    },
+    "why": {
+      "zh": "线索：句尾是「とは限らない」（未必），前面要说一个“人们以为会带来这个结果”的理由。\n规则：普通形（名词加「だ」）＋「からといって」＝“虽说……（也不能因此就……）”，后面常接「とは限らない」「わけではない」等否定。",
+      "en": "Clue: The sentence ends in 「とは限らない」 (not necessarily), so the blank gives a reason people might assume leads to the result.\nRule: plain form (a noun takes 「だ」) ＋ 「からといって」 = \"just because…\" (it doesn't follow that…), usually followed by a negative such as 「とは限らない」 or 「わけではない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「からこそ」是“正因为……才”，强调理由，和后面的“未必”矛盾。",
+        "en": "「からこそ」 stresses a reason (\"precisely because\"), which clashes with \"not necessarily\"."
+      },
+      {
+        "zh": "「おかげで」是“多亏”，后面要接已经出现的好结果，这里不是。",
+        "en": "「おかげで」 (thanks to) needs a good result that happened; there isn't one here."
+      },
+      {
+        "zh": "「ものの」前面名词要说「日本人であるものの」，「日本人だものの」不成立。",
+        "en": "With a noun 「ものの」 needs 「である」; 「日本人だものの」 isn't a form."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-015",
+    "type": "narabe",
+    "refs": [
+      "lesson55#5"
+    ],
+    "difficulty": 2,
+    "stem": "有名な大学を出た [_] [_] [★] [_] 限らない。",
+    "options": [
+      "できる",
+      "仕事が",
+      "とは",
+      "人が"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "有名な大学を出た人が仕事ができるとは限らない。",
+    "tr": {
+      "zh": "名牌大学毕业的人未必能干。",
+      "en": "People from a famous university aren't necessarily good at their jobs."
+    },
+    "why": {
+      "zh": "线索：句尾「限らない」前要接「とは」；「出た」是动词过去式，后面要接名词，「人が」正好接它。\n怎么排：「有名な大学を出た」修饰「人」，「人が」是主语；「仕事が＋できる」（能干）是一块，后面接「とは限らない」。顺序：人が → 仕事が → できる → とは，★ 是「できる」。\n容易错：把「仕事が」放在「人が」前面。「出た」要直接修饰「人」，「仕事が」要紧挨「できる」。",
+      "en": "Clue: 「限らない」 at the end needs 「とは」 before it; 「出た」 is a past-tense verb that needs a noun after it, and 「人が」 fits.\nOrder: 「有名な大学を出た」 describes 「人」, and 「人が」 is the subject; 仕事が ＋ できる (good at the job) is one block, followed by 「とは限らない」: 人が → 仕事が → できる → とは. The ★ is 「できる」.\nTrap: Putting 「仕事が」 before 「人が」. 「出た」 must describe 「人」 directly, and 「仕事が」 belongs right before 「できる」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l55-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#6"
+    ],
+    "difficulty": 1,
+    "stem": "今日は道が混むと思って、早めに家を出た。（　）、道はすいていて、一時間も早く着いてしまった。",
+    "options": [
+      "ところが",
+      "だから",
+      "それに",
+      "そこで"
+    ],
+    "answer": 0,
+    "full": "今日は道が混むと思って、早めに家を出た。ところが、道はすいていて、一時間も早く着いてしまった。",
+    "tr": {
+      "zh": "我以为今天路上会堵，就早早出了门。结果路上很空，早到了整整一个小时。",
+      "en": "I thought the roads would be busy today, so I left early. But they were empty, and I got there a whole hour early."
+    },
+    "why": {
+      "zh": "线索：前句「道が混むと思って」是预想，后句「道はすいていて」是实际情况，两者正好相反，而且都已经发生。\n规则：「文A。ところが、文B。」＝“然而、没想到”，B是和A的预想相反、出乎意料的已发生的事实。",
+      "en": "Clue: 「道が混むと思って」 is the expectation and 「道はすいていて」 the reality — opposites, and both already happened.\nRule: 「Sentence A。ところが、Sentence B。」 = \"but, to my surprise\": B is something that actually happened, contrary to what A expected."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「だから」表示因果，“以为会堵所以路很空”说不通。",
+        "en": "「だから」 marks a result; \"I expected traffic, so the roads were empty\" isn't logical."
+      },
+      {
+        "zh": "「それに」是追加同方向的内容，这里前后是相反的。",
+        "en": "「それに」 adds something in the same direction; here the two sentences pull in opposite directions."
+      },
+      {
+        "zh": "「そこで」是“于是（采取对策）”，后面应接自己的行动，不是“路很空”。",
+        "en": "「そこで」 introduces an action taken in response; \"the roads were empty\" isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#6"
+    ],
+    "difficulty": 1,
+    "stem": "彼は時間に厳しい人だ。（　）、今日は約束の時間に30分も遅れて来た。",
+    "options": [
+      "ところが",
+      "それで",
+      "そのうえ",
+      "たとえば"
+    ],
+    "answer": 0,
+    "full": "彼は時間に厳しい人だ。ところが、今日は約束の時間に30分も遅れて来た。",
+    "tr": {
+      "zh": "他是个很守时的人。可是今天他却比约定时间晚到了 30 分钟。",
+      "en": "He's a stickler for time. Yet today he turned up a full 30 minutes late."
+    },
+    "why": {
+      "zh": "线索：前句「時間に厳しい人だ」让人以为他会守时，后句却是「30分も遅れて来た」，「も」还强调晚得多，是意外。\n规则：「ところが」放在两个完整句子之间，表示后面的事实和前面的预期相反，带“没想到”的感觉。",
+      "en": "Clue: 「時間に厳しい人だ」 makes you expect punctuality, yet the next sentence says 「30分も遅れて来た」, with 「も」 stressing how late — a surprise.\nRule: 「ところが」 between two full sentences says the second fact goes against what the first led you to expect, with a feel of \"surprisingly\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「それで」是“所以”，“守时所以迟到”不合逻辑。",
+        "en": "「それで」 means \"so\"; \"he's punctual, so he was late\" is illogical."
+      },
+      {
+        "zh": "「そのうえ」是“而且”，追加同方向的事，这里前后相反。",
+        "en": "「そのうえ」 adds something in the same direction; these two facts clash."
+      },
+      {
+        "zh": "「たとえば」是举例，“迟到”不是“守时”的例子。",
+        "en": "「たとえば」 gives an example; being late isn't an example of punctuality."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-018",
+    "type": "narabe",
+    "refs": [
+      "lesson55#6"
+    ],
+    "difficulty": 2,
+    "stem": "試験は難しいと [_] [★] [_] [_] 簡単だった。",
+    "options": [
+      "思ったより",
+      "ところが、",
+      "聞いていた。",
+      "受けてみると"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "試験は難しいと聞いていた。ところが、受けてみると思ったより簡単だった。",
+    "tr": {
+      "zh": "听说考试很难。可是真去考了，发现比想象的简单。",
+      "en": "I'd heard the exam was hard. But when I actually sat it, it was easier than I'd thought."
+    },
+    "why": {
+      "zh": "线索：「難しいと」后面接「聞いていた。」是预想；句尾「簡単だった」是相反的结果，用「ところが」连接。\n怎么排：前句「難しいと聞いていた。」到句号结束；后句以「ところが、」开头，「受けてみると」（实际考了）在前，「思ったより簡単だった」在后。顺序：「聞いて いた。」 → 「ところが、」 → 「受けて みると」 → 「思ったより」，★ 是「ところが、」。\n容易错：把「思ったより」放在「受けてみると」前面。它要紧挨「簡単だった」。",
+      "en": "Clue: 「難しいと」 needs 「聞いていた。」 after it (I'd heard it was hard) — the expectation; 「簡単だった」 at the end is the opposite outcome, and 「ところが」 links them.\nOrder: The first sentence, 難しいと ＋ 聞いていた。, ends at the full stop; the second opens with 「ところが、」; 「受けてみると」 (when I actually took it) sets the scene, and 思ったより ＋ 簡単だった comes last: 「聞いて いた。」 → 「ところが、」 → 「受けて みると」 → 「思ったより」. The ★ is 「ところが、」.\nTrap: Putting 「思ったより」 before 「受けてみると」. It belongs right before 「簡単だった」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l55-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#5"
+    ],
+    "difficulty": 2,
+    "stem": "日本に長く住んでいる外国人が、みんな日本語の新聞を（　）。話せても読めない人は多いです。",
+    "options": [
+      "読めるに決まっています",
+      "読んだことがあります",
+      "読めるとは限りません",
+      "読めることになっています"
+    ],
+    "answer": 2,
+    "full": "日本に長く住んでいる外国人が、みんな日本語の新聞を読めるとは限りません。話せても読めない人は多いです。",
+    "tr": {
+      "zh": "长期住在日本的外国人，未必都能看懂日语报纸。会说却不会读的人很多。",
+      "en": "Not every foreigner who has lived in Japan for a long time can read a Japanese newspaper. Many can speak but not read."
+    },
+    "why": {
+      "zh": "线索：后一句「話せても読めない人は多いです」举出了例外，所以前一句不能说“都能读”。\n规则：「普通形＋とは限らない」＝未必……、不一定……，否定“一般都认为是这样”的想法，常和「みんな」「いつも」「必ず」一起用。",
+      "en": "Clue: The second sentence, 「話せても読めない人は多いです」, gives exceptions, so the first can't say that all of them can read.\nRule: Plain form + 「とは限らない」 = \"not necessarily, not always\": it denies a general assumption, often with 「みんな」, 「いつも」, 「必ず」."
+    },
+    "wrong": [
+      {
+        "zh": "「に決まっている」是“肯定……”，和后一句“会说却不会读的人很多”矛盾。",
+        "en": "「に決まっている」 means \"certainly\", which the second sentence (many can speak but not read) contradicts."
+      },
+      {
+        "zh": "「たことがある」表示经历，“大家都读过”和后一句“不会读的人很多”矛盾。",
+        "en": "「たことがある」 is experience; \"they have all read one\" contradicts \"many can't read\"."
+      },
+      null,
+      {
+        "zh": "「ことになっている」表示规定或约定，能不能读报不是规定出来的。",
+        "en": "「ことになっている」 states a rule or arrangement; being able to read a newspaper isn't set by a rule."
+      }
+    ]
+  },
+  {
+    "id": "n3-l55-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson55#3"
+    ],
+    "difficulty": 1,
+    "stem": "このマンションでは、燃えるごみは月曜と木曜の朝8時までに（　）。必ず守ってください。",
+    "options": [
+      "出すことになっています",
+      "出すわけにはいきません",
+      "出すおそれがあります",
+      "出したことがあります"
+    ],
+    "answer": 0,
+    "full": "このマンションでは、燃えるごみは月曜と木曜の朝8時までに出すことになっています。必ず守ってください。",
+    "tr": {
+      "zh": "这栋公寓规定，可燃垃圾要在周一和周四早上8点前拿出去。请务必遵守。",
+      "en": "In this building, burnable rubbish is to be put out by 8 a.m. on Mondays and Thursdays. Please be sure to follow this."
+    },
+    "why": {
+      "zh": "线索：「このマンションでは」「必ず守ってください」：在说这里的规定。\n规则：「动词辞书形＋ことになっている」＝规定是……、按惯例……，表示不是个人决定的，而是团体、社会定下的规则。",
+      "en": "Clue: 「このマンションでは」 and 「必ず守ってください」: this is a rule of the building.\nRule: Verb dictionary form + 「ことになっている」 = \"it is the rule / custom that …\": not a personal decision but something set by a group or society."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「わけにはいかない」是“（情理上）不能……”，不是公寓的规定，也和「守ってください」接不上。",
+        "en": "「わけにはいかない」 means \"can't (it wouldn't be right)\"; it isn't a building rule and doesn't lead to 「守ってください」."
+      },
+      {
+        "zh": "「おそれがある」是“恐怕会发生（坏事）”，不能用来说明规定。",
+        "en": "「おそれがある」 warns of something bad that may happen; it can't state a rule."
+      },
+      {
+        "zh": "「たことがある」表示过去的经历，不是要大家遵守的规定。",
+        "en": "「たことがある」 is past experience, not a rule to be followed."
+      }
+    ]
+  }
+]

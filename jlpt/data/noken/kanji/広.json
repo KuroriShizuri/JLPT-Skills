@@ -1,0 +1,48 @@
+{
+  "character": "広",
+  "level": "n5",
+  "meanings": {
+    "es": ["ancho", "amplio"],
+    "en": ["wide", "spacious"]
+  },
+  "onyomi": ["コウ"],
+  "kunyomi": ["ひろ.い"],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "広[ひろ]い",
+      "meaning": {
+        "es": "ancho, amplio",
+        "en": "wide, broad"
+      }
+    },
+    {
+      "word": "背広[せびろ]",
+      "meaning": {
+        "es": "americana, traje",
+        "en": "jacket, suit"
+      }
+    },
+    {
+      "word": "広大[こうだい]",
+      "meaning": {
+        "es": "inmenso",
+        "en": "immense"
+      }
+    },
+    {
+      "word": "広域[こういき]",
+      "meaning": {
+        "es": "área extensa",
+        "en": "wide area"
+      }
+    },
+    {
+      "word": "広告[こうこく]",
+      "meaning": {
+        "es": "anuncio",
+        "en": "advertisement"
+      }
+    }
+  ]
+}

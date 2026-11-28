@@ -1,0 +1,286 @@
+{
+  "level": "n5",
+  "lesson": 18,
+  "words": [
+    {
+      "id": "dekimasu",
+      "word": "できます",
+      "kana": "できます",
+      "meaning": {
+        "es": "poder, ser capaz de",
+        "en": "can, to be able to"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "araimasu",
+      "word": "洗[あら]います",
+      "kana": "あらいます",
+      "meaning": {
+        "es": "lavar",
+        "en": "to wash"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "hikimasu",
+      "word": "弾[ひ]きます",
+      "kana": "ひきます",
+      "meaning": {
+        "es": "tocar (piano, cuerda)",
+        "en": "to play (piano, strings)"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "utaimasu",
+      "word": "歌[うた]います",
+      "kana": "うたいます",
+      "meaning": {
+        "es": "cantar",
+        "en": "to sing"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "atsumemasu",
+      "word": "集[あつ]めます",
+      "kana": "あつめます",
+      "meaning": {
+        "es": "coleccionar, reunir",
+        "en": "to collect, to gather"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "sutemasu",
+      "word": "捨[す]てます",
+      "kana": "すてます",
+      "meaning": {
+        "es": "tirar, botar",
+        "en": "to throw away"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "kaemasu",
+      "word": "換[か]えます",
+      "kana": "かえます",
+      "meaning": {
+        "es": "cambiar, reemplazar",
+        "en": "to change, to replace"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "unten-shimasu",
+      "word": "運転[うんてん]します",
+      "kana": "うんてんします",
+      "meaning": {
+        "es": "conducir",
+        "en": "to drive"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "yoyaku-shimasu",
+      "word": "予約[よやく]します",
+      "kana": "よやくします",
+      "meaning": {
+        "es": "reservar",
+        "en": "to book, to reserve"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "piano",
+      "word": "ピアノ",
+      "kana": "ピアノ",
+      "meaning": {
+        "es": "piano",
+        "en": "piano"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "meetoru",
+      "word": "〜メートル",
+      "kana": "メートル",
+      "meaning": {
+        "es": "~ metro(s)",
+        "en": "~ metre(s)"
+      },
+      "type": "counter"
+    },
+    {
+      "id": "genkin",
+      "word": "現金[げんきん]",
+      "kana": "げんきん",
+      "meaning": {
+        "es": "dinero en efectivo",
+        "en": "cash"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "shumi",
+      "word": "趣味[しゅみ]",
+      "kana": "しゅみ",
+      "meaning": {
+        "es": "afición, pasatiempo",
+        "en": "hobby, pastime"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "nikki",
+      "word": "日記[にっき]",
+      "kana": "にっき",
+      "meaning": {
+        "es": "diario",
+        "en": "diary"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "oinori",
+      "word": "お 祈[いの]り",
+      "kana": "おいのり",
+      "meaning": {
+        "es": "oración, rezo",
+        "en": "prayer"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kachou",
+      "word": "課長[かちょう]",
+      "kana": "かちょう",
+      "meaning": {
+        "es": "jefe de sección",
+        "en": "section chief"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "buchou",
+      "word": "部長[ぶちょう]",
+      "kana": "ぶちょう",
+      "meaning": {
+        "es": "gerente de departamento",
+        "en": "department manager"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "shachou",
+      "word": "社長[しゃちょう]",
+      "kana": "しゃちょう",
+      "meaning": {
+        "es": "presidente de la empresa",
+        "en": "company president"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "doubutsu",
+      "word": "動物[どうぶつ]",
+      "kana": "どうぶつ",
+      "meaning": {
+        "es": "animal",
+        "en": "animal"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "uma",
+      "word": "馬[うま]",
+      "kana": "うま",
+      "meaning": {
+        "es": "caballo",
+        "en": "horse"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "intaanetto",
+      "word": "インターネット",
+      "kana": "インターネット",
+      "meaning": {
+        "es": "internet",
+        "en": "the internet"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "tokuni",
+      "word": "特[とく]に",
+      "kana": "とくに",
+      "meaning": {
+        "es": "en particular",
+        "en": "particularly"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "hee",
+      "word": "へえ",
+      "kana": "へえ",
+      "meaning": {
+        "es": "¿verdad? (sorpresa)",
+        "en": "really? (surprise)"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "sorewa-omoshiroi",
+      "word": "それはおもしろいですね",
+      "kana": "それはおもしろいですね",
+      "meaning": {
+        "es": "¡qué interesante!",
+        "en": "how interesting!"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "nakanaka",
+      "word": "なかなか",
+      "kana": "なかなか",
+      "meaning": {
+        "es": "no tan fácilmente (con negación)",
+        "en": "not that easily (with a negative)"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "hontou-desu-ka",
+      "word": "ほんとうですか",
+      "kana": "ほんとうですか",
+      "meaning": {
+        "es": "¿en serio? ¿de veras?",
+        "en": "really? seriously?"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "zehi",
+      "word": "ぜひ",
+      "kana": "ぜひ",
+      "meaning": {
+        "es": "a toda costa, sin falta",
+        "en": "by all means, without fail"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "furusato",
+      "word": "故郷[ふるさと]",
+      "kana": "ふるさと",
+      "meaning": {
+        "es": "tierra natal",
+        "en": "homeland"
+      },
+      "type": "noun"
+    }
+  ]
+}

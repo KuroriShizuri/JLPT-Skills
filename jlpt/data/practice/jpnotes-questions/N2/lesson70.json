@@ -1,0 +1,861 @@
+[
+  {
+    "id": "n2-l70-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#1"
+    ],
+    "difficulty": 1,
+    "stem": "学生時代に戻れる（　）、もう一度ちゃんと勉強し直したい。",
+    "options": [
+      "ものの",
+      "ものなら",
+      "ものだから",
+      "ものか"
+    ],
+    "answer": 1,
+    "full": "学生時代に戻れるものなら、もう一度ちゃんと勉強し直したい。",
+    "tr": {
+      "zh": "如果能回到学生时代的话，真想再好好重新学一遍。",
+      "en": "If I could go back to my student days, I'd like to study properly all over again."
+    },
+    "why": {
+      "zh": "线索：「戻れる」是可能形，后面是愿望「勉強し直したい」，而回到学生时代实际上做不到。\n规则：动词可能形＋「ものなら」＝如果能……的话（真想……），表达很难实现的强烈愿望，后面常接「〜たい」。",
+      "en": "Clue: 「戻れる」 is the potential form, a wish follows (「勉強し直したい」), and going back to student days is in fact impossible.\nRule: Potential form ＋ 「ものなら」 = if only one could…, a strong wish that's hard to realize, usually followed by 「〜たい」."
+    },
+    "wrong": [
+      {
+        "zh": "「ものの」是“虽然……但是”，“虽然能回去”与事实不符，后面也不是转折。",
+        "en": "「ものの」 (although) would say \"although I can go back\" — untrue and no contrast follows."
+      },
+      null,
+      {
+        "zh": "「ものだから」是“因为……”，“因为能回去所以想学习”与事实不符。",
+        "en": "「ものだから」 (because) would claim one actually can go back."
+      },
+      {
+        "zh": "「ものか」是“哪能……”，表示强烈否定，不接后句的愿望。",
+        "en": "「ものか」 is an emphatic \"no way\" and doesn't lead into a wish."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#1",
+      "lesson70#2"
+    ],
+    "difficulty": 2,
+    "stem": "あの日に（　）ものなら、当時の自分にアドバイスしてあげたい。",
+    "options": [
+      "戻ろう",
+      "戻った",
+      "戻れる",
+      "戻る"
+    ],
+    "answer": 2,
+    "full": "あの日に戻れるものなら、当時の自分にアドバイスしてあげたい。",
+    "tr": {
+      "zh": "如果能回到那一天，真想给当时的自己一些建议。",
+      "en": "If I could go back to that day, I'd like to give my younger self some advice."
+    },
+    "why": {
+      "zh": "线索：后半句是愿望「アドバイスしてあげたい」，而“回到那一天”做不到。\n规则：「ものなら」前面的动词形决定意思：可能形（「会える」「戻れる」）＝如果能……真想……；意志形（「遅刻しよう」）＝要是胆敢……就糟了。",
+      "en": "Clue: The second half is a wish, 「アドバイスしてあげたい」, and going back to that day is impossible.\nRule: The verb form before 「ものなら」 sets the meaning: potential (「会える」, 「戻れる」) = if only I could…; volitional (「遅刻しよう」) = if you dare…, there'll be trouble."
+    },
+    "wrong": [
+      {
+        "zh": "意志形＋「ものなら」是警告“要是胆敢……就会有严重后果”，后面不接愿望。",
+        "en": "Volitional + 「ものなら」 warns of bad consequences; it isn't followed by a wish."
+      },
+      {
+        "zh": "「ものなら」不接た形。",
+        "en": "「ものなら」 doesn't follow the ta-form."
+      },
+      null,
+      {
+        "zh": "表示愿望的「ものなら」要接可能形，不接普通辞书形。",
+        "en": "For a wish, 「ものなら」 takes the potential form, not the plain dictionary form."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-003",
+    "type": "narabe",
+    "refs": [
+      "lesson70#1"
+    ],
+    "difficulty": 2,
+    "stem": "この病気を [_] [_] [_] [★] するつもりだ。",
+    "options": [
+      "どんな",
+      "治せる",
+      "ことでも",
+      "ものなら"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "この病気を 治せる ものなら どんな ことでも するつもりだ。",
+    "tr": {
+      "zh": "如果能治好这个病，我什么都愿意做。",
+      "en": "If this illness can be cured, I'm prepared to do anything."
+    },
+    "why": {
+      "zh": "线索：「治せる」是可能形，接「ものなら」；「どんな」和「ことでも」拼成「どんなことでも」（不管什么事都）。\n怎么排：「この病気を」后接「治せる＋ものなら」，是条件；「どんな＋ことでも」作「する」的宾语，放在「するつもりだ」前面。顺序：治せる → ものなら → どんな → ことでも，★ 是「ことでも」。\n容易错：把「どんなことでも」放到「ものなら」前面。条件“如果能治好”先说完，后面才是愿意付出的“什么都做”。",
+      "en": "Clue: The potential 「治せる」 takes 「ものなら」; 「どんな」 and 「ことでも」 make 「どんなことでも」 (anything at all).\nOrder: 「この病気を」 is followed by 「治せる ＋ ものなら」, the condition; 「どんな ＋ ことでも」 is the object of 「する」 and goes before 「するつもりだ」: 治せる → ものなら → どんな → ことでも. The ★ is 「ことでも」.\nTrap: Putting 「どんなことでも」 before 「ものなら」. The condition \"if it can be cured\" is finished first; what you'd do for it comes after."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l70-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#2"
+    ],
+    "difficulty": 2,
+    "stem": "うちの部長は時間に厳しいので、会議に一分でも遅刻し（　）、みんなの前で叱られる。",
+    "options": [
+      "てからでないと",
+      "ようものなら",
+      "ないことには",
+      "た上で"
+    ],
+    "answer": 1,
+    "full": "うちの部長は時間に厳しいので、会議に一分でも遅刻しようものなら、みんなの前で叱られる。",
+    "tr": {
+      "zh": "我们部长对时间很严格，开会哪怕迟到一分钟，都会被当众训斥。",
+      "en": "Our manager is strict about time — if you're even a minute late to a meeting, you get scolded in front of everyone."
+    },
+    "why": {
+      "zh": "线索：「一分でも」（哪怕一分钟）和后果「みんなの前で叱られる」，空格接在「遅刻し」后面。\n规则：动词意志形＋「ものなら」＝要是（胆敢）做了……，就会有严重的坏后果，带警告、夸张的语气；「遅刻し」＋「よう」＝意志形「遅刻しよう」。",
+      "en": "Clue: 「一分でも」 (even one minute) and the consequence 「みんなの前で叱られる」; the blank attaches to 「遅刻し」.\nRule: Volitional form ＋ 「ものなら」 = if you (dare) do…, something bad will follow; a warning, often exaggerated. 「遅刻し」 ＋ 「よう」 gives the volitional 「遅刻しよう」."
+    },
+    "wrong": [
+      {
+        "zh": "「てからでないと」是“不先迟到就不能……”，说不通。",
+        "en": "「てからでないと」 (\"not until you're late\") makes no sense."
+      },
+      null,
+      {
+        "zh": "「遅刻しないことには叱られる」是“不迟到就会被骂”，意思相反。",
+        "en": "「遅刻しないことには」 would say you get scolded unless you're late — the opposite."
+      },
+      {
+        "zh": "「た上で」是有意识地“先……之后再……”，迟到不是计划的步骤。",
+        "en": "「た上で」 is a deliberate \"after doing ~\"; being late isn't a planned step."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#2"
+    ],
+    "difficulty": 2,
+    "stem": "あの店の主人は頑固で、料理に少しでも文句を（　）ものなら、店から追い出される。",
+    "options": [
+      "言える",
+      "言った",
+      "言う",
+      "言おう"
+    ],
+    "answer": 3,
+    "full": "あの店の主人は頑固で、料理に少しでも文句を言おうものなら、店から追い出される。",
+    "tr": {
+      "zh": "那家店的老板很固执，要是敢对菜挑一点毛病，就会被赶出店。",
+      "en": "The owner of that restaurant is stubborn — if you dare to complain even a little about the food, you'll be thrown out."
+    },
+    "why": {
+      "zh": "线索：「少しでも文句を」和后果「店から追い出される」，说的是做了就会很惨。\n规则：表示警告“要是敢……就……”，「ものなら」前用意志形：「言う」→「言おう」。\n容易错：先学的是「可能形＋ものなら」（如果能……），看到「ものなら」就选「言える」。可能形那个用法后面接「〜たい」之类的愿望，这里后面是坏结果。",
+      "en": "Clue: 「少しでも文句を」 and the consequence 「店から追い出される」: do it and things go badly.\nRule: For a warning (\"if you dare…\"), 「ものなら」 takes the volitional form: 「言う」 → 「言おう」.\nTrap: Learners meet the potential form ＋ 「ものなら」 (if only I could) first and pick 「言える」 on sight. That use leads to a wish like 「〜たい」; here a bad outcome follows."
+    },
+    "wrong": [
+      {
+        "zh": "可能形＋「ものなら」是愿望“如果能……真想……”，后面不接被赶出去。",
+        "en": "Potential + 「ものなら」 is a wish (\"if only I could\"), not a warning."
+      },
+      {
+        "zh": "「ものなら」不接た形。",
+        "en": "「ものなら」 doesn't follow the ta-form."
+      },
+      {
+        "zh": "警告用法要接意志形，不接辞书形。",
+        "en": "The warning use takes the volitional form, not the dictionary form."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l70-006",
+    "type": "narabe",
+    "refs": [
+      "lesson70#2"
+    ],
+    "difficulty": 2,
+    "stem": "この秘密が [_] [★] [_] [_] 大変なことになる。",
+    "options": [
+      "会社は",
+      "漏れよう",
+      "外に",
+      "ものなら"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "この秘密が 外に 漏れよう ものなら 会社は 大変なことになる。",
+    "tr": {
+      "zh": "这个秘密要是泄露出去，公司就要出大事了。",
+      "en": "If this secret ever got out, the company would be in serious trouble."
+    },
+    "why": {
+      "zh": "线索：「漏れよう」是意志形，接「ものなら」；后面「大変なことになる」是严重后果，所以是警告用法。\n怎么排：「この秘密が」后先说去向「外に」，再接「漏れよう＋ものなら」；后果的主语「会社は」放在「大変なことになる」前面。顺序：外に → 漏れよう → ものなら → 会社は，★ 是「漏れよう」。\n容易错：觉得「漏れる」不是人有意做的事，不能用意志形。「ようものなら」也能接这类动词（课文例句「秘密が漏れようものなら」），表示“万一……”。",
+      "en": "Clue: 「漏れよう」 is volitional and takes 「ものなら」; 「大変なことになる」 after it is a serious consequence, so this is the warning use.\nOrder: After 「この秘密が」 comes where it goes, 「外に」, then 「漏れよう ＋ ものなら」; 「会社は」, subject of the consequence, sits before 「大変なことになる」: 外に → 漏れよう → ものなら → 会社は. The ★ is 「漏れよう」.\nTrap: Thinking 「漏れる」 can't take the volitional because no one does it on purpose. 「ようものなら」 works with such verbs too (the lesson's own 「秘密が漏れようものなら」), meaning \"should it ever…\"."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l70-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#3"
+    ],
+    "difficulty": 1,
+    "stem": "日本語が上手になりたいなら、毎日少しでも日本語を話す（　）。",
+    "options": [
+      "ところだ",
+      "ことだ",
+      "わけだ",
+      "ことか"
+    ],
+    "answer": 1,
+    "full": "日本語が上手になりたいなら、毎日少しでも日本語を話すことだ。",
+    "tr": {
+      "zh": "想把日语学好的话，就应该每天多少说一点日语。",
+      "en": "If you want to get good at Japanese, you should speak at least a little every day."
+    },
+    "why": {
+      "zh": "线索：「上手になりたいなら」是对方的目标，后面要说该怎么做。\n规则：动词辞书形＋「ことだ」＝（你）应该……，是直接的忠告或建议；不做就用ない形＋「ことだ」（「無理をしないことだ」）。",
+      "en": "Clue: 「上手になりたいなら」 is the listener's goal, so what follows says what to do.\nRule: Dictionary form ＋ 「ことだ」 = you should…, direct advice; for \"don't\", ない-form ＋ 「ことだ」 (「無理をしないことだ」)."
+    },
+    "wrong": [
+      {
+        "zh": "「話すところだ」是“正要说”，不是建议。",
+        "en": "「話すところだ」 means \"I'm about to speak\", not advice."
+      },
+      null,
+      {
+        "zh": "「わけだ」表示根据前面的事实得出的必然结论（“难怪……”），这里是给想学好日语的人的建议，不是推论。",
+        "en": "「わけだ」 states a conclusion that follows from facts (\"no wonder ~\"); this sentence gives advice, not a deduction."
+      },
+      {
+        "zh": "「ことか」是感叹“多么……啊”，不用于给建议。",
+        "en": "「ことか」 is an exclamation (\"how ~!\"), not advice."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#3"
+    ],
+    "difficulty": 1,
+    "stem": "医者「風邪を早く治したいなら、無理をしないで、しっかり休む（　）。」",
+    "options": [
+      "はずです",
+      "ばかりです",
+      "ところです",
+      "ことです"
+    ],
+    "answer": 3,
+    "full": "医者「風邪を早く治したいなら、無理をしないで、しっかり休むことです。」",
+    "tr": {
+      "zh": "医生：“想早点治好感冒的话，就别勉强，好好休息。”",
+      "en": "Doctor: \"If you want to get over your cold quickly, don't push yourself — get plenty of rest.\""
+    },
+    "why": {
+      "zh": "线索：说话人是「医者」，前面「治したいなら」「無理をしないで」，是在告诉病人该怎么做。\n规则：辞书形＋「ことです」＝应该……，用于直接的忠告，常是医生、长辈、上级对对方说。\n容易错：中文的“应该”既能表示建议，也能表示推测，于是选「はずです」。「休むはずです」是推测“他应该会休息”，不是劝人休息。",
+      "en": "Clue: The speaker is a 「医者」, and 「治したいなら」 and 「無理をしないで」 show they're telling the patient what to do.\nRule: Dictionary form ＋ 「ことです」 = you should…, direct advice, typically from a doctor, elder or superior.\nTrap: \"Should\" in English covers both advice and expectation, which pulls toward 「はずです」. 「休むはずです」 means \"they're expected to rest\", a guess, not advice."
+    },
+    "wrong": [
+      {
+        "zh": "「はずです」是推测“应该会……”，不是忠告。",
+        "en": "「はずです」 expresses expectation (\"should be the case\"), not advice."
+      },
+      {
+        "zh": "「ばかりです」是“只……”，不是忠告。",
+        "en": "「ばかりです」 (\"only ~\") isn't advice."
+      },
+      {
+        "zh": "「ところです」是“正要……”，不是忠告。",
+        "en": "「ところです」 (\"about to ~\") isn't advice."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l70-009",
+    "type": "narabe",
+    "refs": [
+      "lesson70#3"
+    ],
+    "difficulty": 2,
+    "stem": "成功したいなら、 [_] [_] [★] [_] ことだ。",
+    "options": [
+      "恐れずに",
+      "続ける",
+      "挑戦し",
+      "失敗を"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "成功したいなら、 失敗を 恐れずに 挑戦し 続ける ことだ。",
+    "tr": {
+      "zh": "想成功的话，就应该不怕失败，持续挑战。",
+      "en": "If you want to succeed, you should keep taking on challenges without fearing failure."
+    },
+    "why": {
+      "zh": "线索：「挑戦し」和「続ける」拼成「挑戦し続ける」（ます形词干＋「続ける」＝一直做下去）；「失敗を」配「恐れずに」（不怕失败）。\n怎么排：「失敗を＋恐れずに」说怎样做，放在动作前面；复合动词「挑戦し＋続ける」接「ことだ」，提出建议。顺序：失敗を → 恐れずに → 挑戦し → 続ける，★ 是「挑戦し」。\n容易错：把「挑戦し」和「続ける」拆开，中间插进「失敗を恐れずに」。复合动词的两部分要连在一起。",
+      "en": "Clue: 「挑戦し」 and 「続ける」 form 「挑戦し続ける」 (ます-stem ＋ 「続ける」 = keep on doing); 「失敗を」 goes with 「恐れずに」 (without fearing failure).\nOrder: 「失敗を ＋ 恐れずに」 says how, so it comes before the action; the compound 「挑戦し ＋ 続ける」 takes 「ことだ」, the advice: 失敗を → 恐れずに → 挑戦し → 続ける. The ★ is 「挑戦し」.\nTrap: Splitting 「挑戦し」 from 「続ける」 and putting 「失敗を恐れずに」 between them. The two halves of a compound verb stay together."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l70-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#4"
+    ],
+    "difficulty": 2,
+    "stem": "旅行先では何があるかわからないので、現金は多めに持っていく（　）。",
+    "options": [
+      "に当たらない",
+      "に越したことはない",
+      "ものがある",
+      "ところだった"
+    ],
+    "answer": 1,
+    "full": "旅行先では何があるかわからないので、現金は多めに持っていくに越したことはない。",
+    "tr": {
+      "zh": "旅行时不知道会发生什么，现金还是多带点最好。",
+      "en": "You never know what might happen on a trip, so it's best to take some extra cash."
+    },
+    "why": {
+      "zh": "线索：「何があるかわからないので」给出理由，「多めに」说的是多带一点更稳妥。\n规则：「辞书形＋に越したことはない」＝当然是……最好，虽然不是非做不可，能做到最好。",
+      "en": "Clue: 「何があるかわからないので」 gives the reason, and 「多めに」 is about taking a bit extra to be safe.\nRule: 「Dictionary form ＋ に越したことはない」 = it's best to…; not strictly necessary, but ideal if you can."
+    },
+    "wrong": [
+      {
+        "zh": "「に当たらない」是“不值得……”，“不值得多带现金”和前面的理由矛盾。",
+        "en": "「に当たらない」 (not worth ~) contradicts the reason given."
+      },
+      null,
+      {
+        "zh": "「ものがある」表示“有一种……的感觉”，不用于提建议。",
+        "en": "「ものがある」 expresses a felt quality, not advice."
+      },
+      {
+        "zh": "「ところだった」是“差点就……”，这里是一般的建议，不是过去差点发生的事。",
+        "en": "「ところだった」 (nearly happened) doesn't fit a general piece of advice."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#4"
+    ],
+    "difficulty": 2,
+    "stem": "家は駅から近い（　）が、予算を考えると少し遠くても仕方がない。",
+    "options": [
+      "に違いない",
+      "にすぎない",
+      "に越したことはない",
+      "に当たらない"
+    ],
+    "answer": 2,
+    "full": "家は駅から近いに越したことはないが、予算を考えると少し遠くても仕方がない。",
+    "tr": {
+      "zh": "房子当然是离车站近最好，但考虑到预算，远一点也没办法。",
+      "en": "It's best for a home to be close to the station, of course, but given the budget, a little farther is unavoidable."
+    },
+    "why": {
+      "zh": "线索：空格后是「が」，后面让步「少し遠くても仕方がない」，说的是理想条件和现实的取舍。\n规则：「い形容词＋に越したことはない」＝当然……最好；常用「〜に越したことはないが、……」先承认理想，再说退而求其次。",
+      "en": "Clue: The blank is followed by 「が」 and the concession 「少し遠くても仕方がない」: the ideal weighed against reality.\nRule: 「い-adjective ＋ に越したことはない」 = it's best if…; it's often used as 「〜に越したことはないが、…」, granting the ideal and then settling for less."
+    },
+    "wrong": [
+      {
+        "zh": "「に違いない」是有把握的推测（“一定很近”），而说话人在谈对房子的希望条件，后面“远一点也没办法”接不上。",
+        "en": "「に違いない」 is a confident guess (\"it must be close\"); the speaker is talking about what they'd prefer, which 「少し遠くても仕方がない」 doesn't follow."
+      },
+      {
+        "zh": "「にすぎない」是“只不过……”，“离车站近只不过是……”既缺内容，也和后面的让步接不上。",
+        "en": "「にすぎない」 (merely ~) makes no sense with \"close to the station\" and doesn't lead into the concession."
+      },
+      null,
+      {
+        "zh": "「に当たらない」是“不值得……”，“离车站近不值得”说不通。",
+        "en": "「に当たらない」 (not worth ~) makes no sense with \"close to the station\"."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-012",
+    "type": "narabe",
+    "refs": [
+      "lesson70#4"
+    ],
+    "difficulty": 2,
+    "stem": "トラブルは [★] [_] [_] [_] 万一に備えておこう。",
+    "options": [
+      "ことはない",
+      "起こらない",
+      "が",
+      "に越した"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "トラブルは起こらないに越したことはないが万一に備えておこう。",
+    "tr": {
+      "zh": "当然是不出问题最好，但还是为万一做好准备吧。",
+      "en": "It's best if nothing goes wrong, of course, but let's be prepared just in case."
+    },
+    "why": {
+      "zh": "线索：「に越した」和「ことはない」是被拆开的固定句型「に越したことはない」；句末还有「万一に備えておこう」，需要转折。\n怎么排：「トラブルは」后接希望的情况「起こらない」，再接「に越した＋ことはない」，最后「が」转到后句。顺序：起こらない → に越した → ことはない → が，★ 是「起こらない」。\n容易错：把「が」放在句型前面。「が」在这里是“但是”，要等整个“不出问题最好”说完才转折。",
+      "en": "Clue: 「に越した」 and 「ことはない」 are the set pattern 「に越したことはない」 split in two; 「万一に備えておこう」 at the end needs a \"but\".\nOrder: 「トラブルは」 is followed by the hoped-for state 「起こらない」, then 「に越した ＋ ことはない」, and finally 「が」 turns to the next clause: 起こらない → に越した → ことはない → が. The ★ is 「起こらない」.\nTrap: Putting 「が」 before the pattern. Here 「が」 means \"but\", so it comes only after the whole \"best if nothing goes wrong\"."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l70-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#5"
+    ],
+    "difficulty": 2,
+    "stem": "若い選手たちの成長ぶりには、目を見張る（　）。",
+    "options": [
+      "ものなら",
+      "ことだ",
+      "ところだった",
+      "ものがある"
+    ],
+    "answer": 3,
+    "full": "若い選手たちの成長ぶりには、目を見張るものがある。",
+    "tr": {
+      "zh": "年轻选手们的成长让人刮目相看。",
+      "en": "There's something truly remarkable about how the young players have developed."
+    },
+    "why": {
+      "zh": "线索：「成長ぶりには」用「〜には」点出对象，后面「目を見張る」是说话人的感受，句子到空格就结束了。\n规则：「Aには＋动词普通形（或形容词）＋ものがある」＝A身上有一种让人……的东西，表达说话人的感受，多是正面评价。",
+      "en": "Clue: 「成長ぶりには」 marks what is being commented on with 「〜には」, 「目を見張る」 is the speaker's reaction, and the sentence ends at the blank.\nRule: 「A には ＋ plain verb (or adjective) ＋ ものがある」 = A has something that makes one…; it voices the speaker's impression, usually positive."
+    },
+    "wrong": [
+      {
+        "zh": "「ものなら」后面要接后句，句子不完整。",
+        "en": "「ものなら」 needs a following clause; the sentence is incomplete."
+      },
+      {
+        "zh": "「ことだ」是忠告“应该……”，对选手的成长说“应该刮目”不成立。",
+        "en": "「ことだ」 is advice; it doesn't describe the players' progress."
+      },
+      {
+        "zh": "「ところだった」是“差点就……”，和成长的评价不符。",
+        "en": "「ところだった」 (nearly ~) doesn't fit an evaluation."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l70-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#5"
+    ],
+    "difficulty": 2,
+    "stem": "この町の古い街並みには、どこか人の心を落ち着かせる（　）。",
+    "options": [
+      "ものがある",
+      "ことになる",
+      "ものだ",
+      "ことか"
+    ],
+    "answer": 0,
+    "full": "この町の古い街並みには、どこか人の心を落ち着かせるものがある。",
+    "tr": {
+      "zh": "这个小镇的老街有一种让人心情平静的感觉。",
+      "en": "There's something about this town's old streets that calms the mind."
+    },
+    "why": {
+      "zh": "线索：「古い街並みには」的「には」和「どこか」（说不清哪里），是在说这条老街让人感到的特质。\n规则：「Aには〜ものがある」＝A有一种让人……的东西，前面接动词普通形（「落ち着かせる」）。",
+      "en": "Clue: The 「には」 in 「古い街並みには」 and 「どこか」 (somehow) point to a quality these old streets give off.\nRule: 「A には 〜ものがある」 = A has something that makes one…, after a plain verb (「落ち着かせる」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことになる」表示决定或推导的结果（“就会……”），而「には」「どこか」是在说街景本身具有的特质，要用「ものがある」。",
+        "en": "「ことになる」 expresses a decision or result (\"it turns out that ~\"); 「には」 and 「どこか」 point to a quality the streets have, which is 「ものがある」."
+      },
+      {
+        "zh": "「ものだ」表示一般道理或感叹，不和「〜には」搭配成“有……的特质”。",
+        "en": "「ものだ」 states a general truth; it doesn't pair with 「〜には」 for a quality."
+      },
+      {
+        "zh": "「ことか」是“多么……啊”，前面要有「どんなに」「何と」等词，也不和「〜には」搭配。",
+        "en": "「ことか」 (how ~!) needs 「どんなに」 or 「何と」 and doesn't pair with 「〜には」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-015",
+    "type": "narabe",
+    "refs": [
+      "lesson70#5"
+    ],
+    "difficulty": 1,
+    "stem": "彼の作品には、 [_] [_] [★] [_] 。",
+    "options": [
+      "ものがある",
+      "人を",
+      "見る",
+      "引きつける"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "彼の作品には、 見る 人を 引きつける ものがある 。",
+    "tr": {
+      "zh": "他的作品有一种吸引观众的力量。",
+      "en": "There's something about his work that draws people in."
+    },
+    "why": {
+      "zh": "线索：「作品には」和「ものがある」配对，是「Aには〜ものがある」；「人を」是「引きつける」的宾语。\n怎么排：「見る」修饰名词「人」（看的人）；「人を引きつける」整个修饰「もの」，所以「引きつける」紧挨在「ものがある」前面。顺序：見る → 人を → 引きつける → ものがある，★ 是「引きつける」。\n容易错：把「見る」放到「人を」后面。「見る」在这里是修饰「人」的定语，要在名词前面。",
+      "en": "Clue: 「作品には」 pairs with 「ものがある」 (「A には 〜ものがある」); 「人を」 is the object of 「引きつける」.\nOrder: 「見る」 modifies the noun 「人」 (people who see it); 「人を引きつける」 as a whole modifies 「もの」, so 「引きつける」 sits right before 「ものがある」: 見る → 人を → 引きつける → ものがある. The ★ is 「引きつける」.\nTrap: Putting 「見る」 after 「人を」. Here 「見る」 describes 「人」, so it goes in front of the noun."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l70-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#6",
+      "lesson70#2"
+    ],
+    "difficulty": 1,
+    "stem": "もし宝くじで三億円（　）、何に使いますか。",
+    "options": [
+      "当たろうものなら",
+      "当たったとしたら",
+      "当たったところで",
+      "当たるものなら"
+    ],
+    "answer": 1,
+    "full": "もし宝くじで三億円当たったとしたら、何に使いますか。",
+    "tr": {
+      "zh": "如果彩票中了三亿日元，你会用来干什么？",
+      "en": "If you won three hundred million yen in the lottery, what would you spend it on?"
+    },
+    "why": {
+      "zh": "线索：「もし」表示假设，后半句是提问「何に使いますか」。\n规则：「动词た形／普通形＋としたら」＝假如……的话，把不确定或假想的事暂且当真，后面接判断、推测或疑问。",
+      "en": "Clue: 「もし」 marks a supposition, and the second half is a question, 「何に使いますか」.\nRule: 「Verb ta-form / plain form ＋ としたら」 = supposing…; it treats an uncertain or imagined event as true for now, followed by a judgment, guess or question."
+    },
+    "wrong": [
+      {
+        "zh": "「ようものなら」后面必须是严重的负面后果，不能接“用来干什么”的提问。",
+        "en": "「ようものなら」 must lead to a serious bad consequence, not a question about spending."
+      },
+      null,
+      {
+        "zh": "「たところで」后面是“也没用”的消极结论（也可以是「何になる？」这类反问），但不能接“拿来干什么”这种真正询问打算的问题。",
+        "en": "「たところで」 leads to a negative \"it's no use\" conclusion (sometimes a rhetorical question like 「何になる？」), not a genuine question about what you would do."
+      },
+      {
+        "zh": "「ものなら」接可能形，表达“如果能……真想……”的愿望，「当たる」不是可能形，后句也不是愿望。",
+        "en": "「ものなら」 takes the potential form and leads to a wish; 「当たる」 isn't potential and a question follows."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#6"
+    ],
+    "difficulty": 2,
+    "stem": "あのメールが本物の銀行からのもの（　）、すぐに返事をしなければならない。",
+    "options": [
+      "だとしても",
+      "だからといって",
+      "だとしたら",
+      "であるものなら"
+    ],
+    "answer": 2,
+    "full": "あのメールが本物の銀行からのものだとしたら、すぐに返事をしなければならない。",
+    "tr": {
+      "zh": "如果那封邮件真是银行发来的，就必须马上回复。",
+      "en": "If that email really is from the bank, I have to reply right away."
+    },
+    "why": {
+      "zh": "线索：邮件是不是真的银行发来的还不确定，后面是在这个假设下的判断「返事をしなければならない」。\n规则：「としたら」＝假如……的话；名词后要加「だ」：「本物だとしたら」「銀行からのものだとしたら」。",
+      "en": "Clue: It's unclear whether the email is really from the bank, and 「返事をしなければならない」 is a judgment made under that assumption.\nRule: 「としたら」 = supposing…; after a noun add 「だ」: 「本物だとしたら」, 「銀行からのものだとしたら」."
+    },
+    "wrong": [
+      {
+        "zh": "「だとしても」是“即使是……也”，“即使是真银行也必须马上回复”前后不构成让步。",
+        "en": "「だとしても」 (even if it is) makes no sense: being genuine is the reason to reply, not an obstacle."
+      },
+      {
+        "zh": "「だからといって」后面要接否定（“并不能因此……”），这里后句是肯定的“必须回复”。",
+        "en": "「だからといって」 needs a negative conclusion (\"doesn't mean…\"); here the result is a positive \"must reply\"."
+      },
+      null,
+      {
+        "zh": "「ものなら」接动词可能形表愿望，不接「名詞＋である」，后句也不是愿望。",
+        "en": "「ものなら」 follows a verb's potential form for a wish, not 「名詞＋である」, and no wish follows."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-018",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#6"
+    ],
+    "difficulty": 2,
+    "stem": "A「飛行機は午後3時に空港に着くそうです。」\nB「3時に着く（　）、ホテルに入れるのは5時ごろですね。」",
+    "options": [
+      "とすると",
+      "ものなら",
+      "ことには",
+      "にしては"
+    ],
+    "answer": 0,
+    "full": "A「飛行機は午後3時に空港に着くそうです。」\nB「3時に着くとすると、ホテルに入れるのは5時ごろですね。」",
+    "tr": {
+      "zh": "A：“听说飞机下午3点到机场。” B：“如果3点到的话，那能进酒店大概是5点左右吧。”",
+      "en": "A: \"I hear the plane gets to the airport at 3 p.m.\" B: \"If it gets in at 3, we'll be able to check in at the hotel around 5, then.\""
+    },
+    "why": {
+      "zh": "线索：A说的是听来的信息「着くそうです」，B接过这个信息往下推算，句末「〜ですね」是推出来的结论。\n规则：「普通形＋とすると」＝假如……的话（那么……），常用于根据听来的或已知的信息往下推论。",
+      "en": "Clue: A passes on something heard (「着くそうです」), and B reasons onward from it; 「〜ですね」 at the end is the conclusion B draws.\nRule: 「Plain form ＋ とすると」 = if that's so, then…; it's often used to reason from information one has just heard or already knows."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ものなら」表达难以实现的愿望，“3点到”不是愿望，后句也不是「〜たい」。",
+        "en": "「ものなら」 expresses an unlikely wish; arriving at 3 is not a wish and no 「〜たい」 follows."
+      },
+      {
+        "zh": "「ことには」用于「〜ないことには」（不……就不能……），这里没有否定，也不是这个意思。",
+        "en": "「ことには」 is used as 「〜ないことには」 (unless…); there's no negative and that meaning doesn't fit."
+      },
+      {
+        "zh": "「にしては」是“作为……来说，却……”，要有与预期不符的评价，这里只是推算时间。",
+        "en": "「にしては」 (for… it's surprisingly…) needs a contrast with expectations; B is just working out the time."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-019",
+    "type": "narabe",
+    "refs": [
+      "lesson70#6"
+    ],
+    "difficulty": 1,
+    "stem": "仮に[_] [★] [_] [_]、まず何をしますか。",
+    "options": [
+      "としたら",
+      "会社を",
+      "ことになった",
+      "辞める"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "仮に会社を辞めることになったとしたら、まず何をしますか。",
+    "tr": {
+      "zh": "假如你要辞职了，首先会做什么？",
+      "en": "Supposing you ended up leaving your company, what would you do first?"
+    },
+    "why": {
+      "zh": "线索：句首「仮に」和「としたら」呼应（假如……的话）；「ことになった」前面要一件事。\n怎么排：「会社を辞める」修饰「こと」，接「ことになった」（结果变成要……）；整个假设说完，最后接「としたら」，再到「、まず何をしますか」。顺序：会社を → 辞める → ことになった → としたら，★ 是「辞める」。\n容易错：把「としたら」放在「ことになった」前面。「としたら」要接在整个假设的事情后面，紧挨着逗号。",
+      "en": "Clue: 「仮に」 at the start answers to 「としたら」 (supposing…); 「ことになった」 needs an event before it.\nOrder: 「会社を辞める」 modifies 「こと」 in 「ことになった」 (it's come about that…); once the whole supposition is said, 「としたら」 closes it before 「、まず何をしますか」: 会社を → 辞める → ことになった → としたら. The ★ is 「辞める」.\nTrap: Putting 「としたら」 before 「ことになった」. 「としたら」 attaches after the entire supposed event, right before the comma."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l70-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#4"
+    ],
+    "difficulty": 2,
+    "stem": "A「発表の資料は前日に配ればいいでしょうか。」\nB「早めに（　）から、できれば今週中にお願いします。」",
+    "options": [
+      "配っておくわけにはいかない",
+      "配っておくというものでもない",
+      "配っておくに越したことはない",
+      "配っておくどころではない"
+    ],
+    "answer": 2,
+    "full": "A「発表の資料は前日に配ればいいでしょうか。」\nB「早めに配っておくに越したことはないから、できれば今週中にお願いします。」",
+    "tr": {
+      "zh": "A“发表用的资料前一天发可以吗？” B“早点发下去总是最好的，可以的话请在本周内发。”",
+      "en": "A: \"Would it be all right to hand out the presentation materials the day before?\" B: \"It's always best to get them out early, so this week if you can, please.\""
+    },
+    "why": {
+      "zh": "线索：B 接着说「できれば今週中にお願いします」，是希望早点发；「から」前面是这个请求的理由。\n规则：「动词辞书形（「配る」「持っていく」）＋に越したことはない」＝……当然最好，说的是谁都认同的常识性判断。",
+      "en": "Clue: B goes on 「できれば今週中にお願いします」, wanting them out early; what comes before 「から」 is the reason for that request.\nRule: 「verb dictionary form (「配る」「持っていく」) ＋ に越したことはない」 = nothing beats …, a common-sense judgement everyone would accept."
+    },
+    "wrong": [
+      {
+        "zh": "「わけにはいかない」是“（出于情理）不能……”；说“不能提前发”，后面就不会请对方本周内发。",
+        "en": "「わけにはいかない」 means \"can't (for social or moral reasons)\"; if they couldn't be handed out early, B wouldn't ask for them this week."
+      },
+      {
+        "zh": "「というものでもない」是“也并不是说……”，否定“早发为好”，和后面的请求矛盾。",
+        "en": "「というものでもない」 means \"it isn't necessarily that …\", denying that early is better, which contradicts the request that follows."
+      },
+      null,
+      {
+        "zh": "「どころではない」是“哪里顾得上……”，表示没有那个余力，不能作为请对方早发的理由。",
+        "en": "「どころではない」 means \"this is no time for …\"; it can't be the reason for asking someone to hand them out early."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#2",
+      "lesson70#1"
+    ],
+    "difficulty": 2,
+    "stem": "このあたりは冬になると道路が凍るので、うっかりスピードを（　）、大きな事故につながりかねない。",
+    "options": [
+      "出そうものなら",
+      "出せるものなら",
+      "出さないことには",
+      "出したところで"
+    ],
+    "answer": 0,
+    "full": "このあたりは冬になると道路が凍るので、うっかりスピードを出そうものなら、大きな事故につながりかねない。",
+    "tr": {
+      "zh": "这一带一到冬天路面就结冰，万一不小心开快了，就可能酿成大事故。",
+      "en": "The roads around here freeze in winter, so if you carelessly speed, it could well lead to a serious accident."
+    },
+    "why": {
+      "zh": "线索：「うっかり」＋后面的严重后果「大きな事故につながりかねない」。\n规则：「动词意向形（「出そう」「言おう」）＋ものなら」＝万一做了A，就会出大事，后面是严重的后果。",
+      "en": "Clue: 「うっかり」 and the grave outcome that follows, 「大きな事故につながりかねない」.\nRule: 「verb volitional form (「出そう」「言おう」) ＋ ものなら」 = if one should happen to do A, something terrible follows."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「可能形＋ものなら」是“要是能……的话”，后面接愿望；这里后面是事故，而且和「うっかり」不搭。",
+        "en": "「potential ＋ ものなら」 means \"if one could …\" and leads to a wish; here an accident follows, and it clashes with 「うっかり」."
+      },
+      {
+        "zh": "「ないことには」是“不……的话（就不行）”；“不开快就会出事故”意思反了。",
+        "en": "「ないことには」 means \"unless …\"; \"unless you speed, there may be an accident\" says the opposite."
+      },
+      {
+        "zh": "「たところで」是“就算……也（没用）”，后面接“结果不会改变”的内容，不接「事故につながりかねない」。",
+        "en": "「たところで」 means \"even if … (it's no use)\" and leads to \"nothing changes\", not to 「事故につながりかねない」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l70-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「来月、初めて学会で発表するんですが、緊張しそうで…。」\nB「それなら、本番までに何度も声に出して（　）。」",
+    "options": [
+      "練習しておいたものですよ",
+      "練習しておくことですよ",
+      "練習しておくわけですよ",
+      "練習しておくところですよ"
+    ],
+    "answer": 1,
+    "full": "A「来月、初めて学会で発表するんですが、緊張しそうで…。」\nB「それなら、本番までに何度も声に出して練習しておくことですよ。」",
+    "tr": {
+      "zh": "A“下个月我第一次在学会上发表，感觉会很紧张……” B“那样的话，正式上场之前要反复出声练习。”",
+      "en": "A: \"I'm presenting at an academic conference for the first time next month, and I think I'll be nervous…\" B: \"In that case, the thing to do is practise out loud again and again before the day.\""
+    },
+    "why": {
+      "zh": "线索：A 在说自己的担心，B 用「それなら」回应，是在给对方提建议。\n规则：「动词辞书形／ない形＋ことだ」＝（针对对方的具体情况）应该……、最好……，是上对下或有经验的人给的忠告（「休むことだ」「無理をしないことだ」）。",
+      "en": "Clue: A is voicing a worry and B answers with 「それなら」: B is giving advice.\nRule: 「verb dictionary form / nai-form ＋ ことだ」 = \"you should …\", advice for the listener's particular situation, from a senior or someone experienced (「休むことだ」「無理をしないことだ」)."
+    },
+    "wrong": [
+      {
+        "zh": "「たものだ」是回忆过去的习惯，和指将来的「本番までに」对不上，也不是建议。",
+        "en": "「たものだ」 recalls a past habit; it doesn't match 「本番までに」, which points to the future, and it isn't advice."
+      },
+      null,
+      {
+        "zh": "「わけだ」是“难怪……／也就是说……”，说明由事实得出的结论，不用来给人建议。",
+        "en": "「わけだ」 means \"no wonder … / which means …\", a conclusion drawn from facts, not a way to give advice."
+      },
+      {
+        "zh": "「ところだ」是“正要……”，说的是说话人自己马上要做的事，接在「それなら」后面答非所问。",
+        "en": "「ところだ」 means \"I'm just about to …\", something the speaker is about to do; after 「それなら」 it doesn't answer A."
+      }
+    ]
+  }
+]

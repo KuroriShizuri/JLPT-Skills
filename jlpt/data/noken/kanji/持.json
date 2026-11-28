@@ -1,0 +1,49 @@
+{
+  "character": "持",
+  "level": "n5",
+  "meanings": {
+    "es": ["agarrar", "tener", "poseer"],
+    "en": ["to hold, to grab", "to have", "to own"]
+  },
+  "onyomi": ["ジ"],
+  "kunyomi": ["も.つ"],
+  "strokes": 9,
+  "examples": [
+    {
+      "word": "持[も]つ",
+      "meaning": {
+        "es": "agarrar, tener",
+        "en": "to hold, to carry"
+      }
+    },
+    {
+      "word": "金持[かねも]ち",
+      "meaning": {
+        "es": "rico",
+        "en": "rich"
+      }
+    },
+    {
+      "word": "気持[きも]ち",
+      "meaning": {
+        "es": "sentimiento",
+        "en": "feeling"
+      }
+    },
+    {
+      "word": "支持[しじ]",
+      "meaning": {
+        "es": "apoyo",
+        "en": "support"
+      }
+    },
+    {
+      "word": "所持[しょじ]",
+      "meaning": {
+        "es": "posesión",
+        "en": "possession"
+      }
+    }
+  ],
+  "similar": ["待", "時"]
+}

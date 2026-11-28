@@ -1,0 +1,858 @@
+[
+  {
+    "id": "n1-l78-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#1"
+    ],
+    "difficulty": 2,
+    "stem": "立地といい設備（　）、この会場なら国際会議にも十分対応できる。",
+    "options": [
+      "といわず",
+      "といい",
+      "なり",
+      "だの"
+    ],
+    "answer": 1,
+    "full": "立地といい設備といい、この会場なら国際会議にも十分対応できる。",
+    "tr": {
+      "zh": "无论是地段还是设施，这个会场应对国际会议都绰绰有余。",
+      "en": "In both location and facilities, this venue could easily handle an international conference."
+    },
+    "why": {
+      "zh": "线索：前面已经有「立地といい」，空格前是名词「設備」；后项「十分対応できる」是说话人对会场的评价。\n规则：「名词＋といい＋名词＋といい」＝无论A还是B（都……），挑出两个方面，引出对整体的评价；两个「といい」成对用。",
+      "en": "Clue: 「立地といい」 is already there, the blank follows the noun 「設備」, and 「十分対応できる」 is the speaker's verdict on the venue.\nRule: 「noun ＋ といい ＋ noun ＋ といい」 = in both A and B: two aspects are picked out, leading to a verdict on the whole; the two 「といい」 come as a pair."
+    },
+    "wrong": [
+      {
+        "zh": "「といわず」要成对使用（AといわずBといわず），后项是客观事实，不和「といい」搭配。",
+        "en": "「といわず」 pairs with itself (AといわずBといわず) and describes facts; it doesn't pair with 「といい」."
+      },
+      null,
+      {
+        "zh": "「なり〜なり」后项是建议、命令，而且要成对，这里是评价。",
+        "en": "「なり〜なり」 leads to advice or an order and pairs with itself; this is an evaluation."
+      },
+      {
+        "zh": "「だの」是带不满的列举，和称赞的后项不符，也不和「といい」成对。",
+        "en": "「だの」 lists with a complaint, which clashes with the praise, and doesn't pair with 「といい」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#1"
+    ],
+    "difficulty": 2,
+    "stem": "（　）、このマンションは申し分ない。",
+    "options": [
+      "眺めといわず日当たりといわず",
+      "眺めなり日当たりなり",
+      "眺めといい日当たりといい",
+      "眺めだの日当たりだの"
+    ],
+    "answer": 2,
+    "full": "眺めといい日当たりといい、このマンションは申し分ない。",
+    "tr": {
+      "zh": "无论是景观还是采光，这套公寓都无可挑剔。",
+      "en": "In both its view and its sunlight, this flat leaves nothing to be desired."
+    },
+    "why": {
+      "zh": "线索：句尾「申し分ない」是说话人的评价；「眺め」「日当たり」是这套公寓的两个方面。\n规则：「AといいBといい」＝从两个方面看都……，引出说话人对整体的评价，赞赏或不满都可以。",
+      "en": "Clue: 「申し分ない」 at the end is the speaker's verdict, and 「眺め」 and 「日当たり」 are two aspects of the flat.\nRule: 「A といい B といい」 = looking at both A and B…, leading into the speaker's verdict on the whole, whether praise or complaint."
+    },
+    "wrong": [
+      {
+        "zh": "「といわず〜といわず」后项是“到处、全部”的客观事实，不能接「申し分ない」这样的评价。",
+        "en": "「といわず〜といわず」 describes a fact (everywhere, all over), not a verdict like 「申し分ない」."
+      },
+      {
+        "zh": "「なり〜なり」后项是建议、命令，不是评价。",
+        "en": "「なり〜なり」 leads to advice or an order, not an evaluation."
+      },
+      null,
+      {
+        "zh": "「だの〜だの」带不满，和称赞「申し分ない」矛盾。",
+        "en": "「だの〜だの」 is a complaint, which contradicts 「申し分ない」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-003",
+    "type": "narabe",
+    "refs": [
+      "lesson78#1"
+    ],
+    "difficulty": 2,
+    "stem": "この部屋は、日当たり [_] [_] [★] [_]。",
+    "options": [
+      "といい",
+      "近さといい",
+      "駅からの",
+      "申し分ない"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "full": "この部屋は、日当たりといい駅からの近さといい申し分ない。",
+    "tr": {
+      "zh": "这个房间无论是采光还是离车站近，都无可挑剔。",
+      "en": "This room is perfect, both for its sunlight and for how close it is to the station."
+    },
+    "why": {
+      "zh": "线索：「日当たり」后面要接「といい」，选项里另一个「近さといい」与它成对；评价「申し分ない」放在句尾。\n怎么排：先拼「日当たり＋といい」；第二个方面是「駅からの近さといい」，「駅からの」修饰「近さ」；最后接评价「申し分ない」。顺序：といい → 駅からの → 近さといい → 申し分ない，★ 是「近さといい」。\n容易错：把「駅からの」放在「申し分ない」前面。「〜の」修饰名词，要放在「近さ」前面：「駅からの近さ」。",
+      "en": "Clue: 「日当たり」 needs 「といい」 after it, and 「近さといい」 is its partner; the verdict 「申し分ない」 goes at the end.\nOrder: Build 「日当たり ＋ といい」 first; the second aspect is 「駅からの近さといい」, with 「駅からの」 modifying 「近さ」; the verdict 「申し分ない」 comes last: といい → 駅からの → 近さといい → 申し分ない. The ★ is 「近さといい」.\nTrap: Putting 「駅からの」 before 「申し分ない」. 「〜の」 modifies a noun and goes in front of 「近さ」: 「駅からの近さ」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l78-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#2"
+    ],
+    "difficulty": 2,
+    "stem": "大掃除をしたら、棚の上といわず机の下（　）、家じゅうから埃が出てきた。",
+    "options": [
+      "といい",
+      "やら",
+      "といわず",
+      "なり"
+    ],
+    "answer": 2,
+    "full": "大掃除をしたら、棚の上といわず机の下といわず、家じゅうから埃が出てきた。",
+    "tr": {
+      "zh": "一大扫除，不管是架子上还是桌子底下，家里到处都扫出了灰尘。",
+      "en": "When we did the big clean, dust came out from all over the house — on the shelves, under the desk, everywhere."
+    },
+    "why": {
+      "zh": "线索：前面已有「棚の上といわず」，后项「家じゅうから埃が出てきた」是“到处都……”的客观事实。\n规则：「名词＋といわず＋名词＋といわず」＝不分A和B，全部、到处都……；A、B多是场所、身体部位、时间，后项是事实描写。",
+      "en": "Clue: 「棚の上といわず」 is already there, and 「家じゅうから埃が出てきた」 is a plain fact: it was everywhere.\nRule: 「noun ＋ といわず ＋ noun ＋ といわず」 = A and B alike, all of it, everywhere; A and B are usually places, body parts or times, and what follows describes a fact."
+    },
+    "wrong": [
+      {
+        "zh": "「といい〜といい」后项要是评价，而且不和「といわず」成对。",
+        "en": "「といい〜といい」 needs an evaluation and doesn't pair with 「といわず」."
+      },
+      {
+        "zh": "「やら〜やら」要成对使用，不和「といわず」搭配。",
+        "en": "「やら〜やら」 pairs with itself, not with 「といわず」."
+      },
+      null,
+      {
+        "zh": "「なり〜なり」后项是建议、命令，不叙述过去的事。",
+        "en": "「なり〜なり」 leads to advice or an order, not a past event."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#2"
+    ],
+    "difficulty": 2,
+    "stem": "締め切り前の一か月、彼女は（　）机に向かい、論文を書き続けた。",
+    "options": [
+      "昼といい夜といい",
+      "昼につけ夜につけ",
+      "昼なり夜なり",
+      "昼といわず夜といわず"
+    ],
+    "answer": 3,
+    "full": "締め切り前の一か月、彼女は昼といわず夜といわず机に向かい、論文を書き続けた。",
+    "tr": {
+      "zh": "截稿前的一个月，她不分白天黑夜地伏案写论文。",
+      "en": "In the month before the deadline, she sat at her desk day and night, writing her thesis."
+    },
+    "why": {
+      "zh": "线索：「昼」和「夜」合起来是“一天到晚”；后项「机に向かい、論文を書き続けた」是在叙述她做了什么，不是评价。\n规则：「AといわずBといわず」＝不分A和B，一直、到处都……；A、B能组成一个整体（昼＋夜→整天），后项是事实。",
+      "en": "Clue: 「昼」 and 「夜」 together mean \"around the clock\", and 「机に向かい、論文を書き続けた」 narrates what she did; it's not a verdict.\nRule: 「A といわず B といわず」 = A and B alike, all the time, everywhere; A and B make up a whole (day ＋ night → all day long), and what follows is a fact."
+    },
+    "wrong": [
+      {
+        "zh": "「といい〜といい」后项要是说话人的评价，这里是在叙述她的行为。",
+        "en": "「といい〜といい」 needs the speaker's evaluation; this narrates what she did."
+      },
+      {
+        "zh": "「AにつけBにつけ」接「いい／悪い」「うれしい／悲しい」这类意思相对的词，表示“无论哪种情况都…”，不说「昼につけ夜につけ」。",
+        "en": "「AにつけBにつけ」 pairs opposites like いい／悪い or うれしい／悲しい (\"whether good or bad\"); 「昼につけ夜につけ」 isn't said."
+      },
+      {
+        "zh": "「なり〜なり」后项是建议、命令，不叙述过去。",
+        "en": "「なり〜なり」 leads to advice or an order, not past narration."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l78-006",
+    "type": "narabe",
+    "refs": [
+      "lesson78#2"
+    ],
+    "difficulty": 2,
+    "stem": "雨の中を走って帰ってきた息子は、頭 [_] [_] [_] [★]。",
+    "options": [
+      "なっていた",
+      "びしょ濡れに",
+      "といわず",
+      "背中といわず"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "雨の中を走って帰ってきた息子は、頭といわず背中といわずびしょ濡れになっていた。",
+    "tr": {
+      "zh": "冒雨跑回家的儿子，头上背上全都湿透了。",
+      "en": "My son, who had run home through the rain, was soaked through, head and back alike."
+    },
+    "why": {
+      "zh": "线索：「頭」后面要接「といわず」，另一个「背中といわず」与它成对；后项是事实「びしょ濡れになっていた」。\n怎么排：先拼「頭といわず＋背中といわず」（头上背上全都）；后面「びしょ濡れに＋なっていた」组成「〜になる」。顺序：といわず → 背中といわず → びしょ濡れに → なっていた，★ 是「なっていた」。\n容易错：把「なっていた」放在「びしょ濡れに」前面。「名词／な形容词＋に＋なる」，「に」后面才接「なる」：「びしょ濡れになる」。",
+      "en": "Clue: 「頭」 needs 「といわず」 after it, and 「背中といわず」 is its partner; then comes the fact 「びしょ濡れになっていた」.\nOrder: Build 「頭といわず ＋ 背中といわず」 (head and back alike) first; then 「びしょ濡れに ＋ なっていた」 makes 「〜になる」: といわず → 背中といわず → びしょ濡れに → なっていた. The ★ is 「なっていた」.\nTrap: Putting 「なっていた」 before 「びしょ濡れに」. It's 「noun / な-adjective ＋ に ＋ なる」, with 「なる」 after 「に」: 「びしょ濡れになる」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l78-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#3"
+    ],
+    "difficulty": 2,
+    "stem": "使わない本は、古本屋に売る（　）図書館に寄付するなりして、早く片付けなさい。",
+    "options": [
+      "だの",
+      "なり",
+      "たり",
+      "やら"
+    ],
+    "answer": 1,
+    "full": "使わない本は、古本屋に売るなり図書館に寄付するなりして、早く片付けなさい。",
+    "tr": {
+      "zh": "不用的书，要么卖给旧书店，要么捐给图书馆，赶紧处理掉。",
+      "en": "Sell the books you don't use to a second-hand shop or donate them to the library — just get them cleared away soon."
+    },
+    "why": {
+      "zh": "线索：后面有「寄付するなり」，空格前是辞书形「売る」；句尾「片付けなさい」是命令。\n规则：「辞书形＋なり＋辞书形＋なり（する）」＝或A或B，随便哪种，总之要去做；后项是建议、命令、请求。\n辨析：「たり〜たり」还能叙述过去的事；「なり〜なり」是面向今后、催人去做的。",
+      "en": "Clue: 「寄付するなり」 comes later, the blank follows the dictionary form 「売る」, and 「片付けなさい」 at the end is an order.\nRule: 「dictionary form ＋ なり ＋ dictionary form ＋ なり（する）」 = A or B, either will do, but do something; the main clause is advice, an order or a request.\nContrast: 「たり〜たり」 can also narrate the past; 「なり〜なり」 looks ahead and urges action."
+    },
+    "wrong": [
+      {
+        "zh": "「だの」是带不满的列举，不和「なり」成对，也不用于命令。",
+        "en": "「だの」 lists complaints, doesn't pair with 「なり」 and isn't used for orders."
+      },
+      null,
+      {
+        "zh": "「たり」要接た形（売ったり），而且要和「たり」成对。",
+        "en": "「たり」 needs the ta-form (売ったり) and pairs with another 「たり」."
+      },
+      {
+        "zh": "「やら〜やら」表示杂乱，不和「なり」成对，也不用于命令。",
+        "en": "「やら〜やら」 suggests a jumble, doesn't pair with 「なり」 and isn't for orders."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#3"
+    ],
+    "difficulty": 2,
+    "stem": "分からない言葉があったら、（　）して、自分で意味を確かめなさい。",
+    "options": [
+      "辞書を引くだのネットで調べるだの",
+      "辞書を引くなりネットで調べるなり",
+      "辞書を引こうがネットで調べまいが",
+      "辞書を引くやらネットで調べるやら"
+    ],
+    "answer": 1,
+    "full": "分からない言葉があったら、辞書を引くなりネットで調べるなりして、自分で意味を確かめなさい。",
+    "tr": {
+      "zh": "有不懂的词，查词典也好上网查也好，要自己弄清楚意思。",
+      "en": "If there's a word you don't know, look it up in a dictionary or online — check the meaning yourself."
+    },
+    "why": {
+      "zh": "线索：句尾是命令「確かめなさい」，空格后的「して」把两种办法连到后面；「辞書を引く」「ネットで調べる」是两种可行的办法。\n规则：「AなりBなり（する）」＝举出两种做法作为例子，哪种都行，总之要做；后项是建议、命令。",
+      "en": "Clue: The sentence ends in an order, 「確かめなさい」, and 「して」 after the blank links two ways of doing it: 「辞書を引く」 and 「ネットで調べる」.\nRule: 「A なり B なり（する）」 = two possible ways given as examples: either will do, but do something; the main clause is advice or an order."
+    },
+    "wrong": [
+      {
+        "zh": "「だの〜だの」带不满、多用于转述牢骚，不用于提建议、下命令。",
+        "en": "「だの〜だの」 reports complaints; it isn't used to give advice or orders."
+      },
+      null,
+      {
+        "zh": "「（よ）うが〜まいが」必须是同一个动词的肯定和否定，表示“不管做不做”，和命令不符。",
+        "en": "「（よ）うが〜まいが」 needs one verb in positive and negative (whether or not), which doesn't fit an order."
+      },
+      {
+        "zh": "「やら〜やら」表示事情杂乱、忙乱，不用于命令。",
+        "en": "「やら〜やら」 describes a jumble of things, not options in an order."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-009",
+    "type": "narabe",
+    "refs": [
+      "lesson78#3"
+    ],
+    "difficulty": 2,
+    "stem": "休みの日くらい、家でゆっくり休む [★] [_] [_] [_] いいのに。",
+    "options": [
+      "楽しむなり",
+      "なり",
+      "すれば",
+      "趣味を"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "休みの日くらい、家でゆっくり休むなり趣味を楽しむなりすればいいのに。",
+    "tr": {
+      "zh": "至少休息日，在家好好休息也好，享受一下爱好也好，多好啊。",
+      "en": "On your days off at least, you could rest at home or enjoy a hobby or something."
+    },
+    "why": {
+      "zh": "线索：空格前是辞书形「休む」，选项里有「なり」「楽しむなり」「すれば」，是「AなりBなりすればいい」。\n怎么排：「休む」后面先接「なり」；第二个做法是「趣味を楽しむなり」，「趣味を」是「楽しむ」的宾语；最后「すれば」接句尾「いいのに」。顺序：なり → 趣味を → 楽しむなり → すれば，★ 是「なり」。\n容易错：把「すれば」放在中间。「なり〜なり」要说完两个选项，再用「する」把它们收起来：「AなりBなりすればいい」。",
+      "en": "Clue: The blank follows the dictionary form 「休む」, and the pieces 「なり」「楽しむなり」「すれば」 point to 「A なり B なりすればいい」.\nOrder: 「休む」 takes 「なり」 first; the second option is 「趣味を楽しむなり」, with 「趣味を」 as the object of 「楽しむ」; 「すれば」 comes last, before 「いいのに」: なり → 趣味を → 楽しむなり → すれば. The ★ is 「なり」.\nTrap: Putting 「すれば」 in the middle. Both options come first, then 「する」 wraps them up: 「A なり B なりすればいい」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l78-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#4"
+    ],
+    "difficulty": 2,
+    "stem": "国内の取引（　）海外の取引であれ、契約書の内容は必ず確認すべきだ。",
+    "options": [
+      "といい",
+      "であれ",
+      "といわず",
+      "なり"
+    ],
+    "answer": 1,
+    "full": "国内の取引であれ海外の取引であれ、契約書の内容は必ず確認すべきだ。",
+    "tr": {
+      "zh": "无论是国内交易还是海外交易，都必须确认合同的内容。",
+      "en": "Whether a deal is domestic or overseas, the contract must always be checked."
+    },
+    "why": {
+      "zh": "线索：后面已有「海外の取引であれ」，空格前是名词「国内の取引」；后项「必ず確認すべきだ」是一般性的主张。\n规则：「名词＋であれ＋名词＋であれ」＝无论A还是B，后项都成立；书面语，后项多是「〜べきだ」这类判断、规则。",
+      "en": "Clue: 「海外の取引であれ」 is already there, the blank follows the noun 「国内の取引」, and 「必ず確認すべきだ」 is a general rule.\nRule: 「noun ＋ であれ ＋ noun ＋ であれ」 = whether A or B, the main clause holds; written style, usually followed by a judgment or rule such as 「〜べきだ」."
+    },
+    "wrong": [
+      {
+        "zh": "「といい」不和「であれ」成对，后项要是对某个对象的评价。",
+        "en": "「といい」 doesn't pair with 「であれ」 and needs an evaluation of one thing."
+      },
+      null,
+      {
+        "zh": "「といわず」不和「であれ」成对，后项是客观事实。",
+        "en": "「といわず」 doesn't pair with 「であれ」 and describes a fact."
+      },
+      {
+        "zh": "「なり」不和「であれ」成对，「なり〜なり」后项是建议、命令。",
+        "en": "「なり」 doesn't pair with 「であれ」; 「なり〜なり」 leads to advice or an order."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#4"
+    ],
+    "difficulty": 2,
+    "stem": "理由はどう（　）、約束を破ったことに変わりはない。",
+    "options": [
+      "だの",
+      "であれ",
+      "であって",
+      "といい"
+    ],
+    "answer": 1,
+    "full": "理由はどうであれ、約束を破ったことに変わりはない。",
+    "tr": {
+      "zh": "不管理由是什么，违背约定这一点都没有改变。",
+      "en": "Whatever the reason, the fact remains that you broke your promise."
+    },
+    "why": {
+      "zh": "线索：空格前是疑问词「どう」，后项「〜に変わりはない」说结论不受影响。\n规则：「疑问词＋であれ」（「何であれ」「誰であれ」「どうであれ」）＝不管是什么、怎样，后项都成立；「理由はどうであれ」是常用说法。",
+      "en": "Clue: Before the blank is the question word 「どう」, and 「〜に変わりはない」 says the conclusion is unaffected.\nRule: 「question word ＋ であれ」 (「何であれ」「誰であれ」「どうであれ」) = whatever / however it is, the main clause holds; 「理由はどうであれ」 is a common phrase."
+    },
+    "wrong": [
+      {
+        "zh": "「だの」是带不满的列举，不能接疑问词表示“不管怎样”。",
+        "en": "「だの」 lists complaints; it can't follow a question word to mean \"whatever\"."
+      },
+      null,
+      {
+        "zh": "「であって」是“是……而……”，「どうであって」不成立。",
+        "en": "「であって」 means \"is…, and\"; 「どうであって」 isn't Japanese."
+      },
+      {
+        "zh": "「といい」要成对接名词，用于评价，不能接疑问词。",
+        "en": "「といい」 pairs two nouns for an evaluation; it can't follow a question word."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-012",
+    "type": "narabe",
+    "refs": [
+      "lesson78#4"
+    ],
+    "difficulty": 2,
+    "stem": "相手が [_] [★] [_] [_] 態度を変えるべきではない。",
+    "options": [
+      "であれ",
+      "接客の",
+      "際に",
+      "誰"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "full": "相手が誰であれ接客の際に態度を変えるべきではない。",
+    "tr": {
+      "zh": "不管对方是谁，接待客人时都不应该改变态度。",
+      "en": "Whoever the customer is, you shouldn't change your attitude when serving them."
+    },
+    "why": {
+      "zh": "线索：「であれ」前面能接疑问词，选项里的「誰」正好接在「相手が」后面，组成「相手が誰であれ」。\n怎么排：先拼「誰＋であれ」（不管对方是谁）；后项里「接客の」修饰「際に」，组成「接客の際に」，再接「態度を変えるべきではない」。顺序：誰 → であれ → 接客の → 際に，★ 是「であれ」。\n容易错：把「接客の際に」放在「誰であれ」前面。「相手が」要直接接「誰であれ」，中间不插别的词。",
+      "en": "Clue: 「であれ」 can follow a question word, and 「誰」 fits right after 「相手が」, giving 「相手が誰であれ」.\nOrder: Build 「誰 ＋ であれ」 (whoever the other person is) first. In the main clause 「接客の」 modifies 「際に」, giving 「接客の際に」, which leads into 「態度を変えるべきではない」: 誰 → であれ → 接客の → 際に. The ★ is 「であれ」.\nTrap: Putting 「接客の際に」 before 「誰であれ」. 「相手が」 goes straight into 「誰であれ」, with nothing in between."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l78-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#5"
+    ],
+    "difficulty": 2,
+    "stem": "娘は、服が地味（　）髪型が古いだのと、私の格好にいちいちケチをつける。",
+    "options": [
+      "なり",
+      "であれ",
+      "だの",
+      "といい"
+    ],
+    "answer": 2,
+    "full": "娘は、服が地味だの髪型が古いだのと、私の格好にいちいちケチをつける。",
+    "tr": {
+      "zh": "女儿又说我衣服土气，又说我发型过时，对我的打扮处处挑刺。",
+      "en": "My daughter nitpicks everything about how I look — my clothes are too plain, my hairstyle is dated…"
+    },
+    "why": {
+      "zh": "线索：后面有「髪型が古いだの」成对，句尾「いちいちケチをつける」是挑刺、抱怨。\n规则：「AだのBだの（と）」＝又是A又是B，带不满、厌烦，多用来转述别人的挑剔或牢骚；名词、な形容词词干直接接（「地味だの」）。",
+      "en": "Clue: 「髪型が古いだの」 completes the pair, and 「いちいちケチをつける」 at the end is nitpicking, a complaint.\nRule: 「A だの B だの（と）」 = A, and B, and so on, with irritation, usually reporting someone's nitpicking or grumbling; a noun or な-adjective stem attaches directly (「地味だの」)."
+    },
+    "wrong": [
+      {
+        "zh": "「地味なり」不成立，「なり〜なり」是提建议，不表示抱怨。",
+        "en": "「地味なり」 doesn't work here, and 「なり〜なり」 gives advice, not complaints."
+      },
+      {
+        "zh": "「であれ」是“无论是……”，后项是一般性判断，不和「だの」成对。",
+        "en": "「であれ」 (whether it be) leads to a general judgment and doesn't pair with 「だの」."
+      },
+      null,
+      {
+        "zh": "「といい」只接名词、用于评价，不和「だの」成对。",
+        "en": "「といい」 takes nouns for an evaluation and doesn't pair with 「だの」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#5"
+    ],
+    "difficulty": 2,
+    "stem": "その客は、（　）と、さんざん文句を言って帰っていった。",
+    "options": [
+      "料理が冷めているなり店員の態度が悪いなり",
+      "料理が冷めているだの店員の態度が悪いだの",
+      "料理が冷めていようが店員の態度が悪かろうが",
+      "料理が冷めているといい店員の態度が悪いといい"
+    ],
+    "answer": 1,
+    "full": "その客は、料理が冷めているだの店員の態度が悪いだのと、さんざん文句を言って帰っていった。",
+    "tr": {
+      "zh": "那位客人又说菜凉了，又说店员态度差，大发了一通牢骚才走。",
+      "en": "The customer complained at length — the food was cold, the staff were rude — before leaving."
+    },
+    "why": {
+      "zh": "线索：空格后是「と」，后面「さんざん文句を言って」；空格里是客人抱怨的内容。\n规则：「AだのBだのと（言う）」＝转述别人又说A又说B，带不满、厌烦；动词、い形容词用普通形接（「冷めているだの」「悪いだの」）。",
+      "en": "Clue: The blank is followed by 「と」 and 「さんざん文句を言って」: what goes in the blank is what the customer complained about.\nRule: 「A だの B だのと（言う）」 = reporting that someone went on about A and B, with irritation; verbs and い-adjectives attach in the plain form (「冷めているだの」「悪いだの」)."
+    },
+    "wrong": [
+      {
+        "zh": "「なり〜なり」是提出可选的做法，不用来转述抱怨。",
+        "en": "「なり〜なり」 offers options to act on; it doesn't report complaints."
+      },
+      null,
+      {
+        "zh": "「（よ）うが〜うが」是“不管……”，不能作「文句を言う」的内容。",
+        "en": "「（よ）うが〜うが」 means \"no matter whether\"; it can't be the content of a complaint."
+      },
+      {
+        "zh": "「といい」只接名词，用于评价，不能接动词句。",
+        "en": "「といい」 takes nouns for an evaluation, not whole clauses."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-015",
+    "type": "narabe",
+    "refs": [
+      "lesson78#5"
+    ],
+    "difficulty": 2,
+    "stem": "祖母は、寒い [_] [_] [★] [_]、なかなか散歩に出かけようとしない。",
+    "options": [
+      "言って",
+      "と",
+      "だの",
+      "膝が痛いだの"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "祖母は、寒いだの膝が痛いだのと言って、なかなか散歩に出かけようとしない。",
+    "tr": {
+      "zh": "祖母一会儿说冷，一会儿说膝盖疼，总是不肯出去散步。",
+      "en": "Grandma keeps saying it's too cold or her knees hurt, and just won't go out for a walk."
+    },
+    "why": {
+      "zh": "线索：「寒い」后面接「だの」，另一个「膝が痛いだの」与它成对；「だの〜だの」后面常接「と言って」转述别人的话。\n怎么排：先拼「寒いだの＋膝が痛いだの」；再用引用的「と」把两个借口收起来，接「言って」，连到后面的「なかなか〜ようとしない」。顺序：だの → 膝が痛いだの → と → 言って，★ 是「と」。\n容易错：把「と」放在两个「だの」中间。「と」引用的是“冷啦、膝盖疼啦”这一整串话，要放在第二个「だの」后面。",
+      "en": "Clue: 「寒い」 takes 「だの」, and 「膝が痛いだの」 is its partner; 「だの〜だの」 is often followed by 「と言って」 to report what someone said.\nOrder: Build 「寒いだの ＋ 膝が痛いだの」 first; the quoting 「と」 then wraps up both excuses and takes 「言って」, which leads into 「なかなか〜ようとしない」: だの → 膝が痛いだの → と → 言って. The ★ is 「と」.\nTrap: Putting 「と」 between the two 「だの」. 「と」 quotes the whole string, \"it's cold, my knees hurt\", so it comes after the second 「だの」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l78-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#6"
+    ],
+    "difficulty": 1,
+    "stem": "客が来ようが（　）、店は毎日決まった時間に開けることにしている。",
+    "options": [
+      "来るまいが",
+      "来ないまでも",
+      "来たところで",
+      "来ようものなら"
+    ],
+    "answer": 0,
+    "full": "客が来ようが来るまいが、店は毎日決まった時間に開けることにしている。",
+    "tr": {
+      "zh": "不管有没有客人来，我都坚持每天在固定的时间开店。",
+      "en": "Whether customers come or not, I make a point of opening the shop at the same time every day."
+    },
+    "why": {
+      "zh": "线索：前面是意向形「来ようが」，后项「決まった時間に開けることにしている」不受客人来不来的影响。\n规则：「意向形＋が＋同一动词的まい形＋が」＝不管做不做都……；「来る」的まい形是「来るまい」（也说「来まい」），「まい」前面不再加「ない」。",
+      "en": "Clue: The volitional 「来ようが」 comes first, and 「決まった時間に開けることにしている」 doesn't depend on whether customers come.\nRule: 「volitional ＋ が ＋ the same verb's まい form ＋ が」 = whether you do it or not; the まい form of 「来る」 is 「来るまい」 (also 「来まい」), with no 「ない」 before 「まい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ないまでも」是“即使达不到……至少也……”，不能和「来ようが」成对。",
+        "en": "「ないまでも」 is \"even if not …, at least\"; it doesn't pair with 「来ようが」."
+      },
+      {
+        "zh": "「たところで」是“即使……也没用”，不能和「来ようが」组成“来不来都……”。",
+        "en": "「たところで」 is \"even if … it's no use\"; it can't pair with 「来ようが」."
+      },
+      {
+        "zh": "「ようものなら」是“万一……就糟了”，后项要是坏结果，也不能和「来ようが」成对。",
+        "en": "「ようものなら」 is \"if by any chance … (something bad)\"; it doesn't pair with 「来ようが」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#6"
+    ],
+    "difficulty": 2,
+    "stem": "彼が会議に出席し（　）、決定はもう変わらない。",
+    "options": [
+      "ようものなら",
+      "たりしなかったり",
+      "ようがするまいが",
+      "ないまでも"
+    ],
+    "answer": 2,
+    "full": "彼が会議に出席しようがするまいが、決定はもう変わらない。",
+    "tr": {
+      "zh": "不管他出不出席会议，决定都已经不会改变了。",
+      "en": "Whether he attends the meeting or not, the decision won't change now."
+    },
+    "why": {
+      "zh": "线索：空格前是「出席し」，后项「決定はもう変わらない」说他出不出席都没有影响。\n规则：「しようがするまいが」＝做也好不做也好，后项都不受影响；「する」的まい形是「するまい」（也说「しまい」「すまい」），前后用同一个动词。",
+      "en": "Clue: Before the blank is 「出席し」, and 「決定はもう変わらない」 says it makes no difference whether he attends.\nRule: 「しようがするまいが」 = whether one does it or not, the main clause is unaffected; the まい form of 「する」 is 「するまい」 (also 「しまい」「すまい」), and both halves use the same verb."
+    },
+    "wrong": [
+      {
+        "zh": "「ようものなら」是“万一……就（会很糟）”，后项是坏结果，和“决定不变”不符。",
+        "en": "「ようものなら」 means \"if… were to happen, trouble would follow\"; \"the decision won't change\" isn't that."
+      },
+      {
+        "zh": "「たりしなかったり」表示“时而出席时而不出席”的反复，不表示“不管……都”。",
+        "en": "「たりしなかったり」 means \"sometimes yes, sometimes no\", not \"whether or not\"."
+      },
+      null,
+      {
+        "zh": "「ないまでも」是“即使不……至少也……”，后项要是最低限度的要求，不符合句意。",
+        "en": "「ないまでも」 (even if not…, at least) needs a minimum demand after it."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-018",
+    "type": "narabe",
+    "refs": [
+      "lesson78#6"
+    ],
+    "difficulty": 2,
+    "stem": "部長が [_] [_] [_] [★] 予定どおり始めます。",
+    "options": [
+      "会議は",
+      "まいと",
+      "来ようと",
+      "来る"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "部長が来ようと来るまいと会議は予定どおり始めます。",
+    "tr": {
+      "zh": "不管部长来不来，会议都按计划开始。",
+      "en": "Whether the department head comes or not, the meeting will start as planned."
+    },
+    "why": {
+      "zh": "线索：选项里有意向形「来ようと」和「まいと」，是「〜ようと〜まいと」（不管……不……）。\n怎么排：先放意向形「来ようと」，再放同一动词的否定「来る＋まいと」（「来る」的まい形是「来るまい」）；不受影响的主句主题「会議は」放在后面，接「予定どおり始めます」。顺序：来ようと → 来る → まいと → 会議は，★ 是「会議は」。\n容易错：把「会議は」放在「部長が」后面。「部長が来ようと来るまいと」是一个整体，主句的主题「会議は」放在它后面。",
+      "en": "Clue: The pieces include the volitional 「来ようと」 and 「まいと」: the pattern 「〜ようと〜まいと」 (whether or not).\nOrder: The volitional 「来ようと」 comes first, then the same verb's negative 「来る ＋ まいと」 (the まい form of 「来る」 is 「来るまい」); the main-clause topic 「会議は」 comes after, before 「予定どおり始めます」: 来ようと → 来る → まいと → 会議は. The ★ is 「会議は」.\nTrap: Putting 「会議は」 right after 「部長が」. 「部長が来ようと来るまいと」 is one unit, and the main-clause topic 「会議は」 follows it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l78-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#6"
+    ],
+    "difficulty": 2,
+    "stem": "その成果が世間に評価されようが（　）、研究者は自らの信じる仮説を地道に検証し続けるほかないのである。",
+    "options": [
+      "されるなり",
+      "されまいが",
+      "されるだの",
+      "されずとも"
+    ],
+    "answer": 1,
+    "full": "その成果が世間に評価されようがされまいが、研究者は自らの信じる仮説を地道に検証し続けるほかないのである。",
+    "tr": {
+      "zh": "不管成果是否得到社会的认可，研究者都只能踏踏实实地继续验证自己相信的假说。",
+      "en": "Whether or not the results win public recognition, a researcher can only go on patiently testing the hypothesis he or she believes in."
+    },
+    "why": {
+      "zh": "线索：空格前是意向形＋が的「評価されようが」，后面说“只能继续做”，结果不受前面影响。\n规则：「〜（よ）うが〜まいが」＝不管……还是不……，同一个动词的意向形和「まい」成对出现；后一半也用「が」：「されようがされまいが」。",
+      "en": "Clue: Before the blank is a volitional form + が, 「評価されようが」, and what follows (\"can only keep going\") is unaffected by it.\nRule: 「〜（よ）うが〜まいが」 = whether … or not; the volitional form and 「まい」 of the same verb come as a pair, the second half also ending in 「が」: 「されようがされまいが」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜なり〜なり」前后都接辞书形，不能和「評価されようが」配对，意思也是让人二选一。",
+        "en": "「〜なり〜なり」 takes the dictionary form on both sides, so it can't pair with 「評価されようが」; it also means \"choose one\"."
+      },
+      null,
+      {
+        "zh": "「〜だの〜だの」用来不满地列举别人说的话，同样不能和「〜ようが」配对。",
+        "en": "「〜だの〜だの」 lists things (usually what someone says) with annoyance, and likewise can't pair with 「〜ようが」."
+      },
+      {
+        "zh": "「〜ずとも」是“即使不……也”，单独使用，不能接在「〜ようが」后面组成“不管是否”。",
+        "en": "「〜ずとも」 (even without …) stands alone; it can't follow 「〜ようが」 to make \"whether or not\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#4"
+    ],
+    "difficulty": 2,
+    "stem": "たとえ善意から出た行為（　）、当事者の同意を得ずに個人情報を第三者に提供することは許されない。",
+    "options": [
+      "であれ",
+      "とあって",
+      "なりに",
+      "ともなると"
+    ],
+    "answer": 0,
+    "full": "たとえ善意から出た行為であれ、当事者の同意を得ずに個人情報を第三者に提供することは許されない。",
+    "tr": {
+      "zh": "即使是出于善意的行为，未经当事人同意就把个人信息提供给第三方也是不允许的。",
+      "en": "Even if it is done with good intentions, providing personal information to a third party without the consent of the person concerned is not permitted."
+    },
+    "why": {
+      "zh": "线索：句首的「たとえ」要和表示让步的形式呼应，后面的结论是「許されない」。\n规则：「（たとえ）名词＋であれ」＝即使是……也……，书面语，相当于「〜であっても」，后面的判断不因前项而改变。",
+      "en": "Clue: 「たとえ」 at the start needs a concessive form to answer it, and the conclusion is 「許されない」.\nRule: 「（たとえ）noun + であれ」 = even if it is …, a written equivalent of 「〜であっても」; the judgement that follows holds regardless."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「〜とあって」表示原因，不能和「たとえ」呼应，“因为是善意的行为所以不允许”也说不通。",
+        "en": "「〜とあって」 gives a cause and can't answer 「たとえ」; \"because it is well-meant, it is not permitted\" makes no sense."
+      },
+      {
+        "zh": "「〜なりに」是“以……相应的方式、尽其所能地”，如「子どもなりに考える」，不表示让步，也不和「たとえ」搭配。",
+        "en": "「〜なりに」 means \"in a way befitting …\", as in 「子どもなりに考える」; it isn't concessive and doesn't go with 「たとえ」."
+      },
+      {
+        "zh": "「〜ともなると」是“到了……这种程度自然就……”，不表示让步，也不和「たとえ」搭配。",
+        "en": "「〜ともなると」 means \"once it gets to the level of …, naturally …\"; it isn't concessive and doesn't go with 「たとえ」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#7"
+    ],
+    "difficulty": 2,
+    "stem": "京都や奈良（　）歴史のある町には、毎年多くの外国人観光客が訪れる。",
+    "options": [
+      "といった",
+      "といい",
+      "であれ",
+      "だの"
+    ],
+    "answer": 0,
+    "full": "京都や奈良といった歴史のある町には、毎年多くの外国人観光客が訪れる。",
+    "tr": {
+      "zh": "京都、奈良这类历史悠久的城市，每年都有很多外国游客到访。",
+      "en": "Historic cities such as Kyoto and Nara draw large numbers of foreign tourists every year."
+    },
+    "why": {
+      "zh": "线索：「京都や奈良」是具体例子，空格后面紧跟总称名词「歴史のある町」。\n规则：「名詞Aや名詞B＋といった＋总称名词」＝……之类的……，举例后归类。\n辨析：「といい〜といい」要成对出现，后接评价；「といった」只出现一次，后面接名词。",
+      "en": "Clue: 「京都や奈良」 are concrete examples, and the category noun 「歴史のある町」 comes right after the blank.\nRule: 「noun A や noun B + といった + category noun」 = … such as …, naming examples and then grouping them.\nContrast: 「といい〜といい」 comes in a pair followed by a verdict; 「といった」 appears once and a noun follows."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「といい」要用「AといいBといい」成对的形式，后面接说话人的评价，不能只用一次来修饰名词。",
+        "en": "「といい」 needs the paired form 「AといいBといい」 followed by a verdict; used once it can't modify a noun."
+      },
+      {
+        "zh": "「であれ」是“无论是……”，后面接不受影响的结论，不能直接修饰「町」。",
+        "en": "「であれ」 means \"whatever / whether …\" and leads to an unaffected conclusion; it can't modify 「町」 directly."
+      },
+      {
+        "zh": "「だの」要用「AだのBだの」成对罗列，带不满，也不能直接接名词作修饰语。",
+        "en": "「だの」 lists in a pair, 「AだのBだの」, with a complaint, and can't directly modify a noun."
+      }
+    ]
+  },
+  {
+    "id": "n1-l78-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson78#7"
+    ],
+    "difficulty": 3,
+    "stem": "駅から遠いせいか、週末でもこの店の客はせいぜい二十人（　）。",
+    "options": [
+      "といったところだ",
+      "といったらない",
+      "にほかならない",
+      "というものだ"
+    ],
+    "answer": 0,
+    "full": "駅から遠いせいか、週末でもこの店の客はせいぜい二十人といったところだ。",
+    "tr": {
+      "zh": "也许是因为离车站远，这家店就算周末，客人顶多也就二十个左右。",
+      "en": "Perhaps because it's far from the station, even at weekends this shop gets twenty customers at most."
+    },
+    "why": {
+      "zh": "线索：「せいぜい」＋数量「二十人」，说的是不多的大概数目。\n规则：「数量＋といったところだ」＝顶多也就……、大致……的程度，常和「せいぜい」「まあ」一起用。\n辨析：「といったらない」表示程度高得无法形容，接形容词、名词，不接数量。",
+      "en": "Clue: 「せいぜい」 + the amount 「二十人」 — a rough, modest number.\nRule: amount + 「といったところだ」 = about…, no more than…; often with 「せいぜい」 or 「まあ」.\nContrast: 「といったらない」 means indescribably…, after adjectives or nouns, never after a number."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「といったらない」表示程度高得无法形容（「寂しいといったらない」），不接数量，也和「せいぜい」矛盾。",
+        "en": "「といったらない」 means indescribably… (「寂しいといったらない」); it doesn't follow a number and clashes with 「せいぜい」."
+      },
+      {
+        "zh": "「にほかならない」是“不外乎……、正是……”的断定，不和表示上限的「せいぜい」搭配。",
+        "en": "「にほかならない」 is a firm \"is nothing other than…\"; it doesn't go with 「せいぜい」, which sets an upper limit."
+      },
+      {
+        "zh": "「というものだ」是对事物本质的评论（「それが親心というものだ」），不用来估计数量。",
+        "en": "「というものだ」 comments on what something essentially is (「それが親心というものだ」); it doesn't estimate an amount."
+      }
+    ]
+  }
+]

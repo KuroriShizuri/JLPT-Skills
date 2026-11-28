@@ -1,0 +1,49 @@
+{
+  "character": "川",
+  "level": "n5",
+  "lesson": 13,
+  "meanings": {
+    "es": ["río"],
+    "en": ["river"]
+  },
+  "onyomi": ["セン"],
+  "kunyomi": ["かわ"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "川[かわ]",
+      "meaning": {
+        "es": "río",
+        "en": "river"
+      }
+    },
+    {
+      "word": "川上[かわかみ]",
+      "meaning": {
+        "es": "río arriba",
+        "en": "upstream"
+      }
+    },
+    {
+      "word": "小川[おがわ]",
+      "meaning": {
+        "es": "riachuelo",
+        "en": "stream"
+      }
+    },
+    {
+      "word": "河川[かせん]",
+      "meaning": {
+        "es": "ríos",
+        "en": "rivers"
+      }
+    },
+    {
+      "word": "山川[さんせん]",
+      "meaning": {
+        "es": "ríos y montañas",
+        "en": "rivers and mountains"
+      }
+    }
+  ]
+}

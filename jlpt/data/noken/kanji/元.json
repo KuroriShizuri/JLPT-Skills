@@ -1,0 +1,41 @@
+{
+  "character": "元",
+  "level": "n5",
+  "meanings": {
+    "es": ["origen"],
+    "en": ["origin"]
+  },
+  "onyomi": ["ゲン"],
+  "kunyomi": ["もと"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "元[もと]は",
+      "meaning": {
+        "es": "originalmente",
+        "en": "originally"
+      }
+    },
+    {
+      "word": "地元[じもと]",
+      "meaning": {
+        "es": "lugar de origen, localidad",
+        "en": "hometown, local area"
+      }
+    },
+    {
+      "word": "元気[げんき]",
+      "meaning": {
+        "es": "saludable, vigoroso",
+        "en": "healthy, energetic"
+      }
+    },
+    {
+      "word": "紀元後[きげんご]",
+      "meaning": {
+        "es": "después de Cristo",
+        "en": "AD"
+      }
+    }
+  ]
+}

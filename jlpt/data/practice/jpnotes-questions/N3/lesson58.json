@@ -1,0 +1,1285 @@
+[
+  {
+    "id": "n3-l58-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#1"
+    ],
+    "difficulty": 2,
+    "stem": "この本は、日本語を勉強している外国人（　）とても役に立つ。",
+    "options": [
+      "にとって",
+      "に関して",
+      "において",
+      "について"
+    ],
+    "answer": 0,
+    "full": "この本は、日本語を勉強している外国人にとってとても役に立つ。",
+    "tr": {
+      "zh": "这本书对学日语的外国人来说非常有用。",
+      "en": "This book is very useful for foreigners studying Japanese."
+    },
+    "why": {
+      "zh": "线索：空格后是评价「とても役に立つ」（很有用），前面的「外国人」是觉得有用的那个人。\n规则：「にとって」接名词，表示“从某人的立场来看”，后面接评价、判断，如「役に立つ」「大切だ」「難しい」。\n辨析：「について／に関して」表示话题是什么，后面多接「話す」「調べる」这类动作，不接评价。",
+      "en": "Clue: After the blank comes a judgement, 「とても役に立つ」 (very useful), and 「外国人」 are the people it is useful to.\nRule: 「にとって」 after a noun means \"from X's standpoint\" and is followed by an evaluation such as 「役に立つ」, 「大切だ」 or 「難しい」.\nContrast: 「について／に関して」 mark the topic and are usually followed by verbs like 「話す」 or 「調べる」, not by a judgement."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に関して」是“关于”，“关于外国人很有用”说不通。",
+        "en": "「に関して」 means \"about\"; \"useful about foreigners\" makes no sense."
+      },
+      {
+        "zh": "「において」表示场所或场合，不用于“对某人来说”。",
+        "en": "「において」 marks a place or occasion, not \"for someone\"."
+      },
+      {
+        "zh": "「について」是“关于”，和「役に立つ」不能这样搭配。",
+        "en": "「について」 means \"about\" and doesn't pair with 「役に立つ」 this way."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#1"
+    ],
+    "difficulty": 2,
+    "stem": "田中先生は、どの学生（　）もいつも丁寧に説明してくれる。",
+    "options": [
+      "に対して",
+      "にとって",
+      "において",
+      "によって"
+    ],
+    "answer": 0,
+    "full": "田中先生は、どの学生に対してもいつも丁寧に説明してくれる。",
+    "tr": {
+      "zh": "田中老师对哪个学生都总是耐心讲解。",
+      "en": "Mr Tanaka always explains things carefully to every student."
+    },
+    "why": {
+      "zh": "线索：空格后有「も」，再接「丁寧に説明してくれる」；「学生」是老师讲解时态度所针对的人。\n规则：「に対して」接名词，表示动作、态度指向的对象（对……）；「どの〜に対しても」＝对哪个……都。",
+      "en": "Clue: The blank is followed by 「も」 and then 「丁寧に説明してくれる」; the students are who the teacher's manner is directed at.\nRule: 「に対して」 after a noun marks the target of an action or attitude (towards…); 「どの〜に対しても」 = towards every…."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にとって」是“对……来说（评价）”，不用于表示动作、态度的对象。",
+        "en": "「にとって」 is \"from X's point of view\", not the target of an action or attitude."
+      },
+      {
+        "zh": "「において」表示场所、场合，学生不是场所。",
+        "en": "「において」 marks a place or occasion; students aren't one."
+      },
+      {
+        "zh": "「によって」是“因……而不同”，和「どの学生にも」「いつも」的“都一样”矛盾。",
+        "en": "「によって」 means \"depending on\", which contradicts \"every student, always\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-003",
+    "type": "narabe",
+    "refs": [
+      "lesson58#1"
+    ],
+    "difficulty": 2,
+    "stem": "この [_] [_] [★] [_] 手を挙げてください。",
+    "options": [
+      "意見が",
+      "関して",
+      "ある人は",
+      "問題に"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "この問題に関して意見がある人は手を挙げてください。",
+    "tr": {
+      "zh": "关于这个问题有意见的人请举手。",
+      "en": "Anyone with an opinion on this issue, please raise your hand."
+    },
+    "why": {
+      "zh": "线索：「この」后面要接名词；选项里有「問題に」和「関して」，可以组成「〜に関して」（关于……）。\n怎么排：先连「この問題に関して」；「意見がある」连成一块修饰「人」，「ある人は」作主题，接「手を挙げてください」。顺序：問題に → 関して → 意見が → ある 人は，★ 是「意見が」。\n容易错：以为「関して」能直接修饰名词「意見」。「に関して」是て形，修饰后面的谓语「意見がある」；要直接接名词，一般说「に関する意見」。",
+      "en": "Clue: 「この」 needs a noun after it, and the pieces 「問題に」 and 「関して」 make 「〜に関して」 (about…).\nOrder: Join 「この問題に関して」 first; 「意見がある」 forms one unit describing 「人」, and 「ある人は」 is the topic before 「手を挙げてください」: 問題に → 関して → 意見が → ある 人は. The ★ is 「意見が」.\nTrap: Thinking 「関して」 modifies the noun 「意見」 directly. 「に関して」 is a て-form and modifies the predicate 「意見がある」; to attach straight to a noun you'd normally say 「に関する意見」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l58-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#2"
+    ],
+    "difficulty": 1,
+    "stem": "先輩が丁寧に教えてくれた（　）、仕事を早く覚えることができた。",
+    "options": [
+      "おかげで",
+      "せいで",
+      "ばかりに",
+      "くせに"
+    ],
+    "answer": 0,
+    "full": "先輩が丁寧に教えてくれたおかげで、仕事を早く覚えることができた。",
+    "tr": {
+      "zh": "多亏前辈耐心教我，我很快就学会了工作。",
+      "en": "Thanks to my senior teaching me so carefully, I picked up the job quickly."
+    },
+    "why": {
+      "zh": "线索：前面是「先輩が丁寧に教えてくれた」，「てくれる」表示受了恩惠；后面是好结果「早く覚えることができた」。\n规则：「た形／名词の＋おかげで」表示某个原因带来了好结果，带着感谢的心情。",
+      "en": "Clue: Before the blank, 「先輩が丁寧に教えてくれた」 — 「てくれる」 shows a favour received — and after it a good result, 「早く覚えることができた」.\nRule: 「た-form / noun＋の＋おかげで」 gives a cause that led to a good result, with a sense of gratitude."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「せいで」用于坏结果、带怪罪，这里结果是好的。",
+        "en": "「せいで」 blames a cause for a bad result; this result is good."
+      },
+      {
+        "zh": "「ばかりに」是“只因为……（才导致坏结果）”，带后悔，这里结果是好的。",
+        "en": "「ばかりに」 means \"just because…\" leading to something regrettable; this is a good outcome."
+      },
+      {
+        "zh": "「くせに」是“明明……却”的责备，和感谢的语境相反。",
+        "en": "「くせに」 is a reproach, the opposite of gratitude."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#2"
+    ],
+    "difficulty": 2,
+    "stem": "目覚まし時計をかけ忘れた（　）、大事な試験に遅刻してしまった。",
+    "options": [
+      "ばかりに",
+      "おかげで",
+      "にもかかわらず",
+      "ものの"
+    ],
+    "answer": 0,
+    "full": "目覚まし時計をかけ忘れたばかりに、大事な試験に遅刻してしまった。",
+    "tr": {
+      "zh": "只因为忘了定闹钟，重要的考试迟到了。",
+      "en": "Just because I forgot to set my alarm, I was late for an important exam."
+    },
+    "why": {
+      "zh": "线索：前面是一个小失误「かけ忘れた」，后面是坏结果「遅刻してしまった」，「てしまった」带后悔。\n规则：「た形＋ばかりに」＝只因为……这一点，才落得不好的结果，带懊悔、遗憾的语气（「嘘をついたばかりに信用を失った」）。",
+      "en": "Clue: Before the blank is a small slip, 「かけ忘れた」, and after it a bad result, 「遅刻してしまった」, with the regretful 「てしまった」.\nRule: 「た-form＋ばかりに」 = just because of this one thing, something bad happened — with regret (嘘をついたばかりに信用を失った)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「おかげで」用于好结果，迟到是坏结果。",
+        "en": "「おかげで」 is for good results; being late isn't one."
+      },
+      {
+        "zh": "「にもかかわらず」是“尽管”，“尽管忘了定闹钟却迟到了”前后不是相反的关系。",
+        "en": "「にもかかわらず」 (despite) needs a contrast; forgetting the alarm and being late aren't opposed."
+      },
+      {
+        "zh": "「ものの」是“虽然……但是”，这里前后是因果关系，不是转折。",
+        "en": "「ものの」 (although) is a concession; here the link is cause and effect."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-006",
+    "type": "narabe",
+    "refs": [
+      "lesson58#2"
+    ],
+    "difficulty": 2,
+    "stem": "すみません、道が [_] [_] [★] [_] 、遅れてしまいました。",
+    "options": [
+      "だから",
+      "混んで",
+      "もの",
+      "いた"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "すみません、道が混んでいたものだから、遅れてしまいました。",
+    "tr": {
+      "zh": "对不起，因为路上堵车，所以迟到了。",
+      "en": "Sorry — the roads were jammed, so I'm late."
+    },
+    "why": {
+      "zh": "线索：选项里有「もの」和「だから」，句子是「すみません、……遅れてしまいました」的道歉，想到用来辩解理由的「〜ものだから」。\n怎么排：「混んで＋いた」组成「混んでいた」（当时堵着），后面接「ものだから」，「もの」和「だから」不分开。顺序：混んで → いた → もの → だから，★ 是「もの」。\n容易错：把「もの」插到「混んで」和「いた」中间。「ものだから」前面要接完整的简体，如「混んでいた」「遅れた」。",
+      "en": "Clue: The pieces include 「もの」 and 「だから」, and the sentence is an apology, 「すみません、……遅れてしまいました」: think of 「〜ものだから」, used to explain or excuse.\nOrder: 「混んで＋いた」 makes 「混んでいた」 (was jammed), followed by 「ものだから」, which stays together: 混んで → いた → もの → だから. The ★ is 「もの」.\nTrap: Slipping 「もの」 between 「混んで」 and 「いた」. 「ものだから」 follows a complete plain form, such as 「混んでいた」 or 「遅れた」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l58-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#3"
+    ],
+    "difficulty": 1,
+    "stem": "彼は自分では何もしない（　）、人のやり方には文句ばかり言う。",
+    "options": [
+      "くせに",
+      "おかげで",
+      "ように",
+      "ばかりに"
+    ],
+    "answer": 0,
+    "full": "彼は自分では何もしないくせに、人のやり方には文句ばかり言う。",
+    "tr": {
+      "zh": "他自己什么都不做，却对别人的做法净挑毛病。",
+      "en": "He does nothing himself, yet he's always complaining about how others do things."
+    },
+    "why": {
+      "zh": "线索：前面「自分では何もしない」，后面「人のやり方には文句ばかり言う」，两件事互相矛盾，说话人在批评“他”。\n规则：「简体／名词の＋くせに」＝明明……却……，带不满、责备，多用来说别人。",
+      "en": "Clue: 「自分では何もしない」 and 「人のやり方には文句ばかり言う」 clash with each other, and the speaker is criticising him.\nRule: 「plain form / noun＋の＋くせに」 = even though…, still… — with irritation or blame, mostly about other people."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「おかげで」是“多亏”，用于好结果，这里是批评。",
+        "en": "「おかげで」 (thanks to) is for good results; this is a complaint."
+      },
+      {
+        "zh": "「ように」表示目的或比喻，“为了什么都不做而挑毛病”说不通。",
+        "en": "「ように」 marks a purpose or likeness; \"so as to do nothing, he complains\" makes no sense."
+      },
+      {
+        "zh": "「ばかりに」是“只因为……导致坏结果”，不做事不是挑毛病的原因。",
+        "en": "「ばかりに」 (just because) makes doing nothing the cause of complaining, which isn't the point."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#3"
+    ],
+    "difficulty": 2,
+    "stem": "私は料理教室に申し込んだ（　）、仕事が忙しくてまだ一度も行っていない。",
+    "options": [
+      "ものの",
+      "くせに",
+      "どころか",
+      "おかげで"
+    ],
+    "answer": 0,
+    "full": "私は料理教室に申し込んだものの、仕事が忙しくてまだ一度も行っていない。",
+    "tr": {
+      "zh": "我虽然报了烹饪班，但工作太忙，一次都还没去过。",
+      "en": "I signed up for a cookery class, but work's been so busy I haven't been once."
+    },
+    "why": {
+      "zh": "线索：主语是「私」；前面「申し込んだ」，后面「まだ一度も行っていない」，前后转折，语气平静，是在说自己。\n规则：「た形＋ものの」＝虽然……但是……，先承认做了某事，后面是没按预期发展的结果，语气客观，偏书面。",
+      "en": "Clue: The subject is 「私」; 「申し込んだ」 is followed by 「まだ一度も行っていない」 — a contrast, told calmly, about the speaker.\nRule: 「た-form＋ものの」 = although…, but… — it grants that something was done, then gives an outcome that didn't follow through. Neutral and slightly formal."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「くせに」带责备，一般用于批评别人，不用于说自己。",
+        "en": "「くせに」 reproaches someone; it's normally not used about yourself."
+      },
+      {
+        "zh": "「どころか」是“别说……反而”，“别说报名反而没去”说不通。",
+        "en": "「どころか」 (far from…) doesn't fit: \"far from signing up, I haven't gone\" is illogical."
+      },
+      {
+        "zh": "「おかげで」用于好结果，“没去过”不是感谢的结果。",
+        "en": "「おかげで」 is for good results; not having gone isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-009",
+    "type": "narabe",
+    "refs": [
+      "lesson58#3"
+    ],
+    "difficulty": 2,
+    "stem": "雨は [_] [_] [_] [★] きた。",
+    "options": [
+      "ますます",
+      "強くなって",
+      "やむ",
+      "どころか"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "雨はやむどころかますます強くなってきた。",
+    "tr": {
+      "zh": "雨别说停了，反而越下越大。",
+      "en": "Far from stopping, the rain got heavier and heavier."
+    },
+    "why": {
+      "zh": "线索：选项里有「どころか」（别说……反而……），句尾是「きた」，前面要接て形。\n怎么排：「どころか」前面放原本预期的事「やむ」（辞书形）；后面是相反的实际情况，副词「ますます」修饰「強くなって」，再接句尾「きた」。顺序：やむ → どころか → ますます → 強く なって，★ 是「強く なって」。\n容易错：把「強くなって」放到「どころか」前面。「どころか」前面是没有实现的预期（停），后面才是实际发生的相反情况（越下越大）。",
+      "en": "Clue: One piece is 「どころか」 (far from…), and the sentence ends in 「きた」, which needs a て-form before it.\nOrder: Before 「どころか」 goes what was expected, 「やむ」 (dictionary form); after it the opposite that actually happened, with the adverb 「ますます」 on 「強くなって」, which joins the final 「きた」: やむ → どころか → ますます → 強く なって. The ★ is 「強く なって」.\nTrap: Putting 「強くなって」 before 「どころか」. What comes before 「どころか」 is the expectation that didn't happen (stopping); the reality that went the other way comes after."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l58-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#4"
+    ],
+    "difficulty": 1,
+    "stem": "この薬（　）飲めば、すぐ治りますよ。",
+    "options": [
+      "さえ",
+      "ほど",
+      "ばかりか",
+      "に限らず"
+    ],
+    "answer": 0,
+    "full": "この薬さえ飲めば、すぐ治りますよ。",
+    "tr": {
+      "zh": "只要吃了这个药，很快就会好的。",
+      "en": "Just take this medicine and you'll be better in no time."
+    },
+    "why": {
+      "zh": "线索：空格后是「飲めば」，带条件「〜ば」，再接结果「すぐ治ります」。\n规则：「名词＋さえ〜ば」＝只要……就……，表示只要满足这一个条件，结果就会实现，别的都不需要。",
+      "en": "Clue: The blank is followed by 「飲めば」, a 「〜ば」 condition, and then the result 「すぐ治ります」.\nRule: 「noun＋さえ〜ば」 = as long as…, just… — meeting this one condition is enough for the result; nothing else is needed."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ほど」表示程度（“像……那样”），「薬ほど飲めば」说不通，也表达不出“只要”。",
+        "en": "「ほど」 marks degree (\"as much as…\"); 「薬ほど飲めば」 makes no sense and can't mean \"as long as\"."
+      },
+      {
+        "zh": "「ばかりか」是“不仅……而且”，后面要接追加的内容，不接「〜ば」。",
+        "en": "「ばかりか」 (not only) needs an added point, not 「〜ば」."
+      },
+      {
+        "zh": "「に限らず」是“不限于”，后面要接范围更大的内容，和“只要吃药”不符。",
+        "en": "「に限らず」 (not just) widens the scope; it doesn't mean \"as long as\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#4"
+    ],
+    "difficulty": 2,
+    "stem": "このアニメは子供（　）、大人にも人気がある。",
+    "options": [
+      "に限らず",
+      "に限って",
+      "さえ",
+      "ほど"
+    ],
+    "answer": 0,
+    "full": "このアニメは子供に限らず、大人にも人気がある。",
+    "tr": {
+      "zh": "这部动画不仅受孩子欢迎，也受大人欢迎。",
+      "en": "This anime is popular not just with children but with adults too."
+    },
+    "why": {
+      "zh": "线索：后半句是「大人にも人気がある」，「にも」说明范围从孩子扩大到了大人。\n规则：「名词＋に限らず」＝不限于……，后面常用「〜も」把范围扩大到别的人或事（「日本に限らず世界中で人気だ」）。",
+      "en": "Clue: The second half is 「大人にも人気がある」; 「にも」 shows the range widening from children to adults.\nRule: 「noun＋に限らず」 = not limited to…, often followed by 「〜も」 to extend to others (日本に限らず世界中で人気だ)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に限って」是“偏偏在……”，只挑出一个情况，多用于不巧的事，接不上表示范围扩大的「大人にも」。",
+        "en": "「に限って」 (of all…) singles out one case, usually an unlucky one, so it can't lead into the widening 「大人にも」."
+      },
+      {
+        "zh": "「さえ」是“连……都”，“连孩子都，大人也受欢迎”说不通。",
+        "en": "「さえ」 (even) makes no sense: \"even children, adults too\"."
+      },
+      {
+        "zh": "「ほど」用来比较程度，后面接不上表示范围扩大的「大人にも」。",
+        "en": "「ほど」 compares degree and can't lead into the widening 「大人にも」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-012",
+    "type": "narabe",
+    "refs": [
+      "lesson58#4"
+    ],
+    "difficulty": 2,
+    "stem": "どうして [_] [_] [★] [_] 電車が遅れるんだろう。",
+    "options": [
+      "ときに",
+      "急いで",
+      "限って",
+      "いる"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "どうして急いでいるときに限って電車が遅れるんだろう。",
+    "tr": {
+      "zh": "为什么偏偏在赶时间的时候电车就晚点呢？",
+      "en": "Why is it that the train is always late just when I'm in a hurry?"
+    },
+    "why": {
+      "zh": "线索：选项里有「限って」，句子是「どうして……電車が遅れるんだろう」的抱怨，想到“偏偏在……的时候”的「〜に限って」。\n怎么排：「急いで＋いる」组成「急いでいる」，修饰名词「とき」；「ときに＋限って」组成「〜ときに限って」，后接「電車が遅れる」。顺序：急いで → いる → ときに → 限って，★ 是「ときに」。\n容易错：把「限って」放到「ときに」前面。「に限って」接在名词后面，「ときに」的「に」就是「に限って」的「に」。",
+      "en": "Clue: One piece is 「限って」, and the sentence is a grumble, 「どうして……電車が遅れるんだろう」: think of 「〜に限って」 (just when…, of all times).\nOrder: 「急いで＋いる」 makes 「急いでいる」, which modifies the noun 「とき」; 「ときに＋限って」 makes 「〜ときに限って」, followed by 「電車が遅れる」: 急いで → いる → ときに → 限って. The ★ is 「ときに」.\nTrap: Putting 「限って」 before 「ときに」. 「に限って」 follows a noun, and the 「に」 in 「ときに」 is the 「に」 of 「に限って」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l58-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#5"
+    ],
+    "difficulty": 2,
+    "stem": "冬は寒くて外に出ないので、運動不足になり（　）だ。",
+    "options": [
+      "がち",
+      "っぽい",
+      "だらけ",
+      "つつある"
+    ],
+    "answer": 0,
+    "full": "冬は寒くて外に出ないので、運動不足になりがちだ。",
+    "tr": {
+      "zh": "冬天冷不出门，所以容易运动不足。",
+      "en": "In winter it's cold and I don't go out, so I tend to get too little exercise."
+    },
+    "why": {
+      "zh": "线索：空格前是ます形词干「なり」（「なる」），后面接「だ」；「冬は寒くて外に出ないので」是在说容易出现的情况。\n规则：「ます形词干／名词＋がちだ」＝容易……、动不动就……，多指不好的情况反复出现（「休みがち」「忘れがち」）。",
+      "en": "Clue: Before the blank is the ます-stem 「なり」 (from 「なる」), and 「だ」 follows; 「冬は寒くて外に出ないので」 describes something that tends to happen in winter.\nRule: 「ます-stem / noun＋がちだ」 = tend to…, be prone to… — usually something undesirable that keeps happening (休みがち, 忘れがち)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「っぽい」说人或物的性质（「忘れっぽい」＝健忘），没有「なりっぽい」这种说法，也不表示某种情况容易发生。",
+        "en": "「っぽい」 describes a trait of a person or thing (忘れっぽい = forgetful); 「なりっぽい」 isn't a word, and it doesn't mean a situation tends to happen."
+      },
+      {
+        "zh": "「だらけ」接名词，表示“满是……”，不接「なり」这样的ます形词干。",
+        "en": "「だらけ」 follows nouns (covered in…), not a masu-stem like 「なり」."
+      },
+      {
+        "zh": "「つつある」后面不能再接「だ」，而且表示“正在逐渐”，不是倾向。",
+        "en": "「つつある」 can't take 「だ」 after it, and it means a change in progress, not a tendency."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#5"
+    ],
+    "difficulty": 2,
+    "stem": "普段は元気なのに、昨日から少し熱があって風邪（　）なので、今日は早めに帰ります。",
+    "options": [
+      "気味",
+      "がち",
+      "だらけ",
+      "向き"
+    ],
+    "answer": 0,
+    "full": "普段は元気なのに、昨日から少し熱があって風邪気味なので、今日は早めに帰ります。",
+    "tr": {
+      "zh": "平时身体很好，但从昨天起有点发烧，有点感冒，所以今天早点回去。",
+      "en": "I'm usually fine, but I've had a slight temperature since yesterday and feel like I'm coming down with a cold, so I'm leaving early today."
+    },
+    "why": {
+      "zh": "线索：「昨日から少し熱があって」是刚出现的轻微症状，前面还说「普段は元気なのに」。\n规则：「名词／ます形词干＋気味」＝有点……、带点……的感觉，表示轻微的、多为不好的状态，常说「風邪気味」「疲れ気味」。",
+      "en": "Clue: 「昨日から少し熱があって」 is a mild symptom that has just appeared, and the sentence also says 「普段は元気なのに」.\nRule: 「noun / ます-stem＋気味」 = a touch of…, slightly… — a mild state, usually an unwelcome one, as in 「風邪気味」 or 「疲れ気味」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「がち」是“动不动就（经常）”，和「普段は元気なのに」矛盾，也不是“从昨天起”的一次症状。",
+        "en": "「がち」 means prone to it, which contradicts 「普段は元気なのに」 and doesn't fit one bout since yesterday."
+      },
+      {
+        "zh": "「だらけ」是“满是……”，用于具体的东西（泥、错误），不说「風邪だらけ」。",
+        "en": "「だらけ」 (covered in) is for things like mud or mistakes, never 「風邪」."
+      },
+      {
+        "zh": "「向き」是“适合……”，「風邪向き」意思不通。",
+        "en": "「向き」 (suited to) makes no sense with 「風邪」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-015",
+    "type": "narabe",
+    "refs": [
+      "lesson58#5"
+    ],
+    "difficulty": 2,
+    "stem": "若い人が都会へ出ていくので、この町の [_] [_] [★] [_] 。",
+    "options": [
+      "だ",
+      "人口は",
+      "一方",
+      "減る"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "若い人が都会へ出ていくので、この町の人口は減る一方だ。",
+    "tr": {
+      "zh": "年轻人都去了大城市，这个镇的人口不断减少。",
+      "en": "Young people keep leaving for the cities, so this town's population just keeps falling."
+    },
+    "why": {
+      "zh": "线索：前面说「若い人が都会へ出ていくので」，选项里有「一方」和「だ」，想到“一直……、越来越……”的「〜一方だ」。\n怎么排：「町の」后面接名词「人口は」作主题；「減る＋一方＋だ」是固定形式，放在句尾。顺序：人口は → 減る → 一方 → だ，★ 是「一方」。\n容易错：把「一方」放到「減る」前面。「一方だ」前面要接辞书形（「減る」「増える」），表示只朝一个方向变化。",
+      "en": "Clue: The first half says 「若い人が都会へ出ていくので」, and the pieces include 「一方」 and 「だ」: think of 「〜一方だ」 (keeps …ing, more and more).\nOrder: 「町の」 needs a noun, so 「人口は」 comes next as the topic; 「減る＋一方＋だ」 is a fixed pattern that closes the sentence: 人口は → 減る → 一方 → だ. The ★ is 「一方」.\nTrap: Putting 「一方」 before 「減る」. 「一方だ」 follows the dictionary form (「減る」, 「増える」) and shows change in one direction only."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l58-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#6"
+    ],
+    "difficulty": 1,
+    "stem": "部屋の電気がついているし、靴もある。彼は家にいる（　）。",
+    "options": [
+      "に違いない",
+      "はずがない",
+      "わけがない",
+      "ものか"
+    ],
+    "answer": 0,
+    "full": "部屋の電気がついているし、靴もある。彼は家にいるに違いない。",
+    "tr": {
+      "zh": "房间的灯亮着，鞋也在。他一定在家。",
+      "en": "The light's on and his shoes are here. He must be at home."
+    },
+    "why": {
+      "zh": "线索：前面列出两条证据「電気がついているし、靴もある」，「〜し」用来列举理由，推出结论“他在家”。\n规则：「简体＋に違いない」＝一定是……，根据证据做出很有把握的推测（「彼が犯人に違いない」）。\n容易错：「に違いない」虽然带「ない」，意思却是肯定的“一定是”（字面是“没有错”）。",
+      "en": "Clue: Two pieces of evidence are listed, 「電気がついているし、靴もある」 — 「〜し」 lists reasons — leading to the conclusion that he's home.\nRule: 「plain form＋に違いない」 = must be… — a confident guess based on evidence (彼が犯人に違いない).\nTrap: Despite the 「ない」, 「に違いない」 is positive — \"must be\" (literally \"there's no mistake\")."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はずがない」是“不可能在家”，和灯亮、鞋在的证据相反。",
+        "en": "「はずがない」 (can't be) contradicts the evidence."
+      },
+      {
+        "zh": "「わけがない」是“不可能在家”，和证据矛盾。",
+        "en": "「わけがない」 (no way) contradicts the evidence."
+      },
+      {
+        "zh": "「ものか」是强烈否定“怎么会在家”，和证据矛盾，也不是推测。",
+        "en": "「ものか」 is an emphatic denial — it contradicts the evidence and isn't a guess."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#6"
+    ],
+    "difficulty": 2,
+    "stem": "あんなひどいことを言う人とは、もう二度と話す（　）。",
+    "options": [
+      "ものか",
+      "に違いない",
+      "に決まっている",
+      "はずだ"
+    ],
+    "answer": 0,
+    "full": "あんなひどいことを言う人とは、もう二度と話すものか。",
+    "tr": {
+      "zh": "和说那种过分话的人，我再也不会跟他说话了！",
+      "en": "I'm never speaking to someone who says such awful things again!"
+    },
+    "why": {
+      "zh": "线索：「もう二度と」后面要接否定；整句是对「あんなひどいことを言う人」的气话。\n规则：「简体＋ものか」形式上是反问，意思是强烈否定“才不……呢”，多用来表达决心或气愤，口语也说「もんか」。\n容易错：把「ものか」当成普通疑问句（“会说话吗？”）。它是反问，答案是“绝不”，所以能和要求否定的「二度と」配合。",
+      "en": "Clue: 「もう二度と」 needs a negative, and the whole sentence is said in anger about 「あんなひどいことを言う人」.\nRule: 「plain form＋ものか」 is shaped like a question but is an emphatic denial — \"as if I would\" — used for resolve or anger; casually 「もんか」.\nTrap: Reading 「ものか」 as an ordinary question (\"will I talk?\"). It's rhetorical, the answer being \"never\", which is why it can go with 「二度と」, which demands a negative."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に違いない」是肯定的推测，「二度と」后面不能接肯定。",
+        "en": "「に違いない」 is a positive guess; 「二度と」 can't take a positive."
+      },
+      {
+        "zh": "「に決まっている」是“肯定会”，和「二度と」矛盾。",
+        "en": "「に決まっている」 (bound to) contradicts 「二度と」."
+      },
+      {
+        "zh": "「はずだ」是肯定的推测，和「二度と」矛盾。",
+        "en": "「はずだ」 is a positive expectation and clashes with 「二度と」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-018",
+    "type": "narabe",
+    "refs": [
+      "lesson58#6"
+    ],
+    "difficulty": 1,
+    "stem": "あんなに練習したんだから、[_] [★] [_] [_] 。",
+    "options": [
+      "決まって",
+      "彼が",
+      "いる",
+      "勝つに"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "あんなに練習したんだから、彼が勝つに決まっている。",
+    "tr": {
+      "zh": "练习了那么多，他肯定会赢。",
+      "en": "After all that practice, he's bound to win."
+    },
+    "why": {
+      "zh": "线索：选项「勝つに」「決まって」「いる」能组成「〜に決まっている」（肯定……）；前面「あんなに練習したんだから」是理由。\n怎么排：先连固定形式：「勝つに」后接「決まって」「いる」；主语「彼が」放最前，说明谁会赢。顺序：彼が → 勝つに → 決まって → いる，★ 是「勝つに」。\n容易错：把「彼が」放到「勝つに」和「決まって」中间。「〜に決まっている」是一个整体，中间不插别的词。",
+      "en": "Clue: 「勝つに」, 「決まって」 and 「いる」 make 「〜に決まっている」 (is bound to…); 「あんなに練習したんだから」 is the reason.\nOrder: Build the fixed pattern first: 「勝つに」 then 「決まって」 「いる」; the subject 「彼が」 goes in front, saying who will win: 彼が → 勝つに → 決まって → いる. The ★ is 「勝つに」.\nTrap: Putting 「彼が」 between 「勝つに」 and 「決まって」. 「〜に決まっている」 is one unit; nothing goes inside it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l58-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#7"
+    ],
+    "difficulty": 2,
+    "stem": "台風で飛行機が全部欠航になったので、明日の出張は中止（　）。",
+    "options": [
+      "せざるを得ない",
+      "しようとする",
+      "しかねる",
+      "し得る"
+    ],
+    "answer": 0,
+    "full": "台風で飛行機が全部欠航になったので、明日の出張は中止せざるを得ない。",
+    "tr": {
+      "zh": "因为台风航班全部取消了，明天的出差不得不取消。",
+      "en": "Every flight's been cancelled because of the typhoon, so I'll have to call off tomorrow's business trip."
+    },
+    "why": {
+      "zh": "线索：前面是外部原因「台風で飛行機が全部欠航になったので」，自己已经没有别的选择。\n规则：「ない形去掉ない＋ざるを得ない」＝不得不……，被情况所迫只好这样做；「する」要变成「せざるを得ない」（不说「しざる」）。",
+      "en": "Clue: The cause is external, 「台風で飛行機が全部欠航になったので」 — there's no other choice left.\nRule: 「ない-form minus ない＋ざるを得ない」 = have no choice but to… — forced by the situation; 「する」 becomes 「せざるを得ない」 (not 「しざる」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しようとする」是“试图取消”，和“航班全取消所以……”的被迫感不符。",
+        "en": "「しようとする」 (try to cancel) misses the sense of being forced."
+      },
+      {
+        "zh": "「しかねる」是“难以取消”，和航班全取消的情况相反。",
+        "en": "「しかねる」 (find it hard to cancel) is the opposite of what the situation demands."
+      },
+      {
+        "zh": "「し得る」是“有可能取消”，前面原因已经很确定，不是可能性的问题。",
+        "en": "「し得る」 (could possibly cancel) is about possibility; the cause here leaves no choice."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#7"
+    ],
+    "difficulty": 1,
+    "stem": "この店のラーメンは量が多すぎて、一人では食べ（　）。",
+    "options": [
+      "きれない",
+      "得ない",
+      "かねない",
+      "かけない"
+    ],
+    "answer": 0,
+    "full": "この店のラーメンは量が多すぎて、一人では食べきれない。",
+    "tr": {
+      "zh": "这家店的拉面量太大，一个人吃不完。",
+      "en": "The ramen here comes in such huge portions that you can't finish it on your own."
+    },
+    "why": {
+      "zh": "线索：「量が多すぎて」说的是量太大，「一人では」说的是一个人的能力。\n规则：「ます形词干＋きれない」＝没办法全部做完，常说「食べきれない」「数えきれない」。",
+      "en": "Clue: 「量が多すぎて」 says the portion is too big, and 「一人では」 is about what one person can manage.\nRule: 「ます-stem＋きれない」 = can't do all of it, can't get through it — as in 「食べきれない」 or 「数えきれない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「得ない」是“不可能……”，日常多见于「あり得ない」等少数说法，「食べ得ない」不自然，也不表示“太多吃不完”。",
+        "en": "「得ない」 (impossible) appears in everyday speech mostly in set words like 「あり得ない」; 「食べ得ない」 isn't natural and doesn't mean \"too much to finish\"."
+      },
+      {
+        "zh": "「かねない」是“可能会（坏事）”，“可能会吃”意思不通。",
+        "en": "「かねない」 (might well, something bad) makes no sense with eating."
+      },
+      {
+        "zh": "「かける」是“做到一半”，「食べかけない」不这样用。",
+        "en": "「かける」 means half-done; 「食べかけない」 isn't used."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-021",
+    "type": "narabe",
+    "refs": [
+      "lesson58#7"
+    ],
+    "difficulty": 2,
+    "stem": "家を [_] [★] [_] [_] 、電話が鳴った。",
+    "options": [
+      "した",
+      "出よう",
+      "とき",
+      "と"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "家を出ようとしたとき、電話が鳴った。",
+    "tr": {
+      "zh": "正要出门的时候，电话响了。",
+      "en": "Just as I was about to leave the house, the phone rang."
+    },
+    "why": {
+      "zh": "线索：选项里有意向形「出よう」和「と」「した」，组成「〜ようとする」；后面是「電話が鳴った」，说的是正要出门的那一刻。\n怎么排：「出よう＋と＋した」组成「出ようとした」（正要出门），再修饰名词「とき」，后面接「、電話が鳴った」。顺序：出よう → と → した → とき，★ 是「と」。\n容易错：把「とき」直接接在「出よう」后面。意向形后面不能直接接名词，要先变成「出ようとした」，再修饰「とき」。",
+      "en": "Clue: The pieces include the volitional 「出よう」 plus 「と」 and 「した」, making 「〜ようとする」; then 「電話が鳴った」 — the moment of being about to leave.\nOrder: 「出よう＋と＋した」 makes 「出ようとした」 (was about to leave), which modifies the noun 「とき」, followed by 「、電話が鳴った」: 出よう → と → した → とき. The ★ is 「と」.\nTrap: Attaching 「とき」 straight to 「出よう」. A volitional form can't modify a noun directly; it has to become 「出ようとした」 first."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l58-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#8"
+    ],
+    "difficulty": 1,
+    "stem": "資料が届き（　）、すぐにメールでお知らせします。",
+    "options": [
+      "次第",
+      "ながら",
+      "つつ",
+      "かけて"
+    ],
+    "answer": 0,
+    "full": "資料が届き次第、すぐにメールでお知らせします。",
+    "tr": {
+      "zh": "资料一到，马上发邮件通知您。",
+      "en": "As soon as the documents arrive, I'll let you know by email."
+    },
+    "why": {
+      "zh": "线索：空格前是ます形词干「届き」，后面是说话人要做的事「お知らせします」。\n规则：「ます形词干＋次第」＝一……就立刻去做，后面接自己的打算或请求，多用于工作联络。",
+      "en": "Clue: Before the blank is the ます-stem 「届き」, and after it what the speaker will do, 「お知らせします」.\nRule: 「ます-stem＋次第」 = as soon as…, (I'll) immediately… — followed by the speaker's plan or a request, common in work messages."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「届きながら」是“一边送到一边……”，表示同时进行，不表示“一到就”。",
+        "en": "「届きながら」 means \"while arriving\", two things at once, not \"as soon as\"."
+      },
+      {
+        "zh": "「届きつつ」是书面的“一边……一边”，同样不表示先后。",
+        "en": "「届きつつ」 is a written \"while…\" and doesn't express sequence either."
+      },
+      {
+        "zh": "「届きかけて」是“快要送到”，资料还没到就通知，和「すぐに」不合。",
+        "en": "「届きかけて」 means \"about to arrive\"; announcing before it arrives doesn't fit 「すぐに」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-023",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#8"
+    ],
+    "difficulty": 1,
+    "stem": "スープが冷めない（　）、早く食べてください。",
+    "options": [
+      "うちに",
+      "のに",
+      "せいで",
+      "ばかりに"
+    ],
+    "answer": 0,
+    "full": "スープが冷めないうちに、早く食べてください。",
+    "tr": {
+      "zh": "趁汤还没凉，快吃吧。",
+      "en": "Eat it quickly, before the soup gets cold."
+    },
+    "why": {
+      "zh": "线索：空格前是ない形「冷めない」，后面是请求「早く食べてください」。\n规则：「ない形＋うちに」＝趁还没……的时候，在状态改变之前抓紧做（「冷めないうちに」＝趁还没凉）。",
+      "en": "Clue: Before the blank is the ない-form 「冷めない」, and after it a request, 「早く食べてください」.\nRule: 「ない-form＋うちに」 = before… happens, while it still hasn't — act before the state changes (冷めないうちに = before it gets cold)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「冷めないのに」是转折“明明不凉却……”，后面不能接催促的请求。",
+        "en": "「冷めないのに」 is a contrast (\"even though it isn't cold…\") and can't be followed by a request."
+      },
+      {
+        "zh": "「せいで」用于坏结果的原因，后面不能接请求。",
+        "en": "「せいで」 gives the cause of a bad result and can't be followed by a request."
+      },
+      {
+        "zh": "「ばかりに」是“就因为……才（导致坏事）”，后面不能接请求。",
+        "en": "「ばかりに」 means \"just because… (something bad happened)\" and can't be followed by a request."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-024",
+    "type": "narabe",
+    "refs": [
+      "lesson58#8"
+    ],
+    "difficulty": 2,
+    "stem": "大事な会議の [_] [★] [_] [_] 。",
+    "options": [
+      "鳴って",
+      "携帯電話が",
+      "しまった",
+      "最中に"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "大事な会議の最中に携帯電話が鳴ってしまった。",
+    "tr": {
+      "zh": "正在开重要会议的时候，手机响了。",
+      "en": "My mobile went off right in the middle of an important meeting."
+    },
+    "why": {
+      "zh": "线索：空格前是「会議の」；「名词の」后面可以接「最中に」（正在……的时候）。\n怎么排：先连「会議の最中に」；后面是这时发生的事：主语「携帯電話が」，谓语「鳴ってしまった」，「鳴って＋しまった」连在一起。顺序：最中に → 携帯電話が → 鳴って → しまった，★ 是「携帯電話が」。\n容易错：把「携帯電話が」紧接在「会議の」后面。「会議の携帯電話」意思不通，而且「最中に」就没地方放了。",
+      "en": "Clue: Before the blank is 「会議の」; a 「noun＋の」 can take 「最中に」 (right in the middle of).\nOrder: Join 「会議の最中に」 first; then what happened at that moment: the subject 「携帯電話が」 and the predicate 「鳴ってしまった」, with 「鳴って＋しまった」 together: 最中に → 携帯電話が → 鳴って → しまった. The ★ is 「携帯電話が」.\nTrap: Putting 「携帯電話が」 straight after 「会議の」. \"The meeting's phone\" makes no sense, and 「最中に」 would have nowhere to go."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l58-025",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#9"
+    ],
+    "difficulty": 2,
+    "stem": "昨夜は疲れていて、テレビをつけた（　）寝てしまった。",
+    "options": [
+      "まま",
+      "だらけ",
+      "っぱなし",
+      "ほど"
+    ],
+    "answer": 0,
+    "full": "昨夜は疲れていて、テレビをつけたまま寝てしまった。",
+    "tr": {
+      "zh": "昨晚太累了，开着电视就睡着了。",
+      "en": "I was so tired last night that I fell asleep with the TV on."
+    },
+    "why": {
+      "zh": "线索：空格前是た形「つけた」，后面是另一个动作「寝てしまった」：电视开着的状态没变，人就睡着了。\n规则：「た形／ない形／名词の＋まま」＝保持……的状态（做下一件事），常指本该改变的状态没有变（「窓を開けたまま寝た」）。",
+      "en": "Clue: Before the blank is the た-form 「つけた」, and after it another action, 「寝てしまった」: the TV stayed on as I fell asleep.\nRule: 「た-form / ない-form / noun＋の＋まま」 = with … left as it is (while doing something else), often a state that should have changed (窓を開けたまま寝た)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「だらけ」接名词，表示“满是……”，不接动词た形。",
+        "en": "「だらけ」 follows nouns (covered in…), not a verb ta-form."
+      },
+      {
+        "zh": "「っぱなし」接ます形词干（つけっぱなし），不接「つけた」。",
+        "en": "「っぱなし」 follows the masu-stem (つけっぱなし), not 「つけた」."
+      },
+      {
+        "zh": "「ほど」表示程度，“开了电视的程度睡着”说不通。",
+        "en": "「ほど」 marks degree; \"fell asleep to the extent of turning on the TV\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-026",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#9"
+    ],
+    "difficulty": 1,
+    "stem": "雨の中を走ったので、靴が泥（　）になった。",
+    "options": [
+      "だらけ",
+      "まま",
+      "ずくめ",
+      "気味"
+    ],
+    "answer": 0,
+    "full": "雨の中を走ったので、靴が泥だらけになった。",
+    "tr": {
+      "zh": "在雨里跑，鞋子满是泥。",
+      "en": "I ran through the rain, and my shoes got covered in mud."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「泥」，后面接「になった」；在雨里跑，鞋上沾满了泥。\n规则：「名词＋だらけ」＝满是……、到处都是……，多用于不好的东西（「泥だらけ」「ゴミだらけ」「間違いだらけ」）。",
+      "en": "Clue: Before the blank is the noun 「泥」, and 「になった」 follows; running through the rain left the shoes muddy.\nRule: 「noun＋だらけ」 = covered in…, full of… — mostly for unwelcome things (泥だらけ, ゴミだらけ, 間違いだらけ)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まま」接名词要用「の」（泥のまま），而且意思是“保持原状”，不是“满是”。",
+        "en": "「まま」 needs 「の」 after a noun and means \"left as is\", not \"covered in\"."
+      },
+      {
+        "zh": "「ずくめ」说全身都是同一类东西（「黒ずくめ」），不用来说沾满了泥。",
+        "en": "「ずくめ」 means everything is one kind of thing (「黒ずくめ」 all in black); it isn't used for being covered in mud."
+      },
+      {
+        "zh": "「気味」是“有点……的倾向”，「泥気味」不说。",
+        "en": "「気味」 is \"a touch of\"; 「泥気味」 isn't said."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-027",
+    "type": "narabe",
+    "refs": [
+      "lesson58#9"
+    ],
+    "difficulty": 2,
+    "stem": "歯を磨くときは、[★] [_] [_] [_] ください。",
+    "options": [
+      "出し",
+      "しないで",
+      "水を",
+      "っぱなしに"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "歯を磨くときは、水を出しっぱなしにしないでください。",
+    "tr": {
+      "zh": "刷牙的时候，请不要一直开着水。",
+      "en": "When you brush your teeth, please don't leave the tap running."
+    },
+    "why": {
+      "zh": "线索：选项里有ます形词干「出し」和「っぱなしに」，能组成「出しっぱなし」（开着不管）；句尾是「ください」。\n怎么排：「出し＋っぱなし」先连，宾语「水を」放在前面；「っぱなしにする」的否定请求是「っぱなしにしないでください」。顺序：水を → 出し → っぱなしに → しないで，★ 是「水を」。\n容易错：把「水を」插到「出し」和「っぱなしに」中间。「出しっぱなし」是一个词，中间不能断开。",
+      "en": "Clue: The pieces include the ます-stem 「出し」 and 「っぱなしに」, which make 「出しっぱなし」 (left running); the sentence ends in 「ください」.\nOrder: Join 「出し＋っぱなし」 first, with the object 「水を」 in front; the negative request of 「っぱなしにする」 is 「っぱなしにしないでください」: 水を → 出し → っぱなしに → しないで. The ★ is 「水を」.\nTrap: Slipping 「水を」 between 「出し」 and 「っぱなしに」. 「出しっぱなし」 is one word and can't be split."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l58-028",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#10"
+    ],
+    "difficulty": 2,
+    "stem": "私は毎日家で料理をするので、外食は（　）しない。",
+    "options": [
+      "めったに",
+      "必ず",
+      "ぜひ",
+      "たしか"
+    ],
+    "answer": 0,
+    "full": "私は毎日家で料理をするので、外食はめったにしない。",
+    "tr": {
+      "zh": "我每天在家做饭，所以很少在外面吃。",
+      "en": "I cook at home every day, so I rarely eat out."
+    },
+    "why": {
+      "zh": "线索：句尾是否定「しない」，前面「毎日家で料理をするので」说明在外面吃饭的机会少。\n规则：「めったに〜ない」＝很少……、难得……，表示频率很低，「めったに」后面要接否定（「めったに遅刻しない」）。",
+      "en": "Clue: The sentence ends in the negative 「しない」, and 「毎日家で料理をするので」 explains why eating out is rare.\nRule: 「めったに〜ない」 = rarely, seldom — low frequency; 「めったに」 needs a negative after it (めったに遅刻しない)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「必ず」后面一般接肯定，「必ずしない」不自然。",
+        "en": "「必ず」 normally takes a positive; 「必ずしない」 isn't natural."
+      },
+      {
+        "zh": "「ぜひ」用于愿望、请求，不能接否定的「しない」。",
+        "en": "「ぜひ」 goes with wishes and requests, not with 「しない」."
+      },
+      {
+        "zh": "「たしか」是“记得好像”，不表示频率，和“每天做饭”的原因接不上。",
+        "en": "「たしか」 means \"if I remember rightly\" and says nothing about frequency."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-029",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#10"
+    ],
+    "difficulty": 2,
+    "stem": "この映画は悲しすぎて、最後の場面では泣か（　）。",
+    "options": [
+      "ずにはいられなかった",
+      "ざるを得なかった",
+      "ないわけにはいかなかった",
+      "ないでいられた"
+    ],
+    "answer": 0,
+    "full": "この映画は悲しすぎて、最後の場面では泣かずにはいられなかった。",
+    "tr": {
+      "zh": "这部电影太悲伤了，最后一幕忍不住哭了。",
+      "en": "The film was so sad I couldn't help crying in the final scene."
+    },
+    "why": {
+      "zh": "线索：「悲しすぎて」说的是自己的感情，空格前是「泣か」（「泣く」的ない形去掉ない）。\n规则：「ない形去掉ない＋ずにはいられない」＝忍不住……，表示内心的感情或冲动控制不住（「泣かずにはいられない」）。",
+      "en": "Clue: 「悲しすぎて」 is about the speaker's own feelings, and before the blank is 「泣か」 (the ない-form of 「泣く」 minus ない).\nRule: 「ない-form minus ない＋ずにはいられない」 = can't help…ing — a feeling or urge you can't hold back (泣かずにはいられない)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ざるを得ない」是外部情况所迫“不得不”，不用于忍不住的感情。",
+        "en": "「ざるを得ない」 is being forced by circumstances, not an emotion you can't hold back."
+      },
+      {
+        "zh": "「ないわけにはいかない」是道义上“不能不做”，哭不是责任。",
+        "en": "「ないわけにはいかない」 is a duty you can't avoid; crying isn't a duty."
+      },
+      {
+        "zh": "「ないでいられた」是“能忍住不哭”，和“太悲伤”矛盾。",
+        "en": "「ないでいられた」 (managed not to cry) contradicts \"so sad\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-030",
+    "type": "narabe",
+    "refs": [
+      "lesson58#10"
+    ],
+    "difficulty": 2,
+    "stem": "まだ半分もできていないから、[_] [_] [_] [★] 。",
+    "options": [
+      "そうも",
+      "今日中には",
+      "ない",
+      "終わり"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "まだ半分もできていないから、今日中には終わりそうもない。",
+    "tr": {
+      "zh": "还没完成一半，看样子今天之内结束不了。",
+      "en": "I haven't even done half, so it doesn't look like I'll finish today."
+    },
+    "why": {
+      "zh": "线索：选项里有ます形词干「終わり」和「そうも」「ない」，组成「〜そうもない」（看样子不会……）。\n怎么排：「終わり＋そうも＋ない」是固定形式，放在句尾；时间「今日中には」修饰「終わる」，放最前。顺序：今日中には → 終わり → そうも → ない，★ 是「ない」。\n容易错：把「ない」放在「そうも」前面。「そうもない」是「そうにない」的强调说法，「も」夹在「そう」和「ない」中间，顺序固定。",
+      "en": "Clue: The pieces include the ます-stem 「終わり」 plus 「そうも」 and 「ない」, which make 「〜そうもない」 (doesn't look likely to…).\nOrder: 「終わり＋そうも＋ない」 is a fixed pattern that ends the sentence; the time phrase 「今日中には」 modifies 「終わる」 and goes first: 今日中には → 終わり → そうも → ない. The ★ is 「ない」.\nTrap: Putting 「ない」 before 「そうも」. 「そうもない」 is an emphatic 「そうにない」; 「も」 sits between 「そう」 and 「ない」, in that fixed order."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l58-031",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#11"
+    ],
+    "difficulty": 1,
+    "stem": "この店は値段が安い（　）、味もいい。",
+    "options": [
+      "上に",
+      "代わりに",
+      "ために",
+      "せいで"
+    ],
+    "answer": 0,
+    "full": "この店は値段が安い上に、味もいい。",
+    "tr": {
+      "zh": "这家店价格便宜，而且味道也好。",
+      "en": "This place is cheap, and on top of that the food is good."
+    },
+    "why": {
+      "zh": "线索：前面是优点「値段が安い」，后面「味もいい」里有「も」，又加了一个优点。\n规则：「简体＋上に」（名词加「の」，な形容词加「な」）＝不仅……而且……，在同一方向上再追加一点（好上加好，或坏上加坏）。",
+      "en": "Clue: First a plus, 「値段が安い」, then 「味もいい」 — with 「も」, another plus.\nRule: 「plain form (noun＋の / na-adjective＋な)＋上に」 = not only… but also… — adds another point in the same direction (good on good, or bad on bad)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「代わりに」是“作为交换/代价”，后面应接相反的缺点，不接「味もいい」。",
+        "en": "「代わりに」 sets up a trade-off, which would need a downside, not 「味もいい」."
+      },
+      {
+        "zh": "「安いために」是“因为便宜”，“因为便宜所以味道也好”因果不通。",
+        "en": "「安いために」 means \"because it's cheap\", but being cheap doesn't make it taste good."
+      },
+      {
+        "zh": "「せいで」用于坏结果的原因，“味道好”是好事。",
+        "en": "「せいで」 gives the cause of a bad result; tasting good is a good one."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-032",
+    "type": "bunpou",
+    "refs": [
+      "lesson58#11"
+    ],
+    "difficulty": 1,
+    "stem": "この写真を見る（　）、子供のころを思い出す。",
+    "options": [
+      "たびに",
+      "代わりに",
+      "上に",
+      "というより"
+    ],
+    "answer": 0,
+    "full": "この写真を見るたびに、子供のころを思い出す。",
+    "tr": {
+      "zh": "每次看到这张照片，都会想起小时候。",
+      "en": "Every time I look at this photo, I remember my childhood."
+    },
+    "why": {
+      "zh": "线索：空格前是辞书形「見る」，后面「子供のころを思い出す」是每次都会出现的结果。\n规则：「辞书形／名词の＋たびに」＝每次……都……，表示每逢做 A，都会发生 B（「会うたびに」）。",
+      "en": "Clue: Before the blank is the dictionary form 「見る」, and 「子供のころを思い出す」 is what happens each time.\nRule: 「dictionary form / noun＋の＋たびに」 = every time…, whenever… — each time A happens, B follows (会うたびに)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「代わりに」是“代替/作为交换”，“看照片代替想起小时候”说不通。",
+        "en": "「代わりに」 (instead of / in exchange) makes no sense here."
+      },
+      {
+        "zh": "「上に」是“而且”，追加同方向的特点，不表示“每次看到就想起”这种反复关系。",
+        "en": "「上に」 (on top of that) adds another point in the same direction; it doesn't mean \"every time I see it, I remember\"."
+      },
+      {
+        "zh": "「というより」是“与其说……不如说”，用于换一种说法，这里不是。",
+        "en": "「というより」 (rather than saying…) rephrases something; that's not the case here."
+      }
+    ]
+  },
+  {
+    "id": "n3-l58-033",
+    "type": "narabe",
+    "refs": [
+      "lesson58#11"
+    ],
+    "difficulty": 1,
+    "stem": "説明書に [★] [_] [_] [_] ください。",
+    "options": [
+      "組み立てて",
+      "ある",
+      "とおりに",
+      "書いて"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "説明書に書いてあるとおりに組み立ててください。",
+    "tr": {
+      "zh": "请按照说明书上写的组装。",
+      "en": "Please put it together exactly as the instructions say."
+    },
+    "why": {
+      "zh": "线索：选项里有「とおりに」（按照……），前面是「説明書に」，想到「〜に書いてあるとおりに」（照着……上写的）。\n怎么排：「書いて＋ある」组成「書いてある」（写着），修饰「とおりに」；「とおりに」再修饰动作「組み立てて」，后接「ください」。顺序：書いて → ある → とおりに → 組み立てて，★ 是「書いて」。\n容易错：把「組み立てて」放到「とおりに」前面。「とおりに」前面是依据（书上写的内容），后面才是照着做的动作。",
+      "en": "Clue: One piece is 「とおりに」 (just as…), and before the blanks is 「説明書に」: think of 「〜に書いてあるとおりに」 (as written in…).\nOrder: 「書いて＋ある」 makes 「書いてある」 (is written), which modifies 「とおりに」; 「とおりに」 in turn modifies the action 「組み立てて」 before 「ください」: 書いて → ある → とおりに → 組み立てて. The ★ is 「書いて」.\nTrap: Putting 「組み立てて」 before 「とおりに」. What comes before 「とおりに」 is the source (what's written); the action done to match it comes after."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  }
+]

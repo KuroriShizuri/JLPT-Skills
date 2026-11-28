@@ -1,0 +1,57 @@
+{
+  "character": "少",
+  "level": "n5",
+  "lesson": 9,
+  "meanings": {
+    "es": ["poco"],
+    "en": ["little, few"]
+  },
+  "onyomi": ["ショウ"],
+  "kunyomi": ["すく.ない", "すこ.し"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "少[すこ]し",
+      "meaning": {
+        "es": "un poco",
+        "en": "a little"
+      }
+    },
+    {
+      "word": "少[すく]ない",
+      "meaning": {
+        "es": "poco",
+        "en": "little, few"
+      }
+    },
+    {
+      "word": "少々[しょうしょう]",
+      "meaning": {
+        "es": "un momento",
+        "en": "a moment"
+      }
+    },
+    {
+      "word": "少年[しょうねん]",
+      "meaning": {
+        "es": "chico, niño",
+        "en": "boy"
+      }
+    },
+    {
+      "word": "少量[しょうりょう]",
+      "meaning": {
+        "es": "poca cantidad",
+        "en": "a small amount"
+      }
+    },
+    {
+      "word": "減少[げんしょう]",
+      "meaning": {
+        "es": "reducción",
+        "en": "reduction"
+      }
+    }
+  ],
+  "similar": ["小"]
+}

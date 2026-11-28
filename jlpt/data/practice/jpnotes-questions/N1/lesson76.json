@@ -1,0 +1,935 @@
+[
+  {
+    "id": "n1-l76-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#1"
+    ],
+    "difficulty": 2,
+    "stem": "試験終了のベルが鳴る（　）、受験生たちは一斉にペンを置いた。",
+    "options": [
+      "なり",
+      "そばから",
+      "が早いか",
+      "に至って"
+    ],
+    "answer": 2,
+    "full": "試験終了のベルが鳴るが早いか、受験生たちは一斉にペンを置いた。",
+    "tr": {
+      "zh": "考试结束的铃声刚一响，考生们就一齐放下了笔。",
+      "en": "The moment the bell rang to end the exam, the candidates all put down their pens."
+    },
+    "why": {
+      "zh": "线索：前半句的主语是「ベル」，后半句是「受験生たちは」，两个主语不同；后项「ペンを置いた」是已经发生的一次性动作。\n规则：辞书形（「鳴る」）＋「が早いか」＝A刚发生，B几乎同时就发生；前后主语可以不同，后项是过去的事实。",
+      "en": "Clue: The first clause's subject is 「ベル」 and the second's is 「受験生たちは」: two different subjects. 「ペンを置いた」 is a single action that already happened.\nRule: dictionary form (「鳴る」) ＋ 「が早いか」 = B happens almost the instant A does; the subjects may differ, and the main clause is a past fact."
+    },
+    "wrong": [
+      {
+        "zh": "「なり」要求前后同一主语，这里是「ベル」和「受験生たち」两个主语。",
+        "en": "「なり」 needs the same subject in both clauses; here it's the bell, then the candidates."
+      },
+      {
+        "zh": "「そばから」表示刚做完就被抵消、反复发生，这里是只发生一次的事。",
+        "en": "「そばから」 is for something undone again and again; this happened once."
+      },
+      null,
+      {
+        "zh": "「に至って」是“事态发展到极端地步才……”，铃响不是事态恶化的极点。",
+        "en": "「に至って」 means \"only when things reached an extreme\"; a bell ringing isn't that."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#1"
+    ],
+    "difficulty": 2,
+    "stem": "彼は「お先に失礼します」と言う（　）、オフィスを飛び出していった。",
+    "options": [
+      "次第",
+      "が早いか",
+      "とたん",
+      "そばから"
+    ],
+    "answer": 1,
+    "full": "彼は「お先に失礼します」と言うが早いか、オフィスを飛び出していった。",
+    "tr": {
+      "zh": "他刚说完“我先走了”，就冲出了办公室。",
+      "en": "No sooner had he said \"I'll be off now\" than he dashed out of the office."
+    },
+    "why": {
+      "zh": "线索：空格前是辞书形「言う」，前面有引用的「〜と」；后项「飛び出していった」是过去发生的迅速动作。\n规则：「〜と言うが早いか」是固定说法，“话音刚落就……”；「が早いか」接辞书形，叙述已经发生的事。\n辨析：「たとたん」后项多是意外发生的事；「が早いか」后项多是主动、迅速的动作。",
+      "en": "Clue: Before the blank is the dictionary form 「言う」 after a quote with 「〜と」; 「飛び出していった」 is a quick action that already happened.\nRule: 「〜と言うが早いか」 is a set phrase: the words were barely out when…; 「が早いか」 takes the dictionary form and narrates past events.\nContrast: After 「たとたん」 there is usually something unexpected; after 「が早いか」 there is usually a deliberate, quick action."
+    },
+    "wrong": [
+      {
+        "zh": "「次第」接ます形（言い次第），而且后项是意志、请求，不用来叙述过去的事。",
+        "en": "「次第」 takes the masu-stem (言い次第) and leads to an intention or request, not a past narrative."
+      },
+      null,
+      {
+        "zh": "「とたん」要接た形（言ったとたん），不能接辞书形「言う」。",
+        "en": "「とたん」 needs the ta-form (言ったとたん), not 「言う」."
+      },
+      {
+        "zh": "「そばから」用于反复被抵消的事，一次性地冲出办公室不适用。",
+        "en": "「そばから」 is for repeated undoing, not a single exit."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-003",
+    "type": "narabe",
+    "refs": [
+      "lesson76#1"
+    ],
+    "difficulty": 2,
+    "stem": "父は電話を [_] [★] [_] [_] 飛び出していった。",
+    "options": [
+      "上着をつかんで",
+      "家を",
+      "切る",
+      "が早いか"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "父は電話を切るが早いか上着をつかんで家を飛び出していった。",
+    "tr": {
+      "zh": "父亲一挂电话，就抓起外套冲出了家门。",
+      "en": "The moment Father hung up, he grabbed his coat and rushed out of the house."
+    },
+    "why": {
+      "zh": "线索：「電話を」后面要接动词，选项里辞书形的「切る」正好可以接「が早いか」。\n怎么排：先拼「切る＋が早いか」（「電話を切るが早いか」）；后项是两个连续动作，「上着をつかんで」在前，「家を」紧挨句尾的「飛び出していった」作宾语。顺序：切る → が早いか → 上着をつかんで → 家を，★ 是「が早いか」。\n容易错：把「家を」放在「上着をつかんで」前面。「家を」是「飛び出す」的宾语，要紧挨着它：「家を飛び出す」。",
+      "en": "Clue: 「電話を」 needs a verb after it, and the dictionary form 「切る」 is the piece that can take 「が早いか」.\nOrder: Build 「切る ＋ が早いか」 first (「電話を切るが早いか」). The main clause is two actions in a row: 「上着をつかんで」 comes first, and 「家を」 sits right before 「飛び出していった」 as its object: 切る → が早いか → 上着をつかんで → 家を. The ★ is 「が早いか」.\nTrap: Putting 「家を」 before 「上着をつかんで」. 「家を」 is the object of 「飛び出す」 and has to stay next to it: 「家を飛び出す」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l76-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#2"
+    ],
+    "difficulty": 2,
+    "stem": "新しいゲーム機は発売される（　）、各地の店で品切れが相次いだ。",
+    "options": [
+      "を皮切りに",
+      "次第",
+      "や否や",
+      "なり"
+    ],
+    "answer": 2,
+    "full": "新しいゲーム機は発売されるや否や、各地の店で品切れが相次いだ。",
+    "tr": {
+      "zh": "新游戏机一上市，各地门店就接连断货。",
+      "en": "As soon as the new game console went on sale, stores everywhere sold out one after another."
+    },
+    "why": {
+      "zh": "线索：前半句说「ゲーム機」上市，后半句是「品切れが相次いだ」，主语不同；后项是对上市的反应，而且已经发生。\n规则：辞书形（「発売される」）＋「や否や」＝A一发生，B立刻随之发生，B常是对A的反应；书面，多见于新闻，主语可以不同。",
+      "en": "Clue: The first half is about the 「ゲーム機」 going on sale, the second is 「品切れが相次いだ」: different subjects, and the second is a reaction that already happened.\nRule: dictionary form (「発売される」) ＋ 「や否や」 = the instant A happens, B follows, often as a reaction to A. Formal, typical of news; the subjects may differ."
+    },
+    "wrong": [
+      {
+        "zh": "「を皮切りに」只接名词，不能接动词「発売される」。",
+        "en": "「を皮切りに」 takes a noun, not the verb 「発売される」."
+      },
+      {
+        "zh": "「次第」接ます形（発売され次第），后项是将来的安排，不能叙述已经发生的断货。",
+        "en": "「次第」 takes the masu-stem and looks ahead; it can't narrate sell-outs that already happened."
+      },
+      null,
+      {
+        "zh": "「なり」要求同一个人前后连续做两个动作，「ゲーム機」和「品切れ」不符。",
+        "en": "「なり」 needs one person doing both actions; a console and sell-outs don't fit."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#2"
+    ],
+    "difficulty": 2,
+    "stem": "首相の辞任が報じられる（　）、市場では円が急落した。",
+    "options": [
+      "そばから",
+      "や否や",
+      "が最後",
+      "なり"
+    ],
+    "answer": 1,
+    "full": "首相の辞任が報じられるや否や、市場では円が急落した。",
+    "tr": {
+      "zh": "首相辞职的消息一经报道，市场上日元就暴跌了。",
+      "en": "The instant the prime minister's resignation was reported, the yen plunged on the markets."
+    },
+    "why": {
+      "zh": "线索：「辞任が報じられる」和「円が急落した」主语不同；后项是市场的即时反应，整句是新闻报道的口吻。\n规则：「辞书形＋や否や」＝A刚发生，B就立刻随之发生；它是本课最书面的说法，很适合“消息一出，市场立刻反应”。",
+      "en": "Clue: 「辞任が報じられる」 and 「円が急落した」 have different subjects; the second is the market's instant reaction, told in a news-report voice.\nRule: 「dictionary form ＋ や否や」 = the moment A happened, B followed. It is the most formal pattern in the lesson and suits \"the news broke and the market reacted at once\"."
+    },
+    "wrong": [
+      {
+        "zh": "「そばから」表示反复被抵消，这里是一次性的事件。",
+        "en": "「そばから」 is for repeated undoing; this is a single event."
+      },
+      null,
+      {
+        "zh": "「が最後」接た形（〜たが最後），意思是“一旦……就无法挽回”，接续和意思都不对。",
+        "en": "「が最後」 follows the ta-form and means \"once…, there's no going back\" — wrong form and meaning."
+      },
+      {
+        "zh": "「なり」前后必须同一主语，「辞任」和「円」不是同一主语。",
+        "en": "「なり」 needs the same subject in both clauses; the resignation and the yen are different."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-006",
+    "type": "narabe",
+    "refs": [
+      "lesson76#2"
+    ],
+    "difficulty": 2,
+    "stem": "その知らせが [_] [_] [_] [★] 問い合わせが相次いだ。",
+    "options": [
+      "発表される",
+      "窓口に",
+      "や否や",
+      "各地の"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "full": "その知らせが発表されるや否や各地の窓口に問い合わせが相次いだ。",
+    "tr": {
+      "zh": "那个消息一公布，各地的窗口就接连收到咨询。",
+      "en": "As soon as the news was announced, inquiries poured into offices everywhere."
+    },
+    "why": {
+      "zh": "线索：「や否や」前面要接辞书形，选项里的「発表される」正好接在「その知らせが」后面。\n怎么排：先拼「発表される＋や否や」；后项里「各地の」修饰「窓口に」，「窓口に」再接「問い合わせが相次いだ」，说咨询涌到哪里。顺序：発表される → や否や → 各地の → 窓口に，★ 是「窓口に」。\n容易错：把「各地の」放在「窓口に」后面。「〜の」修饰紧跟在后面的名词，要说「各地の窓口」。",
+      "en": "Clue: 「や否や」 needs a dictionary form before it, and 「発表される」 follows 「その知らせが」 naturally.\nOrder: Build 「発表される ＋ や否や」 first. In the main clause 「各地の」 modifies 「窓口に」, which then goes with 「問い合わせが相次いだ」 to say where the inquiries poured in: 発表される → や否や → 各地の → 窓口に. The ★ is 「窓口に」.\nTrap: Putting 「各地の」 after 「窓口に」. 「〜の」 modifies the noun right after it: 「各地の窓口」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l76-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#3"
+    ],
+    "difficulty": 2,
+    "stem": "部長は報告書に目を通す（　）、顔色を変えて会議室を出ていった。",
+    "options": [
+      "そばから",
+      "なり",
+      "次第",
+      "ついでに"
+    ],
+    "answer": 1,
+    "full": "部長は報告書に目を通すなり、顔色を変えて会議室を出ていった。",
+    "tr": {
+      "zh": "部长一看报告，就脸色大变地走出了会议室。",
+      "en": "The moment the manager looked over the report, his face changed and he walked out of the meeting room."
+    },
+    "why": {
+      "zh": "线索：前后的主语都是「部長」；看了报告，紧接着「顔色を変えて…出ていった」，是突然的一次性举动。\n规则：辞书形（「目を通す」）＋「なり」＝某人刚做完A，马上做出B，B多是让旁人意外的举动；前后同一主语，多写第三人称。",
+      "en": "Clue: Both clauses are about 「部長」: he looks over the report and right away 「顔色を変えて…出ていった」, a sudden, one-off reaction.\nRule: dictionary form (「目を通す」) ＋ 「なり」 = someone does A and immediately does B, usually something surprising to onlookers; same subject in both clauses, mostly a third person."
+    },
+    "wrong": [
+      {
+        "zh": "「そばから」表示反复被抵消，这里是一次性的举动。",
+        "en": "「そばから」 is for repeated undoing; this was a single reaction."
+      },
+      null,
+      {
+        "zh": "「次第」接ます形，用于将来的安排，不叙述过去的事。",
+        "en": "「次第」 takes the masu-stem and is for future arrangements, not past events."
+      },
+      {
+        "zh": "「ついでに」是“顺便”，看报告“顺便”变了脸色说不通。",
+        "en": "「ついでに」 (while at it) makes no sense with his face changing."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#3"
+    ],
+    "difficulty": 2,
+    "stem": "母は玄関で私の顔を（　）、「どこへ行っていたの」と怒鳴りつけた。",
+    "options": [
+      "見たなり",
+      "見次第",
+      "見るなり",
+      "見るそばから"
+    ],
+    "answer": 2,
+    "full": "母は玄関で私の顔を見るなり、「どこへ行っていたの」と怒鳴りつけた。",
+    "tr": {
+      "zh": "母亲在门口一看到我的脸，就吼道“你去哪儿了”。",
+      "en": "The moment my mother saw my face at the door, she yelled, \"Where have you been?\""
+    },
+    "why": {
+      "zh": "线索：四个选项都是「見る」的变形，要看接法；主语都是「母」，后项「怒鳴りつけた」是突然的举动。\n规则：「なり」表示“一……就……”时接辞书形：「見るなり」；前后同一主语，叙述过去的事。",
+      "en": "Clue: All four options are forms of 「見る」, so the connection decides. The subject is 「母」 throughout, and 「怒鳴りつけた」 is a sudden reaction.\nRule: In the sense \"the moment…\", 「なり」 takes the dictionary form: 「見るなり」; same subject, past events."
+    },
+    "wrong": [
+      {
+        "zh": "「たなり」是另一个用法，意思接近「たまま」（……之后就一直），不表示“一……就”。",
+        "en": "「たなり」 is a different use, close to 「たまま」 (and stayed that way); it doesn't mean \"the moment\"."
+      },
+      {
+        "zh": "「次第」只用于将来的意志、请求，不能叙述过去发生的事。",
+        "en": "「次第」 is only for future intentions or requests, not past events."
+      },
+      null,
+      {
+        "zh": "「そばから」用于反复被抵消的事，这里只发生一次。",
+        "en": "「そばから」 is for repeated undoing; this happened once."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-009",
+    "type": "narabe",
+    "refs": [
+      "lesson76#3"
+    ],
+    "difficulty": 2,
+    "stem": "祖父は [★] [_] [_] [_] 黙り込んでしまった。",
+    "options": [
+      "手紙を",
+      "孫からの",
+      "なり",
+      "読み終える"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "full": "祖父は孫からの手紙を読み終えるなり黙り込んでしまった。",
+    "tr": {
+      "zh": "祖父一读完孙子的来信，就沉默不语了。",
+      "en": "The moment Grandfather finished reading the letter from his grandchild, he fell silent."
+    },
+    "why": {
+      "zh": "线索：「なり」前面要接辞书形，选项里的「読み終える」正好；「祖父」既是读信的人，也是后项「黙り込んでしまった」的主语。\n怎么排：先拼「読み終える＋なり」，放在最后接后项；读的是什么：「孫からの」修饰「手紙を」，作「読み終える」的宾语。顺序：孫からの → 手紙を → 読み終える → なり，★ 是「孫からの」。\n容易错：把「孫からの」放在「手紙を」后面。「〜からの」是修饰名词的形式，要放在名词前：「孫からの手紙」。",
+      "en": "Clue: 「なり」 needs a dictionary form before it, and 「読み終える」 is that piece. 「祖父」 reads the letter and is also the subject of 「黙り込んでしまった」.\nOrder: Build 「読み終える ＋ なり」 and put it last, before the main clause. What he read: 「孫からの」 modifies 「手紙を」, the object of 「読み終える」: 孫からの → 手紙を → 読み終える → なり. The ★ is 「孫からの」.\nTrap: Putting 「孫からの」 after 「手紙を」. 「〜からの」 modifies a noun and goes in front of it: 「孫からの手紙」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l76-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#4"
+    ],
+    "difficulty": 2,
+    "stem": "何度メモを取っても、聞いた（　）忘れてしまうので、上司に呆れられている。",
+    "options": [
+      "が早いか",
+      "なり",
+      "そばから",
+      "に至って"
+    ],
+    "answer": 2,
+    "full": "何度メモを取っても、聞いたそばから忘れてしまうので、上司に呆れられている。",
+    "tr": {
+      "zh": "不管记多少次笔记，听完就忘，上司都拿我没辙了。",
+      "en": "However many notes I take, I forget things as soon as I've heard them, so my boss is fed up with me."
+    },
+    "why": {
+      "zh": "线索：「何度メモを取っても」说明这种事反复发生；「聞いた（　）忘れてしまう」是刚听完就忘，努力白费。\n规则：た形（「聞いた」）／辞书形＋「そばから」＝刚做完A，抵消它的事马上发生，而且一再出现；后项多是「〜てしまう」或现在时。",
+      "en": "Clue: 「何度メモを取っても」 says this keeps happening, and 「聞いた（　）忘れてしまう」 is forgetting right after hearing: wasted effort.\nRule: た-form (「聞いた」) / dictionary form ＋ 「そばから」 = as soon as A is done, something cancels it out, again and again; the main clause is often 「〜てしまう」 or non-past."
+    },
+    "wrong": [
+      {
+        "zh": "「が早いか」多叙述一次性的过去事实，没有“刚做完就被抵消、一再白费”的意思。",
+        "en": "「が早いか」 usually narrates a single past event and lacks the 'undone as soon as done' sense of wasted effort."
+      },
+      {
+        "zh": "「なり」表示“一……就”时接辞书形，「聞いたなり」是“听了就一直……”的意思；而且「なり」不用于反复发生的事，也不用来说自己。",
+        "en": "「なり」 for \"the moment\" takes the dictionary form (「聞いたなり」 means \"and left it at that\"), and it isn't used for repeated events or for yourself."
+      },
+      null,
+      {
+        "zh": "「に至って」表示事态发展到极端才……，接续和意思都不符。",
+        "en": "「に至って」 (only when it came to…) fits neither the form nor the meaning."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#4"
+    ],
+    "difficulty": 2,
+    "stem": "部屋を片付けた（　）子どもたちが散らかすので、もう掃除する気にもなれない。",
+    "options": [
+      "そばから",
+      "が早いか",
+      "たびに",
+      "次第"
+    ],
+    "answer": 0,
+    "full": "部屋を片付けたそばから子どもたちが散らかすので、もう掃除する気にもなれない。",
+    "tr": {
+      "zh": "刚收拾好房间，孩子们就又弄乱，我已经连打扫的心思都没有了。",
+      "en": "The kids mess up the room as fast as I tidy it, so I can't even be bothered to clean any more."
+    },
+    "why": {
+      "zh": "线索：「片付けた」后面是「子どもたちが散らかす」，刚收拾好就被弄乱，成果被抵消；「もう掃除する気にもなれない」是抱怨，说明这是一再发生的事。\n规则：「た形／辞书形＋そばから」＝刚做完就被抵消，而且反复出现，多带抱怨的语气。\n辨析：「たびに」只是“每次A都B”，B不一定抵消A。",
+      "en": "Clue: 「片付けた」 is followed by 「子どもたちが散らかす」: the room is messed up as soon as it's tidied, undoing the work. 「もう掃除する気にもなれない」 is a complaint, so it keeps happening.\nRule: 「た-form / dictionary form ＋ そばから」 = what was just done gets undone, again and again, usually with a complaining tone.\nContrast: 「たびに」 just means \"every time A, B\"; B needn't cancel A."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「が早いか」多叙述一次性的过去事实，也没有“刚做完就被抵消”的意思，这里是一再白费的情况。",
+        "en": "「が早いか」 usually narrates a single past event and has no 'undone as soon as done' sense; here the tidying keeps being wasted."
+      },
+      {
+        "zh": "「たびに」接辞书形或“名词＋の”，不能接た形「片付けた」。",
+        "en": "「たびに」 takes the dictionary form or \"noun ＋ の\", not the ta-form 「片付けた」."
+      },
+      {
+        "zh": "「た形＋次第」是“事情的原委”，表示“一……就”的「次第」接ます形且用于将来。",
+        "en": "「た形＋次第」 means \"that's how it came about\"; 「次第」 for \"as soon as\" takes the masu-stem and looks ahead."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-012",
+    "type": "narabe",
+    "refs": [
+      "lesson76#4"
+    ],
+    "difficulty": 2,
+    "stem": "部下は [_] [_] [★] [_] ミスを繰り返すので困っている。",
+    "options": [
+      "同じ",
+      "そばから",
+      "厳しく",
+      "注意した"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "部下は厳しく注意したそばから同じミスを繰り返すので困っている。",
+    "tr": {
+      "zh": "部下刚被我严厉提醒过，转头就又犯同样的错，真让人头疼。",
+      "en": "My subordinate makes the same mistake again right after I've told him off sharply — it's a real headache."
+    },
+    "why": {
+      "zh": "线索：「そばから」前面接た形或辞书形，选项里的「注意した」正好；空格后是「ミスを繰り返す」，「ミス」前面还缺修饰它的词。\n怎么排：副词「厳しく」修饰动词「注意した」，放在它前面；接着「注意した＋そばから」；「同じ」修饰空格后的「ミスを」，放最后。顺序：厳しく → 注意した → そばから → 同じ，★ 是「そばから」。\n容易错：把「同じ」放在前面。「同じ」修饰名词，要紧挨着名词：「同じミス」。",
+      "en": "Clue: 「そばから」 follows a た-form or dictionary form, and 「注意した」 is that piece; after the blanks comes 「ミスを繰り返す」, and 「ミス」 still needs its modifier.\nOrder: the adverb 「厳しく」 modifies 「注意した」 and goes in front of it; then 「注意した ＋ そばから」; 「同じ」 modifies 「ミスを」 after the blanks and goes last: 厳しく → 注意した → そばから → 同じ. The ★ is 「そばから」.\nTrap: Putting 「同じ」 early. 「同じ」 modifies a noun and sits right in front of it: 「同じミス」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 1
+  },
+  {
+    "id": "n1-l76-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#5"
+    ],
+    "difficulty": 2,
+    "stem": "娘が留学し（　）、家の中がすっかり静かになってしまった。",
+    "options": [
+      "次第",
+      "てからというもの",
+      "ようものなら",
+      "てからでないと"
+    ],
+    "answer": 1,
+    "full": "娘が留学してからというもの、家の中がすっかり静かになってしまった。",
+    "tr": {
+      "zh": "自从女儿出国留学，家里就变得冷冷清清了。",
+      "en": "Ever since my daughter went abroad to study, the house has gone completely quiet."
+    },
+    "why": {
+      "zh": "线索：空格前是「留学し」，后项「すっかり静かになってしまった」说的是从那以后一直保持的新状态。\n规则：て形（「留学して」）＋「からというもの」＝以A为分界线，此后情况大变并持续到现在；后项是状态或变化，不是一次性的事。",
+      "en": "Clue: Before the blank is 「留学し」, and 「すっかり静かになってしまった」 describes a new state that has lasted since then.\nRule: て-form (「留学して」) ＋ 「からというもの」 = A was a turning point, and things have been very different ever since; the main clause is a state or change, not a one-off event."
+    },
+    "wrong": [
+      {
+        "zh": "「次第」用于将来的安排，不能叙述已经持续的变化。",
+        "en": "「次第」 is for future arrangements, not a change that has already lasted."
+      },
+      null,
+      {
+        "zh": "「ようものなら」是“万一……的话（就糟了）”的假设，和已经发生的事实不符。",
+        "en": "「ようものなら」 is a hypothetical (if… were to happen, trouble), not a fact that already happened."
+      },
+      {
+        "zh": "「てからでないと」是“不先……就不能……”，后项应是否定或困难，不符合句意。",
+        "en": "「てからでないと」 (not until…) needs a negative or \"hard to do\" second clause."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#5"
+    ],
+    "difficulty": 2,
+    "stem": "半年前に大病を（　）、彼は人が変わったように健康に気を遣っている。",
+    "options": [
+      "患ったからには",
+      "患うが早いか",
+      "患ってからというもの",
+      "患ったからといって"
+    ],
+    "answer": 2,
+    "full": "半年前に大病を患ってからというもの、彼は人が変わったように健康に気を遣っている。",
+    "tr": {
+      "zh": "自从半年前生了一场大病，他就像变了个人似的注意起健康来。",
+      "en": "Ever since a serious illness six months ago, he's been looking after his health like a different man."
+    },
+    "why": {
+      "zh": "线索：「半年前に」是过去的分界点，后项用「気を遣っている」，是从那以后一直持续的状态；「人が変わったように」也说明变化很大。\n规则：て形（「患って」）＋「からというもの」＝自从A以后，状态大变并一直持续到现在。",
+      "en": "Clue: 「半年前に」 marks a past turning point, and 「気を遣っている」 is a state that has continued since then; 「人が変わったように」 shows the change is big.\nRule: て-form (「患って」) ＋ 「からというもの」 = ever since A, things have been very different, up to now."
+    },
+    "wrong": [
+      {
+        "zh": "「からには」后项是“既然……就要……”的决心、义务，这里是持续状态的描述。",
+        "en": "「からには」 (now that…) leads to a resolve or duty, not a description of a lasting state."
+      },
+      {
+        "zh": "「が早いか」后接紧接着发生的一次性动作，不能接持续半年的状态。",
+        "en": "「が早いか」 is followed by one quick action, not a state lasting six months."
+      },
+      null,
+      {
+        "zh": "「からといって」后面要接「〜わけではない」之类的否定，这里没有。",
+        "en": "「からといって」 needs a negative such as 「〜わけではない」 after it."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-015",
+    "type": "narabe",
+    "refs": [
+      "lesson76#5"
+    ],
+    "difficulty": 2,
+    "stem": "[_] [★] [_] [_]、毎朝の散歩が日課になっている。",
+    "options": [
+      "始めて",
+      "犬を",
+      "飼い",
+      "からというもの"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "full": "犬を飼い始めてからというもの、毎朝の散歩が日課になっている。",
+    "tr": {
+      "zh": "自从开始养狗，每天早上散步就成了我的日常。",
+      "en": "Ever since I started keeping a dog, a morning walk has become part of my daily routine."
+    },
+    "why": {
+      "zh": "线索：「からというもの」前面要接て形，选项里只有「始めて」是て形；「飼い」是「飼う」去掉ます的形式，后面能接「始める」。\n怎么排：「飼い＋始めて」组成「飼い始めて」（开始养），再接「からというもの」；「犬を」是「飼う」的宾语，放在最前面。顺序：犬を → 飼い → 始めて → からというもの，★ 是「飼い」。\n容易错：把「始めて」放在「飼い」前面。「ます形去掉ます＋始める」是复合动词，「飼い」在前：「飼い始める」。",
+      "en": "Clue: 「からというもの」 needs a て-form before it, and 「始めて」 is the only て-form among the pieces; 「飼い」 is the ます-stem of 「飼う」, which can take 「始める」.\nOrder: 「飼い ＋ 始めて」 makes 「飼い始めて」 (started keeping), which takes 「からというもの」; 「犬を」 is the object of 「飼う」 and goes first: 犬を → 飼い → 始めて → からというもの. The ★ is 「飼い」.\nTrap: Putting 「始めて」 before 「飼い」. 「ます-stem ＋ 始める」 is a compound verb with the stem first: 「飼い始める」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l76-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#6"
+    ],
+    "difficulty": 2,
+    "stem": "来月の札幌公演（　）、全国15都市を回るツアーが始まる。",
+    "options": [
+      "をきっかけに",
+      "を限りに",
+      "を皮切りに",
+      "をはじめ"
+    ],
+    "answer": 2,
+    "full": "来月の札幌公演を皮切りに、全国15都市を回るツアーが始まる。",
+    "tr": {
+      "zh": "以下个月的札幌公演为开端，巡回全国15个城市的巡演即将开始。",
+      "en": "Kicking off with next month's Sapporo show, a tour of 15 cities nationwide will begin."
+    },
+    "why": {
+      "zh": "线索：「札幌公演」后面是「全国15都市を回るツアーが始まる」，札幌这一场是一连串演出里的第一场。\n规则：「名词＋を皮切りに」＝以A为开端，同类的事接着一个个发生、扩展开来；后项可以是计划中的事（「始まる」）。",
+      "en": "Clue: 「札幌公演」 is followed by 「全国15都市を回るツアーが始まる」: the Sapporo show is the first in a series of shows.\nRule: 「noun ＋ を皮切りに」 = starting with A, more of the same follow one after another and spread; the main clause can be something planned (「始まる」)."
+    },
+    "wrong": [
+      {
+        "zh": "「をきっかけに」表示引起变化的契机，札幌公演本身就是巡演的一场，不是巡演的起因。",
+        "en": "「をきっかけに」 marks a trigger; the Sapporo show is part of the tour, not its cause."
+      },
+      {
+        "zh": "「を限りに」表示到此为止、此后不再，和“巡演开始”相反。",
+        "en": "「を限りに」 marks an end point, the opposite of a tour beginning."
+      },
+      null,
+      {
+        "zh": "「をはじめ」是列举代表性的例子，后面一般是「〜も」，不表示时间上的第一个。",
+        "en": "「をはじめ」 lists a leading example (usually with 「〜も」), not the first in time."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#6"
+    ],
+    "difficulty": 2,
+    "stem": "新人賞の受賞（　）、彼女は国内外で数々の文学賞を受けた。",
+    "options": [
+      "に至って",
+      "をよそに",
+      "をもって",
+      "を皮切りに"
+    ],
+    "answer": 3,
+    "full": "新人賞の受賞を皮切りに、彼女は国内外で数々の文学賞を受けた。",
+    "tr": {
+      "zh": "以获得新人奖为开端，她在国内外接连获得了多项文学奖。",
+      "en": "Starting with a newcomer's prize, she went on to win numerous literary awards at home and abroad."
+    },
+    "why": {
+      "zh": "线索：「新人賞の受賞」后面是「数々の文学賞を受けた」，「数々の」说明后面是一连串同类的事，新人奖是其中第一个。\n规则：「名词＋を皮切りに」＝以A为第一个，同类的事接连发生。",
+      "en": "Clue: 「新人賞の受賞」 is followed by 「数々の文学賞を受けた」; 「数々の」 shows a string of similar events, and the newcomer's prize is the first.\nRule: 「noun ＋ を皮切りに」 = with A as the first, more of the same follow one after another."
+    },
+    "wrong": [
+      {
+        "zh": "「に至って」表示事态发展到极端才……，获奖不是事态恶化的极点。",
+        "en": "「に至って」 (only when things reached…) doesn't fit winning a prize."
+      },
+      {
+        "zh": "「をよそに」是“不顾……”，“不顾自己获奖”说不通。",
+        "en": "「をよそに」 (paying no heed to) makes no sense with her own prize."
+      },
+      {
+        "zh": "「をもって」表示手段或期限（“以……”“到……为止”），不表示一连串事情的开端。",
+        "en": "「をもって」 marks a means or a cut-off, not the start of a series."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l76-018",
+    "type": "narabe",
+    "refs": [
+      "lesson76#6"
+    ],
+    "difficulty": 2,
+    "stem": "この新製品は、[_] [_] [_] [★] アジア各国でも販売される予定だ。",
+    "options": [
+      "発売",
+      "を皮切りに",
+      "国内での",
+      "先行"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "この新製品は、国内での先行発売を皮切りにアジア各国でも販売される予定だ。",
+    "tr": {
+      "zh": "这款新产品计划以在国内率先上市为开端，在亚洲各国也陆续销售。",
+      "en": "Starting with an early release in Japan, the new product is set to go on sale across Asia as well."
+    },
+    "why": {
+      "zh": "线索：「を皮切りに」前面要接名词，选项里的「発売」是名词；后项「アジア各国でも販売される」说明前面是第一步。\n怎么排：「先行＋発売」组成复合名词「先行発売」（率先上市），接「を皮切りに」；「国内での」修饰「先行発売」，放在最前面。顺序：国内での → 先行 → 発売 → を皮切りに，★ 是「を皮切りに」。\n容易错：把「国内での」放在「先行発売」后面。「〜での」是修饰名词的形式，后面要直接接名词：「国内での先行発売」。",
+      "en": "Clue: 「を皮切りに」 needs a noun before it, and 「発売」 is a noun; 「アジア各国でも販売される」 after it shows that what comes before is the first step.\nOrder: 「先行 ＋ 発売」 makes the compound noun 「先行発売」 (early release), which takes 「を皮切りに」; 「国内での」 modifies 「先行発売」 and goes first: 国内での → 先行 → 発売 → を皮切りに. The ★ is 「を皮切りに」.\nTrap: Putting 「国内での」 after 「先行発売」. 「〜での」 modifies a noun and needs that noun right after it: 「国内での先行発売」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l76-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#7"
+    ],
+    "difficulty": 2,
+    "stem": "工場周辺の住民に健康被害が出る（　）、会社はようやく排水の問題を認めた。",
+    "options": [
+      "に至っても",
+      "に至っては",
+      "に至って",
+      "に至るまで"
+    ],
+    "answer": 2,
+    "full": "工場周辺の住民に健康被害が出るに至って、会社はようやく排水の問題を認めた。",
+    "tr": {
+      "zh": "直到工厂周边的居民出现健康受损，公司才终于承认了排水问题。",
+      "en": "Only when residents near the factory suffered health damage did the company finally admit the wastewater problem."
+    },
+    "why": {
+      "zh": "线索：后项有「ようやく」和肯定的「認めた」：严重到出现健康受害，公司才终于承认。\n规则：辞书形（「出る」）／名词＋「に至って」＝事态发展到严重的地步，才终于采取行动，常和「ようやく」「初めて」连用，带“为时已晚”的批评。",
+      "en": "Clue: The main clause has 「ようやく」 and a positive verb, 「認めた」: only once health damage appeared did the company admit it.\nRule: dictionary form (「出る」) / noun ＋ 「に至って」 = only when things reached a serious point was action finally taken; often with 「ようやく」 or 「初めて」, with a critical \"too late\" tone."
+    },
+    "wrong": [
+      {
+        "zh": "「に至っても」后项是“仍然不……”，和「ようやく認めた」相反。",
+        "en": "「に至っても」 leads to \"still didn't…\", the opposite of 「ようやく認めた」."
+      },
+      {
+        "zh": "「に至っては」接名词，是从整体中举出最极端的一个例子，不表示“到这地步才……”。",
+        "en": "「に至っては」 takes a noun and picks the most extreme case from a group; it doesn't mean \"only when it came to\"."
+      },
+      null,
+      {
+        "zh": "「に至るまで」强调范围之广（从……到……），这里没有范围。",
+        "en": "「に至るまで」 stresses a range (from… right down to…); there's no range here."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#7"
+    ],
+    "difficulty": 2,
+    "stem": "新しい校則では、制服の着方から靴下の色（　）、細かく定められている。",
+    "options": [
+      "に至るまで",
+      "に至って",
+      "を皮切りに",
+      "に至っては"
+    ],
+    "answer": 0,
+    "full": "新しい校則では、制服の着方から靴下の色に至るまで、細かく定められている。",
+    "tr": {
+      "zh": "新校规从校服的穿法到袜子的颜色，都规定得很细。",
+      "en": "The new school rules set out every detail, from how to wear the uniform right down to the colour of socks."
+    },
+    "why": {
+      "zh": "线索：前面有「制服の着方から」，空格要和「から」呼应，组成“从……到……”的范围。\n规则：「AからB（名词）に至るまで」＝从A一直到B，强调范围广，连细节都包括在内；比单纯的「まで」更书面、语气更强。",
+      "en": "Clue: 「制服の着方から」 comes first, so the blank has to answer 「から」 and close a \"from … to …\" range.\nRule: 「A から B (noun) に至るまで」 = from A all the way to B, stressing how wide the range is, down to small details; more formal and stronger than plain 「まで」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に至って」表示事态严重到某地步才采取行动，和“规定得很细”不符。",
+        "en": "「に至って」 means action came only once things got that bad — not about detailed rules."
+      },
+      {
+        "zh": "「を皮切りに」表示一连串事情的开端，不和「から」呼应表示范围。",
+        "en": "「を皮切りに」 marks the start of a series; it doesn't pair with 「から」 for a range."
+      },
+      {
+        "zh": "「に至っては」举出最极端的（多为负面的）一个例子，不和「〜から」一起表示范围。",
+        "en": "「に至っては」 singles out the most extreme case; it doesn't form a range with 「〜から」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#7"
+    ],
+    "difficulty": 3,
+    "stem": "今回の研修では参加者の多くが準備不足で、山田さん（　）資料すら持ってこなかった。",
+    "options": [
+      "に至るまで",
+      "に至っては",
+      "に至っても",
+      "を皮切りに"
+    ],
+    "answer": 1,
+    "full": "今回の研修では参加者の多くが準備不足で、山田さんに至っては資料すら持ってこなかった。",
+    "tr": {
+      "zh": "这次研修很多参加者准备不足，至于山田，连资料都没带来。",
+      "en": "Many of the trainees came unprepared, and as for Yamada, he didn't even bring the materials."
+    },
+    "why": {
+      "zh": "线索：前半句先说整体「参加者の多くが準備不足」，后半句「資料すら持ってこなかった」是其中最严重的一个人。\n规则：「名词＋に至っては」＝先说整体情况，再举出其中最极端的例子，多为负面评价，常和「すら」「さえ」一起用。",
+      "en": "Clue: The first half gives the overall picture, 「参加者の多くが準備不足」, and 「資料すら持ってこなかった」 is the worst single case.\nRule: 「noun ＋ に至っては」 = after a general statement, it singles out the most extreme case, usually negative, often with 「すら」 or 「さえ」."
+    },
+    "wrong": [
+      {
+        "zh": "「に至るまで」表示范围（从……到……），这里没有「から」，也不是在说范围。",
+        "en": "「に至るまで」 marks a range (from… to…); there's no 「から」 and no range here."
+      },
+      null,
+      {
+        "zh": "「に至っても」是“即使到了……地步也……”，「山田さん」不是事态发展到的地步。",
+        "en": "「に至っても」 means \"even when it got to…\"; Yamada isn't a stage things reached."
+      },
+      {
+        "zh": "「を皮切りに」表示一连串事情的开端，和“连资料都没带”不符。",
+        "en": "「を皮切りに」 marks the start of a series, which doesn't fit here."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-022",
+    "type": "narabe",
+    "refs": [
+      "lesson76#7"
+    ],
+    "difficulty": 2,
+    "stem": "赤字が [★] [_] [_] [_] 改めようとしなかった。",
+    "options": [
+      "なる",
+      "経営陣は方針を",
+      "に至っても",
+      "三期連続と"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "赤字が三期連続となるに至っても経営陣は方針を改めようとしなかった。",
+    "tr": {
+      "zh": "即使已经连续三期亏损，管理层仍不打算改变方针。",
+      "en": "Even when the company had run a deficit three terms in a row, management refused to change course."
+    },
+    "why": {
+      "zh": "线索：后项「改めようとしなかった」是否定，“到了这地步还是没……”，想到「に至っても」；它前面可以接辞书形，选项里有「なる」。\n怎么排：「三期連続と＋なる」组成「三期連続となる」，接「に至っても」；主句「経営陣は方針を」放在后面。顺序：三期連続と → なる → に至っても → 経営陣は方針を，★ 是「三期連続と」。\n容易错：把「経営陣は方針を」放在前面。「に至っても」说的是赤字到了什么地步，要紧接「赤字が三期連続となる」。",
+      "en": "Clue: The main clause 「改めようとしなかった」 is negative, \"even at that point, still didn't…\", which points to 「に至っても」; it can follow a dictionary form, and 「なる」 is among the pieces.\nOrder: 「三期連続と ＋ なる」 makes 「三期連続となる」, which takes 「に至っても」; the main-clause piece 「経営陣は方針を」 comes after it: 三期連続と → なる → に至っても → 経営陣は方針を. The ★ is 「三期連続と」.\nTrap: Putting 「経営陣は方針を」 first. 「に至っても」 says how far the deficit went, so it follows 「赤字が三期連続となる」 directly."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l76-023",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#5"
+    ],
+    "difficulty": 2,
+    "stem": "在宅勤務が全社的に（　）、社員同士が何気ない雑談を交わす機会はめっきり減ってしまった。",
+    "options": [
+      "導入されてからというもの",
+      "導入されてからでなければ",
+      "導入されたのを皮切りに",
+      "導入されようものなら"
+    ],
+    "answer": 0,
+    "full": "在宅勤務が全社的に導入されてからというもの、社員同士が何気ない雑談を交わす機会はめっきり減ってしまった。",
+    "tr": {
+      "zh": "自从全公司实行居家办公以来，员工之间随口闲聊的机会明显少了。",
+      "en": "Ever since remote work was introduced company-wide, chances for employees to chat casually have dropped off sharply."
+    },
+    "why": {
+      "zh": "线索：后半句「めっきり減ってしまった」说的是某件事之后一直持续到现在的变化。\n规则：「〜てからというもの」＝自从……以后就一直……，接动词て形，后面是和以前大不相同、并持续下去的状态。",
+      "en": "Clue: The second half, 「めっきり減ってしまった」, describes a change that has lasted ever since some event.\nRule: 「〜てからというもの」 = ever since …, after the て-form, followed by a lasting state very different from before."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「〜てからでなければ」后面要接“不能……”这类否定，接不了「減ってしまった」这种已经发生的事实。",
+        "en": "「〜てからでなければ」 must be followed by a negative such as \"cannot …\"; it can't lead into an accomplished fact like 「減ってしまった」."
+      },
+      {
+        "zh": "「〜を皮切りに」表示以某事为开端，同类的事接连展开；闲聊机会减少不是一连串同类活动。",
+        "en": "「〜を皮切りに」 marks the first of a series of similar events; fewer chances to chat is not such a series."
+      },
+      {
+        "zh": "「〜ようものなら」是“万一……的话（后果严重）”的假设，不能用来叙述已经发生的事。",
+        "en": "「〜ようものなら」 is a hypothetical \"if … were ever to happen (it would be terrible)\" and can't narrate something that has already happened."
+      }
+    ]
+  },
+  {
+    "id": "n1-l76-024",
+    "type": "bunpou",
+    "refs": [
+      "lesson76#4"
+    ],
+    "difficulty": 2,
+    "stem": "新たな規制を設けても、設けた（　）抜け道を探し出す業者が現れ、行政の対応は常に後手に回っている。",
+    "options": [
+      "からには",
+      "かたわら",
+      "そばから",
+      "ところを"
+    ],
+    "answer": 2,
+    "full": "新たな規制を設けても、設けたそばから抜け道を探し出す業者が現れ、行政の対応は常に後手に回っている。",
+    "tr": {
+      "zh": "即使出台新的规定，刚一出台就有业者找出漏洞，行政部门的应对总是慢一步。",
+      "en": "Even when new regulations are introduced, operators find loopholes as fast as they are made, and the authorities are always a step behind."
+    },
+    "why": {
+      "zh": "线索：「設けても、設けた（　）」重复同一个动词，后面又有「常に」，说的是做了多少次都马上白费。\n规则：「〜そばから」＝刚……就又……，接动词辞书形或た形（「設ける」「設けた」），表示同样的事反复发生，带无奈的语气。",
+      "en": "Clue: 「設けても、設けた（　）」 repeats the same verb and 「常に」 follows — however often it is done, it is undone at once.\nRule: 「〜そばから」 = no sooner … than … again; it follows the dictionary or た form (「設ける」「設けた」) and describes something that keeps happening, with a note of exasperation."
+    },
+    "wrong": [
+      {
+        "zh": "「〜からには」是“既然……就要……”，后面接决心或义务，接不了“出现钻空子的业者”。",
+        "en": "「〜からには」 (now that …) is followed by resolve or obligation, not by \"operators appear who find loopholes\"."
+      },
+      {
+        "zh": "「〜かたわら」表示同一个人在主业之外兼做另一件事，这里前后主语不同，也不是并行的活动。",
+        "en": "「〜かたわら」 describes one person doing something alongside their main work; here the subjects differ and the actions aren't parallel."
+      },
+      null,
+      {
+        "zh": "「〜ところを」是“正在……的时候（被看见、被打扰）”，后面接「見られる」「邪魔する」等，和「現れ」接不上。",
+        "en": "「〜ところを」 means \"just when … (was seen / interrupted)\" and takes verbs like 「見られる」; it doesn't connect to 「現れ」."
+      }
+    ]
+  }
+]

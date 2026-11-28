@@ -1,0 +1,63 @@
+{
+  "character": "書",
+  "level": "n5",
+  "lesson": 2,
+  "meanings": {
+    "es": ["escribir"],
+    "en": ["to write"]
+  },
+  "onyomi": ["ショ"],
+  "kunyomi": ["か.く"],
+  "strokes": 10,
+  "examples": [
+    {
+      "word": "書[か]きます",
+      "meaning": {
+        "es": "escribir",
+        "en": "to write"
+      }
+    },
+    {
+      "word": "辞書[じしょ]",
+      "meaning": {
+        "es": "diccionario",
+        "en": "dictionary"
+      }
+    },
+    {
+      "word": "図書館[としょかん]",
+      "meaning": {
+        "es": "biblioteca",
+        "en": "library"
+      }
+    },
+    {
+      "word": "書[か]く",
+      "meaning": {
+        "es": "escribir",
+        "en": "to write"
+      }
+    },
+    {
+      "word": "葉書[はがき]",
+      "meaning": {
+        "es": "tarjeta postal",
+        "en": "postcard"
+      }
+    },
+    {
+      "word": "書道[しょどう]",
+      "meaning": {
+        "es": "caligrafía",
+        "en": "calligraphy"
+      }
+    },
+    {
+      "word": "書類[しょるい]",
+      "meaning": {
+        "es": "documento",
+        "en": "document"
+      }
+    }
+  ]
+}

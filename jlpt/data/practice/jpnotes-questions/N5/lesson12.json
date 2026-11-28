@@ -1,0 +1,457 @@
+[
+  {
+    "id": "n5-l12-001",
+    "type": "bunpou",
+    "refs": ["lesson12#1"],
+    "difficulty": 1,
+    "stem": "もう 12時だ。あしたも はやいから、そろそろ（　）。",
+    "options": ["ねよう", "ねた", "ねなかった", "ねるよう"],
+    "okj": ["寝よう", "寝た", "寝なかった", "寝るよう"],
+    "answer": 0,
+    "full": "もう 12時だ。あしたも はやいから、そろそろ ねよう。",
+    "kj": "もう12時だ。明日も早いから、そろそろ寝よう。",
+    "tr": {
+      "zh": "已经12点了。明天也要早起，差不多该睡了。",
+      "en": "It's already midnight. I have an early start tomorrow too, so I'd better go to bed."
+    },
+    "why": {
+      "zh": "线索：「そろそろ」（差不多该）加上「あしたも はやいから」，是自己对自己说“该睡了”；句子用的是简体（「12時だ」）。\n规则：说话人自己的决定用意向形。二类动词去掉「る」加「よう」：「寝る」→「寝よう」。",
+      "en": "Clue: 「そろそろ」 (about time) and 「あしたも はやいから」 — you're telling yourself it's time for bed, in plain speech (「12時だ」).\nRule: Your own decision is the volitional form. Group 2 verbs drop 「る」 and add 「よう」: 「寝る」 → 「寝よう」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「寝た」是过去式“睡了”，可现在还没睡，和「そろそろ」（差不多该）不符。",
+        "en": "「寝た」 (slept) is past; 「そろそろ」 points to what you're about to do."
+      },
+      {
+        "zh": "「寝なかった」是“没睡”，过去否定，和「そろそろ」不符。",
+        "en": "「寝なかった」 (didn't sleep) is past negative and doesn't fit 「そろそろ」."
+      },
+      {
+        "zh": "意向形不保留辞书形的「る」，「寝るよう」不是意向形。",
+        "en": "The volitional doesn't keep the dictionary-form 「る」; 「寝るよう」 isn't it."
+      }
+    ]
+  },
+  {
+    "id": "n5-l12-002",
+    "type": "bunpou",
+    "refs": ["lesson12#1"],
+    "difficulty": 2,
+    "stem": "来年 日本へ りゅうがくし（　）と おもって います。",
+    "options": ["よう", "た", "て", "ましょう"],
+    "answer": 0,
+    "full": "来年 日本へ りゅうがくしようと おもって います。",
+    "kj": "来年日本へ留学しようと思っています。",
+    "tr": {
+      "zh": "我打算明年去日本留学。",
+      "en": "I'm thinking of going to Japan to study next year."
+    },
+    "why": {
+      "zh": "线索：空格夹在「りゅうがくし」和「と おもって います」中间，句首还有「来年」。\n规则：“打算做”用「意向形＋と思っている」。「する」的意向形是「しよう」，所以「りゅうがくする」→「りゅうがくしよう」。",
+      "en": "Clue: The blank sits between 「りゅうがくし」 and 「と おもって います」, with 「来年」 at the start.\nRule: \"I'm thinking of doing\" is volitional ＋ 「と思っている」. The volitional of 「する」 is 「しよう」, so 「りゅうがくする」 → 「りゅうがくしよう」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「留学したと 思って います」是“我以为留学了”，和「来年」矛盾。",
+        "en": "「留学したと 思って います」 (I think I studied abroad) contradicts 「来年」."
+      },
+      {
+        "zh": "「留学してと」不成立，「と 思う」前面要接一个完整的说法。",
+        "en": "「留学してと」 isn't possible; 「と 思う」 needs a complete clause before it."
+      },
+      {
+        "zh": "「〜ましょう」是对别人说的敬体提议，不能放在「と思っています」前面。",
+        "en": "「〜ましょう」 is a polite suggestion to someone else; it can't go before 「と思っています」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l12-003",
+    "rev": 2,
+    "type": "narabe",
+    "refs": ["lesson12#1"],
+    "difficulty": 2,
+    "stem": "しゅうまつは [_] [_] [_] [★] います。",
+    "options": ["と", "おもって", "りょうりを", "つくろう"],
+    "okj": [null, "思って", "料理を", "作ろう"],
+    "order": [2, 3, 0, 1],
+    "full": "しゅうまつは りょうりを つくろうと おもって います。",
+    "kj": "週末は料理を作ろうと思っています。",
+    "tr": {
+      "zh": "周末我打算做饭。",
+      "en": "I'm thinking of cooking this weekend."
+    },
+    "why": {
+      "zh": "线索：碎片「つくろう」「と」「おもって」加句尾「います」，是句型「意向形＋と 思って いる」（打算）。\n怎么排：「おもって」接句尾「います」；「と」夹在意向形「つくろう」和「おもって」中间；宾语「りょうりを」放在动词「つくろう」前面。顺序：りょうりを → つくろう → と → おもって，★ 是「おもって」。\n容易错：把「りょうりを」放到「と」后面。「と」前面是想的内容「りょうりを つくろう」，要整块放在一起。",
+      "en": "Clue: The pieces 「つくろう」「と」「おもって」 plus the final 「います」 form volitional ＋ 「と 思って いる」 (be thinking of doing).\nOrder: 「おもって」 joins 「います」; 「と」 goes between the volitional 「つくろう」 and 「おもって」; the object 「りょうりを」 comes before its verb: りょうりを → つくろう → と → おもって. The ★ is 「おもって」.\nTrap: Putting 「りょうりを」 after 「と」. Everything before 「と」 is the thought itself — 「りょうりを つくろう」 stays together."
+    },
+    "wrong": [null, null, null, null]
+  },
+  {
+    "id": "n5-l12-004",
+    "type": "bunpou",
+    "refs": ["lesson12#2"],
+    "difficulty": 1,
+    "stem": "A「なつやすみに 何を する（　）ですか。」\nB「国へ かえります。」",
+    "options": ["つもり", "たい", "ましょう", "ほしい"],
+    "okj": [null, null, null, "欲しい"],
+    "answer": 0,
+    "full": "A「なつやすみに 何を する つもりですか。」 B「国へ かえります。」",
+    "kj": "A「夏休みに何をするつもりですか。」\nB「国へ帰ります。」",
+    "tr": {
+      "zh": "A：暑假你打算做什么？ B：回国。",
+      "en": "A: What are you planning to do over the summer break? B: I'm going back to my country."
+    },
+    "why": {
+      "zh": "线索：空格前是动词原形「する」，后面是「ですか」。\n规则：能夹在中间的只有名词性的「つもり」（打算）：する つもり です。",
+      "en": "Clue: Before the blank is the plain dictionary form 「する」, and after it 「ですか」.\nRule: Only a noun-like word fits between the two, and 「つもり」 (intention) is one: する つもり です."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たい」接在ます形词干后面（したい），不能接辞书形「する」。",
+        "en": "「たい」 attaches to the ます-stem (したい), not to the dictionary form 「する」."
+      },
+      {
+        "zh": "「ましょう」接ます形词干（しましょう），而且后面不能再加「ですか」。",
+        "en": "「ましょう」 attaches to the ます-stem (しましょう) and can't be followed by 「ですか」."
+      },
+      {
+        "zh": "「ほしい」是“想要（东西）”，接名词＋が，不能接动词辞书形。",
+        "en": "「ほしい」 means wanting a thing and follows a noun ＋ が, not a dictionary-form verb."
+      }
+    ]
+  },
+  {
+    "id": "n5-l12-005",
+    "type": "bunpou",
+    "refs": ["lesson12#2", "lesson12#4"],
+    "difficulty": 2,
+    "stem": "A「たなかさんと けっこんするんですか。」\nB「いいえ、かれと けっこんする（　）は ありません。」",
+    "options": ["つもり", "よう", "たい", "ほしい"],
+    "okj": [null, null, null, "欲しい"],
+    "answer": 0,
+    "full": "A「たなかさんと けっこんするんですか。」 B「いいえ、かれと けっこんする つもりは ありません。」",
+    "kj": "A「田中さんと結婚するんですか。」\nB「いいえ、彼と結婚するつもりはありません。」",
+    "tr": {
+      "zh": "A：你要和田中结婚吗？ B：不，我没打算和他结婚。",
+      "en": "A: Are you going to marry Tanaka? B: No, I have no intention of marrying him."
+    },
+    "why": {
+      "zh": "线索：空格前是动词原形「けっこんする」，后面是「は ありません」。\n规则：「は ありません」前面要一个名词，四个里只有「つもり」是名词：「〜つもりは ありません」就是“没有这个打算”。",
+      "en": "Clue: The blank follows the dictionary form 「けっこんする」 and comes before 「は ありません」.\nRule: 「は ありません」 needs a noun before it, and of the four only 「つもり」 is one: 「〜つもりは ありません」 means \"I have no intention of…\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「よう」在这里不能当名词用，不能说「結婚するようはありません」。",
+        "en": "「よう」 isn't a noun here; 「結婚するようはありません」 isn't Japanese."
+      },
+      {
+        "zh": "「たい」接ます形词干（結婚したい），不接辞书形，也不能后接「はありません」。",
+        "en": "「たい」 follows the ます-stem (結婚したい), not the dictionary form, and can't take 「はありません」."
+      },
+      {
+        "zh": "「ほしい」是想要某物，不能接在动词辞书形后面。",
+        "en": "「ほしい」 is wanting a thing; it can't follow a dictionary-form verb."
+      }
+    ]
+  },
+  {
+    "id": "n5-l12-006",
+    "rev": 2,
+    "type": "narabe",
+    "refs": ["lesson12#2"],
+    "difficulty": 1,
+    "stem": "からだに よくないので、今年は [★] [_] [_] [_] 。",
+    "options": ["つもり", "飲まない", "です", "おさけを"],
+    "okj": [null, null, null, "お酒を"],
+    "order": [3, 1, 0, 2],
+    "full": "からだに よくないので、今年は おさけを 飲まない つもりです。",
+    "kj": "体によくないので、今年はお酒を飲まないつもりです。",
+    "tr": {
+      "zh": "因为对身体不好，今年我打算不喝酒。",
+      "en": "It's bad for my health, so this year I intend not to drink."
+    },
+    "why": {
+      "zh": "线索：前面说「からだに よくないので」，碎片有「飲まない」「つもり」「です」，是“打算不做”。\n怎么排：“打算不做”是「ない形＋つもりです」（「飲む」→「飲まない」）：飲まない → つもり → です；宾语「おさけを」放在动词前面，排第一。顺序：おさけを → 飲まない → つもり → です，★ 是「おさけを」。\n容易错：把「おさけを」放到「つもり」后面。「を」的宾语要放在它的动词「飲まない」前面。",
+      "en": "Clue: 「からだに よくないので」 comes first, and the pieces 「飲まない」「つもり」「です」 mean \"plan not to\".\nOrder: \"Plan not to\" is ない-form ＋ 「つもりです」 (「飲む」 → 「飲まない」): 飲まない → つもり → です; the object 「おさけを」 goes before the verb, so first: おさけを → 飲まない → つもり → です. The ★ is 「おさけを」.\nTrap: Putting 「おさけを」 after 「つもり」. A 「を」 object goes before its own verb, 「飲まない」."
+    },
+    "wrong": [null, null, null, null]
+  },
+  {
+    "id": "n5-l12-007",
+    "type": "bunpou",
+    "refs": ["lesson12#3", "lesson12#4"],
+    "difficulty": 1,
+    "stem": "あしたの かいぎは 午後 3時に はじまる（　）です。",
+    "options": ["よてい", "つもり", "たい", "ほしい"],
+    "okj": ["予定", null, null, "欲しい"],
+    "answer": 0,
+    "full": "あしたの かいぎは 午後 3時に はじまる よていです。",
+    "kj": "明日の会議は午後3時に始まる予定です。",
+    "tr": {
+      "zh": "明天的会议预定下午3点开始。",
+      "en": "Tomorrow's meeting is scheduled to start at 3 p.m."
+    },
+    "why": {
+      "zh": "线索：主语是「あしたの かいぎは」，会议是一件事，不是人；句子说的是它几点开始。\n规则：已经安排好的日程用「辞书形＋予定です」；「つもり」是人的打算，「たい」是人的愿望，主语都得是人。",
+      "en": "Clue: The subject is 「あしたの かいぎは」 — a meeting, not a person — and the sentence gives its start time.\nRule: An arranged schedule is dictionary form ＋ 「予定です」. 「つもり」 is a person's intention and 「たい」 a person's wish, so both need a person as subject."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「つもり」是人的主观打算，会议自己不会“打算”开始。",
+        "en": "「つもり」 is a person's own intention; a meeting can't intend anything."
+      },
+      {
+        "zh": "「たい」接ます形词干，而且表示人的愿望，不能用于会议。",
+        "en": "「たい」 follows the ます-stem and expresses a person's wish, not a meeting's."
+      },
+      {
+        "zh": "「ほしい」是想要某物，不能接动词辞书形。",
+        "en": "「ほしい」 is wanting a thing; it can't follow a dictionary-form verb."
+      }
+    ]
+  },
+  {
+    "id": "n5-l12-008",
+    "type": "bunpou",
+    "refs": ["lesson12#3"],
+    "difficulty": 1,
+    "stem": "あしたは 休み（　）よていです。",
+    "options": ["の", "な", "に", "を"],
+    "answer": 0,
+    "full": "あしたは 休みの よていです。",
+    "kj": "明日は休みの予定です。",
+    "tr": {
+      "zh": "明天预定休息。",
+      "en": "I'm scheduled to have tomorrow off."
+    },
+    "why": {
+      "zh": "线索：空格前的「休み」是名词，后面是「よてい」。\n规则：名词接「予定」要加「の」：「休みの 予定」；动词直接接：「休む 予定」。",
+      "en": "Clue: 「休み」 before the blank is a noun, and 「よてい」 follows.\nRule: A noun joins 「予定」 with 「の」: 「休みの 予定」; a verb attaches directly: 「休む 予定」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「な」用于な形容词修饰名词，「休み」是名词。",
+        "en": "「な」 is for な-adjectives before a noun; 「休み」 is a noun."
+      },
+      {
+        "zh": "「に」不能把名词和「予定」连起来。",
+        "en": "「に」 can't link a noun to 「予定」."
+      },
+      {
+        "zh": "「を」是宾语助词，后面要接动词，不能接「予定です」。",
+        "en": "「を」 marks an object and needs a verb after it, not 「予定です」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l12-009",
+    "type": "narabe",
+    "refs": ["lesson12#3"],
+    "difficulty": 2,
+    "stem": "駅の 前の [_] [_] [★] [_] です。",
+    "options": ["できる", "ビルは", "よてい", "来年"],
+    "okj": [null, null, "予定", null],
+    "order": [1, 3, 0, 2],
+    "full": "駅の 前の ビルは 来年 できる よていです。",
+    "kj": "駅の前のビルは来年できる予定です。",
+    "tr": {
+      "zh": "车站前的大楼预定明年建成。",
+      "en": "The building in front of the station is scheduled to be finished next year."
+    },
+    "why": {
+      "zh": "线索：句首「駅の 前の」后面要接名词，句尾「です」前面是「よてい」，说的是大楼什么时候建成。\n怎么排：「駅の 前の」修饰「ビル」，所以「ビルは」紧跟在后面；「できる」修饰「よてい」，放在它前面；时间「来年」放在「できる」前面。顺序：ビルは → 来年 → できる → よてい，★ 是「できる」。\n容易错：第一格放「来年」。「駅の 前の」后面只能直接接名词。",
+      "en": "Clue: 「駅の 前の」 at the start needs a noun next, and 「よてい」 goes before the final 「です」: when the building will be finished.\nOrder: 「駅の 前の」 modifies 「ビル」, so 「ビルは」 follows it directly; 「できる」 modifies 「よてい」 and goes before it; the time 「来年」 comes before 「できる」: ビルは → 来年 → できる → よてい. The ★ is 「できる」.\nTrap: Putting 「来年」 first. 「駅の 前の」 can only be followed by a noun."
+    },
+    "wrong": [null, null, null, null]
+  },
+  {
+    "id": "n5-l12-010",
+    "type": "bunpou",
+    "refs": ["lesson12#5"],
+    "difficulty": 1,
+    "stem": "A「にもつが たくさん ありますね。一つ（　）。」\nB「あ、すみません。ありがとう ございます。」",
+    "options": ["もちましょうか", "もちませんか", "もって ください", "もちたいですか"],
+    "okj": ["持ちましょうか", "持ちませんか", "持って ください", "持ちたいですか"],
+    "answer": 0,
+    "full": "A「にもつが たくさん ありますね。一つ もちましょうか。」 B「あ、すみません。ありがとう ございます。」",
+    "kj": "A「荷物がたくさんありますね。一つ持ちましょうか。」\nB「あ、すみません。ありがとうございます。」",
+    "tr": {
+      "zh": "A：你的行李真多啊。我帮你拿一个吧？ B：啊，不好意思。谢谢。",
+      "en": "A: You've got a lot of bags. Shall I carry one for you? B: Oh, sorry — thank you."
+    },
+    "why": {
+      "zh": "线索：A 看到「にもつが たくさん」，B 回答「すみません。ありがとう ございます」：A 是要替 B 拿。\n规则：主动提出替对方做某事用「〜ましょうか」，接在ます形去掉「ます」的部分后面：「持ちます」→「持ちましょうか」（我来拿吧？）。",
+      "en": "Clue: A notices 「にもつが たくさん」, and B answers 「すみません。ありがとう ございます」 — A is offering to carry something.\nRule: Offering to do something for someone is 「〜ましょうか」 on the ます-stem: 「持ちます」 → 「持ちましょうか」 (shall I carry one?)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「〜ませんか」是劝对方去做（你要不要拿一个？），等于让 B 自己拿，B 不会因此道谢。",
+        "en": "「〜ませんか」 suggests B carry one themselves; B wouldn't thank A for that."
+      },
+      {
+        "zh": "「〜てください」是请 B 拿，和 B 道谢的反应对不上。",
+        "en": "「〜てください」 asks B to carry it, which doesn't match B's thanks."
+      },
+      {
+        "zh": "「〜たいですか」是直接问对方愿望，不是提出帮忙，B 不会这样道谢。",
+        "en": "「〜たいですか」 asks what B wants to do; it isn't an offer, so B's thanks don't fit."
+      }
+    ]
+  },
+  {
+    "id": "n5-l12-011",
+    "type": "bunpou",
+    "refs": ["lesson12#5"],
+    "difficulty": 1,
+    "stem": "A「もう 12時ですね。そろそろ ひるごはんを（　）。」\nB「ええ、そう しましょう。」",
+    "options": ["食べましょう", "食べました", "食べて います", "食べません"],
+    "answer": 0,
+    "full": "A「もう 12時ですね。そろそろ ひるごはんを 食べましょう。」 B「ええ、そう しましょう。」",
+    "kj": "A「もう12時ですね。そろそろ昼ご飯を食べましょう。」\nB「ええ、そうしましょう。」",
+    "tr": {
+      "zh": "A：已经12点了。差不多该吃午饭了吧。 B：嗯，就这么办吧。",
+      "en": "A: It's already noon. Let's have lunch. B: Yes, let's."
+    },
+    "why": {
+      "zh": "线索：「もう 12時」「そろそろ」（差不多该），B 回答「ええ、そう しましょう」，是在同意 A 的提议。\n规则：提议一起做某事用「〜ましょう」，接在ます形去掉「ます」的部分后面：「食べます」→「食べましょう」。",
+      "en": "Clue: 「もう 12時」 and 「そろそろ」 (about time), and B answers 「ええ、そう しましょう」 — agreeing to a suggestion.\nRule: Suggesting doing something together is 「〜ましょう」 on the ます-stem: 「食べます」 → 「食べましょう」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「そろそろ 食べました」不成立：「そろそろ」是“差不多该……了”，而且 B 回答「そう しましょう」说明 A 在提议。",
+        "en": "「そろそろ」 points ahead, and B's 「そう しましょう」 shows A was proposing — not 「食べました」."
+      },
+      {
+        "zh": "「食べて います」是“正在吃”，B 回答「そう しましょう」说明 A 在提议。",
+        "en": "「食べて います」 (we're eating) — B's 「そう しましょう」 shows A made a suggestion."
+      },
+      {
+        "zh": "「食べません」是“不吃”，B 不会用「そう しましょう」回应。",
+        "en": "「食べません」 (won't eat) — B wouldn't answer 「そう しましょう」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l12-012",
+    "rev": 2,
+    "type": "narabe",
+    "refs": ["lesson12#5"],
+    "difficulty": 1,
+    "stem": "A「この へや、あついですね。[★] [_] [_] [_] か。」\nB「ええ、おねがいします。」",
+    "options": ["あけ", "まど", "ましょう", "を"],
+    "okj": ["開け", "窓", null, null],
+    "order": [1, 3, 0, 2],
+    "full": "A「この へや、あついですね。まどを あけましょうか。」 B「ええ、おねがいします。」",
+    "kj": "A「この部屋、暑いですね。窓を開けましょうか。」\nB「ええ、お願いします。」",
+    "tr": {
+      "zh": "A：这个房间好热啊。我把窗户打开吧？ B：好的，麻烦你了。",
+      "en": "A: It's hot in this room. Shall I open the window? B: Yes, please."
+    },
+    "why": {
+      "zh": "线索：A 说「この へや、あついですね」，B 回答「ええ、おねがいします」：A 在主动提出帮忙，要说「〜ましょうか」。\n怎么排：「あけ」＋「ましょう」连成「あけましょう」，放在句尾「か」前；宾语「まど」＋「を」放在动词前面。顺序：まど → を → あけ → ましょう，★ 是「まど」。\n容易错：把「を」放在「まど」前面。助词总是跟在名词后面：「まどを」。",
+      "en": "Clue: A says 「この へや、あついですね」 and B answers 「ええ、おねがいします」: A is offering to do something — 「〜ましょうか」.\nOrder: 「あけ」 ＋ 「ましょう」 make 「あけましょう」, right before 「か」; the object 「まど」 ＋ 「を」 comes before the verb: まど → を → あけ → ましょう. The ★ is 「まど」.\nTrap: Putting 「を」 before 「まど」. A particle always comes after its noun: 「まどを」."
+    },
+    "wrong": [null, null, null, null]
+  },
+  {
+    "id": "n5-l12-013",
+    "type": "bunpou",
+    "refs": ["lesson12#6"],
+    "difficulty": 1,
+    "stem": "わたしは 新しい じてんしゃが（　）。",
+    "options": ["ほしいです", "ほしがって います", "買いたがります", "ほしがります"],
+    "okj": ["欲しいです", "欲しがって います", null, "欲しがります"],
+    "answer": 0,
+    "full": "わたしは 新しい じてんしゃが ほしいです。",
+    "kj": "私は新しい自転車が欲しいです。",
+    "tr": {
+      "zh": "我想要一辆新自行车。",
+      "en": "I want a new bicycle."
+    },
+    "why": {
+      "zh": "线索：主语是「わたしは」，对象「じてんしゃが」用的是「が」，想要的是一样东西。\n规则：说自己想要某样东西用「名词＋が ほしい」；「ほしがる」「〜たがる」是用来说别人的。",
+      "en": "Clue: The subject is 「わたしは」, and the object 「じてんしゃが」 takes 「が」 — I want a thing.\nRule: Saying you yourself want something is noun ＋ 「が ほしい」; 「ほしがる」 and 「〜たがる」 are for talking about other people."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ほしがる」用于第三人称（别人想要），不用来说自己。",
+        "en": "「ほしがる」 is for other people's wants, not your own."
+      },
+      {
+        "zh": "「〜たがる」也是第三人称，而且对象要用「を」，不用「が」。",
+        "en": "「〜たがる」 is also third person, and its object takes 「を」, not 「が」."
+      },
+      {
+        "zh": "「ほしがります」是说别人想要，主语是「わたし」时不用。",
+        "en": "「ほしがります」 describes someone else's want; it isn't used with 「わたし」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l12-014",
+    "type": "bunpou",
+    "refs": ["lesson12#6"],
+    "difficulty": 2,
+    "stem": "いもうとは いつも わたしの ふくを き（　）。",
+    "options": ["たがります", "たいです", "ほしいです", "ほしがります"],
+    "okj": [null, null, "欲しいです", "欲しがります"],
+    "answer": 0,
+    "full": "いもうとは いつも わたしの ふくを きたがります。",
+    "kj": "妹はいつも私の服を着たがります。",
+    "tr": {
+      "zh": "妹妹总是想穿我的衣服。",
+      "en": "My little sister always wants to wear my clothes."
+    },
+    "why": {
+      "zh": "线索：主语是「いもうとは」，不是我；空格前是「き」（「着ます」去掉「ます」），宾语用「を」。\n规则：说别人想做什么，用「ます形去掉ます＋たがる」：「着ます」→「着たがります」；「〜たい」只用来说自己。",
+      "en": "Clue: The subject is 「いもうとは」, not me; the blank follows 「き」 (「着ます」 minus 「ます」), and the object takes 「を」.\nRule: What someone else wants to do is the ます-stem ＋ 「たがる」: 「着ます」 → 「着たがります」; 「〜たい」 is only for yourself."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たい」只用来说自己的愿望，主语是妹妹时不能直接用。",
+        "en": "「たい」 states your own wish; it can't be used directly with 「妹」 as the subject."
+      },
+      {
+        "zh": "「ほしい」接名词，不能接在动词词干「着」后面。",
+        "en": "「ほしい」 follows a noun, not a verb stem like 「着」."
+      },
+      {
+        "zh": "「ほしがる」是“想要某物”，接名词＋を，不能接在动词词干后面。",
+        "en": "「ほしがる」 is wanting a thing (noun ＋ を); it doesn't follow a verb stem."
+      }
+    ]
+  },
+  {
+    "id": "n5-l12-015",
+    "type": "narabe",
+    "refs": ["lesson12#6"],
+    "difficulty": 2,
+    "stem": "子どもは いつも [_] [_] [_] [★] います。",
+    "options": ["ものを", "たがって", "あまい", "食べ"],
+    "okj": [null, null, "甘い", null],
+    "order": [2, 0, 3, 1],
+    "full": "子どもは いつも あまい ものを 食べたがって います。",
+    "kj": "子どもはいつも甘いものを食べたがっています。",
+    "tr": {
+      "zh": "孩子总是想吃甜的东西。",
+      "en": "Kids always want to eat sweet things."
+    },
+    "why": {
+      "zh": "线索：主语「子どもは」是别人，句尾「います」，碎片有「食べ」「たがって」：是「〜たがって いる」。\n怎么排：「食べ」＋「たがって」连成「食べたがって」，接句尾「います」；「あまい」修饰「もの」，放在「ものを」前面。顺序：あまい → ものを → 食べ → たがって，★ 是「たがって」。\n容易错：「たがって」不能单独放，必须接在「食べ」（「食べます」去掉「ます」）后面。",
+      "en": "Clue: The subject 「子どもは」 is someone else, the sentence ends in 「います」, and the pieces include 「食べ」「たがって」: 「〜たがって いる」.\nOrder: 「食べ」 ＋ 「たがって」 make 「食べたがって」, joining the final 「います」; 「あまい」 describes 「もの」 and goes before 「ものを」: あまい → ものを → 食べ → たがって. The ★ is 「たがって」.\nTrap: 「たがって」 can't stand alone; it must attach to 「食べ」 (「食べます」 minus 「ます」)."
+    },
+    "wrong": [null, null, null, null]
+  }
+]

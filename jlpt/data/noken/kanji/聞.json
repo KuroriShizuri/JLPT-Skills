@@ -1,0 +1,57 @@
+{
+  "character": "聞",
+  "level": "n5",
+  "lesson": 2,
+  "meanings": {
+    "es": ["oír", "escuchar"],
+    "en": ["to hear", "to listen"]
+  },
+  "onyomi": ["ブン"],
+  "kunyomi": ["き.く"],
+  "strokes": 14,
+  "examples": [
+    {
+      "word": "聞[き]きます",
+      "meaning": {
+        "es": "escuchar",
+        "en": "to listen"
+      }
+    },
+    {
+      "word": "新聞[しんぶん]",
+      "meaning": {
+        "es": "periódico",
+        "en": "newspaper"
+      }
+    },
+    {
+      "word": "聞[き]く",
+      "meaning": {
+        "es": "escuchar",
+        "en": "to listen"
+      }
+    },
+    {
+      "word": "聞[き]き 取[と]り",
+      "meaning": {
+        "es": "comprensión oral",
+        "en": "listening comprehension"
+      }
+    },
+    {
+      "word": "伝聞[でんぶん]",
+      "meaning": {
+        "es": "rumor",
+        "en": "rumour"
+      }
+    },
+    {
+      "word": "見聞[けんぶん]",
+      "meaning": {
+        "es": "experiencia, observación",
+        "en": "experience, observation"
+      }
+    }
+  ],
+  "similar": ["間", "開"]
+}

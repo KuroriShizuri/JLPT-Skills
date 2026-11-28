@@ -1,0 +1,57 @@
+{
+  "character": "生",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["vida", "nacer", "crudo", "estudiante"],
+    "en": ["life", "to be born", "raw", "student"]
+  },
+  "onyomi": ["セイ", "ショウ"],
+  "kunyomi": ["い.きる", "う.まれる", "なま"],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "学生[がくせい]",
+      "meaning": {
+        "es": "estudiante",
+        "en": "student"
+      }
+    },
+    {
+      "word": "先生[せんせい]",
+      "meaning": {
+        "es": "profesor",
+        "en": "teacher"
+      }
+    },
+    {
+      "word": "生[う]まれる",
+      "meaning": {
+        "es": "nacer",
+        "en": "to be born"
+      }
+    },
+    {
+      "word": "生[なま]",
+      "meaning": {
+        "es": "crudo",
+        "en": "raw"
+      }
+    },
+    {
+      "word": "生[い]きる",
+      "meaning": {
+        "es": "vivir",
+        "en": "to live"
+      }
+    },
+    {
+      "word": "人生[じんせい]",
+      "meaning": {
+        "es": "vida",
+        "en": "life"
+      }
+    }
+  ],
+  "similar": ["先"]
+}

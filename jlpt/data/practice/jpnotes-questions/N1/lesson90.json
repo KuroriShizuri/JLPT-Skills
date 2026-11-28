@@ -1,0 +1,778 @@
+[
+  {
+    "id": "n1-l90-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#1"
+    ],
+    "difficulty": 1,
+    "stem": "携帯電話の電池が切れてしまい、家族に連絡し（　）連絡できなかった。",
+    "options": [
+      "ようが",
+      "ようでは",
+      "ようにも",
+      "ながらも"
+    ],
+    "answer": 2,
+    "full": "携帯電話の電池が切れてしまい、家族に連絡しようにも連絡できなかった。",
+    "tr": {
+      "zh": "手机没电了，想联系家人也联系不上。",
+      "en": "My phone battery died, so I couldn't contact my family even though I wanted to."
+    },
+    "why": {
+      "zh": "线索：空格后面又出现同一个动词的可能否定「連絡できなかった」，前面的「電池が切れてしまい」是原因。\n规则：意向形（「連絡しよう」「行こう」）＋「にも」＋（多为同一动词的）可能否定＝想做也做不到，原因来自客观情况（这里是手机没电）。",
+      "en": "Clue: After the blank the same verb comes back in the negative potential, 「連絡できなかった」, and 「電池が切れてしまい」 gives the cause.\nRule: Volitional form (「連絡しよう」「行こう」) ＋ 「にも」 ＋ a negative potential (usually of the same verb) = you want to but can't, for an outside reason (here, the dead battery)."
+    },
+    "wrong": [
+      {
+        "zh": "「ようが」是“不管……都……”（「何を言われようが気にしない」），「連絡しようが連絡できなかった」意思不通。",
+        "en": "「ようが」 is \"no matter whether …\" (「何を言われようが気にしない」), which makes no sense here."
+      },
+      {
+        "zh": "「ようでは」是“要是……这样的话（就不行）”，接动词普通形，「連絡しようでは」不成立。",
+        "en": "「ようでは」 (if things are like this …) follows the plain form; 「連絡しようでは」 isn't a form."
+      },
+      null,
+      {
+        "zh": "「ながらも」是逆接“虽然……”，“虽然联系了却没能联系”自相矛盾。",
+        "en": "「ながらも」 (although) gives \"although I contacted them, I couldn't\" — a contradiction."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#1"
+    ],
+    "difficulty": 2,
+    "stem": "パスワードを忘れてしまい、サイトにログインしようにも（　）。",
+    "options": [
+      "できなかった",
+      "したくなかった",
+      "しなかった",
+      "するしかなかった"
+    ],
+    "answer": 0,
+    "full": "パスワードを忘れてしまい、サイトにログインしようにもできなかった。",
+    "tr": {
+      "zh": "忘了密码，想登录网站也登录不了。",
+      "en": "I'd forgotten my password, so I couldn't log in to the site even though I tried."
+    },
+    "why": {
+      "zh": "线索：前面已有「ログインしようにも」，忘了密码是客观的阻碍。\n规则：「〜ようにも」后面多接同一动词的可能否定；「ログインする」的可能否定是「ログインできない」，省去重复的「ログイン」就是「できなかった」。后项是客观上做不到，不是“不想”。",
+      "en": "Clue: 「ログインしようにも」 is already there, and the forgotten password is an outside obstacle.\nRule: 「〜ようにも」 is usually followed by the same verb's negative potential. For 「ログインする」 that is 「ログインできない」; drop the repeated 「ログイン」 and 「できなかった」 is left. The second half is \"couldn't\", not \"didn't want to\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「したくなかった」是“不想做”；后项必须是客观上的“做不到”：❌「行こうにも行きたくない」。",
+        "en": "「したくなかった」 is \"didn't want to\"; the second half must be an objective \"couldn't\": ❌「行こうにも行きたくない」."
+      },
+      {
+        "zh": "「しなかった」只是“没做”，不表示“做不到”，和「ようにも」不呼应。",
+        "en": "「しなかった」 just says \"didn't\"; 「ようにも」 needs \"couldn't\"."
+      },
+      {
+        "zh": "「するしかなかった」是“只好做”，与「ようにも〜ない」的“想做做不到”相反。",
+        "en": "「するしかなかった」 (had no choice but to) is the opposite of \"wanted to but couldn't\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-003",
+    "type": "narabe",
+    "refs": [
+      "lesson90#1"
+    ],
+    "difficulty": 2,
+    "stem": "部屋を [★] [_] [_] [_] 契約できない。",
+    "options": [
+      "にも",
+      "いなくては",
+      "保証人が",
+      "借りよう"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "部屋を借りようにも保証人がいなくては契約できない。",
+    "tr": {
+      "zh": "想租房子，可没有担保人就签不了合同。",
+      "en": "I want to rent a flat, but without a guarantor I can't sign the contract."
+    },
+    "why": {
+      "zh": "线索：选项里有「借りよう」和「にも」，句尾是否定「契約できない」，想到「〜ようにも〜ない」。\n怎么排：「部屋を」的动词是「借りよう」，先接「にも」组成「借りようにも」；后面说做不到的原因：「保証人が」是「いなくては」的主语，「いなくては」再连到「契約できない」。顺序：借りよう → にも → 保証人が → いなくては，★ 是「借りよう」。\n容易错：以为「ようにも」后面要紧跟同一个动词。也可以先说做不到的原因：「謝ろうにも、連絡先がわからない」。",
+      "en": "Clue: The pieces include 「借りよう」 and 「にも」, and the sentence ends in the negative 「契約できない」: think 「〜ようにも〜ない」.\nOrder: 「部屋を」 needs its verb 「借りよう」, which takes 「にも」 to make 「借りようにも」. Then the reason it can't happen: 「保証人が」 is the subject of 「いなくては」, which leads into 「契約できない」: 借りよう → にも → 保証人が → いなくては. The ★ is 「借りよう」.\nTrap: Thinking 「ようにも」 has to be followed straight away by the same verb. It can also be followed by the reason it's impossible: 「謝ろうにも、連絡先がわからない」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l90-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#2"
+    ],
+    "difficulty": 1,
+    "stem": "山道の入り口には「ここにごみを捨てる（　）」と書かれた古い看板が立っていた。",
+    "options": [
+      "べからず",
+      "べからざる",
+      "べくもない",
+      "まじき"
+    ],
+    "answer": 0,
+    "full": "山道の入り口には「ここにごみを捨てるべからず」と書かれた古い看板が立っていた。",
+    "tr": {
+      "zh": "山路入口立着一块旧牌子，上面写着“不得在此丢弃垃圾”。",
+      "en": "At the start of the mountain path stood an old sign saying \"No dumping of rubbish here\"."
+    },
+    "why": {
+      "zh": "线索：空格是告示牌上那句话的结尾，后面直接是「と書かれた」，没有名词。\n规则：辞书形（「捨てる」「入る」）＋「べからず」＝不得……，用于告示、规则、格言，放在句末结束句子：「芝生に入るべからず」。",
+      "en": "Clue: The blank ends the words on the sign: right after it comes 「と書かれた」, with no noun.\nRule: Dictionary form (「捨てる」「入る」) ＋ 「べからず」 = must not…, used on signs, in rules and sayings, and it ends the sentence: 「芝生に入るべからず」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「べからざる」是连体形，后面要接名词（如「欠くべからざるもの」），不能放在告示句末。",
+        "en": "「べからざる」 is attributive and needs a noun after it (「欠くべからざるもの」); it can't end the words on a sign."
+      },
+      {
+        "zh": "「べくもない」是“根本无法……”，不是告示上的禁止。",
+        "en": "「べくもない」 (there's no way to …) isn't a prohibition on a sign."
+      },
+      {
+        "zh": "「まじき」是连体形，要接名词（「許すまじき行為」），不能结句。",
+        "en": "「まじき」 is attributive (許すまじき行為) and can't end a sentence."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#2"
+    ],
+    "difficulty": 2,
+    "stem": "罪のない市民を巻き込んだテロは、決して許す（　）暴挙である。",
+    "options": [
+      "べからず",
+      "べからざる",
+      "べき",
+      "べく"
+    ],
+    "answer": 1,
+    "full": "罪のない市民を巻き込んだテロは、決して許すべからざる暴挙である。",
+    "tr": {
+      "zh": "牵连无辜市民的恐怖袭击，是绝不可饶恕的暴行。",
+      "en": "Terrorism that involves innocent citizens is an outrage that can never be forgiven."
+    },
+    "why": {
+      "zh": "线索：空格后面是名词「暴挙」，前面有「決して」，说的是绝不可饶恕。\n规则：修饰名词用「辞书形＋べからざる＋名词」＝不可……的；常见的固定说法有「許すべからざる」「欠くべからざる」「侵すべからざる」。",
+      "en": "Clue: The blank is followed by the noun 「暴挙」, and 「決して」 earlier says it can never be forgiven.\nRule: Before a noun, use dictionary form ＋ 「べからざる」 ＋ noun = not to be…; the common set phrases are 「許すべからざる」「欠くべからざる」「侵すべからざる」."
+    },
+    "wrong": [
+      {
+        "zh": "「べからず」只能结句，不能修饰名词：❌「許すべからず暴挙」。",
+        "en": "「べからず」 only ends a sentence; it can't modify a noun: ❌「許すべからず暴挙」."
+      },
+      null,
+      {
+        "zh": "「許すべき暴挙」是“应该原谅的暴行”，与「決して」和句意矛盾。",
+        "en": "「許すべき暴挙」 would be an outrage that should be forgiven — the opposite of 「決して」."
+      },
+      {
+        "zh": "「べく」是“为了……”，后面要接动词，不能修饰名词「暴挙」。",
+        "en": "「べく」 (in order to) leads into a verb; it can't modify 「暴挙」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-006",
+    "type": "narabe",
+    "refs": [
+      "lesson90#2"
+    ],
+    "difficulty": 2,
+    "stem": "この祭りは、地域の住民にとって [_] [★] [_] [_] 。",
+    "options": [
+      "欠く",
+      "べからざる",
+      "なっている",
+      "行事と"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "full": "この祭りは、地域の住民にとって欠くべからざる行事となっている。",
+    "tr": {
+      "zh": "这个祭典已经成为当地居民不可缺少的活动。",
+      "en": "This festival has become an indispensable event for local residents."
+    },
+    "why": {
+      "zh": "线索：选项有「欠く」和「べからざる」，是固定说法「欠くべからざる」（不可缺少的）；还有「行事と」「なっている」，想到「〜となっている」。\n怎么排：「欠く＋べからざる」先连成一块；「べからざる」后面要接名词，所以接「行事と」，再由「なっている」结句。顺序：欠く → べからざる → 行事と → なっている，★ 是「べからざる」。\n容易错：把「べからざる」放在句末。它是连体形，只用来修饰名词；能结句的是「べからず」。",
+      "en": "Clue: 「欠く」 and 「べからざる」 make the set phrase 「欠くべからざる」 (indispensable); 「行事と」 and 「なっている」 point to 「〜となっている」.\nOrder: Join 「欠く ＋ べからざる」 first; 「べからざる」 needs a noun after it, so 「行事と」 follows, and 「なっている」 ends the sentence: 欠く → べからざる → 行事と → なっている. The ★ is 「べからざる」.\nTrap: Putting 「べからざる」 at the end. It is attributive and is used only before a noun; the form that ends a sentence is 「べからず」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l90-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#3"
+    ],
+    "difficulty": 2,
+    "stem": "あんな新人（　）負けるようでは、レギュラーの座は守れないぞ。",
+    "options": [
+      "ごとくに",
+      "ごときに",
+      "ごときを",
+      "ともあろう者に"
+    ],
+    "answer": 1,
+    "full": "あんな新人ごときに負けるようでは、レギュラーの座は守れないぞ。",
+    "tr": {
+      "zh": "要是输给那种新人，你的主力位置可就保不住了。",
+      "en": "If you lose to a rookie like that, you won't keep your place in the starting line-up."
+    },
+    "why": {
+      "zh": "线索：空格前是「あんな新人」，语气带轻视；后面是「負ける」，对象要用助词「に」。\n规则：「名词＋ごとき」不加「の」＝……之流、……这种人，说别人带轻视（说自己是谦虚：「私ごとき」）；后面可以直接接助词：「新人ごときに負ける」。",
+      "en": "Clue: Before the blank is 「あんな新人」, said with contempt, and 「負ける」 after it takes 「に」 for the opponent.\nRule: Noun ＋ 「ごとき」 without 「の」 = the likes of…, contemptuous about others (modest about oneself: 「私ごとき」); a particle can follow directly: 「新人ごときに負ける」."
+    },
+    "wrong": [
+      {
+        "zh": "「ごとく」是“像……那样”，接名词时要加「の」，也没有轻视的意思。",
+        "en": "「ごとく」 (like) needs 「の」 after a noun and doesn't carry contempt."
+      },
+      null,
+      {
+        "zh": "「負ける」的对象用「に」，「新人ごときを負ける」助词不对。",
+        "en": "「負ける」 takes 「に」; 「ごときを負ける」 has the wrong particle."
+      },
+      {
+        "zh": "「ともあろう」用于身份地位高的人（「教師ともあろう者が」），与「あんな新人」的轻视语气矛盾。",
+        "en": "「ともあろう」 is for people of high standing; it clashes with the contempt in 「あんな新人」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#3"
+    ],
+    "difficulty": 2,
+    "stem": "歴史が示す（　）、権力の集中はやがて腐敗を生む。",
+    "options": [
+      "ごとき",
+      "ごとし",
+      "がごとき",
+      "ごとく"
+    ],
+    "answer": 3,
+    "full": "歴史が示すごとく、権力の集中はやがて腐敗を生む。",
+    "tr": {
+      "zh": "正如历史所表明的那样，权力的集中终将导致腐败。",
+      "en": "As history shows, concentrated power eventually breeds corruption."
+    },
+    "why": {
+      "zh": "线索：空格后面是逗号和一整句「権力の集中はやがて腐敗を生む」，不是名词，也不在句末。\n规则：「辞书形・た形＋ごとく」＝如……那样（＝「ように」），修饰后面的动词或整个句子：「前に述べたごとく」。「ごとし／ごとき」则对应「ようだ／ような」。",
+      "en": "Clue: After the blank come a comma and a whole clause, 「権力の集中はやがて腐敗を生む」: no noun, and not the end of the sentence.\nRule: Dictionary form or た-form ＋ 「ごとく」 = as… (= 「ように」), modifying the verb or clause that follows: 「前に述べたごとく」. 「ごとし／ごとき」 correspond to 「ようだ／ような」."
+    },
+    "wrong": [
+      {
+        "zh": "「ごとき」修饰名词，这里后面是整个句子，要用「ごとく」。",
+        "en": "「ごとき」 modifies a noun; before a whole clause 「ごとく」 is needed."
+      },
+      {
+        "zh": "「ごとし」只能结句，不能放在句中连接后文。",
+        "en": "「ごとし」 only ends a sentence; it can't link to what follows."
+      },
+      {
+        "zh": "「がごとき」也修饰名词，后面不是名词，接续不对。",
+        "en": "「がごとき」 also modifies a noun; no noun follows here."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l90-009",
+    "type": "narabe",
+    "refs": [
+      "lesson90#3"
+    ],
+    "difficulty": 2,
+    "stem": "彼は [_] [_] [★] [_] 平然と会議に出席していた。",
+    "options": [
+      "なかった",
+      "ごとく",
+      "かの",
+      "何事も"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "彼は何事もなかったかのごとく平然と会議に出席していた。",
+    "tr": {
+      "zh": "他就像什么事都没发生过似的，若无其事地出席了会议。",
+      "en": "He attended the meeting calmly, as if nothing had happened."
+    },
+    "why": {
+      "zh": "线索：选项有「かの」和「ごとく」，是「かのごとく」（＝「かのように」，仿佛……似的）。\n怎么排：「何事も」接否定「なかった」，组成“什么事都没发生”；后面接「かの＋ごとく」，整块修饰「平然と会議に出席していた」。顺序：何事も → なかった → かの → ごとく，★ 是「かの」。\n容易错：把「かの」「ごとく」顺序弄反，或放到「何事も」前面。「かのごとく」接在句子后面，和「なかったかのように」一样。",
+      "en": "Clue: 「かの」 and 「ごとく」 make 「かのごとく」 (= 「かのように」, as if).\nOrder: 「何事も」 takes the negative 「なかった」 (\"nothing had happened\"); 「かの ＋ ごとく」 follows, and the whole chunk modifies 「平然と会議に出席していた」: 何事も → なかった → かの → ごとく. The ★ is 「かの」.\nTrap: Swapping 「かの」 and 「ごとく」, or putting them before 「何事も」. 「かのごとく」 comes after the clause, just like 「なかったかのように」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l90-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#4"
+    ],
+    "difficulty": 1,
+    "stem": "急ぎの用件ではないので、今日中に返事をせ（　）よい。",
+    "options": [
+      "ずに",
+      "ずして",
+      "ずとも",
+      "ねば"
+    ],
+    "answer": 2,
+    "full": "急ぎの用件ではないので、今日中に返事をせずともよい。",
+    "tr": {
+      "zh": "不是急事，今天之内不回复也可以。",
+      "en": "It isn't urgent, so you needn't reply today."
+    },
+    "why": {
+      "zh": "线索：空格后是「よい」，前面「急ぎの用件ではない」说明今天回复并非必要。\n规则：ない形去掉「ない」（「行か」）＋「ずとも」＝即使不……也；「〜ずともよい」＝「〜なくてもいい」。「する」变成「せずとも」（❌「しずとも」）。",
+      "en": "Clue: The blank is followed by 「よい」, and 「急ぎの用件ではない」 says a reply today isn't needed.\nRule: ない-form minus 「ない」 (「行か」) ＋ 「ずとも」 = even without…; 「〜ずともよい」 = 「〜なくてもいい」. 「する」 becomes 「せずとも」 (not 「しずとも」)."
+    },
+    "wrong": [
+      {
+        "zh": "「ずに」表示“不……就（做了）”的方式，不表示让步，「せずによい」不成立。",
+        "en": "「ずに」 (without doing) shows manner, not concession; 「せずによい」 isn't a form."
+      },
+      {
+        "zh": "「ずして」是“不……而……”，后面要接动作，不能直接接「よい」。",
+        "en": "「ずして」 (without …) leads into an action and can't be followed directly by 「よい」."
+      },
+      null,
+      {
+        "zh": "「せねば」是“如果不做”（=しなければ），「せねばよい」意思不通。",
+        "en": "「せねば」 (if one doesn't) makes 「せねばよい」 nonsense."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#4"
+    ],
+    "difficulty": 2,
+    "stem": "彼ほどの実力があれば、特別な対策（　）、合格は間違いないだろう。",
+    "options": [
+      "をせずとも",
+      "をせんがため",
+      "をすべく",
+      "をせずには"
+    ],
+    "answer": 0,
+    "full": "彼ほどの実力があれば、特別な対策をせずとも、合格は間違いないだろう。",
+    "tr": {
+      "zh": "以他的实力，即使不做特别的准备，也肯定能考上吧。",
+      "en": "With ability like his, he'll surely pass even without any special preparation."
+    },
+    "why": {
+      "zh": "线索：后半句是「合格は間違いないだろう」：凭他的实力，不做特别准备也能考上，是让步。\n规则：「〜ずとも」＝即使不……也（＝「なくても」）；「対策をする」变成「対策をせずとも」，后面接一般性的判断或推测。",
+      "en": "Clue: The second half is 「合格は間違いないだろう」: with his ability he'll pass even without special preparation, a concession.\nRule: 「〜ずとも」 = even without… (= 「なくても」); 「対策をする」 becomes 「対策をせずとも」, followed by a general judgement or guess."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「んがため」是“为了……”，“为了做特别的准备，合格没问题”意思不通。",
+        "en": "「んがため」 is \"in order to\"; \"in order to do special prep, passing is certain\" doesn't make sense."
+      },
+      {
+        "zh": "「べく」是“为了……而（去做）”，后面要接有意志的动作，不能接「合格は間違いない」。",
+        "en": "「べく」 is \"in order to\" and needs a deliberate action after it, not 「合格は間違いない」."
+      },
+      {
+        "zh": "「せずには」后面要接「いられない」「おかない」等，不能接“肯定能合格”。",
+        "en": "「せずには」 needs 「いられない」 or 「おかない」 after it, not \"he'll surely pass\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-012",
+    "type": "narabe",
+    "refs": [
+      "lesson90#4"
+    ],
+    "difficulty": 2,
+    "stem": "この程度のことは、[_] [_] [_] [★] 誰でも分かるはずだ。",
+    "options": [
+      "いちいち",
+      "説明",
+      "ずとも",
+      "せ"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "full": "この程度のことは、いちいち説明せずとも誰でも分かるはずだ。",
+    "tr": {
+      "zh": "这种程度的事，就算不一一解释，谁都应该明白。",
+      "en": "Anyone should understand something this simple without having it spelled out."
+    },
+    "why": {
+      "zh": "线索：「せ」和「ずとも」分成两块，拼起来是「せずとも」（「する」的书面让步否定）；加上名词「説明」，就是「説明せずとも」。\n怎么排：先把「説明＋せ＋ずとも」拼成“即使不解释”；副词「いちいち」修饰「説明する」，放在最前面。顺序：いちいち → 説明 → せ → ずとも，★ 是「ずとも」。\n容易错：把「いちいち」放到「ずとも」后面。它修饰的是“解释”这个动作，要放在动词前面；「ずとも」后面直接接结论「誰でも分かるはずだ」。",
+      "en": "Clue: 「せ」 and 「ずとも」 are split: together 「せずとも」, the written \"even without\" of 「する」; with the noun 「説明」 that gives 「説明せずとも」.\nOrder: Put 「説明 ＋ せ ＋ ずとも」 together (\"even without explaining\"); the adverb 「いちいち」 modifies 「説明する」 and goes first: いちいち → 説明 → せ → ずとも. The ★ is 「ずとも」.\nTrap: Putting 「いちいち」 after 「ずとも」. It modifies the act of explaining, so it goes before the verb; 「ずとも」 leads straight into the conclusion 「誰でも分かるはずだ」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l90-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#5"
+    ],
+    "difficulty": 2,
+    "stem": "長年の夢だった店をついに開いた日、彼は天にも昇ら（　）気持ちだったという。",
+    "options": [
+      "んばかりの",
+      "とばかりの",
+      "んがための",
+      "ずじまいの"
+    ],
+    "answer": 0,
+    "full": "長年の夢だった店をついに開いた日、彼は天にも昇らんばかりの気持ちだったという。",
+    "tr": {
+      "zh": "据说终于开了梦想多年的店那天，他高兴得几乎要飞上天了。",
+      "en": "On the day he finally opened the shop he'd dreamed of for years, he says he felt as if he could float up to heaven."
+    },
+    "why": {
+      "zh": "线索：空格前是「昇ら」（「昇る」的ない形去掉ない），后面是名词「気持ち」；「天にも昇る」是对高兴的夸张描写。\n规则：「ない形去掉ない＋んばかり」＝几乎要……，夸张地描写当时的样子；修饰名词用「んばかりの」：「割れんばかりの拍手」。",
+      "en": "Clue: Before the blank is 「昇ら」 (「昇る」's ない-form minus 「ない」), after it the noun 「気持ち」; 「天にも昇る」 is an exaggerated picture of joy.\nRule: ない-form minus 「ない」 ＋ 「んばかり」 = almost…, an exaggerated description of how things looked; before a noun it is 「んばかりの」: 「割れんばかりの拍手」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「とばかり」前面是一句“心里的话”，「昇らとばかり」接续不对。",
+        "en": "「とばかり」 follows a quoted thought; 「昇らとばかり」 is the wrong connection."
+      },
+      {
+        "zh": "「んがための」接法相同，但意思是“为了……的”，「天にも昇らんがための気持ち」意思不通。",
+        "en": "「んがための」 attaches the same way but means \"for the purpose of\"; \"a feeling for the purpose of rising to heaven\" makes no sense."
+      },
+      {
+        "zh": "「ずじまい」是“最终没能……”，和喜悦的心情不符。",
+        "en": "「ずじまい」 is \"ended up never …\", which doesn't fit his joy."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#5"
+    ],
+    "difficulty": 2,
+    "stem": "契約を打ち切られそうになった営業担当者は、土下座（　）勢いで先方に頭を下げた。",
+    "options": [
+      "しんばかりの",
+      "するばかりの",
+      "さんばかりの",
+      "せんばかりの"
+    ],
+    "answer": 3,
+    "full": "契約を打ち切られそうになった営業担当者は、土下座せんばかりの勢いで先方に頭を下げた。",
+    "tr": {
+      "zh": "差点被终止合同的销售负责人，几乎要跪下来似的向对方低头道歉。",
+      "en": "Facing the loss of the contract, the sales rep bowed to the client as if about to get down on his knees."
+    },
+    "why": {
+      "zh": "线索：空格前是「する」动词的名词部分「土下座」，后面是「勢い」：低头的样子几乎像要下跪。\n规则：「んばかり」接ない形去掉ない；「する」在这里用文语形「せ」，所以是「土下座せんばかりの勢い」（几乎要下跪的架势）。",
+      "en": "Clue: Before the blank is 「土下座」, the noun part of a する verb, and after it 「勢い」: he bowed almost as if about to kneel.\nRule: 「んばかり」 follows the ない-form minus 「ない」; here 「する」 takes the literary form 「せ」, giving 「土下座せんばかりの勢い」."
+    },
+    "wrong": [
+      {
+        "zh": "「する」的ない形是「し」，但「んばかり」前要用文语形「せ」：❌「しんばかり」。",
+        "en": "Before 「んばかり」 「する」 takes the literary form 「せ」: ❌「しんばかり」."
+      },
+      {
+        "zh": "「するばかり」是“只是在做”，不表示“几乎要……”。",
+        "en": "「するばかり」 means \"does nothing but\", not \"almost\"."
+      },
+      {
+        "zh": "「さ」是「する」接「せる」「れる」时的形（「させる」「される」），不接「んばかり」，「さんばかり」不成立。",
+        "en": "「さ」 is the shape 「する」 takes before 「せる」「れる」 (「させる」「される」); it doesn't go before 「んばかり」, so 「さんばかり」 isn't a form."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l90-015",
+    "type": "narabe",
+    "refs": [
+      "lesson90#5"
+    ],
+    "difficulty": 1,
+    "stem": "演奏が終わると、ホールは [★] [_] [_] [_] 。",
+    "options": [
+      "割れ",
+      "包まれた",
+      "んばかりの",
+      "拍手に"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "full": "演奏が終わると、ホールは割れんばかりの拍手に包まれた。",
+    "tr": {
+      "zh": "演奏一结束，大厅里响起了几乎要把屋顶震塌的掌声。",
+      "en": "When the performance ended, the hall was filled with thunderous applause."
+    },
+    "why": {
+      "zh": "线索：选项有「割れ」和「んばかりの」，是固定说法「割れんばかりの拍手」（掌声大得像要把大厅震裂）；「拍手に」又和「包まれた」搭配。\n怎么排：「割れ＋んばかりの」先连好；「の」后面接名词「拍手に」，最后用「包まれた」结句（「〜に包まれる」）。顺序：割れ → んばかりの → 拍手に → 包まれた，★ 是「割れ」。\n容易错：把「拍手に」放在「割れ」前面。「割れんばかりの」是修饰「拍手」的，修饰语要放在名词前面。",
+      "en": "Clue: 「割れ」 and 「んばかりの」 make the set phrase 「割れんばかりの拍手」 (applause loud enough to split the hall); 「拍手に」 goes with 「包まれた」.\nOrder: Join 「割れ ＋ んばかりの」 first; 「の」 takes the noun 「拍手に」, and 「包まれた」 ends the sentence (「〜に包まれる」): 割れ → んばかりの → 拍手に → 包まれた. The ★ is 「割れ」.\nTrap: Putting 「拍手に」 before 「割れ」. 「割れんばかりの」 modifies 「拍手」, and a modifier comes before its noun."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l90-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#6"
+    ],
+    "difficulty": 1,
+    "stem": "当店は誠に勝手ながら、本年三月末日（　）閉店いたします。",
+    "options": [
+      "によって",
+      "をもって",
+      "を通じて",
+      "にあたって"
+    ],
+    "answer": 1,
+    "full": "当店は誠に勝手ながら、本年三月末日をもって閉店いたします。",
+    "tr": {
+      "zh": "本店将于今年三月底停止营业，敬请谅解。",
+      "en": "We regret to announce that this shop will close as of the end of March this year."
+    },
+    "why": {
+      "zh": "线索：空格前是日期「本年三月末日」，后面是「閉店いたします」，是郑重的告示。\n规则：「名词＋をもって」可以表示时间的界限，“于……（结束）、截至……”，多和「閉店」「終了」「退職」这类表示结束的词连用：「本日をもって終了いたします」。",
+      "en": "Clue: Before the blank is a date, 「本年三月末日」, and after it 「閉店いたします」: a formal notice.\nRule: Noun ＋ 「をもって」 can mark a time limit, \"as of / at the close of\", usually with words for ending such as 「閉店」「終了」「退職」: 「本日をもって終了いたします」."
+    },
+    "wrong": [
+      {
+        "zh": "「によって」表示手段、原因或被动的施事，不能表示时间的截止。",
+        "en": "「によって」 is means, cause or agent; it can't mark a cut-off date."
+      },
+      null,
+      {
+        "zh": "「を通じて」是“通过”或“在整个期间”，不表示到某天为止。",
+        "en": "「を通じて」 is \"through\" or \"throughout\", not \"as of\"."
+      },
+      {
+        "zh": "「にあたって」是“在……之际”，多接开始做某事的时机，不能表示营业到某天结束。",
+        "en": "「にあたって」 (on the occasion of) doesn't mark the date something ends."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#6"
+    ],
+    "difficulty": 2,
+    "stem": "最新の医療技術（　）、この病気を完全に治すことはまだ難しい。",
+    "options": [
+      "をもってすれば",
+      "をもって",
+      "をもってしても",
+      "にもまして"
+    ],
+    "answer": 2,
+    "full": "最新の医療技術をもってしても、この病気を完全に治すことはまだ難しい。",
+    "tr": {
+      "zh": "即使凭借最新的医疗技术，要完全治愈这种病也还很难。",
+      "en": "Even with the latest medical technology, a complete cure for this disease is still difficult."
+    },
+    "why": {
+      "zh": "线索：后半句是「まだ難しい」：连“最新医疗技术”这么强的手段也做不到。\n规则：「名词＋をもってしても」＝即使凭借……也（不行），后项是做不到或困难的事；前面多是很强的手段、能力。",
+      "en": "Clue: The second half is 「まだ難しい」: even a means as strong as the latest medical technology isn't enough.\nRule: Noun ＋ 「をもってしても」 = even with… (it still won't work); the second half is something impossible or difficult, and the noun is usually a powerful means or ability."
+    },
+    "wrong": [
+      {
+        "zh": "「をもってすれば」后项是能做到的事，这里后项是「難しい」，正好相反。",
+        "en": "「をもってすれば」 leads to something achievable; here the result is 「難しい」."
+      },
+      {
+        "zh": "单用「をもって」表示手段，“用最新技术，还很难治愈”缺少“即使……也”的让步，不自然。",
+        "en": "Plain 「をもって」 (by means of) lacks the \"even with\" that 「まだ難しい」 needs."
+      },
+      null,
+      {
+        "zh": "「にもまして」是“比……更”，「医療技術にもまして」意思不通。",
+        "en": "「にもまして」 (even more than) makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-018",
+    "type": "narabe",
+    "refs": [
+      "lesson90#6"
+    ],
+    "difficulty": 2,
+    "stem": "長い入院生活を経て、健康の大切さを [_] [★] [_] [_] 。",
+    "options": [
+      "ことになった",
+      "思い知る",
+      "をもって",
+      "身"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "長い入院生活を経て、健康の大切さを身をもって思い知ることになった。",
+    "tr": {
+      "zh": "经过漫长的住院生活，我切身体会到了健康的重要。",
+      "en": "After a long stay in hospital, I learned first-hand how precious health is."
+    },
+    "why": {
+      "zh": "线索：选项有「身」和「をもって」，是固定说法「身をもって」（亲身）；「思い知る」又和「ことになった」相连。\n怎么排：「身＋をもって」先连成一块，修饰动词「思い知る」；「思い知る」再接「ことになった」结句。顺序：身 → をもって → 思い知る → ことになった，★ 是「をもって」。\n容易错：把「身をもって」放到「思い知る」后面。它说明“怎样体会到的”，要放在动词前面；「ことになった」接在动词辞书形后面。",
+      "en": "Clue: 「身」 and 「をもって」 make the set phrase 「身をもって」 (first-hand); 「思い知る」 goes with 「ことになった」.\nOrder: Join 「身 ＋ をもって」 first; it modifies the verb 「思い知る」, which then takes 「ことになった」 to end the sentence: 身 → をもって → 思い知る → ことになった. The ★ is 「をもって」.\nTrap: Putting 「身をもって」 after 「思い知る」. It says how the lesson was learned, so it goes before the verb; 「ことになった」 follows the dictionary form of the verb."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l90-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#4"
+    ],
+    "difficulty": 3,
+    "stem": "長年同じ現場で腕を磨いてきた職人同士であれば、相手が次に何を求めているかぐらいは、（　）わかるものである。",
+    "options": [
+      "言われずとも",
+      "言われようにも",
+      "言われるべく",
+      "言われんがため"
+    ],
+    "answer": 0,
+    "full": "長年同じ現場で腕を磨いてきた職人同士であれば、相手が次に何を求めているかぐらいは、言われずともわかるものである。",
+    "tr": {
+      "zh": "如果是多年在同一个工作现场磨练技艺的工匠，对方接下来需要什么这点事，不用说也自然明白。",
+      "en": "Craftsmen who have honed their skills at the same site for years understand at least what the other wants next without being told."
+    },
+    "why": {
+      "zh": "线索：「長年〜職人同士であれば」说的是彼此非常了解，空格后面是「わかるものである」，应是“不必开口也能明白”。\n规则：「动词ない形（去掉ない）＋ずとも」＝即使不……也……，是「〜なくても」的书面说法，后面常接「わかる」「いい」等：「言わずともわかる」。",
+      "en": "Clue: 「長年〜職人同士であれば」 says they know each other thoroughly, and 「わかるものである」 follows the blank — \"understands without a word\".\nRule: verb ない-stem + 「ずとも」 = even without …ing, the written form of 「〜なくても」, often followed by 「わかる」「いい」: 「言わずともわかる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「〜（よ）うにも」是“想……也做不到”，后面要接否定（「〜ようにも〜ない」），不能接肯定的「わかる」。",
+        "en": "「〜（よ）うにも」 means \"can't … even if one wants to\" and needs a negative after it (「〜ようにも〜ない」), not the affirmative 「わかる」."
+      },
+      {
+        "zh": "「〜べく」是“为了……”，后面接为此采取的行动；“为了被告知而明白”说不通。",
+        "en": "「〜べく」 means \"in order to …\" and is followed by the action taken for it; \"understands in order to be told\" makes no sense."
+      },
+      {
+        "zh": "「〜んがため」是“为了（一定要）……”，表示目的，“为了被人说而明白”同样说不通。",
+        "en": "「〜んがため」 means \"for the sake of …\", a purpose; \"understands for the sake of being told\" makes no sense either."
+      }
+    ]
+  },
+  {
+    "id": "n1-l90-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson90#1"
+    ],
+    "difficulty": 2,
+    "stem": "通信網が完全に寸断されていたため、被災地に住む家族の安否を（　）確かめられず、ただ不安な夜を過ごすほかなかった。",
+    "options": [
+      "確かめずとも",
+      "確かめんばかりに",
+      "確かめようにも",
+      "確かめるべく"
+    ],
+    "answer": 2,
+    "full": "通信網が完全に寸断されていたため、被災地に住む家族の安否を確かめようにも確かめられず、ただ不安な夜を過ごすほかなかった。",
+    "tr": {
+      "zh": "由于通信网络完全中断，想确认住在灾区的家人是否平安也无法确认，只能在不安中度过夜晚。",
+      "en": "With the communications network completely cut, there was no way to check on family living in the disaster area however much one wanted to, and nothing to do but spend an anxious night."
+    },
+    "why": {
+      "zh": "线索：空格后面是同一个动词的可能形否定「確かめられず」，前面的原因是「通信網が寸断されていた」。\n规则：「动词意向形＋にも」＋可能形否定（多为同一动词）＝想……也没法……，因为客观情况而做不到：「帰ろうにも帰れない」。",
+      "en": "Clue: After the blank comes the negative potential of the same verb, 「確かめられず」, and the reason given is 「通信網が寸断されていた」.\nRule: volitional form + 「にも」 + a negative potential (usually of the same verb) = can't … even though one wants to, because circumstances prevent it: 「帰ろうにも帰れない」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜ずとも」是“即使不确认也……”，后面应接「わかる」「いい」等，不接「確かめられず」。",
+        "en": "「〜ずとも」 means \"even without checking\" and should be followed by 「わかる」「いい」 and the like, not 「確かめられず」."
+      },
+      {
+        "zh": "「〜んばかりに」是“几乎要……似的”，描写样子，不能和后面的可能形否定呼应。",
+        "en": "「〜んばかりに」 means \"as if about to …\", describing a manner; it doesn't pair with the negative potential that follows."
+      },
+      null,
+      {
+        "zh": "「〜べく」是“为了……”，后面要接为此采取的行动，不能直接接「確かめられず」。",
+        "en": "「〜べく」 means \"in order to …\" and is followed by the action taken for that purpose, not directly by 「確かめられず」."
+      }
+    ]
+  }
+]

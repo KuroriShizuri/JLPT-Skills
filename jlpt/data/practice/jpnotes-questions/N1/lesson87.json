@@ -1,0 +1,938 @@
+[
+  {
+    "id": "n1-l87-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#1"
+    ],
+    "difficulty": 1,
+    "stem": "新天地での皆様のご活躍を、心より期待して（　）。",
+    "options": [
+      "たまりません",
+      "いられません",
+      "やみません",
+      "なりません"
+    ],
+    "answer": 2,
+    "full": "新天地での皆様のご活躍を、心より期待してやみません。",
+    "tr": {
+      "zh": "衷心期待各位在新的天地大显身手。",
+      "en": "I sincerely look forward to your success in your new endeavours."
+    },
+    "why": {
+      "zh": "线索：「心より」和空格前的「期待して」是致辞、书信里郑重表达祝愿的说法，说的是说话人自己长久的心情。\n规则：「动词て形＋やまない」＝衷心……、……不已，接「願う・祈る・期待する・愛する」等表示愿望和感情的动词；礼貌形是「てやみません」。",
+      "en": "Clue: 「心より」 and 「期待して」 before the blank are the formal wording of a wish in a speech or letter, about the speaker's own lasting feeling.\nRule: 「て-form ＋ やまない」 = sincerely …, never cease to …, with verbs of wishing and feeling such as 「願う・祈る・期待する・愛する」; the polite form is 「てやみません」."
+    },
+    "wrong": [
+      {
+        "zh": "「てたまらない」用于生理感觉或强烈情绪“受不了”，不用于郑重的祝愿。",
+        "en": "「てたまらない」 (unbearably) is for sensations and raw feelings, not formal wishes."
+      },
+      {
+        "zh": "「ていられない」是“不能一直……”，意思不通。",
+        "en": "「ていられない」 (can't keep …) makes no sense here."
+      },
+      null,
+      {
+        "zh": "「てならない」表示自然涌上的感情（「気がしてならない」），不和「心より期待する」搭配。",
+        "en": "「てならない」 is for feelings that well up (「気がしてならない」), not 「心より期待する」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#1"
+    ],
+    "difficulty": 2,
+    "stem": "この小説は、発表から半世紀を経た今も、多くの読者を魅了して（　）。",
+    "options": [
+      "はばからない",
+      "やまない",
+      "ならない",
+      "たまらない"
+    ],
+    "answer": 1,
+    "full": "この小説は、発表から半世紀を経た今も、多くの読者を魅了してやまない。",
+    "tr": {
+      "zh": "这部小说发表半个世纪后的今天，依然深深吸引着众多读者。",
+      "en": "Half a century after it came out, this novel still never ceases to captivate readers."
+    },
+    "why": {
+      "zh": "线索：主语是「この小説」，「半世紀を経た今も」说明吸引读者这件事长期持续，空格前是「魅了して」。\n规则：「てやまない」表示长期持续的强烈感情或吸引力，除了「願う・愛する」，也接「魅了する」「惹きつける」：「多くの読者を魅了してやまない」。",
+      "en": "Clue: The subject is 「この小説」, and 「半世紀を経た今も」 says its pull on readers has lasted a long time; the blank follows 「魅了して」.\nRule: 「てやまない」 expresses a strong, lasting feeling or attraction; besides 「願う・愛する」 it also takes 「魅了する」「惹きつける」: 「多くの読者を魅了してやまない」."
+    },
+    "wrong": [
+      {
+        "zh": "「てはばからない」接“说”类动词，表示毫无顾忌地说，不接「魅了する」。",
+        "en": "「てはばからない」 follows verbs of saying (says openly), not 「魅了する」."
+      },
+      null,
+      {
+        "zh": "「てならない」是说话人自己控制不住的感情，不接「読者を魅了する」。",
+        "en": "「てならない」 is the speaker's own uncontrollable feeling, not 「読者を魅了する」."
+      },
+      {
+        "zh": "「てたまらない」是说话人自己“受不了”的感觉，不接「読者を魅了する」。",
+        "en": "「てたまらない」 is the speaker's own unbearable feeling, not 「読者を魅了する」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-003",
+    "type": "narabe",
+    "refs": [
+      "lesson87#1"
+    ],
+    "difficulty": 2,
+    "stem": "祖母が [_] [★] [_] [_] は、今も変わらない姿でそこにある。",
+    "options": [
+      "故郷の山",
+      "愛して",
+      "生涯",
+      "やまなかった"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "祖母が生涯愛してやまなかった故郷の山は、今も変わらない姿でそこにある。",
+    "tr": {
+      "zh": "祖母一生深爱的故乡的山，至今依然以不变的姿态矗立在那里。",
+      "en": "The mountain of her home town, which my grandmother loved all her life, still stands there unchanged."
+    },
+    "why": {
+      "zh": "线索：「愛して」「やまなかった」拼成「愛してやまなかった」（一直深爱）；主干是「〜は、今も…そこにある」，主题要是名词。\n怎么排：「愛して＋やまなかった」连起来，「生涯」修饰它，放在前面；「祖母が生涯愛してやまなかった」整体修饰名词「故郷の山」，后接「は」。顺序：生涯 → 愛して → やまなかった → 故郷の山，★ 是「愛して」。\n容易错：把「故郷の山」放到「愛して」前面当宾语。没有「を」，它是被修饰的名词，放在修饰语后面、紧接「は」。",
+      "en": "Clue: 「愛して」 and 「やまなかった」 give 「愛してやまなかった」 (loved dearly all along); the main clause is 「〜は、今も…そこにある」, so the topic must be a noun.\nOrder: Join 「愛して ＋ やまなかった」, with 「生涯」 in front modifying it; the whole 「祖母が生涯愛してやまなかった」 modifies the noun 「故郷の山」, which takes 「は」: 生涯 → 愛して → やまなかった → 故郷の山. The ★ is 「愛して」.\nTrap: Putting 「故郷の山」 before 「愛して」 as its object. There's no 「を」: it's the noun being modified, so it comes after the modifier, right before 「は」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l87-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#2"
+    ],
+    "difficulty": 1,
+    "stem": "夜道を無灯火で自転車に乗るのは、危険（　）。",
+    "options": [
+      "な限りだ",
+      "極まりない",
+      "にかたくない",
+      "に堪えない"
+    ],
+    "answer": 1,
+    "full": "夜道を無灯火で自転車に乗るのは、危険極まりない。",
+    "tr": {
+      "zh": "夜里不开车灯骑自行车，危险至极。",
+      "en": "Riding a bicycle at night without a light is utterly dangerous."
+    },
+    "why": {
+      "zh": "线索：说的是夜里不开灯骑车这种行为，是严厉的负面评价，空格前是な形容词词干「危険」。\n规则：な形容词词干＋「極まりない」＝……至极，多用于严厉批评；直接接词干，不加「な」：「危険極まりない」「失礼極まりない」。",
+      "en": "Clue: The sentence judges a behaviour (riding at night without a light) harshly, and the blank follows the な-adjective stem 「危険」.\nRule: 「な-adjective stem ＋ 極まりない」 = utterly …, mostly for harsh criticism; it attaches straight to the stem, no 「な」: 「危険極まりない」「失礼極まりない」."
+    },
+    "wrong": [
+      {
+        "zh": "「限りだ」只接表示说话人感情的形容词，「危険」是客观性质。",
+        "en": "「限りだ」 takes adjectives of the speaker's feelings; 「危険」 is an objective quality."
+      },
+      null,
+      {
+        "zh": "「にかたくない」只接「想像・察する・理解」。",
+        "en": "「にかたくない」 only goes with 想像/察する/理解."
+      },
+      {
+        "zh": "「に堪えない」接「見る・聞く」或感情名词，不接「危険」。",
+        "en": "「に堪えない」 takes 見る/聞く or emotion nouns, not 「危険」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#2"
+    ],
+    "difficulty": 2,
+    "stem": "部長の話はいつも同じ自慢ばかりで、（　）。",
+    "options": [
+      "退屈にかたくない",
+      "退屈な極まりない",
+      "退屈極まりない",
+      "退屈してやまない"
+    ],
+    "answer": 2,
+    "full": "部長の話はいつも同じ自慢ばかりで、退屈極まりない。",
+    "tr": {
+      "zh": "部长的话总是同样的自我吹嘘，无聊至极。",
+      "en": "The manager's talk is always the same bragging — utterly tedious."
+    },
+    "why": {
+      "zh": "线索：四个选项都以「退屈」开头，要看接法；「いつも同じ自慢ばかり」是说话人的不满，是负面评价。\n规则：「極まりない」接な形容词词干，「退屈」后面直接接：「退屈極まりない」；要加「な」得说「退屈なこと極まりない」。",
+      "en": "Clue: All four options start with 「退屈」, so the connection decides; 「いつも同じ自慢ばかり」 is a complaint, a negative judgement.\nRule: 「極まりない」 attaches to a な-adjective stem, straight after 「退屈」: 「退屈極まりない」; with 「な」 you'd need 「退屈なこと極まりない」."
+    },
+    "wrong": [
+      {
+        "zh": "「にかたくない」接「想像・察する」等，表示“不难……”，不接「退屈」。",
+        "en": "「にかたくない」 follows 「想像・察する」 (\"not hard to imagine\"), not 「退屈」."
+      },
+      {
+        "zh": "「極まりない」直接接词干「退屈」，不加「な」；要加「な」得说「退屈なこと極まりない」。",
+        "en": "「極まりない」 attaches straight to the stem 「退屈」 with no 「な」; with 「な」 you'd need 「退屈なこと極まりない」."
+      },
+      null,
+      {
+        "zh": "「てやまない」用于对他人的愿望、敬爱等持续的感情（「願ってやまない」），不说「退屈してやまない」。",
+        "en": "「てやまない」 is for lasting wishes or feelings toward others (「願ってやまない」), not boredom."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-006",
+    "type": "narabe",
+    "refs": [
+      "lesson87#2"
+    ],
+    "difficulty": 2,
+    "stem": "アポもなく [_] [_] [_] [★] 話だ。",
+    "options": [
+      "失礼",
+      "押しかけて",
+      "極まりない",
+      "長居するとは"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "アポもなく押しかけて長居するとは失礼極まりない話だ。",
+    "tr": {
+      "zh": "不预约就闯上门来，还待着不走，真是无礼至极。",
+      "en": "Barging in without an appointment and then overstaying — how utterly rude."
+    },
+    "why": {
+      "zh": "线索：选项有「失礼」「極まりない」，拼成「失礼極まりない」，修饰句尾的「話」；「長居するとは」带“竟然……”的愤慨。\n怎么排：「アポもなく」后接「押しかけて」，用て形连到「長居する」，「とは」引出评价；「失礼＋極まりない」放在「話だ」前。顺序：押しかけて → 長居するとは → 失礼 → 極まりない，★ 是「極まりない」。\n容易错：把「失礼極まりない」排在前面。先说出令人吃惊的事（「〜とは」），再下评价；「失礼極まりない」要紧挨着它修饰的「話」。",
+      "en": "Clue: The pieces include 「失礼」 and 「極まりない」, giving 「失礼極まりない」, which modifies the final 「話」; 「長居するとは」 carries the outrage of \"to think that …\".\nOrder: 「アポもなく」 takes 「押しかけて」, whose て-form links to 「長居する」, and 「とは」 leads to the judgement; 「失礼 ＋ 極まりない」 goes before 「話だ」: 押しかけて → 長居するとは → 失礼 → 極まりない. The ★ is 「極まりない」.\nTrap: Putting 「失礼極まりない」 first. The shocking fact (「〜とは」) comes first, then the verdict, and 「失礼極まりない」 sits right before the noun it modifies, 「話」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l87-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#3"
+    ],
+    "difficulty": 1,
+    "stem": "初めて富士山の頂上から見たご来光の美しさ（　）。",
+    "options": [
+      "といったらありゃしなかった",
+      "限りだった",
+      "極まりなかった",
+      "といったらなかった"
+    ],
+    "answer": 3,
+    "full": "初めて富士山の頂上から見たご来光の美しさといったらなかった。",
+    "tr": {
+      "zh": "第一次在富士山顶看到的日出，美得无法形容。",
+      "en": "The beauty of the sunrise I first saw from the top of Mt Fuji was beyond words."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「美しさ」（「美しい」加「さ」），说的是第一次在山顶看到日出时的强烈感受，而且是过去的事。\n规则：「名词（〜さ）＋といったらない」＝……得无法形容，正面负面都可以用；说过去的事用「といったらなかった」。",
+      "en": "Clue: The blank follows the noun 「美しさ」 (「美しい」 ＋ 「さ」), describing a strong feeling at the first sunrise seen from the summit, in the past.\nRule: 「noun (〜さ) ＋ といったらない」 = indescribably …, for good or bad feelings; for a past experience, 「といったらなかった」."
+    },
+    "wrong": [
+      {
+        "zh": "「といったらありゃしない」只用于负面、抱怨，不能形容美景。",
+        "en": "「といったらありゃしない」 is only for complaints, not for beauty."
+      },
+      {
+        "zh": "「限りだ」接感情形容词（「うれしい限りだ」），不接名词「美しさ」。",
+        "en": "「限りだ」 follows an emotion adjective (「うれしい限りだ」), not the noun 「美しさ」."
+      },
+      {
+        "zh": "「極まりない」接な形容词词干，多为批评，不接「美しさ」。",
+        "en": "「極まりない」 follows a な-adjective stem, usually in criticism, not 「美しさ」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l87-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#3"
+    ],
+    "difficulty": 2,
+    "stem": "隣の工事の音が朝から晩まで続いて、うるさい（　）。",
+    "options": [
+      "極まりない",
+      "といったらありゃしない",
+      "てやまない",
+      "とは限らない"
+    ],
+    "answer": 1,
+    "full": "隣の工事の音が朝から晩まで続いて、うるさいといったらありゃしない。",
+    "tr": {
+      "zh": "隔壁施工的声音从早到晚不停，吵得要命。",
+      "en": "The construction next door goes on from morning till night — it's unbearably noisy."
+    },
+    "why": {
+      "zh": "线索：「朝から晩まで続いて」是在抱怨施工噪音，空格前是い形容词辞书形「うるさい」。\n规则：「い形容词辞书形／名词＋といったらありゃしない」＝……得要命，口语，只用于负面、抱怨：「うるさいといったらありゃしない」＝吵死了。",
+      "en": "Clue: 「朝から晩まで続いて」 is a complaint about construction noise, and the blank follows the い-adjective 「うるさい」 in its dictionary form.\nRule: 「い-adjective / noun ＋ といったらありゃしない」 = unbearably …, colloquial and used only for complaints: 「うるさいといったらありゃしない」 = it's so noisy."
+    },
+    "wrong": [
+      {
+        "zh": "「極まりない」不接い形容词，「うるさい極まりない」接续错误。",
+        "en": "「極まりない」 doesn't follow い-adjectives; 「うるさい極まりない」 is wrong."
+      },
+      null,
+      {
+        "zh": "「てやまない」接动词て形，形容词「うるさい」不能接。",
+        "en": "「てやまない」 follows a verb's て-form, not the adjective 「うるさい」."
+      },
+      {
+        "zh": "「とは限らない」是“未必……”，和“从早到晚不停”的抱怨矛盾。",
+        "en": "「とは限らない」 (not necessarily) contradicts \"from morning till night\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-009",
+    "type": "narabe",
+    "refs": [
+      "lesson87#3"
+    ],
+    "difficulty": 2,
+    "stem": "大勢の前で [★] [_] [_] [_] 。",
+    "options": [
+      "といったら",
+      "恥ずかしさ",
+      "なかった",
+      "転んだときの"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "大勢の前で転んだときの恥ずかしさといったらなかった。",
+    "tr": {
+      "zh": "在一大群人面前摔倒时的那份难为情，简直无法形容。",
+      "en": "The embarrassment of falling over in front of all those people was beyond words."
+    },
+    "why": {
+      "zh": "线索：「といったら」「なかった」拼成「といったらなかった」（……得无法形容），前面接名词「恥ずかしさ」。\n怎么排：句尾是「恥ずかしさ＋といったら＋なかった」；「大勢の前で」接「転んだときの」，修饰「恥ずかしさ」。顺序：転んだときの → 恥ずかしさ → といったら → なかった，★ 是「転んだときの」。\n容易错：把「なかった」当成否定。「といったらない」的「ない」不是否定，「恥ずかしさといったらなかった」＝难为情得没法形容。",
+      "en": "Clue: 「といったら」 and 「なかった」 give 「といったらなかった」 (was indescribably …), with the noun 「恥ずかしさ」 before it.\nOrder: 「恥ずかしさ ＋ といったら ＋ なかった」 ends the sentence; 「大勢の前で」 goes with 「転んだときの」, which modifies 「恥ずかしさ」: 転んだときの → 恥ずかしさ → といったら → なかった. The ★ is 「転んだときの」.\nTrap: Reading 「なかった」 as a negative. The 「ない」 in 「といったらない」 isn't a denial: 「恥ずかしさといったらなかった」 = embarrassing beyond words."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l87-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#4"
+    ],
+    "difficulty": 1,
+    "stem": "お世話になった先生が退職なさると聞き、もう教えていただけないと思うと寂しい（　）。",
+    "options": [
+      "極まりないです",
+      "限りです",
+      "てなりません",
+      "にかたくありません"
+    ],
+    "answer": 1,
+    "full": "お世話になった先生が退職なさると聞き、もう教えていただけないと思うと寂しい限りです。",
+    "tr": {
+      "zh": "听说一直关照我的老师要退休了，想到再也不能受教于他，真是寂寞得很。",
+      "en": "Hearing that the teacher who did so much for me is retiring, I feel so sad to think he won't teach me any more."
+    },
+    "why": {
+      "zh": "线索：「〜と思うと」说的是说话人此刻的心情，空格前是感情形容词「寂しい」。\n规则：形容词直接接「限りだ」（「寂しい限りだ」「残念な限りだ」）＝……之至，表达说话人自己当下的感情。",
+      "en": "Clue: 「〜と思うと」 describes the speaker's feeling right now, and the blank follows the feeling adjective 「寂しい」.\nRule: An adjective attaches straight to 「限りだ」 (「寂しい限りだ」「残念な限りだ」) = extremely …, the speaker's own present feeling."
+    },
+    "wrong": [
+      {
+        "zh": "「極まりない」接な形容词词干，不接「寂しい」这样的い形容词。",
+        "en": "「極まりない」 follows a な-adjective stem, not an い-adjective like 「寂しい」."
+      },
+      null,
+      {
+        "zh": "「てならない」要接「寂しくて」，「寂しいてなりません」接续错误。",
+        "en": "「てならない」 needs 「寂しくて」; 「寂しいてなりません」 is malformed."
+      },
+      {
+        "zh": "「にかたくない」只接「想像・察する・理解」。",
+        "en": "「にかたくない」 only goes with 想像/察する/理解."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#4"
+    ],
+    "difficulty": 2,
+    "stem": "定年後は田舎で畑を耕しながら夫婦でのんびり暮らしているなんて、（　）。",
+    "options": [
+      "うらやましいまでだ",
+      "うらやましい極まりない",
+      "うらやましいにかたくない",
+      "うらやましい限りだ"
+    ],
+    "answer": 3,
+    "full": "定年後は田舎で畑を耕しながら夫婦でのんびり暮らしているなんて、うらやましい限りだ。",
+    "tr": {
+      "zh": "退休后夫妻俩在乡下一边种地一边悠闲度日，真是让人羡慕极了。",
+      "en": "Retired, living a relaxed life in the country with your wife and working the fields — I couldn't be more envious."
+    },
+    "why": {
+      "zh": "线索：「〜なんて」引出别人的生活，说话人对此表达自己此刻的羡慕；四个选项都以「うらやましい」开头。\n规则：「限りだ」接感情形容词的辞书形（「うれしい・寂しい・うらやましい」），表达说话人自己的感情：「うらやましい限りだ」。",
+      "en": "Clue: 「〜なんて」 introduces someone else's life, and the speaker reacts with their own envy right now; all four options start with 「うらやましい」.\nRule: 「限りだ」 follows feeling adjectives in the dictionary form (「うれしい・寂しい・うらやましい」) and expresses the speaker's own feeling: 「うらやましい限りだ」."
+    },
+    "wrong": [
+      {
+        "zh": "「までだ」是“只不过……而已”或“大不了……就是了”，不能表达强烈的感情。",
+        "en": "「までだ」 is \"merely …\" or \"I'll just …\", not a strong feeling."
+      },
+      {
+        "zh": "「極まりない」接な形容词词干，不接「うらやましい」这样的い形容词。",
+        "en": "「極まりない」 follows a な-adjective stem, not an い-adjective like 「うらやましい」."
+      },
+      {
+        "zh": "「にかたくない」接「想像・察する」，说的是推测别人的心情，不能直接接形容词。",
+        "en": "「にかたくない」 follows 「想像・察する」; it doesn't attach to an adjective."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l87-012",
+    "type": "narabe",
+    "refs": [
+      "lesson87#4"
+    ],
+    "difficulty": 1,
+    "stem": "長年の夢だった店をようやく [_] [_] [★] [_] 。",
+    "options": [
+      "うれしい",
+      "です",
+      "開くことができて",
+      "限り"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "長年の夢だった店をようやく開くことができてうれしい限りです。",
+    "tr": {
+      "zh": "终于开起了梦想多年的店，真是高兴之至。",
+      "en": "I've finally been able to open the shop I dreamed of for years — I couldn't be happier."
+    },
+    "why": {
+      "zh": "线索：选项有「うれしい」「限り」「です」，拼成「うれしい限りです」（高兴之至）；「店をようやく」后面要接动词。\n怎么排：「ようやく」修饰「開くことができて」，て形说明高兴的原因；句尾是「うれしい＋限り＋です」。顺序：開くことができて → うれしい → 限り → です，★ 是「限り」。\n容易错：把「うれしい」放到「開くことができて」前面。「店を」后面要先接动词，て形「〜できて」表示原因，感情「うれしい限りです」在后。",
+      "en": "Clue: The pieces include 「うれしい」「限り」「です」: 「うれしい限りです」 (I'm so happy); 「店をようやく」 needs a verb after it.\nOrder: 「ようやく」 modifies 「開くことができて」, whose て-form gives the reason for the joy; 「うれしい ＋ 限り ＋ です」 ends the sentence: 開くことができて → うれしい → 限り → です. The ★ is 「限り」.\nTrap: Putting 「うれしい」 before 「開くことができて」. 「店を」 needs its verb first; the て-form 「〜できて」 gives the reason, and the feeling 「うれしい限りです」 comes after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l87-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#5"
+    ],
+    "difficulty": 2,
+    "stem": "まさか、あの慎重な彼がこんな初歩的なミスをする（　）。",
+    "options": [
+      "とは限らない",
+      "とは",
+      "とはいえ",
+      "といったら"
+    ],
+    "answer": 1,
+    "full": "まさか、あの慎重な彼がこんな初歩的なミスをするとは。",
+    "tr": {
+      "zh": "真没想到那么谨慎的他竟会犯这么低级的错误。",
+      "en": "To think that someone as careful as him would make such a basic mistake!"
+    },
+    "why": {
+      "zh": "线索：句首的「まさか」表示意外，句末「ミスをする（　）。」后面没有别的内容，只留下惊讶。\n规则：「普通形＋とは」＝竟然……、没想到……，对意外的事实表示惊讶或感叹；后半句「思わなかった」常省略，只说「〜とは。」。",
+      "en": "Clue: 「まさか」 at the start signals surprise, and nothing follows 「ミスをする（　）。」: the sentence stops at the surprise.\nRule: 「plain form ＋ とは」 = to think that …, surprise or dismay at an unexpected fact; the rest (「思わなかった」) is often dropped, leaving just 「〜とは。」."
+    },
+    "wrong": [
+      {
+        "zh": "「とは限らない」（未必）是部分否定，和「まさか」的惊讶语气不搭。",
+        "en": "「とは限らない」 (not necessarily) doesn't go with the surprise of 「まさか」."
+      },
+      null,
+      {
+        "zh": "「とはいえ」（虽说……）是逆接，后面必须有下文。",
+        "en": "「とはいえ」 (even so) is concessive and needs a following clause."
+      },
+      {
+        "zh": "「といったら」提出话题，后面必须接描述，不能结句。",
+        "en": "「といったら」 introduces a topic and needs a description after it."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#5"
+    ],
+    "difficulty": 2,
+    "stem": "十年前に植えた小さな苗木が、これほど立派な木に育つ（　）、誰が想像しただろうか。",
+    "options": [
+      "とあって",
+      "ものの",
+      "とは",
+      "とはいえ"
+    ],
+    "answer": 2,
+    "full": "十年前に植えた小さな苗木が、これほど立派な木に育つとは、誰が想像しただろうか。",
+    "tr": {
+      "zh": "十年前种下的小树苗竟能长成这么大的树，谁能想得到呢？",
+      "en": "Who would have imagined that the little sapling planted ten years ago would grow into such a fine tree?"
+    },
+    "why": {
+      "zh": "线索：后半句「誰が想像しただろうか」是反问“谁能想到”，前面是出乎意料的事实「これほど立派な木に育つ」。\n规则：「普通形＋とは」表示对意外事实的惊讶，后面常接「思わなかった」「驚いた」「誰が想像しただろうか」等感情或评价。",
+      "en": "Clue: The second half, 「誰が想像しただろうか」, is a rhetorical \"who would have imagined\", and before it is an unexpected fact: 「これほど立派な木に育つ」.\nRule: 「plain form ＋ とは」 expresses surprise at an unexpected fact, often followed by a feeling or comment such as 「思わなかった」「驚いた」「誰が想像しただろうか」."
+    },
+    "wrong": [
+      {
+        "zh": "「とあって」（因为是……）表示原因，和“谁能想到”不相接。",
+        "en": "「とあって」 (because it's …) gives a reason and doesn't lead into \"who would have imagined\"."
+      },
+      {
+        "zh": "「ものの」（虽然……但）是逆接，前后不构成转折。",
+        "en": "「ものの」 (although) is concessive; there's no contrast here."
+      },
+      null,
+      {
+        "zh": "「とはいえ」（虽说……但……）是逆接，如「春とはいえ、まだ寒い」；后面是惊讶的反问，不是转折。",
+        "en": "「とはいえ」 (even so) is concessive, as in 「春とはいえ、まだ寒い」; what follows here is a question of amazement, not a contrast."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-015",
+    "type": "narabe",
+    "refs": [
+      "lesson87#5"
+    ],
+    "difficulty": 2,
+    "stem": "七十歳の祖父が、たった一人で [_] [_] [_] [★] 。",
+    "options": [
+      "とは",
+      "驚いた",
+      "世界一周を",
+      "成し遂げる"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "七十歳の祖父が、たった一人で世界一周を成し遂げるとは驚いた。",
+    "tr": {
+      "zh": "七十岁的祖父竟然独自一人完成了环球旅行，真让人吃惊。",
+      "en": "To think my seventy-year-old grandfather would make it round the world on his own — I was amazed."
+    },
+    "why": {
+      "zh": "线索：选项有「とは」和「驚いた」，想到「〜とは驚いた」（竟然……，真吃惊）；「七十歳の祖父が、たった一人で」引出意外的事实。\n怎么排：「たった一人で」后接宾语「世界一周を」和动词「成し遂げる」，组成意外的事实；「とは」接在普通形后面，句尾是感情「驚いた」。顺序：世界一周を → 成し遂げる → とは → 驚いた，★ 是「驚いた」。\n容易错：把「驚いた」放到「とは」前面。「とは」先把意外的事实框起来，表示感情的「驚いた」放在最后。",
+      "en": "Clue: The pieces include 「とは」 and 「驚いた」: 「〜とは驚いた」 (I was amazed that …); 「七十歳の祖父が、たった一人で」 sets up the unexpected fact.\nOrder: After 「たった一人で」 come the object 「世界一周を」 and the verb 「成し遂げる」, forming the surprising fact; 「とは」 follows that plain form, and the feeling 「驚いた」 ends the sentence: 世界一周を → 成し遂げる → とは → 驚いた. The ★ is 「驚いた」.\nTrap: Putting 「驚いた」 before 「とは」. 「とは」 first wraps up the surprising fact; the feeling, 「驚いた」, comes last."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l87-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#6"
+    ],
+    "difficulty": 2,
+    "stem": "あの政治家は、自分こそが次の首相にふさわしいと公言して（　）。",
+    "options": [
+      "しかるべきだ",
+      "ならない",
+      "やまない",
+      "はばからない"
+    ],
+    "answer": 3,
+    "full": "あの政治家は、自分こそが次の首相にふさわしいと公言してはばからない。",
+    "tr": {
+      "zh": "那位政治家公然宣称，只有自己才配当下一任首相。",
+      "en": "That politician openly declares that he alone is fit to be the next prime minister."
+    },
+    "why": {
+      "zh": "线索：空格前是「公言して」，内容「自分こそが次の首相にふさわしい」是一般人不好意思公开说的自夸。\n规则：「动词て形＋はばからない」＝毫无顾忌地（说）……，几乎都接“说”类动词（「言う・公言する・断言する・豪語する」），表示一贯的态度，常带批评。",
+      "en": "Clue: The blank follows 「公言して」, and what is said, 「自分こそが次の首相にふさわしい」, is the kind of boast most people wouldn't say in public.\nRule: 「て-form ＋ はばからない」 = openly, without hesitation (say) …, almost always with verbs of saying (「言う・公言する・断言する・豪語する」); it shows a habitual attitude, often with criticism."
+    },
+    "wrong": [
+      {
+        "zh": "「てしかるべきだ」（理应……）意思不通：没有“理应宣称自己最合适”的道理。",
+        "en": "「てしかるべきだ」 (ought to) makes no sense: no one ought to proclaim himself the best choice."
+      },
+      {
+        "zh": "「てならない」接自然涌上的感情，不接「公言する」。",
+        "en": "「てならない」 is for feelings that well up, not 「公言する」."
+      },
+      {
+        "zh": "「てやまない」接「願う・愛する」等感情动词，表示长久的愿望（「平和を願ってやまない」），不接「公言する」。",
+        "en": "「てやまない」 follows feeling verbs like 願う, 愛する for a lasting wish (「平和を願ってやまない」), not 「公言する」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l87-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#6"
+    ],
+    "difficulty": 2,
+    "stem": "空港で十年ぶりに再会した二人は、（　）抱き合って泣いた。",
+    "options": [
+      "人目もはばからない",
+      "人目もはばからず",
+      "人目もはばかって",
+      "人目もかまわない"
+    ],
+    "answer": 1,
+    "full": "空港で十年ぶりに再会した二人は、人目もはばからず抱き合って泣いた。",
+    "tr": {
+      "zh": "时隔十年在机场重逢的两个人，不顾旁人的目光相拥而泣。",
+      "en": "Meeting again at the airport after ten years, the two hugged and cried, not caring who saw."
+    },
+    "why": {
+      "zh": "线索：空格后面紧接动作「抱き合って泣いた」，空格要修饰这个动作；「人目も」是“连旁人的目光也（不顾）”。\n规则：「人目もはばからず」＝不顾旁人的目光，是「はばからない」的「ず」形，像副词一样修饰后面的动作，一次性的动作也能用。",
+      "en": "Clue: Right after the blank comes the action 「抱き合って泣いた」, so the blank must modify it; 「人目も」 means \"(not minding) even other people's eyes\".\nRule: 「人目もはばからず」 = without caring who's watching; it's the 「ず」 form of 「はばからない」, working like an adverb on the following action, even a one-off one."
+    },
+    "wrong": [
+      {
+        "zh": "「はばからない」是连体形/终止形，不能直接修饰动词「抱き合う」。",
+        "en": "「はばからない」 can't modify the verb 「抱き合う」 directly."
+      },
+      null,
+      {
+        "zh": "「はばかって」是“有所顾忌”，和相拥而泣的意思相反，而且「人目も」不接它。",
+        "en": "「はばかって」 (holding back) is the opposite meaning and doesn't follow 「人目も」."
+      },
+      {
+        "zh": "「かまわない」也不能直接修饰动词，要说「人目もかまわず」。",
+        "en": "「かまわない」 can't modify the verb either; it would be 「人目もかまわず」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-018",
+    "type": "narabe",
+    "refs": [
+      "lesson87#6"
+    ],
+    "difficulty": 2,
+    "stem": "その評論家は、[★] [_] [_] [_] 。",
+    "options": [
+      "必ず失敗すると",
+      "はばからない",
+      "この政策が",
+      "断言して"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "その評論家は、この政策が必ず失敗すると断言してはばからない。",
+    "tr": {
+      "zh": "那位评论家毫无顾忌地断言这项政策必定失败。",
+      "en": "That critic doesn't hesitate to declare that this policy will fail."
+    },
+    "why": {
+      "zh": "线索：「断言して」「はばからない」拼成「断言してはばからない」（毫无顾忌地断言）。\n怎么排：句尾是「断言して＋はばからない」；断言的内容用「〜と」放在前面，其中主语「この政策が」在「必ず失敗する」前。顺序：この政策が → 必ず失敗すると → 断言して → はばからない，★ 是「この政策が」。\n容易错：把「この政策が」放到「必ず失敗すると」后面。「この政策が必ず失敗すると」是一个整体，是「断言する」的内容。",
+      "en": "Clue: 「断言して」 and 「はばからない」 give 「断言してはばからない」 (flatly declare).\nOrder: 「断言して ＋ はばからない」 ends the sentence; the content, marked by 「〜と」, comes before it, with its subject 「この政策が」 before 「必ず失敗する」: この政策が → 必ず失敗すると → 断言して → はばからない. The ★ is 「この政策が」.\nTrap: Putting 「この政策が」 after 「必ず失敗すると」. 「この政策が必ず失敗すると」 is one unit: what 「断言する」 states."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l87-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#1"
+    ],
+    "difficulty": 2,
+    "stem": "卒業生諸君が本学での学びを糧にそれぞれの分野で存分に力を発揮し、社会の発展に貢献されることを（　）。",
+    "options": [
+      "心から願うに堪えません",
+      "心から願うまでもありません",
+      "心から願ってやみません",
+      "心から願うにはあたりません"
+    ],
+    "answer": 2,
+    "full": "卒業生諸君が本学での学びを糧にそれぞれの分野で存分に力を発揮し、社会の発展に貢献されることを心から願ってやみません。",
+    "tr": {
+      "zh": "衷心祝愿各位毕业生以在本校所学为基础，在各自的领域充分发挥才能，为社会的发展作出贡献。",
+      "en": "I sincerely hope that each of you graduates will build on what you learned here, make full use of your abilities in your own fields and contribute to the progress of society."
+    },
+    "why": {
+      "zh": "线索：这是对「卒業生諸君」的致辞，「〜ことを」后面要接说话人的祝愿。\n规则：「願う／祈る／期待する＋てやまない」＝衷心……、……不已，表示这种心情一直持续，多用于致辞、书信等郑重场合。",
+      "en": "Clue: This is an address to 「卒業生諸君」; after 「〜ことを」 comes the speaker's wish.\nRule: 「願う／祈る／期待する + てやまない」 = sincerely …, never cease to …; the feeling is lasting, and the form belongs to speeches and formal letters."
+    },
+    "wrong": [
+      {
+        "zh": "「动词＋に堪えない」是“不忍……、不值得……”，如「見るに堪えない」；表示感情时要接名词（「感謝の念に堪えない」），「願うに堪えない」不成立。",
+        "en": "Verb + 「に堪えない」 means \"cannot bear to … / not worth …\", as in 「見るに堪えない」; for feelings it follows a noun (「感謝の念に堪えない」), so 「願うに堪えない」 doesn't work."
+      },
+      {
+        "zh": "「〜までもない」是“用不着祝愿”，在致辞里意思不通。",
+        "en": "「〜までもない」 means \"there is no need to wish\", which makes no sense in a speech of good wishes."
+      },
+      null,
+      {
+        "zh": "「〜にはあたらない」是“不值得、犯不着……”，如「驚くにはあたらない」，同样和祝愿相反。",
+        "en": "「〜にはあたらない」 means \"there is no call to …\", as in 「驚くにはあたらない」 — again the opposite of a wish."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#2"
+    ],
+    "difficulty": 2,
+    "stem": "飲酒運転で事故を起こしておきながら被害者を放置して逃げるとは、無責任（　）行為と言わざるを得ない。",
+    "options": [
+      "ずくめの",
+      "ならではの",
+      "あっての",
+      "極まりない"
+    ],
+    "answer": 3,
+    "full": "飲酒運転で事故を起こしておきながら被害者を放置して逃げるとは、無責任極まりない行為と言わざるを得ない。",
+    "tr": {
+      "zh": "酒后驾车肇事，竟然还丢下受害人逃走，不得不说是极其不负责任的行为。",
+      "en": "To cause an accident while driving drunk and then flee, leaving the victim behind — that can only be called an utterly irresponsible act."
+    },
+    "why": {
+      "zh": "线索：空格前是表示负面评价的な形容词词干「無責任」，后面是「行為」，全句是强烈的谴责。\n规则：「な形容词词干＋極まりない／極まる」＝……至极，多用于「失礼」「危険」「不愉快」「無責任」等负面的词，可以直接修饰名词。",
+      "en": "Clue: Before the blank is the stem of a negative な-adjective, 「無責任」, and after it 「行為」; the sentence is a strong condemnation.\nRule: な-adjective stem + 「極まりない／極まる」 = extremely, utterly …; mostly with negative words such as 「失礼」「危険」「不愉快」「無責任」, and it can modify a noun directly."
+    },
+    "wrong": [
+      {
+        "zh": "「〜ずくめ」接名词，表示“全是……”，如「黒ずくめ」，不接「無責任」来表示程度。",
+        "en": "「〜ずくめ」 follows a noun and means \"all …\", as in 「黒ずくめ」; it doesn't attach to 「無責任」 to express degree."
+      },
+      {
+        "zh": "「〜ならではの」是“只有……才有的”，用来称赞，不用于谴责。",
+        "en": "「〜ならではの」 (\"only … could\") is praise, not condemnation."
+      },
+      {
+        "zh": "「〜あっての」是“有了……才有……”，如「お客様あっての商売」，“有了不负责任才有的行为”说不通。",
+        "en": "「〜あっての」 means \"exists only thanks to …\", as in 「お客様あっての商売」; \"an act that exists thanks to irresponsibility\" makes no sense."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l87-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#7"
+    ],
+    "difficulty": 2,
+    "stem": "環境問題は政府だけの問題ではない。私たち一人一人にできることから始めよう（　）。",
+    "options": [
+      "ではないか",
+      "ことはない",
+      "ものではない",
+      "ではないだろう"
+    ],
+    "answer": 0,
+    "full": "環境問題は政府だけの問題ではない。私たち一人一人にできることから始めようではないか。",
+    "tr": {
+      "zh": "环境问题不只是政府的问题。让我们从每个人力所能及的事做起吧。",
+      "en": "The environment isn't just the government's problem. Let us each start with what we ourselves can do."
+    },
+    "why": {
+      "zh": "线索：空格前是意向形「始めよう」，主语是「私たち一人一人」，是向大家发出号召。\n规则：「動詞意向形＋ではないか」＝让我们……吧，用于演讲、社论里的号召，说话人自己也在内。\n辨析：「ことはない」「ものではない」接辞书形，表示“不必”“不应该”，不接意向形。",
+      "en": "Clue: before the blank is the volitional 「始めよう」, and the subject is 「私たち一人一人」 — a call to everyone.\nRule: verb volitional + 「ではないか」 = let us…!, a call in speeches and editorials that includes the speaker.\nContrast: 「ことはない」 and 「ものではない」 follow the dictionary form and mean \"no need to\" / \"shouldn't\"; they never follow the volitional."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことはない」接辞书形，表示“没必要……”（「始めることはない」），不能接意向形。",
+        "en": "「ことはない」 follows the dictionary form, \"there's no need to…\" (「始めることはない」); it can't follow the volitional."
+      },
+      {
+        "zh": "「ものではない」接辞书形，表示按常理“不应该……”，不能接意向形。",
+        "en": "「ものではない」 follows the dictionary form, \"one shouldn't…\"; it can't follow the volitional."
+      },
+      {
+        "zh": "「ではないだろう」是对事物的否定推测，不能接在意向形后面。",
+        "en": "「ではないだろう」 is a negative guess about something; it can't come after the volitional."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#7"
+    ],
+    "difficulty": 2,
+    "stem": "A「どうしよう、傘を持ってくるのを忘れちゃった。」\nB「だから、出かける前に天気予報を見ておけって言った（　）。」",
+    "options": [
+      "じゃないか",
+      "ではあるまいし",
+      "ものだから",
+      "とは"
+    ],
+    "answer": 0,
+    "full": "A「どうしよう、傘を持ってくるのを忘れちゃった。」\nB「だから、出かける前に天気予報を見ておけって言ったじゃないか。」",
+    "tr": {
+      "zh": "A：怎么办，我忘带伞了。B：所以我不是跟你说了出门前先看看天气预报嘛。",
+      "en": "A: Oh no, I forgot to bring an umbrella. B: Didn't I tell you to check the forecast before you left?"
+    },
+    "why": {
+      "zh": "线索：「だから」＋「言った」，B在提醒A自己之前说过的话，带责怪。\n规则：「普通形＋じゃないか」可以表示责备、提醒：“我不是……了吗”，句末语调下降。\n辨析：「〜とは」放在句末表示“竟然……”的惊讶，说的是意外的事；自己说过的话不是意外。",
+      "en": "Clue: 「だから」 + 「言った」 — B reminds A of what B said earlier, with blame.\nRule: plain form + 「じゃないか」 can reproach or remind: \"didn't I…?\", said with falling intonation.\nContrast: sentence-final 「〜とは」 expresses surprise at something unexpected, and B's own earlier warning isn't a surprise."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ではあるまいし」是“又不是……”，后面必须接说话人的主张，不能结句，意思也不通。",
+        "en": "「ではあるまいし」 (\"it's not as if…\") must be followed by the speaker's point; it can't end the sentence, and the meaning doesn't fit."
+      },
+      {
+        "zh": "「ものだから」说明理由、找借口，后面要有结果，「だから〜言ったものだから」不成句。",
+        "en": "「ものだから」 gives a reason or excuse and needs a result after it; 「だから〜言ったものだから」 isn't a sentence."
+      },
+      {
+        "zh": "句末的「とは」表示“竟然……”的惊讶，B自己说过的话不会让B感到意外。",
+        "en": "Sentence-final 「とは」 means \"to think that…\"; B isn't surprised by B's own words."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-023",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#8"
+    ],
+    "difficulty": 3,
+    "stem": "何度注意しても同じ言い訳を繰り返すとは、人をばかにする（　）。",
+    "options": [
+      "にもほどがある",
+      "極まりない",
+      "といったらない",
+      "限りだ"
+    ],
+    "answer": 0,
+    "full": "何度注意しても同じ言い訳を繰り返すとは、人をばかにするにもほどがある。",
+    "tr": {
+      "zh": "不管提醒多少次都重复同样的借口，也太把人当傻子了。",
+      "en": "However many times he's warned, he trots out the same excuse — that's taking people for complete fools."
+    },
+    "why": {
+      "zh": "线索：空格前是动词辞书形「人をばかにする」，全句在气愤地批评对方的言行。\n规则：「動詞辞書形／名詞／形容詞＋にもほどがある」＝……也该有个限度，批评对方越界。\n辨析：「極まりない」多接な形容词词干（「無礼極まりない」），不接动词。",
+      "en": "Clue: before the blank is the verb dictionary form 「人をばかにする」, and the sentence angrily criticises someone's behaviour.\nRule: verb dictionary form / noun / adjective + 「にもほどがある」 = there's a limit to…, criticising someone for going too far.\nContrast: 「極まりない」 mostly follows a な-adjective stem (「無礼極まりない」), never a verb."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「極まりない」接な形容词词干（「無礼極まりない」），不能接动词辞书形「する」。",
+        "en": "「極まりない」 follows a な-adjective stem (「無礼極まりない」), not a verb's dictionary form like 「する」."
+      },
+      {
+        "zh": "「といったらない」接形容词或名词，表示程度高得无法形容，不接这种动词短语。",
+        "en": "「といったらない」 follows adjectives or nouns for an indescribable degree, not a verb phrase like this."
+      },
+      {
+        "zh": "「限りだ」接表示感情的形容词，说的是说话人自己的心情（「うれしい限りだ」），不用来批评别人。",
+        "en": "「限りだ」 follows adjectives of feeling and states the speaker's own emotion (「うれしい限りだ」); it isn't for criticising others."
+      }
+    ]
+  },
+  {
+    "id": "n1-l87-024",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#8"
+    ],
+    "difficulty": 2,
+    "stem": "いくら親しい仲でも、借りた金を返さないまま連絡を絶つなんて、勝手（　）。",
+    "options": [
+      "にもほどがある",
+      "ならではだ",
+      "にすぎない",
+      "をものともしない"
+    ],
+    "answer": 0,
+    "full": "いくら親しい仲でも、借りた金を返さないまま連絡を絶つなんて、勝手にもほどがある。",
+    "tr": {
+      "zh": "就算关系再好，借了钱不还就断了联系，也太任性了。",
+      "en": "However close you are, borrowing money and then cutting off contact without paying it back is selfish beyond all limits."
+    },
+    "why": {
+      "zh": "线索：「いくら〜でも」「〜なんて」加上负面的「勝手」，是在强烈批评对方。\n规则：「な形容词词干＋にもほどがある」＝……得太过分了，常和「いくら〜でも」一起用。\n辨析：「にすぎない」是“只不过……”，把事情说小，和这里的愤慨方向相反。",
+      "en": "Clue: 「いくら〜でも」 and 「〜なんて」 plus the negative 「勝手」 — strong criticism.\nRule: な-adjective stem + 「にもほどがある」 = way too…, often with 「いくら〜でも」.\nContrast: 「にすぎない」 means \"merely…\" and plays things down — the opposite of the outrage here."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ならではだ」是“只有……才有的”，用于称赞，不能接「勝手」来批评。",
+        "en": "「ならではだ」 (\"only … could\") is praise; it can't follow 「勝手」 to criticise."
+      },
+      {
+        "zh": "「にすぎない」是“只不过……而已”，把事情说轻，和「いくら〜でも」「なんて」的愤慨不符。",
+        "en": "「にすぎない」 (\"merely…\") plays things down, which clashes with the outrage of 「いくら〜でも」 and 「なんて」."
+      },
+      {
+        "zh": "「をものともしない」是“不把困难放在眼里”，接表示困难的名词，不接「勝手」。",
+        "en": "「をものともしない」 means \"undaunted by\" and follows a noun for a difficulty, not 「勝手」."
+      }
+    ]
+  }
+]

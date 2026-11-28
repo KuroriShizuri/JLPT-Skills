@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "n1-dk-201",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、ある会社の社内に出された通知です。",
+    "passage": "社員各位\n\n基幹システム更新に伴う利用停止について\n\n来る11月9日（土）から10日（日）にかけて、基幹システムの更新作業を実施いたします。作業期間中は、受発注システムおよび勤怠管理システムがご利用いただけません。両日に出勤される方は、出退勤の時刻を所定の用紙に記入のうえ、11日（月）中に所属長へご提出ください。\nなお、作業の進捗いかんによっては、11日の午前中も一部の機能が停止する場合がございます。その際は、同日8時までに社内ポータルにてお知らせいたします。\n\n情報システム部",
+    "tr": {
+      "zh": "致全体员工：\n\n关于基干系统更新导致停用的通知。\n\n定于11月9日（周六）至10日（周日）实施基干系统的更新作业。作业期间，订单系统和考勤管理系统无法使用。这两天上班的员工，请将上下班时间填写在指定表格上，并于11日（周一）当天交给所属部门负责人。\n另外，视作业进展情况，11日上午也可能有部分功能停用。届时将于当天8点前在公司内部门户上通知。\n\n信息系统部",
+      "en": "To all staff:\n\nSuspension of service for the core system update.\n\nFrom Saturday 9 to Sunday 10 November we will update the core system. During this time the ordering system and the attendance system will be unavailable. Staff working on either day should write their start and finish times on the designated form and submit it to their manager during Monday 11 November.\nDepending on how the work progresses, some functions may also be down on the morning of the 11th; if so, we will announce it on the intranet portal by 8:00 that day.\n\nInformation Systems Department"
+    },
+    "questions": [
+      {
+        "q": "11月9日に出勤した社員は、どうしなければならないか。",
+        "tr": {
+          "zh": "11月9日上班的员工必须怎么做？",
+          "en": "What must employees who come to work on 9 November do?"
+        },
+        "options": [
+          "出退勤の時刻を用紙に書き、11日のうちに所属長に提出する。",
+          "11日の8時までに、社内ポータルで出勤したことを報告する。",
+          "11日にシステムが使えるようになってから、出退勤の時刻を入力する。",
+          "出勤する前に、所定の用紙で所属長に出勤の許可を申請しておく。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「両日に出勤される方は、出退勤の時刻を所定の用紙に記入のうえ、11日（月）中に所属長へご提出ください」\n推理：「両日」指9日和10日，9日上班的人正属此列。「所定の用紙に記入のうえ」＝写在指定表格上，「11日（月）中に」＝11日之内交给所属长。",
+          "en": "Evidence: 「両日に出勤される方は、出退勤の時刻を所定の用紙に記入のうえ、11日（月）中に所属長へご提出ください」.\nReasoning: 「両日」 means the 9th and 10th, so someone who worked on the 9th is covered. 「所定の用紙に記入のうえ」 = fill in the set form, 「11日（月）中に」 = hand it to the manager within the 11th."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「8時までに社内ポータル」是信息系统部发布通知的时间和方式，不是员工报告的方法。",
+            "en": "「8時までに…社内ポータル」 is when and where IT will announce problems, not how staff report."
+          },
+          {
+            "zh": "通知要求填写纸质表格提交，没有说之后再输入系统；而且11日上午系统也可能仍停用。",
+            "en": "Staff are told to use the paper form, not to enter times later — and the system may still be down on the 11th."
+          },
+          {
+            "zh": "表格是记录上下班时间、事后提交的，不是事先申请出勤许可。",
+            "en": "The form records times and is handed in afterwards; it isn't a request for permission to come in."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-202",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "会話の途中で沈黙が訪れると、私たちはつい慌てて何か言葉を探してしまう。沈黙は気まずいもの、埋めるべきものだと思い込んでいるからだろう。しかし、長年連れ添った夫婦や古くからの友人とのあいだでは、何も話さずにいる時間がかえって心地よいことがある。言葉を交わさずとも通じ合えるという安心感が、そこにはあるのだ。してみると、沈黙が気まずいのは沈黙そのもののせいではなく、相手との関係が、まだその沈黙を受け止めるに足るほど深まっていないからなのかもしれない。",
+    "tr": {
+      "zh": "谈话中一旦出现沉默，我们总会慌忙地找些话来说。大概是因为我们认定沉默令人尴尬、必须填满吧。但是，在相伴多年的夫妻或老朋友之间，什么都不说的时间有时反而让人舒服。那里有一种不交谈也能心意相通的安心感。这样看来，沉默令人尴尬，或许并不是沉默本身的缘故，而是因为和对方的关系还没有深到足以接受那份沉默。",
+      "en": "When a silence falls in the middle of a conversation, we tend to scramble for something to say, probably because we're convinced silence is awkward and must be filled. Yet between a long-married couple or old friends, time spent without speaking can actually be pleasant. There is a sense of security that you understand each other even without words. Seen this way, silence may feel awkward not because of the silence itself but because the relationship has not yet grown deep enough to hold it."
+    },
+    "questions": [
+      {
+        "q": "筆者は、沈黙が気まずく感じられるのはなぜだと考えているか。",
+        "tr": {
+          "zh": "作者认为沉默之所以让人感到尴尬，是为什么？",
+          "en": "Why does the writer think silence feels awkward?"
+        },
+        "options": [
+          "沈黙というものが、そもそも人を落ち着かなくさせる性質を持つから",
+          "互いの関係が、黙っていても安心できるほどにはまだ深まっていないから",
+          "言葉を交わさずに通じ合えるのは、長年連れ添った夫婦に限られるから",
+          "慌てて言葉を探そうとするあまり、かえって沈黙が気になってしまうから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「沈黙が気まずいのは沈黙そのもののせいではなく、相手との関係が、まだその沈黙を受け止めるに足るほど深まっていないからなのかもしれない」\n推理：「してみると」引出笔者从前面例子得出的结论。「AではなくB」先否定沉默本身，再给出真正原因：关系还没深到能「受け止める」沉默。夫妻、老友之间的「安心感」，就是关系够深、沉默也能安心的状态。",
+          "en": "Evidence: 「沈黙が気まずいのは沈黙そのもののせいではなく、相手との関係が、まだその沈黙を受け止めるに足るほど深まっていないからなのかもしれない」.\nReasoning: 「してみると」 introduces the writer's conclusion from the examples. 「AではなくB」 first rules out silence itself, then gives the real cause: the relationship is not yet deep enough to 「受け止める」 silence. The 「安心感」 of old couples and friends is what a deep enough relationship feels like: at ease even in silence."
+        },
+        "wrong": [
+          {
+            "zh": "笔者明确否定这一点：「沈黙そのもののせいではなく」。",
+            "en": "The author explicitly rejects this: 「沈黙そのもののせいではなく」."
+          },
+          null,
+          {
+            "zh": "夫妻和老朋友只是举的例子，笔者没有说只限于他们；而且这也不是尴尬的原因。",
+            "en": "Couples and old friends are examples, not the only case, and this isn't given as the cause of awkwardness."
+          },
+          {
+            "zh": "因果颠倒：文中说是因为认定沉默尴尬才慌忙找话，而不是找话导致尴尬。",
+            "en": "Cause and effect reversed: we rush for words because we think silence is awkward, not the other way round."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-203",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "古典は難しい、と敬遠する人は多い。確かに、千年前の言葉で書かれた物語を、注釈なしに読むのは容易ではない。だが、私が学生に古典を勧めるのは、そこに書かれた知識が役に立つからではない。恋に悩み、出世を願い、老いを嘆く人々の姿は、時代こそ違え、今の私たちと何ら変わらない。そのことに気づいたとき、人は自分の悩みを、千年来くり返されてきた人間の営みの一つとして、少し離れたところから眺められるようになる。古典を読む意味とは、つまるところそこにあるのではないだろうか。",
+    "tr": {
+      "zh": "很多人觉得古典难懂而敬而远之。的确，不借助注释去读用千年前的语言写成的故事并不容易。但是，我向学生推荐古典，并不是因为书中的知识有用。为恋爱烦恼、盼望出人头地、哀叹衰老的人们，虽然时代不同，却和今天的我们毫无二致。意识到这一点时，人就能把自己的烦恼看作千年来不断重复的人类活动之一，从稍远的地方去看待它。读古典的意义，归根结底不就在这里吗？",
+      "en": "Many people shy away from the classics as too difficult. Certainly, reading a tale written in the language of a thousand years ago without notes is not easy. But I recommend the classics to my students not because the knowledge in them is useful. People agonising over love, longing for advancement and lamenting old age are, different era aside, no different from us. When you realise this, you become able to look at your own troubles from a little distance, as one of the human doings repeated for a thousand years. Isn't that, in the end, where the meaning of reading the classics lies?"
+    },
+    "questions": [
+      {
+        "q": "筆者の考える「古典を読む意味」とは何か。",
+        "tr": {
+          "zh": "作者所认为的「古典を読む意味」是什么？",
+          "en": "What does the writer consider 「古典を読む意味」 to be?"
+        },
+        "options": [
+          "注釈に頼らず、千年前の言葉を自分の力で読み解けるようになること",
+          "古典に記された昔の知識や知恵を、今の暮らしの中で役立てていくこと",
+          "昔の人と変わらぬ姿に気づき、自分の悩みを一歩引いて見られること",
+          "恋や出世に悩む昔の人々の姿から、時代ごとの価値観の違いを学ぶこと"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「恋に悩み、出世を願い、老いを嘆く人々の姿は、時代こそ違え、今の私たちと何ら変わらない」；「人は自分の悩みを、千年来くり返されてきた人間の営みの一つとして、少し離れたところから眺められるようになる」\n推理：「つまるところそこにある」的「そこ」指前两句：发现古人「何ら変わらない」＝和古人一样，于是能「少し離れたところから眺められる」＝退一步看自己的烦恼。",
+          "en": "Evidence: 「恋に悩み、出世を願い、老いを嘆く人々の姿は、時代こそ違え、今の私たちと何ら変わらない」; 「人は自分の悩みを、千年来くり返されてきた人間の営みの一つとして、少し離れたところから眺められるようになる」.\nReasoning: The 「そこ」 in 「つまるところそこにある」 points to these two sentences: seeing that people then were 「何ら変わらない」 from us lets you view your worries 「少し離れたところから」, i.e. from one step back."
+        },
+        "wrong": [
+          {
+            "zh": "不看注释读懂古文只是说古典难读，不是笔者说的意义。",
+            "en": "Reading without notes is mentioned only as the difficulty, not as the point."
+          },
+          {
+            "zh": "笔者明确说推荐古典「知識が役に立つからではない」。",
+            "en": "The author says outright it is 「知識が役に立つからではない」."
+          },
+          null,
+          {
+            "zh": "笔者强调的是古今「何ら変わらない」，不是时代差异。",
+            "en": "The author stresses that people 「何ら変わらない」 across time, not how values differ."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-204",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、大学の教員が送ったメールです。",
+    "passage": "市民大学事務局　山田様\n\nこのたびは、講演のご依頼をいただき、誠にありがとうございます。\nせっかくのお申し出ではございますが、ご指定の12月は学会の準備が重なっており、十分な準備をしてお話しすることが難しい状況です。中途半端な内容でお引き受けするのは、かえって失礼にあたると考え、今回はご辞退申し上げることといたしました。\nなお、来年の春以降でしたら、日程の調整がつくかと存じます。その時期でもよろしければ、改めてご相談いただけますと幸いです。\n\n東西大学　森",
+    "tr": {
+      "zh": "市民大学事务局 山田先生：\n\n这次承蒙您邀请演讲，非常感谢。\n难得您提出邀请，但您指定的12月我同时在准备学会，很难做好充分准备来演讲。我认为以不够完善的内容接受邀请反而失礼，因此决定这次婉拒。\n另外，如果是明年春天以后，我想日程应该可以安排。如果那个时候也可以的话，希望您能再与我商量。\n\n东西大学 森",
+      "en": "To Mr Yamada, Community College Office:\n\nThank you very much for asking me to give a lecture.\nKind as the offer is, in December, the month you specified, I am busy preparing for an academic conference, and it would be difficult to prepare properly. I feel that accepting with a half-finished talk would be discourteous, so I must decline this time.\nFrom next spring onward, however, I expect I could fit it into my schedule. If that timing would suit you, I would be glad if you would contact me again.\n\nMori, Tozai University"
+    },
+    "questions": [
+      {
+        "q": "森さんがこのメールで最も伝えたいことは何か。",
+        "tr": {
+          "zh": "森在这封邮件中最想传达的是什么？",
+          "en": "What does Mori most want to convey in this email?"
+        },
+        "options": [
+          "学会の準備を手伝ってもらえるなら、12月の講演を引き受けたい。",
+          "12月の講演は辞退するが、来春以降なら改めて相談に応じたい。",
+          "学会の準備が続くため、当面は市民大学からの依頼を受けられない。",
+          "準備不足でもよいと言ってもらえるなら、12月に講演を引き受けたい。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「今回はご辞退申し上げることといたしました」；「来年の春以降でしたら、日程の調整がつくかと存じます」\n推理：信的前半以学会准备为由谢绝12月的演讲；「なお」后补充另一层：春天以后能安排，希望「改めてご相談いただけますと幸いです」。拒绝加替代方案，两部分合起来才是信的主旨。",
+          "en": "Evidence: 「今回はご辞退申し上げることといたしました」; 「来年の春以降でしたら、日程の調整がつくかと存じます」.\nReasoning: The first half turns down the December talk because of conference preparation; after 「なお」 comes a second point: spring onward would work, and 「改めてご相談いただけますと幸いです」. The refusal plus the alternative together are the message."
+        },
+        "wrong": [
+          {
+            "zh": "信里没有请对方帮忙准备学会，拒绝的理由只是时间冲突。",
+            "en": "Mori asks for no help with the conference; the reason is simply the clash."
+          },
+          null,
+          {
+            "zh": "信中明说春天以后可以再商量，并不是暂时都不接。",
+            "en": "Mori says spring onwards could work, so this isn't a blanket refusal for now."
+          },
+          {
+            "zh": "森先生认为准备不充分去讲「かえって失礼にあたる」，所以不会这样提议。",
+            "en": "Mori thinks a half-prepared talk 「かえって失礼にあたる」, so would not offer this."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-205",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "一年中どんな野菜でも手に入るようになって久しい。冬にトマトを、夏に大根を買うことに、もはや誰も疑問を抱かない。便利になったのは確かだが、その代償として私たちは何を失ったのだろうか。かつて人々は、店先に並ぶ食材の移り変わりで季節を知った。初物を口にしては季節の訪れを喜び、名残のものを味わっては過ぎゆく季節を惜しんだ。旬とは、単に食材がおいしい時期を指す言葉ではなく、暮らしの中で季節を感じ取るための、いわば暦のようなものだったのである。",
+    "tr": {
+      "zh": "一年到头什么蔬菜都能买到，已经很久了。冬天买番茄、夏天买萝卜，早已没有人觉得奇怪。变方便了是事实，但作为代价，我们失去了什么呢？过去，人们通过店头食材的变化来知道季节。吃到当季第一批的东西就为季节的到来而高兴，品尝到季末的东西就为逝去的季节而惋惜。“时令”不只是指食材好吃的时期，可以说它曾是在生活中感受季节的一种历法。",
+      "en": "It has long been possible to get any vegetable all year round. Nobody questions buying tomatoes in winter or daikon in summer any more. It has certainly become convenient, but what have we lost in exchange? People used to know the season from the changing produce in front of shops. Eating the first of something, they rejoiced at a season's arrival; tasting the last of it, they mourned the season's passing. 'Shun' was not just a word for when food tastes best, but a kind of calendar, so to speak, for sensing the seasons in daily life."
+    },
+    "questions": [
+      {
+        "q": "筆者によると、「旬」とはどのようなものだったか。",
+        "tr": {
+          "zh": "根据作者的说法，「旬」曾经是什么样的东西？",
+          "en": "According to the writer, what was 「旬」 originally?"
+        },
+        "options": [
+          "一年のうちで、その食材がもっとも多く出回り、安く買える時期",
+          "その食材がいちばんおいしく味わえる時期だけを指す呼び名",
+          "初物を喜び、名残を惜しむために定められた食べ物の決まり",
+          "食卓を通して季節の移ろいを知らせてくれる、目印のようなもの"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「旬とは、単に食材がおいしい時期を指す言葉ではなく、暮らしの中で季節を感じ取るための、いわば暦のようなものだったのである」\n推理：「単にAではなく、B」：A（好吃的时期）只是一部分，重点在B。「いわば暦のようなもの」＝像日历一样提示季节，即选项的「目印のようなもの」；前文「店先に並ぶ食材の移り変わりで季節を知った」也是这个意思。",
+          "en": "Evidence: 「旬とは、単に食材がおいしい時期を指す言葉ではなく、暮らしの中で季節を感じ取るための、いわば暦のようなものだったのである」.\nReasoning: 「単にAではなく、B」: A (the time food tastes best) is only part of it; B is the point. 「いわば暦のようなもの」 = a kind of calendar that tells the season, i.e. the option's 「目印のようなもの」 (marker); the earlier 「店先に並ぶ食材の移り変わりで季節を知った」 says the same."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有谈价格。",
+            "en": "Price is never mentioned."
+          },
+          {
+            "zh": "笔者明确说旬「単に…おいしい時期を指す言葉ではなく」，「だけ」正是错在这里。",
+            "en": "The author says it is not 「単に」 the tasty season — the 'only' is what's wrong."
+          },
+          {
+            "zh": "吃初物、尝名残是人们感受季节的方式，不是规定的规矩。",
+            "en": "Eating first and last produce is how people felt the seasons, not a rule laid down."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-206",
+    "type": "short",
+    "difficulty": 3,
+    "passage": "「日本人の平均貯蓄額は千八百万円」といった報道を目にすると、自分の貯金の少なさに肩を落とす人もいるだろう。だが、落ち込むには及ばない。貯蓄額のように、一部の人が極端に大きな値を持つデータでは、平均値はその少数の値に引っ張られ、多くの人の実感よりずっと高くなるからだ。実際、データを小さい順に並べてちょうど真ん中に来る値、すなわち中央値は、平均値の半分にも満たないことが多い。数字そのものは正しくても、どの数字を示すかによって、受け手の印象は大きく変わるのである。",
+    "tr": {
+      "zh": "看到“日本人平均储蓄额为一千八百万日元”之类的报道，有人会因自己存款太少而沮丧吧。但是，用不着沮丧。因为像储蓄额这样少数人拥有极大数值的数据，平均值会被这些少数值拉高，远远高于大多数人的实际感受。事实上，把数据从小到大排列、正好位于中间的数值，即中位数，常常连平均值的一半都不到。即使数字本身是正确的，展示哪个数字也会大大改变接受者的印象。",
+      "en": "Seeing a report like 'Japanese have average savings of 18 million yen', some people may feel downcast at how little they have saved. But there's no need to be. In data like savings, where a few people have extremely large values, the average is pulled up by those few and ends up far higher than most people's experience. In fact the median — the value exactly in the middle when the data are sorted — is often less than half the average. Even when the numbers themselves are correct, which number you show greatly changes the impression the audience takes away."
+    },
+    "questions": [
+      {
+        "q": "筆者が「落ち込むには及ばない」と言うのはなぜか。",
+        "tr": {
+          "zh": "作者为什么说「落ち込むには及ばない」？",
+          "en": "Why does the writer say 「落ち込むには及ばない」?"
+        },
+        "options": [
+          "報道された平均貯蓄額は、計算の方法そのものが誤っているから",
+          "平均値は一部の多額の貯蓄に引っ張られ、実態より高く出やすいから",
+          "中央値は平均値より高くなりやすく、本当の水準はもっと高いから",
+          "貯蓄額は人によって違うので、平均と比べること自体に意味がないから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「一部の人が極端に大きな値を持つデータでは、平均値はその少数の値に引っ張られ、多くの人の実感よりずっと高くなるからだ」\n推理：「落ち込むには及ばない」＝不必沮丧，紧接着以「からだ」结尾的句子就是理由：少数人的巨额储蓄把平均值往上拉，「多くの人の実感よりずっと高く」＝比实际情况偏高。",
+          "en": "Evidence: 「一部の人が極端に大きな値を持つデータでは、平均値はその少数の値に引っ張られ、多くの人の実感よりずっと高くなるからだ」.\nReasoning: 「落ち込むには及ばない」 = no need to feel down, and the next sentence, ending in 「からだ」, gives the reason: a few very large savings pull the average up, so it comes out 「多くの人の実感よりずっと高く」, i.e. above the real picture."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说「数字そのものは正しくても」，问题在选哪个数字，不在计算错误。",
+            "en": "The author says 「数字そのものは正しくても」 — the issue is which figure is shown, not a wrong calculation."
+          },
+          null,
+          {
+            "zh": "正相反，中央值往往「平均値の半分にも満たない」。",
+            "en": "The opposite: the median is often 「平均値の半分にも満たない」."
+          },
+          {
+            "zh": "笔者没有说比较没意义，而是指出要看中央值这类更贴近实感的数字。",
+            "en": "The author doesn't call comparison pointless; the point is that a figure like the median fits reality better."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-207",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "忙しい人ほど、休むことに罪悪感を覚えるという。休んでいる間にも仕事は積み上がり、周りに後れを取るような気がするのだろう。しかし、疲れた頭で机に向かい続けても、作業の効率は落ちる一方だ。実際、ある研究では、適度に休憩をはさみながら作業した集団のほうが、休まずに働き続けた集団よりも、作業の正確さで上回ったという。休息は仕事の妨げではない。むしろ、良い仕事をするために欠かせない工程の一つとして、あらかじめ予定に組み込んでおくべきものなのだ。",
+    "tr": {
+      "zh": "据说越忙的人，越会对休息感到内疚。大概是觉得休息时工作也在不断堆积，会落后于周围的人吧。但是，用疲惫的头脑一直坐在桌前，工作效率只会不断下降。事实上，有研究表明，适度穿插休息工作的一组，在工作的准确性上超过了不休息一直工作的一组。休息并不妨碍工作。倒不如说，它是做好工作不可缺少的工序之一，应该事先排进日程里。",
+      "en": "It's said that the busier people are, the guiltier they feel about resting — presumably because work piles up while they rest and they feel they're falling behind. But if you keep sitting at your desk with a tired mind, your efficiency only goes down. In fact, one study found that a group who worked with moderate breaks was more accurate than a group who worked without stopping. Rest doesn't get in the way of work. Rather, it is one of the steps essential to good work, and should be built into the schedule in advance."
+    },
+    "questions": [
+      {
+        "q": "筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者最想说的是什么？",
+          "en": "What is the writer's main point?"
+        },
+        "options": [
+          "忙しい時期こそ、周りに後れを取らないよう休みを控えるべきだ。",
+          "休憩は、作業の正確さが落ちてきたと感じたときに取ればよい。",
+          "休息を仕事の一部とみなし、あらかじめ日程に組み入れておくべきだ。",
+          "疲れを感じたら作業を中断し、まとまった休暇を取って回復を図るべきだ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「休息は仕事の妨げではない」；「良い仕事をするために欠かせない工程の一つとして、あらかじめ予定に組み込んでおくべきものなのだ」\n推理：开头「忙しい人ほど」那种想法是别人的，「しかし」后才是笔者观点，最后用「べきものなのだ」下结论。「工程の一つ」＝工作的一部分，「予定に組み込んでおく」＝事先排进日程。",
+          "en": "Evidence: 「休息は仕事の妨げではない」; 「良い仕事をするために欠かせない工程の一つとして、あらかじめ予定に組み込んでおくべきものなのだ」.\nReasoning: The 「忙しい人ほど」 view at the start belongs to others; the writer's own view comes after 「しかし」 and closes with 「べきものなのだ」. 「工程の一つ」 = part of the work, 「予定に組み込んでおく」 = put it in the schedule in advance."
+        },
+        "wrong": [
+          {
+            "zh": "这是忙碌的人的想法，笔者正是要反驳。",
+            "en": "This is what busy people feel; the author argues against it."
+          },
+          {
+            "zh": "笔者主张「あらかじめ」安排休息，而不是等效率下降后再休。",
+            "en": "The author wants rest planned 「あらかじめ」, not taken only once accuracy drops."
+          },
+          null,
+          {
+            "zh": "文中说的是「適度に休憩をはさみながら」，没有主张中断工作去长期休假。",
+            "en": "The study praises 「適度に休憩をはさみながら」 working, not stopping for a long holiday."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-208",
+    "type": "short",
+    "difficulty": 3,
+    "intro": "次の文章は、小説の一節である。",
+    "passage": "列車が動き出すと、母は窓の外で小さく手を振った。泣くまいと決めていたのだろう、口元には笑みさえ浮かべていたが、その目は赤かった。\n上京すると告げたとき、母は反対しなかった。「あんたの人生なんだから」と言ったきり、それ以上は何も尋ねなかった。あのとき私は、それを母の物わかりのよさだと思っていた。だが、遠ざかっていくホームの母を見つめながら、私はようやく気づいた。母が何も言わなかったのは、口を開けば引き止めてしまうと分かっていたからなのだ。",
+    "tr": {
+      "zh": "列车一开动，母亲就在窗外轻轻挥手。大概是下定决心不哭吧，她嘴角甚至带着笑意，可眼睛是红的。\n我告诉她要去东京时，母亲没有反对。她只说了一句“这是你自己的人生”，之后就什么也没再问。那时我以为那是母亲通情达理。可是，望着站台上渐渐远去的母亲，我终于明白了：母亲之所以什么都不说，是因为她知道一开口就会挽留我。",
+      "en": "As the train began to move, my mother gave a small wave outside the window. She must have made up her mind not to cry; there was even a smile on her lips, but her eyes were red.\nWhen I told her I was moving to Tokyo, she didn't object. She said only, 'It's your life,' and asked nothing more. At the time I took that for her being understanding. But watching her on the receding platform, I finally realised: she had said nothing because she knew that if she opened her mouth, she would try to stop me going."
+    },
+    "questions": [
+      {
+        "q": "「私」が最後に気づいたことは何か。",
+        "tr": {
+          "zh": "「私」最后意识到的是什么？",
+          "en": "What did 「私」 realize in the end?"
+        },
+        "options": [
+          "母は、息子の上京について本当はあまり関心を持っていなかったこと",
+          "母は物わかりがよく、上京にも初めから心から賛成していたこと",
+          "母は、人前で涙を見せるのを恥ずかしく思い、笑顔でごまかしていたこと",
+          "母は引き止めたい気持ちを抑えるために、あえて何も言わなかったこと"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「母が何も言わなかったのは、口を開けば引き止めてしまうと分かっていたからなのだ」\n推理：「あのとき私は、それを母の物わかりのよさだと思っていた」是当初的理解；「だが」「ようやく気づいた」引出新的认识：母亲沉默是为了不把挽留的话说出口，即压住想挽留的心情。开头「泣くまいと決めていた」「その目は赤かった」也说明她心里舍不得。",
+          "en": "Evidence: 「母が何も言わなかったのは、口を開けば引き止めてしまうと分かっていたからなのだ」.\nReasoning: 「あのとき私は、それを母の物わかりのよさだと思っていた」 is how he saw it then; 「だが」 and 「ようやく気づいた」 bring the new understanding: she kept silent so the words asking him to stay would not come out, holding that wish back. The opening 「泣くまいと決めていた」 and 「その目は赤かった」 show she did not want him to go."
+        },
+        "wrong": [
+          {
+            "zh": "母亲眼睛都红了，并非不关心。",
+            "en": "Her eyes were red — she cared."
+          },
+          {
+            "zh": "这是「私」当初的理解（「物わかりのよさ」），最后才发现并非如此。",
+            "en": "This is what the narrator used to think (「物わかりのよさ」); the realisation overturns it."
+          },
+          {
+            "zh": "忍住不哭是开头看到的情景，不是最后的领悟；文中也没说她觉得哭丢脸。",
+            "en": "Holding back tears is what he sees at the start, not the final realisation, and shame is never mentioned."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-209",
+    "type": "short",
+    "difficulty": 3,
+    "passage": "科学者が「現時点では断定できない」と述べると、頼りないと受け取る人が少なくない。確かに、白か黒かをはっきり示してほしいという気持ちは理解できる。しかし、科学の知見とは、得られた証拠の範囲内でどこまで言えるかを示したものにすぎず、新たな事実が見つかれば書き換えられることを前提としている。だとすれば、分からないことを分からないと明言する態度は、無責任どころか、むしろ誠実さの表れであろう。警戒すべきは、不確かさを語る者ではなく、不確かなことを確実であるかのように語る者のほうである。",
+    "tr": {
+      "zh": "科学家一说“现阶段无法断定”，不少人就觉得靠不住。的确，希望对方把是非黑白说清楚的心情可以理解。但是，科学上的见解，不过是表明在已获得的证据范围内能说到什么程度，并且以一旦发现新的事实就会被改写为前提。既然如此，把不知道的事明说为不知道的态度，非但不是不负责任，反而是诚实的表现吧。应当警惕的，不是谈论不确定性的人，而是把不确定的事说得好像确凿无疑的人。",
+      "en": "When a scientist says \"at this point we cannot say for certain\", quite a few people take it as unreliable. Certainly, the wish to be shown clearly whether something is black or white is understandable. But a scientific finding is no more than a statement of how much can be said within the evidence obtained, and it presupposes being rewritten once new facts are found. If so, the attitude of stating plainly that one does not know what one does not know is far from irresponsible; it is surely rather a mark of honesty. The ones to be wary of are not those who speak of uncertainty, but those who speak of uncertain things as if they were certain."
+    },
+    "questions": [
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者想法的是哪一项？",
+          "en": "Which matches the writer's view?"
+        },
+        "options": [
+          "科学者は、人々の不安を除くために白黒をはっきり示すよう努めるべきだ。",
+          "不確かさを率直に認める姿勢は誠実であり、根拠なく断言する者こそ疑わしい。",
+          "科学の知見はいずれ書き換えられるので、現時点の説明は信用に値しない。",
+          "不確かさを認める科学者は誠実だが、その発言は断言する者ほどには頼りにならない。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「分からないことを分からないと明言する態度は、無責任どころか、むしろ誠実さの表れであろう」；「警戒すべきは…不確かなことを確実であるかのように語る者のほうである」\n推理：「確かに」后是让步，「しかし」以后才是笔者的看法。「AどころかむしろB」否定“不负责任”、肯定“诚实”；末句「AではなくBのほう」指出该警惕的是把不确定说成确定的人，即选项的「根拠なく断言する者」。",
+          "en": "Evidence: 「分からないことを分からないと明言する態度は、無責任どころか、むしろ誠実さの表れであろう」; 「警戒すべきは…不確かなことを確実であるかのように語る者のほうである」.\nReasoning: What follows 「確かに」 is a concession; the writer's own view starts at 「しかし」. 「AどころかむしろB」 denies \"irresponsible\" and affirms \"honest\"; the last sentence, 「AではなくBのほう」, says the people to distrust are those who present the uncertain as certain, the option's 「根拠なく断言する者」."
+        },
+        "wrong": [
+          {
+            "zh": "想要黑白分明的心情，笔者只说「理解できる」；笔者认为明说“不知道”才是诚实，并不主张科学家应当给出明确结论。",
+            "en": "The writer only calls the wish for a clear answer 「理解できる」; stating that one doesn't know is what the writer calls honest, not giving black-and-white answers."
+          },
+          null,
+          {
+            "zh": "文中说见解以「書き換えられることを前提としている」，这是科学的性质，并没有由此说现在的说明不可信。",
+            "en": "Findings 「書き換えられることを前提としている」 describes how science works; the text never concludes that present explanations can't be trusted."
+          },
+          {
+            "zh": "前半符合原文，后半不符：觉得这样的科学家「頼りない」是一般人的反应，笔者认为该警惕的反而是把不确定说成确定的人。",
+            "en": "The first half fits, the second does not: finding such scientists 「頼りない」 is the public's reaction, and for the writer the ones to be wary of are those who present the uncertain as certain."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-210",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "「全然大丈夫」のような言い方を耳にして、言葉の乱れを嘆く人は後を絶たない。確かに、慣れ親しんだ用法から外れた表現に違和感を覚えるのは自然なことだ。だが、今日われわれが正しいと信じて疑わない語法の中にも、かつては誤用として非難されたものが少なくない。言葉は、使う人々の間で通じ合うかぎり、形を変えながら生き続けていくものだ。変化を乱れと断じる前に、なぜその言い方が広まったのか、従来の表現では言い表せなかった何を担っているのかを問うほうが、はるかに実りがあるのではないか。",
+    "tr": {
+      "zh": "听到“全然大丈夫”这类说法而感叹语言混乱的人，一直没有断过。的确，对偏离了自己用惯的用法的表达感到别扭，是很自然的事。但是，在今天我们深信不疑地认为正确的用法当中，也有不少曾被当作误用而受到指责。语言只要在使用者之间还能相互沟通，就会一边改变形态一边存续下去。在把变化断定为混乱之前，先去问一问那种说法为什么会流行开来、它承担着原有表达无法表达的什么东西，不是要有收获得多吗？",
+      "en": "There is no end of people who hear expressions like 「全然大丈夫」 and lament the decay of the language. Certainly, it is natural to feel uneasy about an expression that departs from the usage one is used to. But among the usages we now believe correct without a second thought, not a few were once condemned as mistakes. As long as its users can still understand one another, a language lives on, changing its shape as it goes. Before judging a change to be decay, would it not be far more fruitful to ask why that way of speaking spread, and what it carries that the older expressions could not express?"
+    },
+    "questions": [
+      {
+        "q": "言葉の変化について、筆者はどのように述べているか。",
+        "tr": {
+          "zh": "关于语言的变化，作者是怎么说的？",
+          "en": "What does the writer say about changes in language?"
+        },
+        "options": [
+          "慣れた用法から外れた表現への違和感は、言葉を守るうえで大切にすべきだ。",
+          "かつて誤用とされた語法も定着した以上、言葉に正誤の区別を設けるべきではない。",
+          "かつて誤用とされた語法は、今日でも多くの人に違和感を与え続けている。",
+          "乱れと決めつけるより、新しい表現が広まった理由や役割を考えるほうが有益だ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「変化を乱れと断じる前に、なぜその言い方が広まったのか、従来の表現では言い表せなかった何を担っているのかを問うほうが、はるかに実りがあるのではないか」\n推理：句末「〜のではないか」是委婉的主张。「乱れと断じる」＝断定为混乱，「なぜ広まったのか」＝流行的理由，「何を担っているのか」＝承担的作用，「実りがある」＝有益，选项逐项换了说法。",
+          "en": "Evidence: 「変化を乱れと断じる前に、なぜその言い方が広まったのか、従来の表現では言い表せなかった何を担っているのかを問うほうが、はるかに実りがあるのではないか」.\nReasoning: The ending 「〜のではないか」 is a softened claim. 「乱れと断じる」 = write it off as decay, 「なぜ広まったのか」 = the reason it spread, 「何を担っているのか」 = the role it plays, 「実りがある」 = worthwhile; the option rewords each part."
+        },
+        "wrong": [
+          {
+            "zh": "笔者只承认感到别扭是「自然なこと」，没有说应当珍视它；接下来的「だが」反而主张不要急着断定为混乱。",
+            "en": "The writer only grants that the unease is 「自然なこと」, not that it should be valued; after 「だが」 the argument is against hastily calling change decay."
+          },
+          {
+            "zh": "笔者举曾被指为误用的用法，是为了说明不要急于断定「乱れ」，并没有说到取消正误之分这一步。",
+            "en": "The once-condemned usages are cited to warn against hastily crying 「乱れ」; the text never goes as far as abolishing right and wrong."
+          },
+          {
+            "zh": "文中说这些用法如今被「正しいと信じて疑わない」，早已不让人觉得别扭；让人别扭的是「全然大丈夫」这类新出现的说法。",
+            "en": "The text says those usages are now ones we 「正しいと信じて疑わない」, so they no longer jar; what jars is a newer expression like 「全然大丈夫」."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-211",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "再開発で生まれ変わった街は、どこも清潔で機能的である。段差はなくなり、案内表示は整い、迷う余地がない。安全や利便性の面で、これが進歩であることは疑いない。しかし、そうした街を歩いていて、ふと物足りなさを覚えるのは私だけではあるまい。曲がりくねった路地や使い道の定まらない空き地は、効率の面では無駄でしかないが、人が足を止め、誰かと言葉を交わすのは、えてしてそういう場所である。無駄を削ぎ落とすことに熱心なあまり、街が人を引き留める力まで削いではいないか、立ち止まって考えたい。",
+    "tr": {
+      "zh": "经过再开发而焕然一新的街区，无论哪里都干净而且功能齐全。台阶高差没有了，指示牌整齐完备，没有迷路的余地。在安全和便利方面，这无疑是进步。但是，走在这样的街上忽然觉得少了点什么的，恐怕不只是我一个人吧。弯弯曲曲的小巷、用途不明的空地，从效率的角度看只是浪费，可人们停下脚步、和谁聊上几句的，往往正是这样的地方。我们是不是因为太热衷于削去无用之物，连街区留住人的力量也一并削掉了？我想停下来想一想。",
+      "en": "Districts reborn through redevelopment are all clean and functional. The steps are gone, the signs are in order, and there is no room to get lost. In terms of safety and convenience this is beyond doubt progress. Yet I am surely not the only one who, walking through such a district, suddenly feels something is missing. Winding alleys and vacant lots with no clear use are nothing but waste from the standpoint of efficiency, but it tends to be in just such places that people stop and exchange a few words with someone. In our eagerness to strip away waste, are we not also stripping away the town's power to make people linger? I want to pause and think about it."
+    },
+    "questions": [
+      {
+        "q": "「物足りなさを覚える」とあるが、筆者がそう感じるのはなぜか。",
+        "tr": {
+          "zh": "文中说「物足りなさを覚える」，作者为什么会这样感觉？",
+          "en": "The passage says 「物足りなさを覚える」. Why does the writer feel that way?"
+        },
+        "options": [
+          "無駄が削られた街には、人が足を止め、言葉を交わすような場所が乏しいから",
+          "段差をなくし案内表示を整えても、安全や利便性はまだ十分とは言えないから",
+          "路地や空き地があちこちに残り、効率の面でなお無駄が多いと感じられるから",
+          "案内表示ばかりが目につくようになり、街の景観がかえって損なわれているから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「人が足を止め、誰かと言葉を交わすのは、えてしてそういう場所である」；「街が人を引き留める力まで削いではいないか」\n推理：理由不在「物足りなさ」那一句里，而在后面。弯曲的小巷、用途不定的空地从效率看是「無駄」，却正是人们停步交谈的地方；再开发把这些削掉了，街区留不住人，所以觉得少了点什么。",
+          "en": "Evidence: 「人が足を止め、誰かと言葉を交わすのは、えてしてそういう場所である」; 「街が人を引き留める力まで削いではいないか」.\nReasoning: The reason is not in the 「物足りなさ」 sentence but after it. Winding alleys and lots with no fixed use are 「無駄」 in terms of efficiency, yet they are where people stop and talk; redevelopment has cut them away, the town no longer holds people, and so something feels missing."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "笔者说在安全和便利方面「これが進歩であることは疑いない」，并不觉得这方面不够。",
+            "en": "On safety and convenience the writer says 「これが進歩であることは疑いない」; nothing is found lacking there."
+          },
+          {
+            "zh": "正相反：小巷和空地是再开发后的街区里被削掉的东西，笔者看重的正是这些「無駄」。",
+            "en": "The reverse: alleys and empty lots are what the redeveloped town has lost, and the writer values exactly that 「無駄」."
+          },
+          {
+            "zh": "文中只说指示牌「整い」、不会迷路，属于进步的一面，没有说它破坏景观。",
+            "en": "The text says only that the signs are 「整い」 and nobody gets lost, which is on the progress side; spoiling the townscape is never mentioned."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-212",
+    "type": "short",
+    "difficulty": 3,
+    "passage": "熟練者の判断は、勘や直感と呼ばれ、根拠の乏しいものと見なされがちである。手順を明文化し、誰が行っても同じ結果が出ることが重んじられる昨今では、なおさらだ。確かに、標準化は品質のばらつきを抑えるうえで有効である。しかし、熟練者の直感とは、膨大な経験の中で培われた判断が、本人にも説明しきれないほど凝縮されたものにほかならない。言葉にできないからといって、根拠がないわけではないのだ。手順書に書き込めるものだけを技能と見なすなら、我々は仕事の最も肝心な部分を取りこぼすことになろう。",
+    "tr": {
+      "zh": "熟练者的判断被称为“感觉”或“直觉”，容易被看作缺乏根据的东西。在重视把步骤写成明文、让谁来做都能得到同样结果的今天，就更是如此。的确，标准化在抑制质量参差不齐方面是有效的。但是，熟练者的直觉，正是在大量经验中培养出来的判断，浓缩到了连本人也说明不尽的程度。不能因为无法用语言表达，就说它没有根据。如果只把能写进操作手册的东西看作技能，我们就会漏掉工作中最关键的部分吧。",
+      "en": "The judgement of a seasoned worker is called a hunch or intuition and tends to be regarded as poorly grounded. All the more so these days, when what is valued is writing procedures down so that the same result is obtained whoever does the job. Certainly, standardisation is effective in keeping variation in quality down. But a seasoned worker's intuition is nothing other than judgement cultivated through vast experience, condensed to the point where even the person cannot fully explain it. That it cannot be put into words does not mean it has no basis. If we regard as skill only what can be written into a manual, we will end up letting the most essential part of the work slip through our fingers."
+    },
+    "questions": [
+      {
+        "q": "「仕事の最も肝心な部分を取りこぼす」とあるが、何を取りこぼすというのか。",
+        "tr": {
+          "zh": "文中说「仕事の最も肝心な部分を取りこぼす」，说的是遗漏了什么？",
+          "en": "The passage says 「仕事の最も肝心な部分を取りこぼす」. What is it that gets missed?"
+        },
+        "options": [
+          "誰が行っても同じ結果が出るように、文章の形で定められた作業の手順",
+          "標準化を進めることによって抑えられてきた、仕事の品質のばらつき",
+          "長年の経験を通じて培われ、本人にも言葉では説明しきれない判断の力",
+          "熟練者が自らの判断の根拠を言葉にして、周囲の人々に伝えていく機会"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「手順書に書き込めるものだけを技能と見なすなら」；「熟練者の直感とは、膨大な経験の中で培われた判断が、本人にも説明しきれないほど凝縮されたものにほかならない」\n推理：只把写得进手册的算作技能，漏掉的自然是写不进手册的东西。前文说无法用语言表达的，正是熟练者的直觉，也就是在经验中培养出来的判断；笔者把它看作工作中最关键的部分。",
+          "en": "Evidence: 「手順書に書き込めるものだけを技能と見なすなら」; 「熟練者の直感とは、膨大な経験の中で培われた判断が、本人にも説明しきれないほど凝縮されたものにほかならない」.\nReasoning: If only what fits in a manual counts as skill, what slips through is what cannot be written there. The text has just said that what cannot be put into words is the expert's intuition, i.e. judgement built up through experience; the writer treats it as the most essential part of the work."
+        },
+        "wrong": [
+          {
+            "zh": "写成明文的步骤正是「手順書に書き込めるもの」，是被保留下来的一方，不是被漏掉的。",
+            "en": "Written procedures are precisely 「手順書に書き込めるもの」, the part that is kept, not the part that is lost."
+          },
+          {
+            "zh": "质量的参差是标准化要抑制的对象（「品質のばらつきを抑える」），不是工作中关键的部分。",
+            "en": "Variation in quality is what standardisation suppresses (「品質のばらつきを抑える」), not an essential part of the work."
+          },
+          null,
+          {
+            "zh": "文中说直觉是「本人にも説明しきれない」的，没有提到把根据说出来传达给别人的机会。",
+            "en": "Intuition is 「本人にも説明しきれない」; an occasion for experts to put their grounds into words for others is not in the text."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-213",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "美術館では、作品よりも先に解説文を読む人をよく見かける。作者の経歴や制作の背景を知れば、理解が深まることは否定しない。けれども、知識を得たうえで眺めるとき、私たちは往々にして、解説に書かれていたことを作品の中に確認しているだけではないだろうか。予備知識を持たずに絵の前に立ち、なぜか目が離せない、あるいは落ち着かないといった、言葉になる以前の反応にまず身を委ねてみる。解説を読むのはそれからでも遅くはない。鑑賞の出発点は、知ることではなく、自分が何を感じたかにあると私は考える。",
+    "tr": {
+      "zh": "在美术馆里，常常能看到先读解说文字、后看作品的人。我不否认，了解了作者的经历和创作背景，理解会加深。可是，带着知识去看的时候，我们往往不过是在作品里确认解说上写过的内容吧。不带预备知识站到画前，不知为什么移不开眼睛，或者静不下心来——先试着把自己交给这种尚未成为语言的反应。读解说，在那之后也不迟。我认为，鉴赏的出发点不在于知道什么，而在于自己感受到了什么。",
+      "en": "In art museums one often sees people reading the caption before looking at the work. I do not deny that knowing the artist's career and the background to the work deepens understanding. But when we look after acquiring that knowledge, are we not, more often than not, merely confirming in the work what the caption said? Stand before a painting with no prior knowledge and first give yourself over to the reactions that come before words: for some reason you cannot look away, or you feel uneasy. It is not too late to read the caption after that. The starting point of appreciation, I believe, lies not in knowing but in what you yourself felt."
+    },
+    "questions": [
+      {
+        "q": "美術作品の鑑賞について、筆者はどのように述べているか。",
+        "tr": {
+          "zh": "关于欣赏美术作品，作者是怎么说的？",
+          "en": "What does the writer say about appreciating works of art?"
+        },
+        "options": [
+          "まず自分の感覚で作品と向き合い、知識を得るのはその後にするのがよい。",
+          "作者や制作背景の知識は先入観を生むだけなので、解説文は読むべきではない。",
+          "解説を読んで背景を理解してから作品を見て、初めて本当の鑑賞ができる。",
+          "作品を見て感じたことを言葉にして確かめることが、鑑賞の出発点になる。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「言葉になる以前の反応にまず身を委ねてみる。解説を読むのはそれからでも遅くはない」；「鑑賞の出発点は、知ることではなく、自分が何を感じたかにある」\n推理：「理解が深まることは否定しない」是让步，「けれども」以后是主张。「まず…それからでも遅くはない」给出了先后顺序：先感受，后读解说；末句「AではなくB」再次强调出发点是感受。",
+          "en": "Evidence: 「言葉になる以前の反応にまず身を委ねてみる。解説を読むのはそれからでも遅くはない」; 「鑑賞の出発点は、知ることではなく、自分が何を感じたかにある」.\nReasoning: 「理解が深まることは否定しない」 is a concession; the claim follows 「けれども」. 「まず…それからでも遅くはない」 sets an order: feel first, read the caption afterwards; the last sentence's 「AではなくB」 stresses again that feeling is the starting point."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "笔者说了解背景「理解が深まることは否定しない」，还说读解说「それからでも遅くはない」，并不反对读。",
+            "en": "The writer says 「理解が深まることは否定しない」 and that reading the caption 「それからでも遅くはない」, so reading it is not rejected."
+          },
+          {
+            "zh": "顺序相反：笔者认为先读解说再看，往往只是在作品里确认解说的内容，主张先不带知识去看。",
+            "en": "The order is reversed: looking after reading tends to be mere confirmation of the caption, and the writer wants us to look without knowledge first."
+          },
+          {
+            "zh": "笔者说的是先把自己交给「言葉になる以前の反応」，不是把感受说成语言来确认。",
+            "en": "The writer speaks of giving oneself over to 「言葉になる以前の反応」, not of putting feelings into words to check them."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-214",
+    "type": "short",
+    "difficulty": 3,
+    "passage": "歴史とは過去の事実の記録である、と一般には考えられている。しかし、過去の出来事は無数にあり、そのすべてを書き留めることなど到底できない。何を記し、何を省くかを決めるのは、常に後世の人間であり、そこにはその時代の関心や価値観が否応なく入り込む。とはいえ、これは歴史が恣意的な作り話にすぎないということではない。史料という動かしがたい制約がある以上、好き勝手に語ることは許されないからだ。歴史とは、史料に縛られつつ、各時代が自らの問いに応じて過去を描き直していく作業なのである。",
+    "tr": {
+      "zh": "一般认为，历史就是对过去事实的记录。但是，过去发生的事情不计其数，根本不可能全部记下来。决定记什么、略去什么的，永远是后世的人，其中不可避免地会掺入那个时代的关注点和价值观。话虽如此，这并不是说历史只不过是随意编造的故事。因为既然有史料这一不可动摇的制约，就不允许随心所欲地讲述。历史，是在史料的约束之下，每个时代按照自己的问题不断重新描绘过去的工作。",
+      "en": "History, it is generally thought, is a record of the facts of the past. But the events that happened in the past are countless, and writing all of them down is simply impossible. It is always people of a later age who decide what to record and what to leave out, and the concerns and values of that age inevitably enter into the choice. That said, this does not mean history is merely an arbitrary fabrication. As long as there is the immovable constraint of the sources, one is not free to tell it however one pleases. History is the work in which each age, bound by the sources, keeps redrawing the past in response to its own questions."
+    },
+    "questions": [
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者想法的是哪一项？",
+          "en": "Which matches the writer's view?"
+        },
+        "options": [
+          "歴史は、過去に起きた出来事を余すところなく書き留めた事実の記録である。",
+          "歴史は、後世の価値観で選ばれた記述である以上、作り話と本質的に変わらない。",
+          "歴史は、史料に反しない範囲で、時代ごとの関心に沿って書き改められていく。",
+          "史料さえ十分に残っていれば、時代の価値観に左右されない歴史が書ける。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「史料という動かしがたい制約がある以上、好き勝手に語ることは許されない」；「歴史とは、史料に縛られつつ、各時代が自らの問いに応じて過去を描き直していく作業なのである」\n推理：文章有两次转折：「しかし」否定“历史＝事实的记录”，「とはいえ」又否定“历史＝编造”。结论同时保留两面：「史料に縛られつつ」＝不能违背史料，「各時代が自らの問いに応じて」＝按各时代的关注，「描き直していく」＝不断被改写。",
+          "en": "Evidence: 「史料という動かしがたい制約がある以上、好き勝手に語ることは許されない」; 「歴史とは、史料に縛られつつ、各時代が自らの問いに応じて過去を描き直していく作業なのである」.\nReasoning: The text turns twice: 「しかし」 rejects \"history = a record of facts\", and 「とはいえ」 rejects \"history = fabrication\". The conclusion keeps both sides: 「史料に縛られつつ」 = it cannot go against the sources, 「各時代が自らの問いに応じて」 = following each age's concerns, 「描き直していく」 = it keeps being rewritten."
+        },
+        "wrong": [
+          {
+            "zh": "这是开头「一般には考えられている」的看法；笔者随即说全部记下来「到底できない」。",
+            "en": "This is the view that 「一般には考えられている」; the writer at once says writing everything down is 「到底できない」."
+          },
+          {
+            "zh": "笔者明确否定：「歴史が恣意的な作り話にすぎないということではない」。",
+            "en": "The writer explicitly denies it: 「歴史が恣意的な作り話にすぎないということではない」."
+          },
+          null,
+          {
+            "zh": "文中说时代的价值观「否応なく入り込む」，史料只是防止随意讲述的制约，不能排除价值观的影响。",
+            "en": "The values of the age 「否応なく入り込む」; sources only prevent arbitrary telling and cannot remove that influence."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-215",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、ある会社の社員に届いたメールです。",
+    "passage": "件名：会議室の予約方法の変更について\n\n社員各位\n\n12月1日より、会議室の予約方法を変更いたします。これまでは総務部への内線連絡で受け付けておりましたが、今後は社内ポータルの予約画面からのみ受け付けます。\nまた、予約したにもかかわらず使われないまま放置される例が相次いでいることから、開始時刻を15分過ぎても利用の確認が取れない場合、予約は自動的に取り消されます。会議室に備え付けの端末で「利用開始」を押していただければ、確認が取れたものとみなします。\n\n総務部",
+    "tr": {
+      "zh": "主题：关于会议室预约方式变更\n\n致全体员工：\n\n自12月1日起，会议室的预约方式将有所变更。以往通过内线电话向总务部预约，今后只受理通过公司内部门户预约页面提交的预约。\n另外，由于预约后却无人使用、被闲置的情况接连发生，如果超过开始时间15分钟仍未确认使用，预约将被自动取消。只要在会议室配备的终端上按下“开始使用”，即视为已确认。\n\n总务部",
+      "en": "Subject: Change to how meeting rooms are booked\n\nTo all staff:\n\nFrom 1 December the way meeting rooms are booked will change. Bookings used to be taken by internal phone call to General Affairs; from now on they will be accepted only through the booking screen on the intranet portal.\nAlso, because rooms keep being booked and then left unused, a booking will be cancelled automatically if use has not been confirmed 15 minutes after the start time. Pressing 'Start' on the terminal installed in the meeting room counts as confirmation.\n\nGeneral Affairs"
+    },
+    "questions": [
+      {
+        "q": "12月以降、会議室を予約して使う人は、どうしなければならないか。",
+        "tr": {
+          "zh": "12月以后预约使用会议室的人必须怎么做？",
+          "en": "What must people who book and use a meeting room from December onward do?"
+        },
+        "options": [
+          "総務部に内線で連絡し、会議が始まる15分前までに予約を確定させる。",
+          "予約した開始時刻の15分前までに、ポータルの画面で利用の確認をする。",
+          "ポータルで予約し、開始から15分以内に会議室の端末で利用開始を押す。",
+          "使わないことになったら、開始時刻の15分前までに自分で予約を取り消す。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「今後は社内ポータルの予約画面からのみ受け付けます」；「開始時刻を15分過ぎても利用の確認が取れない場合、予約は自動的に取り消されます」；「会議室に備え付けの端末で『利用開始』を押していただければ、確認が取れたものとみなします」\n推理：预约只能走门户；使用时要在开始后15分钟内，在会议室终端按「利用開始」完成确认，否则预约被自动取消。",
+          "en": "Evidence: 「今後は社内ポータルの予約画面からのみ受け付けます」; 「開始時刻を15分過ぎても利用の確認が取れない場合、予約は自動的に取り消されます」; 「会議室に備え付けの端末で『利用開始』を押していただければ、確認が取れたものとみなします」.\nReasoning: Bookings go through the portal only, and use is confirmed by pressing 「利用開始」 on the room's terminal within 15 minutes of the start, or the booking is cancelled."
+        },
+        "wrong": [
+          {
+            "zh": "内线电话是「これまでは」的旧方法，12月起只能在门户预约。",
+            "en": "Phoning is the old way (「これまでは」); from December only the portal is accepted."
+          },
+          {
+            "zh": "确认是在会议室的终端上按「利用開始」，时间是开始后15分钟以内，不是开始前在门户上操作。",
+            "en": "Confirmation is done on the room terminal within 15 minutes after the start, not on the portal beforehand."
+          },
+          null,
+          {
+            "zh": "通知没有要求自己取消；没确认使用的预约会被「自動的に」取消。",
+            "en": "Nobody is asked to cancel; unconfirmed bookings are cancelled 「自動的に」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-216",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "「すみません」は便利な言葉である。道を譲ってもらったときも、荷物を持ってもらったときも、私たちはつい「すみません」と口にする。相手に手間をかけたことへの申し訳なさが、感謝の気持ちより先に立つのだろう。だが、言われる側に立ってみるとどうだろうか。親切にしたつもりが謝られてしまうと、かえって相手に負担をかけたような気がして、どこか落ち着かない。「ありがとう」と言われれば、こちらも素直に喜べる。相手を気遣うつもりの謝罪が、相手の好意を受け取り損ねていることもあるのだ。",
+    "tr": {
+      "zh": "“对不起”是个方便的词。别人给我们让路时，帮我们拿东西时，我们总会脱口说出“对不起”。大概是给对方添了麻烦的歉意，抢在了感谢之情的前面吧。但是，站在被这样说的一方来看又如何呢？本想做件好事却被道歉，反而觉得好像给对方造成了负担，总有些不自在。如果被说“谢谢”，自己也能坦然地高兴。本想体贴对方的道歉，有时反而没能接住对方的好意。",
+      "en": "'Sumimasen' is a handy word. When someone lets us pass or carries our bags, we automatically say 'sumimasen'. Probably our regret at having troubled them comes before our gratitude. But how does it feel to be on the receiving end? If you meant to be kind and are apologised to, you feel as if you have burdened the other person, and you are somehow ill at ease. If you are told 'thank you', you can simply be glad. An apology meant to show consideration can sometimes fail to accept the other person's kindness."
+    },
+    "questions": [
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者想法的是哪一项？",
+          "en": "Which matches the writer's view?"
+        },
+        "options": [
+          "親切を受けたときは、謝るより感謝を伝えるほうが相手も喜べる。",
+          "「すみません」は感謝の意味も含むので、言い換える必要はない。",
+          "謝罪の言葉を口にするのは、相手への気遣いが足りないからだ。",
+          "親切にした側は、謝られると自分の親切が報われたと感じる。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「『ありがとう』と言われれば、こちらも素直に喜べる」；「相手を気遣うつもりの謝罪が、相手の好意を受け取り損ねていることもある」\n推理：笔者站在帮忙的一方：被道歉会「落ち着かない」，被感谢才能「素直に喜べる」。所以受到好意时，说谢谢比道歉更让对方高兴。",
+          "en": "Evidence: 「『ありがとう』と言われれば、こちらも素直に喜べる」; 「相手を気遣うつもりの謝罪が、相手の好意を受け取り損ねていることもある」.\nReasoning: From the helper's side, an apology leaves you 「落ち着かない」 while thanks lets you 「素直に喜べる」, so thanking pleases the other person more than apologising."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "笔者恰恰指出「すみません」会让对方不自在，主张说「ありがとう」，并不认为不必换。",
+            "en": "The author shows 「すみません」 makes the helper uneasy and prefers 「ありがとう」; he does think it should change."
+          },
+          {
+            "zh": "文中说道歉是「相手を気遣うつもり」，出发点是体贴，不是缺乏体贴。",
+            "en": "The text calls the apology 「相手を気遣うつもり」: it comes from consideration, not a lack of it."
+          },
+          {
+            "zh": "被道歉的一方会觉得「どこか落ち着かない」，不是觉得好意得到回报。",
+            "en": "The helper feels 「どこか落ち着かない」, not rewarded."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-217",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、ある家電メーカーのホームページに掲載されたお知らせです。",
+    "passage": "石油ファンヒーターをご愛用のお客様へ\n無償点検・修理のお願い\n\n弊社が2019年から2021年にかけて製造した石油ファンヒーターの一部機種において、内部の部品が劣化し、まれに運転中に異臭や発煙が生じるおそれがあることが判明いたしました。\n対象機種をお使いのお客様は、直ちにご使用を中止し、本体背面の製造番号をご確認のうえ、下記窓口までご連絡ください。係員がご自宅に伺い、無償で部品を交換いたします。なお、異臭や発煙が見られない場合でも、必ず点検をお受けくださいますようお願い申し上げます。",
+    "tr": {
+      "zh": "致使用本公司燃油暖风机的顾客：\n关于免费检修的请求\n\n经查明，本公司2019年至2021年间生产的部分型号燃油暖风机，内部零件可能老化，运行中偶尔会产生异味或冒烟。\n使用对象型号的顾客，请立即停止使用，确认机身背面的生产编号后，联系下列窗口。工作人员将上门免费更换零件。另外，即使没有出现异味或冒烟，也请务必接受检查。",
+      "en": "To customers using our kerosene fan heaters:\nRequest for free inspection and repair\n\nWe have found that in some models of kerosene fan heater made by us between 2019 and 2021, an internal part can deteriorate and, in rare cases, cause an odd smell or smoke during operation.\nIf you use an affected model, please stop using it at once, check the serial number on the back of the unit and contact the service desk below. A technician will visit your home and replace the part free of charge. Even if you have noticed no smell or smoke, please be sure to have it inspected."
+    },
+    "questions": [
+      {
+        "q": "対象機種を使っている人は、どうすればよいか。",
+        "tr": {
+          "zh": "正在使用适用机型的人应该怎么做？",
+          "en": "What should people using an affected model do?"
+        },
+        "options": [
+          "異臭や発煙が生じたときに限って、製品を販売店に持ち込む。",
+          "製造番号を確認し、部品が届くまでは注意しながら使い続ける。",
+          "使用をやめ、本体をメーカーに送って部品を交換してもらう。",
+          "使用をやめ、製造番号を確かめたうえで、窓口に連絡する。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「直ちにご使用を中止し、本体背面の製造番号をご確認のうえ、下記窓口までご連絡ください」\n推理：顺序是三步：立即停用→确认背面的生产编号→联系窗口。之后由「係員がご自宅に伺い」，顾客不用自己送修。",
+          "en": "Evidence: 「直ちにご使用を中止し、本体背面の製造番号をご確認のうえ、下記窓口までご連絡ください」.\nReasoning: Three steps: stop using it, check the serial number, contact the desk. Then 「係員がご自宅に伺い」, so the customer sends nothing."
+        },
+        "wrong": [
+          {
+            "zh": "即使没有异常也要「必ず点検をお受けください」，而且是工作人员上门，不是拿到店里。",
+            "en": "Even without symptoms an inspection is required (「必ず点検をお受けください」), and a technician comes to the home."
+          },
+          {
+            "zh": "通知要求「直ちにご使用を中止し」，不能继续使用。",
+            "en": "The notice says 「直ちにご使用を中止し」, so it must not be used."
+          },
+          {
+            "zh": "零件更换是「係員がご自宅に伺い」进行的，不用把机器寄给厂家。",
+            "en": "The part is replaced when 「係員がご自宅に伺い」; nothing is shipped."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-218",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "子どもが転びそうになると、つい手を伸ばしてしまう。宿題の間違いを見つければ、提出する前に直させたくなる。子を思う親心としては自然なことだろう。しかし、先回りしてあらゆる失敗を取り除いてしまえば、子どもは失敗から立ち直る経験そのものを奪われる。小さなつまずきのうちに痛みを知り、どうすれば次はうまくいくかを自分で考える。その積み重ねがあってこそ、大人になって大きな壁にぶつかったときにも、踏みとどまることができるのではないか。失敗させないことが、必ずしも子どもを守ることにはならないのである。",
+    "tr": {
+      "zh": "孩子快要摔倒时，我们总会忍不住伸出手去。发现作业有错，就想让孩子在交之前改好。作为疼爱孩子的父母之心，这是很自然的吧。但是，如果抢先一步把所有失败都排除掉，孩子就会被剥夺从失败中重新站起来的经验本身。在还是小挫折的时候体会疼痛，自己思考怎样做下次才能顺利。正因为有这样的积累，长大后碰到大的障碍时，才能坚持住不是吗？不让孩子失败，未必就是在保护孩子。",
+      "en": "When a child is about to fall, we instinctively reach out. If we spot a mistake in their homework, we want them to fix it before handing it in. As a parent's love, that is natural. But if we step in ahead of time and remove every failure, the child is robbed of the very experience of recovering from failure. While the stumbles are still small, they learn what it hurts like and think for themselves about how to do better next time. Isn't it only with that accumulated experience that, as adults, they can stand firm when they hit a big wall? Not letting children fail does not necessarily protect them."
+    },
+    "questions": [
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者想法的是哪一项？",
+          "en": "Which matches the writer's view?"
+        },
+        "options": [
+          "子どもが失敗しないよう、親は常にそばで注意して見守るべきだ。",
+          "小さな失敗を経験させることが、後の困難に耐える力につながる。",
+          "大きな失敗を防ぐには、小さな失敗のうちに親が直しておくべきだ。",
+          "親が先回りしてしまうのは、子どもの力を信じていないからだ。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「小さなつまずきのうちに痛みを知り…その積み重ねがあってこそ、大人になって大きな壁にぶつかったときにも、踏みとどまることができる」\n推理：「〜てこそ」强调条件：只有经历过小挫折并自己思考，长大后才能在大障碍前「踏みとどまる」（坚持住）。选项「困難に耐える力」就是这个意思。",
+          "en": "Evidence: 「小さなつまずきのうちに痛みを知り…その積み重ねがあってこそ、大人になって大きな壁にぶつかったときにも、踏みとどまることができる」.\nReasoning: 「〜てこそ」 marks the condition: only after small failures and thinking them through can an adult 「踏みとどまる」 before a big wall, i.e. the strength to bear hardship."
+        },
+        "wrong": [
+          {
+            "zh": "这正是笔者批评的「先回り」做法，结论是「失敗させないことが、必ずしも子どもを守ることにはならない」。",
+            "en": "That is the 「先回り」 the author criticises: 「失敗させないことが、必ずしも子どもを守ることにはならない」."
+          },
+          null,
+          {
+            "zh": "笔者要孩子「自分で考える」，不是父母替孩子改正。",
+            "en": "The author wants the child to 「自分で考える」, not the parent to fix things."
+          },
+          {
+            "zh": "笔者说伸手是「親心としては自然なこと」，没有说是不信任孩子。",
+            "en": "The author calls it 「親心としては自然なこと」, not distrust of the child."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-219",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、取引先の会社から届いた手紙です。",
+    "passage": "拝啓　時下ますますご清栄のこととお慶び申し上げます。平素は格別のお引き立てを賜り、厚く御礼申し上げます。\nさて、弊社では、原材料費の高騰を受け、これまで経費の削減に努めてまいりましたが、自助努力のみでは現行価格を維持することが困難な状況となりました。つきましては、誠に心苦しい限りではございますが、来年2月ご注文分より、全製品の価格を一律5%改定させていただきたく、お願い申し上げます。なお、1月末日までにいただいたご注文につきましては、従来の価格にて承ります。\n何卒事情をご賢察のうえ、ご理解賜りますようお願い申し上げます。\n敬具",
+    "tr": {
+      "zh": "敬启者：时下贵公司日益兴隆，谨致祝贺。平日承蒙格外关照，深表谢意。\n本公司因原材料费用高涨，一直致力于削减经费，但仅靠自身努力已难以维持现行价格。因此，虽深感过意不去，仍恳请允许本公司自明年2月的订单起，将全部产品价格统一调整5%。另外，1月底之前收到的订单，仍按原价格受理。\n恳请体察实情，给予理解。\n敬上",
+      "en": "Dear Sir or Madam,\nWe trust this finds your business flourishing, and thank you for your continued patronage.\nIn response to soaring raw material costs, we have worked to cut our expenses, but our own efforts alone are no longer enough to maintain current prices. We therefore regret to ask your consent to revise the prices of all our products uniformly by 5% from orders placed in February next year. Orders received by the end of January will be accepted at the current prices.\nWe ask for your kind understanding of our circumstances.\nYours faithfully"
+    },
+    "questions": [
+      {
+        "q": "この手紙で最も伝えたいことは何か。",
+        "tr": {
+          "zh": "这封信最想传达的是什么？",
+          "en": "What does this letter most want to convey?"
+        },
+        "options": [
+          "原材料費が上がったため、取引先にも経費の削減に協力してほしい。",
+          "来年2月の注文分から製品の価格を上げることを、了承してほしい。",
+          "1月末までに注文すれば、製品の価格を5%引き下げることにした。",
+          "現行価格を維持するため、2月以降は注文の数量を制限させてほしい。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「来年2月ご注文分より、全製品の価格を一律5%改定させていただきたく、お願い申し上げます」\n推理：前面的原材料涨价、削减经费都是理由；「さて」「つきましては」之后才是正题：从2月订单起涨价5%，并请对方「ご理解」。「改定」在这里就是涨价。",
+          "en": "Evidence: 「来年2月ご注文分より、全製品の価格を一律5%改定させていただきたく、お願い申し上げます」.\nReasoning: The rising costs and cost-cutting are the reasons; after 「さて」「つきましては」 comes the point: a 5% rise from February orders, for which they ask 「ご理解」. 「改定」 here means a rise."
+        },
+        "wrong": [
+          {
+            "zh": "削减经费是写信公司自己「努めてまいりました」的事，没有请对方配合。",
+            "en": "The cost-cutting is what the writer's own firm 「努めてまいりました」; nothing is asked of the reader."
+          },
+          null,
+          {
+            "zh": "1月底前的订单只是「従来の価格」，即维持原价，不是降价。",
+            "en": "Orders by end of January stay at 「従来の価格」, the old price, not a discount."
+          },
+          {
+            "zh": "信中没有提到限制订货数量；维持现价已经「困難」，所以才涨价。",
+            "en": "No limit on orders is mentioned; keeping prices is 「困難」, hence the rise."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-220",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "買ったまま読まずに積んである本を「積ん読」と呼ぶ。本好きの間では半ば自嘲を込めて使われる言葉だが、私はこれを恥じる必要はないと思っている。書店で手に取ったとき、その本は確かに私の関心のどこかに触れたのである。すぐには読まなくても、背表紙が目に入るたびに、自分が何に惹かれたのかを思い出させてくれる。何年も経ってから、ふと引き抜いた一冊が、ちょうどその時の自分に必要な本だったということもある。積まれた本は、未来の自分への問いかけのようなものなのだ。",
+    "tr": {
+      "zh": "买来没读就堆在那里的书，被称为“积读”。这个词在爱书人之间半带自嘲地使用，但我认为没有必要为此感到羞愧。在书店拿起那本书时，它确实触动了我兴趣的某个地方。即使不马上读，每当书脊映入眼帘，它就会让我想起自己曾被什么吸引。也有过这样的事：多年以后随手抽出的一本，恰恰是当时的自己需要的书。堆着的书，就像是向未来的自己提出的问题。",
+      "en": "Books bought and piled up unread are called 'tsundoku'. Book lovers use the word half in self-mockery, but I don't think it is anything to be ashamed of. When I picked the book up in the shop, it certainly touched some interest of mine. Even if I don't read it at once, each time I see its spine it reminds me of what drew me. Sometimes a book I pull out on a whim years later turns out to be just what I need at that moment. Piled-up books are like questions put to one's future self."
+    },
+    "questions": [
+      {
+        "q": "筆者は、積ん読をどのようにとらえているか。",
+        "tr": {
+          "zh": "作者是如何看待「积读」（买了书不读、堆着）的？",
+          "en": "How does the writer see tsundoku (buying books and leaving them unread in piles)?"
+        },
+        "options": [
+          "読まない本を買うのは無駄なので、買う前によく考えるべきものだ。",
+          "読む時間がないことの表れなので、生活を見直すきっかけになるものだ。",
+          "いずれすべて読み終えることで、初めて意味を持つようになるものだ。",
+          "その時々の関心の跡であり、後の自分にとって意味を持ちうるものだ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「その本は確かに私の関心のどこかに触れたのである」；「積まれた本は、未来の自分への問いかけのようなものなのだ」\n推理：书是当时兴趣的痕迹（看到书脊就想起被什么吸引），多年后还可能正好有用，所以对未来的自己有意义。",
+          "en": "Evidence: 「その本は確かに私の関心のどこかに触れたのである」; 「積まれた本は、未来の自分への問いかけのようなものなのだ」.\nReasoning: Each book marks an interest of the time (its spine reminds the author what drew him) and may prove useful years later, so it matters to the future self."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说「恥じる必要はない」，并不认为买了不读是浪费。",
+            "en": "The author says 「恥じる必要はない」; he doesn't call it waste."
+          },
+          {
+            "zh": "文中完全没有谈到读书时间或生活方式。",
+            "en": "Lack of time or lifestyle is never mentioned."
+          },
+          {
+            "zh": "即使不读，看到书脊也有意义；多年后抽出的也只是「一冊」，并不要求全部读完。",
+            "en": "Even unread, the spine means something, and it's 「一冊」 pulled out later, not finishing them all."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-221",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "人気の飲食店の前に長い行列ができていると、特に空腹でなくても並んでみたくなる。これほど多くの人が待つのだから、きっとおいしいに違いないと考えるのだ。自分で味を確かめたわけでもないのに、他人の選択を品質の証拠とみなしてしまうのである。おもしろいことに、並んだ末に食べた料理が期待ほどでなかったとしても、人はなかなかそれを認めたがらない。一時間も待った自分の判断が誤っていたとは思いたくないからだ。こうして「おいしかった」という評判がさらに広まり、行列はますます長くなっていく。",
+    "tr": {
+      "zh": "看到人气餐馆前排着长队，即使并不特别饿，也会想去排一排。我们会想：这么多人在等，一定好吃。明明没有亲自尝过味道，却把别人的选择当成了品质的证据。有意思的是，即使排了半天吃到的菜不如期待，人们也不太愿意承认。因为不愿认为等了一个小时的自己判断错了。就这样，“很好吃”的评价进一步传开，队伍也越排越长。",
+      "en": "When there is a long queue outside a popular restaurant, we want to join it even if we aren't particularly hungry. So many people are waiting, we think, it must be good. Without tasting it ourselves, we treat other people's choices as proof of quality. Interestingly, even if the food turns out to be less than expected after all that queuing, people are reluctant to admit it. They don't want to think that their judgement in waiting a whole hour was wrong. So the word that it was delicious spreads further, and the queue grows longer and longer."
+    },
+    "questions": [
+      {
+        "q": "筆者によると、行列がますます長くなっていくのはなぜか。",
+        "tr": {
+          "zh": "根据作者的说法，队伍为什么会越排越长？",
+          "en": "According to the writer, why do queues keep getting longer?"
+        },
+        "options": [
+          "長く待った人が、期待外れだったと認めずに評判を広めるから",
+          "空腹な人ほど、待ち時間を気にせずに店に並ぼうとするから",
+          "実際に料理がおいしく、食べた人が満足して何度も店に通うから",
+          "店が行列を宣伝に利用して、評判を意図的に広めているから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「並んだ末に食べた料理が期待ほどでなかったとしても、人はなかなかそれを認めたがらない」；「こうして『おいしかった』という評判がさらに広まり、行列はますます長くなっていく」\n推理：「こうして」承接前文：排了很久的人不愿承认失望，于是说好吃，评价扩散，队伍更长。",
+          "en": "Evidence: 「並んだ末に食べた料理が期待ほどでなかったとしても、人はなかなかそれを認めたがらない」; 「こうして『おいしかった』という評判がさらに広まり、行列はますます長くなっていく」.\nReasoning: 「こうして」 links back: people who waited long won't admit disappointment, so they praise it, the word spreads and the queue grows."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中说「特に空腹でなくても」也想排队，与饥饿无关。",
+            "en": "People queue 「特に空腹でなくても」; hunger isn't the point."
+          },
+          {
+            "zh": "笔者说的恰恰是即使「期待ほどでなかった」也会传好评，没说菜真的好吃。",
+            "en": "The point is that praise spreads even when it was 「期待ほどでなかった」, not that it really is good."
+          },
+          {
+            "zh": "文中没有提到店家利用排队做宣传。",
+            "en": "The restaurant using the queue for advertising is never mentioned."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-222",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、あるマンションの掲示板に貼られたお知らせです。",
+    "passage": "居住者の皆様へ\n\n大規模修繕工事に伴うバルコニーの使用制限について\n\n来年1月15日から3月末までの予定で、外壁の補修および塗装工事を行います。工事期間中は、足場の設置や塗装作業のため、バルコニーに物を置くことができません。植木鉢、物干し台、エアコン室外機まわりの私物等は、1月10日までに室内へ移動していただきますようお願いいたします。期日を過ぎても残っている物については、施工業者が一時的に移動させていただきますが、その際の破損等については責任を負いかねますので、ご了承ください。\n\n管理組合",
+    "tr": {
+      "zh": "致各位住户：\n\n关于大规模维修工程期间阳台的使用限制\n\n计划从明年1月15日至3月底，进行外墙修补及涂装工程。工程期间，由于搭建脚手架和涂装作业，阳台上不能放置物品。请于1月10日前把花盆、晾衣架、空调室外机周围的私人物品等移到室内。过了期限仍留在阳台上的物品，将由施工方暂时移走，但移动时如有损坏等，恕不负责，敬请谅解。\n\n管理委员会",
+      "en": "To all residents:\n\nRestrictions on balcony use during major repair work\n\nRepairs and repainting of the outer walls are scheduled from 15 January to the end of March next year. During the work, scaffolding and painting mean nothing may be left on balconies. Please move plant pots, drying stands, personal items around the air-conditioner units and the like indoors by 10 January. Anything still there after that date will be moved temporarily by the contractor, but please note that we cannot accept responsibility for any damage that occurs.\n\nResidents' Association"
+    },
+    "questions": [
+      {
+        "q": "このお知らせによると、居住者がしなければならないことは何か。",
+        "tr": {
+          "zh": "根据这则通知，住户必须做的是什么？",
+          "en": "According to this notice, what must residents do?"
+        },
+        "options": [
+          "1月15日までに、バルコニーにある私物を施工業者に預けておく。",
+          "工事が始まる前に、エアコンの室外機を室内に移動させておく。",
+          "1月10日までに、バルコニーに置いてある物を室内に入れておく。",
+          "期日までに動かせない物があれば、管理組合にその旨を申し出る。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「植木鉢、物干し台、エアコン室外機まわりの私物等は、1月10日までに室内へ移動していただきますようお願いいたします」\n推理：期限是1月10日（工程1月15日才开始），要做的是把阳台上的东西搬进室内。",
+          "en": "Evidence: 「植木鉢、物干し台、エアコン室外機まわりの私物等は、1月10日までに室内へ移動していただきますようお願いいたします」.\nReasoning: The deadline is 10 January (work starts on the 15th), and residents must bring balcony items inside."
+        },
+        "wrong": [
+          {
+            "zh": "1月15日是开工日，期限是1月10日；施工方只是移走「期日を過ぎても残っている物」，并非替人保管。",
+            "en": "15 January is when work starts; the deadline is the 10th, and the contractor only moves 「期日を過ぎても残っている物」, it doesn't store them."
+          },
+          {
+            "zh": "要搬的是「室外機まわりの私物」，不是室外机本身。",
+            "en": "What must move is 「室外機まわりの私物」, not the unit itself."
+          },
+          null,
+          {
+            "zh": "通知中没有提出申报的办法；留下的物品由施工方移走，损坏「責任を負いかねます」。",
+            "en": "No way to report is given; leftovers are moved by the contractor, who 「責任を負いかねます」 for damage."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-223",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "メッセージを受け取ったら、すぐに返信しなければならない。そう感じている人は少なくないだろう。読んだことが相手に伝わる仕組みが広まってから、返事が遅れることは、相手を軽んじているしるしのように受け取られかねなくなった。しかし、すぐに返ってくる言葉が、必ずしも誠実な言葉だとは限らない。急いで打った返事は、相手の言葉を十分に受け止めないまま書かれていることも多い。手紙の時代、人は返事を書くまでに何日も相手の言葉を反芻したものだ。待たせる時間は、言葉を熟成させる時間でもあったのである。",
+    "tr": {
+      "zh": "收到消息就必须马上回复。有这种感觉的人恐怕不在少数。自从能让对方知道自己已读的功能普及以后，回复晚了，就可能被看作轻视对方的表现。但是，马上回过来的话，未必就是真诚的话。匆忙打出的回复，很多时候是在没有充分接住对方话语的情况下写的。在书信时代，人们在写回信之前，会花好几天反复琢磨对方的话。让对方等待的时间，也是让语言酝酿成熟的时间。",
+      "en": "When we get a message, we must reply at once — plenty of people feel that. Since systems that show the sender you have read it became common, a late reply risks being taken as a sign that you don't value the other person. But words that come back immediately are not necessarily sincere words. A reply typed in haste is often written without fully taking in what the other person said. In the age of letters, people would mull over the other person's words for days before writing back. The time spent making someone wait was also time for one's words to mature."
+    },
+    "questions": [
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者想法的是哪一项？",
+          "en": "Which matches the writer's view?"
+        },
+        "options": [
+          "読んだことが相手に伝わる以上、すぐに返信するのが礼儀である。",
+          "手紙の時代にならって、返事はわざと何日も待たせるべきである。",
+          "急いで書いた返事は、相手を軽んじていると受け取られやすい。",
+          "返事に時間をかけることは、言葉をよく考えることにもつながる。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「手紙の時代、人は返事を書くまでに何日も相手の言葉を反芻したものだ。待たせる時間は、言葉を熟成させる時間でもあった」\n推理：「反芻」＝反复琢磨，「熟成させる」＝让语言成熟。花时间回复，就是在好好思考要说的话。",
+          "en": "Evidence: 「手紙の時代、人は返事を書くまでに何日も相手の言葉を反芻したものだ。待たせる時間は、言葉を熟成させる時間でもあった」.\nReasoning: 「反芻」 = mulling over, 「熟成させる」 = letting words mature: taking time over a reply means thinking the words through."
+        },
+        "wrong": [
+          {
+            "zh": "这是笔者引出的一般感受，随后用「しかし」表示怀疑。",
+            "en": "That's the common feeling the author sets up and then questions with 「しかし」."
+          },
+          {
+            "zh": "笔者只说等待的时间有价值，没有主张故意拖延好几天。",
+            "en": "The author values the waiting time but doesn't say replies should be deliberately delayed for days."
+          },
+          {
+            "zh": "被看作轻视对方的是「返事が遅れること」，不是匆忙的回复。",
+            "en": "What looks dismissive is 「返事が遅れること」, not a hasty reply."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-224",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "好きなことを仕事にすれば、毎日が楽しいに違いない。若いころの私はそう信じて疑わなかった。ところが、趣味だった写真を仕事にしてみると、事情はまるで違った。撮りたいものではなく、依頼主が求めるものを撮る。納期に追われ、気の乗らない日にもシャッターを切る。いつしか休日にカメラを手に取ることもなくなった。もっとも、後悔しているわけではない。好きなことだからこそ、つらい時期にも辞めずに続けられたのだと思う。好きなことを仕事にするとは、楽しさを得ることではなく、苦労を引き受ける理由を得ることなのかもしれない。",
+    "tr": {
+      "zh": "如果把喜欢的事当作工作，每天一定很快乐。年轻时的我对此深信不疑。然而，把曾是爱好的摄影变成工作之后，情况完全不同了。拍的不是自己想拍的，而是委托人要求的东西。被交期追赶，没有兴致的日子也要按快门。不知不觉间，休息日也不再拿起相机了。不过，我并不后悔。我想，正因为是喜欢的事，在艰难的时期也能不放弃地坚持下来。把喜欢的事当作工作，或许不是获得快乐，而是获得承受辛苦的理由。",
+      "en": "If you make what you love your job, every day must be fun. When I was young I never doubted it. But when I turned my hobby, photography, into my job, things were completely different. I photographed not what I wanted but what clients asked for. Chased by deadlines, I pressed the shutter even on days I didn't feel like it. At some point I stopped picking up a camera on my days off. Still, I have no regrets. I think it was precisely because I loved it that I kept going through the hard times without quitting. Making what you love your job may mean gaining not enjoyment but a reason to take on hardship."
+    },
+    "questions": [
+      {
+        "q": "筆者は、好きなことを仕事にすることについて、どう考えているか。",
+        "tr": {
+          "zh": "关于把喜欢的事情当作工作，作者是怎么想的？",
+          "en": "What does the writer think about making what you love into your job?"
+        },
+        "options": [
+          "趣味は趣味のまま楽しむべきで、仕事にすれば後悔することになる。",
+          "楽しいとは限らないが、苦しいときにも仕事を続ける支えにはなる。",
+          "依頼主の求めに応じるうちに、かえって趣味の幅が広がっていく。",
+          "若いうちに好きなことを仕事にすれば、毎日を楽しく過ごせる。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「好きなことだからこそ、つらい時期にも辞めずに続けられた」；「楽しさを得ることではなく、苦労を引き受ける理由を得ること」\n推理：前半说工作并不快乐（不再在假日拍照），后半用「もっとも」转折：正因为喜欢，困难时也能坚持。",
+          "en": "Evidence: 「好きなことだからこそ、つらい時期にも辞めずに続けられた」; 「楽しさを得ることではなく、苦労を引き受ける理由を得ること」.\nReasoning: The first half says the work wasn't fun (no more photos on days off); after 「もっとも」 he adds that loving it is what kept him going in hard times."
+        },
+        "wrong": [
+          {
+            "zh": "笔者明确说「後悔しているわけではない」。",
+            "en": "He says plainly 「後悔しているわけではない」."
+          },
+          null,
+          {
+            "zh": "文中说「いつしか休日にカメラを手に取ることもなくなった」，爱好反而被挤掉了。",
+            "en": "He says 「いつしか休日にカメラを手に取ることもなくなった」: the hobby shrank."
+          },
+          {
+            "zh": "这是笔者年轻时的想法，实际做了之后「事情はまるで違った」。",
+            "en": "That was his youthful belief; in practice 「事情はまるで違った」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-225",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、大学の教員が学生に送ったメールです。",
+    "passage": "件名：卒業論文の提出期限について\n\n田中さん\n\n先日相談のあった提出期限の延長の件ですが、学部の規定により、個別の延長は原則として認められないことになっています。ただ、体調を崩していたとのことですので、医師の診断書を添えて学部事務室に申請すれば、審査のうえ、一週間を限度として延長が認められる場合があります。申請の締切は、本来の提出期限の三日前です。審査には時間がかかるので、延長が認められることを前提に執筆の計画を立てるのは避けてください。\n\n山本",
+    "tr": {
+      "zh": "主题：关于毕业论文的提交期限\n\n田中同学：\n\n关于你前几天咨询的延长提交期限一事，根据学院规定，原则上不允许个别延期。不过，你说之前身体不适，如果附上医生的诊断书向学院办公室申请，经审核后，有可能获准延期，最长一周。申请截止日期是原定提交期限的三天前。审核需要时间，所以请不要以获准延期为前提来制定写作计划。\n\n山本",
+      "en": "Subject: Deadline for your graduation thesis\n\nDear Tanaka,\n\nAbout the extension you asked about the other day: under faculty rules, individual extensions are in principle not allowed. However, since you say you were unwell, if you apply to the faculty office with a doctor's certificate, an extension of up to one week may be granted after review. The application deadline is three days before the original submission deadline. Review takes time, so please avoid planning your writing on the assumption that the extension will be granted.\n\nYamamoto"
+    },
+    "questions": [
+      {
+        "q": "田中さんが提出期限の延長を希望する場合、どうしなければならないか。",
+        "tr": {
+          "zh": "田中如果希望延长提交期限，必须怎么做？",
+          "en": "If Tanaka wants the submission deadline extended, what must Tanaka do?"
+        },
+        "options": [
+          "診断書を用意して、本来の期限の三日前までに学部事務室に申請する。",
+          "山本先生に診断書を渡して、延長を認めてもらえるよう頼んでおく。",
+          "延長される一週間後を目標にして、論文執筆の計画を立て直しておく。",
+          "本来の期限までに、書き上げた部分だけを学部事務室に提出しておく。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「医師の診断書を添えて学部事務室に申請すれば…延長が認められる場合があります」；「申請の締切は、本来の提出期限の三日前です」\n推理：申请要满足三点：附诊断书、交到学院办公室、在原定期限前三天截止。",
+          "en": "Evidence: 「医師の診断書を添えて学部事務室に申請すれば…延長が認められる場合があります」; 「申請の締切は、本来の提出期限の三日前です」.\nReasoning: The application needs a doctor's certificate, goes to the faculty office, and is due three days before the original deadline."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "申请对象是「学部事務室」，不是山本老师本人。",
+            "en": "The application goes to the 「学部事務室」, not to Yamamoto."
+          },
+          {
+            "zh": "邮件明确说「延長が認められることを前提に執筆の計画を立てるのは避けてください」。",
+            "en": "The email says 「延長が認められることを前提に執筆の計画を立てるのは避けてください」."
+          },
+          {
+            "zh": "邮件里没有提到先提交写完的部分。",
+            "en": "Handing in a partial thesis is never mentioned."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-226",
+    "type": "short",
+    "difficulty": 3,
+    "passage": "荷物をすべて運び出した部屋は、思っていたよりずっと広かった。十年暮らしたこの部屋で、私は何度も机の位置を変え、本棚を買い足し、そのたびに狭くなったと嘆いてきた。だが、こうして何もなくなってみると、壁に残る日焼けの跡だけが、そこに何があったのかを教えてくれる。カレンダーを掛けていた場所の、四角く白い跡に指を当てた。あの頃は早く広い部屋に移りたいとばかり思っていたのに、いざ出ていくとなると、この狭さこそが自分の暮らしの形だったのだと気づく。明日には、別の誰かがこの部屋の新しい住人になる。",
+    "tr": {
+      "zh": "把行李全部搬出去之后，房间比想象的宽敞得多。在这个住了十年的房间里，我多次调整书桌的位置，添置书架，每次都抱怨房间变窄了。可是，像这样什么都没有了之后，只有墙上留下的晒痕告诉我那里曾经放过什么。我把手指放在曾挂日历的地方那块方方的白色痕迹上。那时一心只想早点搬到宽敞的房间，可真要离开了，才发现正是这份狭窄，才是自己生活的样子。明天，别的什么人就会成为这个房间的新住户。",
+      "en": "With everything carried out, the room was far bigger than I had thought. In the ten years I lived here I moved the desk again and again and bought more bookshelves, each time complaining that the room had got smaller. But now that it is empty, only the sun marks left on the walls tell me what used to be where. I put my finger on the square white patch where the calendar had hung. Back then all I could think of was moving to a bigger place, yet now that I am actually leaving, I realise that this very cramped-ness was the shape of my life. Tomorrow someone else will become the room's new resident."
+    },
+    "questions": [
+      {
+        "q": "「この狭さこそが自分の暮らしの形だった」とは、どういうことか。",
+        "tr": {
+          "zh": "「この狭さこそが自分の暮らしの形だった」是什么意思？",
+          "en": "What does 「この狭さこそが自分の暮らしの形だった」 mean?"
+        },
+        "options": [
+          "部屋が狭かったせいで、思うように暮らすことができなかったということ",
+          "荷物を減らしさえすれば、狭い部屋でも十分に暮らせたということ",
+          "物が増えて部屋が狭くなっていったこと自体が、自分の生活の跡だったということ",
+          "広い部屋に移っても、結局はまた同じように狭くしてしまうだろうということ"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「何度も机の位置を変え、本棚を買い足し、そのたびに狭くなったと嘆いてきた」；「壁に残る日焼けの跡だけが、そこに何があったのかを教えてくれる」\n推理：房间是随着十年的生活（加书架、挪桌子）一点点变窄的。搬空后看到晒痕，才明白这份狭窄就是自己生活留下的样子，带着怀念。",
+          "en": "Evidence: 「何度も机の位置を変え、本棚を買い足し、そのたびに狭くなったと嘆いてきた」; 「壁に残る日焼けの跡だけが、そこに何があったのかを教えてくれる」.\nReasoning: The room grew cramped through ten years of living (more shelves, the desk moved). Seeing the marks in the empty room, the narrator realises, fondly, that the cramped-ness was the imprint of that life."
+        },
+        "wrong": [
+          {
+            "zh": "这句话带着怀念，是肯定那份狭窄，不是抱怨生活不便。",
+            "en": "The line is fond; it embraces the cramped room rather than blaming it."
+          },
+          {
+            "zh": "文中没有谈减少行李，重点是狭窄本身就是生活的痕迹。",
+            "en": "Reducing belongings isn't discussed; the point is that the cramped-ness itself is the trace of life."
+          },
+          null,
+          {
+            "zh": "文中没有推测搬家后的生活。",
+            "en": "Nothing is guessed about life after the move."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-227",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "「急がば回れ」と言う一方で、「善は急げ」とも言う。ことわざには、このように正反対のことを言うものが少なくない。そのため、ことわざなど都合よく使い分けられるだけで当てにならない、と言う人もいる。しかし、私はむしろそこにことわざの知恵を見る。人生には、慎重であるべき場面もあれば、迷わず動くべき場面もある。どちらか一方だけを説く格言は、かえって人を誤らせるだろう。相反する言葉を両方手元に置き、今はどちらの場面なのかを見極めること。ことわざが私たちに求めているのは、そうした判断なのではないか。",
+    "tr": {
+      "zh": "一方面说“欲速则不达”，另一方面又说“好事要趁早”。像这样说法截然相反的谚语并不少见。因此，也有人说谚语只不过是随便挑合适的用，靠不住。但是，我反而从中看到了谚语的智慧。人生中，既有应该慎重的场合，也有应该毫不犹豫行动的场合。只讲其中一方面的格言，反而会误导人。把相反的两句话都放在手边，判断现在是哪一种场合。谚语要求我们的，不正是这样的判断吗？",
+      "en": "We say 'more haste, less speed', yet we also say 'strike while the iron is hot'. Many proverbs, like these, say opposite things. So some people say proverbs are unreliable, just picked to suit the occasion. I, however, see the wisdom of proverbs precisely there. Life has moments that call for caution and moments that call for acting without hesitation. A maxim that preached only one of them would lead people astray. Keep both contradictory sayings to hand, and judge which kind of moment this is. Isn't that the judgement proverbs ask of us?"
+    },
+    "questions": [
+      {
+        "q": "筆者は、正反対のことを言うことわざについて、どう考えているか。",
+        "tr": {
+          "zh": "对于意思正好相反的谚语，作者是怎么想的？",
+          "en": "What does the writer think about proverbs that say opposite things?"
+        },
+        "options": [
+          "都合よく使い分けられるので、生き方の手本としては当てにならない。",
+          "どちらか一方を選んで、自分の生き方の方針として守り続けるべきだ。",
+          "慎重さを説くもののほうが、迷わず動けと説くものより役に立つ。",
+          "両方を心得ておき、場面に応じてどちらに従うかを判断すべきだ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「相反する言葉を両方手元に置き、今はどちらの場面なのかを見極めること」\n推理：「しかし、私はむしろ」之后是笔者的观点：人生两种场合都有，所以两句都要记着，按场合判断用哪一句。",
+          "en": "Evidence: 「相反する言葉を両方手元に置き、今はどちらの場面なのかを見極めること」.\nReasoning: After 「しかし、私はむしろ」 comes the author's view: life has both kinds of moment, so keep both sayings and judge which applies."
+        },
+        "wrong": [
+          {
+            "zh": "这是「と言う人もいる」，是别人的看法，笔者用「しかし」反驳。",
+            "en": "That's what 「と言う人もいる」; the author rebuts it with 「しかし」."
+          },
+          {
+            "zh": "笔者认为「どちらか一方だけを説く格言は、かえって人を誤らせる」。",
+            "en": "The author says 「どちらか一方だけを説く格言は、かえって人を誤らせる」."
+          },
+          {
+            "zh": "笔者没有比较两者优劣，两种场合都存在。",
+            "en": "The author ranks neither; both kinds of moment exist."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-228",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、ある市立図書館のホームページに掲載されたお知らせです。",
+    "passage": "郷土資料のデジタル化に伴う閲覧の一時停止について\n\n当館では、明治期から昭和初期にかけての郷土資料の劣化を防ぐため、来年度より順次デジタル化を進めてまいります。作業中の資料は、原本の閲覧を一時停止いたします。作業の済んだ資料は、館内の専用端末で画像をご覧いただけるようになりますが、原本の閲覧は、研究目的等で特に必要と認められる場合に限らせていただきます。原本の閲覧を希望される方は、閲覧希望日の二週間前までに、所定の申請書をご提出ください。",
+    "tr": {
+      "zh": "关于因乡土资料数字化而暂停阅览的通知\n\n为防止明治时期至昭和初期的乡土资料老化，本馆将从下一年度起逐步推进数字化。处理中的资料，暂停原件阅览。处理完毕的资料，可以在馆内专用终端上查看图像，但原件阅览仅限于因研究目的等被认定确有必要的情况。希望阅览原件者，请在希望阅览日的两周前提交指定的申请书。",
+      "en": "Temporary suspension of access during digitisation of local history materials\n\nTo prevent the deterioration of local history materials from the Meiji to the early Showa period, the library will digitise them in stages from next fiscal year. Originals of materials being processed cannot be viewed during that time. Once processed, materials can be viewed as images on dedicated terminals in the library, but the originals will be made available only where it is judged particularly necessary, for research or similar purposes. Anyone wishing to see an original should submit the designated application form at least two weeks before the desired date."
+    },
+    "questions": [
+      {
+        "q": "このお知らせの内容に合うものはどれか。",
+        "tr": {
+          "zh": "与这则通知内容相符的是哪一项？",
+          "en": "Which matches the content of this notice?"
+        },
+        "options": [
+          "デジタル化が済んだ資料は、原則として館内の端末で画像を見ることになる。",
+          "デジタル化が済んだ資料は、自宅のパソコンからも画像を見られるようになる。",
+          "原本の閲覧を希望する人は、閲覧する日に窓口で申請書を出せばよい。",
+          "デジタル化が済めば、原本もこれまでと同じように自由に閲覧できる。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「作業の済んだ資料は、館内の専用端末で画像をご覧いただけるようになりますが、原本の閲覧は、研究目的等で特に必要と認められる場合に限らせていただきます」\n推理：数字化完成后，一般读者看的是馆内终端上的图像，原件只在特殊情况下才能看，所以说“原则上”在馆内终端看图像。",
+          "en": "Evidence: 「作業の済んだ資料は、館内の専用端末で画像をご覧いただけるようになりますが、原本の閲覧は、研究目的等で特に必要と認められる場合に限らせていただきます」.\nReasoning: After digitisation, readers normally see images on in-library terminals; originals only in special cases, hence 'as a rule' on the terminals."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "通知只说「館内の専用端末」，没有说可以在家查看。",
+            "en": "Only 「館内の専用端末」 is mentioned, not home access."
+          },
+          {
+            "zh": "申请要在「閲覧希望日の二週間前までに」提交，当天交不行。",
+            "en": "The form is due 「閲覧希望日の二週間前までに」, not on the day."
+          },
+          {
+            "zh": "原件阅览「特に必要と認められる場合に限らせていただきます」，不再自由。",
+            "en": "Originals are limited to cases 「特に必要と認められる場合」, no longer free access."
+          }
+        ]
+      }
+    ]
+  }
+]

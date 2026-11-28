@@ -1,0 +1,48 @@
+{
+  "character": "朝",
+  "level": "n5",
+  "meanings": {
+    "es": ["mañana"],
+    "en": ["tomorrow, morning"]
+  },
+  "onyomi": ["チョウ"],
+  "kunyomi": ["あさ"],
+  "strokes": 12,
+  "examples": [
+    {
+      "word": "朝[あさ]",
+      "meaning": {
+        "es": "mañana",
+        "en": "tomorrow, morning"
+      }
+    },
+    {
+      "word": "朝日[あさひ]",
+      "meaning": {
+        "es": "sol naciente",
+        "en": "rising sun"
+      }
+    },
+    {
+      "word": "朝食[ちょうしょく]",
+      "meaning": {
+        "es": "desayuno",
+        "en": "breakfast"
+      }
+    },
+    {
+      "word": "朝刊[ちょうかん]",
+      "meaning": {
+        "es": "edición matutina",
+        "en": "morning edition"
+      }
+    },
+    {
+      "word": "早朝[そうちょう]",
+      "meaning": {
+        "es": "temprano por la mañana",
+        "en": "early in the morning"
+      }
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "level": "n5",
+  "lesson": 17,
+  "words": [
+    {
+      "id": "oboemasu",
+      "word": "覚[おぼ]えます",
+      "kana": "おぼえます",
+      "meaning": {
+        "es": "aprender de memoria",
+        "en": "to memorise"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "wasuremasu",
+      "word": "忘[わす]れます",
+      "kana": "わすれます",
+      "meaning": {
+        "es": "olvidar",
+        "en": "to forget"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "nakushimasu",
+      "word": "なくします",
+      "kana": "なくします",
+      "meaning": {
+        "es": "perder",
+        "en": "to lose"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "haraimasu",
+      "word": "払[はら]います",
+      "kana": "はらいます",
+      "meaning": {
+        "es": "pagar",
+        "en": "to pay"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "kaeshimasu",
+      "word": "返[かえ]します",
+      "kana": "かえします",
+      "meaning": {
+        "es": "devolver",
+        "en": "to give back, to return"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "dekakemasu",
+      "word": "出[で]かけます",
+      "kana": "でかけます",
+      "meaning": {
+        "es": "salir",
+        "en": "to go out"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "nugimasu",
+      "word": "脱[ぬ]ぎます",
+      "kana": "ぬぎます",
+      "meaning": {
+        "es": "quitarse (ropa, zapatos)",
+        "en": "to take off (clothes, shoes)"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "motte-ikimasu",
+      "word": "持[も]って 行[い]きます",
+      "kana": "もっていきます",
+      "meaning": {
+        "es": "llevar (algo)",
+        "en": "to carry (something)"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "motte-kimasu",
+      "word": "持[も]って 来[き]ます",
+      "kana": "もってきます",
+      "meaning": {
+        "es": "traer (algo)",
+        "en": "to bring (something)"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "shinpai-shimasu",
+      "word": "心配[しんぱい]します",
+      "kana": "しんぱいします",
+      "meaning": {
+        "es": "preocuparse",
+        "en": "to worry"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "zangyou-shimasu",
+      "word": "残業[ざんぎょう]します",
+      "kana": "ざんぎょうします",
+      "meaning": {
+        "es": "trabajar horas extras",
+        "en": "to work overtime"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "shucchou-shimasu",
+      "word": "出張[しゅっちょう]します",
+      "kana": "しゅっちょうします",
+      "meaning": {
+        "es": "ir de viaje de trabajo",
+        "en": "to go on a business trip"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "nomimasu-kusuri",
+      "word": "飲[の]みます[薬[くすり]を〜]",
+      "kana": "のみます",
+      "meaning": {
+        "es": "tomar [medicinas]",
+        "en": "to take [medicine]"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "hairimasu-ofuro",
+      "word": "入[はい]ります[おふろに〜]",
+      "kana": "はいります",
+      "meaning": {
+        "es": "tomar [un baño]",
+        "en": "to have [a bath]"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "taisetsu",
+      "word": "大切[たいせつ][な]",
+      "kana": "たいせつ",
+      "meaning": {
+        "es": "importante",
+        "en": "important"
+      },
+      "type": "adjective-na"
+    },
+    {
+      "id": "daijoubu",
+      "word": "大丈夫[だいじょうぶ][な]",
+      "kana": "だいじょうぶ",
+      "meaning": {
+        "es": "estar bien, sin problemas",
+        "en": "to be fine, all right"
+      },
+      "type": "adjective-na"
+    },
+    {
+      "id": "abunai",
+      "word": "危[あぶ]ない",
+      "kana": "あぶない",
+      "meaning": {
+        "es": "peligroso",
+        "en": "dangerous"
+      },
+      "type": "adjective-i"
+    },
+    {
+      "id": "kinen",
+      "word": "禁煙[きんえん]",
+      "kana": "きんえん",
+      "meaning": {
+        "es": "prohibido fumar",
+        "en": "no smoking"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "hokenshou",
+      "word": "[健康[けんこう]]保険証[ほけんしょう]",
+      "kana": "けんこうほけんしょう",
+      "meaning": {
+        "es": "tarjeta del seguro [de salud]",
+        "en": "[health] insurance card"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "netsu",
+      "word": "熱[ねつ]",
+      "kana": "ねつ",
+      "meaning": {
+        "es": "fiebre",
+        "en": "fever"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "byouki",
+      "word": "病気[びょうき]",
+      "kana": "びょうき",
+      "meaning": {
+        "es": "enfermedad",
+        "en": "illness"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kusuri",
+      "word": "薬[くすり]",
+      "kana": "くすり",
+      "meaning": {
+        "es": "medicina",
+        "en": "medicine"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "ofuro",
+      "word": "[お]ふろ",
+      "kana": "おふろ",
+      "meaning": {
+        "es": "baño",
+        "en": "bath"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "uwagi",
+      "word": "上着[うわぎ]",
+      "kana": "うわぎ",
+      "meaning": {
+        "es": "chaqueta",
+        "en": "jacket"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "shitagi",
+      "word": "下着[したぎ]",
+      "kana": "したぎ",
+      "meaning": {
+        "es": "ropa interior",
+        "en": "underwear"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "ni-san-nichi",
+      "word": "2、3日[にち]",
+      "kana": "にさんにち",
+      "meaning": {
+        "es": "unos días",
+        "en": "a few days"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "ni-san",
+      "word": "2、3〜",
+      "kana": "にさん",
+      "meaning": {
+        "es": "unos ~, dos o tres ~",
+        "en": "a few ~, two or three ~"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "madeni",
+      "word": "〜までに",
+      "kana": "までに",
+      "meaning": {
+        "es": "antes de ~, para ~ (límite)",
+        "en": "before ~, by ~ (deadline)"
+      },
+      "type": "particle"
+    },
+    {
+      "id": "desukara",
+      "word": "ですから",
+      "kana": "ですから",
+      "meaning": {
+        "es": "por eso, entonces",
+        "en": "so, therefore"
+      },
+      "type": "conjunction"
+    },
+    {
+      "id": "dou-shimashita-ka",
+      "word": "どうしましたか",
+      "kana": "どうしましたか",
+      "meaning": {
+        "es": "¿qué le pasa?",
+        "en": "what's the matter?"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "nodo",
+      "word": "のど",
+      "kana": "のど",
+      "meaning": {
+        "es": "garganta",
+        "en": "throat"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "itai",
+      "word": "[〜が] 痛[いた]いです",
+      "kana": "いたいです",
+      "meaning": {
+        "es": "me duele [~]",
+        "en": "my [~] hurts"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "kaze",
+      "word": "かぜ",
+      "kana": "かぜ",
+      "meaning": {
+        "es": "resfriado, catarro",
+        "en": "a cold"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "sorekara-ademas",
+      "word": "それから",
+      "kana": "それから",
+      "meaning": {
+        "es": "y, además",
+        "en": "and, besides"
+      },
+      "type": "conjunction"
+    },
+    {
+      "id": "odaijini",
+      "word": "お 大事[だいじ]に",
+      "kana": "おだいじに",
+      "meaning": {
+        "es": "que se mejore",
+        "en": "get well soon"
+      },
+      "type": "expression"
+    }
+  ]
+}

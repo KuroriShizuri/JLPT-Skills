@@ -1,0 +1,49 @@
+{
+  "character": "動",
+  "level": "n5",
+  "meanings": {
+    "es": ["moverse"],
+    "en": ["to move"]
+  },
+  "onyomi": ["ドウ"],
+  "kunyomi": ["うご.く"],
+  "strokes": 11,
+  "examples": [
+    {
+      "word": "動[うご]く",
+      "meaning": {
+        "es": "moverse",
+        "en": "to move"
+      }
+    },
+    {
+      "word": "動物[どうぶつ]",
+      "meaning": {
+        "es": "animal",
+        "en": "animal"
+      }
+    },
+    {
+      "word": "運動[うんどう]",
+      "meaning": {
+        "es": "ejercicio",
+        "en": "exercise"
+      }
+    },
+    {
+      "word": "活動[かつどう]",
+      "meaning": {
+        "es": "actividad",
+        "en": "activity"
+      }
+    },
+    {
+      "word": "感動[かんどう]",
+      "meaning": {
+        "es": "emoción",
+        "en": "emotion"
+      }
+    }
+  ],
+  "similar": ["重"]
+}

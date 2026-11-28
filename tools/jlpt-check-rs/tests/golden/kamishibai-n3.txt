@@ -1,0 +1,21 @@
+=== metrik.py (jlpt v2.0) — target: N3 (kanji ~610, kosakata ~3.750) ===
+karakter total: 23847
+kalimat: 638
+panjang kalimat rata-rata: 28.8 karakter
+panjang kalimat simpangan baku: 36.3
+kalimat panjang (>60 karakter): 105 (16.5%)
+kalimat pendek (<15 karakter): 325 (50.9%)
+rasio kanji: 17.4% (kanji 1149 / kana+kanji 6618)
+私は: 1 (0.04 per 1000 karakter)
+penghubung formal: 4 (0.01 per paragraf)
+partikel akhir kalimat (ね/よ/かな/さ/な): 49 {'ね': 16, 'よ': 17, 'かな': 1, 'さ': 6, 'な': 9}
+
+--- pola N2+ terdeteksi (target: 0) ---
+  1x N2: 〜てたまらない -> とても + predikat aslinya (暑くてたまらない -> とても暑い; 会いたくてたまらない -> とても会いたい)
+  1x N2: 〜に決まっている -> 〜はずだ / きっと〜
+  1x lisan/slang, di luar JLPT: 〜させん (ん-negation, mis. 逃がさん) -> 〜させない
+  2x lisan/slang, di luar JLPT: 〜さねえ (ねえ-contraction, mis. 逃がさねえ) -> 〜さない
+total temuan di atas N3: 5
+
+Catatan: semua angka di atas adalah diagnostik tanpa ambang lolos/gagal.
+Keputusan akhir ada di tangan pembaca (lihat SKILL.md Langkah 5-6).

@@ -1,0 +1,50 @@
+{
+  "character": "右",
+  "level": "n5",
+  "lesson": 10,
+  "meanings": {
+    "es": ["derecha"],
+    "en": ["right"]
+  },
+  "onyomi": ["ウ", "ユウ"],
+  "kunyomi": ["みぎ"],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "右[みぎ]",
+      "meaning": {
+        "es": "derecha",
+        "en": "right"
+      }
+    },
+    {
+      "word": "右手[みぎて]",
+      "meaning": {
+        "es": "mano derecha",
+        "en": "right hand"
+      }
+    },
+    {
+      "word": "右折[うせつ]",
+      "meaning": {
+        "es": "giro a la derecha",
+        "en": "right turn"
+      }
+    },
+    {
+      "word": "右翼[うよく]",
+      "meaning": {
+        "es": "derecha (política)",
+        "en": "the right (politics)"
+      }
+    },
+    {
+      "word": "左右[さゆう]",
+      "meaning": {
+        "es": "izquierda y derecha",
+        "en": "left and right"
+      }
+    }
+  ],
+  "similar": ["石", "若"]
+}

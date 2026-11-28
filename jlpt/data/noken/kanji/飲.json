@@ -1,0 +1,57 @@
+{
+  "character": "飲",
+  "level": "n5",
+  "lesson": 6,
+  "meanings": {
+    "es": ["beber"],
+    "en": ["to drink"]
+  },
+  "onyomi": ["イン"],
+  "kunyomi": ["の.む"],
+  "strokes": 12,
+  "examples": [
+    {
+      "word": "飲[の]みます",
+      "meaning": {
+        "es": "beber",
+        "en": "to drink"
+      }
+    },
+    {
+      "word": "飲[の]み 物[もの]",
+      "meaning": {
+        "es": "bebida",
+        "en": "drink"
+      }
+    },
+    {
+      "word": "飲[の]む",
+      "meaning": {
+        "es": "beber",
+        "en": "to drink"
+      }
+    },
+    {
+      "word": "飲酒[いんしゅ]",
+      "meaning": {
+        "es": "consumo de alcohol",
+        "en": "drinking alcohol"
+      }
+    },
+    {
+      "word": "飲料[いんりょう]",
+      "meaning": {
+        "es": "bebida",
+        "en": "drink"
+      }
+    },
+    {
+      "word": "飲食[いんしょく]",
+      "meaning": {
+        "es": "comida y bebida",
+        "en": "food and drink"
+      }
+    }
+  ],
+  "similar": ["食"]
+}

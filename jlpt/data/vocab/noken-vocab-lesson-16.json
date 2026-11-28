@@ -1,0 +1,526 @@
+{
+  "level": "n5",
+  "lesson": 16,
+  "words": [
+    {
+      "id": "norimasu",
+      "word": "乗[の]ります[電車[でんしゃ]に〜]",
+      "kana": "のります",
+      "meaning": {
+        "es": "subir [al tren]",
+        "en": "to get on [the train]"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "orimasu",
+      "word": "降[お]ります[電車[でんしゃ]を〜]",
+      "kana": "おります",
+      "meaning": {
+        "es": "bajar [del tren]",
+        "en": "to get off [the train]"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "norikaemasu",
+      "word": "乗[の]り 換[か]えます",
+      "kana": "のりかえます",
+      "meaning": {
+        "es": "hacer transbordo",
+        "en": "to change (trains)"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "abimasu",
+      "word": "浴[あ]びます[シャワーを〜]",
+      "kana": "あびます",
+      "meaning": {
+        "es": "tomar [una ducha]",
+        "en": "to have [a shower]"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "iremasu",
+      "word": "入[い]れます",
+      "kana": "いれます",
+      "meaning": {
+        "es": "meter, introducir",
+        "en": "to put in, to insert"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "dashimasu",
+      "word": "出[だ]します",
+      "kana": "だします",
+      "meaning": {
+        "es": "sacar, entregar, enviar",
+        "en": "to take out, to hand in, to send"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "oroshimasu",
+      "word": "下[お]ろします[お 金[かね]を〜]",
+      "kana": "おろします",
+      "meaning": {
+        "es": "retirar [dinero del banco]",
+        "en": "to withdraw [money from the bank]"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "hairimasu-uni",
+      "word": "入[はい]ります[大学[だいがく]に〜]",
+      "kana": "はいります",
+      "meaning": {
+        "es": "ingresar [en la universidad]",
+        "en": "to enter [university]"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "demasu-uni",
+      "word": "出[で]ます[大学[だいがく]を〜]",
+      "kana": "でます",
+      "meaning": {
+        "es": "graduarse [de la universidad]",
+        "en": "to graduate [from university]"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "oshimasu",
+      "word": "押[お]します",
+      "kana": "おします",
+      "meaning": {
+        "es": "presionar, empujar",
+        "en": "to press, to push"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "nomimasu-alcohol",
+      "word": "飲[の]みます",
+      "kana": "のみます",
+      "meaning": {
+        "es": "beber alcohol",
+        "en": "to drink alcohol"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "hajimemasu",
+      "word": "始[はじ]めます",
+      "kana": "はじめます",
+      "meaning": {
+        "es": "empezar, iniciar",
+        "en": "to begin, to start"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "kengaku-shimasu",
+      "word": "見学[けんがく]します",
+      "kana": "けんがくします",
+      "meaning": {
+        "es": "visitar (para aprender)",
+        "en": "to visit (to learn)"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "denwa-shimasu",
+      "word": "電話[でんわ]します",
+      "kana": "でんわします",
+      "meaning": {
+        "es": "llamar por teléfono",
+        "en": "to phone"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "wakai",
+      "word": "若[わか]い",
+      "kana": "わかい",
+      "meaning": {
+        "es": "joven",
+        "en": "young"
+      },
+      "type": "adjective-i"
+    },
+    {
+      "id": "nagai",
+      "word": "長[なが]い",
+      "kana": "ながい",
+      "meaning": {
+        "es": "largo",
+        "en": "long"
+      },
+      "type": "adjective-i"
+    },
+    {
+      "id": "mijikai",
+      "word": "短[みじか]い",
+      "kana": "みじかい",
+      "meaning": {
+        "es": "corto",
+        "en": "short"
+      },
+      "type": "adjective-i"
+    },
+    {
+      "id": "akarui",
+      "word": "明[あか]るい",
+      "kana": "あかるい",
+      "meaning": {
+        "es": "claro, luminoso",
+        "en": "bright, light"
+      },
+      "type": "adjective-i"
+    },
+    {
+      "id": "kurai",
+      "word": "暗[くら]い",
+      "kana": "くらい",
+      "meaning": {
+        "es": "oscuro",
+        "en": "dark"
+      },
+      "type": "adjective-i"
+    },
+    {
+      "id": "karada",
+      "word": "体[からだ]",
+      "kana": "からだ",
+      "meaning": {
+        "es": "cuerpo",
+        "en": "body"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "atama",
+      "word": "頭[あたま]",
+      "kana": "あたま",
+      "meaning": {
+        "es": "cabeza",
+        "en": "head"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kami",
+      "word": "髪[かみ]",
+      "kana": "かみ",
+      "meaning": {
+        "es": "cabello",
+        "en": "hair"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kao",
+      "word": "顔[かお]",
+      "kana": "かお",
+      "meaning": {
+        "es": "cara",
+        "en": "face"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "me",
+      "word": "目[め]",
+      "kana": "め",
+      "meaning": {
+        "es": "ojo(s)",
+        "en": "eye(s)"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "mimi",
+      "word": "耳[みみ]",
+      "kana": "みみ",
+      "meaning": {
+        "es": "oreja(s)",
+        "en": "ear(s)"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "hana-nariz",
+      "word": "鼻[はな]",
+      "kana": "はな",
+      "meaning": {
+        "es": "nariz",
+        "en": "nose"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kuchi",
+      "word": "口[くち]",
+      "kana": "くち",
+      "meaning": {
+        "es": "boca",
+        "en": "mouth"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "ha",
+      "word": "歯[は]",
+      "kana": "は",
+      "meaning": {
+        "es": "diente(s)",
+        "en": "tooth, teeth"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "onaka",
+      "word": "おなか",
+      "kana": "おなか",
+      "meaning": {
+        "es": "estómago",
+        "en": "stomach"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "ashi",
+      "word": "足[あし]",
+      "kana": "あし",
+      "meaning": {
+        "es": "pierna(s), pie(s)",
+        "en": "leg(s), foot (feet)"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "se",
+      "word": "背[せ]",
+      "kana": "せ",
+      "meaning": {
+        "es": "estatura",
+        "en": "height"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "saabisu",
+      "word": "サービス",
+      "kana": "サービス",
+      "meaning": {
+        "es": "servicio",
+        "en": "service"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "jogingu",
+      "word": "ジョギング",
+      "kana": "ジョギング",
+      "meaning": {
+        "es": "jogging",
+        "en": "jogging"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "shawaa",
+      "word": "シャワー",
+      "kana": "シャワー",
+      "meaning": {
+        "es": "ducha",
+        "en": "shower"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "midori",
+      "word": "緑[みどり]",
+      "kana": "みどり",
+      "meaning": {
+        "es": "verde, zona verde",
+        "en": "green, green space"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "otera",
+      "word": "[お]寺[てら]",
+      "kana": "おてら",
+      "meaning": {
+        "es": "templo budista",
+        "en": "Buddhist temple"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "jinja",
+      "word": "神社[じんじゃ]",
+      "kana": "じんじゃ",
+      "meaning": {
+        "es": "santuario sintoísta",
+        "en": "Shinto shrine"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "ban-numero",
+      "word": "〜番[ばん]",
+      "kana": "ばん",
+      "meaning": {
+        "es": "número ~",
+        "en": "number ~"
+      },
+      "type": "counter"
+    },
+    {
+      "id": "douyatte",
+      "word": "どうやって",
+      "kana": "どうやって",
+      "meaning": {
+        "es": "cómo, de qué manera",
+        "en": "how, in what way"
+      },
+      "type": "interrogative"
+    },
+    {
+      "id": "dono",
+      "word": "どの〜",
+      "kana": "どの",
+      "meaning": {
+        "es": "cuál ~ (entre 3+)",
+        "en": "which ~ (of three or more)"
+      },
+      "type": "interrogative"
+    },
+    {
+      "id": "dore",
+      "word": "どれ",
+      "kana": "どれ",
+      "meaning": {
+        "es": "cuál (entre 3+)",
+        "en": "which one (of three or more)"
+      },
+      "type": "interrogative"
+    },
+    {
+      "id": "sugoi-desu-ne",
+      "word": "すごいですね",
+      "kana": "すごいですね",
+      "meaning": {
+        "es": "¡increíble! ¡qué bien!",
+        "en": "amazing! how great!"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "madamada",
+      "word": "[いいえ、]まだまだです",
+      "kana": "まだまだです",
+      "meaning": {
+        "es": "todavía me falta mucho",
+        "en": "I still have a long way to go"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "ohikidashi",
+      "word": "お 引[ひ]き 出[だ]しですか",
+      "kana": "おひきだしですか",
+      "meaning": {
+        "es": "¿va a retirar dinero?",
+        "en": "are you withdrawing money?"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "mazu",
+      "word": "まず",
+      "kana": "まず",
+      "meaning": {
+        "es": "primero",
+        "en": "first"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "tsugini",
+      "word": "次[つぎ]に",
+      "kana": "つぎに",
+      "meaning": {
+        "es": "a continuación",
+        "en": "next, after that"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "kyasshukaado",
+      "word": "キャッシュカード",
+      "kana": "キャッシュカード",
+      "meaning": {
+        "es": "tarjeta bancaria",
+        "en": "bank card"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "anshoubangou",
+      "word": "暗証番号[あんしょうばんごう]",
+      "kana": "あんしょうばんごう",
+      "meaning": {
+        "es": "código PIN, contraseña",
+        "en": "PIN, password"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kingaku",
+      "word": "金額[きんがく]",
+      "kana": "きんがく",
+      "meaning": {
+        "es": "importe, suma de dinero",
+        "en": "amount, sum of money"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kakunin",
+      "word": "確認[かくにん]",
+      "kana": "かくにん",
+      "meaning": {
+        "es": "confirmación",
+        "en": "confirmation"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "botan",
+      "word": "ボタン",
+      "kana": "ボタン",
+      "meaning": {
+        "es": "botón",
+        "en": "button"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "yukimatsuri",
+      "word": "雪祭[ゆきまつ]り",
+      "kana": "ゆきまつり",
+      "meaning": {
+        "es": "Festival de Nieve (Sapporo)",
+        "en": "Snow Festival (Sapporo)"
+      },
+      "type": "noun"
+    }
+  ]
+}

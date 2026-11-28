@@ -1,0 +1,908 @@
+[
+  {
+    "id": "n1-m1-001",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "彼は褒められても、「まだまだです」と<<謙遜>>するばかりだった。",
+    "options": [
+      "けんそん",
+      "けんすん",
+      "けんぞん",
+      "けいそん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他即使受到夸奖，也只是谦虚地说“还差得远”。",
+      "en": "Even when praised, he only modestly said, \"I've a long way to go.\""
+    },
+    "why": {
+      "zh": "「謙遜」（谦虚）读「けんそん」，「謙」读「けん」，「遜」读清音「そん」。",
+      "en": "「謙遜」 (modesty) is けんそん: 「謙」 is けん, 「遜」 is unvoiced そん."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「遜」读「そん」，不读「すん」。",
+        "en": "「遜」 is そん, not すん."
+      },
+      {
+        "zh": "「遜」读清音「そん」，在这个词里不浊化。",
+        "en": "「遜」 stays unvoiced そん here."
+      },
+      {
+        "zh": "「謙」读「けん」，不是长音「けい」。",
+        "en": "「謙」 is けん, not the long けい."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-002",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "巧妙な話術で高齢者を<<欺く>>詐欺の手口が、後を絶たない。",
+    "options": [
+      "あざとく",
+      "そむく",
+      "あざむく",
+      "あばく"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "用巧妙的话术欺骗老年人的诈骗手法层出不穷。",
+      "en": "Scams that deceive elderly people with clever talk keep cropping up."
+    },
+    "why": {
+      "zh": "「欺く」（欺骗）读「あざむく」，和「詐欺（さぎ）」的「欺」是同一个字。",
+      "en": "「欺く」 (to deceive) is あざむく — the same kanji as in 「詐欺」."
+    },
+    "wrong": [
+      {
+        "zh": "「あざとく」是形容词「あざとい」（耍小聪明的）的连用形，不是「欺く」的读法。",
+        "en": "あざとく is the adverbial form of the adjective あざとい (crafty), not a reading of 「欺く」."
+      },
+      {
+        "zh": "「そむく」是「背く」（违背）的读法。",
+        "en": "そむく is 「背く」 (to go against)."
+      },
+      null,
+      {
+        "zh": "「あばく」是「暴く」（揭露）的读法，字和意思都不同。",
+        "en": "あばく is 「暴く」 (to expose) — a different kanji and meaning."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-003",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "祖父は機械に<<疎く>>、携帯電話の操作も家族に頼りきりだ。",
+    "options": [
+      "うすく",
+      "うとく",
+      "そく",
+      "おろく"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "祖父不懂机器，连手机的操作都完全依赖家人。",
+      "en": "My grandfather knows little about machines and relies entirely on the family even to work his mobile phone."
+    },
+    "why": {
+      "zh": "「疎い」（不熟悉、不精通）读「うとい」，连用形「うとく」。",
+      "en": "「疎い」 (unfamiliar with) is うとい; its く form is うとく."
+    },
+    "wrong": [
+      {
+        "zh": "「うすく」是「薄い」的读法，不是「疎」。",
+        "en": "うすく is 「薄い」, not 「疎」."
+      },
+      null,
+      {
+        "zh": "「疎」的音读是「そ」（如「過疎」），作形容词时用训读「うとい」。",
+        "en": "「疎」 is そ in compounds like 「過疎」, but the adjective is the kun reading うとい."
+      },
+      {
+        "zh": "「疎か（おろそか）」也用「疎」字，但「疎い」读「うとい」，没有「おろい」这个词。",
+        "en": "「疎」 also appears in 「疎か」 (おろそか), but 「疎い」 is うとい; おろい isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-004",
+    "type": "kanji",
+    "difficulty": 3,
+    "stem": "記念式典の参加者には、記録集が無料で<<頒布>>される。",
+    "options": [
+      "ぶんぷ",
+      "はんふ",
+      "ばんぷ",
+      "はんぷ"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "纪念典礼的参加者将免费获得一本纪念文集。",
+      "en": "Participants in the commemorative ceremony will be given a free copy of the record book."
+    },
+    "why": {
+      "zh": "「頒布」（分发、散发）读「はんぷ」，「布」在拨音「ん」后变成半浊音「ぷ」。",
+      "en": "「頒布」 (distribution) is はんぷ: 「布」 becomes ぷ after ん."
+    },
+    "wrong": [
+      {
+        "zh": "「ぶんぷ」是「分布」（分布），字形和意思都不同。",
+        "en": "ぶんぷ is 「分布」 (distribution, as of species) — a different word."
+      },
+      {
+        "zh": "「布」在「ん」后读「ぷ」，不读清音「ふ」。",
+        "en": "After ん, 「布」 is ぷ, not ふ."
+      },
+      {
+        "zh": "「頒」读清音「はん」，不浊化。",
+        "en": "「頒」 is unvoiced はん, not ばん."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-m1-005",
+    "type": "kanji",
+    "difficulty": 3,
+    "stem": "この地域の人口は、ここ数十年で<<漸次>>減少してきた。",
+    "options": [
+      "ぜんじ",
+      "ざんじ",
+      "せんじ",
+      "ぜんし"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这个地区的人口在近几十年里逐渐减少。",
+      "en": "The population of this area has gradually declined over the past few decades."
+    },
+    "why": {
+      "zh": "「漸次」（逐渐）读「ぜんじ」，「漸」读浊音「ぜん」，「次」读「じ」。",
+      "en": "「漸次」 (gradually) is ぜんじ: 「漸」 is the voiced ぜん, 「次」 is じ."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ざんじ」是「暫時」（暂时），字形相似但意思不同。",
+        "en": "ざんじ is 「暫時」 (for a while) — a look-alike with a different meaning."
+      },
+      {
+        "zh": "「漸」读浊音「ぜん」，不读清音「せん」。",
+        "en": "「漸」 is voiced ぜん, not せん."
+      },
+      {
+        "zh": "「次」在这里读浊音「じ」，不读「し」。",
+        "en": "「次」 here is voiced じ, not し."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-006",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "政府は、長引く物価高が家計に与える影響を<<憂慮>>している。",
+    "options": [
+      "ゆうりょう",
+      "ようりょ",
+      "ゆりょ",
+      "ゆうりょ"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "政府对持续的物价高涨给家庭经济带来的影响感到忧虑。",
+      "en": "The government is concerned about the effect of persistently high prices on household budgets."
+    },
+    "why": {
+      "zh": "「憂慮」（忧虑）读「ゆうりょ」，「慮」读短音「りょ」。",
+      "en": "「憂慮」 (concern) is ゆうりょ; 「慮」 is the short りょ."
+    },
+    "wrong": [
+      {
+        "zh": "「慮」读短音「りょ」，不是长音；「ゆうりょう」是「有料・優良」等词。",
+        "en": "「慮」 is short りょ; ゆうりょう is 「有料」「優良」 and the like."
+      },
+      {
+        "zh": "「憂」读「ゆう」，不读「よう」。",
+        "en": "「憂」 is ゆう, not よう."
+      },
+      {
+        "zh": "「憂」是长音「ゆう」，不能读成短音「ゆ」。",
+        "en": "「憂」 is the long ゆう, not ゆ."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-m1-007",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "長年の地道な研究がようやく（　）、新しい治療法が実用化された。",
+    "options": [
+      "根を下ろし",
+      "実を結び",
+      "芽を摘み",
+      "花を添え"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "多年踏实的研究终于结出成果，新的治疗方法投入了实际应用。",
+      "en": "Years of patient research finally bore fruit, and the new treatment has been put into practical use."
+    },
+    "why": {
+      "zh": "线索：「長年の地道な研究がようやく」，后文「新しい治療法が実用化された」就是研究的成果。\n词义：「実を結ぶ」（みをむすぶ）＝结果实；比喻努力、研究取得成果，常说「努力が実を結ぶ」「長年の研究が実を結ぶ」。",
+      "en": "Clue: 「長年の地道な研究がようやく」, and the new treatment, 「新しい治療法が実用化された」, is the result.\nMeaning: 「実を結ぶ」 (みをむすぶ) is to bear fruit, i.e. effort or research paying off: 「努力が実を結ぶ」, 「長年の研究が実を結ぶ」."
+    },
+    "wrong": [
+      {
+        "zh": "「根を下ろす」是“扎根、在某地扎下根基”，不表示研究取得成果。",
+        "en": "「根を下ろす」 is to take root or settle somewhere, not to pay off."
+      },
+      null,
+      {
+        "zh": "「芽を摘む」是“把（问题、可能性）扼杀在萌芽状态”，意思相反。",
+        "en": "「芽を摘む」 is to nip something in the bud — the opposite."
+      },
+      {
+        "zh": "「花を添える」是“锦上添花、增光”，用于给活动等增添光彩，不表示研究有成果。",
+        "en": "「花を添える」 is to add lustre to an occasion, not to bear fruit."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-008",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "彼の説明は肝心な点が（　）で、何度聞いても結局何が言いたいのか分からない。",
+    "options": [
+      "明瞭",
+      "緻密",
+      "曖昧",
+      "簡素"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "他的说明关键之处含糊不清，听了好几遍也不明白他到底想说什么。",
+      "en": "The key points of his explanation are vague, so no matter how often I hear it I can't tell what he's getting at."
+    },
+    "why": {
+      "zh": "线索：「肝心な点が（　）」「何度聞いても結局何が言いたいのか分からない」，要点含糊，所以听不懂。\n词义：「曖昧」（あいまい）＝含糊、模棱两可，常说「曖昧な返事」「記憶が曖昧だ」；反义是「明瞭」（めいりょう）。",
+      "en": "Clue: 「肝心な点が（　）」, 「何度聞いても結局何が言いたいのか分からない」 — the key points are vague, so it can't be followed.\nMeaning: 「曖昧」 (あいまい) is vague, ambiguous: 「曖昧な返事」, 「記憶が曖昧だ」. Its opposite is 「明瞭」 (めいりょう)."
+    },
+    "wrong": [
+      {
+        "zh": "「明瞭」是“清楚明了”，和“听不懂”矛盾。",
+        "en": "「明瞭」 means clear, which contradicts not understanding."
+      },
+      {
+        "zh": "「緻密」是“缜密、细致”，是褒义，不是听不懂的原因。",
+        "en": "「緻密」 means meticulous — a virtue, not a reason for confusion."
+      },
+      null,
+      {
+        "zh": "「簡素」是“简朴、朴素”，用于生活、仪式、设计，不形容说明的要点。",
+        "en": "「簡素」 is plain or simple (a lifestyle, a ceremony), not a word for an explanation's points."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-009",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "両者の主張には依然として大きな（　）があり、合意にはまだ時間がかかりそうだ。",
+    "options": [
+      "隔たり",
+      "面持ち",
+      "手応え",
+      "拠り所"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "双方的主张仍然存在很大分歧，看来达成一致还需要时间。",
+      "en": "There is still a wide gap between the two sides' positions, so an agreement looks some way off."
+    },
+    "why": {
+      "zh": "线索：「両者の主張には」「大きな（　）があり」「合意にはまだ時間がかかりそうだ」，双方主张差距大。\n词义：「隔たり」（へだたり）＝距离、差距；意见、感情上的分歧、隔阂，常说「意見の隔たり」「隔たりを埋める」。",
+      "en": "Clue: 「両者の主張には」, 「大きな（　）があり」, 「合意にはまだ時間がかかりそうだ」 — the positions are far apart.\nMeaning: 「隔たり」 (へだたり) is distance, a gap; between views or feelings, a divide: 「意見の隔たり」, 「隔たりを埋める」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「面持ち」是“神情、表情”（「緊張した面持ち」），不用于主张。",
+        "en": "「面持ち」 is a facial expression (「緊張した面持ち」), not something positions have."
+      },
+      {
+        "zh": "「手応え」是“（做事时感到的）反应、把握”，“主张有很大把握”和后文接不上。",
+        "en": "「手応え」 is a sense of response or progress; it doesn't explain why agreement is far off."
+      },
+      {
+        "zh": "「拠り所」是“依据、精神支柱”，“主张有很大依据”和“难以达成一致”不构成因果。",
+        "en": "「拠り所」 is a basis or support; it doesn't explain the delay in agreement."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-010",
+    "type": "bunmyaku",
+    "difficulty": 3,
+    "stem": "事故の原因については、現在（　）調査を進めているところでございます。",
+    "options": [
+      "一向に",
+      "一概に",
+      "断じて",
+      "鋭意"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "关于事故原因，目前正在全力调查中。",
+      "en": "We are currently doing our utmost to investigate the cause of the accident."
+    },
+    "why": {
+      "zh": "线索：「現在（　）調査を進めている」「ございます」，正式场合表态正在全力调查，且是肯定句。\n词义：「鋭意」（えいい）＝专心致志、全力以赴，多用于正式表态、修饰动作，常说「鋭意努力する」「鋭意取り組む」。",
+      "en": "Clue: 「現在（　）調査を進めている」, 「ございます」 — a formal statement that the inquiry is under way in earnest, and the sentence is affirmative.\nMeaning: 「鋭意」 (えいい) is wholeheartedly, with all one's effort, mostly in formal statements about an action: 「鋭意努力する」, 「鋭意取り組む」."
+    },
+    "wrong": [
+      {
+        "zh": "「一向に」后面要接否定（「一向に進まない」），这里是肯定句。",
+        "en": "「一向に」 needs a negative (「一向に進まない」); this sentence is affirmative."
+      },
+      {
+        "zh": "「一概に」后面要接「〜とは言えない」等否定，这里不通。",
+        "en": "「一概に」 goes with a negative like 「〜とは言えない」; it doesn't fit here."
+      },
+      {
+        "zh": "「断じて」多接否定表示“绝不”（「断じて許さない」），不修饰「調査を進める」。",
+        "en": "「断じて」 usually means \"absolutely not\" (「断じて許さない」); it doesn't modify carrying out an investigation."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-m1-011",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "従来の方法では効果が上がらなかったため、今回はまったく異なる（　）で問題の解決に取り組むことにした。",
+    "options": [
+      "キャパシティ",
+      "アプローチ",
+      "インフラ",
+      "ニュアンス"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "由于以往的方法没有效果，这次决定用完全不同的思路来解决问题。",
+      "en": "Since the usual methods hadn't worked, this time we decided to tackle the problem with a completely different approach."
+    },
+    "why": {
+      "zh": "线索：「従来の方法では効果が上がらなかった」「まったく異なる（　）で…取り組む」，换一种着手的方法、思路。\n词义：「アプローチ」＝研究、解决问题的方法、切入角度，也指接近对方，常说「別のアプローチ」「新しいアプローチを試みる」。",
+      "en": "Clue: 「従来の方法では効果が上がらなかった」, 「まったく異なる（　）で…取り組む」 — a different way into the problem.\nMeaning: 「アプローチ」 is an approach, a way of tackling a problem or study; it can also mean approaching someone: 「別のアプローチ」, 「新しいアプローチを試みる」."
+    },
+    "wrong": [
+      {
+        "zh": "「キャパシティ」是“容量、能力”，不能说「異なるキャパシティで取り組む」。",
+        "en": "「キャパシティ」 is capacity; 「異なるキャパシティで取り組む」 isn't said."
+      },
+      null,
+      {
+        "zh": "「インフラ」是“基础设施”，不是解决问题的方法。",
+        "en": "「インフラ」 is infrastructure, not a way of solving a problem."
+      },
+      {
+        "zh": "「ニュアンス」是“细微的语感、差别”，不能用来“着手解决问题”。",
+        "en": "「ニュアンス」 is a shade of meaning; you can't tackle a problem with one."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-012",
+    "type": "bunmyaku",
+    "difficulty": 3,
+    "stem": "周りの誰もが慌てふためく中、彼だけは（　）として落ち着き払っていた。",
+    "options": [
+      "泰然",
+      "漫然",
+      "歴然",
+      "騒然"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "周围所有人都惊慌失措，只有他泰然自若，镇定得很。",
+      "en": "While everyone around him panicked, he alone stayed perfectly composed."
+    },
+    "why": {
+      "zh": "线索：「周りの誰もが慌てふためく中、彼だけは」「として落ち着き払っていた」，与周围的慌乱相对，他很镇定。\n词义：「泰然」（たいぜん）＝镇定自若、不为所动，多用「泰然として」「泰然とした態度」，也说四字词「泰然自若」（たいぜんじじゃく）。",
+      "en": "Clue: 「周りの誰もが慌てふためく中、彼だけは」, 「として落ち着き払っていた」 — calm against everyone else's panic.\nMeaning: 「泰然」 (たいぜん) is calm and unshaken, mostly as 「泰然として」 or 「泰然とした態度」; also the four-character 「泰然自若」 (たいぜんじじゃく)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「漫然」是“漫不经心、漫无目的”，是贬义，不表示镇定。",
+        "en": "「漫然」 is aimless or absent-minded, not composed."
+      },
+      {
+        "zh": "「歴然」是“（差距、证据）明显”，不形容人的态度。",
+        "en": "「歴然」 describes something obvious (a difference, evidence), not a person's manner."
+      },
+      {
+        "zh": "「騒然」是“乱哄哄”，正是周围人的样子，和「落ち着き払う」矛盾。",
+        "en": "「騒然」 means in uproar — like everyone else, the opposite of 「落ち着き払う」."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-013",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "上司の不正を見て見ぬふりはできないと考え、彼はついに内部告発に（　）。",
+    "options": [
+      "踏みとどまった",
+      "踏みにじった",
+      "踏み切った",
+      "踏み外した"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "他认为不能对上司的违规行为视而不见，终于下决心进行了内部举报。",
+      "en": "Feeling he couldn't turn a blind eye to his boss's wrongdoing, he finally went ahead and blew the whistle."
+    },
+    "why": {
+      "zh": "线索：「見て見ぬふりはできないと考え」「ついに内部告発に（　）」，犹豫之后终于下决心行动。\n词义：「踏み切る」（ふみきる）＝起跳；比喻下定决心去做，用「〜に踏み切る」，常说「値上げに踏み切る」「結婚に踏み切る」。",
+      "en": "Clue: 「見て見ぬふりはできないと考え」, 「ついに内部告発に（　）」 — finally deciding to act.\nMeaning: 「踏み切る」 (ふみきる) is to take off for a jump, figuratively to go ahead with a decision, as 「〜に踏み切る」: 「値上げに踏み切る」, 「結婚に踏み切る」."
+    },
+    "wrong": [
+      {
+        "zh": "「踏みとどまる」是“忍住不做、坚守”，和“不能视而不见”的决心相反。",
+        "en": "「踏みとどまる」 is to hold back, the opposite of his resolve."
+      },
+      {
+        "zh": "「踏みにじる」是“践踏（感情、权利）”，不能接「内部告発に」。",
+        "en": "「踏みにじる」 is to trample on feelings or rights; it doesn't take 「内部告発に」."
+      },
+      null,
+      {
+        "zh": "「踏み外す」是“踩空、（人生）走上歧路”，不说「内部告発に踏み外す」。",
+        "en": "「踏み外す」 is to miss your footing or go astray; 「内部告発に踏み外す」 isn't said."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-014",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "連日同じような問い合わせが続き、担当者は<<辟易していた>>。",
+    "options": [
+      "感心していた",
+      "腹を立てていた",
+      "戸惑っていた",
+      "うんざりしていた"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "连日来不断有同样的咨询，负责人已经烦透了。",
+      "en": "With the same kind of inquiry coming in day after day, the person in charge was fed up."
+    },
+    "why": {
+      "zh": "线索：划线的「辟易していた」，连日来同样的询问，让负责人烦透了、吃不消，对应「うんざりしていた」。\n词义：「辟易」（へきえき）＝对反复、过多的事厌烦、招架不住，常说「〜に辟易する」「自慢話に辟易する」；「うんざり」＝腻烦。",
+      "en": "Clue: the underlined 「辟易していた」 — the same inquiries day after day wore him out — matches 「うんざりしていた」.\nMeaning: 「辟易」 (へきえき) is being fed up with something repeated or excessive: 「〜に辟易する」, 「自慢話に辟易する」. 「うんざり」 is being sick of it."
+    },
+    "wrong": [
+      {
+        "zh": "「感心する」是佩服，与厌烦无关。",
+        "en": "「感心する」 is being impressed."
+      },
+      {
+        "zh": "「腹を立てる」是生气，「辟易」是腻烦、吃不消，不一定发火。",
+        "en": "「腹を立てる」 is anger; 「辟易」 is weariness, not necessarily anger."
+      },
+      {
+        "zh": "「戸惑う」是不知所措，同样的询问反复来，不会让人困惑，而是让人厌烦。",
+        "en": "「戸惑う」 is bewilderment; the same repeated enquiries tire you rather than confuse you."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-m1-015",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "開館初日、会場には<<おびただしい>>数の人が詰めかけた。",
+    "options": [
+      "予想外の",
+      "膨大な",
+      "まとまった",
+      "一定の"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "开馆第一天，会场涌来了大量的人。",
+      "en": "On opening day an enormous crowd packed the venue."
+    },
+    "why": {
+      "zh": "线索：划线的「おびただしい数の人」，开馆首日涌来的人数极多，对应「膨大な」。\n词义：「おびただしい」＝数量、程度极多，常说「おびただしい数」「おびただしい量」；「膨大」（ぼうだい）＝庞大，常说「膨大な数」「膨大な資料」。",
+      "en": "Clue: the underlined 「おびただしい数の人」 — a huge crowd on opening day — matches 「膨大な」.\nMeaning: 「おびただしい」 is enormous in number or amount: 「おびただしい数」, 「おびただしい量」. 「膨大」 (ぼうだい) is vast: 「膨大な数」, 「膨大な資料」."
+    },
+    "wrong": [
+      {
+        "zh": "「予想外」是出乎意料，不一定多。",
+        "en": "「予想外の」 is unexpected, not necessarily huge."
+      },
+      null,
+      {
+        "zh": "「まとまった数」是“相当数量、成批的”，程度远不及「おびただしい」。",
+        "en": "「まとまった数」 is a fair number, far short of 「おびただしい」."
+      },
+      {
+        "zh": "「一定の」是一定程度的、固定的，没有“极多”的意思。",
+        "en": "「一定の」 is a certain, fixed amount — not huge."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-016",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 3,
+    "stem": "大臣の発言は<<物議を醸した>>。",
+    "options": [
+      "論議を呼んだ",
+      "支持を集めた",
+      "失笑を買った",
+      "注目を浴びた"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "大臣的发言引起了争议。",
+      "en": "The minister's remark caused a controversy."
+    },
+    "why": {
+      "zh": "线索：划线的「物議を醸した」，大臣的发言在社会上引起议论、争议，对应「論議を呼んだ」。\n词义：「物議を醸す」（ぶつぎをかもす）＝引起舆论纷纷、招来争议，多带批评色彩，常说「発言が物議を醸す」。\n辨析：「注目を浴びる」只是受到关注，不含争议的意思。",
+      "en": "Clue: the underlined 「物議を醸した」 — the remark set off public debate — matches 「論議を呼んだ」.\nMeaning: 「物議を醸す」 (ぶつぎをかもす) is to stir up controversy, usually with criticism: 「発言が物議を醸す」.\nContrast: 「注目を浴びる」 is just drawing attention, with no dispute implied."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「支持を集める」是得到支持，没有争议的意思。",
+        "en": "「支持を集める」 is winning support, not controversy."
+      },
+      {
+        "zh": "「失笑を買う」是被人嘲笑，不是引起争论。",
+        "en": "「失笑を買う」 is being laughed at, not debated."
+      },
+      {
+        "zh": "「注目を浴びる」只是受到关注，不一定有争议。",
+        "en": "「注目を浴びる」 is just attracting attention, not dispute."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-017",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "長年の取引先からの頼みなので、<<むげに>>断るわけにもいかない。",
+    "options": [
+      "遠回しに",
+      "その場で",
+      "冷たく",
+      "改めて"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "因为是多年的老客户的请求，也不能一口回绝。",
+      "en": "Since it's a request from a long-standing client, I can't just turn it down flat."
+    },
+    "why": {
+      "zh": "线索：划线的「むげに断る」，不顾对方情面、冷冰冰地拒绝，对应「冷たく」。\n词义：「むげに」（無下に）＝不顾情面地、毫不客气地，多接「断る」「扱う」，常用于否定说法：「むげに断るわけにもいかない」「むげにはできない」。",
+      "en": "Clue: the underlined 「むげに断る」 — turning someone down with no regard for their feelings — matches 「冷たく」.\nMeaning: 「むげに」 (無下に) is flatly, without regard for the other person, mostly with 「断る」 or 「扱う」 and often in negatives: 「むげに断るわけにもいかない」, 「むげにはできない」."
+    },
+    "wrong": [
+      {
+        "zh": "「遠回しに」是委婉地，正好是顾及情面的做法。",
+        "en": "「遠回しに」 is indirectly — the considerate way, not 「むげに」."
+      },
+      {
+        "zh": "「その場で」是当场，说的是时间，不是态度。",
+        "en": "「その場で」 is on the spot — timing, not manner."
+      },
+      null,
+      {
+        "zh": "「改めて」是重新、另找时间，与态度无关。",
+        "en": "「改めて」 is again, at another time — not about manner."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-018",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "専門家たちの予想は、<<ことごとく>>外れた。",
+    "options": [
+      "大きく",
+      "意外にも",
+      "おおむね",
+      "すべて"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "专家们的预测全都落空了。",
+      "en": "The experts' predictions were wrong without exception."
+    },
+    "why": {
+      "zh": "线索：划线的「ことごとく外れた」，专家们的预测无一例外全部落空，对应「すべて」。\n词义：「ことごとく」（悉く）＝全部、一个不剩，较书面，常说「ことごとく失敗に終わる」「ことごとく反対される」。\n辨析：「おおむね」是大致、大部分，留有例外；「ことごとく」是全部。",
+      "en": "Clue: the underlined 「ことごとく外れた」 — every prediction missed — matches 「すべて」.\nMeaning: 「ことごとく」 (悉く) is every one of them, without exception, a bookish word: 「ことごとく失敗に終わる」, 「ことごとく反対される」.\nContrast: 「おおむね」 is mostly, allowing exceptions; 「ことごとく」 is all."
+    },
+    "wrong": [
+      {
+        "zh": "「大きく外れた」是偏差大，「ことごとく」说的是数量上全部。",
+        "en": "「大きく」 is by a wide margin; 「ことごとく」 is about all of them."
+      },
+      {
+        "zh": "「意外にも」是出乎意料，不表示全部。",
+        "en": "「意外にも」 is unexpectedly, not all."
+      },
+      {
+        "zh": "「おおむね」是大致、大部分，有例外，「ことごとく」没有例外。",
+        "en": "「おおむね」 is mostly, with exceptions; 「ことごとく」 has none."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-m1-019",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 3,
+    "stem": "調査団は被災地の状況を<<つぶさに>>見て回った。",
+    "options": [
+      "急いで",
+      "詳しく",
+      "繰り返し",
+      "ひそかに"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "调查团详细地察看了受灾地区的情况。",
+      "en": "The investigation team went round the disaster area examining the situation in detail."
+    },
+    "why": {
+      "zh": "线索：划线的「つぶさに見て回った」，调查团把灾区情况一一仔细察看，对应「詳しく」。\n词义：「つぶさに」（具に）＝详尽地、一一地，较书面，常说「つぶさに調べる」「つぶさに観察する」。",
+      "en": "Clue: the underlined 「つぶさに見て回った」 — going round examining everything closely — matches 「詳しく」.\nMeaning: 「つぶさに」 (具に) is in full detail, point by point, a bookish word: 「つぶさに調べる」, 「つぶさに観察する」."
+    },
+    "wrong": [
+      {
+        "zh": "「急いで」是匆忙，与「つぶさに」的仔细相反方向。",
+        "en": "「急いで」 is hurriedly, not thoroughly."
+      },
+      null,
+      {
+        "zh": "「繰り返し」是反复，说的是次数，不是仔细程度。",
+        "en": "「繰り返し」 is repeatedly — frequency, not detail."
+      },
+      {
+        "zh": "「ひそかに」是偷偷地，与详尽无关。",
+        "en": "「ひそかに」 is secretly, unrelated to detail."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-020",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<打診>>",
+    "options": [
+      "審判は選手の反則を打診し、すぐに退場を命じた。",
+      "彼は自分の過ちを素直に打診し、関係者に謝罪した。",
+      "取引先に新製品の共同開発を打診したところ、前向きな返事が返ってきた。",
+      "台風の進路を打診してから、明日の予定を決めよう。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "向客户试探了共同开发新产品的意向，对方给出了积极的答复。",
+      "en": "When we sounded out our client about jointly developing a new product, they replied positively."
+    },
+    "why": {
+      "zh": "线索：对象是「取引先に」，内容是「共同開発」，结果「前向きな返事が返ってきた」，是先探询对方意向。\n词义：「打診」（だしん）＝原指医生叩诊；引申为正式提出前试探对方的意向，常说「〜に…を打診する」「就任を打診される」。",
+      "en": "Clue: 「取引先に」, about 「共同開発」, and 「前向きな返事が返ってきた」 — checking the other side's interest first.\nMeaning: 「打診」 (だしん) is, literally, a doctor's percussion; figuratively, sounding someone out before a formal request: 「〜に…を打診する」, 「就任を打診される」."
+    },
+    "wrong": [
+      {
+        "zh": "裁判对犯规作出判断用「判定」，「打診」是试探意向。",
+        "en": "A referee rules on a foul — 「判定」; 「打診」 is sounding out intentions."
+      },
+      {
+        "zh": "承认错误用「認める」，「打診」没有“承认”的意思。",
+        "en": "Owning up to a mistake is 「認める」; 「打診」 has no such meaning."
+      },
+      null,
+      {
+        "zh": "确认台风路径用「確認する」「見極める」，「打診」只用于向人试探。",
+        "en": "Checking a typhoon's path is 「確認する」 or 「見極める」; you 「打診」 people, not weather."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-021",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<割愛>>",
+    "options": [
+      "時間の都合により、詳しい説明は割愛させていただきます。",
+      "誕生日のケーキを八つに割愛して、みんなで分けた。",
+      "会議の参加者を、テーマごとに三つのグループに割愛した。",
+      "祖母が長年割愛していた着物を、形見として譲り受けた。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "由于时间关系，详细的说明就省略了。",
+      "en": "For reasons of time, I'll leave out the detailed explanation."
+    },
+    "why": {
+      "zh": "线索：「時間の都合により」「詳しい説明は割愛させていただきます」，因时间关系把详细说明略去。\n词义：「割愛」（かつあい）＝忍痛省略、割舍不谈，多用于说明、内容，常说「説明を割愛する」「詳細は割愛する」。",
+      "en": "Clue: 「時間の都合により」, 「詳しい説明は割愛させていただきます」 — leaving out the details for lack of time.\nMeaning: 「割愛」 (かつあい) is leaving something out, often reluctantly, mostly of explanations or content: 「説明を割愛する」, 「詳細は割愛する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "把蛋糕切开分用「切り分ける」，「割愛」不是物理上的切。",
+        "en": "Cutting a cake is 「切り分ける」; 「割愛」 isn't physical cutting."
+      },
+      {
+        "zh": "把人分组用「分ける」「振り分ける」，「割愛」是省略，不是分配。",
+        "en": "Dividing people into groups is 「分ける」 or 「振り分ける」; 「割愛」 means leaving out."
+      },
+      {
+        "zh": "“长年珍爱、爱用”是「愛用していた」，「割愛」没有“爱惜”的意思。",
+        "en": "\"Treasured for years\" is 「愛用していた」; 「割愛」 doesn't mean cherish."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-022",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<手薄>>",
+    "options": [
+      "彼はまだ経験が手薄なので、大きな仕事は任せられない。",
+      "この地域は雨が手薄で、夏はよく水不足になる。",
+      "都会では、隣近所との手薄な付き合いが当たり前になった。",
+      "年末は警備が手薄になりがちなので、注意が必要だ。"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "年底保安力量往往不足，需要注意。",
+      "en": "Security tends to be thin at the end of the year, so care is needed."
+    },
+    "why": {
+      "zh": "线索：主语是「警備」，「年末は…なりがち」，年底人手少，保安力量变得薄弱。\n词义：「手薄」（てうす）＝人手、防备、物资不足而薄弱，常说「警備が手薄になる」「守りが手薄になる」。",
+      "en": "Clue: the subject is 「警備」, and 「年末は…なりがち」 — at year's end there are fewer people on guard.\nMeaning: 「手薄」 (てうす) is short of people, defences or supplies, thinly covered: 「警備が手薄になる」, 「守りが手薄になる」."
+    },
+    "wrong": [
+      {
+        "zh": "经验不足应该用「浅い」；「手薄」是人手、防备等不够。",
+        "en": "Little experience is 「経験が浅い」; 「手薄」 is for staff or defences being thin."
+      },
+      {
+        "zh": "雨少应该用「少ない」；「手薄」是人员、物资配置不足。",
+        "en": "Little rain is 「少ない」; 「手薄」 is for people or resources being stretched."
+      },
+      {
+        "zh": "人际关系淡薄用「希薄な」，「手薄」不用于人际关系。",
+        "en": "Weak ties between neighbours are 「希薄な」; 「手薄」 isn't used for relationships."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-m1-023",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<おろそか>>",
+    "options": [
+      "この机はおろそかな作りで、一年もたたないうちにがたがたになった。",
+      "部活動に夢中になるあまり、勉強がおろそかになってしまった。",
+      "彼はいつもおろそかな服装で、髪もぼさぼさだ。",
+      "時間がなかったので、おろそかに朝食を済ませた。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "因为太投入社团活动，学习被疏忽了。",
+      "en": "I got so absorbed in club activities that I neglected my studies."
+    },
+    "why": {
+      "zh": "线索：「部活動に夢中になるあまり」，本该好好做的「勉強」被顾不上了，用「〜がおろそかになる」。\n词义：「おろそか」（疎か）＝对该做的事不上心、马虎疏忽，形容动词，常说「〜がおろそかになる」「〜をおろそかにする」。",
+      "en": "Clue: 「部活動に夢中になるあまり」 — 「勉強」, which should come first, got neglected: 「〜がおろそかになる」.\nMeaning: 「おろそか」 (疎か) is neglecting what you should do, treating it carelessly; a na-adjective: 「〜がおろそかになる」, 「〜をおろそかにする」."
+    },
+    "wrong": [
+      {
+        "zh": "做工粗糙应该用「粗末な」「雑な」；「おろそか」是对该做的事不认真、敷衍。",
+        "en": "Shoddy workmanship is 「粗末」 or 「雑」; 「おろそか」 is neglecting what one should do."
+      },
+      null,
+      {
+        "zh": "衣着邋遢应该用「だらしない」；「おろそか」不形容外表。",
+        "en": "Sloppy clothes are 「だらしない」; 「おろそか」 doesn't describe appearance."
+      },
+      {
+        "zh": "简单吃一下应该用「簡単に」「手早く」；「おろそか」是怠慢该做的事。",
+        "en": "A quick breakfast is 「簡単に」 or 「手早く」; 「おろそか」 is neglecting a duty."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-024",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<見合わせる>>",
+    "options": [
+      "景気の先行きが不透明なため、新規の採用を当面見合わせることにした。",
+      "彼の実力は、今の給料にまったく見合わせていない。",
+      "駅で友人と見合わせて、一緒に映画を見に行った。",
+      "新しい服を鏡の前で体に見合わせてみた。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "由于经济前景不明朗，决定暂时搁置新员工的招聘。",
+      "en": "With the economic outlook unclear, we have decided to put new hiring on hold for the time being."
+    },
+    "why": {
+      "zh": "线索：「景気の先行きが不透明なため」「新規の採用を当面」，情况不明，暂不实施招聘。\n词义：「見合わせる」（みあわせる）＝暂缓、暂停实施（计划、行动），也指互相对视，常说「運転を見合わせる」「顔を見合わせる」。",
+      "en": "Clue: 「景気の先行きが不透明なため」, 「新規の採用を当面」 — with things unclear, hiring is held off for now.\nMeaning: 「見合わせる」 (みあわせる) is to hold off on, suspend (a plan or action); it can also mean to look at each other: 「運転を見合わせる」, 「顔を見合わせる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“与……相称”是「見合う」（自动词）：「給料に見合っていない」。",
+        "en": "\"In keeping with\" is the intransitive 「見合う」: 「給料に見合っていない」."
+      },
+      {
+        "zh": "约好在某处碰头用「待ち合わせる」。",
+        "en": "Meeting up at a set place is 「待ち合わせる」."
+      },
+      {
+        "zh": "把衣服在身上比一比用「（体に）当ててみる」「合わせてみる」。",
+        "en": "Holding clothes up to yourself is 「当ててみる」 or 「合わせてみる」."
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-025",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<心置きなく>>",
+    "options": [
+      "彼は心置きなく人を傷つけるようなことを平気で言う。",
+      "昨夜から雨が心置きなく降り続いている。",
+      "仕事をすべて片付けたので、休暇は心置きなく楽しめる。",
+      "彼女は心置きなく準備をしたうえで、試験に臨んだ。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "工作全部处理完了，假期可以无牵无挂地尽情享受了。",
+      "en": "I've finished all my work, so I can enjoy my holiday without a care."
+    },
+    "why": {
+      "zh": "线索：「仕事をすべて片付けたので」，没有牵挂了，所以假期能尽情享受。\n词义：「心置きなく」（こころおきなく）＝没有牵挂、无所顾虑地（做某事），常说「心置きなく楽しむ」「心置きなく話す」。",
+      "en": "Clue: 「仕事をすべて片付けたので」 — nothing left hanging, so the holiday can be enjoyed freely.\nMeaning: 「心置きなく」 (こころおきなく) is without worries or reservations: 「心置きなく楽しむ」, 「心置きなく話す」."
+    },
+    "wrong": [
+      {
+        "zh": "“不体谅人、无情”用「心無い」，「心置きなく」不是贬义。",
+        "en": "Thoughtless and hurtful is 「心無い」; 「心置きなく」 isn't negative."
+      },
+      {
+        "zh": "“不停地”用「絶え間なく」，「心置きなく」用于人的心情。",
+        "en": "\"Without a break\" is 「絶え間なく」; 「心置きなく」 is about a person's feelings."
+      },
+      null,
+      {
+        "zh": "“准备得周全、毫无疏漏”用「抜かりなく」「入念に」。",
+        "en": "Thorough, flawless preparation is 「抜かりなく」 or 「入念に」."
+      }
+    ]
+  }
+]

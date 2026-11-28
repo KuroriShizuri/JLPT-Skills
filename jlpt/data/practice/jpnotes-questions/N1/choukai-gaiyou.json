@@ -1,0 +1,2697 @@
+[
+ {
+  "id": "n1-ck-301",
+  "type": "gaiyou",
+  "scene": "科学館の館長が、展示について話しています。",
+  "question": "館長は何について話していますか。",
+  "lines": [
+   [
+    "F",
+    "科学館では、展示の横に説明のパネルを置くのが当たり前になっています。私たちも長い間、できるだけ詳しく書くことが来館者への親切だと信じてきました。ところが、館内で皆さんの様子を観察してみると、パネルを読み終えた方の多くが、装置にはほとんど触れないまま、次へ進んでしまうんです。説明を読んだだけで、分かった気になってしまうんですね。そこで今回の展示の入れ替えでは、思い切って解説を最小限にとどめ、詳しい仕組みは、体験した後で読める冊子にまとめました。まずは自分の手で動かしてみて、不思議だと感じてから知識に触れていただきたいと考えたからです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "来館者が展示の装置に触れない理由",
+   "パネルに詳しい説明を書く難しさ",
+   "体験を先にしてもらうための展示の工夫",
+   "体験した後で読む冊子に書かれた内容"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "科学馆的馆长在谈展览。",
+    "question": "馆长在讲什么？",
+    "lines": [
+     "在科学馆，展品旁边放说明展板已经是理所当然的事。我们也一直认为，写得越详细，就越是为观众着想。可是在馆内观察大家，我们发现很多人读完展板后，几乎不碰装置就走向下一个了。光读了说明，就觉得自己懂了。所以这次更换展品，我们下决心把解说压到最少，详细的原理编成一本小册子，体验之后再读。因为我们希望大家先自己动手试试，觉得不可思议之后，再去接触知识。"
+    ],
+    "options": [
+     "观众不碰装置的原因",
+     "在展板上写详细说明的难处",
+     "让观众先体验的展示方法",
+     "体验后读的小册子的内容"
+    ]
+   },
+   "en": {
+    "scene": "The director of a science museum is talking about the exhibits.",
+    "question": "What is the director talking about?",
+    "lines": [
+     "In science museums it has become standard to put an explanatory panel next to each exhibit. We too long believed that writing as much detail as possible was the considerate thing to do for visitors. But when we watched people in the museum, many finished reading the panel and moved on with hardly a touch of the device. Reading the explanation made them feel they'd understood. So in this round of new exhibits we boldly kept the commentary to a minimum and put the detailed workings in a booklet you can read after trying things out. We want people first to work the exhibits with their own hands, feel puzzled, and only then meet the knowledge."
+    ],
+    "options": [
+     "Why visitors don't touch the devices",
+     "How hard it is to write detailed explanations",
+     "How the exhibits are arranged so people try them first",
+     "What is in the booklet to read afterwards"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：馆长说：「まずは自分の手で動かしてみて、不思議だと感じてから知識に触れていただきたいと考えたからです。」\n推理：前半是问题：详细的展板让人「分かった気になってしまう」，几乎不碰装置。「そこで」之后才是主旨：解说压到最少，原理放进体验后才读的小册子，目的都是让观众先动手。全篇讲的是为此做的展示安排。",
+   "en": "Evidence: The director says: 「まずは自分の手で動かしてみて、不思議だと感じてから知識に触れていただきたいと考えたからです。」\nReasoning: The first half is the problem: detailed panels make people 「分かった気になってしまう」 and they hardly touch the devices. The point comes after 「そこで」: minimal panels, and the workings put in a booklet to read after trying, all so that visitors try first. The talk is about the way the exhibits were arranged for that."
+  },
+  "wrong": [
+   {
+    "zh": "观众不碰装置只是开头提出的问题，全篇讲的是为此怎样改了展示。",
+    "en": "Visitors not touching the devices is only the problem raised at the start; the talk is about how the exhibits were changed because of it."
+   },
+   {
+    "zh": "她没有说写说明难，而是说详细的说明反而让人不动手。",
+    "en": "She never says explanations are hard to write — she says detailed ones stop people trying."
+   },
+   null,
+   {
+    "zh": "小册子只是做法中的一个细节，内容本身她一句也没讲。",
+    "en": "The booklet is just one detail of the change; she says nothing about what's in it."
+   }
+  ],
+  "traps": [
+   "partial-content",
+   "detail-as-topic"
+  ]
+ },
+ {
+  "id": "n1-ck-302",
+  "type": "gaiyou",
+  "scene": "ラジオで、心理学者が話しています。",
+  "question": "心理学者は何について話していますか。",
+  "lines": [
+   [
+    "M",
+    "年を取るほど一年が短く感じられる、とよく言われますね。その理由としてよく挙げられるのが、五十歳の人にとっての一年は、人生の五十分の一にすぎない、という説明です。分かりやすい説ですが、私はそれだけでは足りないと考えています。子どものころは、見るもの聞くもの、初めてのことばかりでした。新しい経験は記憶に残りやすく、後で振り返ったとき、その時間を長く感じさせるんです。逆に、毎日同じ道を通って、同じ仕事を繰り返していると、一か月がまるごと一つの記憶にまとまってしまう。ですから、通勤の道を一本変えてみる、入ったことのない店に入ってみる。そんな小さな新しさが、時間を取り戻す鍵になるのだと思います。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "人生の長さと、一年の感じ方との関係",
+   "記憶に残りやすくするための勉強の仕方",
+   "新しい経験と、時間の感じ方との関係",
+   "同じことを毎日繰り返すことの大切さ"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "一位心理学家在广播里讲话。",
+    "question": "心理学家在讲什么？",
+    "lines": [
+     "常听人说，年纪越大，越觉得一年过得快。常被举出的理由是：对五十岁的人来说，一年只不过是人生的五十分之一。这个说法好懂，但我认为光这样还不够。小时候，看到的、听到的，全是第一次的事。新的经历容易留在记忆里，事后回想时，会让人觉得那段时间很长。反过来，每天走同样的路、重复同样的工作，一个月就整个归成一段记忆了。所以，上班换一条路走走，进一家没进过的店看看。我认为，这样小小的新鲜感，就是找回时间的关键。"
+    ],
+    "options": [
+     "人生的长度和对一年长短的感觉之间的关系",
+     "为了容易记住的学习方法",
+     "新的经历和对时间的感觉之间的关系",
+     "每天重复同样的事的重要性"
+    ]
+   },
+   "en": {
+    "scene": "A psychologist is speaking on the radio.",
+    "question": "What is the psychologist talking about?",
+    "lines": [
+     "People often say the older you get, the shorter a year feels. The usual explanation is that for a fifty-year-old, a year is only a fiftieth of their life. It's an easy theory to grasp, but I don't think it's enough. As children, nearly everything we saw and heard was new. New experiences stick in the memory, and when we look back they make that time feel long. Conversely, if you walk the same route and repeat the same work every day, a whole month gets lumped into a single memory. So try a different street on your commute, go into a shop you've never been in. I think small bits of novelty like that are the key to getting time back."
+    ],
+    "options": [
+     "How the length of one's life relates to how long a year feels",
+     "How to study so that things stick in the memory",
+     "How new experiences relate to how long time feels",
+     "The importance of repeating the same things every day"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：心理学者说：「新しい経験は記憶に残りやすく、後で振り返ったとき、その時間を長く感じさせるんです。」\n推理：他先引出常见的“五十分之一”说法，接着用「私はそれだけでは足りないと考えています」表示不满足于它。他自己的解释是：新经历让时间显长，每天重复让一个月缩成一段记忆，所以建议用「小さな新しさ」找回时间。全篇讲新经历和时间感的关系。",
+   "en": "Evidence: The psychologist says: 「新しい経験は記憶に残りやすく、後で振り返ったとき、その時間を長く感じさせるんです。」\nReasoning: He first cites the familiar 'one fiftieth of a life' idea, then says 「私はそれだけでは足りないと考えています」. His own explanation: new experiences make time feel long, daily repetition shrinks a month into one memory, so he recommends 「小さな新しさ」 to win time back. The talk is about new experience and the sense of time."
+  },
+  "wrong": [
+   {
+    "zh": "“五十分之一”的说法是他认为「それだけでは足りない」的常见解释，不是他的主题。",
+    "en": "The 'one fiftieth' idea is the common explanation he finds 「それだけでは足りない」, not his topic."
+   },
+   {
+    "zh": "他说新经历容易留在记忆里，但讲的不是学习方法。",
+    "en": "He says new experiences stick in memory, but he isn't talking about study methods."
+   },
+   null,
+   {
+    "zh": "他说每天重复会让一个月缩成一段记忆，讲的是重复的坏处，不是它的重要。",
+    "en": "He says daily repetition lumps a month into one memory — a drawback, not something important."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-303",
+  "type": "gaiyou",
+  "scene": "テレビで、インタビュアーが子どものサッカーチームのコーチに話を聞いています。",
+  "question": "コーチは、子どもたちの指導についてどう考えていますか。",
+  "lines": [
+   [
+    "F",
+    "子どもたちを指導するうえで、大切にされていることは何ですか。"
+   ],
+   [
+    "M",
+    "私が選手だったころは、監督の指示は絶対で、理由を尋ねることさえ許されませんでした。おかげで、我慢強さは身についたと思います。ただ、言われたことしかできない選手が多くて、試合で思いがけない展開になると、みんな固まってしまったんです。今の子どもたちに同じやり方をしても、伸びないでしょう。ですから私は、なぜこの練習をするのか、理由はできるだけ言葉で説明するようにしています。とはいえ、試合の中で、一瞬のうちに何を選ぶかという判断だけは、教えようがない。そこばかりは、自分で何度も失敗しながら、身につけてもらうしかないんです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "我慢強さが身につくので、指示に従わせるのが一番だ",
+   "言葉で伝えられることと、経験で学ぶことは分けるべきだ",
+   "昔のやり方は厳しすぎたので、すべて言葉で教えるべきだ",
+   "失敗から学ばせるため、練習の理由は説明しないほうがいい"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "电视上，采访者在采访一位少儿足球队的教练。",
+    "question": "教练对指导孩子们是怎么想的？",
+    "lines": [
+     "在指导孩子们方面，您最看重的是什么？",
+     "我当球员的时候，教练的指示是绝对的，连问一句理由都不允许。托这个的福，我觉得自己练出了忍耐力。可是，很多球员只会做被吩咐的事，比赛一出现意想不到的局面，大家就僵住了。对现在的孩子用同样的做法，是不会有进步的。所以我尽量用语言说明为什么要做这个练习。话虽如此，比赛中一瞬间选择做什么的判断，是没法教的。只有那部分，只能让他们自己一次次失败着去掌握。"
+    ],
+    "options": [
+     "能练出忍耐力，所以让他们服从指示最好",
+     "应该把能用语言传达的和只能靠经验学到的分开",
+     "过去的做法太严，应该全部用语言教",
+     "为了让他们从失败中学习，最好不说明练习的理由"
+    ]
+   },
+   "en": {
+    "scene": "On TV, an interviewer is talking to the coach of a children's football team.",
+    "question": "What does the coach think about coaching the children?",
+    "lines": [
+     "What do you value most in coaching the children?",
+     "When I was a player, the manager's instructions were absolute — we weren't even allowed to ask why. Thanks to that, I think I learned endurance. But many players could only do what they were told, and when a match took an unexpected turn, everyone froze. Do the same with children today and they won't develop. So I try to explain in words, as far as I can, why we do each drill. That said, the judgement of what to choose in a split second during a match just can't be taught. That part they have to pick up themselves, failing again and again."
+    ],
+    "options": [
+     "It builds endurance, so making them follow orders is best",
+     "One should separate what can be put into words from what only experience teaches",
+     "The old way was too harsh, so everything should be taught in words",
+     "To let them learn from failure, it's better not to explain the drills"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：教练说：「理由はできるだけ言葉で説明するようにしています。」又说：「そこばかりは、自分で何度も失敗しながら、身につけてもらうしかないんです。」\n推理：「とはいえ」是转折：练习的理由用语言讲清楚，但比赛中一瞬间的判断「教えようがない」，只能靠自己失败着学。他的想法由这两半组成：能用语言教的和只能靠经验学的要分开。",
+   "en": "Evidence: The coach says: 「理由はできるだけ言葉で説明するようにしています。」 and 「そこばかりは、自分で何度も失敗しながら、身につけてもらうしかないんです。」\nReasoning: 「とはいえ」 marks the turn: the reasons for drills are explained in words, but split-second match decisions 「教えようがない」 and can only be learned by failing. His view is both halves together: what words can teach and what only experience can teach are kept apart."
+  },
+  "wrong": [
+   {
+    "zh": "他承认练出了忍耐力，但接着说那样只会听吩咐，比赛中会僵住。",
+    "en": "He grants it built endurance, but says it left players who froze in matches."
+   },
+   null,
+   {
+    "zh": "他说比赛中的判断「教えようがない」，并不是全部都用语言教。",
+    "en": "He says match judgement 「教えようがない」 — not everything can be taught in words."
+   },
+   {
+    "zh": "他正相反，练习的理由「できるだけ言葉で説明する」；靠失败掌握的只是比赛中的判断。",
+    "en": "The opposite: he explains the reasons for drills; only match judgement is learned by failing."
+   }
+  ],
+  "traps": [
+   "partial-content",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-304",
+  "type": "gaiyou",
+  "scene": "ラジオで、女の人が話しています。",
+  "question": "女の人は、便利な道具についてどう考えていますか。",
+  "lines": [
+   [
+    "F",
+    "スマートフォンの地図に頼るようになってから、道が覚えられなくなった、という話をよく耳にします。かく言う私もその一人です。便利な道具が人間の能力を衰えさせる、というのは、ある意味ではその通りなのでしょう。けれども、電卓が広まって暗算をしなくなった私たちが、その分、より複雑な計算に取り組めるようになったように、道具に任せた分だけ、頭はほかのことに使えるようになっているとも言えます。考えるべきなのは、道具を使うことの是非ではないと思うんです。空いた頭を何に使うのか。それを考えないまま、ただ道具に身を任せてしまうこと、そのほうがよほど問題ではないでしょうか。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "道具は能力を衰えさせるので、なるべく頼らないほうがいい",
+   "道具を使えば、誰でも複雑な問題に取り組めるようになる",
+   "地図の道具に頼らず、道を覚える努力をしたほうがいい",
+   "使うかどうかより、それで生まれた余裕の生かし方が大切だ"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "一个女人在广播里讲话。",
+    "question": "女人对便利的工具是怎么想的？",
+    "lines": [
+     "常听人说，自从依赖手机地图以后，就记不住路了。说这话的我也是其中之一。便利的工具会让人的能力退化，从某种意义上说确实如此吧。但是，就像计算器普及后我们不再心算，相应地能去处理更复杂的计算一样，交给工具的那部分，也可以说让头脑能用在别的事情上了。我认为该思考的不是用不用工具的对错。空出来的头脑用在什么上？不想这个，只是一味把自己交给工具，那才是更大的问题吧。"
+    ],
+    "options": [
+     "工具会让能力退化，所以最好尽量不依赖",
+     "只要用工具，谁都能处理复杂的问题",
+     "不依赖地图工具，应该努力记路",
+     "比起用不用，怎样利用由此产生的余力更重要"
+    ]
+   },
+   "en": {
+    "scene": "A woman is speaking on the radio.",
+    "question": "What does the woman think about convenient tools?",
+    "lines": [
+     "I often hear people say that since they started relying on smartphone maps, they can't remember routes. I'm one of them, actually. That convenient tools weaken human abilities is, in a sense, true. But just as we stopped doing mental arithmetic when calculators spread and could take on more complex calculations instead, you could say that whatever we hand to a tool frees our minds for other things. What we should think about isn't whether using tools is right or wrong. It's what we use the freed-up mind for. Simply surrendering to the tools without thinking about that — isn't that far more of a problem?"
+    ],
+    "options": [
+     "Tools weaken our abilities, so we should rely on them as little as possible",
+     "With tools, anyone can take on complex problems",
+     "We should make an effort to learn routes without map apps",
+     "What matters is less whether we use them than how we use the room they free up"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「考えるべきなのは、道具を使うことの是非ではないと思うんです。」「空いた頭を何に使うのか。」\n推理：她先用「ある意味ではその通りなのでしょう」承认工具会让能力退化，再用「けれども」转折：交给工具的部分让头脑空了出来。结论是问题不在用不用工具，而在空出来的头脑怎么用。地图、计算器都只是例子。",
+   "en": "Evidence: The woman says: 「考えるべきなのは、道具を使うことの是非ではないと思うんです。」 and 「空いた頭を何に使うのか。」\nReasoning: She first grants, with 「ある意味ではその通りなのでしょう」, that tools weaken abilities, then turns with 「けれども」: what we hand to tools frees the mind. Her conclusion: the issue is not whether to use tools but what to do with the freed mind. The map and the calculator are just examples."
+  },
+  "wrong": [
+   {
+    "zh": "她承认「ある意味ではその通り」，但接着说问题不在用不用工具。",
+    "en": "She grants it's true 「ある意味では」, but then says the issue isn't whether to use tools."
+   },
+   {
+    "zh": "计算器只是例子，她并没有说用了工具就自然能做复杂的事；关键是自己去想怎么用空出来的头脑。",
+    "en": "The calculator is only an example; she doesn't say tools make anyone capable — the point is deciding how to use the freed mind."
+   },
+   {
+    "zh": "地图只是开头的例子，她没有建议不用地图去记路。",
+    "en": "The map is just the opening example; she never advises learning routes without it."
+   },
+   null
+  ],
+  "traps": [
+   "denied-guess",
+   "detail-as-topic"
+  ]
+ },
+ {
+  "id": "n1-ck-305",
+  "type": "gaiyou",
+  "scene": "写真コンテストの表彰式で、審査員が話しています。",
+  "question": "審査員は何について話していますか。",
+  "lines": [
+   [
+    "M",
+    "今回、応募作品のレベルが年々上がっていることを、改めて実感いたしました。カメラの性能が上がったおかげで、ピントや明るさで失敗している作品は、ほとんど見当たりません。ただ、率直に申し上げますと、どれも上手なのに、どれも似通っている、という印象を受けたのも事実です。人気のある場所で、よく見かける角度から撮られた写真が多いんですね。そうした中で私たちが大賞に選んだのは、技術的にはまだ粗さの残る一枚でした。それでも、撮った方がその瞬間に何に心を動かされたのかが、見る側にまっすぐ伝わってくる。審査員全員の意見が一致したのは、まさにその点だったのです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "技術より撮る人の感動が伝わる写真を選んだこと",
+   "応募作品が似たものばかりになってしまう原因",
+   "カメラの性能が上がって、失敗した写真が減ったこと",
+   "技術的に粗さのある写真を撮らないための注意"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "在摄影比赛的颁奖典礼上，一位评委在讲话。",
+    "question": "评委在讲什么？",
+    "lines": [
+     "这次我再次切实感受到，参赛作品的水平一年比一年高。多亏相机性能提高，对焦或亮度失败的作品几乎看不到。不过，坦率地说，我也确实有这样的印象：每一张都拍得好，可每一张都很相似。在热门的地方、从常见的角度拍的照片很多。在这样的作品中，我们选为大奖的，是一张技术上还有些粗糙的照片。尽管如此，拍摄者在那一瞬间被什么打动了，能直接传达给看的人。全体评委意见一致的，正是这一点。"
+    ],
+    "options": [
+     "比起技术，更看重能传达拍摄者感动的照片",
+     "参赛作品都变得相似的原因",
+     "相机性能提高，失败少了",
+     "怎样避免拍出技术粗糙的照片"
+    ]
+   },
+   "en": {
+    "scene": "A judge is speaking at the awards ceremony of a photo contest.",
+    "question": "What is the judge talking about?",
+    "lines": [
+     "This time I was struck once again by how the standard of entries rises every year. Thanks to better cameras, there are hardly any shots that fail on focus or exposure. Frankly, though, it's also true that I came away feeling they were all skilful and all alike — many were taken at popular spots from familiar angles. Among them, the one we chose for the grand prize was a picture that is still technically rough. And yet what moved the photographer at that moment comes straight across to the viewer. That is exactly the point on which all the judges agreed."
+    ],
+    "options": [
+     "That photos conveying what moved the photographer were valued over technique",
+     "Why the entries all end up looking alike",
+     "That better cameras mean fewer failed shots",
+     "Tips for avoiding technically rough photos"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：评委说大奖是「技術的にはまだ粗さの残る一枚でした。」又说：「撮った方がその瞬間に何に心を動かされたのかが、見る側にまっすぐ伝わってくる。」\n推理：相机性能提高、作品「どれも似通っている」都是铺垫；「そうした中で」引出大奖：技术还粗糙，「それでも」能把拍摄者的感动直接传给观众，评委意见一致的正是这一点。全篇讲的是评选看重什么。",
+   "en": "Evidence: The judge says the winner was 「技術的にはまだ粗さの残る一枚でした。」 and that 「撮った方がその瞬間に何に心を動かされたのかが、見る側にまっすぐ伝わってくる。」\nReasoning: Better cameras and entries that 「どれも似通っている」 are the build-up; 「そうした中で」 introduces the grand prize: technically rough, 「それでも」 it conveys straight to the viewer what moved the photographer, and that is what all judges agreed on. The talk is about what the judging valued."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "作品相似只是前半的印象，后半讲大奖为什么选那一张；而且原因他只是顺带提了一句。",
+    "en": "Entries looking alike is only the first-half impression; the talk goes on to why the winner was chosen, and he mentions the cause only in passing."
+   },
+   {
+    "zh": "这是开头的一个细节，不是讲话的主题。",
+    "en": "That's a detail at the start, not the topic."
+   },
+   {
+    "zh": "大奖恰恰是技术粗糙的照片，他没有讲怎样避免粗糙。",
+    "en": "The winner is the rough photo — he gives no tips for avoiding roughness."
+   }
+  ],
+  "traps": [
+   "partial-content",
+   "detail-as-topic"
+  ]
+ },
+ {
+  "id": "n1-ck-306",
+  "type": "gaiyou",
+  "scene": "ラジオで、旅行作家が話しています。",
+  "question": "旅行作家は何について話していますか。",
+  "lines": [
+   [
+    "M",
+    "旅に出る前に、行きたい場所を調べ尽くして、分刻みの予定を立てる方が増えているようです。限られた休みを無駄にしたくない、というお気持ちはよく分かります。ただ、そういう旅の話を伺うと、写真で見たとおりの景色を確かめて回っただけで終わってしまった、という感想が意外に多いんですね。私がこれまでの旅で一番よく覚えているのは、乗るはずのバスを逃して、仕方なく入った食堂で、地元の人と話し込んだ午後のことです。予定にない出来事というのは、計画を詰め込みすぎると、起きる余地がなくなってしまう。ですから私は、一日のうち半分ぐらいは、あえて何も決めずにおくことにしているんです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "限られた休みを無駄なく使うための計画の立て方",
+   "予定を決めすぎず、偶然に出会う余地を残す旅",
+   "旅先で地元の人と親しくなるための工夫",
+   "写真で見た景色と実際の景色との違い"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "一位旅行作家在广播里讲话。",
+    "question": "旅行作家在讲什么？",
+    "lines": [
+     "出门旅行前把想去的地方查个遍、定下精确到分钟的日程的人，好像越来越多了。不想浪费有限的假期，这种心情我很理解。不过，听这样旅行的人讲，意外地常有人说，结果只是一个个去确认了和照片上一样的风景。我至今的旅行中记得最清楚的，是错过了本该坐的公交车，没办法走进一家小饭馆，和当地人聊了一下午的事。计划里没有的事，如果日程排得太满，就没有发生的余地了。所以我一天里大约有一半时间，会特意什么都不定。"
+    ],
+    "options": [
+     "怎样制定计划，不浪费有限的假期",
+     "不把日程定得太死、留出偶遇余地的旅行",
+     "在旅行地和当地人变熟的方法",
+     "照片上的风景和实际风景的不同"
+    ]
+   },
+   "en": {
+    "scene": "A travel writer is speaking on the radio.",
+    "question": "What is the travel writer talking about?",
+    "lines": [
+     "More and more people seem to research every place they want to visit and plan their trips to the minute. I understand not wanting to waste limited holidays. But when I hear about such trips, a surprising number of people say it ended up being just going round confirming scenery exactly as it looked in the photos. What I remember best from all my travels is the afternoon I missed the bus I was meant to catch, went into a little eatery for want of anything better, and ended up deep in conversation with the locals. If you pack your plans too full, unplanned things have no room to happen. So I make a point of leaving about half of each day deliberately undecided."
+    ],
+    "options": [
+     "How to plan so as not to waste limited holidays",
+     "Travel that doesn't over-plan and leaves room for chance",
+     "Ways to get to know local people when travelling",
+     "How scenery in photos differs from the real thing"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：旅行作家说：「予定にない出来事というのは、計画を詰め込みすぎると、起きる余地がなくなってしまう。」「ですから私は、一日のうち半分ぐらいは、あえて何も決めずにおくことにしているんです。」\n推理：「お気持ちはよく分かります」是对排满日程的人的让步，「ただ」后转到他的观点。错过公交、在饭馆和当地人聊天是他举的经历，说明计划外的事最难忘。「ですから」引出结论：别排太满，给偶遇留余地。",
+   "en": "Evidence: The travel writer says: 「予定にない出来事というのは、計画を詰め込みすぎると、起きる余地がなくなってしまう。」 and 「ですから私は、一日のうち半分ぐらいは、あえて何も決めずにおくことにしているんです。」\nReasoning: 「お気持ちはよく分かります」 is a concession to over-planners; after 「ただ」 comes his view. Missing the bus and chatting with locals in a diner is his anecdote, showing that unplanned things are what you remember. 「ですから」 brings the conclusion: don't overfill the schedule, leave room for chance."
+  },
+  "wrong": [
+   {
+    "zh": "他理解不想浪费假期的心情，但讲的正是不要排得太满。",
+    "en": "He understands not wanting to waste holidays, but his point is precisely not to over-plan."
+   },
+   null,
+   {
+    "zh": "和当地人聊天只是他举的经历，不是主题。",
+    "en": "Talking with locals is just the anecdote he tells, not the topic."
+   },
+   {
+    "zh": "他只说很多人只是去确认和照片里一样的风景，没讲照片和实景的区别。",
+    "en": "He only says many people just confirm the scenery they saw in photos; he doesn't compare photos with the real thing."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-307",
+  "type": "gaiyou",
+  "scene": "ラジオで、ピアニストが話しています。",
+  "question": "ピアニストは、演奏についてどう考えていますか。",
+  "lines": [
+   [
+    "F",
+    "演奏の話になると、楽譜に忠実に弾くべきか、自分なりの解釈を加えるべきか、とよく聞かれます。でも私は、その二つのどちらかを選ぶ、という考え方自体に、少し違和感があるんです。たとえば、二百年前の楽器と今のピアノとでは、音の伸び方がまるで違います。楽譜の指示を一つ一つ正確に守っても、作曲家が思い描いた響きにはならないことがある。かといって、自分の好みで勝手に変えてしまえば、それはもう別の曲です。私が目指しているのは、その曲が初めて演奏されたときに聴き手が味わった驚きや喜びを、今の聴き手にも味わってもらうこと。そのためなら、ある所では楽譜どおりに、ある所では思い切った工夫を選ぶ、ということなんです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "楽譜どおりでは響きが違うので、自由に弾くべきだ",
+   "作曲家の意図を守るため、なるべく楽譜どおりに弾くべきだ",
+   "楽器による響きの違いを、聴き手に知ってもらうべきだ",
+   "初めて聴いた人と同じ感動が届くよう、弾き方を選ぶべきだ"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "一位钢琴家在广播里讲话。",
+    "question": "钢琴家对演奏是怎么想的？",
+    "lines": [
+     "一谈到演奏，常有人问我：应该忠实于乐谱弹奏，还是加入自己的诠释？可是，我对“二者选一”这种想法本身就有点不以为然。比如说，两百年前的乐器和现在的钢琴，声音的延续方式完全不同。就算一条条准确地遵守乐谱的指示，有时也弹不出作曲家心中的音响。话虽如此，如果按自己的喜好随意改动，那就已经是另一首曲子了。我追求的，是让现在的听众也尝到这首曲子首次演奏时听众尝到的那种惊讶和喜悦。为此，有的地方照谱弹，有的地方选择大胆的处理。"
+    ],
+    "options": [
+     "照谱弹音响不一样，所以应该自由地弹",
+     "为了守住作曲家的意图，应尽量照谱弹",
+     "应该让听众了解乐器带来的音响差异",
+     "应该选择弹法，让听众得到和最初的听众一样的感动"
+    ]
+   },
+   "en": {
+    "scene": "A pianist is speaking on the radio.",
+    "question": "What does the pianist think about performing?",
+    "lines": [
+     "When performing comes up, people often ask me whether one should play faithfully to the score or add one's own interpretation. But I feel a little uneasy about the very idea of choosing one or the other. For example, an instrument from two hundred years ago and a modern piano sustain notes completely differently. Even if you follow each marking in the score precisely, it sometimes won't produce the sound the composer imagined. Yet if you change things to suit your own taste, it's a different piece. What I aim for is that today's listeners experience the surprise and joy that listeners felt when the piece was first performed. For that, I'll play exactly as written in one place and make a bold choice in another."
+    ],
+    "options": [
+     "Playing as written sounds different, so one should play freely",
+     "To respect the composer's intent, one should keep to the score as much as possible",
+     "Listeners should be made aware of how instruments differ in sound",
+     "One should choose how to play so listeners feel what the first audience felt"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：钢琴家说她追求的是：「その曲が初めて演奏されたときに聴き手が味わった驚きや喜びを、今の聴き手にも味わってもらうこと。」\n推理：她对「その二つのどちらかを選ぶ」这种想法本身有「違和感」：照谱弹可能弹不出作曲家要的音响，「かといって」随意改又成了「別の曲」。两边都否定后，她给出目标，为此「ある所では楽譜どおりに、ある所では思い切った工夫を選ぶ」。",
+   "en": "Evidence: The pianist says what she aims for is 「その曲が初めて演奏されたときに聴き手が味わった驚きや喜びを、今の聴き手にも味わってもらうこと。」\nReasoning: She feels 「違和感」 about the very idea of 「その二つのどちらかを選ぶ」: playing as written may miss the composer's sound, but 「かといって」 changing it to taste makes it 「別の曲」. Having rejected both sides, she states her aim, and for it she chooses 「ある所では楽譜どおりに、ある所では思い切った工夫を選ぶ」."
+  },
+  "wrong": [
+   {
+    "zh": "她也说按自己的喜好随意改就成了「別の曲」，并不主张自由弹。",
+    "en": "She also says changing things to taste makes 「別の曲」 — she doesn't advocate playing freely."
+   },
+   {
+    "zh": "她说照谱一条条遵守也可能弹不出作曲家心中的音响，并不主张尽量照谱。",
+    "en": "She says following every marking may still miss the composer's sound — not 'as written as possible'."
+   },
+   {
+    "zh": "乐器的差异只是例子，她没有说要让听众了解这一点。",
+    "en": "The instrument difference is only an example; she never says listeners should learn about it."
+   },
+   null
+  ],
+  "traps": [
+   "twisted",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-308",
+  "type": "gaiyou",
+  "scene": "大学の授業で、先生が話しています。",
+  "question": "先生は何について話していますか。",
+  "lines": [
+   [
+    "M",
+    "以前、ある村に残る古い記録を調べていたときのことです。田畑の収穫や川の工事のことは、毎年細かく記されているのに、ある十年間だけ、よその村との取引についての記述が、ぱったり途絶えているんです。最初は、単なる書き漏らしだろうと思っていました。ところが、周りの村の資料と照らし合わせていくと、ちょうどその時期に、村の暮らしの仕組みが大きく変わっていたことが見えてきた。記録を書く人にとって、当たり前すぎることや、できれば書きたくないことは、紙の上には残らないものです。つまり、史料が黙っている部分こそ、時には書かれた言葉以上に、多くを語ってくれるのです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "古い記録に書き漏らしが多い理由",
+   "ある村の暮らしの仕組みが変わった時期",
+   "周りの村の資料を比べるという研究方法",
+   "記録に残っていないことから読み取れること"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "在大学的课上，老师在讲话。",
+    "question": "老师在讲什么？",
+    "lines": [
+     "以前，我在调查某个村子留下的旧记录时，有过这么一件事。田地的收成、河道的工程，每年都记得很细，可唯独有十年，关于和别的村子交易的记载突然断了。起初我以为只是漏写了。可是，和周围村子的资料一对照，就发现恰好在那段时期，村里生活的结构发生了很大的变化。对写记录的人来说，太理所当然的事、或者可能的话不想写的事，是不会留在纸上的。也就是说，史料沉默的部分，有时反而比写下来的文字诉说得更多。"
+    ],
+    "options": [
+     "旧记录里漏写多的原因",
+     "某个村子生活结构发生变化的时期",
+     "比较周围村子资料的研究方法",
+     "能从没有留在记录里的事情中读出的东西"
+    ]
+   },
+   "en": {
+    "scene": "A professor is speaking in a university class.",
+    "question": "What is the professor talking about?",
+    "lines": [
+     "Once, when I was going through old records kept in a certain village, I found that while harvests and river works were noted in detail every year, for one ten-year stretch the entries about trade with other villages suddenly stopped. At first I assumed it was simply an omission. But as I compared them with records from neighbouring villages, it emerged that exactly then the way village life was organised had changed greatly. Things too obvious to the record-keeper, or things they'd rather not write, don't make it onto paper. In other words, it's the parts where the sources fall silent that sometimes tell us more than the written words."
+    ],
+    "options": [
+     "Why old records have so many omissions",
+     "When the way of life in a certain village changed",
+     "The research method of comparing records from neighbouring villages",
+     "What can be read from what the records leave out"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：老师的结论：「つまり、史料が黙っている部分こそ、時には書かれた言葉以上に、多くを語ってくれるのです。」\n推理：记录中断，他「最初は」以为是「単なる書き漏らし」，「ところが」和周围村子的资料一对照，发现那段时期村里生活的结构大变。这个例子是为了引出「つまり」后的结论：没写下来的部分也能读出东西。",
+   "en": "Evidence: The teacher concludes: 「つまり、史料が黙っている部分こそ、時には書かれた言葉以上に、多くを語ってくれるのです。」\nReasoning: When the entries stopped, he 「最初は」 thought it was 「単なる書き漏らし」; 「ところが」 comparing nearby villages' records showed the village's way of life changed in that period. The example leads to the conclusion after 「つまり」: what is not written can also be read."
+  },
+  "wrong": [
+   {
+    "zh": "“漏写”是他起初的猜测，后来被推翻了。",
+    "en": "An omission was his first guess, which turned out wrong."
+   },
+   {
+    "zh": "村子的变化是讲解用的例子，不是主题。",
+    "en": "The village's change is the example, not the topic."
+   },
+   {
+    "zh": "对照资料只是发现问题的经过，他讲的不是方法。",
+    "en": "Comparing records is just how he found out — he isn't teaching a method."
+   },
+   null
+  ],
+  "traps": [
+   "detail-as-topic",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n1-ck-309",
+  "type": "gaiyou",
+  "scene": "家で、夫と妻が話しています。",
+  "question": "夫は、娘がピアノをやめることについてどう考えていますか。",
+  "lines": [
+   [
+    "F",
+    "ねえ、ゆいがまた、ピアノやめたいって言い出したの。"
+   ],
+   [
+    "M",
+    "またか。今度は何が嫌だって？"
+   ],
+   [
+    "F",
+    "練習がつまらないんだって。でも、ここでやめさせたら、嫌なことからすぐ逃げる癖がつきそうで。"
+   ],
+   [
+    "M",
+    "うーん、その心配も分かるけどね。でも、嫌々続けさせて、ピアノそのものが嫌いになっちゃったら、元も子もないだろう。"
+   ],
+   [
+    "F",
+    "じゃあ、やめさせるの？"
+   ],
+   [
+    "M",
+    "いや、すぐにってわけじゃないよ。来月、発表会があるんだろう？　まずはそれをやり遂げさせて、それでもやめたいって言うなら、そのときは本人の気持ちを尊重してやったらどうかな。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "嫌なことから逃げる癖がつくので、やめさせるべきではない",
+   "嫌がっているのなら、すぐにでもやめさせたほうがいい",
+   "区切りまでやらせて、その先は本人の意思に任せればいい",
+   "発表会には出させずに、今のうちにやめさせたほうがいい"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "在家里，丈夫和妻子在说话。",
+    "question": "丈夫对女儿不学钢琴是怎么想的？",
+    "lines": [
+     "哎，小唯又说不想学钢琴了。",
+     "又来了。这次是哪儿不喜欢？",
+     "说练琴没意思。可是，要是现在让她放弃，我怕她养成一遇到不喜欢的事就逃的习惯。",
+     "嗯，你的担心我也明白。可是，硬让她勉强学下去，要是连钢琴本身都讨厌了，那就得不偿失了。",
+     "那就让她不学了？",
+     "不，不是马上。下个月有汇报演出吧？先让她把那个完成，如果那样还说不想学，到时候就尊重她自己的想法吧，你看怎么样？"
+    ],
+    "options": [
+     "会养成逃避的习惯，所以不应该让她放弃",
+     "既然她不愿意，最好马上就让她放弃",
+     "让她坚持到一个段落，之后交给她自己决定",
+     "不让她参加汇报演出，趁现在让她放弃"
+    ]
+   },
+   "en": {
+    "scene": "A husband and wife are talking at home.",
+    "question": "What does the husband think about their daughter quitting piano?",
+    "lines": [
+     "Hey, Yui's saying she wants to quit piano again.",
+     "Again? What's the problem this time?",
+     "She says practising is boring. But if we let her quit now, I'm afraid she'll get into the habit of running away from anything she doesn't like.",
+     "Hmm, I understand the worry. But if we make her keep going against her will and she ends up hating the piano itself, we'll have lost everything.",
+     "So we let her quit?",
+     "No, not right away. There's a recital next month, isn't there? Let her see that through first, and if she still wants to quit after that, why don't we respect her wishes then?"
+    ],
+    "options": [
+     "She'd learn to run from things she dislikes, so she shouldn't be allowed to quit",
+     "If she doesn't want to, she should be allowed to quit right away",
+     "Let her go on to a natural break, then leave it up to her",
+     "She should quit now, without doing the recital"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：丈夫说：「まずはそれをやり遂げさせて、それでもやめたいって言うなら、そのときは本人の気持ちを尊重してやったらどうかな。」\n推理：对妻子怕养成逃避习惯的担心，他说「その心配も分かるけどね」，又用「でも」指出硬逼会让她连钢琴都讨厌。被问「じゃあ、やめさせるの？」时，他答「いや、すぐにってわけじゃないよ」。所以是先完成下月的汇报演出（选项的「区切り」），之后尊重本人的意愿。",
+   "en": "Evidence: The husband says: 「まずはそれをやり遂げさせて、それでもやめたいって言うなら、そのときは本人の気持ちを尊重してやったらどうかな。」\nReasoning: To his wife's fear of an escape habit he says 「その心配も分かるけどね」, then with 「でも」 warns that forcing her could make her hate the piano. Asked 「じゃあ、やめさせるの？」, he answers 「いや、すぐにってわけじゃないよ」. So: first finish next month's recital (the option's 「区切り」), then respect her own wish."
+  },
+  "wrong": [
+   {
+    "zh": "这是妻子的担心，丈夫说「分かるけど」，接着提出了不同的意见。",
+    "en": "That's the wife's worry; he says he understands, then offers a different view."
+   },
+   {
+    "zh": "妻子问「やめさせるの？」时，他说「すぐにってわけじゃない」。",
+    "en": "When asked whether to let her quit, he says 「すぐにってわけじゃない」."
+   },
+   null,
+   {
+    "zh": "他正相反，要她「まずはそれをやり遂げさせて」。",
+    "en": "The opposite — he wants her to see the recital through first."
+   }
+  ],
+  "traps": [
+   "attitude-combo",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-310",
+  "type": "gaiyou",
+  "scene": "ラジオで、アナウンサーがロボットの研究者に話を聞いています。",
+  "question": "研究者は、ロボットについてどう考えていますか。",
+  "lines": [
+   [
+    "F",
+    "先生の研究室のロボットは、あえて人の顔をしていないそうですね。"
+   ],
+   [
+    "M",
+    "ええ。以前は、できるだけ人間そっくりに作ることを目指していたんです。表情も、肌の感じも。ところが、実際に高齢者の施設で使っていただくと、似ていれば似ているほど、かえって気味が悪いと言われてしまいまして。ほんの少しの不自然さが、目立ってしまうんでしょうね。それで方針を改めて、目は丸い光だけ、声もはっきり機械だと分かるものにしました。すると、皆さん、まるで昔からの知り合いのように、気軽に話しかけてくださるようになったんです。人に受け入れられるかどうかは、どれだけ人に近いかでは決まらない。今はそう考えています。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "機械らしさを残したほうが、かえって親しまれやすい",
+   "人そっくりにするには、もっと技術を磨く必要がある",
+   "高齢者が使いやすいよう、操作を簡単にすべきだ",
+   "気味悪く思われないよう、表情をもっと自然にすべきだ"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访一位机器人研究者。",
+    "question": "研究者对机器人是怎么想的？",
+    "lines": [
+     "听说您研究室的机器人，特意没有做成人的脸。",
+     "是的。以前我们的目标是尽可能做得和人一模一样，表情也好，皮肤的质感也好。可是实际放到老人院使用后，被说越像反而越让人发毛。大概是一点点的不自然就会很显眼吧。所以我们改变了方针，眼睛只是两个圆圆的光点，声音也做成一听就知道是机器的。结果，大家就像对老熟人一样，很随意地跟它搭话了。能不能被人接受，不是由它多像人决定的。我现在是这么想的。"
+    ],
+    "options": [
+     "保留机器的样子，反而更容易让人亲近",
+     "要做得和人一样，还需要提高技术",
+     "为了方便老人使用，应该让操作变简单",
+     "为了不让人发毛，应该让表情更自然"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing a robotics researcher.",
+    "question": "What does the researcher think about robots?",
+    "lines": [
+     "I hear the robots in your lab deliberately don't have human faces.",
+     "Yes. We used to aim to make them as human-like as possible — the expressions, the feel of the skin. But when they were actually used in a care home for the elderly, people told us the more lifelike they were, the creepier they found them. I suppose the slightest unnaturalness stands out. So we changed course: the eyes are just round lights, and the voice is clearly a machine's. After that, people started chatting to them casually, like old acquaintances. Whether people accept a robot isn't decided by how close to human it is. That's what I think now."
+    ],
+    "options": [
+     "Keeping it machine-like actually makes it easier to warm to",
+     "Making it truly human-like needs better technology",
+     "Operation should be simplified so elderly people can use it",
+     "Its expressions should be made more natural so people don't find it creepy"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：研究者说：「まるで昔からの知り合いのように、気軽に話しかけてくださるようになったんです。」「人に受け入れられるかどうかは、どれだけ人に近いかでは決まらない。」\n推理：以前追求和人一模一样，「ところが」越像越让人觉得「気味が悪い」；改成「目は丸い光だけ」、声音一听就是机器以后，老人们反而像对老熟人一样搭话。结论否定了“越像人越好”，也就是保留机器感反而更受亲近。",
+   "en": "Evidence: The researcher says: 「まるで昔からの知り合いのように、気軽に話しかけてくださるようになったんです。」 and 「人に受け入れられるかどうかは、どれだけ人に近いかでは決まらない。」\nReasoning: They used to aim for perfect likeness, but 「ところが」 the more lifelike, the more 「気味が悪い」. Once they went to 「目は丸い光だけ」 and an obviously machine voice, the residents chatted to it like an old friend. His conclusion rejects 'the more human, the better': keeping it machine-like makes it easier to warm to."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "他提到一点不自然就显眼，但结论是不再追求像人，而不是继续改进技术。",
+    "en": "He notes small flaws stand out, but concludes against chasing likeness — not for better tech."
+   },
+   {
+    "zh": "老人院只是使用的场所，他没讲操作难易。",
+    "en": "The care home is just where they were used; he says nothing about ease of operation."
+   },
+   {
+    "zh": "他听到「気味が悪い」后不是把表情做得更自然，而是去掉表情，只留圆形的光点。",
+    "en": "After hearing 「気味が悪い」 he didn't make the face more natural — he removed the expressions, leaving just round lights."
+   }
+  ],
+  "traps": [
+   "twisted",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-311",
+  "type": "gaiyou",
+  "scene": "講演会で、家計の専門家が話しています。",
+  "question": "専門家は何について話していますか。",
+  "lines": [
+   [
+    "F",
+    "節約を始めても長続きしない、というご相談をよくいただきます。お話を伺うと、皆さん、コーヒー一杯、雑誌一冊といった、小さな楽しみから削っていらっしゃるんですね。でも、それで浮くお金はわずかなのに、毎日がずいぶん味気なくなる。そして結局、その反動で大きな買い物をしてしまう、というのがよくある流れです。私がお勧めしているのは、まず一か月、何にお金を使ったかと、そのときうれしかったかどうかを書き出してみることです。そうすると、なんとなく払い続けていたけれど、なくても困らないものが見えてきます。削るのはそこなんです。逆に、自分を本当に満たしてくれる出費は、堂々と続けていいんですよ。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "小さな出費を減らして、お金をためる方法",
+   "小さな楽しみを我慢して、節約を続けるこつ",
+   "大きな買い物をしないための心構え",
+   "自分にとって必要な出費を見分けること"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "在讲座上，一位家庭理财专家在讲话。",
+    "question": "专家在讲什么？",
+    "lines": [
+     "常有人来咨询，说开始节约了却坚持不下去。听他们一说，大家都是从一杯咖啡、一本杂志这样的小乐趣开始削减的。可是，这样省下的钱很少，每天却变得索然无味。结果反弹，买了大件东西——这是常见的过程。我推荐的是，先用一个月，把钱花在什么上、当时高不高兴写出来。这样一来，就能看出那些一直不知不觉在付、但没有也无所谓的东西。要削减的是那些。反过来，真正让自己满足的开销，大可以理直气壮地继续。"
+    ],
+    "options": [
+     "减少小额开销来存钱的方法",
+     "忍住小乐趣、坚持节约的诀窍",
+     "避免买大件东西的心态",
+     "分辨对自己来说必要的开销"
+    ]
+   },
+   "en": {
+    "scene": "A household-finance expert is speaking at a lecture.",
+    "question": "What is the expert talking about?",
+    "lines": [
+     "I often hear from people who start saving but can't keep it up. When I ask, they've all started by cutting small pleasures — a cup of coffee, a magazine. But the money that frees up is tiny, while every day becomes rather dreary. And then the rebound comes and they make a big purchase — that's the usual pattern. What I recommend is first, for one month, writing down what you spent money on and whether it made you happy at the time. Then you start to see the things you've kept paying for without thinking but wouldn't miss. That's what you cut. Conversely, spending that truly satisfies you, you can carry on with, no apology needed."
+    ],
+    "options": [
+     "How to save money by cutting small expenses",
+     "Tips for keeping up savings by giving up small pleasures",
+     "The right mindset to avoid big purchases",
+     "Telling apart the spending that matters to you"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：专家说：「削るのはそこなんです。」又说：「自分を本当に満たしてくれる出費は、堂々と続けていいんですよ。」\n推理：她先讲常见的失败：从小乐趣削起，省得少、日子「味気なく」，最后反弹买大件。她推荐写下钱花在哪、当时「うれしかったかどうか」，找出「なくても困らないもの」去削，真正让自己满足的照花。核心是分辨对自己必要的开销。",
+   "en": "Evidence: The expert says: 「削るのはそこなんです。」 and 「自分を本当に満たしてくれる出費は、堂々と続けていいんですよ。」\nReasoning: She first describes the usual failure: cutting small pleasures saves little, makes life 「味気なく」, and ends in a rebound purchase. She recommends writing down each expense and whether you were 「うれしかったかどうか」, cutting the 「なくても困らないもの」 and keeping what truly satisfies you. The core is telling which spending you really need."
+  },
+  "wrong": [
+   {
+    "zh": "她说从小乐趣削减省不了多少钱，还会反弹，正好相反。",
+    "en": "She says cutting small pleasures saves little and backfires — the opposite."
+   },
+   {
+    "zh": "她说削减小乐趣会让日子「味気なくなる」、还会反弹，正是坚持不下去的原因。",
+    "en": "She says cutting small pleasures makes life dreary and backfires: that is why saving fails."
+   },
+   {
+    "zh": "买大件只是反弹的一个例子，不是主题。",
+    "en": "The big purchase is just an example of the rebound, not the topic."
+   },
+   null
+  ],
+  "traps": [
+   "twisted",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-312",
+  "type": "gaiyou",
+  "scene": "ホテルで、支配人と女の人が話しています。",
+  "question": "支配人は、接客のマニュアルについてどう考えていますか。",
+  "lines": [
+   [
+    "F",
+    "支配人、新人向けの接客マニュアルですが、もっと細かく書いたほうがいいでしょうか。先月、お客様への対応で迷ってしまった新人がいまして。"
+   ],
+   [
+    "M",
+    "へえ、どんな場面だったの？"
+   ],
+   [
+    "F",
+    "お子さん連れのお客様に、レストランで、決まりにない席の移動を頼まれて、どうしていいか分からなかったようです。"
+   ],
+   [
+    "M",
+    "なるほどね。でも、ああいう場面を一つ一つ書き出していったら、きりがないよ。それに、書いてないことはしちゃいけないんだ、って思わせてしまうのも心配でね。"
+   ],
+   [
+    "F",
+    "では、マニュアルは今のままで？"
+   ],
+   [
+    "M",
+    "安全とか料金とか、絶対に守ってほしいことは、きちんと書く。そのうえで、それ以外のことは、お客様のためになるかどうかで、自分で判断してかまわない、ってひとこと、はっきり書いておきたいね。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "新人が迷わないよう、あらゆる場面を細かく書くべきだ",
+   "守るべきことだけを示し、あとは現場の判断に任せたい",
+   "書いてもきりがないので、マニュアルはなくしてもいい",
+   "決まりにない頼みは、断るようにはっきり書くべきだ"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "在酒店里，经理和一个女人在说话。",
+    "question": "经理对接待客人的手册是怎么想的？",
+    "lines": [
+     "经理，给新人的接待手册，是不是写得更细一些比较好？上个月有个新人在接待客人时不知所措。",
+     "哦，是什么情况？",
+     "在餐厅里，带孩子的客人提出要换到规定之外的座位，他好像不知道该怎么办。",
+     "原来如此。不过，那样的情况一个个写出来的话，就没完没了了。而且，我也担心会让他们以为“没写的事就不能做”。",
+     "那么，手册就维持现状？",
+     "安全啦、费用啦，这些一定要遵守的事写清楚。在此基础上，我想明确写上一句：除此之外的事，可以根据是否对客人有益自己判断。"
+    ],
+    "options": [
+     "为了让新人不迷茫，应该把所有情况都写细",
+     "只写出必须遵守的，其余交给一线自己判断",
+     "写也写不完，所以手册取消也可以",
+     "规定之外的请求，应该明确写上要拒绝"
+    ]
+   },
+   "en": {
+    "scene": "At a hotel, the manager and a woman are talking.",
+    "question": "What does the manager think about the customer-service manual?",
+    "lines": [
+     "Sir, about the service manual for new staff — should we make it more detailed? Last month one of the new staff didn't know how to handle a guest.",
+     "Oh, what was the situation?",
+     "In the restaurant, a guest with children asked to move to a seat that the rules don't cover, and he didn't know what to do.",
+     "I see. But if we wrote out every situation like that, there'd be no end to it. And I'd worry it makes them think anything not written down is forbidden.",
+     "So we leave the manual as it is?",
+     "Things they absolutely must follow, like safety and charges, we write down properly. On top of that, I want one clear line saying that for anything else, they may judge for themselves by whether it helps the guest."
+    ],
+    "options": [
+     "Every situation should be written out in detail so new staff don't get stuck",
+     "Set out only what must be followed and leave the rest to staff's judgement",
+     "There's no end to writing it, so the manual could be scrapped",
+     "The manual should clearly say to refuse requests the rules don't cover"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：经理说：「安全とか料金とか、絶対に守ってほしいことは、きちんと書く。」「それ以外のことは、お客様のためになるかどうかで、自分で判断してかまわない」\n推理：女的提议写得更细，经理用「でも」反对：一个个写「きりがない」，还怕让人以为没写的就不能做。被问「では、マニュアルは今のままで？」时，他给出两部分：必须守的写清楚，「そのうえで」其余交给员工判断。",
+   "en": "Evidence: The manager says: 「安全とか料金とか、絶対に守ってほしいことは、きちんと書く。」 and 「それ以外のことは、お客様のためになるかどうかで、自分で判断してかまわない」\nReasoning: The woman suggests more detail; with 「でも」 he objects that listing every case has 「きりがない」 and might make staff think anything unwritten is forbidden. Asked 「では、マニュアルは今のままで？」, he gives two parts: write the must-follow rules clearly, and 「そのうえで」 leave the rest to staff judgement."
+  },
+  "wrong": [
+   {
+    "zh": "这是女人的提议，经理说那样「きりがない」。",
+    "en": "That's the woman's suggestion; he says there'd be 「きりがない」."
+   },
+   null,
+   {
+    "zh": "他说的是不必写尽所有场面，安全和费用还要「きちんと書く」，没说取消手册。",
+    "en": "He says not every case needs writing, but safety and charges must be 「きちんと書く」 — he doesn't scrap it."
+   },
+   {
+    "zh": "他正相反：规定之外的事，可以看是否对客人有益「自分で判断してかまわない」。",
+    "en": "The opposite: for anything outside the rules, staff 「自分で判断してかまわない」 by whether it helps the guest."
+   }
+  ],
+  "traps": [
+   "twisted",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-313",
+  "type": "gaiyou",
+  "scene": "料理教室で、料理研究家が話しています。",
+  "question": "料理研究家は何について話していますか。",
+  "lines": [
+   [
+    "F",
+    "私のレシピには、塩やしょうゆの量を「適量」としか書いていないものがあります。不親切だというお叱りを受けることもあるんですが、これにはちゃんと理由があるんです。同じ野菜でも、季節や育った土地によって、甘みや水分がずいぶん違いますし、何より、おいしいと感じる塩加減は、人によって違う。何グラムと書いてしまうと、皆さん、その数字を守ることに一生懸命になって、味見をなさらなくなるんですね。数字どおりに作って、なんだか物足りないと思っても、こういうものなんだろう、で済ませてしまう。ですから、少し入れては味を見て、また足す。その繰り返しの中で、ご自分の舌を育てていただきたいんです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "味見をしながら自分の好みの味を知ること",
+   "季節によって野菜の味が変わる理由",
+   "レシピの分量を正確に量ることの大切さ",
+   "塩やしょうゆを入れすぎないための注意"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "在烹饪教室里，一位烹饪研究家在讲话。",
+    "question": "烹饪研究家在讲什么？",
+    "lines": [
+     "我的食谱里，有的盐和酱油的量只写着“适量”。有时会被批评说不贴心，不过这是有理由的。同样的蔬菜，季节和产地不同，甜味和水分会差很多；更重要的是，觉得好吃的咸淡因人而异。一旦写了多少克，大家就一心想着守住那个数字，不再尝味道了。按数字做出来，就算觉得有点不够味，也会以为“大概就是这样吧”而作罢。所以，放一点，尝一尝，再加一点。我希望大家在这样的反复中，培养自己的味觉。"
+    ],
+    "options": [
+     "边尝边了解自己喜欢的味道",
+     "蔬菜味道随季节变化的原因",
+     "准确称量食谱分量的重要性",
+     "怎样避免盐和酱油放太多"
+    ]
+   },
+   "en": {
+    "scene": "A cookery expert is speaking at a cooking class.",
+    "question": "What is the cookery expert talking about?",
+    "lines": [
+     "Some of my recipes say only 'to taste' for salt and soy sauce. I sometimes get told off for being unhelpful, but there's a proper reason. The same vegetable varies a lot in sweetness and moisture depending on the season and where it was grown, and above all, the saltiness that tastes good differs from person to person. Once I write so many grams, everyone concentrates on sticking to the number and stops tasting. Even if the result seems a bit lacking, they settle for 'I suppose that's how it is'. So add a little, taste, add more. Through that repetition, I want you to train your own palate."
+    ],
+    "options": [
+     "Getting to know the taste you like by tasting as you go",
+     "Why vegetables taste different in different seasons",
+     "The importance of measuring recipe quantities precisely",
+     "Tips for not adding too much salt or soy sauce"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：烹饪研究家说：「少し入れては味を見て、また足す。」「その繰り返しの中で、ご自分の舌を育てていただきたいんです。」\n推理：前面是只写「適量」的理由：蔬菜因季节、产地不同，好吃的咸淡也因人而异；写了克数，大家就「味見をなさらなくなる」。「ですから」引出主旨：边尝边加，了解自己喜欢的味道。",
+   "en": "Evidence: The cooking expert says: 「少し入れては味を見て、また足す。」 and 「その繰り返しの中で、ご自分の舌を育てていただきたいんです。」\nReasoning: What comes before is why she writes only 「適量」: vegetables differ by season and soil, and the right saltiness differs by person; given grams, people 「味見をなさらなくなる」. 「ですから」 brings the point: taste as you add and learn the flavour you like."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "季节差异只是不写克数的理由之一，她没解释为什么会变。",
+    "en": "Seasonal difference is just one reason for not giving grams; she doesn't explain why it happens."
+   },
+   {
+    "zh": "她说守着数字就不尝味道了，正好相反。",
+    "en": "She says sticking to numbers stops people tasting — the opposite."
+   },
+   {
+    "zh": "她没讲放多了怎么办，讲的是一点点加、边尝边调。",
+    "en": "She isn't warning against too much; she's saying add a little and taste."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-314",
+  "type": "gaiyou",
+  "scene": "男の人と女の人が、年賀状について話しています。",
+  "question": "女の人は、年賀状についてどうしようと思っていますか。",
+  "lines": [
+   [
+    "M",
+    "今年から、年賀状やめようと思ってるんだ。最近はみんな、メッセージで済ませてるしさ。"
+   ],
+   [
+    "F",
+    "そうなんだ。実は私も、毎年あれだけの枚数を書くのは、正直しんどいなって思ってた。"
+   ],
+   [
+    "M",
+    "だよね。"
+   ],
+   [
+    "F",
+    "でもね、この前、昔お世話になった先生から、手書きでひとこと添えた年賀状が届いたの。もう何年も会ってないのに、それだけで、まだつながってるんだなって感じられて。"
+   ],
+   [
+    "M",
+    "へえ。"
+   ],
+   [
+    "F",
+    "だから、全部やめちゃうのは、もったいない気がするんだ。習慣だからって誰にでも出すのはやめて、本当に気持ちを伝えたい人にだけ、ちゃんと書こうかなって。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "書くのが大変なので、メッセージで済ませたい",
+   "先生のように、全員にひとこと添えて出したい",
+   "習慣で出すのはやめて、相手を選んで心を込めたい",
+   "うれしいものなので、これまでどおり続けたい"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "一个男人和一个女人在谈论贺年卡。",
+    "question": "女人打算怎样对待贺年卡？",
+    "lines": [
+     "我打算从今年起不寄贺年卡了。最近大家都用消息就打发了嘛。",
+     "这样啊。其实我也觉得，每年写那么多张，说实话挺累的。",
+     "就是嘛。",
+     "不过呢，前些日子，以前很照顾我的老师寄来一张手写附言的贺年卡。都好几年没见了，光凭这个，就觉得我们还连着呢。",
+     "哦。",
+     "所以我觉得全都不寄了太可惜。我想不再因为是习惯就谁都寄，只给真正想传达心意的人好好写。"
+    ],
+    "options": [
+     "写起来太累，想用消息打发",
+     "想像老师那样，给所有人都写上附言寄出",
+     "不再出于习惯寄，而是选对象用心写",
+     "因为收到让人高兴，想照旧继续"
+    ]
+   },
+   "en": {
+    "scene": "A man and a woman are talking about New Year cards.",
+    "question": "What does the woman intend to do about New Year cards?",
+    "lines": [
+     "I'm thinking of giving up New Year cards from this year. Everyone just sends messages these days anyway.",
+     "Oh, really? Actually, I've honestly been finding it exhausting writing that many every year.",
+     "Right?",
+     "But the other day I got a card from a teacher who was good to me years ago, with a handwritten note. We haven't met in years, but just that made me feel we're still connected.",
+     "Huh.",
+     "So I think giving them all up would be a waste. I'll stop sending them to everyone just out of habit, and write properly only to the people I really want to reach."
+    ],
+    "options": [
+     "Writing them is a chore, so she'll just send messages",
+     "Like her teacher, she'll add a note on every card she sends to everyone",
+     "Stop sending out of habit and write with care to chosen people",
+     "Cards are a joy, so she'll carry on as before"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「習慣だからって誰にでも出すのはやめて、本当に気持ちを伝えたい人にだけ、ちゃんと書こうかなって。」\n推理：她先附和男的，承认每年写那么多「しんどい」；「でもね」后讲老师寄来手写附言的贺卡，让她觉得还连着，所以全部停掉「もったいない」。结论有两半：不再出于习惯谁都寄，只给想传达心意的人用心写。",
+   "en": "Evidence: The woman says: 「習慣だからって誰にでも出すのはやめて、本当に気持ちを伝えたい人にだけ、ちゃんと書こうかなって。」\nReasoning: She first agrees with him that writing so many is 「しんどい」; after 「でもね」 she tells of her old teacher's card with a handwritten note that made her feel still connected, so stopping entirely seems 「もったいない」. Her plan has two halves: stop sending to everyone out of habit, and write with care only to those she really wants to reach."
+  },
+  "wrong": [
+   {
+    "zh": "她承认写很累，但接着说全部不寄「もったいない」。",
+    "en": "She admits it's tiring, but then says giving them all up would be 「もったいない」."
+   },
+   {
+    "zh": "老师的卡只是让她改变想法的契机；她说的是不再「誰にでも出す」。",
+    "en": "The teacher's card is only what changed her mind; she says she'll stop sending to everyone."
+   },
+   null,
+   {
+    "zh": "她说要停止「習慣だからって誰にでも出す」，不是照旧。",
+    "en": "She'll stop sending 「習慣だからって誰にでも」 — not carry on as before."
+   }
+  ],
+  "traps": [
+   "attitude-combo",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-315",
+  "type": "gaiyou",
+  "scene": "講演会で、言葉の研究者が話しています。",
+  "question": "研究者は何について話していますか。",
+  "lines": [
+   [
+    "F",
+    "「最近の若い人は敬語が使えない」という声を、よく耳にします。確かに、「させていただく」をやたらと使ったり、尊敬語と謙譲語を取り違えたりする例は珍しくありません。"
+   ],
+   [
+    "F",
+    "ただ、明治や大正のころの新聞を調べてみると、同じような嘆きが、どの時代にも載っているんです。敬語は、昔からずっと「乱れている」と言われ続けてきたわけです。"
+   ],
+   [
+    "F",
+    "そもそも敬語というのは、話す人と相手との関係を言葉で表す仕組みです。身分の上下がはっきりしていた時代と、職場でも肩書きより役割で人と接する今とでは、表したい関係そのものが違います。"
+   ],
+   [
+    "F",
+    "「させていただく」がこれほど広まったのも、相手を高めるというより、相手とほどよい距離を取りたいという今の感覚に合っているからでしょう。"
+   ],
+   [
+    "F",
+    "敬語が乱れたと嘆く前に、私たちが今、相手とどんな関係を結ぼうとしているのか。そちらに目を向けてみてはいかがでしょうか。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "敬語が時代の人間関係に左右されること",
+   "若い人に正しい敬語を身につけさせる方法",
+   "昔の新聞に見られる敬語の間違い",
+   "「させていただく」の正しい使い方"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "讲座上，一位语言研究者在讲话。",
+    "question": "研究者在讲什么？",
+    "lines": [
+     "常听到有人说“现在的年轻人不会用敬语”。的确，滥用「させていただく」、把尊敬语和自谦语弄混的例子并不少见。",
+     "不过，查一查明治、大正时期的报纸就会发现，每个时代都登着同样的感叹。也就是说，敬语从很早以前起就一直被说成“乱了”。",
+     "说到底，敬语是用语言来表示说话人和对方关系的机制。身份上下分明的时代，和在职场上也是按角色而不是头衔与人打交道的现在，想表达的关系本身就不同。",
+     "「させていただく」之所以这么普及，也是因为比起抬高对方，它更符合现在想和对方保持适当距离的感觉吧。",
+     "在感叹敬语乱了之前，不妨先看看我们现在想和对方建立怎样的关系。"
+    ],
+    "options": [
+     "敬语会随时代的人际关系而改变",
+     "让年轻人掌握正确敬语的方法",
+     "旧报纸上出现的敬语错误",
+     "「させていただく」的正确用法"
+    ]
+   },
+   "en": {
+    "scene": "At a lecture, a language researcher is speaking.",
+    "question": "What is the researcher talking about?",
+    "lines": [
+     "We often hear that young people today can't use honorifics. True, examples of overusing 'sasete itadaku' or mixing up respectful and humble forms aren't rare.",
+     "But look at newspapers from the Meiji and Taisho eras and you find the same laments in every period. Honorifics have always been said to be 'in disarray.'",
+     "Honorifics are, at root, a system for expressing in words the relationship between speaker and listener. An age of clear rank and today, when even at work we deal with people by role rather than title, differ in the very relationships they want to express.",
+     "'Sasete itadaku' has spread so far probably because it suits a present-day wish to keep a comfortable distance from others rather than to elevate them.",
+     "Before lamenting that honorifics are in disarray, why not look at what kind of relationship we're trying to build with others today?"
+    ],
+    "options": [
+     "That honorifics are shaped by each era's relationships",
+     "How to teach young people correct honorifics",
+     "Honorific mistakes found in old newspapers",
+     "The correct use of 'sasete itadaku'"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「敬語というのは、話す人と相手との関係を言葉で表す仕組みです。」「表したい関係そのものが違います。」最后又要大家看“我们想和对方建立怎样的关系”。\n推理：她先承认有误用的例子，又用旧报纸说明“敬语乱了”的感叹每个时代都有；接着说敬语是表示人际关系的机制，时代不同，要表达的关系也不同；「させていただく」普及也是因为符合现在的距离感。主旨是敬语随时代的人际关系而变。",
+   "en": "Evidence: 「敬語というのは、話す人と相手との関係を言葉で表す仕組みです。」 and 「表したい関係そのものが違います。」; she ends by asking what relationship we are trying to build.\nReasoning: She grants that misuse exists, then shows from old newspapers that every era lamented 'disordered' honorifics; honorifics express relationships, which differ by era; even 「させていただく」 spread because it fits today's sense of distance. Her point: honorifics change with the relationships of the age."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "她没讲怎么教，反而对“敬语乱了”这种说法提出疑问。",
+    "en": "She doesn't discuss teaching; she questions the idea of decline itself."
+   },
+   {
+    "zh": "旧报纸上登的是对敬语的感叹，不是错误，而且只是论据。",
+    "en": "The old papers carried laments, not mistakes, and are only evidence."
+   },
+   {
+    "zh": "「させていただく」只是说明距离感的例子，没讲用法。",
+    "en": "「させていただく」 is an example of the sense of distance; its usage isn't taught."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-316",
+  "type": "gaiyou",
+  "scene": "ラジオで、古い住宅の修理をしている会社の社長が話しています。",
+  "question": "社長は、家についてどう考えていますか。",
+  "lines": [
+   [
+    "M",
+    "日本の木造の家は、三十年もすれば価値がなくなる、とよく言われます。だから古くなったら建て替える、というのが当たり前になってきました。"
+   ],
+   [
+    "M",
+    "でも、仕事で百年近く前の家を直していると、柱や梁は、今の家よりよほど丈夫だったりするんです。木そのものが弱いわけではない。"
+   ],
+   [
+    "M",
+    "違いは手の入れ方なんですね。昔の家は、障子を張り替え、屋根を葺き替え、少しずつ直しながら住むことを前提に建てられていた。直す職人も、町の中にいました。"
+   ],
+   [
+    "M",
+    "今の家は、完成したときが一番いい状態で、あとは古くなる一方、という考え方で建てられています。それなら、三十年で寿命が来るのも当然でしょう。"
+   ],
+   [
+    "M",
+    "新しい技術を否定するつもりはありません。ただ、家との付き合い方そのものは、昔の人に学ぶところが大きいのではないでしょうか。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "古い家のほうが丈夫なので、建て替えるべきではない",
+   "新しい技術を取り入れれば、家の寿命は延ばせる",
+   "木造の家は、三十年ほどで建て替えるのが合理的だ",
+   "家の寿命は、住み始めてからの手入れで決まる"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "广播里，一家修缮老房子的公司的社长在讲话。",
+    "question": "社长对房子是怎么想的？",
+    "lines": [
+     "常有人说，日本的木造房子过三十年就没价值了。所以旧了就拆了重建，已经成了理所当然的事。",
+     "可是，在工作中修缮近百年前的房子时，柱子和房梁常常比现在的房子结实得多。并不是木头本身不结实。",
+     "区别在于怎么打理。以前的房子，是以换糊纸拉门、重铺屋顶、一点一点修着住为前提建的。修房子的工匠也就在镇子里。",
+     "现在的房子是按照“建成时状态最好，之后只会越来越旧”的思路建的。那样的话，三十年寿命到头也是理所当然的吧。",
+     "我并不想否定新技术。只是，在和房子相处的方式上，我们恐怕有很多地方要向以前的人学习。"
+    ],
+    "options": [
+     "老房子更结实，所以不应该重建",
+     "采用新技术就能延长房子的寿命",
+     "木造房子三十年左右重建是合理的",
+     "房子的寿命取决于住进去以后的打理"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, the head of a company that repairs old houses is speaking.",
+    "question": "What does the company head think about houses?",
+    "lines": [
+     "People often say a Japanese wooden house loses its value after about thirty years, so rebuilding once it gets old has become the norm.",
+     "But when I repair houses nearly a hundred years old, the pillars and beams are often far sturdier than in today's houses. It isn't that wood itself is weak.",
+     "The difference is upkeep. Old houses were built on the assumption that you'd re-paper the screens, re-roof, and live in them while repairing bit by bit. And the craftsmen who did the repairs lived in town.",
+     "Today's houses are built on the idea that they're at their best on completion and simply age from then on. No wonder they wear out in thirty years.",
+     "I'm not against new technology. But in how we relate to our houses, I think we have a great deal to learn from people in the past."
+    ],
+    "options": [
+     "Old houses are sturdier, so they shouldn't be rebuilt",
+     "New technology can extend a house's life",
+     "Rebuilding a wooden house after about thirty years makes sense",
+     "A house's life depends on the upkeep once you start living in it"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「違いは手の入れ方なんですね。」「今の家は、完成したときが一番いい状態で、あとは古くなる一方、という考え方で建てられています。それなら、三十年で寿命が来るのも当然でしょう。」\n推理：他说老房子的柱梁结实，但「木そのものが弱いわけではない」，区别在于「手の入れ方」：以前是一边修一边住，现在是建成时最好、之后只会变旧，所以三十年就到头。最后说和房子相处的方式要向以前的人学。可见他认为房子能用多久取决于住进去后的打理。",
+   "en": "Evidence: 「違いは手の入れ方なんですね。」 and 「今の家は、完成したときが一番いい状態で、あとは古くなる一方、という考え方で建てられています。それなら、三十年で寿命が来るのも当然でしょう。」\nReasoning: Old beams are sturdy, but 「木そのものが弱いわけではない」; the difference is 「手の入れ方」 — old houses were lived in while being repaired, new ones peak at completion and only age, so they last thirty years. He ends by saying we can learn from the past in how we relate to houses. So a house's life depends on upkeep after moving in."
+  },
+  "wrong": [
+   {
+    "zh": "老房子结实只是论据，他说的重点是打理方式，不是禁止重建。",
+    "en": "Sturdy old houses are evidence; his point is upkeep, not a ban on rebuilding."
+   },
+   {
+    "zh": "他只说「新しい技術を否定するつもりはありません」，没说靠技术延长寿命。",
+    "en": "He only says he isn't against new technology, not that it extends a house's life."
+   },
+   {
+    "zh": "三十年重建是他开头引用的一般看法，他持怀疑态度。",
+    "en": "Thirty-year rebuilding is the common view he quotes and questions."
+   },
+   null
+  ],
+  "traps": [
+   "twisted",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-317",
+  "type": "gaiyou",
+  "scene": "大学の授業で、先生が話しています。",
+  "question": "先生は何について話していますか。",
+  "lines": [
+   [
+    "M",
+    "ある町で住民の貯蓄の平均を調べたら、一千万円を超えていたとします。この町の人はずいぶん余裕があるんだな、と思いますよね。"
+   ],
+   [
+    "M",
+    "ところが、実際に一人一人の額を並べてみると、大半の人は数百万円以下で、ごく一部の資産家が平均を大きく引き上げていた、ということがよくあります。"
+   ],
+   [
+    "M",
+    "平均というのは計算が簡単で、比べるのにも便利です。ですから、新聞でもテレビでも、毎日のように使われています。"
+   ],
+   [
+    "M",
+    "でも、数字が一つにまとめられたとたん、その裏にあるばらつきは見えなくなります。真ん中の人がどのくらいなのか、どこに人が集まっているのか。それを見ないまま平均だけで判断すると、町の実態とはかけ離れた結論になりかねません。"
+   ],
+   [
+    "M",
+    "今日から扱うデータでも、平均を出す前に、必ず一度、全体の分布をグラフにして眺めてみてください。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "町の住民の貯蓄を正しく調べる方法",
+   "平均だけを見て判断することの危うさ",
+   "平均の数字が報道でよく使われる理由",
+   "一部の資産家が町の経済に与える影響"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "大学的课上，老师在讲话。",
+    "question": "老师在讲什么？",
+    "lines": [
+     "假设调查某个镇居民存款的平均值，结果超过了一千万日元。大家会觉得这个镇的人很宽裕吧。",
+     "可是，实际把每个人的金额排出来一看，常常是大多数人在几百万日元以下，极少数有钱人把平均值大大拉高了。",
+     "平均值计算简单，比较起来也方便。所以报纸、电视几乎每天都在用。",
+     "可是，数字一旦被归结成一个，背后的离散程度就看不见了。处在中间的人是多少？人集中在哪里？不看这些，只凭平均值判断，就可能得出和镇子实际情况相去甚远的结论。",
+     "从今天开始处理的数据，在算平均值之前，也请务必先把整体分布画成图看一看。"
+    ],
+    "options": [
+     "正确调查镇上居民存款的方法",
+     "只看平均值做判断的危险",
+     "平均值在报道中常被使用的原因",
+     "少数有钱人对镇子经济的影响"
+    ]
+   },
+   "en": {
+    "scene": "In a university class, a teacher is speaking.",
+    "question": "What is the teacher talking about?",
+    "lines": [
+     "Suppose you surveyed a town and found residents' average savings topped ten million yen. You'd think people there are pretty well off, wouldn't you?",
+     "But when you actually line up each person's amount, it often turns out most have a few million or less, and a handful of wealthy people pull the average way up.",
+     "Averages are easy to calculate and handy for comparison, which is why newspapers and TV use them almost daily.",
+     "But the moment numbers are boiled down to one, the spread behind them disappears. Where's the person in the middle? Where are people clustered? Judge by the average alone without looking, and you may reach conclusions far from the town's reality.",
+     "With the data we'll handle from today, before computing any average, always plot the whole distribution and look at it first."
+    ],
+    "options": [
+     "How to survey residents' savings correctly",
+     "The danger of judging by averages alone",
+     "Why averages are common in the news",
+     "How a few wealthy people affect a town's economy"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「それを見ないまま平均だけで判断すると、町の実態とはかけ離れた結論になりかねません。」最后要学生先看整体分布。\n推理：镇子存款只是例子，说明少数人会拉高平均；平均值方便、常用于报道是让步；主旨是平均值掩盖离散程度，只看它判断有危险。",
+   "en": "Evidence: 「それを見ないまま平均だけで判断すると、町の実態とはかけ離れた結論になりかねません。」 and he tells students to look at the distribution first.\nReasoning: The savings are just an example of a few people skewing an average; the convenience of averages in the news is a concession. The point: averages hide the spread, so judging by them alone is risky."
+  },
+  "wrong": [
+   {
+    "zh": "镇子的存款只是举的例子，不是讲调查方法。",
+    "en": "The town's savings are only an example, not a lesson in surveying."
+   },
+   null,
+   {
+    "zh": "报道常用平均值只是让步，之后用「でも」转到它的问题。",
+    "en": "Media use is a concession; 「でも」 turns to the problem."
+   },
+   {
+    "zh": "有钱人只是说明平均被拉高的例子，没讲对经济的影响。",
+    "en": "The wealthy illustrate a skewed average; economic impact isn't discussed."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-318",
+  "type": "gaiyou",
+  "scene": "会社で、女の人と男の人が、週休三日制について話しています。",
+  "question": "男の人は、週休三日制についてどう考えていますか。",
+  "lines": [
+   [
+    "F",
+    "来年度から、希望すれば週休三日にできるようになるんだって。田中さん、どうする？"
+   ],
+   [
+    "M",
+    "制度ができること自体は歓迎だよ。子どもの送り迎えだの介護だの、事情は人それぞれだし、働き方を選べるに越したことはないからね。"
+   ],
+   [
+    "F",
+    "じゃあ、申し込むの？"
+   ],
+   [
+    "M",
+    "うーん、僕自身は見送るかな。休みが一日増えたところで、仕事の量が減るわけじゃなし。四日で同じだけこなそうものなら、連日の残業は免れないだろうし。"
+   ],
+   [
+    "F",
+    "確かに。会議もぎゅうぎゅうに詰め込まれそうだしね。"
+   ],
+   [
+    "M",
+    "そうなんだよ。会社が仕事の割り振りまで見直すというなら話は別だけど、今のままじゃ、休んだ人の分を誰かがかぶるだけになりかねないよ。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "仕事が減るなら、すぐにでも利用したい",
+   "制度には賛成だが、自分は今は使わない",
+   "働き方を選べるのはいいが、負担が偏るので反対だ",
+   "子育てや介護をする人だけが使うべきだ"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "公司里，女人和男人在谈每周休三天的制度。",
+    "question": "男人对每周休三天的制度是怎么想的？",
+    "lines": [
+     "听说从下一年度开始，申请的话就可以每周休三天。田中，你怎么打算？",
+     "有这个制度本身我是欢迎的。接送孩子啦、照顾老人啦，每个人情况都不一样，能选择工作方式当然再好不过。",
+     "那你申请吗？",
+     "嗯……我自己还是先不申请吧。就算多休一天，工作量也不会减少。要是想在四天里干完同样的活，天天加班恐怕是免不了的。",
+     "确实。会议好像也会被塞得满满的。",
+     "就是啊。公司要是连工作分配都重新调整，那就另当别论了，可照现在这样，很可能只会变成别人替休息的人扛活。"
+    ],
+    "options": [
+     "如果工作减少，马上就想用",
+     "赞成制度，但自己现在不用",
+     "能选择工作方式是好事，但负担会不均，所以反对",
+     "应该只让带孩子或照顾老人的人用"
+    ]
+   },
+   "en": {
+    "scene": "At a company, a woman and a man are talking about a four-day working week.",
+    "question": "What does the man think about the four-day week?",
+    "lines": [
+     "From next year, apparently we can switch to a three-day weekend if we want. What will you do, Tanaka?",
+     "I welcome the scheme itself. School runs, caring duties — everyone's situation is different, and being able to choose how you work can only be a good thing.",
+     "So you'll apply?",
+     "Hmm, I think I'll pass myself. An extra day off doesn't mean any less work. Try to get the same amount done in four days and overtime every night would be unavoidable.",
+     "True. Meetings would probably get crammed in too.",
+     "Exactly. If the company rethought how work is divided up, that'd be another matter, but as things are, someone could just end up covering for whoever's off."
+    ],
+    "options": [
+     "If the work is reduced, he wants to use it right away",
+     "He supports the scheme but won't use it himself for now",
+     "Choice is good, but he opposes it because the burden would fall unevenly",
+     "Only people with childcare or caring duties should use it"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「制度ができること自体は歓迎だよ。」又说：「僕自身は見送るかな。」\n推理：他对制度本身持肯定态度（「〜に越したことはない」），但工作量不变，四天干完必然加班，还可能让别人替休息的人扛活。只有公司重新分配工作才「話は別」。所以是“赞成制度，但现状下自己不用”。",
+   "en": "Evidence: He says 「制度ができること自体は歓迎だよ。」 and 「僕自身は見送るかな。」\nReasoning: He approves of the scheme itself (「〜に越したことはない」), but the workload stays the same, so four days means unavoidable overtime and others covering for whoever is off. Only reallocated work would be 「話は別」. So: for the scheme, but not using it now."
+  },
+  "wrong": [
+   {
+    "zh": "他说的条件是公司重新分配工作，不是工作减少；现在他不打算用。",
+    "en": "His condition is reallocating work, not less work; he won't use it now."
+   },
+   null,
+   {
+    "zh": "他说「制度ができること自体は歓迎だよ」，并不反对制度；负担不均只是他自己暂不使用的理由。",
+    "en": "He says 「制度ができること自体は歓迎だよ」 — he doesn't oppose it; the uneven burden is only why he won't use it himself."
+   },
+   {
+    "zh": "带孩子、照顾老人是他说明制度好处的例子，没说只给他们用。",
+    "en": "Childcare and caring illustrate its value; he doesn't say only they should use it."
+   }
+  ],
+  "traps": [
+   "attitude-combo",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-319",
+  "type": "gaiyou",
+  "scene": "テレビで、庭師の男の人が話しています。",
+  "question": "庭師は、庭づくりについてどう考えていますか。",
+  "lines": [
+   [
+    "M",
+    "庭をご依頼になる方の多くは、できあがったその日に、きれいに整った庭を見たいとおっしゃいます。お気持ちはよくわかります。"
+   ],
+   [
+    "M",
+    "でも私は、引き渡しの日の庭を、一番いい状態にはしないようにしているんです。木と木の間はわざと広めに空けますし、苔も、まだまばらなところがある。"
+   ],
+   [
+    "M",
+    "植えたばかりの木は、そこから根を張り、枝を伸ばします。最初から隙間なく植えてしまうと、五年もすれば込み合って、今度は切らなければならなくなる。"
+   ],
+   [
+    "M",
+    "十年後に、木々がちょうどいい具合に枝を交わす。その姿から逆算して、今の配置を決めているんです。"
+   ],
+   [
+    "M",
+    "ですから、お引き渡しのときには、「少し寂しく見えるかもしれませんが」と、必ずひとことお伝えしています。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "完成した日に最も美しく見える庭にすべきだ",
+   "込み合った木は、早めに切ったほうがいい",
+   "客の希望どおりに庭を作ることが大切だ",
+   "庭は、完成後の成長を見越して作るものだ"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "电视上，一位男园艺师在讲话。",
+    "question": "园艺师对造园是怎么想的？",
+    "lines": [
+     "委托我们造园的人，很多都说想在完工那天就看到整整齐齐的漂亮庭院。这种心情我很理解。",
+     "可是我尽量不把交付那天的庭院做成最好的状态。树和树之间故意留得宽一些，苔藓也还有稀稀拉拉的地方。",
+     "刚种下的树，从那时起会扎根、伸展枝条。一开始就种得密密麻麻的话，过个五年就挤在一起，到时候又不得不砍掉。",
+     "十年后，树木恰到好处地枝叶交错——我是从那个样子倒推，来决定现在的布局的。",
+     "所以交付的时候，我一定会说一句：“可能看起来有点冷清。”"
+    ],
+    "options": [
+     "应该做成完工那天看起来最美的庭院",
+     "挤在一起的树最好早点砍掉",
+     "按客人的希望造园很重要",
+     "庭院要预见完工后的生长来建造"
+    ]
+   },
+   "en": {
+    "scene": "On TV, a male gardener is speaking.",
+    "question": "What does the gardener think about making gardens?",
+    "lines": [
+     "Many clients say they want to see a neat, beautiful garden on the day it's finished. I understand the feeling well.",
+     "But I make a point of not having the garden at its best on handover day. I leave wide gaps between trees on purpose, and the moss is still patchy in places.",
+     "Newly planted trees then put down roots and spread their branches. Plant them with no gaps from the start, and in five years they're crowded and you have to cut them back.",
+     "Ten years on, the trees' branches will meet just right. I work back from that picture to decide today's layout.",
+     "So at handover, I always say, 'It may look a little sparse.'"
+    ],
+    "options": [
+     "A garden should look its best on the day it's finished",
+     "Crowded trees should be cut back early",
+     "It's important to build the garden the client wants",
+     "A garden is made with its growth after completion in mind"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「植えたばかりの木は、そこから根を張り、枝を伸ばします。」「十年後に、木々がちょうどいい具合に枝を交わす。その姿から逆算して、今の配置を決めているんです。」\n推理：他理解客人想完工当天就好看，但故意留空隙、苔藓也不铺满，因为树会扎根长枝；种太密五年后就得砍。他是从十年后的样子倒推来布局，所以主张造园要预见完工后的生长。",
+   "en": "Evidence: 「植えたばかりの木は、そこから根を張り、枝を伸ばします。」 and 「十年後に、木々がちょうどいい具合に枝を交わす。その姿から逆算して、今の配置を決めているんです。」\nReasoning: He understands clients want it beautiful on day one, but leaves gaps and patchy moss because trees will root and spread; packed planting must be cut back in five years. He works back from the garden ten years on, so a garden should be made anticipating its growth."
+  },
+  "wrong": [
+   {
+    "zh": "这是客人的希望，他说自己故意不这样做。",
+    "en": "That's what clients want; he deliberately doesn't do it."
+   },
+   {
+    "zh": "「切らなければならなくなる」是种太密的后果，他要的是一开始就留空隙。",
+    "en": "Cutting back is the result of crowding; he leaves gaps from the start."
+   },
+   {
+    "zh": "他理解客人的心情，但并不照客人的希望做。",
+    "en": "He understands clients' wishes but doesn't simply follow them."
+   },
+   null
+  ],
+  "traps": [
+   "twisted",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-320",
+  "type": "gaiyou",
+  "scene": "講演会で、地図を作る会社の女の人が話しています。",
+  "question": "女の人は何について話していますか。",
+  "lines": [
+   [
+    "F",
+    "地図を作る仕事というと、正確に、細かく、何でも描き込むことだと思われがちです。"
+   ],
+   [
+    "F",
+    "けれども、実際の仕事で一番時間をかけているのは、何を描かないかを決めることなんです。"
+   ],
+   [
+    "F",
+    "たとえば、観光客向けの地図に、すべての路地とすべての建物を載せたらどうなるか。情報としては正しくても、駅からお寺までどう歩けばいいのかが、かえって見えなくなってしまいます。"
+   ],
+   [
+    "F",
+    "登山用の地図なら、コンビニの場所は要りませんが、水場と、道が崩れやすいところは欠かせない。使う人が何をしたいのかによって、残すものと消すものが変わるんです。"
+   ],
+   [
+    "F",
+    "よい地図とは、全部を載せた地図ではなく、使う人にとって要らないものを思い切って省いた地図だ。私はそう考えています。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "使う目的に合わせて情報を選ぶことの大切さ",
+   "地図をより正確に描くための技術",
+   "観光用の地図と登山用の地図の違い",
+   "使う人に合わせて地図の種類を増やす必要"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "讲座上，一位制作地图的公司的女人在讲话。",
+    "question": "女人在讲什么？",
+    "lines": [
+     "一说到制作地图的工作，人们往往以为就是准确、细致、什么都画上去。",
+     "但是，在实际工作中花时间最多的，是决定不画什么。",
+     "比如，在面向游客的地图上，把所有小巷和所有建筑都画上会怎样？作为信息就算是对的，从车站到寺庙该怎么走反而看不出来了。",
+     "登山用的地图，不需要便利店的位置，但水源和容易塌方的路段必不可少。根据使用的人想做什么，保留的东西和删去的东西就不同。",
+     "好的地图不是什么都画上的地图，而是果断省去了对使用者没用的东西的地图。我是这样认为的。"
+    ],
+    "options": [
+     "根据使用目的选择信息的重要性",
+     "把地图画得更准确的技术",
+     "观光地图和登山地图的区别",
+     "根据使用者增加地图种类的必要"
+    ]
+   },
+   "en": {
+    "scene": "At a lecture, a woman from a map-making company is speaking.",
+    "question": "What is the woman talking about?",
+    "lines": [
+     "People tend to think map-making means drawing everything in, precisely and in detail.",
+     "But what we actually spend the most time on is deciding what not to draw.",
+     "Say you put every alley and every building on a tourist map. Accurate as the information is, how to walk from the station to the temple actually gets lost.",
+     "On a hiking map you don't need convenience stores, but water sources and spots where the trail tends to collapse are essential. What stays and what goes depends on what the user wants to do.",
+     "A good map isn't one with everything on it, but one that boldly leaves out what its user doesn't need. That's my view."
+    ],
+    "options": [
+     "The importance of choosing information to suit the purpose",
+     "Techniques for drawing maps more accurately",
+     "The difference between tourist and hiking maps",
+     "The need for more kinds of maps for different users"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「使う人が何をしたいのかによって、残すものと消すものが変わるんです。」「よい地図とは、全部を載せた地図ではなく、使う人にとって要らないものを思い切って省いた地図だ。」\n推理：她先否定“什么都画上”的印象，说最花时间的是决定不画什么；观光图、登山图都是例子。主旨是按用途取舍信息。",
+   "en": "Evidence: 「使う人が何をしたいのかによって、残すものと消すものが変わるんです。」 and 「よい地図とは、全部を載せた地図ではなく、使う人にとって要らないものを思い切って省いた地図だ。」\nReasoning: She rejects the image of drawing everything; the most time goes on deciding what to leave out, with tourist and hiking maps as examples. Her point is selecting information for the purpose."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "她说重点不是画得更细，而是决定不画什么。",
+    "en": "Her point isn't more precision but deciding what to omit."
+   },
+   {
+    "zh": "两种地图只是说明取舍的例子。",
+    "en": "The two maps only illustrate what to keep and drop."
+   },
+   {
+    "zh": "她讲的是每张地图里省去什么，不是增加地图种类。",
+    "en": "She's talking about what to omit, not making more kinds of maps."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-321",
+  "type": "gaiyou",
+  "scene": "ラジオで、森林の研究者が話しています。",
+  "question": "研究者は何について話していますか。",
+  "lines": [
+   [
+    "M",
+    "木を植えることは環境にいいことだ。そう考える方は多いと思いますし、私も基本的には賛成です。"
+   ],
+   [
+    "M",
+    "ただ、植えたあとのことは、あまり話題になりません。日本の山には、戦後にいっせいに植えられたスギやヒノキの林が、たくさんあります。"
+   ],
+   [
+    "M",
+    "本来なら、育つにつれて間引きをして、一本一本に光が届くようにしなければなりません。ところが、手入れをする人が減って、多くの林が放っておかれたままです。"
+   ],
+   [
+    "M",
+    "そうした林の中は昼でも暗く、地面に草が生えません。土がむき出しになるので大雨のたびに流れ出し、根の浅い木がまとめて倒れることもある。植えた木が、かえって山を弱くしているんです。"
+   ],
+   [
+    "M",
+    "植えることと同じくらい、植えた森を誰がどう世話していくのか。そこにも目を向けていただきたいと思います。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "木を植えることが環境にもたらす効果",
+   "戦後にスギやヒノキが植えられた理由",
+   "植えた林の手入れを続けることの大切さ",
+   "大雨のときに山の木が倒れる仕組み"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "广播里，一位森林研究者在讲话。",
+    "question": "研究者在讲什么？",
+    "lines": [
+     "种树对环境有好处——我想很多人这么认为，我基本上也赞成。",
+     "不过，种下以后的事却很少被谈起。日本的山上有很多战后一齐种下的杉树和桧树林。",
+     "本来，随着树长大要进行间伐，让阳光照到每一棵树上。可是，打理的人少了，很多林子就那么被放着不管。",
+     "那样的林子里白天也很暗，地上不长草。泥土裸露着，每逢大雨就被冲走，根浅的树有时还会成片倒下。种下的树反而让山变得脆弱了。",
+     "和种树同样重要的是，种下的森林由谁、怎样照料下去。希望大家也关注这一点。"
+    ],
+    "options": [
+     "种树给环境带来的效果",
+     "战后种植杉树和桧树的原因",
+     "持续打理种下的林子的重要性",
+     "大雨时山上的树倒下的原理"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, a forest researcher is speaking.",
+    "question": "What is the researcher talking about?",
+    "lines": [
+     "Planting trees is good for the environment — many people think so, and I basically agree.",
+     "But what happens after planting rarely comes up. Japan's mountains have many cedar and cypress plantations planted all at once after the war.",
+     "Ideally they should be thinned as they grow so light reaches each tree. But with fewer people to tend them, many plantations have been left alone.",
+     "Inside such forests it's dark even at midday and no grass grows. The bare soil washes away in every downpour, and shallow-rooted trees sometimes fall together. The planted trees are actually weakening the mountains.",
+     "Just as important as planting is who will look after the planted forests, and how. I'd like people to pay attention to that too."
+    ],
+    "options": [
+     "The environmental benefits of planting trees",
+     "Why cedar and cypress were planted after the war",
+     "The importance of continuing to tend planted forests",
+     "How trees on mountains fall in heavy rain"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「植えることと同じくらい、植えた森を誰がどう世話していくのか。そこにも目を向けていただきたいと思います。」\n推理：他先赞成种树，「ただ」转到种下以后的事：林子没人间伐，变暗、土壤流失、树倒下，种的树反而让山变弱。主旨是种下的林子要持续打理。",
+   "en": "Evidence: 「植えることと同じくらい、植えた森を誰がどう世話していくのか。そこにも目を向けていただきたいと思います。」\nReasoning: He agrees with planting, then 「ただ」 turns to what follows: untended plantations go dark, the soil washes away and trees fall, so planted trees weaken the mountains. The point is that planted forests need continued care."
+  },
+  "wrong": [
+   {
+    "zh": "种树的好处是开头的让步，之后「ただ」转到问题。",
+    "en": "The benefits are a concession; 「ただ」 turns to the problem."
+   },
+   {
+    "zh": "战后种植只是背景，没讲原因。",
+    "en": "Postwar planting is background; no reasons are given."
+   },
+   null,
+   {
+    "zh": "大雨倒树只是不打理带来的后果之一，是细节，不是主题。",
+    "en": "Trees falling in heavy rain is one consequence of neglect — a detail, not the topic."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-322",
+  "type": "gaiyou",
+  "scene": "会社で、男の人と女の人が、会議について話しています。",
+  "question": "女の人は、会議にパソコンを持ち込むのを禁止することについてどう考えていますか。",
+  "lines": [
+   [
+    "M",
+    "来月から、会議にパソコンの持ち込みが禁止になるって、部長が言ってたよ。みんな画面ばっかり見て、話を聞いてないからって。"
+   ],
+   [
+    "F",
+    "ああ、それね。画面を見てる人が多いのは、私も気になってた。"
+   ],
+   [
+    "M",
+    "でしょう。いいことだと思うけどな。"
+   ],
+   [
+    "F",
+    "うーん。でも、あれって、自分に関係のない議題のあいだに、自分の仕事を片付けてるんじゃない？一時間の会議で、自分に関係あるのは十分だけ、とか。"
+   ],
+   [
+    "M",
+    "ああ、それはあるかも。"
+   ],
+   [
+    "F",
+    "だったら、パソコンを取り上げても、ぼんやり座ってる人が増えるだけだと思う。それより、議題ごとに必要な人だけ呼ぶようにすれば、パソコンを開く暇なんてなくなるんじゃないかな。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "話を聞かない人が多いので、禁止に賛成だ",
+   "問題はあるが、自分の仕事ができなくなるので反対だ",
+   "問題は認めるが、禁止より会議の開き方を変えるべきだ",
+   "必要な人だけがパソコンを持ち込めるようにすべきだ"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "公司里，男人和女人在谈开会的事。",
+    "question": "女人对禁止把电脑带进会议是怎么想的？",
+    "lines": [
+     "部长说从下个月起禁止把电脑带进会议。说是大家都只盯着屏幕，不听人讲话。",
+     "啊，那个啊。盯着屏幕的人多，我也注意到了。",
+     "是吧。我觉得是好事。",
+     "嗯……不过，那些人是不是在和自己无关的议题期间处理自己的工作呢？一个小时的会，和自己有关的只有十分钟之类的。",
+     "啊，可能是那样。",
+     "那样的话，就算把电脑收走，也只会多出一些发呆坐着的人。比起这个，按议题只叫需要的人来，不就没工夫开电脑了吗？"
+    ],
+    "options": [
+     "因为不听人讲话的人多，所以赞成禁止",
+     "虽然有问题，但没法做自己的工作，所以反对",
+     "承认有问题，但比起禁止应该改变开会的方式",
+     "应该只让需要的人带电脑"
+    ]
+   },
+   "en": {
+    "scene": "At a company, a man and a woman are talking about meetings.",
+    "question": "What does the woman think about banning laptops from meetings?",
+    "lines": [
+     "The manager said laptops will be banned from meetings starting next month, because everyone stares at their screens instead of listening.",
+     "Ah, that. I'd noticed lots of people looking at their screens too.",
+     "Right? I think it's a good move.",
+     "Hmm. But aren't they getting their own work done during the items that don't concern them? Like a one-hour meeting where only ten minutes is relevant to you.",
+     "Ah, that could be it.",
+     "Then taking the laptops away will just mean more people sitting there idly. Instead, if we called only the people needed for each item, no one would have time to open a laptop."
+    ],
+    "options": [
+     "She supports the ban because many people don't listen",
+     "There's a problem, but she opposes it because she couldn't do her own work",
+     "She admits the problem but thinks meetings should be run differently instead",
+     "Only those who need laptops should be allowed to bring them"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「画面を見てる人が多いのは、私も気になってた。」后面又说：「それより、議題ごとに必要な人だけ呼ぶようにすれば、パソコンを開く暇なんてなくなるんじゃないかな。」\n推理：她承认看屏幕的人多是问题，但认为原因是会上有很多和自己无关的议题，收走电脑只会让人发呆。她的主张是按议题只叫需要的人，即改变开会方式。",
+   "en": "Evidence: She says 「画面を見てる人が多いのは、私も気になってた。」 and then 「それより、議題ごとに必要な人だけ呼ぶようにすれば、パソコンを開く暇なんてなくなるんじゃないかな。」\nReasoning: She accepts that screen-staring is a problem but thinks it comes from sitting through irrelevant items; removing laptops would just leave people idle. Her proposal is inviting only those needed for each item — changing how meetings are run."
+  },
+  "wrong": [
+   {
+    "zh": "赞成禁止的是男的；她说收走电脑只会让人发呆。",
+    "en": "It's the man who backs the ban; she says it would just leave people idle."
+   },
+   {
+    "zh": "「自分の仕事を片付けてる」说的是别人看屏幕的原因，她没为自己的工作反对；她的主张是改变开会方式。",
+    "en": "「自分の仕事を片付けてる」 explains why others look at screens; she isn't objecting for her own work — she wants meetings run differently."
+   },
+   null,
+   {
+    "zh": "「必要な人だけ」是说按议题只叫需要的人来开会，与带不带电脑无关。",
+    "en": "「必要な人だけ」 means inviting only needed people, not laptop permission."
+   }
+  ],
+  "traps": [
+   "attitude-combo",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-323",
+  "type": "gaiyou",
+  "scene": "ラジオで、食品の研究者が話しています。",
+  "question": "研究者は、賞味期限についてどう考えていますか。",
+  "lines": [
+   [
+    "F",
+    "冷蔵庫の奥から、賞味期限が一日過ぎた牛乳が出てきた。皆さんならどうしますか。迷わず捨てる、という方も少なくないでしょう。"
+   ],
+   [
+    "F",
+    "賞味期限というのは、もともと「おいしく食べられる期限」で、「この日を過ぎたら危ない」という意味ではありません。安全の目安になるのは、傷みやすい食品に付けられている消費期限のほうです。"
+   ],
+   [
+    "F",
+    "しかも賞味期限は、多くの場合、実際においしく食べられる期間より短めに設定されています。メーカーとしては、万一に備えて余裕を持たせておきたいわけです。"
+   ],
+   [
+    "F",
+    "もちろん、保存のしかたが悪ければ、期限内でも傷むことはあります。ですから、日付だけを頼りにするのではなく、においや見た目を自分で確かめる習慣を持ってほしいんです。"
+   ],
+   [
+    "F",
+    "日付に判断を任せきりにしていると、まだ食べられるものを捨て続けることになりますから。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "安全のため、期限の過ぎたものはすぐ捨てるべきだ",
+   "メーカーは期限をもっと長めに設定すべきだ",
+   "消費期限のある食品だけ気をつければよい",
+   "日付だけでなく、自分の感覚でも判断すべきだ"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "广播里，一位食品研究者在讲话。",
+    "question": "研究者对赏味期限是怎么想的？",
+    "lines": [
+     "从冰箱深处翻出一盒赏味期限过了一天的牛奶。各位会怎么办？毫不犹豫地扔掉的人恐怕也不少吧。",
+     "赏味期限原本是“能美味食用的期限”，并不是“过了这天就危险”的意思。作为安全标准的，是标在容易变质的食品上的消费期限。",
+     "而且，赏味期限在很多情况下设定得比实际能美味食用的期间要短。厂家想防万一，留点余地。",
+     "当然，如果保存方法不好，在期限内也会变质。所以，希望大家不要只依赖日期，要养成自己确认气味和外观的习惯。",
+     "因为如果把判断全交给日期，就会不断扔掉还能吃的东西。"
+    ],
+    "options": [
+     "为了安全，过了期限的东西应该马上扔掉",
+     "厂家应该把期限设得更长一些",
+     "只要注意标有消费期限的食品就行",
+     "不只看日期，也要用自己的感觉判断"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, a food researcher is speaking.",
+    "question": "What does the researcher think about best-before dates?",
+    "lines": [
+     "You find milk at the back of the fridge one day past its best-before date. What would you do? Quite a few of you would throw it out without a second thought.",
+     "A best-before date originally means 'the period it tastes good,' not 'dangerous after this day.' The safety guide is the use-by date put on perishable foods.",
+     "What's more, best-before dates are usually set shorter than the time the food actually stays good. Makers want a margin, just in case.",
+     "Of course, food stored badly can spoil even within the date. So I'd like people not to rely only on the date, but to get into the habit of checking the smell and look themselves.",
+     "Because if you leave the decision entirely to the date, you'll keep throwing away food that's still fine."
+    ],
+    "options": [
+     "For safety, anything past its date should be thrown out at once",
+     "Makers should set longer dates",
+     "Only foods with a use-by date need care",
+     "Judge not only by the date but by your own senses"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「日付だけを頼りにするのではなく、においや見た目を自分で確かめる習慣を持ってほしいんです。」\n推理：她说明赏味期限不是安全期限，而且设得偏短；但保存不好期限内也会坏。所以不能只看日期，也要用气味和外观自己判断，否则会一直扔掉还能吃的东西。",
+   "en": "Evidence: 「日付だけを頼りにするのではなく、においや見た目を自分で確かめる習慣を持ってほしいんです。」\nReasoning: She explains best-before isn't a safety date and is set short, yet food can spoil within it if stored badly. So don't rely on the date alone — check smell and look yourself, or you'll keep discarding good food."
+  },
+  "wrong": [
+   {
+    "zh": "这是开头描述的常见做法，她认为会扔掉还能吃的东西。",
+    "en": "That's the common habit she opens with; she says it wastes good food."
+   },
+   {
+    "zh": "她只是说明厂家为什么设得短，没要求改长。",
+    "en": "She explains why makers set dates short; she doesn't ask them to change."
+   },
+   {
+    "zh": "她说保存不好的话期限内也会坏，要大家自己确认气味和外观，并不是只注意有消费期限的食品。",
+    "en": "She says food stored badly can spoil within the date and asks people to check for themselves — not to watch only foods with use-by dates."
+   },
+   null
+  ],
+  "traps": [
+   "twisted",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-324",
+  "type": "gaiyou",
+  "scene": "テレビで、将棋の棋士の男の人が話しています。",
+  "question": "棋士は、AIについてどう考えていますか。",
+  "lines": [
+   [
+    "M",
+    "今では将棋のAIは、どんな名人よりも強くなりました。対局の中継でも、画面の隅にAIの評価が数字で出ていて、どちらが有利か、誰にでも一目でわかります。"
+   ],
+   [
+    "M",
+    "私たち棋士の研究も、すっかり変わりました。昔は先輩の家に集まって何日も議論したような局面を、AIは数秒で答えてしまう。正直、悔しいと思ったこともあります。"
+   ],
+   [
+    "M",
+    "ところが最近、ファンの方に言われて、はっとしたんです。「数字を見ていると、先生が悪い手を指したのがすぐわかる。でも、そこから苦しみながら立て直していくところが、一番面白い」と。"
+   ],
+   [
+    "M",
+    "AIは正しい手を教えてくれますが、迷ったり、間違えたり、それでも粘ったりするのは人間だけです。見ている人が心を動かされるのは、たぶんそこなんでしょう。"
+   ],
+   [
+    "M",
+    "AIと強さを比べる時代は、もう終わりました。これからは、AIのおかげで見えるようになった人間の迷いや粘りを、どう伝えていくか。それが私たちの仕事だと思っています。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "AIによって、人間が指す姿の魅力が伝わりやすくなった",
+   "AIに頼りすぎると、棋士の研究が浅くなってしまう",
+   "人間は努力すれば、いつかAIより強くなれる",
+   "中継で、AIの評価を画面に出すのはやめるべきだ"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "电视上，一位男将棋棋士在讲话。",
+    "question": "棋士对 AI 是怎么想的？",
+    "lines": [
+     "现在将棋 AI 已经比任何名人都强了。对局直播的时候，画面角落也会用数字显示 AI 的评估，谁占优势谁都能一眼看出来。",
+     "我们棋士的研究也彻底变了。以前要聚在前辈家讨论好几天的局面，AI 几秒钟就给出答案。说实话，我也曾觉得不甘心。",
+     "不过最近，一位棋迷的话让我猛然醒悟。他说：“看着数字，马上就知道老师走了坏棋。可是从那里一边苦撑一边扳回局面的过程，才是最有意思的。”",
+     "AI 会告诉我们正确的走法，但会犹豫、会犯错、却还要坚持的，只有人。观众被打动的，大概就是这一点吧。",
+     "和 AI 比强弱的时代已经结束了。今后，怎样把多亏 AI 才能看见的人的犹豫和坚持传达出去——我认为这就是我们的工作。"
+    ],
+    "options": [
+     "因为 AI，人下棋的魅力变得更容易传达了",
+     "过于依赖 AI，棋士的研究会变浅",
+     "人只要努力，总有一天能比 AI 强",
+     "直播时应该停止在画面上显示 AI 的评估"
+    ]
+   },
+   "en": {
+    "scene": "On TV, a male professional shogi player is speaking.",
+    "question": "What does the shogi player think about AI?",
+    "lines": [
+     "Shogi AI is now stronger than any master. In broadcasts, the AI's evaluation appears as a number in the corner of the screen, so anyone can see at a glance who's ahead.",
+     "Our study as players has changed completely too. Positions we once argued over for days at a senior player's house, AI answers in seconds. Honestly, I've felt galled by that.",
+     "But recently something a fan said brought me up short: 'Watching the number, I can tell right away when you've made a bad move. But the most exciting part is watching you struggle back from it.'",
+     "AI tells you the right move, but only humans hesitate, make mistakes and still hang on. That's probably what moves the people watching.",
+     "The era of competing with AI on strength is over. From now on, our job is to convey the hesitation and tenacity of humans that AI has made visible."
+    ],
+    "options": [
+     "AI has made the appeal of humans playing easier to convey",
+     "Relying too much on AI makes players' study shallow",
+     "With effort, humans can one day beat AI",
+     "Broadcasts should stop showing the AI's evaluation"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「これからは、AIのおかげで見えるようになった人間の迷いや粘りを、どう伝えていくか。それが私たちの仕事だと思っています。」\n推理：他先说 AI 比人强、研究方式变了，自己也不甘心；棋迷的话让他意识到，AI 的评估数字让观众看清人走坏棋后苦撑扳回的过程，这才最有意思。所以他认为 AI 反而让人下棋的魅力更容易被看见。",
+   "en": "Evidence: 「これからは、AIのおかげで見えるようになった人間の迷いや粘りを、どう伝えていくか。それが私たちの仕事だと思っています。」\nReasoning: He grants AI is stronger and has changed study, which galled him; a fan's remark showed him that the AI's number lets viewers see a player struggle back after a bad move — the best part. So AI has made the appeal of human play easier to see."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "他只说研究方式变了，没有说研究变浅。",
+    "en": "He says study has changed, not that it has become shallow."
+   },
+   {
+    "zh": "他说「AIと強さを比べる時代は、もう終わりました」。",
+    "en": "He says 「AIと強さを比べる時代は、もう終わりました」."
+   },
+   {
+    "zh": "正是因为有 AI 的数字，观众才看得出坏棋和扳回，他没主张取消。",
+    "en": "The number is what lets viewers see the struggle; he doesn't want it removed."
+   }
+  ],
+  "traps": [
+   "twisted",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-325",
+  "type": "gaiyou",
+  "scene": "女の人と男の人が、男の人の田舎での暮らしについて話しています。",
+  "question": "男の人は、車を持たない暮らしについてどう思っていますか。",
+  "lines": [
+   [
+    "F",
+    "山のほうに引っ越したんだってね。車、買ったの？あのへん、バスも一日に何本もないでしょう。"
+   ],
+   [
+    "M",
+    "それが、買ってないんだ。最初は、さすがに無理かなと思ったんだけど。"
+   ],
+   [
+    "F",
+    "不便じゃない？"
+   ],
+   [
+    "M",
+    "不便は不便だよ。急に何か要るものができても、すぐには買いに行けないし、買い物は週に一回まとめてだし。"
+   ],
+   [
+    "F",
+    "でしょう。"
+   ],
+   [
+    "M",
+    "でもね、近所のおじいさんが町に出るとき、よく声をかけてくれるんだ。その代わり、僕はパソコンの調子が悪いって言われたら直しに行く。そうやってるうちに、近所の人とすっかり顔なじみになって。車があったら、こうはならなかっただろうなって思うよ。だから、当分はこのままでいいかな。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "不便なので、できるだけ早く車を買いたい",
+   "不便な面はあるが、今の暮らしに満足している",
+   "近所付き合いは楽しいが、やはり車は欠かせない",
+   "バスがもっと増えれば、暮らしやすくなると思う"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "女人和男人在谈男人在乡下的生活。",
+    "question": "男人对没有车的生活是怎么想的？",
+    "lines": [
+     "听说你搬到山那边去了。买车了吗？那一带公交车一天也没几班吧。",
+     "其实没买。一开始我也觉得怕是不行。",
+     "不方便吗？",
+     "不方便是不方便。突然需要什么东西也没法马上去买，买东西是一周一次集中买。",
+     "是吧。",
+     "不过呢，邻居的老爷爷进城的时候经常叫上我。作为交换，他说电脑出毛病了我就去修。这样一来二去，和邻居们都混熟了。我想要是有车的话，就不会这样了。所以暂时就这样也挺好。"
+    ],
+    "options": [
+     "因为不方便，想尽快买车",
+     "虽有不便之处，但对现在的生活很满意",
+     "和邻居来往很开心，但车还是少不了",
+     "觉得公交车再多一些的话会更好住"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking about the man's life in the countryside.",
+    "question": "How does the man feel about living without a car?",
+    "lines": [
+     "I hear you moved out to the hills. Did you buy a car? There are hardly any buses a day out there, are there?",
+     "Actually, no. At first I thought it'd be impossible.",
+     "Isn't it inconvenient?",
+     "It is inconvenient. If I suddenly need something, I can't just go and buy it, and I shop once a week in one go.",
+     "I thought so.",
+     "But the old man next door often asks me along when he drives into town. In return, if he says his computer's acting up, I go and fix it. Doing that, I've got to know everyone around. If I'd had a car, I don't think that would have happened. So for now, I'm happy as I am."
+    ],
+    "options": [
+     "It's inconvenient, so he wants a car as soon as possible",
+     "It has its inconveniences, but he's content with his life now",
+     "He enjoys the neighbours, but still feels he needs a car",
+     "He thinks life would be easier with more buses"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「不便は不便だよ。」最后说：「だから、当分はこのままでいいかな。」\n推理：他承认买东西不方便，但邻居老爷爷带他进城、他帮修电脑，和邻居熟了，觉得有车反而不会这样。所以是“有不便，但满意现状”。",
+   "en": "Evidence: He says 「不便は不便だよ。」 and ends with 「だから、当分はこのままでいいかな。」\nReasoning: He admits shopping is inconvenient, but the old man gives him lifts, he fixes the man's computer, and he's got to know the neighbours — which he thinks a car would have prevented. So: inconvenient, but content."
+  },
+  "wrong": [
+   {
+    "zh": "他说「当分はこのままでいいかな」，不打算买车。",
+    "en": "He says 「当分はこのままでいいかな」 — no plans for a car."
+   },
+   null,
+   {
+    "zh": "他说「当分はこのままでいいかな」，甚至觉得有车反而不会和邻居这么熟。",
+    "en": "He says 「当分はこのままでいいかな」 and even thinks a car would have kept him from knowing the neighbours."
+   },
+   {
+    "zh": "公交车少是女的提到的，他没说希望增加。",
+    "en": "The woman mentions the buses; he never asks for more."
+   }
+  ],
+  "traps": [
+   "attitude-combo",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-326",
+  "type": "gaiyou",
+  "scene": "大学の歴史の講義で、先生が話しています。",
+  "question": "先生は何について話していますか。",
+  "lines": [
+   [
+    "M",
+    "今日は、夜の明かりの話をします。ガス灯や電灯が広まる前、庶民にとって、ろうそくや油は決して安いものではありませんでした。ですから、日が沈めば仕事をやめて寝る、というのが普通の暮らしだったわけです。"
+   ],
+   [
+    "M",
+    "ところが十九世紀の後半、都市に街灯がともり、家庭にも電灯が入ってくると、事情が一変します。商店は夜遅くまで店を開け、芝居やよせも、夜の興行が中心になっていきます。"
+   ],
+   [
+    "M",
+    "工場では、機械を休ませないために夜勤が導入されました。これは労働者の健康という新たな問題も生みましたが、それについては来週扱います。"
+   ],
+   [
+    "M",
+    "家庭の中でも、夕食のあとに本を読んだり、縫い物をしたりする時間が生まれました。つまり、明かりは単に暗がりを照らしただけではなく、人々の一日の使い方そのものを組み替えたのです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "明かりの普及がもたらした生活時間の変化",
+   "ろうそくや油がかつて高価だった理由",
+   "夜勤が労働者の健康に及ぼした影響",
+   "都市で夜の娯楽が盛んになった背景"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "大学的历史课上，老师在讲话。",
+    "question": "老师在讲什么？",
+    "lines": [
+     "今天讲夜间照明。在煤气灯和电灯普及以前，对老百姓来说，蜡烛和灯油绝不便宜。所以，太阳落山就收工睡觉，是当时普通的生活。",
+     "可是到了十九世纪后半叶，城市里亮起了路灯，家庭里也装上了电灯，情况就完全变了。商店开到很晚，戏剧和曲艺场也渐渐以夜场演出为主。",
+     "工厂为了不让机器停下来，引进了夜班。这也带来了工人健康这个新问题，不过那个下周再讲。",
+     "在家庭里，也有了晚饭后读书、做针线的时间。也就是说，灯光不只是照亮了黑暗，而是把人们一天的时间安排本身重新组合了。"
+    ],
+    "options": [
+     "照明的普及带来的生活时间的变化",
+     "蜡烛和灯油过去昂贵的原因",
+     "夜班对工人健康的影响",
+     "城市里夜间娱乐兴盛的背景"
+    ]
+   },
+   "en": {
+    "scene": "In a university history lecture, the lecturer is speaking.",
+    "question": "What is the lecturer talking about?",
+    "lines": [
+     "Today I'll talk about light at night. Before gas lamps and electric light spread, candles and oil were by no means cheap for ordinary people. So the normal way of life was to stop work and go to bed when the sun went down.",
+     "But in the second half of the nineteenth century, once street lamps were lit in the cities and electric light entered homes, everything changed. Shops stayed open late, and theatres and variety halls came to centre on evening performances.",
+     "In factories, night shifts were introduced so that the machines never rested. That also created a new problem, workers' health, but we'll deal with that next week.",
+     "In the home, too, there came to be time after supper for reading or sewing. In other words, light did not merely illuminate the dark; it rearranged the very way people used their day."
+    ],
+    "options": [
+     "How the spread of lighting changed the hours people keep",
+     "Why candles and oil used to be expensive",
+     "The effect of night shifts on workers' health",
+     "The background to the growth of night-time entertainment in cities"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：最后一句：「明かりは単に暗がりを照らしただけではなく、人々の一日の使い方そのものを組み替えたのです。」\n推理：先讲照明普及以前日落而息，再举商店和娱乐、工厂夜班、家庭里晚饭后的时间这三个例子，最后用「つまり」归纳：灯光改变了人们一天的用法。贯穿全篇的是“照明普及→生活时间的变化”。",
+   "en": "Evidence: The last sentence: 「明かりは単に暗がりを照らしただけではなく、人々の一日の使い方そのものを組み替えたのです。」\nReasoning: He starts with life before lighting (to bed at sunset), gives three examples — shops and entertainment, factory night shifts, evenings at home — and sums up with 「つまり」: light changed how people use their day. The thread is 'lighting spread → daily hours changed'."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "只在开头提到蜡烛和灯油不便宜，没有讲为什么贵。",
+    "en": "The cost of candles and oil is only the opening set-up; no reason is given."
+   },
+   {
+    "zh": "工人的健康问题他说「来週扱います」，这次没讲。",
+    "en": "He says workers' health is for 「来週」, not this talk."
+   },
+   {
+    "zh": "夜间娱乐只是变化的例子之一。",
+    "en": "Night-time entertainment is just one example of the change."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-327",
+  "type": "gaiyou",
+  "scene": "テレビで、交通問題の専門家が話しています。",
+  "question": "専門家は、主に何について説明していますか。",
+  "lines": [
+   [
+    "F",
+    "地方で、路線バスの減便や廃止が相次いでいます。利用者が減って採算が取れないからだ、と思われがちですが、最近は事情が違います。乗る人がいる路線でも、走らせられなくなっているんです。"
+   ],
+   [
+    "F",
+    "足りないのは運転手です。大型の免許を取るには費用も時間もかかりますし、早朝や深夜の勤務があるわりに、賃金はほかの産業の平均を下回っています。若い人が入ってこないので、五十代、六十代が現場を支えているのが実情です。"
+   ],
+   [
+    "F",
+    "加えて、働き過ぎを防ぐために、勤務と勤務の間に空けなければならない休息の時間が延びました。必要な改正ですが、同じ本数を走らせるのに、これまで以上の人数が要るようになったわけです。"
+   ],
+   [
+    "F",
+    "運賃の値上げや、自動運転の実験に踏み切る会社も出てきました。しかし、運転手不足そのものに手を打たないかぎり、効果は限られるでしょう。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "バスの利用者が減り続けている理由",
+   "自動運転のバスが抱えている課題",
+   "バスの運転手が不足している背景",
+   "運転手の休息時間を延ばす必要性"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "电视上，一位交通问题专家在讲话。",
+    "question": "专家主要在说明什么？",
+    "lines": [
+     "地方上，公交线路接连减班、停运。人们往往以为是因为乘客减少、收支不平衡，但最近情况不一样了。就连有人坐的线路也开不下去了。",
+     "缺的是司机。考大型车驾照既花钱又花时间，而且有清晨和深夜的班，工资却低于其他行业的平均水平。年轻人不进来，实际情况是五十多岁、六十多岁的人在支撑着一线。",
+     "再加上，为了防止过度劳动，两次出勤之间必须留出的休息时间延长了。这是必要的修改，但要开同样多的班次，就需要比以前更多的人。",
+     "也有公司开始提高票价或做自动驾驶的试验。但是，不对司机不足本身采取措施，效果恐怕有限。"
+    ],
+    "options": [
+     "公交乘客不断减少的原因",
+     "自动驾驶公交车面临的课题",
+     "公交司机不足的背景",
+     "延长司机休息时间的必要性"
+    ]
+   },
+   "en": {
+    "scene": "On TV, a specialist in transport issues is speaking.",
+    "question": "What is the specialist mainly explaining?",
+    "lines": [
+     "In the regions, bus routes are being cut back or scrapped one after another. People tend to think it's because passengers have fallen and the routes don't pay, but lately the situation is different. Even routes that do have passengers can no longer be run.",
+     "What is lacking is drivers. A licence for large vehicles costs money and time, and despite early-morning and late-night shifts, the pay is below the average for other industries. Young people aren't coming in, so in reality it's people in their fifties and sixties who keep things going.",
+     "On top of that, to prevent overwork, the rest period that must be left between one shift and the next has been lengthened. It's a necessary reform, but it means more people than before are needed to run the same number of buses.",
+     "Some companies have gone ahead with fare rises or trials of self-driving buses. But unless the driver shortage itself is tackled, the effect will be limited."
+    ],
+    "options": [
+     "Why bus passengers keep decreasing",
+     "The problems facing self-driving buses",
+     "The background to the shortage of bus drivers",
+     "The need to lengthen drivers' rest periods"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「足りないのは運転手です。」之后依次讲了驾照的负担、工资低、年轻人不来，以及休息时间延长后需要更多人。\n推理：开头先否定“乘客减少”这个常见看法，然后整段都在说明为什么司机不够，最后也说「運転手不足そのものに手を打たないかぎり」效果有限。所以主题是司机不足的背景。",
+   "en": "Evidence: 「足りないのは運転手です。」 — followed by the burden of the licence, low pay, no young recruits, and longer rest periods requiring more staff.\nReasoning: She first sets aside the usual view (fewer passengers), then spends the whole talk on why drivers are short; she ends by saying little will work 「運転手不足そのものに手を打たないかぎり」. So the topic is the background to the driver shortage."
+  },
+  "wrong": [
+   {
+    "zh": "她一开始就说「最近は事情が違います」，有乘客的线路也开不了。",
+    "en": "She says at once 「最近は事情が違います」: even routes with passengers can't run."
+   },
+   {
+    "zh": "自动驾驶只是最后提到的对策之一，没有讲它的课题。",
+    "en": "Self-driving is only a measure mentioned at the end; its problems aren't discussed."
+   },
+   null,
+   {
+    "zh": "休息时间延长只是司机不足的原因之一；她只说了一句「必要な改正」，讲的是它让所需人手变多。",
+    "en": "Longer rest periods are one cause of the shortage; she calls it 「必要な改正」 in passing and talks about it requiring more staff."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n1-ck-328",
+  "type": "gaiyou",
+  "scene": "テレビのドキュメンタリー番組で、ナレーターが話しています。",
+  "question": "話のテーマは何ですか。",
+  "lines": [
+   [
+    "M",
+    "潮が引くと、沖へ向かって何百メートルも泥の平原が現れます。ひがたです。一見、何もない不毛の地に見えますが、泥をひとすくいすれば、中には貝やカニがひしめいています。"
+   ],
+   [
+    "M",
+    "彼らは、川から流れ込む汚れを食べ、分解します。ひがた一つが、大きな下水処理場に匹敵する働きをしているとも言われます。"
+   ],
+   [
+    "M",
+    "春と秋には、数千キロを旅する渡り鳥がここに降り立ちます。鳥たちにとってひがたは、次の飛行に備えて栄養を蓄える、欠かすことのできない中継地です。"
+   ],
+   [
+    "M",
+    "さらに、浅い泥の海は波の力を弱め、背後の陸地をたかしおから守ってきました。かつてひがたは、役に立たない土地と見なされ、各地で埋め立てられました。失われて初めて、私たちはその働きの大きさに気づいたのです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "渡り鳥が長い距離を旅できる理由",
+   "干潟が果たしているさまざまな役割",
+   "干潟の埋め立てが進められた経緯",
+   "干潟を守るための取り組み"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "电视纪录片节目里，解说员在讲话。",
+    "question": "这段话的主题是什么？",
+    "lines": [
+     "潮水一退，朝着海面就会出现几百米宽的泥滩。这就是滩涂。乍一看像是什么都没有的不毛之地，但捧起一把泥，里面挤满了贝类和螃蟹。",
+     "它们吃掉并分解从河里流进来的污物。据说一片滩涂所起的作用，抵得上一座大型污水处理厂。",
+     "春天和秋天，飞行数千公里的候鸟在这里降落。对鸟儿们来说，滩涂是为下一段飞行储备营养的、不可缺少的中转站。",
+     "而且，浅浅的泥海能减弱波浪的力量，一直保护着背后的陆地免受风暴潮的侵袭。过去，滩涂被看作没有用的土地，在各地被填埋。失去以后，我们才意识到它的作用有多大。"
+    ],
+    "options": [
+     "候鸟能长距离飞行的原因",
+     "滩涂所起的各种作用",
+     "滩涂被填埋的经过",
+     "保护滩涂的措施"
+    ]
+   },
+   "en": {
+    "scene": "In a TV documentary, the narrator is speaking.",
+    "question": "What is the theme of the talk?",
+    "lines": [
+     "When the tide goes out, a plain of mud appears, stretching hundreds of metres towards the open sea. This is a tidal flat. At first glance it looks like barren ground with nothing on it, but scoop up a handful of mud and it is crowded with shellfish and crabs.",
+     "They eat and break down the dirt that flows in from rivers. A single tidal flat is said to do work comparable to a large sewage treatment plant.",
+     "In spring and autumn, migratory birds that travel thousands of kilometres come down here. For them the flat is an indispensable staging post where they build up nourishment for the next flight.",
+     "What is more, the shallow, muddy sea weakens the force of waves and has protected the land behind it from storm surges. Tidal flats were once regarded as useless land and were filled in all over the country. Only after losing them did we realise how much they do."
+    ],
+    "options": [
+     "Why migratory birds can travel long distances",
+     "The various roles that tidal flats play",
+     "How the filling-in of tidal flats came about",
+     "Efforts to protect tidal flats"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：最后一句：「失われて初めて、私たちはその働きの大きさに気づいたのです。」\n推理：解说依次讲了滩涂的三种作用：生物分解污物（相当于污水处理厂）、候鸟的中转站、减弱波浪保护陆地，最后用「その働きの大きさ」收束。所以主题是滩涂的各种作用。",
+   "en": "Evidence: The last sentence: 「失われて初めて、私たちはその働きの大きさに気づいたのです。」\nReasoning: The narration goes through three things a tidal flat does — its creatures break down dirt (like a sewage plant), it is a staging post for migratory birds, it weakens waves and shields the land — and closes on 「その働きの大きさ」. So the theme is the flat's various roles."
+  },
+  "wrong": [
+   {
+    "zh": "候鸟只是说明滩涂是中转站的一个例子。",
+    "en": "The birds are just one example: the flat as a staging post."
+   },
+   null,
+   {
+    "zh": "填埋只在结尾提了一句，没有讲经过。",
+    "en": "The filling-in gets one remark at the end; how it came about isn't told."
+   },
+   {
+    "zh": "结尾只说失去后才意识到它的作用，没有讲保护的措施。",
+    "en": "The ending says only that its value was realised once it was lost; no protection efforts are described."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-329",
+  "type": "gaiyou",
+  "scene": "家電メーカーの会議で、開発部の女の人が話しています。",
+  "question": "女の人は、主に何について説明していますか。",
+  "lines": [
+   [
+    "F",
+    "新しい炊飯器について、ご報告します。当初は十月の発売を予定しておりましたが、結論から申しますと、来年の二月にずれ込む見通しです。"
+   ],
+   [
+    "F",
+    "試作機の性能そのものは、目標を満たしております。問題は、ふたの部分に使う部品でして、長時間使った場合に、ごくまれに蒸気が漏れることが、先月の耐久試験でわかりました。"
+   ],
+   [
+    "F",
+    "部品の仕入れ先を替えることも検討しましたが、形が特殊なため、すぐに対応できるところがありません。そこで、今の仕入れ先と共同で設計を改めることにしました。これに三か月、改めて行う試験に一か月を見込んでいます。"
+   ],
+   [
+    "F",
+    "他社が年末に同じ価格帯の製品を出すという情報もあり、営業の皆さんにはご迷惑をおかけします。ですが、不具合を抱えたまま市場に出せば、取り返しがつきません。ご理解をお願いいたします。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "他社の新製品に対抗するための方法",
+   "部品の仕入れ先を替える必要性",
+   "試作機の性能を高めるための計画",
+   "新製品の発売が延期になった事情"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "家电厂商的会议上，开发部的女人在讲话。",
+    "question": "女人主要在说明什么？",
+    "lines": [
+     "我来报告新电饭锅的情况。原定十月上市，先说结论，预计要推迟到明年二月。",
+     "样机的性能本身达到了目标。问题在于锅盖部分使用的零件，上个月的耐久试验发现，长时间使用时极少数情况下会漏蒸汽。",
+     "我们也考虑过更换零件的供应商，但因为形状特殊，没有能马上对应的厂家。于是决定和现在的供应商一起修改设计。这预计需要三个月，重新做试验再要一个月。",
+     "另外有消息说其他公司年底要推出同一价位的产品，给销售部的各位添麻烦了。但是，带着缺陷投放市场的话，后果无法挽回。请各位理解。"
+    ],
+    "options": [
+     "对抗其他公司新产品的方法",
+     "更换零件供应商的必要性",
+     "提高样机性能的计划",
+     "新产品延期上市的缘由"
+    ]
+   },
+   "en": {
+    "scene": "At a meeting of a home-appliance maker, a woman from the development department is speaking.",
+    "question": "What is the woman mainly explaining?",
+    "lines": [
+     "I'd like to report on the new rice cooker. We originally planned to launch it in October, but to give you the conclusion first, it is now expected to slip to February next year.",
+     "The performance of the prototype itself meets our targets. The problem is a part used in the lid: last month's endurance test showed that, after long use, steam very occasionally leaks.",
+     "We considered changing the supplier of the part, but because of its unusual shape nobody could take it on at short notice. So we have decided to revise the design jointly with the present supplier. We expect that to take three months, and the renewed testing one more.",
+     "We also hear that a competitor will bring out a product in the same price range at the end of the year, and I'm sorry for the trouble this causes everyone in sales. But if we put it on the market with a defect, there will be no undoing it. I ask for your understanding."
+    ],
+    "options": [
+     "How to counter a competitor's new product",
+     "The need to change the supplier of a part",
+     "A plan to raise the prototype's performance",
+     "Why the launch of the new product has been postponed"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：开头：「当初は十月の発売を予定しておりましたが、……来年の二月にずれ込む見通しです。」之后讲零件漏蒸汽、要修改设计和重新试验。\n推理：先说结论（推迟上市），再说原因（零件的缺陷）、对策和所需时间，最后请大家理解。整段都是在交代为什么要推迟，「ずれ込む」＝推迟。",
+   "en": "Evidence: The opening: 「当初は十月の発売を予定しておりましたが、……来年の二月にずれ込む見通しです。」 — followed by the leaking part, the redesign and the renewed testing.\nReasoning: She gives the conclusion (the launch slips), then the cause (a faulty part), the remedy and the time it needs, and asks for understanding. The whole talk accounts for the delay; 「ずれ込む」 means to slip later."
+  },
+  "wrong": [
+   {
+    "zh": "其他公司的产品只在最后提到，没有讲对抗的方法。",
+    "en": "The competitor's product is mentioned only at the end; no counter-measure is discussed."
+   },
+   {
+    "zh": "更换供应商考虑过，但没有能对应的厂家，结果没换。",
+    "en": "Changing supplier was considered, but no one could do it, so they didn't."
+   },
+   {
+    "zh": "她说样机的性能「目標を満たしております」。",
+    "en": "She says the prototype's performance 「目標を満たしております」."
+   },
+   null
+  ],
+  "traps": [
+   "detail-as-topic",
+   "twisted",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-330",
+  "type": "gaiyou",
+  "scene": "ラジオで、生活文化の研究者が話しています。",
+  "question": "研究者は何について話していますか。",
+  "lines": [
+   [
+    "M",
+    "風呂敷という名前は、もともと風呂で使われたことから来ています。江戸時代の銭湯で、脱いだ着物を包んでおいたり、床に敷いてその上で着替えたりした布なんですね。"
+   ],
+   [
+    "M",
+    "それがやがて、商人が品物を運ぶ道具になり、家庭でも、贈り物を届けるときや、旅の荷物をまとめるのに欠かせないものになりました。"
+   ],
+   [
+    "M",
+    "ところが戦後、紙袋や手提げかばんが出回ると、風呂敷は急速に姿を消します。残ったのは、結婚式など改まった場面で贈り物を包むという、儀礼的な使い方だけでした。"
+   ],
+   [
+    "M",
+    "それが近年、レジ袋を減らす動きの中で、繰り返し使える包みとして見直されています。瓶を包む、肩から下げるといった結び方を紹介する本も人気です。こうして見ると、一枚の布が、その時々の暮らしの求めに応じて役割を変えてきたことがわかります。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "風呂敷の使われ方の移り変わり",
+   "風呂敷という名前が付いた由来",
+   "風呂敷を使った包み方や結び方",
+   "レジ袋を減らす取り組みの広がり"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "广播里，一位生活文化研究者在讲话。",
+    "question": "研究者在讲什么？",
+    "lines": [
+     "“风吕敷”这个名字，原本来自它是在澡堂里用的。它是江户时代在公共澡堂里用来包脱下的衣服、或者铺在地上在上面换衣服的布。",
+     "后来它成了商人搬运货物的工具，在家庭里，送礼物、整理旅行行李时也少不了它。",
+     "可是战后，纸袋和手提包普及开来，风吕敷就迅速消失了。剩下的只有在婚礼等郑重场合包礼物这种礼仪性的用法。",
+     "到了近年，在减少塑料购物袋的潮流中，它作为可以反复使用的包装又重新受到重视。介绍包瓶子、挎在肩上等系法的书也很受欢迎。这样看来，可以知道一块布随着各个时代生活的需要改变了自己的角色。"
+    ],
+    "options": [
+     "风吕敷用法的变迁",
+     "“风吕敷”这个名字的由来",
+     "用风吕敷包东西、打结的方法",
+     "减少塑料购物袋的行动的扩大"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, a researcher of everyday culture is speaking.",
+    "question": "What is the researcher talking about?",
+    "lines": [
+     "The name furoshiki comes from the fact that it was originally used at the bath. In the public baths of the Edo period it was a cloth for wrapping the clothes you had taken off, or for spreading on the floor to change on.",
+     "In time it became a tool for merchants carrying goods, and in the home too it became indispensable for delivering gifts or bundling luggage for a journey.",
+     "After the war, however, once paper bags and handbags were everywhere, the furoshiki rapidly disappeared. All that remained was a ceremonial use: wrapping gifts on formal occasions such as weddings.",
+     "In recent years, with the move to cut down on plastic shopping bags, it has been rediscovered as a wrapping you can use again and again. Books showing ways to tie it — around a bottle, or to hang from the shoulder — are popular too. Looked at this way, we can see that one cloth has changed its role to meet what daily life asked of it at each time."
+    ],
+    "options": [
+     "How the uses of the furoshiki have changed over time",
+     "Where the name furoshiki comes from",
+     "Ways of wrapping and tying with a furoshiki",
+     "The spread of efforts to reduce plastic bags"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：最后一句：「一枚の布が、その時々の暮らしの求めに応じて役割を変えてきたことがわかります。」\n推理：按时间顺序讲了四个阶段：澡堂里用的布→搬运东西的工具→战后只剩礼仪用途→近年作为环保包装被重新重视。「役割を変えてきた」就是用法的变迁。",
+   "en": "Evidence: The last sentence: 「一枚の布が、その時々の暮らしの求めに応じて役割を変えてきたことがわかります。」\nReasoning: He goes through four stages in order: a cloth for the bath → a means of carrying things → after the war, ceremonial use only → rediscovered recently as reusable wrapping. 「役割を変えてきた」 is the change in how it is used."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "名字的由来只是开头的引子，后面讲的都是用法。",
+    "en": "The name's origin is only the opening; the rest is about its uses."
+   },
+   {
+    "zh": "系法只是提到介绍它的书很受欢迎，没有讲具体方法。",
+    "en": "Tying comes up only as popular books; no methods are explained."
+   },
+   {
+    "zh": "塑料袋只是风吕敷重新受重视的背景。",
+    "en": "Plastic bags are merely the background to its rediscovery."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-ck-331",
+  "type": "gaiyou",
+  "scene": "講演会で、科学の歴史の研究者が話しています。",
+  "question": "話のテーマは何ですか。",
+  "lines": [
+   [
+    "F",
+    "今では、国じゅうの時計が同じ時刻を指しているのは当たり前です。でも、百五十年ほど前までは、町ごとに時刻が違っていました。太陽がまみなみに来たときを正午としていたので、東の町と西の町では、数分から数十分のずれがあったのです。"
+   ],
+   [
+    "F",
+    "歩いたり馬に乗ったりして移動していた時代には、それで何の不都合もありませんでした。隣の町に着く頃には、ずれなど問題にならなかったからです。"
+   ],
+   [
+    "F",
+    "事情を変えたのは鉄道です。駅ごとに時刻が違っては、時刻表が作れません。そこで鉄道会社が、まず自分たちの路線の中で時刻をそろえ始めます。"
+   ],
+   [
+    "F",
+    "さらに電信が普及して、離れた土地の間で瞬時に連絡が取れるようになると、ばらばらの時刻はいよいよ不便になりました。こうして各国は、国全体で一つの時刻を使うという決まりを、法律で定めるに至ったのです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "鉄道の時刻表が果たした役割",
+   "町によって正午がずれる仕組み",
+   "国で統一した時刻が定められた経緯",
+   "電信が人々の暮らしに与えた影響"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "讲座上，一位科学史研究者在讲话。",
+    "question": "这段话的主题是什么？",
+    "lines": [
+     "现在，全国的钟表指着同一个时刻是理所当然的。但是，直到大约一百五十年前，每个城镇的时刻都不一样。因为把太阳到正南方的时候定为正午，所以东边的城镇和西边的城镇有几分钟到几十分钟的偏差。",
+     "在靠步行或骑马出行的时代，这没有任何不便。因为到达邻镇的时候，那点偏差根本不成问题。",
+     "改变情况的是铁路。每个车站时刻不同的话，就编不出时刻表。于是铁路公司先在自己的线路内开始统一时刻。",
+     "再后来电报普及，相隔很远的地方之间可以瞬间取得联系，各不相同的时刻就越发不方便了。就这样，各国终于用法律规定了全国使用一个时刻。"
+    ],
+    "options": [
+     "铁路时刻表所起的作用",
+     "各城镇的正午不一致的原理",
+     "全国统一的时刻被确定下来的经过",
+     "电报给人们生活带来的影响"
+    ]
+   },
+   "en": {
+    "scene": "At a public lecture, a historian of science is speaking.",
+    "question": "What is the theme of the talk?",
+    "lines": [
+     "Today we take it for granted that clocks all over the country show the same time. But until about a hundred and fifty years ago, the time differed from town to town. Noon was when the sun was due south, so a town in the east and a town in the west were several minutes to several tens of minutes apart.",
+     "In the days when people travelled on foot or on horseback, that caused no inconvenience at all. By the time you reached the next town, the difference simply didn't matter.",
+     "What changed things was the railway. If the time differs at every station, you can't draw up a timetable. So the railway companies began by making the time uniform along their own lines.",
+     "Then the telegraph spread, and once distant places could be in touch in an instant, having scattered times became more inconvenient still. That is how countries came, in the end, to lay down by law that one time would be used throughout the nation."
+    ],
+    "options": [
+     "The role played by railway timetables",
+     "How noon comes to differ from town to town",
+     "How a single national time came to be established",
+     "The effect of the telegraph on people's lives"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：最后一句：「こうして各国は、国全体で一つの時刻を使うという決まりを、法律で定めるに至ったのです。」\n推理：从各城镇时刻不同讲起，经过铁路（时刻表）、电报的普及，一步步讲到用法律统一全国的时刻。「こうして……に至った」表示前面都是到达这一结果的过程，所以主题是统一时刻确立的经过。",
+   "en": "Evidence: The last sentence: 「こうして各国は、国全体で一つの時刻を使うという決まりを、法律で定めるに至ったのです。」\nReasoning: Starting from towns each having their own time, she moves through the railway (timetables) and the telegraph to a single national time fixed by law. 「こうして……に至った」 marks everything before it as the path to that result, so the theme is how unified time came about."
+  },
+  "wrong": [
+   {
+    "zh": "时刻表只是铁路需要统一时刻的理由，是过程中的一环。",
+    "en": "Timetables are only why railways needed uniform time — one step along the way."
+   },
+   {
+    "zh": "正午的偏差只是开头说明过去情况的部分。",
+    "en": "The differing noon only describes the earlier situation at the start."
+   },
+   null,
+   {
+    "zh": "电报只是让时刻不统一更不方便的因素之一。",
+    "en": "The telegraph is one factor that made scattered times more inconvenient."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ }
+]

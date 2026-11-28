@@ -1,0 +1,625 @@
+[
+  {
+    "id": "n3-l52-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson52#1"
+    ],
+    "difficulty": 1,
+    "stem": "部長の話は何度も聞いた話だったが、私は初めて聞く（　）をして、うなずいていた。",
+    "options": [
+      "ふり",
+      "よう",
+      "そう",
+      "はず"
+    ],
+    "answer": 0,
+    "full": "部長の話は何度も聞いた話だったが、私は初めて聞くふりをして、うなずいていた。",
+    "tr": {
+      "zh": "部长的话我已经听过好多次了，但我装作第一次听，一直点头。",
+      "en": "I'd heard the manager's story many times, but I pretended it was my first time and kept nodding."
+    },
+    "why": {
+      "zh": "线索：前面说「何度も 聞いた 話だった」，后面却说「初めて 聞く」，空格后接「をして」：明知不是，却装出来。\n规则：「普通形／名词の＋ふりをする」＝假装……，故意装出和事实不同的样子：「初めて聞くふりをする」＝装作第一次听。",
+      "en": "Clue: The story was 「何度も 聞いた」, yet the speaker acts as if hearing it 「初めて」, and the blank is followed by 「をして」: putting on an act.\nRule: Plain form / noun ＋ 「の」 ＋ 「ふりをする」 = to pretend, deliberately acting unlike the truth: 「初めて聞くふりをする」 = act as if hearing it for the first time."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「よう」不能接「をする」；要说“像……一样”是「ように」，也没有“假装”的意思。",
+        "en": "「よう」 can't take 「をする」, and 「ように」 wouldn't mean \"pretend\"."
+      },
+      {
+        "zh": "「そう」接动词要用ます形词干（聞きそう），也不能接「をする」。",
+        "en": "「そう」 attaches to the ます-stem (聞きそう) and can't take 「をする」."
+      },
+      {
+        "zh": "「はず」是“应该”，不能接「をする」，意思也不对。",
+        "en": "「はず」 (\"should be\") can't take 「をする」 and doesn't mean pretend."
+      }
+    ]
+  },
+  {
+    "id": "n3-l52-002",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson52#1"
+    ],
+    "difficulty": 2,
+    "stem": "彼女は招待されていないのに、関係者の（　）パーティーの会場に入った。",
+    "options": [
+      "ふりをして",
+      "はずなので",
+      "おかげで",
+      "せいで"
+    ],
+    "answer": 0,
+    "full": "彼女は招待されていないのに、関係者のふりをしてパーティーの会場に入った。",
+    "tr": {
+      "zh": "她明明没被邀请，却假装是相关人员进了派对会场。",
+      "en": "She hadn't been invited, but she pretended to be staff and got into the party venue."
+    },
+    "why": {
+      "zh": "线索：「招待されていないのに」说明她不是相关人员；空格前是「名词＋の」（「関係者の」），后面是她进会场的方式。\n规则：「名词＋の＋ふりをする」＝装成……：「関係者のふりをして入った」＝装成相关人员进去了。用て形「して」连接后面的动作。",
+      "en": "Clue: 「招待されていないのに」 shows she isn't staff; before the blank is noun ＋ 「の」 (「関係者の」), and after it is how she got in.\nRule: Noun ＋ 「の」 ＋ 「ふりをする」 = to pose as: 「関係者のふりをして入った」 = got in posing as staff. The て-form 「して」 links to the next action."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はずなので」是“应该是……所以”，可她明明没被邀请，并不是相关人员。",
+        "en": "「はずなので」 is \"since she should be\", but she wasn't invited, so she isn't staff."
+      },
+      {
+        "zh": "「おかげで」是“多亏了相关人员”，句子说的是她自己装成相关人员。",
+        "en": "「おかげで」 credits the staff, but the sentence is about her posing as staff herself."
+      },
+      {
+        "zh": "「せいで」把原因归于相关人员，而进会场是她自己装出来的。",
+        "en": "「せいで」 blames the staff, but she got in by pretending herself."
+      }
+    ]
+  },
+  {
+    "id": "n3-l52-003",
+    "type": "narabe",
+    "refs": [
+      "lesson52#1"
+    ],
+    "difficulty": 1,
+    "stem": "子どもは母親に呼ばれても、[_] [★] [_] [_]。",
+    "options": [
+      "して",
+      "ふりを",
+      "返事をしなかった",
+      "寝ている"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "子どもは母親に呼ばれても、寝ているふりをして返事をしなかった。",
+    "tr": {
+      "zh": "孩子被妈妈叫了也装睡，没有回答。",
+      "en": "Even when his mother called him, the child pretended to be asleep and didn't answer."
+    },
+    "why": {
+      "zh": "线索：有「ふりを」「して」，组成「〜ふりをする」（假装）；「返事をしなかった」是过去形，用来结句。\n怎么排：普通形「寝ている」接在「ふりを」前（装睡）；「ふりを して」用て形连接后面的结果「返事をしなかった」。顺序：寝ている → ふりを → して → 返事をしなかった，★ 是「ふりを」。\n容易错：把「寝ている」放到「ふりを して」后面。「ふり」前面是装出来的内容，修饰语要放在名词「ふり」前面。",
+      "en": "Clue: 「ふりを」 and 「して」 make 「〜ふりをする」 (pretend), and the past 「返事をしなかった」 closes the sentence.\nOrder: The plain form 「寝ている」 goes before 「ふりを」 (pretend to sleep); 「ふりを して」 uses the て-form to link to the result 「返事をしなかった」: 寝ている → ふりを → して → 返事をしなかった. The ★ is 「ふりを」.\nTrap: Putting 「寝ている」 after 「ふりを して」. What is being faked goes before 「ふり」, since a modifier comes before its noun."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l52-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson52#2"
+    ],
+    "difficulty": 1,
+    "stem": "A「いつもお世話になっております。」\nB「いえ、こちら（　）お世話になっております。」",
+    "options": [
+      "こそ",
+      "さえ",
+      "ばかり",
+      "まで"
+    ],
+    "answer": 0,
+    "full": "A「いつもお世話になっております。」  B「いえ、こちらこそお世話になっております。」",
+    "tr": {
+      "zh": "A：一直承蒙您关照。 B：哪里，我才是一直承蒙您关照。",
+      "en": "A: Thank you for all your help. B: Not at all — it's I who should thank you."
+    },
+    "why": {
+      "zh": "线索：A说「いつもお世話になっております」，B先用「いえ」否定，再说同样的话回敬对方。\n规则：「名词＋こそ」强调“正是这个”；「こちらこそ」是回应道谢、问候的固定说法，意思是“我这边才是……”。",
+      "en": "Clue: A says 「いつもお世話になっております」; B first says 「いえ」 and then returns the same words.\nRule: Noun ＋ 「こそ」 stresses \"this one, precisely\"; 「こちらこそ」 is the set reply to thanks or greetings: \"no, it's me who should say that\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「さえ」是“连……都”，「こちらさえ」不能用来回敬对方的客套话。",
+        "en": "「さえ」 means \"even\"; it can't return a courtesy."
+      },
+      {
+        "zh": "「ばかり」是“光是、总是”，「こちらばかり」意思不对。",
+        "en": "「ばかり」 means \"only / always\"; it doesn't fit."
+      },
+      {
+        "zh": "「まで」是“连……也”，「こちらまでお世話に」不是固定的回应说法。",
+        "en": "「まで」 (\"even… too\") isn't how one returns a greeting."
+      }
+    ]
+  },
+  {
+    "id": "n3-l52-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson52#2"
+    ],
+    "difficulty": 1,
+    "stem": "去年は不合格だったので、今年（　）合格したい。",
+    "options": [
+      "こそ",
+      "さえ",
+      "まで",
+      "なら"
+    ],
+    "answer": 0,
+    "full": "去年は不合格だったので、今年こそ合格したい。",
+    "tr": {
+      "zh": "去年没考过，所以今年一定要考过。",
+      "en": "I failed last year, so this year I really want to pass."
+    },
+    "why": {
+      "zh": "线索：前面是「去年は不合格だった」，后面是愿望「合格したい」：失败过一次，这次下了决心。\n规则：「名词＋こそ」强调“正是这个”；「今年こそ」「今度こそ」常和「〜たい」「〜よう」这类愿望、决心连用，表示“这次一定要”。",
+      "en": "Clue: First 「去年は不合格だった」, then the wish 「合格したい」: having failed once, the speaker is determined this time.\nRule: Noun ＋ 「こそ」 stresses \"this one, precisely\"; 「今年こそ」, 「今度こそ」 often go with wishes or resolutions like 「〜たい」 or 「〜よう」: \"this time for sure\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「さえ」是“连……都”或“只要……就”，「今年さえ合格したい」意思不通。",
+        "en": "「さえ」 means \"even\" or \"as long as\"; it makes no sense here."
+      },
+      {
+        "zh": "「まで」是“到……为止”，「今年まで合格したい」意思不通。",
+        "en": "「まで」 means \"until\"; \"want to pass until this year\" makes no sense."
+      },
+      {
+        "zh": "「なら」是“如果是……的话”，和前面“去年没考过所以”的语气接不上，也表达不出决心。",
+        "en": "「なら」 (\"if it's\") doesn't follow \"I failed last year, so\" and carries no resolve."
+      }
+    ]
+  },
+  {
+    "id": "n3-l52-006",
+    "type": "narabe",
+    "refs": [
+      "lesson52#2"
+    ],
+    "difficulty": 2,
+    "stem": "人は [_] [_] [★] [_] できるものだ。",
+    "options": [
+      "こそ",
+      "失敗を",
+      "成長",
+      "経験して"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "人は失敗を経験してこそ成長できるものだ。",
+    "tr": {
+      "zh": "人正是经历了失败才能成长。",
+      "en": "It is only by experiencing failure that people can grow."
+    },
+    "why": {
+      "zh": "线索：有て形「経験して」和「こそ」，组成「〜てこそ」（正因为做了……才……）；空格后的「できる」前要「成長」，组成「成長できる」。\n怎么排：「失敗を経験して」先连，「こそ」紧接在て形后；「成長」放最后，和「できる」组成「成長できる」。顺序：失敗を → 経験して → こそ → 成長，★ 是「こそ」。\n容易错：把「こそ」接在「失敗を」后面。这里强调的是“经历了失败”这件事，所以「こそ」接在て形「経験して」后。",
+      "en": "Clue: The て-form 「経験して」 and 「こそ」 make 「〜てこそ」 (only by doing… can…), and 「できる」 after the blanks needs 「成長」 to form 「成長できる」.\nOrder: 「失敗を経験して」 joins first, with 「こそ」 right after the て-form; 「成長」 goes last to join 「できる」: 失敗を → 経験して → こそ → 成長. The ★ is 「こそ」.\nTrap: Attaching 「こそ」 to 「失敗を」. What is stressed is the experience of failing, so 「こそ」 follows the て-form 「経験して」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l52-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson52#3"
+    ],
+    "difficulty": 1,
+    "stem": "（　）ことに、旅行の当日に台風が来て、飛行機が全部止まってしまった。",
+    "options": [
+      "残念な",
+      "うれしい",
+      "幸いな",
+      "ありがたい"
+    ],
+    "answer": 0,
+    "full": "残念なことに、旅行の当日に台風が来て、飛行機が全部止まってしまった。",
+    "tr": {
+      "zh": "遗憾的是，旅行当天来了台风，飞机全都停飞了。",
+      "en": "Unfortunately, a typhoon hit on the day of the trip and all the flights were grounded."
+    },
+    "why": {
+      "zh": "线索：空格后是「ことに」，后面说台风来了、飞机全部停飞，还有「しまった」，是不好的事。\n规则：「感情形容词／た形＋ことに」放在句首，先说说话人的感受，再说事情；感受要和后面的内容一致。な形容词要带「な」：「残念なことに」。",
+      "en": "Clue: The blank is followed by 「ことに」, and then a typhoon, every flight grounded, and 「しまった」 — bad news.\nRule: Emotion adjective / た-form ＋ 「ことに」 opens a sentence with the speaker's feeling before the facts, and the feeling has to match them. A な-adjective keeps 「な」: 「残念なことに」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「うれしいことに」是“令人高兴的是”，飞机停飞不是好事。",
+        "en": "「うれしいことに」 is \"happily\", but grounded flights aren't good news."
+      },
+      {
+        "zh": "「幸いなことに」是“幸运的是”，后面要接好事，和台风停飞相反。",
+        "en": "「幸いなことに」 is \"fortunately\" and needs good news after it."
+      },
+      {
+        "zh": "「ありがたいことに」是“值得感激的是”，飞机全停不是值得感激的事。",
+        "en": "「ありがたいことに」 is \"thankfully\"; all flights being grounded isn't something to be thankful for."
+      }
+    ]
+  },
+  {
+    "id": "n3-l52-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson52#3"
+    ],
+    "difficulty": 2,
+    "stem": "驚いた（　）、10年ぶりに会った友人は、有名な会社の社長になっていた。",
+    "options": [
+      "ことに",
+      "ものに",
+      "ように",
+      "ところに"
+    ],
+    "answer": 0,
+    "full": "驚いたことに、10年ぶりに会った友人は、有名な会社の社長になっていた。",
+    "tr": {
+      "zh": "令人吃惊的是，时隔10年见到的朋友已经当上了知名公司的社长。",
+      "en": "To my surprise, the friend I met after ten years had become president of a well-known company."
+    },
+    "why": {
+      "zh": "线索：「驚いた」在句首，后面有逗号，再叙述让人吃惊的具体事情。\n规则：「驚いた／困った／嬉しい＋ことに」放在句首，先表明说话人的感受，再说内容：「驚いたことに」＝令人吃惊的是。",
+      "en": "Clue: 「驚いた」 opens the sentence and is followed by a comma, then the surprising facts.\nRule: 「驚いた／困った／嬉しい」 ＋ 「ことに」 at the start of a sentence states the speaker's feeling first, then the content: 「驚いたことに」 = to my surprise."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "没有「驚いたものに」这种说法，表示感受的固定形式是「ことに」。",
+        "en": "「驚いたものに」 isn't a pattern; the emotional lead-in is 「ことに」."
+      },
+      {
+        "zh": "「驚いたように」是“像吃惊了一样”，描写样子，不是说话人的评价，和后面接不上。",
+        "en": "「驚いたように」 describes someone looking surprised; it isn't the speaker's comment on the news."
+      },
+      {
+        "zh": "「ところに」是“正在……的时候（又发生了别的事）”，可后面说的正是让人吃惊的内容本身。",
+        "en": "「ところに」 means \"just when… (something else happened)\", but what follows is the surprising news itself."
+      }
+    ]
+  },
+  {
+    "id": "n3-l52-009",
+    "type": "narabe",
+    "refs": [
+      "lesson52#3"
+    ],
+    "difficulty": 2,
+    "stem": "部長に [_] [_] [★] [_]、会議の資料を家に忘れてきてしまった。",
+    "options": [
+      "ことに",
+      "説明する",
+      "困った",
+      "日なのに"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "部長に説明する日なのに困ったことに、会議の資料を家に忘れてきてしまった。",
+    "tr": {
+      "zh": "明明是要向部长汇报的日子，糟糕的是，我把会议资料忘在家里了。",
+      "en": "It was the day I had to brief the manager, and — annoyingly — I'd left the meeting papers at home."
+    },
+    "why": {
+      "zh": "线索：有「困った」「ことに」，组成「困ったことに」（令人头疼的是）；「日なのに」是“明明是……的日子”。\n怎么排：「部長に説明する」修饰「日」，组成「部長に説明する日なのに」；表示感受的「困ったことに」放在逗号前，引出后面的坏事。顺序：説明する → 日なのに → 困った → ことに，★ 是「困った」。\n容易错：把「困ったことに」放在「部長に」后面。「部長に」要接动词「説明する」，「困ったことに」放在后面引出坏事。",
+      "en": "Clue: 「困った」 and 「ことに」 make 「困ったことに」 (annoyingly), and 「日なのに」 means \"even though it was the day…\".\nOrder: 「部長に説明する」 modifies 「日」, giving 「部長に説明する日なのに」; the feeling 「困ったことに」 goes before the comma to introduce the bad news: 説明する → 日なのに → 困った → ことに. The ★ is 「困った」.\nTrap: Putting 「困ったことに」 right after 「部長に」. 「部長に」 needs the verb 「説明する」 (explain to the manager); 「困ったことに」 comes after, leading into what went wrong."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l52-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson52#4"
+    ],
+    "difficulty": 1,
+    "stem": "この薬は6時間（　）飲んでください。",
+    "options": [
+      "ごとに",
+      "たびに",
+      "うちに",
+      "までに"
+    ],
+    "answer": 0,
+    "full": "この薬は6時間ごとに飲んでください。",
+    "tr": {
+      "zh": "这个药请每6小时吃一次。",
+      "en": "Please take this medicine every six hours."
+    },
+    "why": {
+      "zh": "线索：空格前是表示时间长度的数量词「6時間」，句子说的是吃药的间隔。\n规则：「数量词＋ごとに」＝每隔……一次：「6時間ごとに」＝每6小时一次。「ごとに」可以直接接名词和数量词。",
+      "en": "Clue: Before the blank is a length of time, 「6時間」, and the sentence is about how often to take the medicine.\nRule: Quantity ＋ 「ごとに」 = once every…: 「6時間ごとに」 = every six hours. 「ごとに」 attaches directly to nouns and quantities."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たびに」接动词或「名词の」，表示“每次……都”，不能直接接「6時間」。",
+        "en": "「たびに」 follows a verb or 「noun の」 (\"every time\"); it can't attach to 「6時間」."
+      },
+      {
+        "zh": "「うちに」是“趁……的时候”，「6時間うちに」不成立。",
+        "en": "「うちに」 means \"while\"; 「6時間うちに」 isn't Japanese."
+      },
+      {
+        "zh": "「までに」是“在……之前”，“6小时之前吃”不是吃药的间隔，意思不通。",
+        "en": "「までに」 means \"by\"; it gives a deadline, not a dosing interval."
+      }
+    ]
+  },
+  {
+    "id": "n3-l52-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson52#4"
+    ],
+    "difficulty": 2,
+    "stem": "この地域は、季節（　）違う花が咲くので、何度来ても楽しめる。",
+    "options": [
+      "ごとに",
+      "たびに",
+      "について",
+      "までに"
+    ],
+    "answer": 0,
+    "full": "この地域は、季節ごとに違う花が咲くので、何度来ても楽しめる。",
+    "tr": {
+      "zh": "这个地区每个季节开的花都不一样，来多少次都能玩得开心。",
+      "en": "This area has different flowers each season, so you can enjoy it however many times you come."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「季節」，没有「の」；后面是「違う 花が 咲く」，说的是每个季节各不相同。\n规则：「名词＋ごとに」＝每个……（各自）：「季節ごとに違う」＝每个季节都不一样，强调每个单位各有各的样子。",
+      "en": "Clue: Before the blank is the noun 「季節」 with no 「の」, and after it 「違う 花が 咲く」: each season is different.\nRule: Noun ＋ 「ごとに」 = each (one separately): 「季節ごとに違う」 = different every season, stressing that each unit has its own."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たびに」接名词要加「の」，而且表示“每次……都”，「季節たびに」不成立。",
+        "en": "「たびに」 needs 「の」 after a noun; 「季節たびに」 is ungrammatical."
+      },
+      {
+        "zh": "「について」是“关于”，“关于季节开不同的花”意思不通。",
+        "en": "「について」 means \"about\"; it doesn't fit."
+      },
+      {
+        "zh": "「までに」是“在……之前”，“季节之前开花”意思不通。",
+        "en": "「までに」 means \"by\"; it makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n3-l52-012",
+    "type": "narabe",
+    "refs": [
+      "lesson52#4"
+    ],
+    "difficulty": 1,
+    "stem": "この電車は [★] [_] [_] [_]、都心まで1時間もかかる。",
+    "options": [
+      "止まる",
+      "ので",
+      "小さな駅",
+      "ごとに"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "この電車は小さな駅ごとに止まるので、都心まで1時間もかかる。",
+    "tr": {
+      "zh": "这趟电车每个小站都停，到市中心要花整整1个小时。",
+      "en": "This train stops at every little station, so it takes a whole hour to get downtown."
+    },
+    "why": {
+      "zh": "线索：有「ごとに」和名词「小さな駅」，能组成「小さな駅ごとに」（每个小站）；后半句「1時間もかかる」是结果，前面要原因「ので」。\n怎么排：「小さな駅」直接接「ごとに」，修饰动词「止まる」；「ので」接在「止まる」后，说明花时间的原因。顺序：小さな駅 → ごとに → 止まる → ので，★ 是「小さな駅」。\n容易错：想在「小さな駅」和「ごとに」之间加「の」。「ごとに」直接接名词，要加「の」的是「たびに」。",
+      "en": "Clue: 「ごとに」 and the noun 「小さな駅」 make 「小さな駅ごとに」 (at every small station); 「1時間もかかる」 is the result, so a 「ので」 reason comes first.\nOrder: 「小さな駅」 joins 「ごとに」 directly and modifies the verb 「止まる」; 「ので」 follows 「止まる」 to give the reason it takes so long: 小さな駅 → ごとに → 止まる → ので. The ★ is 「小さな駅」.\nTrap: Wanting a 「の」 between 「小さな駅」 and 「ごとに」. 「ごとに」 attaches straight to a noun; it's 「たびに」 that needs 「の」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l52-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson52#5"
+    ],
+    "difficulty": 2,
+    "stem": "昨日あんなに大きな失敗をしたのに、彼は何もなかった（　）、いつもどおり笑顔で出社した。",
+    "options": [
+      "かのように",
+      "かどうか",
+      "ことに",
+      "ばかりに"
+    ],
+    "answer": 0,
+    "full": "昨日あんなに大きな失敗をしたのに、彼は何もなかったかのように、いつもどおり笑顔で出社した。",
+    "tr": {
+      "zh": "昨天明明犯了那么大的错，他却像什么都没发生过一样，照常笑着来上班了。",
+      "en": "Despite that huge mistake yesterday, he came to work smiling as usual, as if nothing had happened."
+    },
+    "why": {
+      "zh": "线索：前面是「あんなに大きな失敗をしたのに」，后面是「いつもどおり笑顔で出社した」；空格前的「何もなかった」和事实正相反。\n规则：「普通形＋かのように」＝仿佛……似的：明明不是那样，却表现得像那样；「かのように」修饰后面的动作，前面常有「まるで」。",
+      "en": "Clue: First 「あんなに大きな失敗をしたのに」, then 「いつもどおり笑顔で出社した」; 「何もなかった」 before the blank is the opposite of what really happened.\nRule: Plain form ＋ 「かのように」 = as if: acting as though something were so when it isn't; 「かのように」 modifies the action after it and is often preceded by 「まるで」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「かどうか」是“是否”，后面要接「分からない」「知りたい」之类，不能修饰「出社した」。",
+        "en": "「かどうか」 (\"whether\") needs a verb like 分からない; it can't describe how he came in."
+      },
+      {
+        "zh": "「ことに」放在句首时，前面要接表示感受的词（驚いた、残念な）；「何もなかった」不是感受。",
+        "en": "「ことに」 follows an emotion word (驚いた, 残念な); 「何もなかった」 isn't one."
+      },
+      {
+        "zh": "「ばかりに」是“就因为……才（导致坏结果）”，“因为什么都没发生才笑着上班”和前文矛盾。",
+        "en": "「ばかりに」 (\"just because… [bad result]\") contradicts the mistake mentioned first."
+      }
+    ]
+  },
+  {
+    "id": "n3-l52-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson52#5"
+    ],
+    "difficulty": 2,
+    "stem": "10月なのに、まるで夏が戻ってきた（　）天気だ。",
+    "options": [
+      "かのような",
+      "かのように",
+      "かのようで",
+      "かのようだ"
+    ],
+    "answer": 0,
+    "full": "10月なのに、まるで夏が戻ってきたかのような天気だ。",
+    "tr": {
+      "zh": "明明已经10月了，天气却像夏天又回来了一样。",
+      "en": "It's October, yet the weather is as if summer had come back."
+    },
+    "why": {
+      "zh": "线索：空格后紧接名词「天気」，前面有「まるで」。\n规则：「かのようだ」像な形容词一样变形：修饰名词用「かのような＋名词」，修饰动词、形容词用「かのように」，结句用「かのようだ」。\n容易错：看到「まるで」就选「かのように」。要看空格后面是什么：名词前用「ような」，动词前才用「ように」。",
+      "en": "Clue: The blank is followed directly by the noun 「天気」, with 「まるで」 earlier.\nRule: 「かのようだ」 changes form like a な-adjective: before a noun 「かのような」 ＋ noun, before a verb or adjective 「かのように」, at the end of a sentence 「かのようだ」.\nTrap: Choosing 「かのように」 just because of 「まるで」. Look at what follows the blank: 「ような」 before a noun, 「ように」 only before a verb."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「かのように」是副词形式，修饰动词或形容词，不能直接修饰名词「天気」。",
+        "en": "「かのように」 is adverbial; it modifies verbs or adjectives, not the noun 「天気」."
+      },
+      {
+        "zh": "「かのようで」是中顿形式，后面要接另一个分句，不能直接接名词。",
+        "en": "「かのようで」 links to another clause; it can't modify a noun."
+      },
+      {
+        "zh": "「かのようだ」是句末形式，后面不能再接「天気」。",
+        "en": "「かのようだ」 ends a sentence; 「天気」 can't follow it."
+      }
+    ]
+  },
+  {
+    "id": "n3-l52-015",
+    "type": "narabe",
+    "refs": [
+      "lesson52#5"
+    ],
+    "difficulty": 2,
+    "stem": "昨日あんなにけんかしたのに、彼は [_] [★] [_] [_] 話しかけてきた。",
+    "options": [
+      "かのように",
+      "何も",
+      "まるで",
+      "なかった"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "昨日あんなにけんかしたのに、彼はまるで何もなかったかのように話しかけてきた。",
+    "tr": {
+      "zh": "昨天明明吵得那么凶，他却像什么都没发生过一样来跟我搭话。",
+      "en": "We had such a fight yesterday, yet he started talking to me as if nothing had happened."
+    },
+    "why": {
+      "zh": "线索：有「まるで」和「かのように」，是常见的搭配「まるで〜かのように」（简直就像……一样）。\n怎么排：「まるで」放在最前，引出比喻；「何も なかった」（什么都没发生）是比喻的内容，用普通形接「かのように」，修饰后面的「話しかけてきた」。顺序：まるで → 何も → なかった → かのように，★ 是「何も」。\n容易错：把「まるで」夹在「何も」和「なかった」中间。「まるで」放在整个比喻内容前面，和后面的「かのように」前后呼应。",
+      "en": "Clue: 「まるで」 and 「かのように」 are a common pair: 「まるで〜かのように」 (just as if…).\nOrder: 「まるで」 goes first to open the comparison; 「何も なかった」 (nothing had happened) is its content, in the plain form before 「かのように」, which modifies 「話しかけてきた」: まるで → 何も → なかった → かのように. The ★ is 「何も」.\nTrap: Wedging 「まるで」 between 「何も」 and 「なかった」. 「まるで」 comes before the whole comparison and pairs with 「かのように」 at its end."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l52-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson52#1"
+    ],
+    "difficulty": 2,
+    "stem": "道の向こうから苦手な先輩が歩いてくるのが見えたので、携帯電話を見ながら（　）。",
+    "options": [
+      "気がつかないはずだった",
+      "気がつきそうもなかった",
+      "気がつくことになっていた",
+      "気がつかないふりをした"
+    ],
+    "answer": 3,
+    "full": "道の向こうから苦手な先輩が歩いてくるのが見えたので、携帯電話を見ながら気がつかないふりをした。",
+    "tr": {
+      "zh": "看到路对面走来一个我不擅长应付的前辈，就一边看手机一边装作没注意到。",
+      "en": "I saw a senior colleague I find hard to deal with coming from across the street, so I looked at my phone and pretended not to notice."
+    },
+    "why": {
+      "zh": "线索：「見えたので」说明其实已经看到了；「苦手な先輩」「携帯電話を見ながら」：不想打招呼，故意做样子。\n规则：「动词普通形＋ふりをする」＝假装……，实际上不是那样，却故意做出那个样子。",
+      "en": "Clue: 「見えたので」 shows the speaker did see him; 「苦手な先輩」 and 「携帯電話を見ながら」: not wanting to greet him, the speaker puts on an act.\nRule: Verb plain form + 「ふりをする」 = \"pretend to …\": deliberately acting as if something untrue were so."
+    },
+    "wrong": [
+      {
+        "zh": "「はずだった」是“按理说应该……”的推断，可是前面已经说了看到了前辈。",
+        "en": "「はずだった」 is a deduction, \"was supposed to …\", but the sentence already says the speaker saw him."
+      },
+      {
+        "zh": "「そうもなかった」是“看样子不会……”，是对样子的判断，而自己已经看到了。",
+        "en": "「そうもなかった」 means \"didn't look likely to\", a judgement from appearances; the speaker had already seen him."
+      },
+      {
+        "zh": "「ことになっていた」表示规定或约定，“注意到”不是约定好的事。",
+        "en": "「ことになっていた」 states a rule or arrangement; noticing someone isn't arranged."
+      },
+      null
+    ]
+  }
+]

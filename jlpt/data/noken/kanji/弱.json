@@ -1,0 +1,48 @@
+{
+  "character": "弱",
+  "level": "n5",
+  "meanings": {
+    "es": ["débil"],
+    "en": ["weak"]
+  },
+  "onyomi": ["ジャク"],
+  "kunyomi": ["よわ.い"],
+  "strokes": 10,
+  "examples": [
+    {
+      "word": "弱[よわ]い",
+      "meaning": {
+        "es": "débil",
+        "en": "weak"
+      }
+    },
+    {
+      "word": "弱火[よわび]",
+      "meaning": {
+        "es": "fuego lento",
+        "en": "low heat"
+      }
+    },
+    {
+      "word": "弱点[じゃくてん]",
+      "meaning": {
+        "es": "punto débil",
+        "en": "weak point"
+      }
+    },
+    {
+      "word": "病弱[びょうじゃく]",
+      "meaning": {
+        "es": "enfermizo",
+        "en": "sickly"
+      }
+    },
+    {
+      "word": "衰弱[すいじゃく]",
+      "meaning": {
+        "es": "debilitamiento",
+        "en": "weakening"
+      }
+    }
+  ]
+}

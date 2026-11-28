@@ -1,0 +1,1019 @@
+[
+  {
+    "id": "n1-l79-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#1"
+    ],
+    "difficulty": 2,
+    "stem": "この金庫に保管されている資料は機密扱いなので、社外の人間には一枚（　）見せてはならない。",
+    "options": [
+      "なりとも",
+      "たりとも",
+      "ばかりか",
+      "からある"
+    ],
+    "answer": 1,
+    "full": "この金庫に保管されている資料は機密扱いなので、社外の人間には一枚たりとも見せてはならない。",
+    "tr": {
+      "zh": "保管在这个保险柜里的资料属于机密，一张也不能给公司以外的人看。",
+      "en": "The documents in this safe are confidential, so not a single page may be shown to anyone outside the company."
+    },
+    "why": {
+      "zh": "线索：空格前是「一枚」（「一」＋量词），后面是禁止「見せてはならない」。\n规则：「一＋量词＋たりとも＋否定」＝哪怕一……也不……，用最小的单位强调全面否定，常和「〜てはならない」这类禁止、决心呼应，语气郑重。",
+      "en": "Clue: Before the blank is 「一枚」 (「一」 + counter), and after it the prohibition 「見せてはならない」.\nRule: 「一 + counter + たりとも + negative」 = not even one. It uses the smallest unit to deny across the board and often pairs with a prohibition or resolve like 「〜てはならない」; the tone is formal."
+    },
+    "wrong": [
+      {
+        "zh": "「なりとも」是“哪怕一点也好（希望得到）”，后面接愿望，不接禁止。",
+        "en": "「なりとも」 means \"even just a little (I'd like)\" and goes with a wish, not a prohibition."
+      },
+      null,
+      {
+        "zh": "「ばかりか」是“不仅……而且”，要接后续的添加内容，接在「一枚」后不成句。",
+        "en": "「ばかりか」 (not only … but also) needs a following addition; after 「一枚」 it makes no sentence."
+      },
+      {
+        "zh": "「からある」强调数量之大（足有……），“足有一张”说不通。",
+        "en": "「からある」 stresses a large amount (as much as …); \"as much as one page\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#1"
+    ],
+    "difficulty": 2,
+    "stem": "手術の間は、患者の容体が急変するおそれがあるため、一瞬（　）気を抜くわけにはいかない。",
+    "options": [
+      "にして",
+      "からの",
+      "たりとも",
+      "の極み"
+    ],
+    "answer": 2,
+    "full": "手術の間は、患者の容体が急変するおそれがあるため、一瞬たりとも気を抜くわけにはいかない。",
+    "tr": {
+      "zh": "手术期间，病人的病情有可能突然恶化，所以一刻也不能松懈。",
+      "en": "During the operation the patient's condition could change suddenly, so we can't relax our attention for even a moment."
+    },
+    "why": {
+      "zh": "线索：空格前是「一瞬」，后面是否定的决心「気を抜くわけにはいかない」。\n规则：「一瞬」也是“一＋单位”的最小量，接「たりとも」再配否定，表示“哪怕一瞬间也不……”；「〜わけにはいかない」正是它常呼应的说法。",
+      "en": "Clue: Before the blank is 「一瞬」, and after it a negative resolve: 「気を抜くわけにはいかない」.\nRule: 「一瞬」 is also a smallest unit (\"one\" + unit); with 「たりとも」 and a negative it means \"not for a single instant\". 「〜わけにはいかない」 is just the kind of ending it usually pairs with."
+    },
+    "wrong": [
+      {
+        "zh": "「一瞬にして」是“一瞬间就（发生巨变）”，后面接变化的结果，不接否定的决心。",
+        "en": "「一瞬にして」 means \"in an instant (something changed)\"; it is followed by a sudden change, not a negative resolve."
+      },
+      {
+        "zh": "「からの」接人数等大数量，修饰后面的名词，「一瞬からの」不成立。",
+        "en": "「からの」 follows a large number and modifies a noun; 「一瞬からの」 doesn't exist."
+      },
+      null,
+      {
+        "zh": "「の極み」接「贅沢」「痛恨」等名词，表示“……之极”，不接「一瞬」。",
+        "en": "「の極み」 follows nouns like 「贅沢」「痛恨」 (the height of …), not 「一瞬」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-003",
+    "type": "narabe",
+    "refs": [
+      "lesson79#1"
+    ],
+    "difficulty": 2,
+    "stem": "祖母は五十年間、日記を [★] [_] [_] [_]。",
+    "options": [
+      "ことがない",
+      "欠かした",
+      "一日",
+      "たりとも"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "祖母は五十年間、日記を一日たりとも欠かしたことがない。",
+    "tr": {
+      "zh": "五十年来，奶奶一天也没有断过写日记。",
+      "en": "For fifty years my grandmother has never once missed a day of her diary."
+    },
+    "why": {
+      "zh": "线索：选项里有「一日」「たりとも」，后面有「ことがない」，想到「一＋量词＋たりとも＋否定」。\n怎么排：先拼「一日＋たりとも」；否定部分是「欠かした＋ことがない」（「〜たことがない」＝从来没有……），它的宾语是题干里的「日記を」。「一日たりとも」放在否定前面。顺序：一日 → たりとも → 欠かした → ことがない，★ 是「一日」。\n容易错：把「一日たりとも」放到句尾。「たりとも」强调的是后面的否定，要放在「欠かしたことがない」前面。",
+      "en": "Clue: The pieces include 「一日」 and 「たりとも」, plus 「ことがない」: think 「一 + counter + たりとも + negative」.\nOrder: First join 「一日 ＋ たりとも」. The negative is 「欠かした ＋ ことがない」 (「〜たことがない」 = have never …), whose object is 「日記を」 in the stem. 「一日たりとも」 goes before the negative: 一日 → たりとも → 欠かした → ことがない. The ★ is 「一日」.\nTrap: Putting 「一日たりとも」 at the end. 「たりとも」 strengthens the negative that follows, so it comes before 「欠かしたことがない」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l79-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#2"
+    ],
+    "difficulty": 1,
+    "stem": "彼はひどく疲れていて、自分の名前（　）まともに書けない有様だった。",
+    "options": [
+      "たりとも",
+      "すら",
+      "ともなると",
+      "とあれば"
+    ],
+    "answer": 1,
+    "full": "彼はひどく疲れていて、自分の名前すらまともに書けない有様だった。",
+    "tr": {
+      "zh": "他累得不行，连自己的名字都写不好了。",
+      "en": "He was so exhausted he couldn't even write his own name properly."
+    },
+    "why": {
+      "zh": "线索：空格前是最基本的事「自分の名前」，后面是否定「まともに書けない」。\n规则：「名词＋すら」＝连……都，举出一个最不该有问题的例子，暗示其他的更不用说；多用于否定，意思同「さえ」，更书面。",
+      "en": "Clue: Before the blank is the most basic thing, 「自分の名前」, and after it the negative 「まともに書けない」.\nRule: 「noun ＋ すら」 = even. It names the case that should be no problem at all, implying the rest goes without saying; mostly with negatives, like 「さえ」 but more formal."
+    },
+    "wrong": [
+      {
+        "zh": "「たりとも」接「一」＋量词（一日、一円）或「何人」，强调最小的量，「自分の名前」不是这类说法。",
+        "en": "「たりとも」 follows 「一」 + counter (一日, 一円) or 「何人」, a smallest unit; 「自分の名前」 isn't one."
+      },
+      null,
+      {
+        "zh": "「ともなると」接较高的阶段或身份（社長、12月），“到了自己的名字这个阶段”说不通。",
+        "en": "「ともなると」 follows a high stage or status (社長, 12月); \"once it comes to his own name\" makes no sense."
+      },
+      {
+        "zh": "「とあれば」是“如果是为了……就（愿意）……”，后面是意志，不是“写不了”的状态。",
+        "en": "「とあれば」 (if it's for …, then I'll …) leads to a willing action, not an inability."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#2"
+    ],
+    "difficulty": 2,
+    "stem": "この古文書は極めて難解で、長年研究を続けてきた専門家（　）解読に苦労しているという。",
+    "options": [
+      "にして",
+      "あっての",
+      "ですら",
+      "とあれば"
+    ],
+    "answer": 2,
+    "full": "この古文書は極めて難解で、長年研究を続けてきた専門家ですら解読に苦労しているという。",
+    "tr": {
+      "zh": "这份古文献极其难懂，据说连研究多年的专家解读起来都很吃力。",
+      "en": "This old manuscript is extremely hard; reportedly even specialists who have studied it for years struggle to decipher it."
+    },
+    "why": {
+      "zh": "线索：空格前是「長年研究を続けてきた専門家」，按理说最不会觉得难的人；后面是「解読に苦労している」。\n规则：举出“最不该这样的人”作主语时，用「名词＋ですら」＝连……都，意思同「でさえ」，更书面。",
+      "en": "Clue: Before the blank is 「長年研究を続けてきた専門家」, the very people who should find it easy; after it, 「解読に苦労している」.\nRule: When the subject is the person you'd least expect it of, use 「noun ＋ ですら」 = even …; same as 「でさえ」, more formal."
+    },
+    "wrong": [
+      {
+        "zh": "「にして」表示“只有……才能”时要配「初めて」，且后项是做到的事，和「苦労している」不合。",
+        "en": "「にして」 (only … can) needs 「初めて」 and an achievement after it, not 「苦労している」."
+      },
+      {
+        "zh": "「あっての」前后都要接名词（AあってのB），这里后面是动词短语，接续不对。",
+        "en": "「あっての」 links two nouns (AあってのB); a verb phrase follows here, so it doesn't connect."
+      },
+      null,
+      {
+        "zh": "「とあれば」表示“如果是……就（愿意做）”，后项是意志；这里是陈述事实，不合。",
+        "en": "「とあれば」 leads to a willingness or decision; this sentence just reports a fact."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-006",
+    "type": "narabe",
+    "refs": [
+      "lesson79#2"
+    ],
+    "difficulty": 1,
+    "stem": "彼は自分のミスで皆に迷惑をかけたのに、[_] [★] [_] [_] 帰ってしまった。",
+    "options": [
+      "せず",
+      "すら",
+      "に",
+      "謝り"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "彼は自分のミスで皆に迷惑をかけたのに、謝りすらせずに帰ってしまった。",
+    "tr": {
+      "zh": "他因为自己的失误给大家添了麻烦，却连道歉都没有就回去了。",
+      "en": "He caused everyone trouble with his own mistake, yet went home without so much as an apology."
+    },
+    "why": {
+      "zh": "线索：选项里有「謝り」（「謝ります」去掉「ます」）、「すら」「せず」，想到“去掉「ます」的形式＋「すら」＋「しない」”（连……都不做）。\n怎么排：「謝り＋すら」先连起来，再接「しない」的书面否定「せず」；「せず＋に」＝没……就，连到后面的「帰ってしまった」。顺序：謝り → すら → せず → に，★ 是「すら」。\n容易错：把「すら」放在「せず」后面。「すら」紧跟被强调的「謝り」，「せずに」要连着接「帰って」。",
+      "en": "Clue: The pieces include 「謝り」 (the ます-stem of 「謝る」), 「すら」 and 「せず」: think 「ます-stem ＋ すら ＋ しない」 (not even do …).\nOrder: Join 「謝り ＋ すら」 first, then 「せず」, the written negative of 「しない」; 「せず ＋ に」 = without …, leading into 「帰ってしまった」: 謝り → すら → せず → に. The ★ is 「すら」.\nTrap: Putting 「すら」 after 「せず」. 「すら」 sits right after 「謝り」, the word it stresses, and 「せずに」 runs straight into 「帰って」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l79-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#3"
+    ],
+    "difficulty": 1,
+    "stem": "仕事一筋だった父は、五十歳（　）初めて、家族と過ごす時間の大切さに気づいたという。",
+    "options": [
+      "にしては",
+      "にして",
+      "にしても",
+      "として"
+    ],
+    "answer": 1,
+    "full": "仕事一筋だった父は、五十歳にして初めて、家族と過ごす時間の大切さに気づいたという。",
+    "tr": {
+      "zh": "一心扑在工作上的父亲说，他到了五十岁才第一次意识到和家人相处的时间有多宝贵。",
+      "en": "My father, who lived only for work, says it was only at fifty that he first realised how precious time with his family is."
+    },
+    "why": {
+      "zh": "线索：空格后面紧跟「初めて」，前面是年龄「五十歳」。\n规则：「名词＋にして初めて」＝到了……（年龄、阶段）才……，强调非得到这个程度不可；书面语，常配「初めて」「ようやく」。",
+      "en": "Clue: 「初めて」 comes right after the blank, and before it is an age, 「五十歳」.\nRule: 「noun ＋ にして初めて」 = only at … (an age or stage) did …, stressing that nothing short of this would do. It is formal and usually comes with 「初めて」 or 「ようやく」."
+    },
+    "wrong": [
+      {
+        "zh": "「にしては」是“就……而言（出乎意料）”，后面要接评价，如「若く見える」，不接「初めて」。",
+        "en": "「にしては」 (for a …, surprisingly) needs an evaluation like 「若く見える」, not 「初めて」."
+      },
+      null,
+      {
+        "zh": "「にしても」是“即使……也”，“即使五十岁也第一次”意思不通。",
+        "en": "「にしても」 (even if) gives \"even if fifty, for the first time\" — nonsense."
+      },
+      {
+        "zh": "「として」表示身份、资格，“作为五十岁”不能和「初めて」搭配。",
+        "en": "「として」 marks a role (as a …); \"as fifty\" doesn't combine with 「初めて」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#3"
+    ],
+    "difficulty": 1,
+    "stem": "火災により、百年続いた老舗の建物は一夜（　）灰と化した。",
+    "options": [
+      "たりとも",
+      "にしては",
+      "にして",
+      "からある"
+    ],
+    "answer": 2,
+    "full": "火災により、百年続いた老舗の建物は一夜にして灰と化した。",
+    "tr": {
+      "zh": "一场火灾，让延续百年的老店建筑一夜之间化为灰烬。",
+      "en": "The fire reduced the century-old shop's building to ashes overnight."
+    },
+    "why": {
+      "zh": "线索：空格前是「一夜」，后面是巨大的变化「灰と化した」，而且是肯定句。\n规则：「一瞬・一夜＋にして」＝一瞬间、一夜之间就……，强调时间极短，后面多为崩溃、消失这类剧变。\n容易错：「一夜」看起来像“一＋量词”，所以容易误选「たりとも」。",
+      "en": "Clue: Before the blank is 「一夜」, and after it a drastic change, 「灰と化した」, in an affirmative sentence.\nRule: 「一瞬・一夜 ＋ にして」 = in an instant / overnight, stressing how short the time was; what follows is usually a dramatic change such as a collapse or disappearance.\nTrap: 「一夜」 looks like \"one + counter\", which tempts people toward 「たりとも」."
+    },
+    "wrong": [
+      {
+        "zh": "「たりとも」后面必须是否定，这里是肯定的「化した」。",
+        "en": "「たりとも」 needs a negative; 「化した」 is affirmative."
+      },
+      {
+        "zh": "「にしては」是“就……而言（出乎意料）”，“就一夜而言化为灰烬”说不通。",
+        "en": "「にしては」 (for a …, surprisingly) makes \"for one night, it became ashes\" — nonsense."
+      },
+      null,
+      {
+        "zh": "「からある」强调数量之大，修饰后面的名词；「一夜からある」不成立。",
+        "en": "「からある」 stresses a large amount before a noun; 「一夜からある」 doesn't exist."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-009",
+    "type": "narabe",
+    "refs": [
+      "lesson79#3"
+    ],
+    "difficulty": 2,
+    "stem": "この難曲は、超一流の [_] [_] [_] [★] と言われている。",
+    "options": [
+      "初めて",
+      "名手",
+      "弾きこなせる",
+      "にして"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "この難曲は、超一流の名手にして初めて弾きこなせると言われている。",
+    "tr": {
+      "zh": "据说这首难曲只有超一流的名家才能驾驭。",
+      "en": "This difficult piece is said to be playable only by a truly world-class virtuoso."
+    },
+    "why": {
+      "zh": "线索：选项里有「にして」「初めて」，题干说的是一首极难的曲子，想到「名词＋にして初めて」（只有……才能）。\n怎么排：题干的「超一流の」修饰名词「名手」；「名手＋にして＋初めて」连成一块，后面接做到的事「弾きこなせる」，再接题干的「と言われている」。顺序：名手 → にして → 初めて → 弾きこなせる，★ 是「弾きこなせる」。\n容易错：把「初めて」放到「にして」前面。固定顺序是「にして初めて」，「初めて」后面紧跟能做到的事。",
+      "en": "Clue: The pieces include 「にして」 and 「初めて」, and the stem is about a very hard piece: think 「noun ＋ にして初めて」 (only … can).\nOrder: 「超一流の」 in the stem modifies the noun 「名手」; 「名手 ＋ にして ＋ 初めて」 forms one block, followed by the achievement 「弾きこなせる」 and then 「と言われている」: 名手 → にして → 初めて → 弾きこなせる. The ★ is 「弾きこなせる」.\nTrap: Putting 「初めて」 before 「にして」. The fixed order is 「にして初めて」, with the achievement right after 「初めて」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l79-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#4"
+    ],
+    "difficulty": 2,
+    "stem": "その画家の作品は、小さな素描でも一点500万円（　）という。",
+    "options": [
+      "からある",
+      "からの",
+      "からする",
+      "からして"
+    ],
+    "answer": 2,
+    "full": "その画家の作品は、小さな素描でも一点500万円からするという。",
+    "tr": {
+      "zh": "那位画家的作品，据说就算是小幅素描，一幅也要五百万日元。",
+      "en": "That painter's work reportedly costs as much as five million yen a piece, even a small sketch."
+    },
+    "why": {
+      "zh": "线索：空格前是价格「500万円」，空格后直接是「という」，没有名词。\n规则：强调数量大用「数量＋から〜」，价格用「からする」；「からする」可以放在句末作谓语：「500万円からする」＝足要五百万日元。",
+      "en": "Clue: Before the blank is a price, 「500万円」, and right after it comes 「という」, with no noun.\nRule: To stress a large amount, use 「amount ＋ から〜」; for prices it's 「からする」, which can also end the clause as the predicate: 「500万円からする」 = costs a good five million yen."
+    },
+    "wrong": [
+      {
+        "zh": "「からある」用于重量、长度、距离，价格要用「からする」。",
+        "en": "「からある」 is for weight, length or distance; prices take 「からする」."
+      },
+      {
+        "zh": "「からの」要修饰后面的名词，不能直接接「という」。",
+        "en": "「からの」 must modify a following noun; it can't go straight into 「という」."
+      },
+      null,
+      {
+        "zh": "「からして」是“单从……来看就”，接在价格后面意思不通。",
+        "en": "「からして」 means \"judging just from …\" and makes no sense after a price."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#4"
+    ],
+    "difficulty": 2,
+    "stem": "増税に反対する集会には、全国から1万人（　）市民が詰めかけた。",
+    "options": [
+      "からする",
+      "からの",
+      "からある",
+      "からして"
+    ],
+    "answer": 1,
+    "full": "増税に反対する集会には、全国から1万人からの市民が詰めかけた。",
+    "tr": {
+      "zh": "反对增税的集会上，从全国各地涌来了足有一万名市民。",
+      "en": "As many as ten thousand citizens from all over the country packed into the rally against the tax rise."
+    },
+    "why": {
+      "zh": "线索：空格前是人数「1万人」，后面是名词「市民」。\n规则：人数用「数量＋からの＋名词」，表示“足有……之多”，说话人觉得人多；「からの」作定语，修饰后面的名词。",
+      "en": "Clue: Before the blank is a head count, 「1万人」, and after it the noun 「市民」.\nRule: For numbers of people, use 「amount ＋ からの ＋ noun」 = as many as …, the speaker finding it a lot; 「からの」 modifies the noun that follows."
+    },
+    "wrong": [
+      {
+        "zh": "「からする」只用于价格，不用于人数。",
+        "en": "「からする」 is only for prices, not numbers of people."
+      },
+      null,
+      {
+        "zh": "「からある」用于重量、长度、距离，人数不说「からある」。",
+        "en": "「からある」 is for weight, length or distance; people aren't counted with it."
+      },
+      {
+        "zh": "「からして」是“单从……来看就”，不能接人数修饰名词。",
+        "en": "「からして」 (judging just from …) can't link a head count to a noun."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-012",
+    "type": "narabe",
+    "refs": [
+      "lesson79#4"
+    ],
+    "difficulty": 2,
+    "stem": "彼は [_] [_] [★] [_] 軽々と持ち上げた。",
+    "options": [
+      "石を",
+      "からある",
+      "重さが",
+      "50キロ"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "彼は重さが50キロからある石を軽々と持ち上げた。",
+    "tr": {
+      "zh": "他轻而易举地举起了足有五十公斤重的石头。",
+      "en": "He lifted a stone weighing a good fifty kilos with ease."
+    },
+    "why": {
+      "zh": "线索：选项里有「50キロ」「からある」，是重量，想到「数量＋からある＋名词」（足有……）。\n怎么排：「50キロ＋からある」连在一起，后面接被修饰的名词「石を」；「重さが」是「50キロからある」的主语，放最前。「石を」是「持ち上げた」的宾语，紧挨着「軽々と持ち上げた」。顺序：重さが → 50キロ → からある → 石を，★ 是「からある」。\n容易错：把「石を」放在前面，说成「石を重さが50キロからある」。「からある」是定语，被修饰的名词要放在它后面。",
+      "en": "Clue: The pieces include 「50キロ」 and 「からある」, a weight: think 「amount ＋ からある ＋ noun」 (a good …).\nOrder: 「50キロ ＋ からある」 go together, followed by the noun they describe, 「石を」; 「重さが」 is the subject of 「50キロからある」 and goes first. 「石を」, the object of 「持ち上げた」, sits next to 「軽々と持ち上げた」: 重さが → 50キロ → からある → 石を. The ★ is 「からある」.\nTrap: Putting 「石を」 first, as in 「石を重さが50キロからある」. 「からある」 is a modifier, so the noun it describes comes after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l79-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#5"
+    ],
+    "difficulty": 1,
+    "stem": "どんなに技術が優れていても、使う人の信頼（　）製品だということを忘れてはならない。",
+    "options": [
+      "ならではの",
+      "あっての",
+      "なくして",
+      "からこそ"
+    ],
+    "answer": 1,
+    "full": "どんなに技術が優れていても、使う人の信頼あっての製品だということを忘れてはならない。",
+    "tr": {
+      "zh": "无论技术多么出色，都不能忘记产品是靠使用者的信任才立得住的。",
+      "en": "However good the technology, we must never forget that a product exists only on the trust of those who use it."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「信頼」，后面紧接名词「製品」，空格要把两个名词连起来。\n规则：「名词A＋あっての＋名词B」＝有了A才有B，强调A是B存在的前提，带珍惜、感谢的语气；A、B都是名词，中间不加「が」。",
+      "en": "Clue: Before the blank is the noun 「信頼」, and right after it the noun 「製品」; the blank has to link two nouns.\nRule: 「noun A ＋ あっての ＋ noun B」 = B exists only thanks to A, stressing A as the precondition, with a grateful, appreciative tone. A and B are both nouns, with no 「が」 in between."
+    },
+    "wrong": [
+      {
+        "zh": "「ならではの」是“只有……才有的（特色）”，“只有信任才有的产品”意思不对。",
+        "en": "「ならではの」 (unique to …) gives \"a product unique to trust\" — not the meaning."
+      },
+      null,
+      {
+        "zh": "「なくして」后面要接否定或“不可能”，不能直接接名词「製品」。",
+        "en": "「なくして」 needs a negative or impossibility after it, not a bare noun 「製品」."
+      },
+      {
+        "zh": "「からこそ」要接句子（「信頼があるからこそ」），不能直接接在名词后修饰名词。",
+        "en": "「からこそ」 follows a clause (「信頼があるからこそ」), not a bare noun before another noun."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#5"
+    ],
+    "difficulty": 2,
+    "stem": "選手が試合で全力を出せるのは、陰で支えるスタッフ（　）ことだ。",
+    "options": [
+      "にしては",
+      "なくして",
+      "あっての",
+      "からこそ"
+    ],
+    "answer": 2,
+    "full": "選手が試合で全力を出せるのは、陰で支えるスタッフあってのことだ。",
+    "tr": {
+      "zh": "选手能在比赛中拼尽全力，靠的是在幕后支持他们的工作人员。",
+      "en": "Players can give their all in a match only because of the staff supporting them behind the scenes."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「スタッフ」，后面是「ことだ」；句首「選手が全力を出せるのは」说的是一个好结果。\n规则：「名词＋あってのことだ」＝（这个结果）是多亏有了……，后面多为好结果；「あっての」后接名词，这里接的是形式名词「こと」。",
+      "en": "Clue: Before the blank is the noun 「スタッフ」, and after it 「ことだ」; the opening 「選手が全力を出せるのは」 describes a good result.\nRule: 「noun ＋ あってのことだ」 = (this result) is thanks to …, usually about a good outcome; 「あっての」 is followed by a noun, here the formal noun 「こと」."
+    },
+    "wrong": [
+      {
+        "zh": "「にしては」是“就……而言（出乎意料）”，后面不能接「ことだ」。",
+        "en": "「にしては」 (for a …, surprisingly) can't be followed by 「ことだ」."
+      },
+      {
+        "zh": "「なくして」后面要接否定或“不可能”的说法，不接「ことだ」。",
+        "en": "「なくして」 needs a negative or impossibility after it, not 「ことだ」."
+      },
+      null,
+      {
+        "zh": "「からこそ」（正因为）要接句子，「スタッフからこそ」接续不对（应为「スタッフがいるからこそ」）。",
+        "en": "「からこそ」 (precisely because) follows a clause; 「スタッフからこそ」 doesn't connect (it would be 「スタッフがいるからこそ」)."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-015",
+    "type": "narabe",
+    "refs": [
+      "lesson79#5"
+    ],
+    "difficulty": 2,
+    "stem": "受賞の挨拶で、彼は「支えてくれた [★] [_] [_] [_] です」と語った。",
+    "options": [
+      "今の",
+      "あっての",
+      "私",
+      "家族"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "受賞の挨拶で、彼は「支えてくれた家族あっての今の私です」と語った。",
+    "tr": {
+      "zh": "他在获奖致辞中说：“有了一直支持我的家人，才有今天的我。”",
+      "en": "In his acceptance speech he said, \"I am who I am today only thanks to my family's support.\""
+    },
+    "why": {
+      "zh": "线索：选项里有「あっての」，前后都需要名词，想到「AあってのB」（有了A才有B）。\n怎么排：题干的「支えてくれた」修饰「家族」，所以「家族」放最前；「家族＋あっての」后面接B：「今の」修饰「私」，组成「今の私」，再接「です」。顺序：家族 → あっての → 今の → 私，★ 是「家族」。\n容易错：把A、B弄反，说成「今の私あっての家族」。A是不可缺少的前提（家人的支持），B是因此才有的结果（今天的我）。",
+      "en": "Clue: The pieces include 「あっての」, which needs a noun on each side: think 「AあってのB」 (B exists thanks to A).\nOrder: 「支えてくれた」 in the stem modifies 「家族」, so 「家族」 comes first; 「家族 ＋ あっての」 is followed by B: 「今の」 modifies 「私」, giving 「今の私」, then 「です」: 家族 → あっての → 今の → 私. The ★ is 「家族」.\nTrap: Swapping A and B, as in 「今の私あっての家族」. A is the indispensable basis (the family's support); B is what exists because of it (who I am now)."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l79-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#6"
+    ],
+    "difficulty": 1,
+    "stem": "若いころ、親の反対を押し切って大学を中退したのは、今思えば若気（　）だった。",
+    "options": [
+      "の極み",
+      "の至り",
+      "極まりない",
+      "の限り"
+    ],
+    "answer": 1,
+    "full": "若いころ、親の反対を押し切って大学を中退したのは、今思えば若気の至りだった。",
+    "tr": {
+      "zh": "年轻时不顾父母反对从大学退学，现在想来是年少轻狂。",
+      "en": "Dropping out of university against my parents' wishes was, looking back, the folly of youth."
+    },
+    "why": {
+      "zh": "线索：空格前是「若気」，句子在回顾年轻时冲动的决定。\n规则：「若気の至り」是固定搭配，意思是“年轻气盛时做的傻事”，不是“年轻到极点”；「の至り」前面能接的名词基本固定（「光栄」「恐縮」「若気」……），要按搭配记。",
+      "en": "Clue: Before the blank is 「若気」, and the sentence looks back on a rash decision made when young.\nRule: 「若気の至り」 is a set phrase meaning \"a youthful indiscretion\", not \"the height of youth\". The nouns that take 「の至り」 are largely fixed (「光栄」「恐縮」「若気」 …), so learn them as collocations."
+    },
+    "wrong": [
+      {
+        "zh": "「の極み」也是“……之极”，但搭配「贅沢」「疲労」这类词，没有「若気の極み」这种说法。",
+        "en": "「の極み」 also means \"the height of …\", but goes with words like 「贅沢」「疲労」; there's no 「若気の極み」."
+      },
+      null,
+      {
+        "zh": "「極まりない」接な形容词词干（「失礼極まりない」），「若気」是名词，不能接。",
+        "en": "「極まりない」 follows a な-adjective stem (「失礼極まりない」); 「若気」 is a noun."
+      },
+      {
+        "zh": "「限り」用于「うれしい限りだ」这类感情形容词，「若気の限り」不成立。",
+        "en": "「限り」 goes with feeling adjectives (「うれしい限りだ」); 「若気の限り」 doesn't exist."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#6"
+    ],
+    "difficulty": 2,
+    "stem": "三日間ほとんど眠らずに作業を続け、チーム全員が疲労（　）にあった。",
+    "options": [
+      "極まりない",
+      "の至り",
+      "の極み",
+      "ずくめ"
+    ],
+    "answer": 2,
+    "full": "三日間ほとんど眠らずに作業を続け、チーム全員が疲労の極みにあった。",
+    "tr": {
+      "zh": "连续三天几乎没睡地工作，全队都疲惫到了极点。",
+      "en": "After three days of work with almost no sleep, the whole team was utterly exhausted."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「疲労」，后面是「にあった」，要填一个能接「に」的名词性说法。\n规则：「名词＋の極み」＝某种状态到了顶点，好坏都可以；「疲労の極みにある」＝疲惫到了极点。",
+      "en": "Clue: Before the blank is the noun 「疲労」, and after it 「にあった」, so the blank needs a noun-like phrase that can take 「に」.\nRule: 「noun ＋ の極み」 = a state at its peak, good or bad; 「疲労の極みにある」 = exhausted to the limit."
+    },
+    "wrong": [
+      {
+        "zh": "「極まりない」是形容词，后面不能接「にあった」；而且一般接な形容词词干（「失礼極まりない」）。",
+        "en": "「極まりない」 is an adjective and can't be followed by 「にあった」; it also attaches to な-adjective stems (「失礼極まりない」)."
+      },
+      {
+        "zh": "「の至り」多用于郑重表达自己的光荣、惶恐，只配「光栄」「恐縮」「若気」等固定的词，不说「疲労の至り」。",
+        "en": "「の至り」 mostly voices one's own honour or embarrassment formally and is fixed to words like 「光栄」「恐縮」「若気」; 「疲労の至り」 isn't said."
+      },
+      null,
+      {
+        "zh": "「ずくめ」是“全是……”（「いいことずくめ」），「疲労ずくめにあった」不成立。",
+        "en": "「ずくめ」 means \"nothing but …\" (「いいことずくめ」); 「疲労ずくめにあった」 doesn't work."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-018",
+    "type": "narabe",
+    "refs": [
+      "lesson79#6"
+    ],
+    "difficulty": 2,
+    "stem": "多忙な社長が、若手の私のために [_] [★] [_] [_] です。",
+    "options": [
+      "くださるとは",
+      "恐縮の至り",
+      "時間を",
+      "割いて"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "多忙な社長が、若手の私のために時間を割いてくださるとは恐縮の至りです。",
+    "tr": {
+      "zh": "百忙的社长竟然为我这个新人抽出时间，真是不胜惶恐。",
+      "en": "That our busy president should make time for a junior like me — I am deeply honoured and humbled."
+    },
+    "why": {
+      "zh": "线索：选项是「時間を」「割いて」「くださるとは」「恐縮の至り」，句尾是「です」：先说对方做了什么，再说感受。\n怎么排：「時間を割く」（抽出时间）是固定搭配，て形「割いて」接「くださる」，表示社长为我做的事；「とは」引出惊讶，后面接感受「恐縮の至り」，再接「です」。顺序：時間を → 割いて → くださるとは → 恐縮の至り，★ 是「割いて」。\n容易错：把「恐縮の至り」放到前面。感受是对整件事的反应，要在「〜とは」后面才说「恐縮の至りです」。",
+      "en": "Clue: The pieces are 「時間を」「割いて」「くださるとは」「恐縮の至り」, and the sentence ends in 「です」: first what the other person did, then the feeling.\nOrder: 「時間を割く」 (make time) is a set collocation; its て-form 「割いて」 joins 「くださる」, the president's kindness to me. 「とは」 introduces surprise, then the feeling 「恐縮の至り」 and 「です」: 時間を → 割いて → くださるとは → 恐縮の至り. The ★ is 「割いて」.\nTrap: Putting 「恐縮の至り」 early. The feeling is a reaction to the whole event, so 「恐縮の至りです」 comes after 「〜とは」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l79-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#1"
+    ],
+    "difficulty": 3,
+    "stem": "国や自治体の公共事業の予算は納税者から預かった貴重な財源である以上、一円たりとも（　）。",
+    "options": [
+      "無駄にしないとも限らない",
+      "無駄にしないわけにはいかない",
+      "無駄にするわけにはいかない",
+      "無駄にしないではおかない"
+    ],
+    "answer": 2,
+    "full": "国や自治体の公共事業の予算は納税者から預かった貴重な財源である以上、一円たりとも無駄にするわけにはいかない。",
+    "tr": {
+      "zh": "国家和地方政府的公共事业预算既然是纳税人托付的宝贵财源，哪怕一日元也不能浪费。",
+      "en": "Since the budgets of national and local public works are precious money entrusted by taxpayers, not even a single yen may be wasted."
+    },
+    "why": {
+      "zh": "线索：「一円たりとも」后面必须是否定意思的谓语；前面的「〜以上」（既然）引出的是义务。\n规则：「一＋量词＋たりとも〜ない」＝哪怕一……也不……；「〜わけにはいかない」＝（从道理、立场上）不能……。合起来是“一日元也不能浪费”。",
+      "en": "Clue: 「一円たりとも」 must be followed by a predicate that is negative in meaning, and 「〜以上」 (since) leads to an obligation.\nRule: 「一 + counter + たりとも〜ない」 = not even one …; 「〜わけにはいかない」 = cannot (given one's position). Together: not one yen may be wasted."
+    },
+    "wrong": [
+      {
+        "zh": "「〜ないとも限らない」是“说不定会浪费”，是肯定方向的推测，接不了「たりとも」，也不是「以上」要引出的义务。",
+        "en": "「〜ないとも限らない」 means \"might well waste it\" — positive in meaning, so it can't follow 「たりとも」, nor is it the obligation 「以上」 calls for."
+      },
+      {
+        "zh": "「〜ないわけにはいかない」是“不能不……”，变成“不能不浪费”，意思反了。",
+        "en": "「〜ないわけにはいかない」 means \"cannot not …\", giving \"it has to be wasted\" — the reverse of what is meant."
+      },
+      null,
+      {
+        "zh": "「〜ないではおかない」虽然有「ない」，意思却是“一定会……”，变成“一定会浪费掉”，意思反了。",
+        "en": "「〜ないではおかない」 contains 「ない」 but means \"will certainly …\", giving \"will certainly waste it\" — the reverse."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#3"
+    ],
+    "difficulty": 2,
+    "stem": "三十年に及ぶ地道な観測の末、彼は七十歳（　）ようやく長年の仮説を裏づける証拠を手にすることができた。",
+    "options": [
+      "として",
+      "にあって",
+      "をもって",
+      "にして"
+    ],
+    "answer": 3,
+    "full": "三十年に及ぶ地道な観測の末、彼は七十歳にしてようやく長年の仮説を裏づける証拠を手にすることができた。",
+    "tr": {
+      "zh": "经过长达三十年踏实的观测，他到了七十岁才终于拿到了能证实多年假说的证据。",
+      "en": "After thirty years of patient observation, it was only at seventy that he finally obtained evidence supporting his long-held hypothesis."
+    },
+    "why": {
+      "zh": "线索：空格前是年龄「七十歳」，后面有「ようやく」（终于）。\n规则：「年龄・次数・阶段＋にして＋ようやく／初めて」＝到了……才……，强调花了很长时间才达到：「三度目にしてようやく合格した」。",
+      "en": "Clue: An age, 「七十歳」, comes before the blank and 「ようやく」 (at last) after it.\nRule: age / number of tries / stage + 「にして」 + 「ようやく／初めて」 = only at …, stressing how long it took: 「三度目にしてようやく合格した」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜として」表示身份、立场，“作为七十岁”说不通。",
+        "en": "「〜として」 marks a role or capacity; \"as seventy years old\" makes no sense."
+      },
+      {
+        "zh": "「〜にあって」是“处在……（状况、时代）之中”，前面接状况、场所，不接年龄来表示“才”。",
+        "en": "「〜にあって」 means \"in (a situation, an era)\"; it follows situations or places, not an age in the sense of \"only at\"."
+      },
+      {
+        "zh": "「〜をもって」接时间是正式宣布“以……为期结束”（「本日をもって閉店いたします」），不表示“到了这个年纪才”。",
+        "en": "With a time, 「〜をもって」 formally announces \"ending as of …\" (「本日をもって閉店いたします」); it doesn't mean \"not until that age\"."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l79-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#7"
+    ],
+    "difficulty": 2,
+    "stem": "当局は、今回の事故と製品の欠陥との間には（　）因果関係は認められないとの見解を示した。",
+    "options": [
+      "なんらかの",
+      "いかにも",
+      "なんら",
+      "ろくに"
+    ],
+    "answer": 2,
+    "full": "当局は、今回の事故と製品の欠陥との間にはなんら因果関係は認められないとの見解を示した。",
+    "tr": {
+      "zh": "当局表示，这次事故与产品缺陷之间看不出有任何因果关系。",
+      "en": "The authorities stated that no causal link whatsoever could be found between the accident and the product defect."
+    },
+    "why": {
+      "zh": "线索：句末是否定「認められない」，文体是新闻、公文。\n规则：「なんら〜ない」＝丝毫没有、没有任何……，书面语，常配「問題・関係・根拠」等抽象名词。\n辨析：「なんらかの」是“某种”，肯定用法：「なんらかの因果関係がある」；后面是否定时用「なんら」。",
+      "en": "Clue: The sentence ends in the negative 「認められない」, in the style of a news report.\nRule: 「なんら〜ない」 = not… whatsoever; formal, often with abstract nouns like 「問題・関係・根拠」.\nContrast: 「なんらかの」 means \"some kind of\" and is affirmative — 「なんらかの因果関係がある」; with a negative, use 「なんら」."
+    },
+    "wrong": [
+      {
+        "zh": "「なんらかの」是“某种”，用于肯定：「なんらかの因果関係がある」，和句末的否定「認められない」矛盾。",
+        "en": "「なんらかの」 means \"some kind of\" and is used affirmatively (「なんらかの因果関係がある」); it clashes with the negative 「認められない」."
+      },
+      {
+        "zh": "「いかにも」是“的确、确实像……”，表示肯定的判断，不和否定呼应来加强否定。",
+        "en": "「いかにも」 means \"truly, just like\" — an affirmative judgement, not an intensifier for a negative."
+      },
+      null,
+      {
+        "zh": "「ろくに〜ない」修饰动词，表示“几乎没好好……”（「ろくに寝ていない」），不能修饰「因果関係」这种名词。",
+        "en": "「ろくに〜ない」 modifies a verb, \"hardly properly\" (「ろくに寝ていない」); it can't qualify a noun like 「因果関係」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#7"
+    ],
+    "difficulty": 2,
+    "stem": "社長は、詰めかけた記者たちの質問には（　）答えず、足早に会場を後にした。",
+    "options": [
+      "せめて",
+      "いっさい",
+      "なんらかの",
+      "かろうじて"
+    ],
+    "answer": 1,
+    "full": "社長は、詰めかけた記者たちの質問にはいっさい答えず、足早に会場を後にした。",
+    "tr": {
+      "zh": "社长对蜂拥而至的记者们的提问一概不答，快步离开了会场。",
+      "en": "The president answered none of the questions from the crowd of reporters and hurried out of the venue."
+    },
+    "why": {
+      "zh": "线索：后面是否定「答えず」（＝答えないで）。\n规则：「いっさい〜ない」＝完全不、一概不，范围上的全部否定，常用于拒绝、规定。\n辨析：「なんらかの」是“某种”，后接名词并用于肯定（「なんらかの説明をする」），不能直接修饰动词「答えず」。",
+      "en": "Clue: The negative 「答えず」 (= 答えないで) follows.\nRule: 「いっさい〜ない」 = not… at all, a total negation, typical of refusals and rules.\nContrast: 「なんらかの」 (\"some kind of\") goes before a noun in affirmative sentences (「なんらかの説明をする」); it can't modify the verb 「答えず」."
+    },
+    "wrong": [
+      {
+        "zh": "「せめて」是“至少”，后面接愿望或最低要求（「せめて一言でも答えてほしい」），不和否定呼应。",
+        "en": "「せめて」 means \"at least\" and leads to a wish or minimum (「せめて一言でも答えてほしい」); it doesn't pair with a negative."
+      },
+      null,
+      {
+        "zh": "「なんらかの」后面必须接名词，而且是肯定意思，不能修饰「答えず」。",
+        "en": "「なんらかの」 needs a following noun and is affirmative; it can't modify 「答えず」."
+      },
+      {
+        "zh": "「かろうじて」是“好不容易才……”，修饰实现了的事（「かろうじて間に合った」），和“不回答”接不上。",
+        "en": "「かろうじて」 means \"barely managed to\" and goes with something achieved (「かろうじて間に合った」), not with refusing to answer."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-023",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#8"
+    ],
+    "difficulty": 2,
+    "stem": "（同僚同士の会話）\nA「先週の報告書、数字の桁が一つずれてたって部長に言われちゃって……。」\nB「えっ、そんな初歩的なミス、入社したばかりの新人（　）しないよ。」",
+    "options": [
+      "こそ",
+      "だって",
+      "だけ",
+      "ほど"
+    ],
+    "answer": 1,
+    "full": "えっ、そんな初歩的なミス、入社したばかりの新人だってしないよ。",
+    "tr": {
+      "zh": "啊？那么低级的错误，连刚进公司的新人都不会犯。",
+      "en": "What? Even someone who joined the company yesterday wouldn't make a basic mistake like that."
+    },
+    "why": {
+      "zh": "线索：会话体；「入社したばかりの新人」是最容易出错的极端例子，后面是否定「しない」。\n规则：「名詞＋だって」＝连……也，是「でも」「さえ」的口语说法：连新人都不会犯，更何况你。\n辨析：「こそ」是强调“正是……”（「新人こそ注意すべきだ」），不表示举极端例子“连……都”。",
+      "en": "Clue: A conversation; 「入社したばかりの新人」 is the extreme case most likely to slip up, followed by the negative 「しない」.\nRule: noun + 「だって」 = even…, the spoken form of 「でも／さえ」: not even a newcomer would, let alone you.\nContrast: 「こそ」 singles out \"precisely…\" (「新人こそ注意すべきだ」); it doesn't give an extreme example meaning \"even\"."
+    },
+    "wrong": [
+      {
+        "zh": "「こそ」强调“正是新人”，变成“正是新人不犯这种错”，不合逻辑。",
+        "en": "「こそ」 stresses \"it is newcomers who…\", giving \"it's precisely newcomers who don't make it\" — illogical here."
+      },
+      null,
+      {
+        "zh": "「だけしない」是“只有新人不犯”，和对同事的吃惊语气对不上。",
+        "en": "「だけしない」 gives \"only newcomers don't make it\", which doesn't fit B's surprise at a colleague."
+      },
+      {
+        "zh": "「ほど」表示程度比较（「新人ほど〜ない」＝不如新人那样），后面要接形容词或程度说法，接「しない」说不通。",
+        "en": "「ほど」 compares degree (「新人ほど〜ない」 = not as … as a newcomer) and needs a degree word; it doesn't work with 「しない」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-024",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#8",
+      "lesson79#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「田中さん、今日も遅刻？」\nB「まさか。彼女、入社してから今まで、約束の時間に遅れたことなんて（　）ないよ。」",
+    "options": [
+      "一度に",
+      "一度ぐらい",
+      "一度だって",
+      "一度きり"
+    ],
+    "answer": 2,
+    "full": "まさか。彼女、入社してから今まで、約束の時間に遅れたことなんて一度だってないよ。",
+    "tr": {
+      "zh": "怎么可能。她从进公司到现在，一次都没迟到过。",
+      "en": "No way. Since she joined the company she hasn't once been late for an appointment."
+    },
+    "why": {
+      "zh": "线索：后面是否定「ない」，前面是「〜たことなんて」，会话体。\n规则：「一＋量词＋だって〜ない」＝哪怕一次也没有，是「一度たりとも〜ない」的口语说法。\n辨析：「一度ぐらい」是“至少一次、偶尔一次”，用于肯定（「一度ぐらい遅れてもいい」），不能加强否定。",
+      "en": "Clue: A negative 「ない」 follows 「〜たことなんて」, in casual speech.\nRule: 「一 + counter + だって〜ない」 = not even once, the spoken form of 「一度たりとも〜ない」.\nContrast: 「一度ぐらい」 means \"at least once, once in a while\" and is affirmative (「一度ぐらい遅れてもいい」); it can't strengthen a negative."
+    },
+    "wrong": [
+      {
+        "zh": "「一度に」是“一下子、同时”（「一度に三人来た」），不能表示经历的次数。",
+        "en": "「一度に」 means \"all at once\" (「一度に三人来た」); it doesn't count experiences."
+      },
+      {
+        "zh": "「一度ぐらい」用于肯定，“偶尔一次也好”，和「ない」连用说不通。",
+        "en": "「一度ぐらい」 is affirmative, \"once in a while\", and doesn't work with 「ない」."
+      },
+      null,
+      {
+        "zh": "「一度きり」是“仅此一次”，后面接「だ」或肯定（「チャンスは一度きりだ」），「一度きりない」不成立。",
+        "en": "「一度きり」 means \"just the once\" and takes 「だ」 or an affirmative (「チャンスは一度きりだ」); 「一度きりない」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-025",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#9"
+    ],
+    "difficulty": 2,
+    "stem": "いくら給料がよくても、体を壊し（　）働きたいとは思わない。",
+    "options": [
+      "てこそ",
+      "てから",
+      "てまで",
+      "てばかり"
+    ],
+    "answer": 2,
+    "full": "いくら給料がよくても、体を壊してまで働きたいとは思わない。",
+    "tr": {
+      "zh": "工资再高，我也不想拼到把身体搞垮的地步去工作。",
+      "en": "However good the pay, I don't want to work if it means ruining my health."
+    },
+    "why": {
+      "zh": "线索：前项「体を壊す」是巨大代价，后面是否定评价「〜たいとは思わない」。\n规则：「動詞て形＋まで」＝不惜做到……的地步也要……；后面常接「〜必要はない／〜とは思わない」表示批评、拒绝。\n辨析：「〜てこそ」是“只有……才”，把前项当成正面条件（「苦労してこそ身につく」），“只有搞垮身体才想工作”说不通。",
+      "en": "Clue: 「体を壊す」 is a heavy price, followed by the negative judgement 「〜たいとは思わない」.\nRule: verb te-form + 「まで」 = going so far as to…; often followed by 「〜必要はない／〜とは思わない」 as criticism or refusal.\nContrast: 「〜てこそ」 means \"only by…\", treating the first part as a positive condition (「苦労してこそ身につく」); \"only by ruining my health do I want to work\" makes no sense."
+    },
+    "wrong": [
+      {
+        "zh": "「〜てこそ」是“只有……才”，把“搞垮身体”当成正面条件，意思不通。",
+        "en": "「〜てこそ」 means \"only by…\", treating ruined health as a positive condition — it doesn't make sense."
+      },
+      {
+        "zh": "「〜てから」只表示先后顺序，“搞垮身体之后不想工作”和「いくら給料がよくても」接不上。",
+        "en": "「〜てから」 only gives sequence; \"I don't want to work after ruining my health\" doesn't follow from 「いくら給料がよくても」."
+      },
+      null,
+      {
+        "zh": "「〜てばかり」是“光是……”，要接「いる」（「遊んでばかりいる」），不能直接连「働きたい」。",
+        "en": "「〜てばかり」 means \"doing nothing but\" and needs 「いる」 (「遊んでばかりいる」); it can't link straight to 「働きたい」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l79-026",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#9"
+    ],
+    "difficulty": 3,
+    "stem": "家族との時間を犠牲に（　）手に入れた地位なのに、今の私には何の意味も感じられない。",
+    "options": [
+      "したところで",
+      "してまで",
+      "するまでもなく",
+      "するどころか"
+    ],
+    "answer": 1,
+    "full": "家族との時間を犠牲にしてまで手に入れた地位なのに、今の私には何の意味も感じられない。",
+    "tr": {
+      "zh": "那是我不惜牺牲和家人相处的时间才得到的地位，可现在我却感觉不到它有任何意义。",
+      "en": "I won this position even at the cost of time with my family, yet now it means nothing to me."
+    },
+    "why": {
+      "zh": "线索：「犠牲にする」是付出的代价，「手に入れた地位」是目的，后面的「なのに」表示后悔。\n规则：「〜てまで」＝不惜……也要，前项是代价或手段，后项是为此得到、做的事。\n辨析：「〜したところで」是“即使……也（没用）”，后面要接否定的结果（「犠牲にしたところで何も得られない」），不能修饰「手に入れた地位」。",
+      "en": "Clue: 「犠牲にする」 is the price paid, 「手に入れた地位」 the goal, and 「なのに」 signals regret.\nRule: 「〜てまで」 = going so far as to…; the first part is the cost or means, the second what it bought.\nContrast: 「〜したところで」 means \"even if… (it's no use)\" and needs a negative outcome (「犠牲にしたところで何も得られない」); it can't modify 「手に入れた地位」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜たところで」是“即使……也没用”，后面应是否定的结果，不能接“得到的地位”。",
+        "en": "「〜たところで」 means \"even if…, it's no use\" and needs a negative outcome, not \"the position I won\"."
+      },
+      null,
+      {
+        "zh": "「〜までもなく」是“用不着……”，变成“用不着牺牲就得到的地位”，和后面的后悔语气矛盾，也和「犠牲に」接不顺。",
+        "en": "「〜までもなく」 means \"without even needing to\", giving \"a position won without needing to sacrifice\" — at odds with the regret that follows."
+      },
+      {
+        "zh": "「〜どころか」是“别说……反而……”，后面要有相反的内容，不能直接修饰「手に入れた地位」。",
+        "en": "「〜どころか」 means \"far from…, on the contrary\" and needs a contrasting clause; it can't modify 「手に入れた地位」."
+      }
+    ]
+  }
+]

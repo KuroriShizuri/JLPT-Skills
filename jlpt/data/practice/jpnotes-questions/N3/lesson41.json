@@ -1,0 +1,625 @@
+[
+  {
+    "id": "n3-l41-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#1"
+    ],
+    "difficulty": 1,
+    "stem": "明日の会議は9時からなので、（　）早く来てください。",
+    "options": [
+      "できるだけ",
+      "これだけ",
+      "それほど",
+      "どれだけ"
+    ],
+    "answer": 0,
+    "full": "明日の会議は9時からなので、できるだけ早く来てください。",
+    "tr": {
+      "zh": "明天的会议9点开始，请尽量早点来。",
+      "en": "Tomorrow's meeting starts at nine, so please come as early as you can."
+    },
+    "why": {
+      "zh": "线索：句尾是请求「来てください」，前面说9点开会，要对方尽量早点来。\n规则：「できるだけ」是固定说法，放在动词或副词前面，意思是“尽可能、尽量”（できるだけ早く／できるだけ安く）。",
+      "en": "Clue: The sentence ends in the request 「来てください」, and the meeting starts at nine: \"come as early as you can\".\nRule: 「できるだけ」 is a set phrase placed before a verb or adverb, meaning \"as … as possible\" (できるだけ早く, できるだけ安く)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「これだけ」是“这么多／这种程度”，「これだけ早く来てください」不表示“尽量”。",
+        "en": "「これだけ」 is \"this much\"; it doesn't mean \"as … as possible\"."
+      },
+      {
+        "zh": "「それほど」（那么……）多和否定连用（それほど早くない），而且指的是前面说过的程度，不能表示“尽量”。",
+        "en": "「それほど」 (that much) is mostly used with a negative (それほど早くない) and points back to a degree already mentioned; it can't mean \"as … as possible\"."
+      },
+      {
+        "zh": "「どれだけ」用于疑问或感叹（多么……），不能用在请求句里表示“尽量”。",
+        "en": "「どれだけ」 is for questions or exclamations (\"how much\"), not \"as … as possible\" in a request."
+      }
+    ]
+  },
+  {
+    "id": "n3-l41-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#1"
+    ],
+    "difficulty": 2,
+    "stem": "今日は私がおごるから、食べたい（　）食べていいよ。",
+    "options": [
+      "だけ",
+      "しか",
+      "ほど",
+      "ばかり"
+    ],
+    "answer": 0,
+    "full": "今日は私がおごるから、食べたいだけ食べていいよ。",
+    "tr": {
+      "zh": "今天我请客，想吃多少就吃多少。",
+      "en": "It's my treat today, so eat as much as you like."
+    },
+    "why": {
+      "zh": "线索：前面「食べたい」，后面又是「食べていいよ」，同一个动词出现两次，而且是请客时说的话。\n规则：「〜たいだけ〜」＝想……多少就……多少：「だけ」接在「〜たい」后面，表示想要的量全部都可以（食べたいだけ、飲みたいだけ）。",
+      "en": "Clue: 「食べたい」 before the blank and 「食べていいよ」 after: the same verb twice, said by someone treating you.\nRule: 「〜たいだけ〜」 = \"as much as you want\": 「だけ」 after 「〜たい」 covers the whole amount you want (食べたいだけ, 飲みたいだけ)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しか」要接否定，后面是肯定的「食べていい」。",
+        "en": "「しか」 needs a negative, but 「食べていい」 is positive."
+      },
+      {
+        "zh": "「食べたいほど」是“想吃得不得了”的程度，不是“想吃多少吃多少”。",
+        "en": "「食べたいほど」 would describe a degree of craving, not \"as much as you like\"."
+      },
+      {
+        "zh": "「ばかり」是“光是／净是”，不能表示“尽情的量”。",
+        "en": "「ばかり」 means \"nothing but\" and can't express \"as much as you want\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l41-003",
+    "type": "narabe",
+    "refs": [
+      "lesson41#1"
+    ],
+    "difficulty": 2,
+    "stem": "その事故について、[_] [_] [★] [_] ください。",
+    "options": [
+      "知っている",
+      "こと",
+      "だけ",
+      "話して"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "その事故について、知っていることだけ話してください。",
+    "tr": {
+      "zh": "关于那起事故，请只说你知道的事。",
+      "en": "About the accident, please tell us only what you know."
+    },
+    "why": {
+      "zh": "线索：句尾「ください」前要一个て形，只有「話して」；「知っている」是修饰名词的形式，要接名词「こと」。\n怎么排：先组「知っていること」（你知道的事），再加「だけ」限定范围，作「話して」的宾语；「話して」紧挨「ください」。顺序：知って いる → こと → だけ → 話して，★ 是「だけ」。\n容易错：想到例句「知っているだけ教えて」，把「だけ」直接接在「知っている」后面，这样「こと」就没处放了。",
+      "en": "Clue: 「ください」 at the end needs a て-form, and only 「話して」 is one; 「知っている」 is a noun-modifying form and needs the noun 「こと」.\nOrder: Build 「知っていること」 (what you know), add 「だけ」 to limit it, and make that the object of 「話して」, which sits next to 「ください」: 知って いる → こと → だけ → 話して. The ★ is 「だけ」.\nTrap: Remembering 「知っているだけ教えて」 and putting 「だけ」 straight after 「知っている」 — then 「こと」 has nowhere to go."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l41-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#2"
+    ],
+    "difficulty": 1,
+    "stem": "給料日の前なので、財布に1000円（　）入っていない。",
+    "options": [
+      "しか",
+      "だけ",
+      "ばかり",
+      "まで"
+    ],
+    "answer": 0,
+    "full": "給料日の前なので、財布に1000円しか入っていない。",
+    "tr": {
+      "zh": "因为是发工资前，钱包里只有1000日元。",
+      "en": "It's just before payday, so I only have 1,000 yen in my wallet."
+    },
+    "why": {
+      "zh": "线索：句尾是否定「入っていない」，前面「給料日の前」暗示钱快花光了，说话人嫌少。\n规则：「しか〜ない」＝只有……：「しか」后面要接否定，意思却是肯定的“只有”，带“太少、不够”的语气。",
+      "en": "Clue: The sentence ends in the negative 「入っていない」, and 「給料日の前」 hints that money is running low: the speaker thinks it's too little.\nRule: 「しか〜ない」 = \"only …\": 「しか」 takes a negative, yet the meaning is a positive \"only\", with a \"not enough\" feeling."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「だけ」后接否定会变成“只有1000日元没放进去”，意思不对；「だけ」通常接肯定（1000円だけ入っている）。",
+        "en": "「だけ」 with a negative would mean \"only the 1,000 yen isn't in it\"; 「だけ」 goes with a positive (1000円だけ入っている)."
+      },
+      {
+        "zh": "「ばかり」是“净是”，和否定一起说不通。",
+        "en": "「ばかり」 (nothing but) makes no sense with the negative."
+      },
+      {
+        "zh": "「まで」是“到……为止”，「1000円まで入っていない」不成意思。",
+        "en": "「まで」 means \"up to\"; 「1000円まで入っていない」 doesn't make sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l41-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#2"
+    ],
+    "difficulty": 2,
+    "stem": "終電に乗り遅れてしまったので、タクシーで帰る（　）。",
+    "options": [
+      "しかない",
+      "ことはない",
+      "はずがない",
+      "べきではない"
+    ],
+    "answer": 0,
+    "full": "終電に乗り遅れてしまったので、タクシーで帰るしかない。",
+    "tr": {
+      "zh": "错过了末班车，只能坐出租车回去了。",
+      "en": "I missed the last train, so I have no choice but to take a taxi home."
+    },
+    "why": {
+      "zh": "线索：前面「終電に乗り遅れてしまった」，已经没有别的交通方式；空格前是辞书形「帰る」。\n规则：动词辞书形（「帰る」「待つ」）＋「しかない」＝只能……：除此之外没有别的办法。",
+      "en": "Clue: 「終電に乗り遅れてしまった」 — there's no other way home — and the blank follows the dictionary form 「帰る」.\nRule: Dictionary form (「帰る」, 「待つ」) ＋ 「しかない」 = \"have no choice but to …\": there's no other option."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「帰ることはない」是“没必要打车回去”，可末班车已经错过了，接不上「ので」。",
+        "en": "「帰ることはない」 means \"there's no need to take a taxi\", which doesn't follow from having missed the last train."
+      },
+      {
+        "zh": "「帰るはずがない」是“不可能打车回去”，是对情况的推断，不是自己错过末班车后要做的事。",
+        "en": "「帰るはずがない」 means \"there's no way (someone) would take a taxi\" — a judgement, not what you do after missing the last train."
+      },
+      {
+        "zh": "「べきではない」是“不应该打车回去”，和“错过末班车所以……”的因果相反。",
+        "en": "「べきではない」 means \"shouldn't take a taxi\", the opposite of what missing the last train leads to."
+      }
+    ]
+  },
+  {
+    "id": "n3-l41-006",
+    "type": "narabe",
+    "refs": [
+      "lesson41#2"
+    ],
+    "difficulty": 2,
+    "stem": "もうほかに方法がないので、今は [_] [_] [★] [_]。",
+    "options": [
+      "彼を",
+      "信じて",
+      "待つ",
+      "しかない"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "もうほかに方法がないので、今は彼を信じて待つしかない。",
+    "tr": {
+      "zh": "已经没有别的办法了，现在只能相信他、等着了。",
+      "en": "There's no other way now — all we can do is trust him and wait."
+    },
+    "why": {
+      "zh": "线索：空格后直接是「。」，最后一格要谓语，「しかない」放最后；「彼を」是宾语，要接动词。\n怎么排：「彼を信じて」（相信他）用て形，连到下一个动作「待つ」；辞书形「待つ」再接「しかない」（只能……）。顺序：彼を → 信じて → 待つ → しかない，★ 是「待つ」。\n容易错：把「信じて」和「待つ」对调。て形「信じて」连接后面的动作，「しかない」前面要的是辞书形「待つ」。",
+      "en": "Clue: The blanks end the sentence, so the last one must be the predicate, 「しかない」; 「彼を」 is an object and needs a verb.\nOrder: 「彼を信じて」 (trust him) is a て-form leading to the next action, 「待つ」; the dictionary form 「待つ」 then takes 「しかない」 (all we can do is): 彼を → 信じて → 待つ → しかない. The ★ is 「待つ」.\nTrap: Swapping 「信じて」 and 「待つ」. The て-form 「信じて」 links to the next action, and 「しかない」 needs the dictionary form 「待つ」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l41-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#3"
+    ],
+    "difficulty": 2,
+    "stem": "新しく来た山田さんは英語（　）、中国語や韓国語も話せるそうだ。",
+    "options": [
+      "ばかりか",
+      "とはいえ",
+      "にとって",
+      "に限って"
+    ],
+    "answer": 0,
+    "full": "新しく来た山田さんは英語ばかりか、中国語や韓国語も話せるそうだ。",
+    "tr": {
+      "zh": "听说新来的山田不仅会英语，还会中文和韩语。",
+      "en": "I hear Yamada, who just joined, speaks not only English but also Chinese and Korean."
+    },
+    "why": {
+      "zh": "线索：后半「中国語や韓国語も話せる」有「も」，是在英语之外再追加，前后方向一致。\n规则：「AばかりかBも」＝不仅A，而且B：「ばかりか」直接接名词，后半常配「も」「まで」「さえ」，B 往往比 A 更让人意外。",
+      "en": "Clue: The second half, 「中国語や韓国語も話せる」, has 「も」: more languages on top of English, all in the same direction.\nRule: 「AばかりかBも」 = \"not only A but also B\": 「ばかりか」 follows a noun directly, the second half often has 「も」, 「まで」 or 「さえ」, and B tends to be the more surprising part."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「とはいえ」是让步转折（虽说……但），这里没有转折。",
+        "en": "「とはいえ」 is a concession (granted…, but); there's no contrast here."
+      },
+      {
+        "zh": "「英語にとって」是“对英语来说”，意思不通，也引不出后面的「も」。",
+        "en": "「英語にとって」 means \"from English's point of view\", which makes no sense and doesn't lead to the 「も」 that follows."
+      },
+      {
+        "zh": "「に限って」是“偏偏在……的时候”，用于不巧的事；会说多种语言不是不巧的事。",
+        "en": "「に限って」 means \"just when / of all times\", for bad luck; speaking several languages isn't bad luck."
+      }
+    ]
+  },
+  {
+    "id": "n3-l41-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#3"
+    ],
+    "difficulty": 2,
+    "stem": "この部屋は（　）、駅からも近いので人気がある。",
+    "options": [
+      "静かなばかりか",
+      "静かなくせに",
+      "静かなわりに",
+      "静かなせいで"
+    ],
+    "answer": 0,
+    "full": "この部屋は静かなばかりか、駅からも近いので人気がある。",
+    "tr": {
+      "zh": "这个房间不仅安静，离车站也近，所以很受欢迎。",
+      "en": "This flat is popular — not only is it quiet, it's close to the station too."
+    },
+    "why": {
+      "zh": "线索：后半「駅からも近い」有「も」，“安静”和“离车站近”都是优点，在叠加。\n规则：「ばかりか」表示“不仅……而且……”；な形容词接时用「な」（或「である」）：「静かなばかりか」。",
+      "en": "Clue: The second half, 「駅からも近い」, has 「も」: quiet and close to the station are two strong points stacking up.\nRule: 「ばかりか」 means \"not only … but also …\"; a na-adjective takes 「な」 (or 「である」): 「静かなばかりか」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「くせに」用于责备人，后面“离车站也近、受欢迎”是优点，不是责备。",
+        "en": "「くせに」 criticises a person; \"close to the station, popular\" are good points, not criticism."
+      },
+      {
+        "zh": "「わりに」表示和预想不符，“安静”和“离车站近”并不意外，而是两个优点的叠加。",
+        "en": "「わりに」 marks something unexpected; quiet and close to the station are just two good points added together."
+      },
+      {
+        "zh": "「せいで」说明坏结果的原因，“安静”不会导致“离车站近”。",
+        "en": "「せいで」 blames a cause for a bad result; being quiet doesn't make a flat close to the station."
+      }
+    ]
+  },
+  {
+    "id": "n3-l41-009",
+    "type": "narabe",
+    "refs": [
+      "lesson41#3"
+    ],
+    "difficulty": 2,
+    "stem": "天気が急に悪くなって、[★] [_] [_] [_] なってきた。",
+    "options": [
+      "雨",
+      "ばかりか",
+      "風まで",
+      "強く"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "天気が急に悪くなって、雨ばかりか風まで強くなってきた。",
+    "tr": {
+      "zh": "天气突然变坏，不仅下雨，连风也大起来了。",
+      "en": "The weather suddenly turned bad — not only rain, but the wind picked up too."
+    },
+    "why": {
+      "zh": "线索：句尾「なってきた」前面要く形「強く」；「ばかりか」和「風まで」提示「AばかりかBまで」（不仅A，连B都）。\n怎么排：先连「雨ばかりか」（名词直接接）；追加的「風まで」作「強くなってきた」的主语；「強く」紧挨「なってきた」。顺序：雨 → ばかりか → 風まで → 強く，★ 是「雨」。\n容易错：把「風まで」放到「ばかりか」前面。带「まで」的是追加的那一项，要放在「ばかりか」后面。",
+      "en": "Clue: 「なってきた」 at the end needs the く-form 「強く」; 「ばかりか」 and 「風まで」 point to 「AばかりかBまで」 (not only A, even B).\nOrder: Join 「雨ばかりか」 first (a noun takes it directly); the added item 「風まで」 is the subject of 「強くなってきた」, and 「強く」 sits next to 「なってきた」: 雨 → ばかりか → 風まで → 強く. The ★ is 「雨」.\nTrap: Putting 「風まで」 before 「ばかりか」. The item with 「まで」 is the one being added, so it comes after 「ばかりか」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l41-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#4"
+    ],
+    "difficulty": 1,
+    "stem": "本日（　）、全品30％引きです。明日からは通常の価格に戻ります。",
+    "options": [
+      "に限り",
+      "に限らず",
+      "ばかりか",
+      "だけでなく"
+    ],
+    "answer": 0,
+    "full": "本日に限り、全品30％引きです。明日からは通常の価格に戻ります。",
+    "tr": {
+      "zh": "仅限今天，全场七折。明天起恢复原价。",
+      "en": "Today only, everything is 30% off. Prices return to normal tomorrow."
+    },
+    "why": {
+      "zh": "线索：下一句「明日からは通常の価格に戻ります」，可见打折只有今天；文体是店铺告示。\n规则：「名词＋に限り」＝仅限于……，多用于规定、告示、广告（「本日に限り」「会員に限り」）。",
+      "en": "Clue: The next sentence, 「明日からは通常の価格に戻ります」, shows the sale is today only, and the style is a shop notice.\nRule: Noun ＋ 「に限り」 = \"limited to …\", common in rules, notices and ads (「本日に限り」, 「会員に限り」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に限らず」是“不限于今天”，和“明天恢复原价”矛盾。",
+        "en": "「に限らず」 means \"not only today\", contradicting \"back to normal tomorrow\"."
+      },
+      {
+        "zh": "「ばかりか」是“不仅……而且”，后面没有追加的内容。",
+        "en": "「ばかりか」 (not only…) has nothing added after it."
+      },
+      {
+        "zh": "「本日だけでなく」是“不只今天”，和“明天恢复原价”矛盾。",
+        "en": "「本日だけでなく」 means \"not only today\", which contradicts prices going back to normal tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "n3-l41-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#4"
+    ],
+    "difficulty": 2,
+    "stem": "どうしていつも傘を持っていない日（　）雨が降るんだろう。",
+    "options": [
+      "に限って",
+      "に限らず",
+      "ばかりか",
+      "だけでなく"
+    ],
+    "answer": 0,
+    "full": "どうしていつも傘を持っていない日に限って雨が降るんだろう。",
+    "tr": {
+      "zh": "为什么总是偏偏在没带伞的日子下雨呢？",
+      "en": "Why does it always rain on the very days I don't have an umbrella?"
+    },
+    "why": {
+      "zh": "线索：「どうしていつも……んだろう」是在抱怨；没带伞的日子偏偏碰上下雨。\n规则：「名词＋に限って」＝偏偏在……的时候：不巧的事正好发生在那个时候，后面多是不好的事（「急いでいる時に限って」）。",
+      "en": "Clue: 「どうしていつも……んだろう」 is a complaint: the rain picks the very days without an umbrella.\nRule: Noun ＋ 「に限って」 = \"on exactly the occasion when …\": the unlucky thing happens right then, and what follows is usually bad (「急いでいる時に限って」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に限らず」是“不限于……”，把范围扩大，表达不出“偏偏那天下雨”的抱怨。",
+        "en": "「に限らず」 (not only on…) widens the range; it can't express the \"why, of all days\" complaint."
+      },
+      {
+        "zh": "「ばかりか」是“不仅……而且”，后面没有追加的内容。",
+        "en": "「ばかりか」 (not only…) has nothing added after it."
+      },
+      {
+        "zh": "「だけでなく」是“不只……”，后面要接另一项（「〜も」），抱怨“偏偏那天下雨”用不上。",
+        "en": "「だけでなく」 means \"not only…\" and needs a second item (「〜も」); it can't express \"of all days, it rains then\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l41-012",
+    "type": "narabe",
+    "refs": [
+      "lesson41#4"
+    ],
+    "difficulty": 2,
+    "stem": "どうして [★] [_] [_] [_] 電車が遅れるのだろう。",
+    "options": [
+      "私が",
+      "急いでいる",
+      "時に",
+      "限って"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "どうして私が急いでいる時に限って電車が遅れるのだろう。",
+    "tr": {
+      "zh": "为什么偏偏在我着急的时候电车晚点呢？",
+      "en": "Why is it that the train is late precisely when I'm in a hurry?"
+    },
+    "why": {
+      "zh": "线索：「時に」和「限って」合起来是「〜時に限って」（偏偏在……的时候）；开头「どうして……のだろう」是抱怨。\n怎么排：先连「時に限って」；「私が急いでいる」修饰名词「時」，放在它前面。顺序：私が → 急いで いる → 時に → 限って，★ 是「私が」。\n容易错：把「私が」放到「時に限って」后面。「私が」是「急いでいる」的主语，在修饰「時」的部分里；后半句的主语是「電車が」。",
+      "en": "Clue: 「時に」 ＋ 「限って」 make 「〜時に限って」 (just when …), and 「どうして……のだろう」 is a complaint.\nOrder: Join 「時に限って」; 「私が急いでいる」 describes the noun 「時」, so it comes before it: 私が → 急いで いる → 時に → 限って. The ★ is 「私が」.\nTrap: Putting 「私が」 after 「時に限って」. 「私が」 is the subject of 「急いでいる」, inside the phrase describing 「時」; the second half already has its subject, 「電車が」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l41-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#5",
+      "lesson41#4"
+    ],
+    "difficulty": 2,
+    "stem": "このアニメは子供（　）、大人にもとても人気がある。",
+    "options": [
+      "に限らず",
+      "に限って",
+      "に限り",
+      "にとって"
+    ],
+    "answer": 0,
+    "full": "このアニメは子供に限らず、大人にもとても人気がある。",
+    "tr": {
+      "zh": "这部动画不限于孩子，在大人中也很受欢迎。",
+      "en": "This anime isn't just popular with kids — adults love it too."
+    },
+    "why": {
+      "zh": "线索：后半「大人にも」有「も」，范围从孩子扩大到大人。\n规则：「名词＋に限らず」＝不限于……：范围不止前面这一项，后面常接「も」或更广的范围。",
+      "en": "Clue: The second half has 「大人にも」, with 「も」: the range widens from children to adults.\nRule: Noun ＋ 「に限らず」 = \"not limited to …\": the range goes beyond this one item, and 「も」 or a wider range usually follows."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に限って」是“偏偏”，用于不巧的事；“大人也很喜欢”不是不巧的事。",
+        "en": "「に限って」 means \"of all times\", for bad luck; adults liking the show isn't bad luck."
+      },
+      {
+        "zh": "「に限り」是“仅限于孩子”，和后面的「大人にも」矛盾。",
+        "en": "「に限り」 means \"limited to kids\", contradicting 「大人にも」."
+      },
+      {
+        "zh": "「子供にとって」是“对孩子来说”，和后面的「大人にも」接不上。",
+        "en": "「子供にとって」 means \"for children\", which doesn't connect with 「大人にも」 that follows."
+      }
+    ]
+  },
+  {
+    "id": "n3-l41-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#5"
+    ],
+    "difficulty": 2,
+    "stem": "電車の遅れは日本（　）、世界中の大きな都市で問題になっている。",
+    "options": [
+      "に限らず",
+      "に限って",
+      "にとって",
+      "によって"
+    ],
+    "answer": 0,
+    "full": "電車の遅れは日本に限らず、世界中の大きな都市で問題になっている。",
+    "tr": {
+      "zh": "电车晚点不限于日本，在世界各大城市都是个问题。",
+      "en": "Train delays are a problem not just in Japan but in big cities all over the world."
+    },
+    "why": {
+      "zh": "线索：后面说「世界中の大きな都市で」，范围比前面的「日本」大得多。\n规则：「に限らず」接名词，表示“不限于……”，暗含“你可能以为只有A，其实别处也一样”。",
+      "en": "Clue: What follows, 「世界中の大きな都市で」, covers far more than 「日本」.\nRule: 「に限らず」 follows a noun and means \"not limited to …\", implying \"you might think it's only A, but it's the same elsewhere\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「日本に限って」在这里是“偏偏日本”或“只限日本”，都和后面“世界各大城市都成了问题”矛盾。",
+        "en": "「日本に限って」 would mean \"Japan, of all places\" or \"only in Japan\", and both contradict the problem being found in big cities all over the world."
+      },
+      {
+        "zh": "「日本にとって」是“对日本来说”，后面却说世界各大城市，接不上。",
+        "en": "「日本にとって」 means \"for Japan\", but the sentence goes on about cities around the world."
+      },
+      {
+        "zh": "「日本によって」是“由日本／因日本而不同”，意思不通。",
+        "en": "「日本によって」 means \"by Japan\" or \"depending on Japan\", which makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n3-l41-015",
+    "type": "narabe",
+    "refs": [
+      "lesson41#5"
+    ],
+    "difficulty": 2,
+    "stem": "この映画は [_] [_] [★] [_] 作品だ。",
+    "options": [
+      "子供",
+      "に限らず",
+      "大人も",
+      "楽しめる"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "この映画は子供に限らず大人も楽しめる作品だ。",
+    "tr": {
+      "zh": "这部电影是不限于孩子、大人也能乐在其中的作品。",
+      "en": "This film is one that adults can enjoy too, not just children."
+    },
+    "why": {
+      "zh": "线索：句尾「作品だ」前面要一个修饰名词的成分，「楽しめる」可以直接修饰「作品」；「に限らず」后面常接「〜も」。\n怎么排：先连「子供に限らず」（不限于孩子），接追加的「大人も」，作「楽しめる」的主语；「楽しめる」紧挨「作品」。顺序：子供 → に限らず → 大人も → 楽しめる，★ 是「大人も」。",
+      "en": "Clue: 「作品だ」 at the end needs a modifier, and 「楽しめる」 can describe 「作品」 directly; 「に限らず」 is usually followed by 「〜も」.\nOrder: Join 「子供に限らず」 (not just children), then the added 「大人も」 as the subject of 「楽しめる」; 「楽しめる」 sits next to 「作品」: 子供 → に限らず → 大人も → 楽しめる. The ★ is 「大人も」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l41-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson41#4"
+    ],
+    "difficulty": 2,
+    "stem": "時間があるときは何もないのに、急いでいるとき（　）信号が赤だったり電車が遅れたりする。",
+    "options": [
+      "に限らず",
+      "に比べて",
+      "に限って",
+      "にとって"
+    ],
+    "answer": 2,
+    "full": "時間があるときは何もないのに、急いでいるときに限って信号が赤だったり電車が遅れたりする。",
+    "tr": {
+      "zh": "有时间的时候什么事都没有，偏偏赶时间的时候不是红灯就是电车晚点。",
+      "en": "Nothing happens when I have time, but it's precisely when I'm in a hurry that the lights are red or the train is late."
+    },
+    "why": {
+      "zh": "线索：「時間があるときは何もないのに」和「急いでいるとき」形成对比，后面是不巧的事。\n规则：「名词＋に限って」＝偏偏在……的时候，表示“不巧，只有这种时候才发生不希望的事”。",
+      "en": "Clue: 「時間があるときは何もないのに」 is set against 「急いでいるとき」, and what follows is bad luck.\nRule: Noun + 「に限って」 = \"precisely when …, of all times\": the unwelcome thing happens only on that occasion."
+    },
+    "wrong": [
+      {
+        "zh": "「に限らず」是“不只是……”，可是前半句说有时间的时候什么事都没有，前后矛盾。",
+        "en": "「に限らず」 means \"not only …\", but the first half says nothing happens when there is time, so it contradicts itself."
+      },
+      {
+        "zh": "「に比べて」是“和……相比”，后面要有比较的内容（多い、高い等），这里没有。",
+        "en": "「に比べて」 means \"compared with\" and needs a comparison after it (多い, 高い …); there is none here."
+      },
+      null,
+      {
+        "zh": "「にとって」是“对……来说”，前面一般是人或组织；“对着急的时候来说”说不通。",
+        "en": "「にとって」 means \"for …\" and usually follows a person or group; \"for the times I'm in a hurry\" makes no sense."
+      }
+    ]
+  }
+]

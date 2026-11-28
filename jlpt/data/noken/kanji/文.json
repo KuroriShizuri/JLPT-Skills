@@ -1,0 +1,64 @@
+{
+  "character": "文",
+  "level": "n5",
+  "lesson": 13,
+  "meanings": {
+    "es": ["texto", "escrito", "letra", "escritura"],
+    "en": ["text", "writing, document", "letter, character", "writing"]
+  },
+  "onyomi": ["ブン", "モン"],
+  "kunyomi": ["ふみ"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "文字[もじ]",
+      "meaning": {
+        "es": "carácter, letra",
+        "en": "character, letter"
+      }
+    },
+    {
+      "word": "文化[ぶんか]",
+      "meaning": {
+        "es": "cultura",
+        "en": "culture"
+      }
+    },
+    {
+      "word": "注文[ちゅうもん]",
+      "meaning": {
+        "es": "pedido",
+        "en": "order"
+      }
+    },
+    {
+      "word": "文学[ぶんがく]",
+      "meaning": {
+        "es": "literatura",
+        "en": "literature"
+      }
+    },
+    {
+      "word": "文章[ぶんしょう]",
+      "meaning": {
+        "es": "frase, texto",
+        "en": "sentence, text"
+      }
+    },
+    {
+      "word": "作文[さくぶん]",
+      "meaning": {
+        "es": "redacción",
+        "en": "composition, essay"
+      }
+    },
+    {
+      "word": "文法[ぶんぽう]",
+      "meaning": {
+        "es": "gramática",
+        "en": "grammar"
+      }
+    }
+  ],
+  "similar": ["父"]
+}

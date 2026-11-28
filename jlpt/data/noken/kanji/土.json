@@ -1,0 +1,50 @@
+{
+  "character": "土",
+  "level": "n5",
+  "lesson": 2,
+  "meanings": {
+    "es": ["tierra", "suelo"],
+    "en": ["earth, soil", "floor, ground"]
+  },
+  "onyomi": ["ド", "ト"],
+  "kunyomi": ["つち"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "土曜日[どようび]",
+      "meaning": {
+        "es": "sábado",
+        "en": "Saturday"
+      }
+    },
+    {
+      "word": "土[つち]",
+      "meaning": {
+        "es": "tierra",
+        "en": "earth, soil"
+      }
+    },
+    {
+      "word": "国土[こくど]",
+      "meaning": {
+        "es": "territorio nacional",
+        "en": "national territory"
+      }
+    },
+    {
+      "word": "土砂[どしゃ]",
+      "meaning": {
+        "es": "tierra y arena",
+        "en": "earth and sand"
+      }
+    },
+    {
+      "word": "土器[どき]",
+      "meaning": {
+        "es": "cerámica",
+        "en": "pottery"
+      }
+    }
+  ],
+  "similar": ["上"]
+}

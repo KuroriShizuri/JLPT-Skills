@@ -1,0 +1,50 @@
+{
+  "character": "左",
+  "level": "n5",
+  "lesson": 10,
+  "meanings": {
+    "es": ["izquierda"],
+    "en": ["left"]
+  },
+  "onyomi": ["サ"],
+  "kunyomi": ["ひだり"],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "左[ひだり]",
+      "meaning": {
+        "es": "izquierda",
+        "en": "left"
+      }
+    },
+    {
+      "word": "左手[ひだりて]",
+      "meaning": {
+        "es": "mano izquierda",
+        "en": "left hand"
+      }
+    },
+    {
+      "word": "左折[させつ]",
+      "meaning": {
+        "es": "giro a la izquierda",
+        "en": "left turn"
+      }
+    },
+    {
+      "word": "左翼[さよく]",
+      "meaning": {
+        "es": "izquierda (política)",
+        "en": "the left (politics)"
+      }
+    },
+    {
+      "word": "左方[さほう]",
+      "meaning": {
+        "es": "parte izquierda",
+        "en": "left side"
+      }
+    }
+  ],
+  "similar": ["右"]
+}

@@ -1,0 +1,671 @@
+[
+  {
+    "id": "n5-l16-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#1"
+    ],
+    "difficulty": 1,
+    "stem": "A「きのうの よる、何か 食べましたか。」\nB「いいえ、（　）食べませんでした。」",
+    "options": [
+      "何も",
+      "何か",
+      "何でも",
+      "何を"
+    ],
+    "answer": 0,
+    "full": "A「きのうの よる、何か 食べましたか。」 B「いいえ、何も 食べませんでした。」",
+    "kj": "A「昨日の夜、何か食べましたか。」\nB「いいえ、何も食べませんでした。」",
+    "tr": {
+      "zh": "A：昨天晚上吃了点什么吗？ B：没有，什么都没吃。",
+      "en": "A: Did you eat anything last night? B: No, I didn't eat anything."
+    },
+    "why": {
+      "zh": "线索：B 先说「いいえ」，句尾是否定「食べませんでした」。\n规则：“什么都没……”是「何も」＋否定。\n容易错：照抄问句里的「何か」。问「何か〜ましたか」，否定的回答要换成「何も〜ませんでした」。",
+      "en": "Clue: B says 「いいえ」 and the sentence ends in the negative 「食べませんでした」.\nRule: \"Nothing at all\" is 「何も」 ＋ a negative verb.\nTrap: Copying 「何か」 from the question. 「何か〜ましたか」 gets the negative answer 「何も〜ませんでした」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「何か」是“某个东西”，「何か食べませんでした」不是“什么都没吃”。",
+        "en": "「何か」 means \"something\"; it doesn't give \"didn't eat anything\"."
+      },
+      {
+        "zh": "「何でも」是“无论什么都”，后面接肯定（何でも食べる），不接这里的否定。",
+        "en": "「何でも」 means \"anything at all\" and goes with a positive (何でも食べる), not this negative."
+      },
+      {
+        "zh": "「何を」是疑问句用的（何を食べましたか），B 是在回答。",
+        "en": "「何を」 is for asking (何を食べましたか), but B is answering."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#1"
+    ],
+    "difficulty": 2,
+    "stem": "この パーティーは お金が いりません。こどもも 大人も（　）さんかできます。",
+    "options": [
+      "だれでも",
+      "だれも",
+      "だれか",
+      "だれが"
+    ],
+    "answer": 0,
+    "full": "この パーティーは お金が いりません。こどもも 大人も だれでも さんかできます。",
+    "kj": "このパーティーはお金が要りません。子供も大人もだれでも参加できます。",
+    "tr": {
+      "zh": "这个派对不用花钱。孩子大人，谁都可以参加。",
+      "en": "This party is free. Kids or adults — anyone can join."
+    },
+    "why": {
+      "zh": "线索：「こどもも 大人も」（孩子也好大人也好），句尾是肯定「さんかできます」。\n规则：“无论谁都……”是「だれでも＋肯定」。「だれも」要接否定，「だれか」只是“某个人”。",
+      "en": "Clue: 「こどもも 大人も」 (children and adults alike), and the sentence ends in the positive 「さんかできます」.\nRule: \"Anyone at all\" is 「だれでも」 ＋ positive. 「だれも」 needs a negative, and 「だれか」 is just \"someone\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「だれも」后面要接否定（だれも来ない），这里是肯定「参加できます」。",
+        "en": "「だれも」 needs a negative (だれも来ない), but 「参加できます」 is positive."
+      },
+      {
+        "zh": "「だれか」是“某个人”，和“孩子大人都可以”的意思不符。",
+        "en": "「だれか」 means \"someone\", which doesn't match \"kids or adults alike\"."
+      },
+      {
+        "zh": "「だれが」是疑问词，句末没有「か」，这里也不是提问。",
+        "en": "「だれが」 asks \"who\", but this isn't a question."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-003",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「しゅうまつ、どこかへ 行きましたか。」\nB「いいえ、雨だったので、どこ（　）行きませんでした。」",
+    "options": [
+      "にも",
+      "が",
+      "でも",
+      "には"
+    ],
+    "answer": 0,
+    "full": "A「しゅうまつ、どこかへ 行きましたか。」 B「いいえ、雨だったので、どこにも 行きませんでした。」",
+    "kj": "A「週末、どこかへ行きましたか。」\nB「いいえ、雨だったので、どこにも行きませんでした。」",
+    "tr": {
+      "zh": "A：周末去哪儿了吗？ B：没有，因为下雨，哪儿都没去。",
+      "en": "A: Did you go anywhere on the weekend? B: No, it rained, so I didn't go anywhere."
+    },
+    "why": {
+      "zh": "线索：B 说「いいえ」，句尾是否定「行きませんでした」。\n规则：“哪儿都没去”是「どこにも＋否定」：表示去处的「に」留着，放在「も」前面。「どこでも」要接肯定。",
+      "en": "Clue: B says 「いいえ」 and ends with the negative 「行きませんでした」.\nRule: \"Didn't go anywhere\" is 「どこにも」 ＋ negative: the 「に」 for the destination stays, and comes before 「も」. 「どこでも」 needs a positive verb."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「どこが」是把「どこ」当主语，“哪里没去”不成立；而且全否定要用「も」。",
+        "en": "「どこが」 makes 「どこ」 the subject, which doesn't work with 行く; a total negation needs 「も」."
+      },
+      {
+        "zh": "「どこでも」是“无论哪里都”，后接肯定，不接否定。",
+        "en": "「どこでも」 means \"anywhere at all\" and goes with a positive, not a negative."
+      },
+      {
+        "zh": "疑问词后面不能接「は」，「どこには」不成立；全否定要用「も」。",
+        "en": "A question word can't take 「は」; total negation needs 「も」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-004",
+    "type": "narabe",
+    "refs": [
+      "lesson16#1"
+    ],
+    "difficulty": 1,
+    "stem": "れいぞうこの 中を 見ましたが、[_] [_] [_] [★]。",
+    "options": [
+      "ありません",
+      "何",
+      "でした",
+      "も"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "れいぞうこの 中を 見ましたが、何も ありませんでした。",
+    "kj": "冷蔵庫の中を見ましたが、何もありませんでした。",
+    "tr": {
+      "zh": "看了冰箱里面，什么都没有。",
+      "en": "I looked in the fridge, but there was nothing."
+    },
+    "why": {
+      "zh": "线索：「何」「も」「ありません」能组成全否定「何も ありません」；前面「見ましたが」说的是过去。\n怎么排：「何＋も」连在一起放前面；「でした」只能接在「ありません」后面，成过去否定「ありませんでした」。顺序：何 → も → ありません → でした，★ 是「でした」。\n容易错：把「でした」放到「何も」后面。这里的「でした」只能跟在「ありません」后面。",
+      "en": "Clue: 「何」「も」「ありません」 form the total negative 「何も ありません」, and 「見ましたが」 before it is past.\nOrder: 「何」 ＋ 「も」 go together first; 「でした」 can only follow 「ありません」, giving the past negative 「ありませんでした」: 何 → も → ありません → でした. The ★ is 「でした」.\nTrap: Putting 「でした」 right after 「何も」. Here it can only come after 「ありません」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n5-l16-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#2"
+    ],
+    "difficulty": 1,
+    "stem": "この かばんは 高（　）。もう 少し 安いのは ありますか。",
+    "options": [
+      "すぎます",
+      "くないです",
+      "かったです",
+      "く なります"
+    ],
+    "answer": 0,
+    "full": "この かばんは 高すぎます。もう 少し 安いのは ありますか。",
+    "kj": "このかばんは高すぎます。もう少し安いのはありますか。",
+    "tr": {
+      "zh": "这个包太贵了。有再便宜一点的吗？",
+      "en": "This bag is too expensive. Do you have a slightly cheaper one?"
+    },
+    "why": {
+      "zh": "线索：后一句问「もう 少し 安いのは ありますか」，说明说话人嫌这个包贵。\n规则：“太……了”用「すぎる」，い形容词要先去掉「い」：「高い」→「高すぎる」。",
+      "en": "Clue: The next sentence asks for something a little cheaper, so the speaker finds this bag too expensive.\nRule: \"Too ~\" is 「すぎる」; an い-adjective drops its 「い」 first: 「高い」 → 「高すぎる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「高くないです」是“不贵”，那就不用问有没有更便宜的了。",
+        "en": "「高くないです」 (not expensive) — then there'd be no need to ask for a cheaper one."
+      },
+      {
+        "zh": "「高かったです」是过去式，在店里看着包说话要用现在。",
+        "en": "「高かったです」 is past; you're looking at the bag in the shop now."
+      },
+      {
+        "zh": "「高く なります」是“会变贵”，不是在说现在价格太高。",
+        "en": "「高く なります」 (will get pricier) doesn't say the price is too high now."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-006",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#2"
+    ],
+    "difficulty": 2,
+    "stem": "きのう おさけを 飲（　）、今日は あたまが いたいです。",
+    "options": [
+      "みすぎて",
+      "みたくて",
+      "まなくて",
+      "みながら"
+    ],
+    "answer": 0,
+    "full": "きのう おさけを 飲みすぎて、今日は あたまが いたいです。",
+    "kj": "昨日お酒を飲みすぎて、今日は頭が痛いです。",
+    "tr": {
+      "zh": "昨天酒喝多了，今天头疼。",
+      "en": "I drank too much yesterday, so I have a headache today."
+    },
+    "why": {
+      "zh": "线索：后半句是结果「今日は あたまが いたい」，前半要说原因：昨天酒喝多了。\n规则：动词接「すぎる」用「ます」前面的部分：「飲みます」→「飲みすぎる」；要接后半句就变成て形「飲みすぎて」，表示原因。",
+      "en": "Clue: The second half is a result (a headache today), so the first half gives the cause: too much drinking yesterday.\nRule: 「すぎる」 joins the part of the verb before 「ます」 (「飲みます」 → 「飲みすぎる」); to lead into the next clause it takes the て-form, 「飲みすぎて」, which gives the reason."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「飲みたくて」是“想喝”，想喝不会让今天头疼。",
+        "en": "「飲みたくて」 (wanting to drink) doesn't explain today's headache."
+      },
+      {
+        "zh": "「飲まなくて」是“没喝”，没喝酒不会头疼。",
+        "en": "「飲まなくて」 (didn't drink) wouldn't give you a headache."
+      },
+      {
+        "zh": "「飲みながら」是“一边喝一边……”，后面要接同时做的动作，不能表示原因。",
+        "en": "「飲みながら」 (while drinking) needs a simultaneous action, not a result."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-007",
+    "type": "narabe",
+    "refs": [
+      "lesson16#2"
+    ],
+    "difficulty": 1,
+    "stem": "パーティーで [★] [_] [_] [_]、おなかが いたいです。",
+    "options": [
+      "すぎた",
+      "ので",
+      "ケーキを",
+      "食べ"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "パーティーで ケーキを 食べすぎたので、おなかが いたいです。",
+    "kj": "パーティーでケーキを食べすぎたので、お腹が痛いです。",
+    "tr": {
+      "zh": "在派对上蛋糕吃太多了，肚子疼。",
+      "en": "I ate too much cake at the party, so my stomach hurts."
+    },
+    "why": {
+      "zh": "线索：「食べ」和「すぎた」能拼成「食べすぎた」（吃太多了）；后面「おなかが いたい」是结果，要用「ので」引出原因。\n怎么排：宾语「ケーキを」放在动词前；「食べ＋すぎた」连成一个词；「ので」接在后面。顺序：ケーキを → 食べ → すぎた → ので，★ 是「ケーキを」。\n容易错：把「ケーキを」插到「食べ」和「すぎた」中间。「食べすぎた」是一个词，不能拆开。",
+      "en": "Clue: 「食べ」 and 「すぎた」 make 「食べすぎた」 (ate too much), and 「おなかが いたい」 after it is a result, so 「ので」 gives the cause.\nOrder: The object 「ケーキを」 comes before the verb; 「食べ」 ＋ 「すぎた」 form one word; 「ので」 follows: ケーキを → 食べ → すぎた → ので. The ★ is 「ケーキを」.\nTrap: Putting 「ケーキを」 between 「食べ」 and 「すぎた」. 「食べすぎた」 is one word and can't be split."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n5-l16-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#3"
+    ],
+    "difficulty": 1,
+    "stem": "この 本は じが 小さくて、読み（　）です。",
+    "options": [
+      "にくい",
+      "やすい",
+      "たい",
+      "ながら"
+    ],
+    "answer": 0,
+    "full": "この 本は じが 小さくて、読みにくいです。",
+    "kj": "この本は字が小さくて、読みにくいです。",
+    "tr": {
+      "zh": "这本书字很小，很难读。",
+      "en": "The print in this book is small, so it's hard to read."
+    },
+    "why": {
+      "zh": "线索：前面说「じが 小さくて」（字很小），这是读起来不方便的原因。\n规则：“不好……、难以……”是「ます」前的部分＋「にくい」：「読みます」→「読みにくい」。反过来“好读”是「読みやすい」。",
+      "en": "Clue: 「じが 小さくて」 (the print is small) is a reason the book is hard going.\nRule: \"Hard to ~\" is the part before 「ます」 ＋ 「にくい」: 「読みます」 → 「読みにくい」. The opposite, \"easy to read\", is 「読みやすい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「読みやすい」是“容易读”，和“字很小”矛盾。",
+        "en": "「読みやすい」 means \"easy to read\", which contradicts the small print."
+      },
+      {
+        "zh": "「読みたい」是“想读”，“字很小所以想读”说不通。",
+        "en": "「読みたい」 means \"want to read\"; small print isn't a reason to want to."
+      },
+      {
+        "zh": "「ながら」是“一边……一边”，后面不能接「です」结句。",
+        "en": "「ながら」 means \"while…\" and can't end the sentence with 「です」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-009",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#3"
+    ],
+    "difficulty": 1,
+    "stem": "この くつは かるくて（　）です。",
+    "options": [
+      "あるきやすい",
+      "あるきにくい",
+      "あるきながら",
+      "あるきかた"
+    ],
+    "okj": [
+      "歩きやすい",
+      "歩きにくい",
+      "歩きながら",
+      "歩きかた"
+    ],
+    "answer": 0,
+    "full": "この くつは かるくて あるきやすいです。",
+    "kj": "この靴は軽くて歩きやすいです。",
+    "tr": {
+      "zh": "这双鞋很轻，很好走路。",
+      "en": "These shoes are light and easy to walk in."
+    },
+    "why": {
+      "zh": "线索：「かるくて」（很轻）是对鞋的好评，后面要接好的结果。\n规则：“容易……、好……”是「ます」前的部分＋「やすい」：「歩きます」→「歩きやすい」。它和い形容词一样，能直接接「です」。",
+      "en": "Clue: 「かるくて」 (light) is praise for the shoes, so a good result should follow.\nRule: \"Easy to ~\" is the part before 「ます」 ＋ 「やすい」: 「歩きます」 → 「歩きやすい」. It behaves like an い-adjective, so 「です」 can follow directly."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「歩きにくい」是“不好走”，和前面「軽くて」（很轻）的好评不符。",
+        "en": "「歩きにくい」 (hard to walk in) doesn't follow from 「軽くて」 (light)."
+      },
+      {
+        "zh": "「歩きながら」是“一边走一边……”，后面不能接「です」。",
+        "en": "「歩きながら」 (while walking) can't be followed by 「です」."
+      },
+      {
+        "zh": "「歩きかた」是“走路的方法”，“鞋很轻，是走法”说不通。",
+        "en": "「歩きかた」 (way of walking) — \"the shoes are light and are a way of walking\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-010",
+    "type": "narabe",
+    "refs": [
+      "lesson16#3"
+    ],
+    "difficulty": 2,
+    "stem": "この コップは [_] [_] [★] [_] ください。",
+    "options": [
+      "ので",
+      "やすい",
+      "気をつけて",
+      "こわれ"
+    ],
+    "okj": [
+      null,
+      null,
+      "気を付けて",
+      "壊れ"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "この コップは こわれやすいので 気をつけて ください。",
+    "kj": "このコップは壊れやすいので気を付けてください。",
+    "tr": {
+      "zh": "这个杯子容易碎，请小心。",
+      "en": "This glass breaks easily, so please be careful."
+    },
+    "why": {
+      "zh": "线索：「こわれ」是「こわれます」去掉「ます」，能接「やすい」；句尾「ください」前要接て形「気をつけて」。\n怎么排：「こわれ＋やすい」是“容易碎”；「ので」接在后面说原因；「気をつけて」紧挨「ください」。顺序：こわれ → やすい → ので → 気をつけて，★ 是「ので」。\n容易错：把「ので」放在「気をつけて」后面。原因在前、请求在后：「〜ので、〜て ください」。",
+      "en": "Clue: 「こわれ」 is 「こわれます」 without 「ます」, ready for 「やすい」; 「ください」 at the end needs the て-form 「気をつけて」 before it.\nOrder: 「こわれ」 ＋ 「やすい」 is \"breaks easily\"; 「ので」 follows to give the reason; 「気をつけて」 sits right before 「ください」: こわれ → やすい → ので → 気をつけて. The ★ is 「ので」.\nTrap: Putting 「ので」 after 「気をつけて」. The reason comes first, the request last: 「〜ので、〜て ください」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-l16-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#4"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは いつも おんがくを 聞き（　）、べんきょうします。",
+    "options": [
+      "ながら",
+      "たり",
+      "てから",
+      "ので"
+    ],
+    "answer": 0,
+    "full": "わたしは いつも おんがくを 聞きながら、べんきょうします。",
+    "kj": "私はいつも音楽を聞きながら、勉強します。",
+    "tr": {
+      "zh": "我总是一边听音乐一边学习。",
+      "en": "I always study while listening to music."
+    },
+    "why": {
+      "zh": "线索：空格前是「聞き」（「聞きます」去掉「ます」），后面还有另一个动作「べんきょうします」。\n规则：“一边……一边……”是「ます」前的部分＋「ながら」：「聞きながら」。后面的「べんきょうします」才是主要动作。",
+      "en": "Clue: Before the blank is 「聞き」 (「聞きます」 without 「ます」), and another action, 「べんきょうします」, follows.\nRule: \"While doing ~\" is the part before 「ます」 ＋ 「ながら」: 「聞きながら」. The action after it, 「べんきょうします」, is the main one."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たり」接た形（聞いたり），不接ます形。",
+        "en": "「たり」 follows the た-form (聞いたり), not the ます-stem."
+      },
+      {
+        "zh": "「てから」要接て形（聞いてから），「聞きてから」不成立。",
+        "en": "「てから」 needs the て-form (聞いてから); 「聞きてから」 isn't a form."
+      },
+      {
+        "zh": "「ので」接简体（聞くので），不接ます形。",
+        "en": "「ので」 follows the plain form (聞くので), not the ます-stem."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-012",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#4"
+    ],
+    "difficulty": 1,
+    "stem": "テレビを（　）ながら、ごはんを 食べます。",
+    "options": [
+      "見",
+      "見る",
+      "見て",
+      "見た"
+    ],
+    "answer": 0,
+    "full": "テレビを 見ながら、ごはんを 食べます。",
+    "kj": "テレビを見ながら、ご飯を食べます。",
+    "tr": {
+      "zh": "一边看电视一边吃饭。",
+      "en": "I eat while watching TV."
+    },
+    "why": {
+      "zh": "线索：空格后面紧接「ながら」。\n规则：「ながら」接在「ます」前面的部分：「見ます」→「見ながら」。「見る」是二类动词，去掉「ます」只剩「見」；「見る」「見て」「見た」都接不上「ながら」。",
+      "en": "Clue: 「ながら」 comes right after the blank.\nRule: 「ながら」 joins the part before 「ます」: 「見ます」 → 「見ながら」. 「見る」 is a Group 2 verb, so without 「ます」 only 「見」 is left; 「見る」「見て」「見た」 can't take 「ながら」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "辞书形「見る」不能接「ながら」。",
+        "en": "The dictionary form 「見る」 can't take 「ながら」."
+      },
+      {
+        "zh": "て形「見て」不能接「ながら」。",
+        "en": "The て-form 「見て」 can't take 「ながら」."
+      },
+      {
+        "zh": "た形「見た」不能接「ながら」。",
+        "en": "The た-form 「見た」 can't take 「ながら」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-013",
+    "type": "narabe",
+    "refs": [
+      "lesson16#4"
+    ],
+    "difficulty": 1,
+    "stem": "父は まいあさ コーヒーを [_] [_] [★] [_]。",
+    "options": [
+      "読みます",
+      "ながら",
+      "新聞を",
+      "飲み"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "父は まいあさ コーヒーを 飲みながら 新聞を 読みます。",
+    "kj": "父は毎朝コーヒーを飲みながら新聞を読みます。",
+    "tr": {
+      "zh": "爸爸每天早上一边喝咖啡一边看报纸。",
+      "en": "Every morning my father reads the paper while drinking coffee."
+    },
+    "why": {
+      "zh": "线索：「飲み」「ながら」能拼成「飲みながら」，前面的「コーヒーを」正是它的宾语。\n怎么排：「コーヒーを 飲みながら」是同时做的次要动作；主要动作「新聞を 読みます」放句尾，「新聞を」紧挨「読みます」。顺序：飲み → ながら → 新聞を → 読みます，★ 是「新聞を」。\n容易错：把「新聞を」放在「飲み」前面，成了“喝报纸”。宾语要紧挨着自己的动词。",
+      "en": "Clue: 「飲み」 and 「ながら」 make 「飲みながら」, and 「コーヒーを」 before the slots is its object.\nOrder: 「コーヒーを 飲みながら」 is the side action; the main action 「新聞を 読みます」 ends the sentence, with 「新聞を」 right before 「読みます」: 飲み → ながら → 新聞を → 読みます. The ★ is 「新聞を」.\nTrap: Putting 「新聞を」 before 「飲み」 — \"drinking the newspaper\". An object sits next to its own verb."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-l16-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#5"
+    ],
+    "difficulty": 1,
+    "stem": "すみません、この かんじの 読み（　）を おしえて ください。",
+    "options": [
+      "かた",
+      "ほうほう",
+      "こと",
+      "とき"
+    ],
+    "okj": [
+      "方",
+      "方法",
+      null,
+      null
+    ],
+    "answer": 0,
+    "full": "すみません、この かんじの よみかたを おしえて ください。",
+    "kj": "すみません、この漢字の読み方を教えてください。",
+    "tr": {
+      "zh": "不好意思，请告诉我这个汉字的读法。",
+      "en": "Excuse me, please tell me how to read this kanji."
+    },
+    "why": {
+      "zh": "线索：空格前是「読み」（「読みます」去掉「ます」），后面「を おしえて ください」要一个名词。\n规则：“……的方法”是「ます」前的部分＋「方（かた）」：「読み方」（读法），整体是名词。「方法」是独立的名词，要说「〜の 方法」，不能直接接「読み」。",
+      "en": "Clue: Before the blank is 「読み」 (「読みます」 without 「ます」), and 「を おしえて ください」 after it needs a noun.\nRule: \"How to ~\" is the part before 「ます」 ＋ 「方（かた）」: 「読み方」 (the reading), a noun. 「方法」 is a separate noun that takes 「〜の 方法」, not 「読み」 directly."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「方法」是独立名词，前面要接「の」（勉強の方法），不能直接接ます形。",
+        "en": "「方法」 is a standalone noun that follows 「の」 (勉強の方法), not a ます-stem."
+      },
+      {
+        "zh": "「こと」接辞书形（読むこと），不接ます形「読み」。",
+        "en": "「こと」 follows the dictionary form (読むこと), not the ます-stem."
+      },
+      {
+        "zh": "「とき」接简体（読むとき），不接ます形「読み」。",
+        "en": "「とき」 follows the plain form (読むとき), not the ます-stem."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-015",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#5"
+    ],
+    "difficulty": 2,
+    "stem": "A「すみません、駅への（　）を おしえて ください。」\nB「この 道を まっすぐ 行って ください。」",
+    "options": [
+      "いきかた",
+      "行くこと",
+      "行くとき",
+      "行ったこと"
+    ],
+    "okj": [
+      "行き方",
+      null,
+      null,
+      null
+    ],
+    "answer": 0,
+    "full": "A「すみません、駅への いきかたを おしえて ください。」 B「この 道を まっすぐ 行って ください。」",
+    "kj": "A「すみません、駅への行き方を教えてください。」\nB「この道をまっすぐ行ってください。」",
+    "tr": {
+      "zh": "A：不好意思，请告诉我去车站怎么走。 B：沿着这条路一直走。",
+      "en": "A: Excuse me, could you tell me how to get to the station? B: Go straight along this road."
+    },
+    "why": {
+      "zh": "线索：B 回答的是路线「この 道を まっすぐ 行って ください」，A 问的是怎么走。\n规则：“怎么去”是「行き方」：「行きます」去掉「ます」＋「方」。它是名词，所以前面能用「駅への」修饰。",
+      "en": "Clue: B answers with a route (「この 道を まっすぐ 行って ください」), so A asked how to get there.\nRule: \"How to get to\" is 「行き方」: 「行きます」 without 「ます」 ＋ 「方」. It's a noun, which is why 「駅への」 can describe it."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「駅への 行くこと」不成立；问路要用「行き方」（走法）。",
+        "en": "「駅への 行くこと」 isn't possible; to ask the way you need 「行き方」."
+      },
+      {
+        "zh": "「行くとき」是“去的时候”，问的不是时间，是路线。",
+        "en": "「行くとき」 (when you go) — the question is about the route, not the time."
+      },
+      {
+        "zh": "「行ったこと」是“去过的经历”，问路不用这个。",
+        "en": "「行ったこと」 (having been) is about experience, not directions."
+      }
+    ]
+  },
+  {
+    "id": "n5-l16-016",
+    "type": "narabe",
+    "refs": [
+      "lesson16#5"
+    ],
+    "difficulty": 2,
+    "stem": "すみません、この きかいの [_] [_] [_] [★] ください。",
+    "options": [
+      "もういちど",
+      "つかい",
+      "おしえて",
+      "かたを"
+    ],
+    "okj": [
+      "もう一度",
+      "使い",
+      "教えて",
+      "方を"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "すみません、この きかいの つかいかたを もういちど おしえて ください。",
+    "kj": "すみません、この機械の使い方をもう一度教えてください。",
+    "tr": {
+      "zh": "不好意思，请再教我一次这台机器的用法。",
+      "en": "Excuse me, could you show me how to use this machine once more?"
+    },
+    "why": {
+      "zh": "线索：「この きかいの」后面要一个名词；「つかい」和「かたを」能拼成名词「つかいかた」（用法）。\n怎么排：「つかい＋かたを」接在「の」后面；「もういちど」说的是“再教一次”，放在「おしえて」前；「おしえて」紧挨「ください」。顺序：つかい → かたを → もういちど → おしえて，★ 是「おしえて」。\n容易错：把「もういちど」放到「この きかいの」后面。「の」后面必须直接接名词。",
+      "en": "Clue: 「この きかいの」 needs a noun next, and 「つかい」 ＋ 「かたを」 make the noun 「つかいかた」 (how to use).\nOrder: 「つかい かたを」 follows 「の」; 「もういちど」 (once more) goes with the teaching, so before 「おしえて」; 「おしえて」 sits right before 「ください」: つかい → かたを → もういちど → おしえて. The ★ is 「おしえて」.\nTrap: Putting 「もういちど」 right after 「この きかいの」. 「の」 must be followed directly by a noun."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  }
+]

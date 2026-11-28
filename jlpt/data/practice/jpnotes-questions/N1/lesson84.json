@@ -1,0 +1,778 @@
+[
+  {
+    "id": "n1-l84-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#1"
+    ],
+    "difficulty": 2,
+    "stem": "駅前のあの店は、何の予告（　）、ある日突然閉店してしまった。",
+    "options": [
+      "もなしに",
+      "ことなしに",
+      "なくしては",
+      "をよそに"
+    ],
+    "answer": 0,
+    "full": "駅前のあの店は、何の予告もなしに、ある日突然閉店してしまった。",
+    "tr": {
+      "zh": "车站前那家店没有任何预告，某天突然就关门了。",
+      "en": "That shop by the station closed suddenly one day without any notice at all."
+    },
+    "why": {
+      "zh": "线索：空格前是「何の予告」，「何の」后面常和「も」呼应，说“连一点……都没有”。\n规则：「名词＋もなしに」＝连……都没有就……，常说「何の〜もなしに」；在缺少本该有的预告的情况下发生了某事，带“本该有却没有”的语气。",
+      "en": "Clue: Before the blank is 「何の予告」; 「何の」 is typically answered by 「も」: \"without even any …\".\nRule: 「noun ＋ もなしに」 = without even …, often as 「何の〜もなしに」. Something happened without the notice that should have come, with a \"there should have been\" tone."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことなしに」接动词辞书形，前面是名词「予告」时接法错误。",
+        "en": "「ことなしに」 follows a dictionary-form verb, not a noun like 「予告」."
+      },
+      {
+        "zh": "「なくしては」后项必须是否定或“不可能”，这里是已发生的「閉店してしまった」。",
+        "en": "「なくしては」 needs a negative or \"impossible\" after it, but the shop did close."
+      },
+      {
+        "zh": "「をよそに」是“不顾（别人的担心等）”，“不顾预告”意思不通，而且前面是「何の」。",
+        "en": "「をよそに」 ignores others' worries; \"ignoring any notice\" makes no sense after 「何の」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#1"
+    ],
+    "difficulty": 2,
+    "stem": "地元の皆さんの協力なしには、（　）。",
+    "options": [
+      "この大会は大成功を収めた",
+      "この大会の成功はあり得なかった",
+      "この大会を成功させよう",
+      "この大会が成功するといい"
+    ],
+    "answer": 1,
+    "full": "地元の皆さんの協力なしには、この大会の成功はあり得なかった。",
+    "tr": {
+      "zh": "没有当地各位的协助，这次大会不可能成功。",
+      "en": "Without the help of everyone in the community, this tournament could never have succeeded."
+    },
+    "why": {
+      "zh": "线索：前半句是「協力なしには」，要选一个和它相配的后项。\n规则：「名词＋なしには」＝没有……就不能……，后项是否定或“不可能”（「〜できない」「〜あり得ない」），与「なくしては」意思相同。",
+      "en": "Clue: The first half is 「協力なしには」; pick the main clause that goes with it.\nRule: 「noun ＋ なしには」 = without …, B can't happen. The main clause is negative or \"impossible\" (「〜できない」, 「〜あり得ない」), like 「なくしては」."
+    },
+    "wrong": [
+      {
+        "zh": "「大成功を収めた」是肯定句，「なしには」不能接肯定结果。",
+        "en": "「大成功を収めた」 is affirmative; 「なしには」 can't lead into a positive result."
+      },
+      null,
+      {
+        "zh": "「成功させよう」是意志、号召，不是「なしには」要求的否定。",
+        "en": "「成功させよう」 is a call to action, not the negative 「なしには」 requires."
+      },
+      {
+        "zh": "「成功するといい」是愿望，不是否定或“不可能”。",
+        "en": "「成功するといい」 is a wish, not a negative or impossibility."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-003",
+    "type": "narabe",
+    "refs": [
+      "lesson84#1"
+    ],
+    "difficulty": 2,
+    "stem": "彼は [★] [_] [_] [_] 会社の機密資料を持ち出した。",
+    "options": [
+      "断りも",
+      "上司に",
+      "なしに",
+      "一言の"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "彼は上司に一言の断りもなしに会社の機密資料を持ち出した。",
+    "tr": {
+      "zh": "他没跟上司打一声招呼，就把公司的机密资料带了出去。",
+      "en": "Without a single word to his boss, he took the company's confidential documents out."
+    },
+    "why": {
+      "zh": "线索：选项有「断りも」「なしに」，拼成「断りもなしに」（连招呼都不打）；「一言の」强调“连一句都没有”。\n怎么排：「一言の」修饰「断り」，组成「一言の断りもなしに」；向谁打招呼用「上司に」（「上司に断る」），放在最前。顺序：上司に → 一言の → 断りも → なしに，★ 是「上司に」。\n容易错：把「上司に」放到「なしに」后面。「上司に」是「断り」的对象，要在这一串前面；后面的「会社の機密資料を」是「持ち出した」的宾语。",
+      "en": "Clue: 「断りも」 and 「なしに」 make 「断りもなしに」 (without so much as asking), and 「一言の」 stresses \"not even one word\".\nOrder: 「一言の」 modifies 「断り」, giving 「一言の断りもなしに」; the person asked is 「上司に」 (「上司に断る」), which goes first: 上司に → 一言の → 断りも → なしに. The ★ is 「上司に」.\nTrap: Putting 「上司に」 after 「なしに」. 「上司に」 is who should have been asked, so it goes before the whole phrase; 「会社の機密資料を」 after it is the object of 「持ち出した」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l84-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#2"
+    ],
+    "difficulty": 2,
+    "stem": "リスクを取る（　）、大きな成果を得ることはできない。",
+    "options": [
+      "なしに",
+      "ことなしに",
+      "ずにはおかず",
+      "ことだから"
+    ],
+    "answer": 1,
+    "full": "リスクを取ることなしに、大きな成果を得ることはできない。",
+    "tr": {
+      "zh": "不承担风险，就不可能取得大的成果。",
+      "en": "Without taking risks, you cannot achieve great results."
+    },
+    "why": {
+      "zh": "线索：空格前是动词辞书形「取る」，后半句是「得ることはできない」。\n规则：「动词辞书形＋ことなしに」＝不做……就（不能）……，强调A是B不可缺少的前提，后项多是「できない」「あり得ない」。",
+      "en": "Clue: Before the blank is the dictionary form 「取る」, and the second half is 「得ることはできない」.\nRule: 「dictionary form ＋ ことなしに」 = without doing …, (B can't happen); it stresses that A is an essential precondition for B. The main clause is usually 「できない」 or 「あり得ない」."
+    },
+    "wrong": [
+      {
+        "zh": "「なしに」接名词，不能直接接动词「取る」。",
+        "en": "「なしに」 follows a noun, not a verb like 「取る」."
+      },
+      null,
+      {
+        "zh": "「ずにはおかず」接ない形（取らずには），「取るずには」接法错误，意思也不对。",
+        "en": "「ずにはおかず」 takes the ない-stem (取らずには), so this is malformed, and the meaning is wrong."
+      },
+      {
+        "zh": "「ことだから」是“既然是……，一定……”的推测，接不上“不能取得成果”。",
+        "en": "「ことだから」 (knowing …, surely) is a guess and doesn't give the condition here."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#2"
+    ],
+    "difficulty": 2,
+    "stem": "彼は三十年間、一日も休む（　）、黙々と働き続けた。",
+    "options": [
+      "ことなしには",
+      "なしに",
+      "ことなく",
+      "ずには"
+    ],
+    "answer": 2,
+    "full": "彼は三十年間、一日も休むことなく、黙々と働き続けた。",
+    "tr": {
+      "zh": "他三十年来一天也没休息，默默地工作着。",
+      "en": "For thirty years he worked on quietly without taking a single day off."
+    },
+    "why": {
+      "zh": "线索：前面是「三十年間、一日も休む」，后面「黙々と働き続けた」是已经发生的肯定事实。\n规则：单纯叙述“没做A就做了B”这个事实，用「动词辞书形＋ことなく」：「一日も休むことなく働き続けた」。",
+      "en": "Clue: Before the blank is 「三十年間、一日も休む」, and 「黙々と働き続けた」 is a positive fact that happened.\nRule: To simply narrate \"B happened without A\", use 「dictionary form ＋ ことなく」: 「一日も休むことなく働き続けた」."
+    },
+    "wrong": [
+      {
+        "zh": "「ことなしには」后项必须是否定，「働き続けた」是肯定的事实。",
+        "en": "「ことなしには」 needs a negative after it, but 「働き続けた」 is affirmative."
+      },
+      {
+        "zh": "「なしに」接名词，不能直接接动词「休む」。",
+        "en": "「なしに」 follows a noun, not the verb 「休む」."
+      },
+      null,
+      {
+        "zh": "「ずには」接ない形（休まずには），而且后面要接「いられない」等，不能单独用。",
+        "en": "「ずには」 takes the ない-stem (休まずには) and needs something like 「いられない」 after it."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-006",
+    "type": "narabe",
+    "refs": [
+      "lesson84#2"
+    ],
+    "difficulty": 3,
+    "stem": "現場の [_] [★] [_] [_] 、実効性のある対策は立てられない。",
+    "options": [
+      "なしには",
+      "声に",
+      "こと",
+      "耳を傾ける"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "現場の声に耳を傾けることなしには、実効性のある対策は立てられない。",
+    "tr": {
+      "zh": "不倾听一线的声音，就无法制定出切实有效的对策。",
+      "en": "Without listening to the voices on the ground, no effective measures can be drawn up."
+    },
+    "why": {
+      "zh": "线索：句末「立てられない」是否定，选项有「こと」「なしには」，想到「〜ことなしには〜ない」。\n怎么排：「声に＋耳を傾ける」是固定搭配（倾听意见），「現場の」修饰「声」；动词「耳を傾ける」后接「こと＋なしには」。顺序：声に → 耳を傾ける → こと → なしには，★ 是「耳を傾ける」。\n容易错：把「なしには」直接接在「耳を傾ける」后面。动词后要先加「こと」：「耳を傾けることなしには」；名词才直接接「なしには」。",
+      "en": "Clue: The ending 「立てられない」 is negative, and the pieces include 「こと」 and 「なしには」: 「〜ことなしには〜ない」.\nOrder: 「声に ＋ 耳を傾ける」 is a set collocation (listen to what people say), with 「現場の」 modifying 「声」; the verb 「耳を傾ける」 then takes 「こと ＋ なしには」: 声に → 耳を傾ける → こと → なしには. The ★ is 「耳を傾ける」.\nTrap: Attaching 「なしには」 straight to 「耳を傾ける」. A verb needs 「こと」 first: 「耳を傾けることなしには」; only a noun takes 「なしには」 directly."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l84-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#3"
+    ],
+    "difficulty": 2,
+    "stem": "この映画のラストシーンは、見る者の胸を打た（　）だろう。",
+    "options": [
+      "ずにはいられない",
+      "ずにはすまない",
+      "ずにはおかない",
+      "ずに済む"
+    ],
+    "answer": 2,
+    "full": "この映画のラストシーンは、見る者の胸を打たずにはおかないだろう。",
+    "tr": {
+      "zh": "这部电影的最后一幕必定会打动观众的心吧。",
+      "en": "The final scene of this film is bound to move everyone who sees it."
+    },
+    "why": {
+      "zh": "线索：主语是作品「この映画のラストシーン」，受影响的是别人「見る者の胸」，句尾「だろう」是推断。\n规则：「ない形去掉ない＋ずにはおかない」（「打た」）＝必然会……；主语是作品、事件等事物，后面是让别人产生感情或反应的动词。",
+      "en": "Clue: The subject is a work, 「この映画のラストシーン」, the ones affected are others (「見る者の胸」), and 「だろう」 makes it a prediction.\nRule: 「ない-form minus ない ＋ ずにはおかない」 (「打た」) = is bound to. The subject is a thing such as a work or an event, and the verb is something it does to other people's feelings."
+    },
+    "wrong": [
+      {
+        "zh": "「ずにはいられない」表示说话人自己忍不住，主语不能是电影场景。",
+        "en": "「ずにはいられない」 is about the speaker's own urge; a film scene can't be its subject."
+      },
+      {
+        "zh": "「ずにはすまない」是出于责任、情理“不做不行”，电影场景没有这种义务。",
+        "en": "「ずにはすまない」 is about obligation; a film scene has none."
+      },
+      null,
+      {
+        "zh": "「ずに済む」是“不用……就解决了”，“不用打动观众”与句意相反。",
+        "en": "「ずに済む」 (get by without) says the opposite — it wouldn't need to move anyone."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#3"
+    ],
+    "difficulty": 1,
+    "stem": "その漫才があまりにおかしくて、思わず声を出して笑わ（　）。",
+    "options": [
+      "ずにはおかなかった",
+      "ずにはいられなかった",
+      "ずにはすまなかった",
+      "ずに済んだ"
+    ],
+    "answer": 1,
+    "full": "その漫才があまりにおかしくて、思わず声を出して笑わずにはいられなかった。",
+    "tr": {
+      "zh": "那段相声太好笑了，我忍不住笑出声来。",
+      "en": "The comedy routine was so funny that I couldn't help laughing out loud."
+    },
+    "why": {
+      "zh": "线索：「あまりにおかしくて」「思わず」，笑的是说话人自己，是忍不住的冲动。\n规则：自己的感情、动作压不住时，用「ない形去掉ない＋ずにはいられない」（「笑わずにはいられない」），过去用「ずにはいられなかった」。",
+      "en": "Clue: 「あまりにおかしくて」 and 「思わず」: the one laughing is the speaker, unable to hold it in.\nRule: When your own feeling or action can't be held back, use 「ない-form minus ない ＋ ずにはいられない」 (「笑わずにはいられない」); in the past, 「ずにはいられなかった」."
+    },
+    "wrong": [
+      {
+        "zh": "「ずにはおかない」用于事物必然引起别人的反应或强烈决心，不用于自己忍不住笑。",
+        "en": "「ずにはおかない」 is for something bound to affect others, or a strong resolve — not your own laughter."
+      },
+      null,
+      {
+        "zh": "「ずにはすまない」是出于责任、情理不得不做，笑不是义务。",
+        "en": "「ずにはすまない」 is about obligation; laughing isn't a duty."
+      },
+      {
+        "zh": "「ずに済んだ」是“没笑就过去了”，和「あまりにおかしくて」「思わず」矛盾。",
+        "en": "「ずに済んだ」 (got by without laughing) contradicts 「あまりにおかしくて」 and 「思わず」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-009",
+    "type": "narabe",
+    "refs": [
+      "lesson84#3"
+    ],
+    "difficulty": 2,
+    "stem": "今回の [_] [_] [★] [_] だろう。",
+    "options": [
+      "業界全体に",
+      "ずにはおかない",
+      "不祥事は",
+      "波紋を広げ"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "今回の不祥事は業界全体に波紋を広げずにはおかないだろう。",
+    "tr": {
+      "zh": "这次的丑闻必然会在整个行业引起波澜吧。",
+      "en": "This scandal is bound to send ripples through the entire industry."
+    },
+    "why": {
+      "zh": "线索：选项有「ずにはおかない」，主语「不祥事は」是事件，句尾「だろう」：必然会引起……。\n怎么排：「今回の」修饰「不祥事は」作主语；「業界全体に＋波紋を広げる」，「広げ」是ない形去掉ない，后接「ずにはおかない」。顺序：不祥事は → 業界全体に → 波紋を広げ → ずにはおかない，★ 是「波紋を広げ」。\n容易错：把「業界全体に」放在「今回の」后面。「今回の」后面要接名词「不祥事」，「業界全体に」修饰的是动词「広げ」。",
+      "en": "Clue: One piece is 「ずにはおかない」 and the sentence ends in 「だろう」; the subject 「不祥事は」 is an event: \"this is bound to cause …\".\nOrder: 「今回の」 modifies 「不祥事は」, the subject; then 「業界全体に ＋ 波紋を広げる」, where 「広げ」 is the ない-form minus ない, followed by 「ずにはおかない」: 不祥事は → 業界全体に → 波紋を広げ → ずにはおかない. The ★ is 「波紋を広げ」.\nTrap: Putting 「業界全体に」 right after 「今回の」. 「今回の」 needs the noun 「不祥事」, while 「業界全体に」 goes with the verb 「広げ」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l84-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#4"
+    ],
+    "difficulty": 2,
+    "stem": "相手にけがをさせてしまった以上、直接謝りに行か（　）。",
+    "options": [
+      "ずに済む",
+      "ずにはすまない",
+      "ずにはおかない",
+      "ないわけではない"
+    ],
+    "answer": 1,
+    "full": "相手にけがをさせてしまった以上、直接謝りに行かずにはすまない。",
+    "tr": {
+      "zh": "既然让对方受了伤，就必须亲自去道歉。",
+      "en": "Now that I've injured the other person, I can't get away without going to apologise in person."
+    },
+    "why": {
+      "zh": "线索：「相手にけがをさせてしまった以上」，「以上」说明从责任和情理上看，不去道歉说不过去。\n规则：「ない形去掉ない＋ずにはすまない」（「行か」）＝不……就过不去、非……不可；推动力来自情况、责任、社会常识，常和「〜以上」「〜のだから」一起用。",
+      "en": "Clue: 「相手にけがをさせてしまった以上」: 「以上」 says that, given the responsibility, not going to apologise would be unacceptable.\nRule: 「ない-form minus ない ＋ ずにはすまない」 (「行か」) = can't get away without, will have to. The pressure comes from the situation, responsibility or social sense; often with 「〜以上」 or 「〜のだから」."
+    },
+    "wrong": [
+      {
+        "zh": "「ずに済む」是“不用……就解决了”，与「以上」的语气正好相反。",
+        "en": "「ずに済む」 (needn't) is the exact opposite of what 「以上」 implies."
+      },
+      null,
+      {
+        "zh": "「ずにはおかない」的意志用法用于报仇、追究等强烈决心，不用于道歉的义务。",
+        "en": "The resolve sense of 「ずにはおかない」 is for revenge or pursuit, not the duty to apologise."
+      },
+      {
+        "zh": "「ないわけではない」是“并不是不……”的部分否定，和「以上」接不上。",
+        "en": "「ないわけではない」 (it's not that I don't) is a hedge that doesn't follow 「以上」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#4"
+    ],
+    "difficulty": 3,
+    "stem": "部下の不正を見逃していたとなれば、課長も監督責任を問われ（　）だろう。",
+    "options": [
+      "ずにはおかない",
+      "ずに済む",
+      "ずにはすまない",
+      "ずにはいられない"
+    ],
+    "answer": 2,
+    "full": "部下の不正を見逃していたとなれば、課長も監督責任を問われずにはすまないだろう。",
+    "tr": {
+      "zh": "如果放过了下属的违规行为，科长恐怕也免不了被追究监督责任吧。",
+      "en": "If he turned a blind eye to his subordinate's misconduct, the section chief will surely have to answer for his lack of oversight too."
+    },
+    "why": {
+      "zh": "线索：「見逃していたとなれば」，课长出于责任也免不了被追究。\n规则：「ずにはすまない」＝从情况、责任看免不了……；接被动「問われ」＝免不了被追究。",
+      "en": "Clue: 「見逃していたとなれば」: given his responsibility, the section chief won't escape blame either.\nRule: 「ずにはすまない」 = given the situation or responsibility, … is unavoidable. With the passive 「問われ」 it means \"can't escape being held responsible\"."
+    },
+    "wrong": [
+      {
+        "zh": "「ずにはおかない」主语是引起反应的事物或下决心的人，“科长下决心被追究”意思不通。",
+        "en": "「ずにはおかない」 needs a cause or a resolute agent; the chief isn't resolving to be blamed."
+      },
+      {
+        "zh": "「ずに済む」是“不用被追究”，和「見逃していたとなれば」的语气相反。",
+        "en": "「ずに済む」 (escape being blamed) runs against 「見逃していたとなれば」."
+      },
+      null,
+      {
+        "zh": "「ずにはいられない」表示自己忍不住的冲动，被追究责任不是冲动。",
+        "en": "「ずにはいられない」 is an inner urge; being held responsible isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-012",
+    "type": "narabe",
+    "refs": [
+      "lesson84#4"
+    ],
+    "difficulty": 2,
+    "stem": "借りた車を [_] [_] [_] [★] だろう。",
+    "options": [
+      "ずにはすまない",
+      "修理代を",
+      "傷つけた以上",
+      "弁償せ"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "借りた車を傷つけた以上修理代を弁償せずにはすまないだろう。",
+    "tr": {
+      "zh": "既然把借来的车弄坏了，恐怕非赔修理费不可了。",
+      "en": "Having damaged the car I borrowed, I suppose I'll have no choice but to pay for the repairs."
+    },
+    "why": {
+      "zh": "线索：「傷つけた以上」给出责任，「ずにはすまない」是不做不行的事。\n怎么排：「借りた車を」接它的动词，组成「傷つけた以上」；「修理代を」是「弁償する」的宾语，「する」接「ず」时变成「せ」，「弁償せ」后接「ずにはすまない」。顺序：傷つけた以上 → 修理代を → 弁償せ → ずにはすまない，★ 是「ずにはすまない」。\n容易错：把「修理代を」放到「傷つけた以上」前面。「借りた車を」要紧接「傷つけた」，「修理代を」跟着「弁償せ」。",
+      "en": "Clue: 「傷つけた以上」 gives the responsibility, and 「ずにはすまない」 is what has to be done.\nOrder: 「借りた車を」 takes its verb, giving 「傷つけた以上」. 「修理代を」 is the object of 「弁償する」; 「する」 becomes 「せ」 before 「ず」, so 「弁償せ」 takes 「ずにはすまない」: 傷つけた以上 → 修理代を → 弁償せ → ずにはすまない. The ★ is 「ずにはすまない」.\nTrap: Putting 「修理代を」 before 「傷つけた以上」. 「借りた車を」 needs its verb 「傷つけた」 right after it, and 「修理代を」 goes with 「弁償せ」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l84-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#5"
+    ],
+    "difficulty": 2,
+    "stem": "罪のない子どもたちまでが犠牲になったことに、強い憤り（　）。",
+    "options": [
+      "を禁じ得ない",
+      "ずにはいられない",
+      "を余儀なくされる",
+      "てならない"
+    ],
+    "answer": 0,
+    "full": "罪のない子どもたちまでが犠牲になったことに、強い憤りを禁じ得ない。",
+    "tr": {
+      "zh": "连无辜的孩子们都成了牺牲品，对此我抑制不住强烈的愤慨。",
+      "en": "That even innocent children were among the victims fills me with an anger I cannot hold back."
+    },
+    "why": {
+      "zh": "线索：空格前是感情名词「強い憤り」，前面「〜ことに」是引起这种感情的事。\n规则：「感情名词＋を禁じ得ない」＝抑制不住……、不禁……，非常书面郑重；前面是「同情」「驚き」「憤り」「涙」这类感情名词。",
+      "en": "Clue: Before the blank is a noun of feeling, 「強い憤り」, and 「〜ことに」 before it gives what caused the feeling.\nRule: 「feeling noun ＋ を禁じ得ない」 = cannot hold back …, cannot help feeling …; very formal. It takes feeling nouns like 「同情」, 「驚き」, 「憤り」, 「涙」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ずにはいられない」接动词ない形，不能直接接名词「憤り」。",
+        "en": "「ずにはいられない」 follows a verb's ない-stem, not the noun 「憤り」."
+      },
+      {
+        "zh": "「を余儀なくされる」前面是中止、撤退等行为名词，不接感情。",
+        "en": "「を余儀なくされる」 takes action nouns like cancellation or withdrawal, not feelings."
+      },
+      {
+        "zh": "「てならない」接动词、形容词的て形，不能接名词「憤り」。",
+        "en": "「てならない」 follows a て-form, not the noun 「憤り」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#5"
+    ],
+    "difficulty": 2,
+    "stem": "長年信頼してきた部下に裏切られ、失望（　）。",
+    "options": [
+      "せずにはおかなかった",
+      "を余儀なくされた",
+      "を禁じ得なかった",
+      "せずには済まなかった"
+    ],
+    "answer": 2,
+    "full": "長年信頼してきた部下に裏切られ、失望を禁じ得なかった。",
+    "tr": {
+      "zh": "被多年信任的部下背叛，我不禁深感失望。",
+      "en": "Betrayed by a subordinate I had trusted for years, I could not help feeling deeply disappointed."
+    },
+    "why": {
+      "zh": "线索：空格前是感情名词「失望」，「裏切られ」是当时发生的事，说话人当时涌起了失望。\n规则：「感情名词＋を禁じ得ない」＝不禁……；说当时的感受用过去形「を禁じ得なかった」。",
+      "en": "Clue: Before the blank is the feeling noun 「失望」, and 「裏切られ」 is what happened then: disappointment welled up in the speaker.\nRule: 「feeling noun ＋ を禁じ得ない」 = cannot help feeling …; for a feeling at a past moment, use the past 「を禁じ得なかった」."
+    },
+    "wrong": [
+      {
+        "zh": "「ずにはおかない」不用于说话人自己的感情，而是事物引起别人的反应或强烈决心。",
+        "en": "「ずにはおかない」 isn't for the speaker's own feeling; it's for an effect on others or a resolve."
+      },
+      {
+        "zh": "「を余儀なくされる」是被客观情况逼着做不想做的事，前面要接行为名词，不接感情。",
+        "en": "「を余儀なくされる」 is being forced into an action by circumstances; it doesn't take a feeling."
+      },
+      null,
+      {
+        "zh": "「ずにはすまない」是出于责任、情理不得不做，失望不是义务。",
+        "en": "「ずにはすまない」 is about obligation; disappointment isn't a duty."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-015",
+    "type": "narabe",
+    "refs": [
+      "lesson84#5"
+    ],
+    "difficulty": 2,
+    "stem": "被災者の [★] [_] [_] [_] 。",
+    "options": [
+      "同情を",
+      "訴えを",
+      "禁じ得なかった",
+      "聞き"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "被災者の訴えを聞き同情を禁じ得なかった。",
+    "tr": {
+      "zh": "听了受灾者的控诉，不禁深感同情。",
+      "en": "Hearing the victims' pleas, I could not help but feel sympathy."
+    },
+    "why": {
+      "zh": "线索：「同情を」「禁じ得なかった」拼成「同情を禁じ得なかった」；「訴えを」「聞き」说明引起同情的事。\n怎么排：「被災者の」修饰「訴え」；「訴えを＋聞き」（ます形去掉ます：听了之后）在前；感情名词「同情を」接「禁じ得なかった」放最后。顺序：訴えを → 聞き → 同情を → 禁じ得なかった，★ 是「訴えを」。\n容易错：把「同情を」放到「聞き」前面（「同情を聞き」）。「聞き」的宾语是「訴え」，「同情」是接「禁じ得なかった」的感情。",
+      "en": "Clue: 「同情を」 and 「禁じ得なかった」 make 「同情を禁じ得なかった」; 「訴えを」 and 「聞き」 give what caused the sympathy.\nOrder: 「被災者の」 modifies 「訴え」; 「訴えを ＋ 聞き」 (ます-stem, \"having heard\") comes first, and the feeling noun 「同情を」 with 「禁じ得なかった」 ends the sentence: 訴えを → 聞き → 同情を → 禁じ得なかった. The ★ is 「訴えを」.\nTrap: Putting 「同情を」 before 「聞き」 (「同情を聞き」). What is heard is 「訴え」; 「同情」 is the feeling that goes with 「禁じ得なかった」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l84-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#6"
+    ],
+    "difficulty": 1,
+    "stem": "業績の悪化により、同社は海外事業からの撤退（　）。",
+    "options": [
+      "を余儀なくさせた",
+      "を余儀なくされた",
+      "を禁じ得なかった",
+      "ざるを得なかった"
+    ],
+    "answer": 1,
+    "full": "業績の悪化により、同社は海外事業からの撤退を余儀なくされた。",
+    "tr": {
+      "zh": "由于业绩恶化，该公司被迫撤出海外业务。",
+      "en": "Because of worsening results, the company was forced to pull out of its overseas business."
+    },
+    "why": {
+      "zh": "线索：主语是「同社は」，原因是「業績の悪化により」，被迫做的是「撤退」。\n规则：「名词＋を余儀なくされる」＝因客观情况被迫……；主语是被迫的一方（「同社は」），前面是「撤退」「中止」等行为名词。",
+      "en": "Clue: The subject is 「同社は」, the cause is 「業績の悪化により」, and what it was forced into is 「撤退」.\nRule: 「noun ＋ を余儀なくされる」 = be forced by circumstances into …. The subject is the party forced (「同社は」), and the noun is an action like 「撤退」 or 「中止」."
+    },
+    "wrong": [
+      {
+        "zh": "「を余儀なくさせた」的主语是造成局面的原因，「同社は〜を余儀なくさせた」主语不对。",
+        "en": "With 「を余儀なくさせた」 the subject is the cause; 「同社」 is the one forced, not the cause."
+      },
+      null,
+      {
+        "zh": "「を禁じ得ない」前面是感情名词，「撤退」不是感情。",
+        "en": "「を禁じ得ない」 takes feeling nouns; 「撤退」 isn't one."
+      },
+      {
+        "zh": "「ざるを得ない」接动词ない形（撤退せざるを得なかった），不能直接接名词「撤退」。",
+        "en": "「ざるを得ない」 follows a verb's ない-stem (撤退せざるを得なかった), not the bare noun."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#6"
+    ],
+    "difficulty": 2,
+    "stem": "度重なるけがが、彼に現役引退を余儀なく（　）。",
+    "options": [
+      "された",
+      "させられた",
+      "させた",
+      "なった"
+    ],
+    "answer": 2,
+    "full": "度重なるけがが、彼に現役引退を余儀なくさせた。",
+    "tr": {
+      "zh": "接连的伤病迫使他退役。",
+      "en": "Repeated injuries forced him to retire from competition."
+    },
+    "why": {
+      "zh": "线索：主语是原因「度重なるけがが」，被迫的人用「彼に」表示。\n规则：「原因が＋人に＋名词を余儀なくさせる」＝迫使某人……；主语是造成局面的原因时，用主动的「させる」。",
+      "en": "Clue: The subject is the cause, 「度重なるけがが」, and the person forced is marked with 「に」: 「彼に」.\nRule: 「cause が ＋ person に ＋ noun を余儀なくさせる」 = force someone into …. When the subject is the cause of the situation, use the active 「させる」."
+    },
+    "wrong": [
+      {
+        "zh": "「余儀なくされた」主语应是被迫的人（彼は），这里主语是「けが」。",
+        "en": "「余儀なくされた」 needs the person forced as subject (彼は), but here it's 「けが」."
+      },
+      {
+        "zh": "「させられた」是使役被动，主语也应是被迫的人，和「けがが」「彼に」不符。",
+        "en": "「させられた」 is causative-passive, again needing the person as subject."
+      },
+      null,
+      {
+        "zh": "没有「余儀なくなる」这种说法。",
+        "en": "「余儀なくなる」 isn't a form that exists."
+      }
+    ]
+  },
+  {
+    "id": "n1-l84-018",
+    "type": "narabe",
+    "refs": [
+      "lesson84#6"
+    ],
+    "difficulty": 2,
+    "stem": "地震で家を失った住民たちは、 [_] [★] [_] [_] 。",
+    "options": [
+      "を余儀なく",
+      "長期にわたる",
+      "されている",
+      "避難生活"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "地震で家を失った住民たちは、長期にわたる避難生活を余儀なくされている。",
+    "tr": {
+      "zh": "在地震中失去家园的居民们，不得不长期过着避难生活。",
+      "en": "Residents who lost their homes in the earthquake have been forced into a long period of living as evacuees."
+    },
+    "why": {
+      "zh": "线索：选项有「を余儀なく」「されている」，拼成「を余儀なくされている」；主语是「住民たちは」，被迫过的是「避難生活」。\n怎么排：「を余儀なく」前面接行为名词「避難生活」；「長期にわたる」修饰它，放最前；「されている」放最后，表示状态在持续。顺序：長期にわたる → 避難生活 → を余儀なく → されている，★ 是「避難生活」。\n容易错：把「長期にわたる」放到「されている」前面。它修饰名词，要放在「避難生活」前面。",
+      "en": "Clue: 「を余儀なく」 and 「されている」 make 「を余儀なくされている」; the subject is 「住民たちは」, and what they are forced into is 「避難生活」.\nOrder: 「を余儀なく」 takes the action noun 「避難生活」 before it; 「長期にわたる」 modifies it and goes first; 「されている」 ends it, showing the state continues: 長期にわたる → 避難生活 → を余儀なく → されている. The ★ is 「避難生活」.\nTrap: Putting 「長期にわたる」 right before 「されている」. It modifies a noun, so it goes before 「避難生活」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l84-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#3"
+    ],
+    "difficulty": 3,
+    "stem": "戦場に取り残された市民の姿を克明に描いたこの記録映画は、見る者の胸に平和の尊さを強く（　）。",
+    "options": [
+      "訴えかけるまでもない",
+      "訴えかけるべくもない",
+      "訴えかけるには及ばない",
+      "訴えかけずにはおかない"
+    ],
+    "answer": 3,
+    "full": "戦場に取り残された市民の姿を克明に描いたこの記録映画は、見る者の胸に平和の尊さを強く訴えかけずにはおかない。",
+    "tr": {
+      "zh": "这部细致描绘被困在战场上的平民的纪录片，必然会让观众深切感受到和平的可贵。",
+      "en": "This documentary, which portrays in minute detail the civilians left behind on the battlefield, cannot fail to bring home to its viewers how precious peace is."
+    },
+    "why": {
+      "zh": "线索：主语是「記録映画」这样的作品，后面是它对「見る者の胸」产生的作用，又有「強く」。\n规则：「动词ない形（去掉ない）＋ずにはおかない」＝必然会……、不由得让人……，表示某事物自然引起某种反应或结果。",
+      "en": "Clue: The subject is a work, 「記録映画」; what follows is its effect on 「見る者の胸」, with 「強く」.\nRule: verb ない-stem + 「ずにはおかない」 = is bound to …, cannot fail to …; something naturally produces a reaction or result."
+    },
+    "wrong": [
+      {
+        "zh": "「〜までもない」是“用不着诉说”，和称赞这部电影感染力的句意相反，也和「強く」不搭。",
+        "en": "「〜までもない」 means \"needs no appeal\", the reverse of praising the film's power, and it clashes with 「強く」."
+      },
+      {
+        "zh": "「〜べくもない」是“根本无法……”，变成这部电影无法打动人，和「克明に描いた」的评价矛盾。",
+        "en": "「〜べくもない」 means \"cannot possibly …\", saying the film can't move anyone — at odds with 「克明に描いた」."
+      },
+      {
+        "zh": "「〜には及ばない」是“不必……”，同样变成没有必要打动观众。",
+        "en": "「〜には及ばない」 means \"there is no need to …\", again saying there is no need to move the audience."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l84-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson84#6"
+    ],
+    "difficulty": 2,
+    "stem": "記録的な豪雨により線路の一部が流失し、同鉄道は復旧のめどが立つまで全線での運転見合わせを（　）。",
+    "options": [
+      "余儀なくさせることとなった",
+      "余儀なくされることとなった",
+      "禁じ得なかったのである",
+      "ものともしなかったのである"
+    ],
+    "answer": 1,
+    "full": "記録的な豪雨により線路の一部が流失し、同鉄道は復旧のめどが立つまで全線での運転見合わせを余儀なくされることとなった。",
+    "tr": {
+      "zh": "由于创纪录的暴雨冲毁了部分线路，该铁路在有望修复之前不得不全线停运。",
+      "en": "With part of the track washed away by record rainfall, the railway has been forced to suspend service on the entire line until there is some prospect of restoration."
+    },
+    "why": {
+      "zh": "线索：原因是「豪雨により線路が流失し」，主语「同鉄道」是受影响、别无选择的一方。\n规则：「名词＋を余儀なくされる」＝（因外部情况）被迫……，主语是不得不这样做的人或组织。",
+      "en": "Clue: The cause is 「豪雨により線路が流失し」, and the subject 「同鉄道」 is the party affected, left with no choice.\nRule: noun + 「を余儀なくされる」 = be forced into … (by outside circumstances); the subject is the person or organisation that has to do it."
+    },
+    "wrong": [
+      {
+        "zh": "「〜を余儀なくさせる」的主语应是迫使别人这样做的原因（暴雨），这里主语是铁路公司自己。",
+        "en": "The subject of 「〜を余儀なくさせる」 should be the cause that forces someone else (the rain); here the subject is the railway itself."
+      },
+      null,
+      {
+        "zh": "「〜を禁じ得ない」是“不禁（感到）……”，前面接「怒り」「同情」等感情，不接「運転見合わせ」。",
+        "en": "「〜を禁じ得ない」 means \"cannot help feeling …\" and follows emotions such as 「怒り」「同情」, not 「運転見合わせ」."
+      },
+      {
+        "zh": "「〜をものともしない」是“不把（困难）当回事”，线路被冲毁、停运的一方不可能“不在乎停运”。",
+        "en": "「〜をものともしない」 means \"to think nothing of (a difficulty)\"; a railway whose track is gone can't \"think nothing of\" its own suspension."
+      }
+    ]
+  }
+]

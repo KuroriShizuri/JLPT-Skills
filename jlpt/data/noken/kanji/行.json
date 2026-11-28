@@ -1,0 +1,63 @@
+{
+  "character": "行",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["ir", "celebrar"],
+    "en": ["to go", "to hold (an event)"]
+  },
+  "onyomi": ["コウ", "ギョウ"],
+  "kunyomi": ["い.く", "おこな.う"],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "行[い]きます",
+      "meaning": {
+        "es": "ir",
+        "en": "to go"
+      }
+    },
+    {
+      "word": "銀行[ぎんこう]",
+      "meaning": {
+        "es": "banco",
+        "en": "bank"
+      }
+    },
+    {
+      "word": "旅行[りょこう]",
+      "meaning": {
+        "es": "viaje",
+        "en": "trip, journey"
+      }
+    },
+    {
+      "word": "行[い]く",
+      "meaning": {
+        "es": "ir",
+        "en": "to go"
+      }
+    },
+    {
+      "word": "行[おこな]う",
+      "meaning": {
+        "es": "celebrar, llevar a cabo",
+        "en": "to hold, to carry out"
+      }
+    },
+    {
+      "word": "歩行[ほこう]",
+      "meaning": {
+        "es": "marcha a pie",
+        "en": "walking"
+      }
+    },
+    {
+      "word": "行列[ぎょうれつ]",
+      "meaning": {
+        "es": "desfile, fila",
+        "en": "parade, queue"
+      }
+    }
+  ]
+}

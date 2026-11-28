@@ -1,0 +1,50 @@
+{
+  "character": "学",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["estudiar", "aprender", "escuela"],
+    "en": ["to study", "to learn", "school"]
+  },
+  "onyomi": ["ガク"],
+  "kunyomi": ["まな.ぶ"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "学生[がくせい]",
+      "meaning": {
+        "es": "estudiante",
+        "en": "student"
+      }
+    },
+    {
+      "word": "大学[だいがく]",
+      "meaning": {
+        "es": "universidad",
+        "en": "university"
+      }
+    },
+    {
+      "word": "学校[がっこう]",
+      "meaning": {
+        "es": "escuela",
+        "en": "school"
+      }
+    },
+    {
+      "word": "学[まな]ぶ",
+      "meaning": {
+        "es": "aprender",
+        "en": "to learn"
+      }
+    },
+    {
+      "word": "医学[いがく]",
+      "meaning": {
+        "es": "medicina",
+        "en": "medicine"
+      }
+    }
+  ],
+  "similar": ["字", "子"]
+}

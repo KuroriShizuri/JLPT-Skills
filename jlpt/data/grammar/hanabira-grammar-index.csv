@@ -1,0 +1,829 @@
+level,index_in_level,title,source_file
+N5,1,A が いちばん～ (A ga ichiban～),grammar_ja_JLPT_N5_0001.json
+N5,2,"A。けれども、～B。(A. Keredomo,~ B.)",grammar_ja_JLPT_N5_0001.json
+N5,3,"A。しかし、～B。 (A. Shikashi, ~B.)",grammar_ja_JLPT_N5_0001.json
+N5,4,"A。じゃ、～B。(A. Ja, ~B.)",grammar_ja_JLPT_N5_0001.json
+N5,5,"A。それじゃ、～B。(A. Soreja,~B.)",grammar_ja_JLPT_N5_0001.json
+N5,6,"A。それでは、～B。(A. Soredewa,~B.)",grammar_ja_JLPT_N5_0001.json
+N5,7,"A。 では、～B。 (A. Dewa, ~B)",grammar_ja_JLPT_N5_0001.json
+N5,8,"A。でも、～B。(A. Demo, ~B)",grammar_ja_JLPT_N5_0001.json
+N5,9,Aと Bと どちら～ (A to B to dochira~),grammar_ja_JLPT_N5_0001.json
+N5,10,AとBと どっち〜 (A to B to docchi〜),grammar_ja_JLPT_N5_0001.json
+N5,11,A は B が〜 (A wa B ga〜),grammar_ja_JLPT_N5_0001.json
+N5,12,A は B より～ (A wa B yori～),grammar_ja_JLPT_N5_0001.json
+N5,13,A より B のほうが～ (A yori B no hou ga ～),grammar_ja_JLPT_N5_0001.json
+N5,14,い-Adjective く + Verb (i-Adjective + ku + Verb),grammar_ja_JLPT_N5_0001.json
+N5,15,い-Adjective く します (i-Adjective ku shimasu),grammar_ja_JLPT_N5_0001.json
+N5,16,い-Adjective: Negative Polite Form,grammar_ja_JLPT_N5_0001.json
+N5,17,い-Adjective て (i-Adjective + te~),grammar_ja_JLPT_N5_0001.json
+N5,18,な-Adjective に + Verb,grammar_ja_JLPT_N5_0001.json
+N5,19,な-Adjective で～ (na-Adjective de~),grammar_ja_JLPT_N5_0001.json
+N5,20,な-Adjective に します (na-Adjective ni shimasu),grammar_ja_JLPT_N5_0001.json
+N5,21,な-Adjective に なります (na-Adjective ni narimasu),grammar_ja_JLPT_N5_0001.json
+N5,22,Noun か Noun か～ (Noun ka Noun ka～),grammar_ja_JLPT_N5_0001.json
+N5,23,Noun が できます (Noun ga dekimasu),grammar_ja_JLPT_N5_0001.json
+N5,24,Noun がほしいです (〜ga hoshii desu),grammar_ja_JLPT_N5_0001.json
+N5,25,Noun から Noun まで (Noun kara Noun made),grammar_ja_JLPT_N5_0001.json
+N5,26,Noun くらい～ (Noun kurai～),grammar_ja_JLPT_N5_0001.json
+N5,27,Noun ぐらい～ (Noun gurai～),grammar_ja_JLPT_N5_0001.json
+N5,28,Noun ごろ～ (Noun + goro～),grammar_ja_JLPT_N5_0001.json
+N5,29,Noun だけ〜 (〜dake),grammar_ja_JLPT_N5_0001.json
+N5,30,Nounで～ (Noun de ~),grammar_ja_JLPT_N5_0001.json
+N5,31,Noun と～ (Noun to～),grammar_ja_JLPT_N5_0001.json
+N5,32,Noun に～ (Noun ni～),grammar_ja_JLPT_N5_0001.json
+N5,33,Noun に 帰ります (Noun ni kaerimasu),grammar_ja_JLPT_N5_0001.json
+N5,34,Noun に します (Noun ni shimasu),grammar_ja_JLPT_N5_0001.json
+N5,35,Noun に なります (Noun ni narimasu),grammar_ja_JLPT_N5_0001.json
+N5,36,Noun に 来ます (Noun ni kimasu),grammar_ja_JLPT_N5_0001.json
+N5,37,Noun に 行きます (Noun ni ikimasu),grammar_ja_JLPT_N5_0001.json
+N5,38,Noun の あとで (Noun no atode),grammar_ja_JLPT_N5_0001.json
+N5,39,Noun の 前に (Noun no mae ni),grammar_ja_JLPT_N5_0001.json
+N5,40,Noun は～ (Noun wa〜),grammar_ja_JLPT_N5_0001.json
+N5,41,Noun も〜 (Noun mo~),grammar_ja_JLPT_N5_0001.json
+N5,42,Noun や Noun など～ (Noun ya Noun nado),grammar_ja_JLPT_N5_0001.json
+N5,43,Noun を〜 (Noun wo〜),grammar_ja_JLPT_N5_0001.json
+N5,44,Verb た あとで (ta ato de),grammar_ja_JLPT_N5_0001.json
+N5,45,Verb たいです (taidesu),grammar_ja_JLPT_N5_0001.json
+N5,46,Verb て～ (Verb + te～),grammar_ja_JLPT_N5_0001.json
+N5,47,Verb て います (Verb te imasu),grammar_ja_JLPT_N5_0001.json
+N5,48,Verb てから～ (〜te kara),grammar_ja_JLPT_N5_0001.json
+N5,49,Verb て ください (Verb-te kudasai),grammar_ja_JLPT_N5_0001.json
+N5,50,Verb ないで ください (〜naide kudasai),grammar_ja_JLPT_N5_0001.json
+N5,51,Noun に 戻ります (Noun ni modorimasu),grammar_ja_JLPT_N5_0001.json
+N5,52,Verb に 来ます (Verb ni kimasu),grammar_ja_JLPT_N5_0001.json
+N5,53,Verb に 行きます (Verb ni ikimasu),grammar_ja_JLPT_N5_0001.json
+N5,54,Verb ましょう (mashou),grammar_ja_JLPT_N5_0001.json
+N5,55,Verb ましょうか。 (〜mashou ka.),grammar_ja_JLPT_N5_0001.json
+N5,56,Verb ませんか。 (Verb-masenka),grammar_ja_JLPT_N5_0001.json
+N5,57,Verb ること～ (〜ru koto),grammar_ja_JLPT_N5_0001.json
+N5,58,Verb る こと が できます (ru koto ga dekimasu),grammar_ja_JLPT_N5_0001.json
+N5,59,Verb る こと ができる (ru koto ga dekiru),grammar_ja_JLPT_N5_0001.json
+N5,60,Verb る の～ (Verb + ru + no~),grammar_ja_JLPT_N5_0001.json
+N5,61,Verb る 前に (ru mae ni),grammar_ja_JLPT_N5_0001.json
+N5,62,あまり～ありません (amari ~ arimasen),grammar_ja_JLPT_N5_0001.json
+N5,63,あまり～ないです (amari ~ nai desu),grammar_ja_JLPT_N5_0001.json
+N5,64,～あります (〜arimasu),grammar_ja_JLPT_N5_0001.json
+N5,65,～いかがですか。 (〜ikaga desu ka.),grammar_ja_JLPT_N5_0001.json
+N5,66,いくつ～ (ikutsu~),grammar_ja_JLPT_N5_0001.json
+N5,67,いつか～ (itsuka～),grammar_ja_JLPT_N5_0001.json
+N5,68,いつでも～ (itsudemo～),grammar_ja_JLPT_N5_0001.json
+N5,69,いつも～ (itsumo～),grammar_ja_JLPT_N5_0001.json
+N5,70,～て います (～te imasu),grammar_ja_JLPT_N5_0001.json
+N5,71,～が (〜ga),grammar_ja_JLPT_N5_0001.json
+N5,72,"～が、～ (〜ga, 〜)",grammar_ja_JLPT_N5_0001.json
+N5,73,～から、～ (〜kara、～),grammar_ja_JLPT_N5_0001.json
+N5,74,～からです (〜kara desu),grammar_ja_JLPT_N5_0001.json
+N5,75,～から もらいます (〜kara moraimasu),grammar_ja_JLPT_N5_0001.json
+N5,76,～が 私に くれます (〜ga watashi ni kuremasu),grammar_ja_JLPT_N5_0001.json
+N5,77,～けど、～ (〜kedo、～),grammar_ja_JLPT_N5_0001.json
+N5,78,～けれど、～ (〜keredo、～),grammar_ja_JLPT_N5_0001.json
+N5,79,こちら～ (kochira～),grammar_ja_JLPT_N5_0001.json
+N5,80,さっき～ (sakki～),grammar_ja_JLPT_N5_0001.json
+N5,81,すぐに～ (sugu ni～),grammar_ja_JLPT_N5_0001.json
+N5,82,ぜんぜん～ (zenzen～),grammar_ja_JLPT_N5_0001.json
+N5,83,そして、～ (soshite、～),grammar_ja_JLPT_N5_0001.json
+N5,84,そちら～ (sochira～),grammar_ja_JLPT_N5_0001.json
+N5,85,それから、～ (sorekara、～),grammar_ja_JLPT_N5_0001.json
+N5,86,だいたい〜 (daitai〜),grammar_ja_JLPT_N5_0001.json
+N5,87,たいてい～ (taitei～),grammar_ja_JLPT_N5_0001.json
+N5,88,だから、～ (dakara、～),grammar_ja_JLPT_N5_0001.json
+N5,89,"～たり、～たり します (〜tari, 〜tari shimasu)",grammar_ja_JLPT_N5_0001.json
+N5,90,だれ～ (dare～),grammar_ja_JLPT_N5_0001.json
+N5,91,だれか〜 (dareka〜),grammar_ja_JLPT_N5_0001.json
+N5,92,だれでも～ (dare demo～),grammar_ja_JLPT_N5_0001.json
+N5,93,だれも～ないです (dare mo ~ nai desu),grammar_ja_JLPT_N5_0001.json
+N5,94,だれも～ません (daremo ~masen),grammar_ja_JLPT_N5_0001.json
+N5,95,～どう しますか。 (～dou shimasu ka.),grammar_ja_JLPT_N5_0001.json
+N5,96,～どうですか。 (〜dou desu ka.),grammar_ja_JLPT_N5_0001.json
+N5,97,どうやって～ (douyatte～),grammar_ja_JLPT_N5_0001.json
+N5,98,～どう 言いますか。 (〜dou iimasu ka.),grammar_ja_JLPT_N5_0001.json
+N5,99,～とき (〜toki),grammar_ja_JLPT_N5_0001.json
+N5,100,ときどき～ (tokidoki～),grammar_ja_JLPT_N5_0001.json
+N5,101,どこ～ (doko～),grammar_ja_JLPT_N5_0001.json
+N5,102,どこか～ (dokoka～),grammar_ja_JLPT_N5_0001.json
+N5,103,どこでも～ (dokodemo～),grammar_ja_JLPT_N5_0001.json
+N5,104,どこにも + Verb + ないです (doko ni mo + Verb + nai desu),grammar_ja_JLPT_N5_0001.json
+N5,105,どこにも + Verb + ません (doko ni mo + Verb + masen),grammar_ja_JLPT_N5_0001.json
+N5,106,どこへも Verb ないです (doko e mo + Verb + nai desu),grammar_ja_JLPT_N5_0001.json
+N5,107,どこへも Verb ません (doko e mo + Verb + masen),grammar_ja_JLPT_N5_0001.json
+N5,108,どこも Verb ないです (dokomo + Verb + naidesu),grammar_ja_JLPT_N5_0001.json
+N5,109,どこも Verb ません (dokomo + Verb + masen),grammar_ja_JLPT_N5_0001.json
+N5,110,どちら～ (dochira～),grammar_ja_JLPT_N5_0001.json
+N5,111,どなた～ (donata～),grammar_ja_JLPT_N5_0001.json
+N5,112,どの Noun (dono Noun),grammar_ja_JLPT_N5_0001.json
+N5,113,どれでも～ (dore demo～),grammar_ja_JLPT_N5_0001.json
+N5,114,どんな Noun (donna),grammar_ja_JLPT_N5_0001.json
+N5,115,なに～ (nani~),grammar_ja_JLPT_N5_0001.json
+N5,116,なにか～ (nanika～),grammar_ja_JLPT_N5_0001.json
+N5,117,なにも～ないです (nani mo~nai desu),grammar_ja_JLPT_N5_0001.json
+N5,118,なにも～ません (nanimo~masen),grammar_ja_JLPT_N5_0001.json
+N5,119,なん～ (nan~),grammar_ja_JLPT_N5_0001.json
+N5,120,なんで～ (nande～),grammar_ja_JLPT_N5_0001.json
+N5,121,なんでも～ (nandemo～),grammar_ja_JLPT_N5_0001.json
+N5,122,～なんと 言いますか。 (〜nan to iimasu ka.),grammar_ja_JLPT_N5_0001.json
+N5,123,～に あげます (〜 ni agemasu),grammar_ja_JLPT_N5_0001.json
+N5,124,～に もらいます (〜ni moraimasu),grammar_ja_JLPT_N5_0001.json
+N5,125,～の (〜no),grammar_ja_JLPT_N5_0001.json
+N5,126,～はたいへんです (〜wa taihen desu),grammar_ja_JLPT_N5_0001.json
+N5,127,ほとんど〜 (hotondo〜),grammar_ja_JLPT_N5_0001.json
+N5,128,まあまあ～ (maa maa～),grammar_ja_JLPT_N5_0001.json
+N5,129,まだ〜 (mada〜),grammar_ja_JLPT_N5_0001.json
+N5,130,まだ〜ないです (mada 〜 nai desu),grammar_ja_JLPT_N5_0001.json
+N5,131,まだ～ません (mada ~masen),grammar_ja_JLPT_N5_0001.json
+N5,132,もう～ (mou～),grammar_ja_JLPT_N5_0001.json
+N5,133,もうすぐ〜 (mou sugu~),grammar_ja_JLPT_N5_0001.json
+N5,134,もっと〜 (motto〜),grammar_ja_JLPT_N5_0001.json
+N5,135,よく～ (yoku ~),grammar_ja_JLPT_N5_0001.json
+N5,136,～（場所）に～があります (〜basho ni 〜 ga arimasu),grammar_ja_JLPT_N5_0001.json
+N4,1,A とか B とか,grammar_ja_JLPT_N4_0001.json
+N4,2,A は B ほど～ありません (A wa B hodo ～ arimasen),grammar_ja_JLPT_N4_0001.json
+N4,3,A は B ほど～ない (A wa B hodo ~ nai),grammar_ja_JLPT_N4_0001.json
+N4,4,A より B のほうが〜 (A yori B no hou ga 〜),grammar_ja_JLPT_N4_0001.json
+N4,5,い-Adjective く する/なる (i-Adjective kusuru/naru),grammar_ja_JLPT_N4_0001.json
+N4,6,な-adjective に する/なる,grammar_ja_JLPT_N4_0001.json
+N4,7,Noun しか～ない (Noun shika~nai),grammar_ja_JLPT_N4_0001.json
+N4,8,Noun に する (Noun ni suru),grammar_ja_JLPT_N4_0001.json
+N4,9,Noun に なる (Noun ni naru),grammar_ja_JLPT_N4_0001.json
+N4,10,のために (no tame ni),grammar_ja_JLPT_N4_0001.json
+N4,11,Noun の 間に (〜no aida ni),grammar_ja_JLPT_N4_0001.json
+N4,12,Noun ばかり (〜bakari),grammar_ja_JLPT_N4_0001.json
+N4,13,Noun を あげる (Noun wo ageru),grammar_ja_JLPT_N4_0001.json
+N4,14,Nounをいただく (Noun wo itadaku),grammar_ja_JLPT_N4_0001.json
+N4,15,Nounをくださる,grammar_ja_JLPT_N4_0001.json
+N4,16,Noun を くれる (Noun wo kureru),grammar_ja_JLPT_N4_0001.json
+N4,17,Noun を さしあげる (Noun wo sashiageru),grammar_ja_JLPT_N4_0001.json
+N4,18,Noun もらう (Noun wo morau),grammar_ja_JLPT_N4_0001.json
+N4,19,Noun + 中 (Noun + ちゅう),grammar_ja_JLPT_N4_0001.json
+N4,20,Verb させられる (Verb-saserareru),grammar_ja_JLPT_N4_0001.json
+N4,21,Verb させる (Verb-saseru),grammar_ja_JLPT_N4_0001.json
+N4,22,Verb た ことがある (Verb ta koto ga aru),grammar_ja_JLPT_N4_0001.json
+N4,23,Verb た ときに (Verb た ときに),grammar_ja_JLPT_N4_0001.json
+N4,24,Verb た ところ (Verb ta tokoro),grammar_ja_JLPT_N4_0001.json
+N4,25,Verb たほうがいい (〜ta hou ga ii),grammar_ja_JLPT_N4_0001.json
+N4,26,Verb ために (tame ni),grammar_ja_JLPT_N4_0001.json
+N4,27,Verb つもり (〜tsumori),grammar_ja_JLPT_N4_0001.json
+N4,28,Verb てあげる (Verb te ageru),grammar_ja_JLPT_N4_0001.json
+N4,29,Verb て ある (Verb-te aru),grammar_ja_JLPT_N4_0001.json
+N4,30,Verb て いく (Verb-te iku),grammar_ja_JLPT_N4_0001.json
+N4,31,Verb ていただきたい (te itadakitai),grammar_ja_JLPT_N4_0001.json
+N4,32,Verb ていただく (〜te itadaku),grammar_ja_JLPT_N4_0001.json
+N4,33,Verb て いただけませんか (Verb te itadakemasen ka),grammar_ja_JLPT_N4_0001.json
+N4,34,Verb て いる (Verb-te iru),grammar_ja_JLPT_N4_0001.json
+N4,35,Verb て いる ところ (Verb te iru tokoro),grammar_ja_JLPT_N4_0001.json
+N4,36,Verb ている間に (te iru aida ni),grammar_ja_JLPT_N4_0001.json
+N4,37,Verb ておく (〜te oku),grammar_ja_JLPT_N4_0001.json
+N4,38,Verb て くださいませんか (Verb-te kudasaimasen ka),grammar_ja_JLPT_N4_0001.json
+N4,39,Verb て くださる (Verb-te kudasaru),grammar_ja_JLPT_N4_0001.json
+N4,40,Verb て くる (Verb te kuru),grammar_ja_JLPT_N4_0001.json
+N4,41,Verb てくれませんか (〜te kuremasen ka),grammar_ja_JLPT_N4_0001.json
+N4,42,Verb て くれる (Verb-te kureru),grammar_ja_JLPT_N4_0001.json
+N4,43,Verb て + さしあげる (Verb TE sashiageru),grammar_ja_JLPT_N4_0001.json
+N4,44,Verb てしまう (〜te shimau),grammar_ja_JLPT_N4_0001.json
+N4,45,Verb て ほしい (Verb-te hoshii),grammar_ja_JLPT_N4_0001.json
+N4,46,Verb てみる (〜te miru),grammar_ja_JLPT_N4_0001.json
+N4,47,Verb てもらいたい (～te moraitai),grammar_ja_JLPT_N4_0001.json
+N4,48,Verb て もらう (Verb-te morau),grammar_ja_JLPT_N4_0001.json
+N4,49,Verb てもらえませんか (～te moraemasen ka),grammar_ja_JLPT_N4_0001.json
+N4,50,Verb ない ことがある (Verb-nai koto ga aru),grammar_ja_JLPT_N4_0001.json
+N4,51,Verb ない + ことにする (Verb nai koto ni suru),grammar_ja_JLPT_N4_0001.json
+N4,52,Verb ない ことになる (Verb nai koto ni naru),grammar_ja_JLPT_N4_0001.json
+N4,53,Verb ないほうがいい (Verb nai hou ga ii),grammar_ja_JLPT_N4_0001.json
+N4,54,Verb ながら (〜nagara),grammar_ja_JLPT_N4_0001.json
+N4,55,Verb なさい (〜nasai),grammar_ja_JLPT_N4_0001.json
+N4,56,Verb にくい (〜nikui),grammar_ja_JLPT_N4_0001.json
+N4,57,Verb やすい (〜yasui),grammar_ja_JLPT_N4_0001.json
+N4,58,Verb ようと思う (Verb-you to omou),grammar_ja_JLPT_N4_0001.json
+N4,59,Verb ように (〜you ni),grammar_ja_JLPT_N4_0001.json
+N4,60,Verb ようにする (Verb ~you ni suru),grammar_ja_JLPT_N4_0001.json
+N4,61,Verb ようになる (〜you ni naru),grammar_ja_JLPT_N4_0001.json
+N4,62,Verb ように言う (Verb-you ni iu),grammar_ja_JLPT_N4_0001.json
+N4,63,Verb られる (〜rareru),grammar_ja_JLPT_N4_0001.json
+N4,64,Verb る ことがある (〜ru koto ga aru),grammar_ja_JLPT_N4_0001.json
+N4,65,Verb ることができる (〜ru koto ga dekiru),grammar_ja_JLPT_N4_0001.json
+N4,66,Verb ることにする (〜ru koto ni suru),grammar_ja_JLPT_N4_0001.json
+N4,67,Verb る ことになる (〜ru koto ni naru),grammar_ja_JLPT_N4_0001.json
+N4,68,Verb るときに (〜ru toki ni),grammar_ja_JLPT_N4_0001.json
+N4,69,Verb る ところ (Verb-ru tokoro),grammar_ja_JLPT_N4_0001.json
+N4,70,Verb 出す (~dasu),grammar_ja_JLPT_N4_0001.json
+N4,71,Verb 方 (〜hou),grammar_ja_JLPT_N4_0001.json
+N4,72,Verb 終わる (〜owaru),grammar_ja_JLPT_N4_0001.json
+N4,73,"Verb + 続ける (つづける, tsuzukeru)",grammar_ja_JLPT_N4_0001.json
+N4,74,～かしら (〜kashira),grammar_ja_JLPT_N4_0001.json
+N4,75,～かどうか (〜ka dou ka),grammar_ja_JLPT_N4_0001.json
+N4,76,～かなあ (〜kanaa),grammar_ja_JLPT_N4_0001.json
+N4,77,～かもしれない (〜kamoshirenai),grammar_ja_JLPT_N4_0001.json
+N4,78,～から (〜kara),grammar_ja_JLPT_N4_0001.json
+N4,79,～けれど (〜keredo),grammar_ja_JLPT_N4_0001.json
+N4,80,～させてください (〜sasete kudasai),grammar_ja_JLPT_N4_0001.json
+N4,81,"～し、～し、～ (〜shi, 〜shi, 〜)",grammar_ja_JLPT_N4_0001.json
+N4,82,～すぎる (〜sugiru),grammar_ja_JLPT_N4_0001.json
+N4,83,～ずつ (〜zutsu),grammar_ja_JLPT_N4_0001.json
+N4,84,～そうだ (〜sou da),grammar_ja_JLPT_N4_0001.json
+N4,85,そんな (sonna) + Noun,grammar_ja_JLPT_N4_0001.json
+N4,86,そんなに～ (sonna ni〜),grammar_ja_JLPT_N4_0001.json
+N4,87,～たらいい (〜tara ii),grammar_ja_JLPT_N4_0001.json
+N4,88,～たら いかがですか (〜tara ikaga desu ka),grammar_ja_JLPT_N4_0001.json
+N4,89,～たら どうですか (〜tara doudesuka),grammar_ja_JLPT_N4_0001.json
+N4,90,～たり～たり (〜tari 〜tari),grammar_ja_JLPT_N4_0001.json
+N4,91,～だろう (〜darou),grammar_ja_JLPT_N4_0001.json
+N4,92,～っていう (〜tte iu),grammar_ja_JLPT_N4_0001.json
+N4,93,～で (〜de),grammar_ja_JLPT_N4_0001.json
+N4,94,～でしょう (〜deshou),grammar_ja_JLPT_N4_0001.json
+N4,95,～てはいけない (〜te wa ikenai),grammar_ja_JLPT_N4_0001.json
+N4,96,～てもいい (〜temo ii),grammar_ja_JLPT_N4_0001.json
+N4,97,～ても/でも (〜te mo/demo),grammar_ja_JLPT_N4_0001.json
+N4,98,～といい (〜to ii),grammar_ja_JLPT_N4_0001.json
+N4,99,～という (〜to iu) Noun,grammar_ja_JLPT_N4_0001.json
+N4,100,どういう Noun (dou iu Noun),grammar_ja_JLPT_N4_0001.json
+N4,101,～と思う (〜to omou),grammar_ja_JLPT_N4_0001.json
+N4,102,～という (〜to iu),grammar_ja_JLPT_N4_0001.json
+N4,103,～ないといけない (〜nai to ikenai),grammar_ja_JLPT_N4_0001.json
+N4,104,～なきゃいけない (〜nakya ikenai),grammar_ja_JLPT_N4_0001.json
+N4,105,～なくちゃいけない (〜naku cha ikenai),grammar_ja_JLPT_N4_0001.json
+N4,106,～なくてはいけない (〜nakute wa ikenai),grammar_ja_JLPT_N4_0001.json
+N4,107,～なくてもいい (〜nakutemo ii),grammar_ja_JLPT_N4_0001.json
+N4,108,～なければ ならない (〜nakereba naranai),grammar_ja_JLPT_N4_0001.json
+N4,109,～に (〜ni),grammar_ja_JLPT_N4_0001.json
+N4,110,～ので (〜node),grammar_ja_JLPT_N4_0001.json
+N4,111,～のです (〜no desu),grammar_ja_JLPT_N4_0001.json
+N4,112,～のに (〜no ni),grammar_ja_JLPT_N4_0001.json
+N4,113,～ばいい (〜ba ii),grammar_ja_JLPT_N4_0001.json
+N4,114,～まで (〜made),grammar_ja_JLPT_N4_0001.json
+N4,115,～までに (〜made ni),grammar_ja_JLPT_N4_0001.json
+N4,116,～まま (〜mama),grammar_ja_JLPT_N4_0001.json
+N4,117,～みたいだ (〜mitai da),grammar_ja_JLPT_N4_0001.json
+N4,118,～も (〜mo),grammar_ja_JLPT_N4_0001.json
+N4,119,～ようだ (〜you da),grammar_ja_JLPT_N4_0001.json
+N4,120,～んです (〜n desu),grammar_ja_JLPT_N4_0001.json
+N4,121,文A。そのうえ 文B。,grammar_ja_JLPT_N4_0001.json
+N4,122,文A。それで 文B (Bun A. Sorede Bun B),grammar_ja_JLPT_N4_0001.json
+N4,123,文A。それに 文B (Bun A. Soreni Bun B),grammar_ja_JLPT_N4_0001.json
+N4,124,文A。だから 文B (Bun A. Dakara Bun B),grammar_ja_JLPT_N4_0001.json
+N3,1,A その上 B (A sono ue B),grammar_ja_JLPT_N3_0001.json
+N3,2,～うちに (〜uchi ni),grammar_ja_JLPT_N3_0001.json
+N3,3,～うとした (〜uto shita),grammar_ja_JLPT_N3_0001.json
+N3,4,～おかげで (〜okagede),grammar_ja_JLPT_N3_0001.json
+N3,5,～かけ (〜kake),grammar_ja_JLPT_N3_0001.json
+N3,6,～かなあ (〜kanaa),grammar_ja_JLPT_N3_0001.json
+N3,7,～ないで (〜naide),grammar_ja_JLPT_N3_0001.json
+N3,8,～から～にかけて (〜kara 〜ni kakete),grammar_ja_JLPT_N3_0001.json
+N3,9,～かわりに (〜kawari ni),grammar_ja_JLPT_N3_0001.json
+N3,10,～きり (〜kiri),grammar_ja_JLPT_N3_0001.json
+N3,11,～くせに (〜kuse ni),grammar_ja_JLPT_N3_0001.json
+N3,12,～くらい (〜kurai),grammar_ja_JLPT_N3_0001.json
+N3,13,～くらい～は～ない (〜kurai 〜wa 〜nai),grammar_ja_JLPT_N3_0001.json
+N3,14,～こそ (〜koso),grammar_ja_JLPT_N3_0001.json
+N3,15,～こと (〜koto),grammar_ja_JLPT_N3_0001.json
+N3,16,～ことだ (〜koto da),grammar_ja_JLPT_N3_0001.json
+N3,17,～ことにしている (〜koto ni shite iru),grammar_ja_JLPT_N3_0001.json
+N3,18,～ことになっている (〜koto ni natte iru),grammar_ja_JLPT_N3_0001.json
+N3,19,～ことは…が (～koto wa... ga),grammar_ja_JLPT_N3_0001.json
+N3,20,～ことはない (〜koto wa nai),grammar_ja_JLPT_N3_0001.json
+N3,21,～さ (〜sa),grammar_ja_JLPT_N3_0001.json
+N3,22,～さえ (～sae),grammar_ja_JLPT_N3_0001.json
+N3,23,～しかない (〜shika nai),grammar_ja_JLPT_N3_0001.json
+N3,24,すこしも〜ない (sukoshimo~nai),grammar_ja_JLPT_N3_0001.json
+N3,25,～ずに (〜zu ni),grammar_ja_JLPT_N3_0001.json
+N3,26,～せいで (〜sei de),grammar_ja_JLPT_N3_0001.json
+N3,27,～せてください (〜sete kudasai),grammar_ja_JLPT_N3_0001.json
+N3,28,～そのために (〜sono tame ni),grammar_ja_JLPT_N3_0001.json
+N3,29,～その結果 (〜sono kekka),grammar_ja_JLPT_N3_0001.json
+N3,30,～それと～ (〜sore to〜),grammar_ja_JLPT_N3_0001.json
+N3,31,～？それとも～？ (～? sore tomo ～?),grammar_ja_JLPT_N3_0001.json
+N3,32,～だけしか (～dake shika),grammar_ja_JLPT_N3_0001.json
+N3,33,だけど (dakedo),grammar_ja_JLPT_N3_0001.json
+N3,34,～たて (～tate),grammar_ja_JLPT_N3_0001.json
+N3,35,～たとえ～ても (〜tatoe〜temo),grammar_ja_JLPT_N3_0001.json
+N3,36,～たところ (〜ta tokoro),grammar_ja_JLPT_N3_0001.json
+N3,37,～たとたん (〜ta totan),grammar_ja_JLPT_N3_0001.json
+N3,38,～たびに (〜tabi ni),grammar_ja_JLPT_N3_0001.json
+N3,39,～だものだ (〜da mono da),grammar_ja_JLPT_N3_0001.json
+N3,40,～ちゃった (〜chatta),grammar_ja_JLPT_N3_0001.json
+N3,41,～ついでに (〜tsuide ni),grammar_ja_JLPT_N3_0001.json
+N3,42,～っけ？ (〜kke?),grammar_ja_JLPT_N3_0001.json
+N3,43,～っぱい (〜ppai),grammar_ja_JLPT_N3_0001.json
+N3,44,～っぱなし (〜ppanashi),grammar_ja_JLPT_N3_0001.json
+N3,45,～つまり (〜tsumari),grammar_ja_JLPT_N3_0001.json
+N3,46,～つもりでした (〜tsumori deshita),grammar_ja_JLPT_N3_0001.json
+N3,47,～てくれと (〜te kureto),grammar_ja_JLPT_N3_0001.json
+N3,48,～てごらん (〜te goran),grammar_ja_JLPT_N3_0001.json
+N3,49,ですから～ (desu kara),grammar_ja_JLPT_N3_0001.json
+N3,50,～てはじめて (〜te hajimete),grammar_ja_JLPT_N3_0001.json
+N3,51,～てほしい (〜te hoshii),grammar_ja_JLPT_N3_0001.json
+N3,52,～ても (〜temo),grammar_ja_JLPT_N3_0001.json
+N3,53,～といいなあ (〜to ii naa),grammar_ja_JLPT_N3_0001.json
+N3,54,～という (〜to iu),grammar_ja_JLPT_N3_0001.json
+N3,55,～ということだ (〜to iu koto da),grammar_ja_JLPT_N3_0001.json
+N3,56,～というと (〜to iu to),grammar_ja_JLPT_N3_0001.json
+N3,57,～というの～ (〜to iu no〜),grammar_ja_JLPT_N3_0001.json
+N3,58,～というのは (〜to iu no wa),grammar_ja_JLPT_N3_0001.json
+N3,59,～というより (〜to iu yori),grammar_ja_JLPT_N3_0001.json
+N3,60,～といっても (〜to ittemo),grammar_ja_JLPT_N3_0001.json
+N3,61,～とおり (〜toori),grammar_ja_JLPT_N3_0001.json
+N3,62,～とく (〜toku),grammar_ja_JLPT_N3_0001.json
+N3,63,～ところが (〜tokoro ga),grammar_ja_JLPT_N3_0001.json
+N3,64,～ところだった (〜tokoro datta),grammar_ja_JLPT_N3_0001.json
+N3,65,ところで (tokorode),grammar_ja_JLPT_N3_0001.json
+N3,66,～としたら (〜to shitara),grammar_ja_JLPT_N3_0001.json
+N3,67,～として (〜to shite),grammar_ja_JLPT_N3_0001.json
+N3,68,～どんなに～ことか (〜donna ni〜koto ka),grammar_ja_JLPT_N3_0001.json
+N3,69,どんなに～ても (donna ni ~ temo),grammar_ja_JLPT_N3_0001.json
+N3,70,～ないことはない (〜nai koto wa nai),grammar_ja_JLPT_N3_0001.json
+N3,71,～ないと (〜nai to),grammar_ja_JLPT_N3_0001.json
+N3,72,～なぜなら (〜nazenara),grammar_ja_JLPT_N3_0001.json
+N3,73,～など (〜nado),grammar_ja_JLPT_N3_0001.json
+N3,74,～なんか (〜nanka),grammar_ja_JLPT_N3_0001.json
+N3,75,～において (〜ni oite),grammar_ja_JLPT_N3_0001.json
+N3,76,～にかわって (〜ni kawatte),grammar_ja_JLPT_N3_0001.json
+N3,77,～にしては (〜ni shite wa),grammar_ja_JLPT_N3_0001.json
+N3,78,～にしても (〜ni shitemo),grammar_ja_JLPT_N3_0001.json
+N3,79,～について (〜ni tsuite),grammar_ja_JLPT_N3_0001.json
+N3,80,～にとって (〜ni totte),grammar_ja_JLPT_N3_0001.json
+N3,81,～によって (〜ni yotte),grammar_ja_JLPT_N3_0001.json
+N3,82,～によれば (〜ni yoreba),grammar_ja_JLPT_N3_0001.json
+N3,83,～に対して (～ni taishite),grammar_ja_JLPT_N3_0001.json
+N3,84,～に比べて (〜ni kurabete),grammar_ja_JLPT_N3_0001.json
+N3,85,～に関して (〜ni kanshite),grammar_ja_JLPT_N3_0001.json
+N3,86,～の～ (〜no 〜),grammar_ja_JLPT_N3_0001.json
+N3,87,～ばかり (〜bakari),grammar_ja_JLPT_N3_0001.json
+N3,88,～ばかりか (〜bakarika) ～も (mo),grammar_ja_JLPT_N3_0001.json
+N3,89,～はずだ (〜hazu da),grammar_ja_JLPT_N3_0001.json
+N3,90,～ば～のに (〜ba 〜noni),grammar_ja_JLPT_N3_0001.json
+N3,91,～ば～ほど (〜ba 〜hodo),grammar_ja_JLPT_N3_0001.json
+N3,92,～はもちろん～も (〜wa mochiron 〜mo),grammar_ja_JLPT_N3_0001.json
+N3,93,～ばよかった (〜ba yokatta),grammar_ja_JLPT_N3_0001.json
+N3,94,～ふりをする (〜furi wo suru),grammar_ja_JLPT_N3_0001.json
+N3,95,～べきだ (〜beki da),grammar_ja_JLPT_N3_0001.json
+N3,96,～ほど～ (〜hodo〜),grammar_ja_JLPT_N3_0001.json
+N3,97,～ますように (〜masu you ni),grammar_ja_JLPT_N3_0001.json
+N3,98,まったく～ない (mattaku ~nai),grammar_ja_JLPT_N3_0001.json
+N3,99,～まで (〜made),grammar_ja_JLPT_N3_0001.json
+N3,100,～まま (〜mama),grammar_ja_JLPT_N3_0001.json
+N3,101,まるで～よう (maru de ~ you),grammar_ja_JLPT_N3_0001.json
+N3,102,～てみる (〜te miru),grammar_ja_JLPT_N3_0001.json
+N3,103,～みたいだ (〜mitai da),grammar_ja_JLPT_N3_0001.json
+N3,104,～めったに～ない (〜metta ni 〜nai),grammar_ja_JLPT_N3_0001.json
+N3,105,～めったにない (〜metta ni nai),grammar_ja_JLPT_N3_0001.json
+N3,106,もしかすると〜かもしれない (moshikasuru to 〜kamoshirenai),grammar_ja_JLPT_N3_0001.json
+N3,107,もし～たなら (moshi ~ tanara),grammar_ja_JLPT_N3_0001.json
+N3,108,もし～ても (moshi ~ temo),grammar_ja_JLPT_N3_0001.json
+N3,109,もしも～なら (moshimo ~ nara),grammar_ja_JLPT_N3_0001.json
+N3,110,～ようとしない (〜you to shinai),grammar_ja_JLPT_N3_0001.json
+N3,111,～ようと思う (〜you to omou),grammar_ja_JLPT_N3_0001.json
+N3,112,～ように (〜you ni),grammar_ja_JLPT_N3_0001.json
+N3,113,～ように (〜you ni),grammar_ja_JLPT_N3_0001.json
+N3,114,～ように (〜you ni),grammar_ja_JLPT_N3_0001.json
+N3,115,～ようにしましょう (〜you ni shimashou),grammar_ja_JLPT_N3_0001.json
+N3,116,～ようになった (〜you ni natta),grammar_ja_JLPT_N3_0001.json
+N3,117,～ように言う (〜you ni iu),grammar_ja_JLPT_N3_0001.json
+N3,118,～らしい (〜rashii),grammar_ja_JLPT_N3_0001.json
+N3,119,～られた (〜rareta),grammar_ja_JLPT_N3_0001.json
+N3,120,～ている (〜te iru),grammar_ja_JLPT_N3_0001.json
+N3,121,～わけがない (〜wake ga nai),grammar_ja_JLPT_N3_0001.json
+N3,122,～わけだ (〜wake da),grammar_ja_JLPT_N3_0001.json
+N3,123,～わけではない (〜wake dewa nai),grammar_ja_JLPT_N3_0001.json
+N3,124,～わけにはいかない (〜wake ni wa ikanai),grammar_ja_JLPT_N3_0001.json
+N3,125,～わりには (〜wari ni wa),grammar_ja_JLPT_N3_0001.json
+N3,126,～んだって (〜n datte),grammar_ja_JLPT_N3_0001.json
+N3,127,～んだもん (〜nda mon),grammar_ja_JLPT_N3_0001.json
+N3,128,～上げる (〜ageru),grammar_ja_JLPT_N3_0001.json
+N3,129,～切れない (～kirenai),grammar_ja_JLPT_N3_0001.json
+N3,130,必ずしも～とは限らない (kanarazushimo ～ towa kagiranai),grammar_ja_JLPT_N3_0001.json
+N3,131,～最中に (～saichuu ni),grammar_ja_JLPT_N3_0001.json
+N3,132,決して～ない (kesshite ~ nai),grammar_ja_JLPT_N3_0001.json
+N2,1,A あるいは B (A aruiwa B),grammar_ja_JLPT_N2_0001.json
+N2,2,A。おまけに B。(~omake ni),grammar_ja_JLPT_N2_0001.json
+N2,3,A。さて B。(A. Sate B.),grammar_ja_JLPT_N2_0001.json
+N2,4,A。しかも B。(A. Shikamo B.),grammar_ja_JLPT_N2_0001.json
+N2,5,A。したがって B。(A. Shitagatte B.),grammar_ja_JLPT_N2_0001.json
+N2,6,A すなわち B。 (A sunawachi B),grammar_ja_JLPT_N2_0001.json
+N2,7,A。すると B。(~suruto),grammar_ja_JLPT_N2_0001.json
+N2,8,A。そういえば B。(~souieba),grammar_ja_JLPT_N2_0001.json
+N2,9,A。そこで B。(~sokode),grammar_ja_JLPT_N2_0001.json
+N2,10,A。それがB。(~sorega),grammar_ja_JLPT_N2_0001.json
+N2,11,A。それで B。 (~sore de),grammar_ja_JLPT_N2_0001.json
+N2,12,A。それでも B。(~sore demo),grammar_ja_JLPT_N2_0001.json
+N2,13,A。それなのに B。(~sorenanoni),grammar_ja_JLPT_N2_0001.json
+N2,14,A。それなら B。(A. Sore nara B.),grammar_ja_JLPT_N2_0001.json
+N2,15,A それはそうと B。 (A Sore wa sou to B),grammar_ja_JLPT_N2_0001.json
+N2,16,A。だが B。(~daga),grammar_ja_JLPT_N2_0001.json
+N2,17,A。ただB。(~tada),grammar_ja_JLPT_N2_0001.json
+N2,18,A。ただしB。 (A. Tadashi B),grammar_ja_JLPT_N2_0001.json
+N2,19,A。だって B。(Datte~),grammar_ja_JLPT_N2_0001.json
+N2,20,A。ちなみに B。(A. Chinamini B.),grammar_ja_JLPT_N2_0001.json
+N2,21,A。ということは B。 (A. To iu koto wa B.),grammar_ja_JLPT_N2_0001.json
+N2,22,A。というのは B。(Toiu no wa~),grammar_ja_JLPT_N2_0001.json
+N2,23,A。なおB。(A. Nao B.),grammar_ja_JLPT_N2_0001.json
+N2,24,A。もっとも B。(Motto mo ~),grammar_ja_JLPT_N2_0001.json
+N2,25,A。要するに B。(A. Yousuru ni B.),grammar_ja_JLPT_N2_0001.json
+N2,26,Noun につき (〜ni tsuki),grammar_ja_JLPT_N2_0001.json
+N2,27,Noun にて (Noun nite),grammar_ja_JLPT_N2_0001.json
+N2,28,Noun の ことだから (Noun no koto dakara),grammar_ja_JLPT_N2_0001.json
+N2,29,Noun を はじめ (Noun wo hajime),grammar_ja_JLPT_N2_0001.json
+N2,30,Noun を はじめとして (Noun wo hajime to shite),grammar_ja_JLPT_N2_0001.json
+N2,31,Noun を はじめとする Noun (Noun o hajime to suru Noun),grammar_ja_JLPT_N2_0001.json
+N2,32,Noun を めぐって (Noun wo megutte),grammar_ja_JLPT_N2_0001.json
+N2,33,Noun を めぐる Noun (Noun o meguru Noun),grammar_ja_JLPT_N2_0001.json
+N2,34,Noun を もとに (Noun o moto ni),grammar_ja_JLPT_N2_0001.json
+N2,35,Noun を もとにして (Noun wo moto ni shite),grammar_ja_JLPT_N2_0001.json
+N2,36,Verb ことなく (~kotonaku),grammar_ja_JLPT_N2_0001.json
+N2,37,Verb ないことには Verb ない (~nai koto ni wa ~ nai),grammar_ja_JLPT_N2_0001.json
+N2,38,～あげく (~ageku),grammar_ja_JLPT_N2_0001.json
+N2,39,～あまり (〜amari),grammar_ja_JLPT_N2_0001.json
+N2,40,～うちに (〜uchi ni),grammar_ja_JLPT_N2_0001.json
+N2,41,～がい (〜gai),grammar_ja_JLPT_N2_0001.json
+N2,42,～かいがあって (〜kaiga atte),grammar_ja_JLPT_N2_0001.json
+N2,43,～かいもなく (〜kai mo naku),grammar_ja_JLPT_N2_0001.json
+N2,44,～かける (〜kakeru),grammar_ja_JLPT_N2_0001.json
+N2,45,～がち (〜gachi),grammar_ja_JLPT_N2_0001.json
+N2,46,～か～ないかのうちに (〜ka〜naika no uchi ni),grammar_ja_JLPT_N2_0001.json
+N2,47,～かねない (〜kane nai),grammar_ja_JLPT_N2_0001.json
+N2,48,～かねる (〜kaneru),grammar_ja_JLPT_N2_0001.json
+N2,49,～かのようだ (〜ka no you da),grammar_ja_JLPT_N2_0001.json
+N2,50,～か～まいか (〜ka 〜maika),grammar_ja_JLPT_N2_0001.json
+N2,51,～からこそ (〜kara koso),grammar_ja_JLPT_N2_0001.json
+N2,52,〜からして (〜kara shite),grammar_ja_JLPT_N2_0001.json
+N2,53,～からすると (〜kara suru to),grammar_ja_JLPT_N2_0001.json
+N2,54,～からといって (〜kara to itte),grammar_ja_JLPT_N2_0001.json
+N2,55,～から～にかけて (〜kara 〜ni kakete),grammar_ja_JLPT_N2_0001.json
+N2,56,～からには (〜kara niwa),grammar_ja_JLPT_N2_0001.json
+N2,57,～から見ると (〜kara miru to),grammar_ja_JLPT_N2_0001.json
+N2,58,～から言うと (〜kara iuto),grammar_ja_JLPT_N2_0001.json
+N2,59,～くせに (〜kuse ni),grammar_ja_JLPT_N2_0001.json
+N2,60,～ことから (〜koto kara),grammar_ja_JLPT_N2_0001.json
+N2,61,～ことに (〜koto ni),grammar_ja_JLPT_N2_0001.json
+N2,62,～ことになっている (〜koto ni natte iru),grammar_ja_JLPT_N2_0001.json
+N2,63,～さえ～ば (〜sae ~ba),grammar_ja_JLPT_N2_0001.json
+N2,64,～ざるを得ない (〜zaru wo enai),grammar_ja_JLPT_N2_0001.json
+N2,65,～ずにはいられない (〜zu ni wa irarenai),grammar_ja_JLPT_N2_0001.json
+N2,66,～そうにない (〜sou ni nai),grammar_ja_JLPT_N2_0001.json
+N2,67,～たかと思ったら (〜ta ka to omottara),grammar_ja_JLPT_N2_0001.json
+N2,68,～たきり (〜takiri),grammar_ja_JLPT_N2_0001.json
+N2,69,～だけあって (〜dake atte),grammar_ja_JLPT_N2_0001.json
+N2,70,～だけましだ (〜dake mashi da),grammar_ja_JLPT_N2_0001.json
+N2,71,～たところ (〜ta tokoro),grammar_ja_JLPT_N2_0001.json
+N2,72,～たとたん (〜ta totan),grammar_ja_JLPT_N2_0001.json
+N2,73,～だらけ (〜darake),grammar_ja_JLPT_N2_0001.json
+N2,74,～っこない (〜kkonai),grammar_ja_JLPT_N2_0001.json
+N2,75,～つつ (〜tsutsu),grammar_ja_JLPT_N2_0001.json
+N2,76,～つつある (〜tsutsu aru),grammar_ja_JLPT_N2_0001.json
+N2,77,～っぱなし (〜ppanashi),grammar_ja_JLPT_N2_0001.json
+N2,78,～っぽい (〜ppoi),grammar_ja_JLPT_N2_0001.json
+N2,79,～ていられない (〜te irarenai),grammar_ja_JLPT_N2_0001.json
+N2,80,～てかなわない (〜te kanawanai),grammar_ja_JLPT_N2_0001.json
+N2,81,～てからでないと (〜te kara denai to),grammar_ja_JLPT_N2_0001.json
+N2,82,～てこそ (〜te koso),grammar_ja_JLPT_N2_0001.json
+N2,83,～でしょうがない (〜deshou ga nai),grammar_ja_JLPT_N2_0001.json
+N2,84,～でたまらない (〜de tamaranai),grammar_ja_JLPT_N2_0001.json
+N2,85,～でならない (〜de naranai),grammar_ja_JLPT_N2_0001.json
+N2,86,～でばかりはいられない (〜de bakari wa irarenai),grammar_ja_JLPT_N2_0001.json
+N2,87,～ではないか (〜de wa nai ka),grammar_ja_JLPT_N2_0001.json
+N2,88,～てはならない (〜te wa naranai),grammar_ja_JLPT_N2_0001.json
+N2,89,～てまで (〜te made),grammar_ja_JLPT_N2_0001.json
+N2,90,～て当然だ (〜te tōzen da),grammar_ja_JLPT_N2_0001.json
+N2,91,～というものだ (〜to iu mono da),grammar_ja_JLPT_N2_0001.json
+N2,92,どうにか～ないものか (dō ni ka ~ nai mono ka),grammar_ja_JLPT_N2_0001.json
+N2,93,～とおり (〜toori),grammar_ja_JLPT_N2_0001.json
+N2,94,～とか (〜to ka),grammar_ja_JLPT_N2_0001.json
+N2,95,～ところ (〜tokoro),grammar_ja_JLPT_N2_0001.json
+N2,96,～どころか (〜dokoro ka),grammar_ja_JLPT_N2_0001.json
+N2,97,～どころではない (〜dokoro de wa nai),grammar_ja_JLPT_N2_0001.json
+N2,98,～としたら (〜to shitara),grammar_ja_JLPT_N2_0001.json
+N2,99,～としても (〜to shite mo),grammar_ja_JLPT_N2_0001.json
+N2,100,～と～ともに (〜to 〜tomoni),grammar_ja_JLPT_N2_0001.json
+N2,101,～とは限らない (〜to wa kagiranai),grammar_ja_JLPT_N2_0001.json
+N2,102,～ないことはない (〜nai koto wa nai),grammar_ja_JLPT_N2_0001.json
+N2,103,～ないこともない (〜nai koto mo nai),grammar_ja_JLPT_N2_0001.json
+N2,104,～ないではいられない (〜nai de wa irarenai),grammar_ja_JLPT_N2_0001.json
+N2,105,～ながら (〜nagara),grammar_ja_JLPT_N2_0001.json
+N2,106,～にあたり (〜ni atari),grammar_ja_JLPT_N2_0001.json
+N2,107,～において (〜ni oite),grammar_ja_JLPT_N2_0001.json
+N2,108,～にかかわらず (〜ni kakawarazu),grammar_ja_JLPT_N2_0001.json
+N2,109,～にかけては (〜ni kakete wa),grammar_ja_JLPT_N2_0001.json
+N2,110,～にしたがって (〜ni shitagatte),grammar_ja_JLPT_N2_0001.json
+N2,111,～にしたら (〜ni shitara),grammar_ja_JLPT_N2_0001.json
+N2,112,～にしろ～にしろ (〜ni shiro 〜ni shiro),grammar_ja_JLPT_N2_0001.json
+N2,113,～につけ～につけ (〜ni tsuke 〜ni tsuke),grammar_ja_JLPT_N2_0001.json
+N2,114,～につれて (〜ni tsurete),grammar_ja_JLPT_N2_0001.json
+N2,115,～にともなって (〜ni tomonatte),grammar_ja_JLPT_N2_0001.json
+N2,116,～にほかならない (〜ni hoka naranai),grammar_ja_JLPT_N2_0001.json
+N2,117,～にもかかわらず (〜ni mo kakawarazu),grammar_ja_JLPT_N2_0001.json
+N2,118,～により (〜ni yori),grammar_ja_JLPT_N2_0001.json
+N2,119,～にわたって (〜ni watatte),grammar_ja_JLPT_N2_0001.json
+N2,120,～に先立ち (〜ni sakidachi),grammar_ja_JLPT_N2_0001.json
+N2,121,～に反して (〜ni hanshite),grammar_ja_JLPT_N2_0001.json
+N2,122,～に基づいて (〜ni motozuite),grammar_ja_JLPT_N2_0001.json
+N2,123,～に対して (〜ni taishite),grammar_ja_JLPT_N2_0001.json
+N2,124,～に応えて (〜ni kotaete),grammar_ja_JLPT_N2_0001.json
+N2,125,～に応じて (〜ni oujite),grammar_ja_JLPT_N2_0001.json
+N2,126,～に決まっている (〜ni kimatte iru),grammar_ja_JLPT_N2_0001.json
+N2,127,～に沿って (〜ni sotte),grammar_ja_JLPT_N2_0001.json
+N2,128,～に過ぎない (〜ni suginai),grammar_ja_JLPT_N2_0001.json
+N2,129,～に関わって (〜ni kakawatte),grammar_ja_JLPT_N2_0001.json
+N2,130,～に限り (〜ni kagiri),grammar_ja_JLPT_N2_0001.json
+N2,131,～に際して (〜ni saishite),grammar_ja_JLPT_N2_0001.json
+N2,132,～ねばならない (〜neba naranai),grammar_ja_JLPT_N2_0001.json
+N2,133,～のみならず～も (〜nomi narazu 〜mo),grammar_ja_JLPT_N2_0001.json
+N2,134,～のももっともだ (〜no mo mottomo da),grammar_ja_JLPT_N2_0001.json
+N2,135,〜の上では (〜no ue de wa),grammar_ja_JLPT_N2_0001.json
+N2,136,～の下で (〜no shita de),grammar_ja_JLPT_N2_0001.json
+N2,137,～ばかりか〜も (〜bakari ka 〜 mo),grammar_ja_JLPT_N2_0001.json
+N2,138,～ばかりだ (〜bakari da),grammar_ja_JLPT_N2_0001.json
+N2,139,～ばかりに (〜bakari ni),grammar_ja_JLPT_N2_0001.json
+N2,140,～ば～というものでもない (〜ba 〜to iu mono demo nai),grammar_ja_JLPT_N2_0001.json
+N2,141,～はともかく～は (〜wa tomokaku 〜wa),grammar_ja_JLPT_N2_0001.json
+N2,142,～はまだしも (〜wa mada shimo),grammar_ja_JLPT_N2_0001.json
+N2,143,～はもとより (〜wa moto yori),grammar_ja_JLPT_N2_0001.json
+N2,144,～は抜きにして (〜wa nuki ni shite),grammar_ja_JLPT_N2_0001.json
+N2,145,～べきではない (〜beki dewa nai),grammar_ja_JLPT_N2_0001.json
+N2,146,～まい (〜mai),grammar_ja_JLPT_N2_0001.json
+N2,147,～まで～て (〜made 〜te),grammar_ja_JLPT_N2_0001.json
+N2,148,～ままに (〜mama ni),grammar_ja_JLPT_N2_0001.json
+N2,149,～もかまわず (〜mo kamawazu),grammar_ja_JLPT_N2_0001.json
+N2,150,～ものか (〜mono ka),grammar_ja_JLPT_N2_0001.json
+N2,151,～ものがある (〜mono ga aru),grammar_ja_JLPT_N2_0001.json
+N2,152,～ものだ (〜mono da),grammar_ja_JLPT_N2_0001.json
+N2,153,～ものだから (〜mono dakara),grammar_ja_JLPT_N2_0001.json
+N2,154,～ものではない (〜mono dewa nai),grammar_ja_JLPT_N2_0001.json
+N2,155,～ものなら (〜mono nara),grammar_ja_JLPT_N2_0001.json
+N2,156,～ものの、～ (〜mono no、～),grammar_ja_JLPT_N2_0001.json
+N2,157,～も～ば～も～ (〜mo〜ba〜mo〜),grammar_ja_JLPT_N2_0001.json
+N2,158,～も同然だ (〜mo douzen da),grammar_ja_JLPT_N2_0001.json
+N2,159,～やら～やら (〜yara〜yara),grammar_ja_JLPT_N2_0001.json
+N2,160,～ようがない (〜you ga nai),grammar_ja_JLPT_N2_0001.json
+N2,161,～よりほかない (〜yori hoka nai),grammar_ja_JLPT_N2_0001.json
+N2,162,～わけがない (〜wake ga nai),grammar_ja_JLPT_N2_0001.json
+N2,163,～わけだ (〜wake da),grammar_ja_JLPT_N2_0001.json
+N2,164,～わけではない (〜wake dewa nai),grammar_ja_JLPT_N2_0001.json
+N2,165,～わけにはいかない (〜wake ni wa ikanai),grammar_ja_JLPT_N2_0001.json
+N2,166,～をきっかけに (〜wo kikkake ni),grammar_ja_JLPT_N2_0001.json
+N2,167,～を～として (〜wo〜toshite),grammar_ja_JLPT_N2_0001.json
+N2,168,～を中心に (〜wo chuushin ni),grammar_ja_JLPT_N2_0001.json
+N2,169,～を問わず (〜wo towazu),grammar_ja_JLPT_N2_0001.json
+N2,170,～を込めて (〜wo komete),grammar_ja_JLPT_N2_0001.json
+N2,171,～を通じて (〜wo tsuujite),grammar_ja_JLPT_N2_0001.json
+N2,172,～を頼りに (〜wo tayori ni),grammar_ja_JLPT_N2_0001.json
+N2,173,～一方 (〜ippou),grammar_ja_JLPT_N2_0001.json
+N2,174,～一方だ (〜ippou da),grammar_ja_JLPT_N2_0001.json
+N2,175,～上で (〜ue de),grammar_ja_JLPT_N2_0001.json
+N2,176,～上に (〜ue ni),grammar_ja_JLPT_N2_0001.json
+N2,177,～上は (～ue wa),grammar_ja_JLPT_N2_0001.json
+N2,178,～以上 (〜ijou),grammar_ja_JLPT_N2_0001.json
+N2,179,～以来 (〜irai),grammar_ja_JLPT_N2_0001.json
+N2,180,～切る (〜kiru),grammar_ja_JLPT_N2_0001.json
+N2,181,～反面 (〜hanmen),grammar_ja_JLPT_N2_0001.json
+N2,182,～向け (〜muke),grammar_ja_JLPT_N2_0001.json
+N2,183,～恐れがある (〜osore ga aru),grammar_ja_JLPT_N2_0001.json
+N2,184,～折には (〜ori ni wa),grammar_ja_JLPT_N2_0001.json
+N2,185,～末 (～sue),grammar_ja_JLPT_N2_0001.json
+N2,186,～次第 (〜shidai),grammar_ja_JLPT_N2_0001.json
+N2,187,～次第で (〜shidai de),grammar_ja_JLPT_N2_0001.json
+N2,188,～次第です (〜shidai desu),grammar_ja_JLPT_N2_0001.json
+N2,189,～気味 (〜gimi),grammar_ja_JLPT_N2_0001.json
+N2,190,～限り (〜kagiri),grammar_ja_JLPT_N2_0001.json
+N2,191,～際に (〜sai ni),grammar_ja_JLPT_N2_0001.json
+N1,1,A うが B うが (A uga B uga),grammar_ja_JLPT_N1_0001.json
+N1,2,A うと B うと (A uto B uto),grammar_ja_JLPT_N1_0001.json
+N1,3,A かたわら B (A katawara B),grammar_ja_JLPT_N1_0001.json
+N1,4,A かれ B かれ (A kare B kare),grammar_ja_JLPT_N1_0001.json
+N1,5,A だの B だの (A dano B dano),grammar_ja_JLPT_N1_0001.json
+N1,6,A であれ B であれ (A deare B deare),grammar_ja_JLPT_N1_0001.json
+N1,7,A というか B というか (A to iu ka B to iu ka),grammar_ja_JLPT_N1_0001.json
+N1,8,A とも B とも (A tomo B tomo),grammar_ja_JLPT_N1_0001.json
+N1,9,A にしろ B にしろ (A nishiro B nishiro),grammar_ja_JLPT_N1_0001.json
+N1,10,A にせよ B にせよ (A ni seyo B ni seyo),grammar_ja_JLPT_N1_0001.json
+N1,11,A につけ B につけ (A ni tsuke B ni tsuke),grammar_ja_JLPT_N1_0001.json
+N1,12,A のやら B のやら (A no yara B no yara),grammar_ja_JLPT_N1_0001.json
+N1,13,"Noun1 が Noun1 なら、 Noun2 も Noun2 だ (A ga A nara, B mo B da)",grammar_ja_JLPT_N1_0001.json
+N1,14,"Noun1 も Noun1 なら、Noun2 も Noun2 だ (A mo A nara, B mo B da)",grammar_ja_JLPT_N1_0001.json
+N1,15,Noun + あっての + Noun (A atte no B),grammar_ja_JLPT_N1_0001.json
+N1,16,Noun かたがた (Noun kata gata),grammar_ja_JLPT_N1_0001.json
+N1,17,Noun がてら (Noun gatera),grammar_ja_JLPT_N1_0001.json
+N1,18,Noun からある (〜kara aru),grammar_ja_JLPT_N1_0001.json
+N1,19,Noun からする (Noun kara suru),grammar_ja_JLPT_N1_0001.json
+N1,20,Noun からの (~kara no),grammar_ja_JLPT_N1_0001.json
+N1,21,Noun から言わせれば (~kara iwasereba),grammar_ja_JLPT_N1_0001.json
+N1,22,Noun + ぐるみ (〜gurumi),grammar_ja_JLPT_N1_0001.json
+N1,23,Noun こそあれ (~koso are),grammar_ja_JLPT_N1_0001.json
+N1,24,Noun こそ～が (~koso~ga),grammar_ja_JLPT_N1_0001.json
+N1,25,Noun こそすれ (~koso sure),grammar_ja_JLPT_N1_0001.json
+N1,26,Noun ごとき / Noun ごとく (〜gotoki/〜gotoku),grammar_ja_JLPT_N1_0001.json
+N1,27,Noun じゃあるまいし (~ja aru mai shi),grammar_ja_JLPT_N1_0001.json
+N1,28,Noun ずくめ (~zukume),grammar_ja_JLPT_N1_0001.json
+N1,29,Noun だけではすまない (Noun dake dewa sumanai),grammar_ja_JLPT_N1_0001.json
+N1,30,Noun たりとも～ない (~tari tomo ~nai),grammar_ja_JLPT_N1_0001.json
+N1,31,Noun たる Noun (~taru~),grammar_ja_JLPT_N1_0001.json
+N1,32,Noun ですら (~desura),grammar_ja_JLPT_N1_0001.json
+N1,33,Noun でなくてなんだろう (〜de nakute nandarou),grammar_ja_JLPT_N1_0001.json
+N1,34,Noun ではあるまいし (~dewa aru maishi),grammar_ja_JLPT_N1_0001.json
+N1,35,Noun と Noun を兼ねて (Noun to Noun o kanete),grammar_ja_JLPT_N1_0001.json
+N1,36,Noun といい Noun といい (〜to ii〜to ii),grammar_ja_JLPT_N1_0001.json
+N1,37,Noun という Noun (~to iu~),grammar_ja_JLPT_N1_0001.json
+N1,38,Noun というところだ (Noun to iu tokoro da),grammar_ja_JLPT_N1_0001.json
+N1,39,Noun + というもの (~ to iu mono),grammar_ja_JLPT_N1_0001.json
+N1,40,Noun といったところだ (Noun to itta tokoro da),grammar_ja_JLPT_N1_0001.json
+N1,41,Noun といわず Noun といわず (A to iwazu B to iwazu),grammar_ja_JLPT_N1_0001.json
+N1,42,Noun + ときたら (〜tokitara),grammar_ja_JLPT_N1_0001.json
+N1,43,Noun とは比べものにならない (~to wa kurabemono ni naranai),grammar_ja_JLPT_N1_0001.json
+N1,44,Noun + ともあろう + Noun (~tomoarou~),grammar_ja_JLPT_N1_0001.json
+N1,45,Noun ともなると (〜to mo naru to),grammar_ja_JLPT_N1_0001.json
+N1,46,Noun ともなれば (〜to mo nareba),grammar_ja_JLPT_N1_0001.json
+N1,47,Noun と相まって (~ to aimatte),grammar_ja_JLPT_N1_0001.json
+N1,48,Noun なくして～はない (Noun nakushite ~ wa nai),grammar_ja_JLPT_N1_0001.json
+N1,49,Noun なしでは～ない (Noun nashi de wa ~nai),grammar_ja_JLPT_N1_0001.json
+N1,50,Noun なしには～ない (Noun nashi ni wa ~nai),grammar_ja_JLPT_N1_0001.json
+N1,51,Noun ならいざ知らず (~nara izashirazu),grammar_ja_JLPT_N1_0001.json
+N1,52,Noun + ならでは (~nara de wa),grammar_ja_JLPT_N1_0001.json
+N1,53,Noun なり Noun なり (A nari B nari),grammar_ja_JLPT_N1_0001.json
+N1,54,Noun なりとも (~nari tomo),grammar_ja_JLPT_N1_0001.json
+N1,55,Noun に Noun を重ねて (A ni B wo kasanete),grammar_ja_JLPT_N1_0001.json
+N1,56,Noun にあっては (Noun ni atte ha),grammar_ja_JLPT_N1_0001.json
+N1,57,Noun にあるまじき Noun (Noun ni aru majiki Noun),grammar_ja_JLPT_N1_0001.json
+N1,58,Noun にして (Noun ni shite),grammar_ja_JLPT_N1_0001.json
+N1,59,Noun にして初めて (Noun nishite hajimete),grammar_ja_JLPT_N1_0001.json
+N1,60,Noun にすら (〜ni sura),grammar_ja_JLPT_N1_0001.json
+N1,61,Noun にとどまらず～も (~ ni todomarazu ~ mo),grammar_ja_JLPT_N1_0001.json
+N1,62,Noun にひきかえ Noun は (~ni hikikae ~ wa),grammar_ja_JLPT_N1_0001.json
+N1,63,Noun にもまして (〜ni mo mashite),grammar_ja_JLPT_N1_0001.json
+N1,64,Noun によらず (～ni yorazu),grammar_ja_JLPT_N1_0001.json
+N1,65,Noun に先駆けて (〜ni saki gakete),grammar_ja_JLPT_N1_0001.json
+N1,66,Noun に即した Noun (A ni sokushita B),grammar_ja_JLPT_N1_0001.json
+N1,67,Noun に即して Verb (〜ni soku shite ~),grammar_ja_JLPT_N1_0001.json
+N1,68,Noun に言わせれば (Noun ni iwasereba),grammar_ja_JLPT_N1_0001.json
+N1,69,Noun に限ったことではない (〜ni kagitta koto dewa nai),grammar_ja_JLPT_N1_0001.json
+N1,70,Noun に限ったことでもない (~ni kagitta koto demo nai),grammar_ja_JLPT_N1_0001.json
+N1,71,Noun に限る (~ni kagiru),grammar_ja_JLPT_N1_0001.json
+N1,72,Noun ぬいた Noun (A nuita B),grammar_ja_JLPT_N1_0001.json
+N1,73,Noun + ぬいて（~nuite),grammar_ja_JLPT_N1_0001.json
+N1,74, ～ぬく (~nuku),grammar_ja_JLPT_N1_0001.json
+N1,75,Noun+のいかんだ (Noun no ikan da),grammar_ja_JLPT_N1_0001.json
+N1,76,Noun のいかんでは (Noun no ikan de wa),grammar_ja_JLPT_N1_0001.json
+N1,77,Noun のいかんにかかわらず (Noun no ikan ni kakawarazu),grammar_ja_JLPT_N1_0001.json
+N1,78,Noun のいかんによっては (Noun no ikan ni yotte wa),grammar_ja_JLPT_N1_0001.json
+N1,79,Noun のいかんによらず (~ no ikan ni yorazu),grammar_ja_JLPT_N1_0001.json
+N1,80,Noun のごとき Noun (A no gotoki B),grammar_ja_JLPT_N1_0001.json
+N1,81,Noun のことだから (〜no koto dakara),grammar_ja_JLPT_N1_0001.json
+N1,82,Noun の 嫌いがある (Noun no kirai ga aru),grammar_ja_JLPT_N1_0001.json
+N1,83,Noun の手前 (~no temae),grammar_ja_JLPT_N1_0001.json
+N1,84,Noun の極み (〜no kiwami),grammar_ja_JLPT_N1_0001.json
+N1,85,Noun の 至り (~no itari),grammar_ja_JLPT_N1_0001.json
+N1,86,Noun はいざ知らず (~ wa iza shirazu),grammar_ja_JLPT_N1_0001.json
+N1,87,Noun はおろか～すら (Noun wa oroka ～sura),grammar_ja_JLPT_N1_0001.json
+N1,88,Noun はおろか～まで (~wa oroka ~made),grammar_ja_JLPT_N1_0001.json
+N1,89,Noun はおろか～も (Noun wa oroka ～ mo),grammar_ja_JLPT_N1_0001.json
+N1,90,Noun はさておき (~ wa sateoki),grammar_ja_JLPT_N1_0001.json
+N1,91,Noun + はどうであれ (~ wa dou de are),grammar_ja_JLPT_N1_0001.json
+N1,92,Noun まみれ (~mamire),grammar_ja_JLPT_N1_0001.json
+N1,93,Noun もさることながら Noun も (A mo saru koto nagara B mo),grammar_ja_JLPT_N1_0001.json
+N1,94,Noun も兼ねて (~mo kanete),grammar_ja_JLPT_N1_0001.json
+N1,95,Noun も相まって (~mo aimatte),grammar_ja_JLPT_N1_0001.json
+N1,96,Noun を おいて他に Verb ない (〜wo oite hoka ni〜nai),grammar_ja_JLPT_N1_0001.json
+N1,97,Noun をもって (~wo motte),grammar_ja_JLPT_N1_0001.json
+N1,98,Noun をものともせずに (Noun wo mono tomo sezu ni),grammar_ja_JLPT_N1_0001.json
+N1,99,Noun をよそに (~wo yoso ni),grammar_ja_JLPT_N1_0001.json
+N1,100,Noun を余儀なくされる (Noun wo yogi naku sareru),grammar_ja_JLPT_N1_0001.json
+N1,101,Noun を前提として (Noun wo zentei toshite),grammar_ja_JLPT_N1_0001.json
+N1,102,Noun を前提にして (Noun wo zentei ni shite),grammar_ja_JLPT_N1_0001.json
+N1,103,Noun を境にして (Noun wo sakai ni shite),grammar_ja_JLPT_N1_0001.json
+N1,104,Noun を機にして (~wo ki ni shite),grammar_ja_JLPT_N1_0001.json
+N1,105,Noun を皮切りに / を皮切りにして (Noun wo kawakiri ni / wo kawakiri ni shite),grammar_ja_JLPT_N1_0001.json
+N1,106,Noun を皮切りにして (Noun wo kawakiri ni shite),grammar_ja_JLPT_N1_0001.json
+N1,107,Noun を禁じ得ない (〜wo kinjienai),grammar_ja_JLPT_N1_0001.json
+N1,108,Noun を経て (〜wo hete),grammar_ja_JLPT_N1_0001.json
+N1,109,Noun を踏まえて (〜wo fumaete),grammar_ja_JLPT_N1_0001.json
+N1,110,Noun を限りに (Noun wo kagiri ni),grammar_ja_JLPT_N1_0001.json
+N1,111,Noun 並み (~nami),grammar_ja_JLPT_N1_0001.json
+N1,112,Noun + 前提で (Noun + zentei de),grammar_ja_JLPT_N1_0001.json
+N1,113,Verbる / Noun(である) + 限り(は) (kagiri (wa)),grammar_ja_JLPT_N1_0001.json
+N1,114,Verb がてら (~ gatera),grammar_ja_JLPT_N1_0001.json
+N1,115,Verb こそすれ (~koso sure),grammar_ja_JLPT_N1_0001.json
+N1,116,Verb させられる (~saserareru),grammar_ja_JLPT_N1_0001.json
+N1,117,Verb ざるを得ない (~ zaru wo enai),grammar_ja_JLPT_N1_0001.json
+N1,118,Verb ずじまい (~zu jimai),grammar_ja_JLPT_N1_0001.json
+N1,119,Verb ずとも (〜zu tomo),grammar_ja_JLPT_N1_0001.json
+N1,120,Verb ずにはおかない (~zuni wa okanai),grammar_ja_JLPT_N1_0001.json
+N1,121,Verb ずにはすまない (Verb zuni wa sumanai),grammar_ja_JLPT_N1_0001.json
+N1,122,Verb そうにない (Verb sou ni nai),grammar_ja_JLPT_N1_0001.json
+N1,123,Verb そうもない (〜sou mo nai),grammar_ja_JLPT_N1_0001.json
+N1,124,Verb そばから (〜soba kara),grammar_ja_JLPT_N1_0001.json
+N1,125,Verb たが最後 (〜ta ga saigo),grammar_ja_JLPT_N1_0001.json
+N1,126,Verb たことにしてください (~ ta koto ni shite kudasai),grammar_ja_JLPT_N1_0001.json
+N1,127,Verb たら Verb たで (~ tara ~ tade),grammar_ja_JLPT_N1_0001.json
+N1,128,Verb たら きりがない (Verb tara kiri ga nai),grammar_ja_JLPT_N1_0001.json
+N1,129,Verb たら最後 (〜tara saigo),grammar_ja_JLPT_N1_0001.json
+N1,130,Verb つ Verb つ (Verb tsu Verb tsu),grammar_ja_JLPT_N1_0001.json
+N1,131,Verb てからというもの (Verb te kara to iu mono),grammar_ja_JLPT_N1_0001.json
+N1,132,Verb てこそ (Verb te koso),grammar_ja_JLPT_N1_0001.json
+N1,133,Verb ては (～te wa),grammar_ja_JLPT_N1_0001.json
+N1,134,Verb ては Verb (~ te wa ~),grammar_ja_JLPT_N1_0001.json
+N1,135,Verb てまでも (~ temademo),grammar_ja_JLPT_N1_0001.json
+N1,136,Verb てみせる (Verb te miseru),grammar_ja_JLPT_N1_0001.json
+N1,137,Verb てやまない (Verb te yamanai),grammar_ja_JLPT_N1_0001.json
+N1,138,Verb ないではおかない (~ nai de wa okanai),grammar_ja_JLPT_N1_0001.json
+N1,139,Verb ないではすまない (Verb nai dewa sumanai),grammar_ja_JLPT_N1_0001.json
+N1,140,Verb ないまでも (Verb nai made mo),grammar_ja_JLPT_N1_0001.json
+N1,141,Verb ないものだろうか (Verb nai mono darou ka),grammar_ja_JLPT_N1_0001.json
+N1,142,Verb ないものでもない (Verb nai mono demo nai),grammar_ja_JLPT_N1_0001.json
+N1,143,Verb の ない Noun (~ no nai ~),grammar_ja_JLPT_N1_0001.json
+N1,144,Verb ば きりがない (〜ba kiri ga nai),grammar_ja_JLPT_N1_0001.json
+N1,145,Verb もしないで (~ mo shinai de),grammar_ja_JLPT_N1_0001.json
+N1,146,Verb やしない (~ yashinai),grammar_ja_JLPT_N1_0001.json
+N1,147,Verb よう (~ you / ~ you ni),grammar_ja_JLPT_N1_0001.json
+N1,148,Verb ようか Verbるまいか (Verb you ka Verb ru mai ka),grammar_ja_JLPT_N1_0001.json
+N1,149,Verb ようが Verb るまいが (Verb you ga Verb ru mai ga),grammar_ja_JLPT_N1_0001.json
+N1,150,Verb ようがない (〜you ga nai),grammar_ja_JLPT_N1_0001.json
+N1,151,Verb ようと Verbる まいと (Verb you to Verb ru mai to),grammar_ja_JLPT_N1_0001.json
+N1,152,Verb ようにも (〜you ni mo),grammar_ja_JLPT_N1_0001.json
+N1,153,Verb ようにも Verb れない (〜you ni mo 〜renai),grammar_ja_JLPT_N1_0001.json
+N1,154,Verb ようもない (~you mo nai),grammar_ja_JLPT_N1_0001.json
+N1,155,Verbる がままに (〜ga mama ni),grammar_ja_JLPT_N1_0001.json
+N1,156,Verbる が早いか (verb-ru ga hayai ka),grammar_ja_JLPT_N1_0001.json
+N1,157,Verbる くらいなら (〜ru kurai nara),grammar_ja_JLPT_N1_0001.json
+N1,158,Verbる こと なし に (Verb-ru koto nashi ni),grammar_ja_JLPT_N1_0001.json
+N1,159,Verbる ことのないように (Verb-ru koto no nai you ni),grammar_ja_JLPT_N1_0001.json
+N1,160,Verbる ときりがない (verb-ru to kiri ga nai),grammar_ja_JLPT_N1_0001.json
+N1,161,Verbる ともなく Verb (Verb-ru tomonaku Verb),grammar_ja_JLPT_N1_0001.json
+N1,162,Verbる ともなしに Verb (Verb-ru tomonashi ni Verb),grammar_ja_JLPT_N1_0001.json
+N1,163,Verbる なり (Verb-ru nari),grammar_ja_JLPT_N1_0001.json
+N1,164,Verbる にとどまらず～も (Verb-ru ni todomarazu ~ mo),grammar_ja_JLPT_N1_0001.json
+N1,165,Verbる にはあたらない (Verb-ru ni wa ataranai),grammar_ja_JLPT_N1_0001.json
+N1,166,Verbる にも (Verb-ru ni mo),grammar_ja_JLPT_N1_0001.json
+N1,167,Verbる にも Verb れない (Verb-ru ni mo Verb-re nai),grammar_ja_JLPT_N1_0001.json
+N1,168,Verbる べからざる Noun (Verb-ru bekara zaru Noun),grammar_ja_JLPT_N1_0001.json
+N1,169,Verbる べからず (〜ru bekara zu),grammar_ja_JLPT_N1_0001.json
+N1,170,Verbる べく (Verb-ru beku),grammar_ja_JLPT_N1_0001.json
+N1,171,Verbる べくもない (Verb-ru beku mo nai),grammar_ja_JLPT_N1_0001.json
+N1,172,Verbる までもない (〜ru made mo nai),grammar_ja_JLPT_N1_0001.json
+N1,173,Verbる ものとする (〜ru mono to suru),grammar_ja_JLPT_N1_0001.json
+N1,174,Verbる や否や (Verb-ru ya ina ya),grammar_ja_JLPT_N1_0001.json
+N1,175,Verbる 始末だ (〜ru shimatsu da),grammar_ja_JLPT_N1_0001.json
+N1,176,Verbる 嫌いがある (～ru kirai ga aru),grammar_ja_JLPT_N1_0001.json
+N1,177,いつまで～のやら (itsumade ~ no yara),grammar_ja_JLPT_N1_0001.json
+N1,178,～が Verb られる (〜ga Verb rareru),grammar_ja_JLPT_N1_0001.json
+N1,179,～かと思いきや (〜ka to omoikiya),grammar_ja_JLPT_N1_0001.json
+N1,180,～がゆえに (～ga yue ni),grammar_ja_JLPT_N1_0001.json
+N1,181,～がゆえの Noun (〜ga yue no Noun),grammar_ja_JLPT_N1_0001.json
+N1,182,～から Noun に 至る まで (〜kara 〜ni itaru made),grammar_ja_JLPT_N1_0001.json
+N1,183,～ごとく (〜gotoku),grammar_ja_JLPT_N1_0001.json
+N1,184,～こととて (〜koto tote),grammar_ja_JLPT_N1_0001.json
+N1,185,～ずにすんだ (〜zuni sunda),grammar_ja_JLPT_N1_0001.json
+N1,186,～だろうとなかろうと (〜darou to nakarou to),grammar_ja_JLPT_N1_0001.json
+N1,187,～つもりだ (〜tsumori da),grammar_ja_JLPT_N1_0001.json
+N1,188,～つもりで (〜tsumori de),grammar_ja_JLPT_N1_0001.json
+N1,189,～ではすまない (〜dewa sumanai),grammar_ja_JLPT_N1_0001.json
+N1,190,～とあって (〜to atte),grammar_ja_JLPT_N1_0001.json
+N1,191,～とあれば (〜to areba),grammar_ja_JLPT_N1_0001.json
+N1,192,～といえども (〜to iedomo),grammar_ja_JLPT_N1_0001.json
+N1,193,～といったらありはしない (〜to ittara ari wa shinai),grammar_ja_JLPT_N1_0001.json
+N1,194,～といったらありゃしない (〜to ittara arya shinai),grammar_ja_JLPT_N1_0001.json
+N1,195,～といったらない (〜to ittara nai),grammar_ja_JLPT_N1_0001.json
+N1,196,～ときている (〜to kite iru),grammar_ja_JLPT_N1_0001.json
+N1,197,～ところを (〜tokoro wo),grammar_ja_JLPT_N1_0001.json
+N1,198,～とされる (〜to sareru),grammar_ja_JLPT_N1_0001.json
+N1,199,～としたところで (〜to shita tokoro de),grammar_ja_JLPT_N1_0001.json
+N1,200,～とすると (〜to suru to),grammar_ja_JLPT_N1_0001.json
+N1,201,～とすれば (～to sureba),grammar_ja_JLPT_N1_0001.json
+N1,202,～となったら (〜to nattara),grammar_ja_JLPT_N1_0001.json
+N1,203,～となると (〜to naru to),grammar_ja_JLPT_N1_0001.json
+N1,204,～となれば (〜to nareba),grammar_ja_JLPT_N1_0001.json
+N1,205,～とのことだ (〜to no koto da),grammar_ja_JLPT_N1_0001.json
+N1,206,～とはいえ (～to wa ie),grammar_ja_JLPT_N1_0001.json
+N1,207,～とみえて (〜to miete),grammar_ja_JLPT_N1_0001.json
+N1,208,～とみられる (～to mirareru),grammar_ja_JLPT_N1_0001.json
+N1,209,～とみると (〜to miru to),grammar_ja_JLPT_N1_0001.json
+N1,210,どんなに～うが (donna ni ～ u ga),grammar_ja_JLPT_N1_0001.json
+N1,211,～と言わんばかりに (〜to iwan bakari ni),grammar_ja_JLPT_N1_0001.json
+N1,212,～と言わんばかりの Noun (～to iwan bakari no Noun),grammar_ja_JLPT_N1_0001.json
+N1,213,～ながらに (～nagara ni),grammar_ja_JLPT_N1_0001.json
+N1,214,～ながらの Noun (〜nagara no Noun),grammar_ja_JLPT_N1_0001.json
+N1,215,～ながらも (〜nagara mo),grammar_ja_JLPT_N1_0001.json
+N1,216,～なくはない (〜naku wa nai),grammar_ja_JLPT_N1_0001.json
+N1,217,～なくもない (〜naku mo nai),grammar_ja_JLPT_N1_0001.json
+N1,218,～なら～なりに,grammar_ja_JLPT_N1_0001.json
+N1,219,～には及ばない (〜ni wa oyobanai),grammar_ja_JLPT_N1_0001.json
+N1,220,～に堪えない (～ni taenai),grammar_ja_JLPT_N1_0001.json
+N1,221,～に堪える (～ni taeru),grammar_ja_JLPT_N1_0001.json
+N1,222,～に耐える (～ni taeru),grammar_ja_JLPT_N1_0001.json
+N1,223,～に至った (〜ni itatta),grammar_ja_JLPT_N1_0001.json
+N1,224,～に越したことはない (〜ni koshita koto wa nai),grammar_ja_JLPT_N1_0001.json
+N1,225,～に難くない (～ni katakunai),grammar_ja_JLPT_N1_0001.json
+N1,226,～のは Noun ぐらいのものだ (〜no wa Noun gurai no mono da),grammar_ja_JLPT_N1_0001.json
+N1,227,～ば～ものを (～ba～mono o),grammar_ja_JLPT_N1_0001.json
+N1,228,～びた (～bita),grammar_ja_JLPT_N1_0001.json
+N1,229,～びる (〜biru),grammar_ja_JLPT_N1_0001.json
+N1,230,～ぶった (～butta),grammar_ja_JLPT_N1_0001.json
+N1,231,～ぶって (〜butte),grammar_ja_JLPT_N1_0001.json
+N1,232,～ぶり (〜buri),grammar_ja_JLPT_N1_0001.json
+N1,233,～ぶる (〜buru),grammar_ja_JLPT_N1_0001.json
+N1,234,～までだ (～made da),grammar_ja_JLPT_N1_0001.json
+N1,235,～もなんでもない (〜mo nandemonai),grammar_ja_JLPT_N1_0001.json
+N1,236,～ものとして (～mono to shite),grammar_ja_JLPT_N1_0001.json
+N1,237,～んがために (〜n ga tame ni),grammar_ja_JLPT_N1_0001.json
+N1,238,～んばかりに (〜n bakari ni),grammar_ja_JLPT_N1_0001.json
+N1,239,～差し支えない (〜sashitsukaenai),grammar_ja_JLPT_N1_0001.json
+N1,240,～折に (〜ori ni),grammar_ja_JLPT_N1_0001.json
+N1,241,～極まりない (〜kiwamarinai),grammar_ja_JLPT_N1_0001.json
+N1,242,～極まる (〜kiwamaru),grammar_ja_JLPT_N1_0001.json
+N1,243,～足りない (～tarinai),grammar_ja_JLPT_N1_0001.json
+N1,244,～足る Noun (〜taru Noun),grammar_ja_JLPT_N1_0001.json
+N1,245,～限りだ (〜kagiri da),grammar_ja_JLPT_N1_0001.json

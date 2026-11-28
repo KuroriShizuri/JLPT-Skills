@@ -1,0 +1,290 @@
+[
+ {
+  "id": "n1-m2-ck-602",
+  "type": "tougou",
+  "scene": "温泉旅館で、おかみと、若い男の支配人、年配の男の料理長の三人が、夕食について話しています。",
+  "lines": [
+   [
+    "F",
+    "最近、海外からのお客様の口コミで、「夕食が多すぎて食べきれない」というのが目立つのよ。実際、下げてくるお膳を見ても、半分近く残っていることがあるし。品数を減らした軽めのコースも選べるようにしたらどうかしら。"
+   ],
+   [
+    "M1",
+    "でもおかみさん、残っているのは、何の料理か分からないから手をつけない、ということじゃないでしょうか。説明もないまま、見たことのない料理が次々に出てくるわけですから。料理の説明を英語で書いたカードを添えれば、ずいぶん違うと思いますよ。"
+   ],
+   [
+    "M2",
+    "いや、それがね、残ってくるのは天ぷらとか、最後のご飯とか、むしろ誰でも知ってるものばかりなんだよ。珍しいものは、かえって喜んで食べてくれてる。単純に量が多いんだと思うね。"
+   ],
+   [
+    "M1",
+    "そうですか……。じゃあ、それとは別に、肉や魚を召し上がらないお客様向けの献立を作るのはどうでしょう。問い合わせもたまにありますし。"
+   ],
+   [
+    "F",
+    "それは年に数件でしょう。その都度、料理長に相談すれば済む話よ。"
+   ],
+   [
+    "M2",
+    "うちのだしは鰹節でとってるからね。献立を一から作り替えるとなると、大ごとになるよ。"
+   ],
+   [
+    "M1",
+    "それなら、お部屋ではなく、一階の食堂でお出しして、お客様のペースで頼んでいただく形にすれば、食べたい分だけ……。"
+   ],
+   [
+    "F",
+    "うちは、お部屋でゆっくり召し上がっていただくのが売りなのよ。そこは変えたくないわ。"
+   ],
+   [
+    "M2",
+    "おかみさんが最初に言ってた話なら、こっちとしても助かるよ。人手も足りてないしね。料理を八つから五つに減らしたコースくらいなら、来週からでもできる。"
+   ],
+   [
+    "F",
+    "じゃあ、その分お値段も少し下げて、ご予約のときに選んでいただけるようにしましょう。"
+   ]
+  ],
+  "question": "旅館は、夕食をどうすることにしましたか。",
+  "spokenOptions": true,
+  "options": [
+   "品数を減らしたコースも選べるようにする",
+   "料理の説明を英語で書いたカードを添える",
+   "肉や魚を使わない献立を用意する",
+   "部屋ではなく食堂で出すようにする"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "温泉旅馆里，老板娘、年轻的男经理和年长的男主厨三个人在谈晚餐的事。",
+    "question": "旅馆决定晚餐怎么办？",
+    "lines": [
+     "最近海外客人的评价里，“晚饭太多吃不完”这种很显眼。实际上，看撤下来的餐盘，有时剩了将近一半。让客人也可以选减少菜品数量的清淡一点的套餐，怎么样？",
+     "可是老板娘，剩下来是不是因为不知道是什么菜才不动筷子呢？没有任何说明，没见过的菜一道接一道地上来。附上用英语写的菜品说明卡，我觉得会大不一样。",
+     "不，问题是剩下来的都是天妇罗啊、最后的米饭啊这些，反而是谁都认识的东西。少见的菜他们倒是吃得很高兴。我看就是量太多了。",
+     "是吗……。那另外，做一份给不吃肉和鱼的客人的菜单怎么样？偶尔也有人来问。",
+     "那一年也就几件吧。每次找主厨商量就行了。",
+     "我们的高汤是用鲣鱼干的。要从头改菜单，可是件大事。",
+     "那样的话，不在房间里，改在一楼的餐厅上菜，让客人按自己的节奏点，就能只吃想吃的量……。",
+     "我们旅馆的卖点就是在房间里慢慢享用。这一点我不想改。",
+     "老板娘一开始说的那个，对我们也有帮助。人手也不够。把菜从八道减到五道的套餐，下周就能做。",
+     "那就把价格也相应降一点，在预约的时候让客人选吧。"
+    ],
+    "options": [
+     "让客人也可以选减少菜品数量的套餐",
+     "附上用英语写的菜品说明卡",
+     "准备不用肉和鱼的菜单",
+     "不在房间里而在餐厅上菜"
+    ]
+   },
+   "en": {
+    "scene": "At a hot-spring inn, the landlady, the young male manager and the older male head chef are talking about dinner.",
+    "question": "What has the inn decided to do about dinner?",
+    "lines": [
+     "Lately, reviews from overseas guests often say 'dinner was too much to finish'. And looking at the trays that come back, sometimes nearly half is left. What if we let guests choose a lighter course with fewer dishes?",
+     "But surely, ma'am, the food's left because they don't know what it is and don't touch it? Unfamiliar dishes keep arriving one after another with no explanation. If we added cards explaining the dishes in English, I think it'd make a big difference.",
+     "No, the thing is, what comes back is the tempura or the rice at the end — things everyone knows. They actually enjoy the unusual dishes. I think it's simply too much food.",
+     "I see… Then, separately, what about a menu for guests who don't eat meat or fish? We get enquiries now and then.",
+     "That's a few cases a year, isn't it? We can just ask the chef each time.",
+     "Our stock is made with bonito flakes. Redoing the menu from scratch would be a big job.",
+     "In that case, if we served dinner in the dining room downstairs rather than in the rooms and let guests order at their own pace, they could eat just what they want…",
+     "Our selling point is that guests dine at leisure in their rooms. I don't want to change that.",
+     "What you suggested at first would help us in the kitchen too, ma'am. We're short-staffed as it is. A course cut from eight dishes to five — we could do that from next week.",
+     "Then let's lower the price a little to match, and let guests choose when they book."
+    ],
+    "options": [
+     "Let guests choose a course with fewer dishes",
+     "Add cards explaining the dishes in English",
+     "Prepare a menu without meat or fish",
+     "Serve dinner in the dining room instead of the rooms"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：主厨说：「料理を八つから五つに減らしたコースくらいなら、来週からでもできる。」老板娘说：「ご予約のときに選んでいただけるようにしましょう。」\n推理：经理以为剩菜是因为不认识菜，主厨指出剩的都是天妇罗、米饭等熟悉的东西，问题在量。素食菜单一年才几件，又要改高汤；餐厅上菜违背“在房间享用”的卖点。最后主厨支持老板娘最初的提议，减少菜品的套餐让客人预约时选择。\n容易错：说明卡的前提被主厨推翻；经理最后提的餐厅方案被老板娘拒绝。",
+   "en": "Evidence: The chef says: 「料理を八つから五つに減らしたコースくらいなら、来週からでもできる。」 The landlady says: 「ご予約のときに選んでいただけるようにしましょう。」\nReasoning: The manager thinks food is left because guests don't recognise it, but the chef points out that what's left is familiar — tempura and rice — so the problem is quantity. A vegetarian menu is needed only a few times a year and would mean changing the stock; dining-room service goes against the in-room selling point. Finally the chef backs the landlady's first idea: a course with fewer dishes, chosen at booking.\nTrap: the chef undercuts the reason for the cards; the manager's last idea, the dining room, is refused."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "剩的是谁都认识的菜，说明卡的前提不成立。",
+    "en": "The leftovers are familiar dishes, so cards miss the point."
+   },
+   {
+    "zh": "一年才几件，每次找主厨商量就行。",
+    "en": "Only a few cases a year; the chef can handle them one by one."
+   },
+   {
+    "zh": "老板娘说在房间享用是卖点，「そこは変えたくない」。",
+    "en": "In-room dining is the inn's selling point; she won't change it."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "not-possible"
+  ]
+ },
+ {
+  "id": "n1-m2-ck-603",
+  "type": "tougou",
+  "scene": "会社で、研修の担当者が社外研修について説明しています。それを聞いて、男の人と女の人が話しています。",
+  "lines": [
+   [
+    "F1",
+    "来月から始まる社外研修について、ご案内します。今年は四つのコースから一つを選んでいただきます。一つ目は「交渉の進め方」。二週続けて、土曜日に丸一日かけて、取引先との値段の交渉などを想定して、ロールプレイを中心に行います。二つ目は「人前で話す技術」。平日の夜七時から、全部で四回です。毎回、皆さんの話す様子を録画して、講師が一人ずつ講評します。三つ目は「データ分析の基礎」。オンラインの講座ですので、期間内であれば、いつでもご自分のペースで進められます。ただし、表計算ソフトの基本的な操作ができることが、受講の条件となります。四つ目は「英文ビジネスメール」。毎週水曜日、朝八時からの一時間で、三か月間続きます。最後に修了テストがあります。申し込みは今週の金曜日までです。"
+   ],
+   [
+    "M",
+    "俺、来月から海外の取引先の担当になるから、英語のメールのにしようかと思ってたんだけど。"
+   ],
+   [
+    "F2",
+    "いいんじゃない？ ぴったりじゃない。"
+   ],
+   [
+    "M",
+    "でもさ、前の担当の先輩が書いたメールが全部残ってて、それを手本にすれば、だいたい何とかなりそうなんだよ。それより気が重いのは、向こうの担当者が、値段の話になると一歩も引かない人だって聞いてることでね。"
+   ],
+   [
+    "F2",
+    "ああ、それは大変そう。"
+   ],
+   [
+    "M",
+    "人前で話すのも自信はないんだけど、平日の夜は子どもの保育園のお迎えがあるからなあ。週末なら妻に頼めるし……うん、決めた。"
+   ],
+   [
+    "F2",
+    "私はね、ずっと英語をやり直したいと思ってたの。でも水曜の朝は、母を病院に連れていく日なんだよね。"
+   ],
+   [
+    "M",
+    "そうか。人前で話すのは？"
+   ],
+   [
+    "F2",
+    "それは得意なほうだから、わざわざ習わなくても。来月から販売データをまとめる仕事が回ってくるから、本当はそれに役立つのを取りたいんだけど、あれ、条件があったでしょう。私、表計算、ほとんど使えないし……。"
+   ],
+   [
+    "M",
+    "え、先月、社内の講習、受けてなかった？ あれ、基本操作のコースだろ。"
+   ],
+   [
+    "F2",
+    "あ、そうだった。修了証ももらったんだ。じゃあ、迷うことないね。"
+   ]
+  ],
+  "options": [
+   "交渉の進め方",
+   "人前で話す技術",
+   "データ分析の基礎",
+   "英文ビジネスメール"
+  ],
+  "questions": [
+   {
+    "question": "質問1：男の人は、どのコースを選びますか。",
+    "answer": 0,
+    "why": {
+     "zh": "依据：男的说对方负责人「値段の話になると一歩も引かない」，又说「平日の夜は子どもの保育園のお迎えがある」「週末なら妻に頼めるし……うん、決めた。」\n推理：他没说出课程名。英文邮件有前任的邮件当范本，「何とかなりそう」；他真正担心的是谈价格，对应以“和客户谈价格”为内容的交涉课。演讲课在平日晚上，他要接孩子；交涉课在星期六，正好能托妻子，所以选交涉。\n容易错：一开始想选的英文邮件；演讲他也没自信，但时间不行。",
+     "en": "Evidence: The man says their contact 「値段の話になると一歩も引かない」, then 「平日の夜は子どもの保育園のお迎えがある」 and 「週末なら妻に頼めるし……うん、決めた。」\nReasoning: He never names the course. The email course he can manage with his predecessor's emails as models, 「何とかなりそう」; what really worries him is price talks, which matches the negotiation course built around negotiating prices with clients. The speaking course is on weekday evenings, when he collects his child; the negotiation course is on Saturdays, when his wife can help, so that's his choice.\nTrap: the email course he first considered; speaking, which he also lacks confidence in, but the timing rules it out."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "平日晚上要去保育园接孩子。",
+      "en": "Weekday evenings clash with collecting his child."
+     },
+     {
+      "zh": "他最发愁的是和寸步不让的对方谈价格，数据分析帮不上这个忙。",
+      "en": "What worries him most is haggling over prices with someone who won't give an inch; data analysis doesn't help with that."
+     },
+     {
+      "zh": "前任的邮件可以当范本，他说「何とかなりそう」。",
+      "en": "His predecessor's emails will serve as models."
+     }
+    ]
+   },
+   {
+    "question": "質問2：女の人は、どのコースを選びますか。",
+    "answer": 2,
+    "why": {
+     "zh": "依据：女的说想选对整理销售数据有用的课，但「あれ、条件があったでしょう」「表計算、ほとんど使えない」；被提醒上过基本操作的课后说：「じゃあ、迷うことないね。」\n推理：她也没说出课程名。有听课条件（会表格软件的基本操作）的是数据分析课，它对整理销售数据也最有用。英文邮件在星期三早上，那天要带母亲去医院；演讲她「得意なほう」。男的提醒她上个月上过基本操作的课，条件满足了，所以选数据分析。\n容易错：她最想学的英语时间不行；以为不符合条件就排除了数据分析。",
+     "en": "Evidence: She wants the course that helps with compiling sales data, but says 「あれ、条件があったでしょう」 and 「表計算、ほとんど使えない」; reminded of the basic course, she says 「じゃあ、迷うことないね。」\nReasoning: She doesn't name the course either. The one with a requirement — basic spreadsheet skills — is data analysis, which is also what helps with sales data. The email course is on Wednesday mornings, when she takes her mother to hospital; she's 「得意なほう」 at speaking. He reminds her she took the basic course last month, so she meets the requirement and picks data analysis.\nTrap: English, which she most wants, at an impossible time; ruling out data analysis because she wrongly thought she didn't qualify."
+    },
+    "wrong": [
+     {
+      "zh": "交涉是男人选的，她没提。",
+      "en": "Negotiation is the man's choice; she never mentions it."
+     },
+     {
+      "zh": "她说自己「得意なほう」，不用特意学。",
+      "en": "She's good at speaking already."
+     },
+     null,
+     {
+      "zh": "星期三早上要带母亲去医院。",
+      "en": "Wednesday mornings she takes her mother to hospital."
+     }
+    ]
+   }
+  ],
+  "tr": {
+   "zh": {
+    "scene": "公司里，负责培训的人在介绍外部培训。听了以后，一个男人和一个女人在商量。",
+    "questions": [
+     "问题1：男人选哪门课？",
+     "问题2：女人选哪门课？"
+    ],
+    "lines": [
+     "下面介绍下个月开始的外部培训。今年请从四门课程中选一门。第一门是“谈判技巧”。连续两周的星期六全天，以和客户谈价格等情境为设想，以角色扮演为主进行。第二门是“当众讲话的技巧”。平日晚上七点开始，一共四次。每次都会把大家讲话的样子录下来，由讲师逐一点评。第三门是“数据分析基础”。是在线课程，只要在期限内，随时都可以按自己的节奏进行。不过，听课条件是会表格软件的基本操作。第四门是“英文商务邮件”。每周三早上八点开始一个小时，持续三个月。最后有结业考试。报名截止到本周五。",
+     "我下个月开始负责海外客户，所以想着选英语邮件那门。",
+     "不错啊，正合适嘛。",
+     "可是啊，前任前辈写的邮件全都留着，拿那个当范本，大概就能应付。比起那个，让我头疼的是，听说对方的负责人一谈到价格就寸步不让。",
+     "啊，那可够呛。",
+     "当众讲话我也没自信，不过平日晚上要去保育园接孩子啊。周末的话可以拜托我太太……嗯，决定了。",
+     "我呢，一直想重新学英语。可星期三早上是我带妈妈去医院的日子。",
+     "这样啊。当众讲话呢？",
+     "那个我算是拿手的，用不着特意去学。下个月开始整理销售数据的工作会轮到我，其实想选对那个有用的课，可那门课有条件吧。我表格软件几乎不会用……。",
+     "咦，上个月你不是上过公司内部的培训吗？那是基本操作的课程吧。",
+     "啊，对哦。还拿到结业证了。那就没什么可犹豫的了。"
+    ],
+    "options": [
+     "谈判技巧",
+     "当众讲话的技巧",
+     "数据分析基础",
+     "英文商务邮件"
+    ]
+   },
+   "en": {
+    "scene": "At a company, the person in charge of training is explaining some external courses. After hearing it, a man and a woman are talking.",
+    "questions": [
+     "Question 1: Which course will the man choose?",
+     "Question 2: Which course will the woman choose?"
+    ],
+    "lines": [
+     "Here's some information about the external training starting next month. This year, please choose one of four courses. The first is 'Negotiation skills'. Over two consecutive Saturdays, all day, it's mainly role-play, imagining situations such as negotiating prices with clients. The second is 'Speaking in public'. Weekday evenings from seven, four sessions in all. Each time, we record you speaking and the instructor gives individual feedback. The third is 'Basics of data analysis'. It's an online course, so you can work through it at your own pace any time within the period. However, you need to be able to do basic operations in spreadsheet software to take it. The fourth is 'Business email in English'. Every Wednesday, one hour from eight in the morning, for three months. There's a final test at the end. Applications close this Friday.",
+     "I'm taking over our overseas clients next month, so I was thinking of the English email one.",
+     "Sounds good, doesn't it? Perfect for you.",
+     "But, you know, all the emails my predecessor wrote are still there, and if I use them as models I should mostly manage. What's weighing on me more is that I hear their person won't give an inch once it comes to price.",
+     "Oh, that sounds tough.",
+     "I'm not confident speaking in public either, but weekday evenings I have to collect my kid from nursery. At the weekend I can ask my wife… Right, that's decided.",
+     "Me, I've always wanted to brush up my English. But Wednesday mornings are when I take my mother to the hospital.",
+     "I see. What about speaking in public?",
+     "I'm fairly good at that, so there's no need to learn it. From next month I'll be put on compiling sales data, so really I'd like the one that would help with that, but that one has a requirement, doesn't it? I can hardly use spreadsheets…",
+     "Hang on, didn't you do the in-house course last month? That was the basic operations course, wasn't it?",
+     "Oh, that's right. I even got a certificate. Then there's nothing to think about."
+    ],
+    "options": [
+     "Negotiation skills",
+     "Speaking in public",
+     "Basics of data analysis",
+     "Business email in English"
+    ]
+   }
+  },
+  "traps": [
+   "condition-conflict",
+   "someone-else"
+  ]
+ }
+]

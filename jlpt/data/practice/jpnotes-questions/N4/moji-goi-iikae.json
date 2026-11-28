@@ -1,0 +1,1107 @@
+[
+  {
+    "id": "n4-mg-426",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<となりの 子は いつも にこにこして います。>>",
+    "options": [
+      "となりの 子は いつも わらって います。",
+      "となりの 子は いつも ないて います。",
+      "となりの 子は いつも おこって います。",
+      "となりの 子は いつも ねむって います。"
+    ],
+    "okj": [
+      "隣の子はいつも笑っています。",
+      "隣の子はいつも泣いています。",
+      "隣の子はいつも怒っています。",
+      "隣の子はいつも眠っています。"
+    ],
+    "kj": "隣の子はいつもにこにこしています。",
+    "answer": 0,
+    "tr": {
+      "zh": "邻居家的孩子总是笑眯眯的。",
+      "en": "The child next door is always smiling."
+    },
+    "why": {
+      "zh": "线索：划线的「にこにこして います」＝脸上带着笑，对应「わらって います」。\n词义：「にこにこ」＝笑眯眯、微笑的样子，用「にこにこする」「にこにこ わらう」。",
+      "en": "Clue: the underlined 「にこにこして います」 — wearing a smile — matches 「わらって います」.\nMeaning: 「にこにこ」 describes smiling happily: 「にこにこする」, 「にこにこ わらう」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なく」是哭，和笑相反。",
+        "en": "「なく」 is crying — the opposite of smiling."
+      },
+      {
+        "zh": "「おこる」是生气，不是笑。",
+        "en": "「おこる」 is being angry, not smiling."
+      },
+      {
+        "zh": "「ねむる」是睡觉，和笑无关。",
+        "en": "「ねむる」 is sleeping; nothing to do with smiling."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-427",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<この 工場では 車を せいさんして います。>>",
+    "options": [
+      "この 工場では 車を つくって います。",
+      "この 工場では 車を うって います。",
+      "この 工場では 車を なおして います。",
+      "この 工場では 車を あらって います。"
+    ],
+    "okj": [
+      "この工場では車を作っています。",
+      "この工場では車を売っています。",
+      "この工場では車を直しています。",
+      "この工場では車を洗っています。"
+    ],
+    "kj": "この工場では車を生産しています。",
+    "answer": 0,
+    "tr": {
+      "zh": "这家工厂生产汽车。",
+      "en": "This factory produces cars."
+    },
+    "why": {
+      "zh": "线索：划线的「せいさんして います」＝在工厂里大量制造，对应「つくって います」。\n词义：「せいさん」（生産）＝生产：「車を せいさんする」「せいさんが ふえる」。",
+      "en": "Clue: the underlined 「せいさんして います」 — making them in a factory — matches 「つくって います」.\nMeaning: 「せいさん」 (生産) is production: 「車を せいさんする」, 「せいさんが ふえる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「うる」是卖，不是生产。",
+        "en": "「うる」 is selling, not producing."
+      },
+      {
+        "zh": "「なおす」是修理，不是生产。",
+        "en": "「なおす」 is repairing, not producing."
+      },
+      {
+        "zh": "「あらう」是洗，不是生产。",
+        "en": "「あらう」 is washing, not producing."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-428",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<この 本は じが こまかくて よく 見えません。>>",
+    "options": [
+      "この 本は じが ちいさくて よく 見えません。",
+      "この 本は じが おおきくて よく 見えません。",
+      "この 本は じが きたなくて よく 見えません。",
+      "この 本は じが すくなくて よく 見えません。"
+    ],
+    "okj": [
+      "この本は字が小さくてよく見えません。",
+      "この本は字が大きくてよく見えません。",
+      "この本は字が汚くてよく見えません。",
+      "この本は字が少なくてよく見えません。"
+    ],
+    "kj": "この本は字が細かくてよく見えません。",
+    "answer": 0,
+    "tr": {
+      "zh": "这本书字太小，看不清楚。",
+      "en": "The print in this book is so small I can't read it well."
+    },
+    "why": {
+      "zh": "线索：划线的「じが こまかくて」＝字又小又密，对应「じが ちいさくて」。\n词义：「こまかい」（細かい）＝细小、琐碎：「こまかい じ」「こまかい おかね」（零钱）；也指细致：「こまかく せつめいする」。",
+      "en": "Clue: the underlined 「じが こまかくて」 — the letters are tiny — matches 「じが ちいさくて」.\nMeaning: 「こまかい」 (細かい) is small and fine: 「こまかい じ」, 「こまかい おかね」 (small change); also detailed: 「こまかく せつめいする」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「おおきい」是大，和「こまかい」相反。",
+        "en": "「おおきい」 (big) is the opposite of 「こまかい」."
+      },
+      {
+        "zh": "「きたない」是脏、潦草，不是字小。",
+        "en": "「きたない」 is messy, not small."
+      },
+      {
+        "zh": "「すくない」是数量少，不是字小。",
+        "en": "「すくない」 is few, not small."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-429",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<山田さんは どくしんです。>>",
+    "options": [
+      "山田さんは けっこんして いません。",
+      "山田さんは きょうだいが いません。",
+      "山田さんは しごとを して いません。",
+      "山田さんは ともだちが いません。"
+    ],
+    "okj": [
+      "山田さんは結婚していません。",
+      "山田さんは兄弟がいません。",
+      "山田さんは仕事をしていません。",
+      "山田さんは友達がいません。"
+    ],
+    "kj": "山田さんは独身です。",
+    "answer": 0,
+    "tr": {
+      "zh": "山田先生是单身。",
+      "en": "Mr Yamada is single."
+    },
+    "why": {
+      "zh": "线索：划线的「どくしん」＝没有结婚，对应「けっこんして いません」。\n词义：「どくしん」（独身）＝单身、未婚：「どくしんの 男性」「まだ どくしんです」。",
+      "en": "Clue: the underlined 「どくしん」 — not married — matches 「けっこんして いません」.\nMeaning: 「どくしん」 (独身) is single, unmarried: 「どくしんの 男性」, 「まだ どくしんです」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "没有兄弟姐妹是「ひとりっこ」，不是单身。",
+        "en": "Having no siblings is 「ひとりっこ」, not being single."
+      },
+      {
+        "zh": "没有工作和单身无关。",
+        "en": "Having no job has nothing to do with being single."
+      },
+      {
+        "zh": "没有朋友和单身无关。",
+        "en": "Having no friends has nothing to do with being single."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-430",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "<<この こうえんの さくらは うつくしいです。>>",
+    "options": [
+      "この こうえんの さくらは きれいです。",
+      "この こうえんの さくらは めずらしいです。",
+      "この こうえんの さくらは すくないです。",
+      "この こうえんの さくらは ふるいです。"
+    ],
+    "okj": [
+      "この公園の桜はきれいです。",
+      "この公園の桜は珍しいです。",
+      "この公園の桜は少ないです。",
+      "この公園の桜は古いです。"
+    ],
+    "kj": "この公園の桜は美しいです。",
+    "answer": 0,
+    "tr": {
+      "zh": "这个公园的樱花很美。",
+      "en": "The cherry blossoms in this park are beautiful."
+    },
+    "why": {
+      "zh": "线索：划线的「うつくしい」＝美丽，就是「きれい」。\n词义：「うつくしい」（美しい）＝美丽，比「きれい」更书面：「うつくしい けしき」「うつくしい 声」。",
+      "en": "Clue: the underlined 「うつくしい」 (beautiful) is 「きれい」.\nMeaning: 「うつくしい」 (美しい) is beautiful, more formal than 「きれい」: 「うつくしい けしき」, 「うつくしい 声」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「めずらしい」是少见、稀奇，不是美。",
+        "en": "「めずらしい」 is rare or unusual, not beautiful."
+      },
+      {
+        "zh": "「すくない」是数量少，不是美。",
+        "en": "「すくない」 is few, not beautiful."
+      },
+      {
+        "zh": "「ふるい」是老、旧，不是美。",
+        "en": "「ふるい」 is old, not beautiful."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-431",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<山田さんは えが うまいです。>>",
+    "options": [
+      "山田さんは えが じょうずです。",
+      "山田さんは えが へたです。",
+      "山田さんは えが すきです。",
+      "山田さんは えが きらいです。"
+    ],
+    "okj": [
+      "山田さんは絵が上手です。",
+      "山田さんは絵が下手です。",
+      "山田さんは絵が好きです。",
+      "山田さんは絵が嫌いです。"
+    ],
+    "kj": "山田さんは絵がうまいです。",
+    "answer": 0,
+    "tr": {
+      "zh": "山田画画很好。",
+      "en": "Yamada is good at drawing."
+    },
+    "why": {
+      "zh": "线索：划线的「えが うまい」＝画得好，就是「えが じょうず」。\n词义：「うまい」＝（技术）好、高明：「うたが うまい」；也指好吃：「この ラーメンは うまい」（口语，多为男性用）。",
+      "en": "Clue: the underlined 「えが うまい」 — draws well — is 「えが じょうず」.\nMeaning: 「うまい」 is skilful: 「うたが うまい」; also tasty in casual speech: 「この ラーメンは うまい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「へた」是不擅长，和「うまい」相反。",
+        "en": "「へた」 (poor at) is the opposite of 「うまい」."
+      },
+      {
+        "zh": "“喜欢画画”不等于“画得好”。",
+        "en": "Liking drawing isn't the same as being good at it."
+      },
+      {
+        "zh": "「きらい」是讨厌，意思不同。",
+        "en": "「きらい」 (dislike) means something else."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-432",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<花子さんは この いえの ちょうじょです。>>",
+    "options": [
+      "花子さんは この いえの いちばん うえの むすめです。",
+      "花子さんは この いえの いちばん したの むすめです。",
+      "花子さんは この いえの いちばん うえの むすこです。",
+      "花子さんは この いえの いちばん したの むすこです。"
+    ],
+    "okj": [
+      "花子さんはこの家の一番上の娘です。",
+      "花子さんはこの家の一番下の娘です。",
+      "花子さんはこの家の一番上の息子です。",
+      "花子さんはこの家の一番下の息子です。"
+    ],
+    "kj": "花子さんはこの家の長女です。",
+    "answer": 0,
+    "tr": {
+      "zh": "花子是这家的长女。",
+      "en": "Hanako is the eldest daughter of this family."
+    },
+    "why": {
+      "zh": "线索：划线的「ちょうじょ」＝家里最大的女儿，对应「いちばん うえの むすめ」。\n词义：「ちょうじょ」（長女）＝长女；「ちょうなん」（長男）＝长子，「じなん」（次男）＝次子。",
+      "en": "Clue: the underlined 「ちょうじょ」 — the eldest daughter — matches 「いちばん うえの むすめ」.\nMeaning: 「ちょうじょ」 (長女) is the eldest daughter; 「ちょうなん」 (長男) the eldest son, 「じなん」 (次男) the second son."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「いちばん したの むすめ」是最小的女儿，正好相反。",
+        "en": "「いちばん したの むすめ」 is the youngest daughter — the opposite."
+      },
+      {
+        "zh": "「むすこ」是儿子，「ちょうじょ」是女儿。",
+        "en": "「むすこ」 is a son; 「ちょうじょ」 is a daughter."
+      },
+      {
+        "zh": "最小的儿子既不是女儿，也不是最大的。",
+        "en": "The youngest son is neither a daughter nor the eldest."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-408",
+    "type": "iikae",
+    "refs": [
+      "lesson25#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<わたしは かれの いけんに はんたいです。>>",
+    "options": [
+      "わたしは かれの いけんが よくないと 思います。",
+      "わたしは かれの いけんが いいと 思います。",
+      "わたしは かれの いけんが よく わかりません。",
+      "わたしは かれの いけんを もっと 聞きたいです。"
+    ],
+    "okj": [
+      "私は彼の意見がよくないと思います。",
+      "私は彼の意見がいいと思います。",
+      "私は彼の意見がよく分かりません。",
+      "私は彼の意見をもっと聞きたいです。"
+    ],
+    "kj": "私は彼の意見に反対です。",
+    "answer": 0,
+    "tr": {
+      "zh": "我反对他的意见。",
+      "en": "I'm against his opinion."
+    },
+    "why": {
+      "zh": "线索：划线的「いけんに はんたいです」＝觉得他的意见不对、不好，对应「よくないと 思います」。\n词义：「はんたい」（反対）＝反对，常说「〜に はんたいする」「はんたいの いけん」；反义是「さんせい」（赞成）。",
+      "en": "Clue: the underlined 「いけんに はんたいです」 — I think his view is wrong — matches 「よくないと 思います」.\nMeaning: 「はんたい」 (反対) is being against: 「〜に はんたいする」, 「はんたいの いけん」; the opposite is 「さんせい」 (agreement)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "认为“好”是赞成，和反对相反。",
+        "en": "Thinking it's good is agreeing — the opposite."
+      },
+      {
+        "zh": "“不太明白”是不理解，不是反对。",
+        "en": "Not understanding it isn't opposing it."
+      },
+      {
+        "zh": "“想多听听”是感兴趣，不是反对。",
+        "en": "Wanting to hear more is interest, not opposition."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-409",
+    "type": "iikae",
+    "refs": [
+      "lesson32#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "<<いもうとは しけんに ごうかくしました。>>",
+    "options": [
+      "いもうとは しけんに うかりました。",
+      "いもうとは しけんに おちました。",
+      "いもうとは しけんを うけました。",
+      "いもうとは しけんの べんきょうを しました。"
+    ],
+    "okj": [
+      "妹は試験に受かりました。",
+      "妹は試験に落ちました。",
+      "妹は試験を受けました。",
+      "妹は試験の勉強をしました。"
+    ],
+    "kj": "妹は試験に合格しました。",
+    "answer": 0,
+    "tr": {
+      "zh": "妹妹考试合格了。",
+      "en": "My younger sister passed the exam."
+    },
+    "why": {
+      "zh": "线索：划线的「しけんに ごうかくしました」＝考过了，对应口语的「しけんに うかりました」。\n词义：「ごうかく」（合格）＝考试合格、通过，常说「しけんに ごうかくする」「大学に ごうかくする」；口语说「うかる」，没考上是「おちる」。",
+      "en": "Clue: the underlined 「しけんに ごうかくしました」 — she passed — matches the everyday 「しけんに うかりました」.\nMeaning: 「ごうかく」 (合格) is passing an exam: 「しけんに ごうかくする」, 「大学に ごうかくする」. In speech it's 「うかる」; failing is 「おちる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「おちる」是落榜，和合格相反。",
+        "en": "「おちる」 is failing — the opposite."
+      },
+      {
+        "zh": "「うける」只是参加考试，不知道结果。",
+        "en": "「うける」 is just sitting the exam; it says nothing about the result."
+      },
+      {
+        "zh": "“为考试学习了”是准备，不是结果。",
+        "en": "Studying for it is preparation, not the result."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-410",
+    "type": "iikae",
+    "refs": [
+      "lesson23#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<ちちは いま しゅっちょうして います。>>",
+    "options": [
+      "ちちは いま しごとで ほかの 町に 行って います。",
+      "ちちは いま りょこうで ほかの 町に 行って います。",
+      "ちちは いま びょうきで 会社を 休んで います。",
+      "ちちは いま いえで しごとを して います。"
+    ],
+    "okj": [
+      "父は今仕事でほかの町に行っています。",
+      "父は今旅行でほかの町に行っています。",
+      "父は今病気で会社を休んでいます。",
+      "父は今家で仕事をしています。"
+    ],
+    "kj": "父は今出張しています。",
+    "answer": 0,
+    "tr": {
+      "zh": "我父亲现在在出差。",
+      "en": "My father is away on a business trip now."
+    },
+    "why": {
+      "zh": "线索：划线的「しゅっちょうして います」＝因为工作去了外地，对应「しごとで ほかの 町に 行って います」。\n词义：「しゅっちょう」（出張）＝出差，常说「おおさかへ しゅっちょうする」「しゅっちょうで いない」（出差不在）。",
+      "en": "Clue: the underlined 「しゅっちょうして います」 — away in another town for work — matches 「しごとで ほかの 町に 行って います」.\nMeaning: 「しゅっちょう」 (出張) is a business trip: 「おおさかへ しゅっちょうする」, 「しゅっちょうで いない」 (away on business)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“旅行”是为了玩，不是出差。",
+        "en": "A holiday trip isn't a business trip."
+      },
+      {
+        "zh": "“生病请假”不是出差。",
+        "en": "Being off sick isn't a business trip."
+      },
+      {
+        "zh": "“在家工作”没有去别的地方。",
+        "en": "Working from home means not going anywhere."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-411",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "<<そふは まいあさ さんぽします。>>",
+    "options": [
+      "そふは まいあさ 外を ゆっくり あるきます。",
+      "そふは まいあさ 外を はしります。",
+      "そふは まいあさ かいものに 行きます。",
+      "そふは まいあさ いえで 休みます。"
+    ],
+    "okj": [
+      "祖父は毎朝外をゆっくり歩きます。",
+      "祖父は毎朝外を走ります。",
+      "祖父は毎朝買い物に行きます。",
+      "祖父は毎朝家で休みます。"
+    ],
+    "kj": "祖父は毎朝散歩します。",
+    "answer": 0,
+    "tr": {
+      "zh": "爷爷每天早上散步。",
+      "en": "My grandfather goes for a walk every morning."
+    },
+    "why": {
+      "zh": "线索：划线的「さんぽします」＝在外面随意慢慢走走，对应「外を ゆっくり あるきます」。\n词义：「さんぽ」（散歩）＝散步，常说「こうえんを さんぽする」「さんぽに 行く」「いぬの さんぽ」（遛狗）。",
+      "en": "Clue: the underlined 「さんぽします」 — strolling outside at an easy pace — matches 「外を ゆっくり あるきます」.\nMeaning: 「さんぽ」 (散歩) is a walk or stroll: 「こうえんを さんぽする」, 「さんぽに 行く」, 「いぬの さんぽ」 (walking the dog)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“跑步”不是散步。",
+        "en": "Running isn't a stroll."
+      },
+      {
+        "zh": "“去买东西”有别的目的，不是散步。",
+        "en": "Going shopping has another purpose; it isn't a walk."
+      },
+      {
+        "zh": "“在家休息”没有出去走。",
+        "en": "Resting at home involves no walk."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-412",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<ここは きんえんです。>>",
+    "options": [
+      "ここで たばこを すっては いけません。",
+      "ここで たばこを すっても いいです。",
+      "ここで 食べては いけません。",
+      "ここで しゃしんを とっては いけません。"
+    ],
+    "okj": [
+      "ここでたばこを吸ってはいけません。",
+      "ここでたばこを吸ってもいいです。",
+      null,
+      "ここで写真を撮ってはいけません。"
+    ],
+    "kj": "ここは禁煙です。",
+    "answer": 0,
+    "tr": {
+      "zh": "这里禁烟。",
+      "en": "This is a no-smoking area."
+    },
+    "why": {
+      "zh": "线索：划线的「きんえんです」＝这里禁止吸烟，对应「たばこを すっては いけません」。\n词义：「きんえん」（禁煙）＝禁止吸烟，如「きんえんせき」（禁烟座位）；「きんえんする」也指戒烟。吸烟是「たばこを すう」。",
+      "en": "Clue: the underlined 「きんえんです」 — smoking is banned here — matches 「たばこを すっては いけません」.\nMeaning: 「きんえん」 (禁煙) is \"no smoking\", as in 「きんえんせき」 (a no-smoking seat); 「きんえんする」 can also mean giving up smoking. Smoking is 「たばこを すう」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“可以吸烟”和禁烟相反。",
+        "en": "\"You may smoke\" is the opposite."
+      },
+      {
+        "zh": "“禁止吃东西”是另一条规定。",
+        "en": "No eating is a different rule."
+      },
+      {
+        "zh": "“禁止拍照”是另一条规定。",
+        "en": "No photos is a different rule."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-413",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "<<あの 人は ゆうめいです。>>",
+    "options": [
+      "みんなが あの 人を 知って います。",
+      "だれも あの 人を 知りません。",
+      "あの 人は みんなを 知って います。",
+      "あの 人は おかねもちです。"
+    ],
+    "okj": [
+      null,
+      "誰もあの人を知りません。",
+      null,
+      "あの人はお金持ちです。"
+    ],
+    "kj": "あの人は有名です。",
+    "answer": 0,
+    "tr": {
+      "zh": "那个人很有名。",
+      "en": "That person is famous."
+    },
+    "why": {
+      "zh": "线索：划线的「ゆうめいです」＝很多人都知道他，对应「みんなが あの 人を 知って います」。\n词义：「ゆうめい」（有名）＝有名、出名，常说「ゆうめいな 人」「〜で ゆうめいだ」（因…出名）：「おんせんで ゆうめいな 町」。",
+      "en": "Clue: the underlined 「ゆうめいです」 — lots of people know him — matches 「みんなが あの 人を 知って います」.\nMeaning: 「ゆうめい」 (有名) is famous: 「ゆうめいな 人」, 「〜で ゆうめいだ」 (famous for), as in 「おんせんで ゆうめいな 町」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“谁都不认识”和有名相反。",
+        "en": "\"No one knows them\" is the opposite."
+      },
+      {
+        "zh": "方向反了：是他认识大家，不是大家认识他。",
+        "en": "Reversed: they know everyone, not everyone knows them."
+      },
+      {
+        "zh": "“有钱”不等于有名。",
+        "en": "Being rich isn't being famous."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-414",
+    "type": "iikae",
+    "refs": [
+      "lesson31#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "<<きのうの テストは かんたんでした。>>",
+    "options": [
+      "きのうの テストは やさしかったです。",
+      "きのうの テストは むずかしかったです。",
+      "きのうの テストは ながかったです。",
+      "きのうの テストは みじかかったです。"
+    ],
+    "okj": [
+      "昨日のテストは易しかったです。",
+      "昨日のテストは難しかったです。",
+      "昨日のテストは長かったです。",
+      "昨日のテストは短かったです。"
+    ],
+    "kj": "昨日のテストは簡単でした。",
+    "answer": 0,
+    "tr": {
+      "zh": "昨天的考试很简单。",
+      "en": "Yesterday's test was easy."
+    },
+    "why": {
+      "zh": "线索：划线的「かんたんでした」＝不难，对应「やさしかったです」。\n词义：「かんたん」（簡単）＝简单、容易，常说「かんたんな もんだい」「かんたんに できる」；「やさしい」（易しい）也是“容易”，两者反义都是「むずかしい」。",
+      "en": "Clue: the underlined 「かんたんでした」 — not hard — matches 「やさしかったです」.\nMeaning: 「かんたん」 (簡単) is simple or easy: 「かんたんな もんだい」, 「かんたんに できる」. 「やさしい」 (易しい) also means easy; the opposite of both is 「むずかしい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「むずかしい」（难）和简单相反。",
+        "en": "「むずかしい」 (hard) is the opposite."
+      },
+      {
+        "zh": "“很长”说的是长度，不是难易。",
+        "en": "Long is about length, not difficulty."
+      },
+      {
+        "zh": "“很短”说的是长度，不是难易。",
+        "en": "Short is about length, not difficulty."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-415",
+    "type": "iikae",
+    "refs": [
+      "lesson18#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<しゅくだいを わすれて、先生に しかられました。>>",
+    "options": [
+      "しゅくだいを わすれて、先生に おこられました。",
+      "しゅくだいを わすれて、先生に ほめられました。",
+      "しゅくだいを わすれて、先生に わらわれました。",
+      "しゅくだいを わすれて、先生に しつもんされました。"
+    ],
+    "okj": [
+      "宿題を忘れて、先生に怒られました。",
+      "宿題を忘れて、先生に褒められました。",
+      "宿題を忘れて、先生に笑われました。",
+      "宿題を忘れて、先生に質問されました。"
+    ],
+    "kj": "宿題を忘れて、先生に叱られました。",
+    "answer": 0,
+    "tr": {
+      "zh": "忘了带作业，被老师批评了。",
+      "en": "I forgot my homework and got told off by the teacher."
+    },
+    "why": {
+      "zh": "线索：划线的「先生に しかられました」＝忘了作业被老师训，对应「おこられました」。\n词义：「しかる」（叱る）＝训斥、批评，多是长辈对晚辈：「子どもを しかる」「先生に しかられる」。\n辨析：「おこる」（怒る）本义是生气；「〜に おこられる」在口语里常和「しかられる」同义。",
+      "en": "Clue: the underlined 「先生に しかられました」 — told off by the teacher for forgetting homework — matches 「おこられました」.\nMeaning: 「しかる」 (叱る) is to scold, usually an older or senior person scolding a younger one: 「子どもを しかる」, 「先生に しかられる」.\nContrast: 「おこる」 (怒る) basically means getting angry; in speech 「〜に おこられる」 often means the same as 「しかられる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ほめられる」是被表扬，和被批评相反。",
+        "en": "「ほめられる」 is being praised — the opposite."
+      },
+      {
+        "zh": "「わらわれる」是被嘲笑，不是被批评。",
+        "en": "「わらわれる」 is being laughed at, not scolded."
+      },
+      {
+        "zh": "「しつもんされる」只是被提问，不是被批评。",
+        "en": "Being asked a question isn't being scolded."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-416",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "<<もう すこし ゆっくり はなして ください。>>",
+    "options": [
+      "もう すこし はやく はなさないで ください。",
+      "もう すこし 大きい こえで はなして ください。",
+      "もう いちど はなして ください。",
+      "もう すこし しずかに はなして ください。"
+    ],
+    "okj": [
+      "もう少し速く話さないでください。",
+      "もう少し大きい声で話してください。",
+      "もう一度話してください。",
+      "もう少し静かに話してください。"
+    ],
+    "kj": "もう少しゆっくり話してください。",
+    "answer": 0,
+    "tr": {
+      "zh": "请说得再慢一点。",
+      "en": "Please speak a little more slowly."
+    },
+    "why": {
+      "zh": "线索：划线的「ゆっくり」说的是速度慢，“说慢一点”就是「はやく はなさないで」（别说那么快）。\n词义：「ゆっくり」＝慢慢地；也指不慌不忙、放松，常说「ゆっくり 話す」「ゆっくり 休んで ください」。",
+      "en": "Clue: the underlined 「ゆっくり」 is about speed — speaking slowly is 「はやく はなさないで」 (don't speak so fast).\nMeaning: 「ゆっくり」 is slowly; also unhurried, at ease: 「ゆっくり 話す」, 「ゆっくり 休んで ください」 (have a good rest)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“大声点”是音量，不是速度。",
+        "en": "Louder is about volume, not speed."
+      },
+      {
+        "zh": "“再说一遍”是重复，不是说慢点。",
+        "en": "\"Say it again\" is repeating, not slowing down."
+      },
+      {
+        "zh": "“小声点”是音量，不是速度。",
+        "en": "Quieter is about volume, not speed."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-417",
+    "type": "iikae",
+    "refs": [
+      "lesson25#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<らいねんの けいかくを たてました。>>",
+    "options": [
+      "らいねん 何を するか 考えて きめました。",
+      "きょねん 何を したか 思いだしました。",
+      "らいねんの ことを ともだちに ききました。",
+      "らいねんの ことは まだ 何も きめて いません。"
+    ],
+    "okj": [
+      "来年何をするか考えて決めました。",
+      "去年何をしたか思い出しました。",
+      "来年のことを友達に聞きました。",
+      "来年のことはまだ何も決めていません。"
+    ],
+    "kj": "来年の計画を立てました。",
+    "answer": 0,
+    "tr": {
+      "zh": "制定了明年的计划。",
+      "en": "I've made plans for next year."
+    },
+    "why": {
+      "zh": "线索：划线的「けいかくを たてました」＝想好将来要做什么并定下来，对应「何を するか 考えて きめました」。\n词义：「けいかく」（計画）＝计划，订计划常说「けいかくを たてる」：「りょこうの けいかくを たてる」「なつやすみの けいかく」。",
+      "en": "Clue: the underlined 「けいかくを たてました」 — thinking out and settling what to do — matches 「何を するか 考えて きめました」.\nMeaning: 「けいかく」 (計画) is a plan; making one is usually 「けいかくを たてる」: 「りょこうの けいかくを たてる」, 「なつやすみの けいかく」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "回想去年是过去的事，不是计划。",
+        "en": "Remembering last year is the past, not a plan."
+      },
+      {
+        "zh": "问朋友明年的事不是自己订计划。",
+        "en": "Asking a friend about next year isn't making your own plan."
+      },
+      {
+        "zh": "“还什么都没决定”和已经订好计划相反。",
+        "en": "\"Haven't decided anything\" is the opposite of having a plan."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-418",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<さらいしゅう テストが あります。>>",
+    "options": [
+      "2しゅうかん あとに テストが あります。",
+      "1しゅうかん あとに テストが あります。",
+      "2しゅうかん 前に テストが ありました。",
+      "こんしゅうの おわりに テストが あります。"
+    ],
+    "okj": [
+      "2週間後にテストがあります。",
+      "1週間後にテストがあります。",
+      "2週間前にテストがありました。",
+      "今週の終わりにテストがあります。"
+    ],
+    "kj": "再来週テストがあります。",
+    "answer": 0,
+    "tr": {
+      "zh": "下下周有考试。",
+      "en": "There's a test the week after next."
+    },
+    "why": {
+      "zh": "线索：划线的「さらいしゅう」＝下下周，从现在算是两周以后，对应「2しゅうかん あとに」。\n词义：「さらいしゅう」（再来週）＝下下周；同样有「さらいげつ」（下下个月）「さらいねん」（后年）。",
+      "en": "Clue: the underlined 「さらいしゅう」 — the week after next, two weeks from now — matches 「2しゅうかん あとに」.\nMeaning: 「さらいしゅう」 (再来週) is the week after next; likewise 「さらいげつ」 (the month after next) and 「さらいねん」 (the year after next)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "一周后是「らいしゅう」（下周）。",
+        "en": "One week from now is 「らいしゅう」 (next week)."
+      },
+      {
+        "zh": "两周前是「せんせんしゅう」，而且是过去。",
+        "en": "Two weeks ago is 「せんせんしゅう」 — and in the past."
+      },
+      {
+        "zh": "本周末还是这一周，不是下下周。",
+        "en": "The end of this week is still this week."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-419",
+    "type": "iikae",
+    "refs": [
+      "lesson32#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "<<へやを かたづけて ください。>>",
+    "options": [
+      "へやを きれいに して ください。",
+      "へやに 入って ください。",
+      "へやを 出て ください。",
+      "へやの 電気を けして ください。"
+    ],
+    "okj": [
+      "部屋をきれいにしてください。",
+      "部屋に入ってください。",
+      "部屋を出てください。",
+      "部屋の電気を消してください。"
+    ],
+    "kj": "部屋を片付けてください。",
+    "answer": 0,
+    "tr": {
+      "zh": "请把房间收拾好。",
+      "en": "Please tidy up the room."
+    },
+    "why": {
+      "zh": "线索：划线的「かたづけて」＝把东西放回原处、弄整齐，房间就干净了，对应「きれいに して」。\n词义：「かたづける」（片付ける）＝收拾、整理，常说「へやを かたづける」「つくえの 上を かたづける」。",
+      "en": "Clue: the underlined 「かたづけて」 — put things away and make it neat — matches 「きれいに して」.\nMeaning: 「かたづける」 (片付ける) is to tidy up or put away: 「へやを かたづける」, 「つくえの 上を かたづける」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“进房间”不是收拾。",
+        "en": "Going into the room isn't tidying it."
+      },
+      {
+        "zh": "“出房间”不是收拾。",
+        "en": "Leaving the room isn't tidying it."
+      },
+      {
+        "zh": "“关灯”不是收拾。",
+        "en": "Turning off the light isn't tidying."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-420",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<この 店は いつも すいて います。>>",
+    "options": [
+      "この 店は いつも 客が すくないです。",
+      "この 店は いつも 客が おおいです。",
+      "この 店は いつも ねだんが やすいです。",
+      "この 店は いつも よる おそくまで あいて います。"
+    ],
+    "okj": [
+      "この店はいつも客が少ないです。",
+      "この店はいつも客が多いです。",
+      "この店はいつも値段が安いです。",
+      "この店はいつも夜遅くまで開いています。"
+    ],
+    "kj": "この店はいつもすいています。",
+    "answer": 0,
+    "tr": {
+      "zh": "这家店总是很空。",
+      "en": "This shop is always quiet (never crowded)."
+    },
+    "why": {
+      "zh": "线索：划线的「すいて います」＝店里人少、不挤，对应「客が すくないです」。\n词义：「すく」（空く）＝（地方、车里）人少、空，常用「すいて いる」：「でんしゃが すいて いる」；反义是「こんで いる」。「おなかが すく」是饿。",
+      "en": "Clue: the underlined 「すいて います」 — few people, not crowded — matches 「客が すくないです」.\nMeaning: 「すく」 (空く) is a place or train being uncrowded, usually 「すいて いる」: 「でんしゃが すいて いる」; the opposite is 「こんで いる」. 「おなかが すく」 is being hungry."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "客人多是「こんで いる」，和空相反。",
+        "en": "Lots of customers is 「こんで いる」 — the opposite."
+      },
+      {
+        "zh": "便宜说的是价格，不是人多人少。",
+        "en": "Cheap is about prices, not how crowded it is."
+      },
+      {
+        "zh": "“营业到很晚”是营业时间，「あいて いる」不是「すいて いる」。",
+        "en": "Open late is opening hours — 「あいて いる」, not 「すいて いる」."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-421",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "<<ちちは もう たばこを やめました。>>",
+    "options": [
+      "ちちは いまは たばこを すいません。",
+      "ちちは いまも たばこを たくさん すいます。",
+      "ちちは いまも ときどき たばこを すいます。",
+      "ちちは いま たばこを 買いに 行って います。"
+    ],
+    "okj": [
+      "父は今はたばこを吸いません。",
+      "父は今もたばこをたくさん吸います。",
+      "父は今も時々たばこを吸います。",
+      "父は今たばこを買いに行っています。"
+    ],
+    "kj": "父はもうたばこをやめました。",
+    "answer": 0,
+    "tr": {
+      "zh": "我父亲已经戒烟了。",
+      "en": "My father has given up smoking."
+    },
+    "why": {
+      "zh": "线索：划线的「たばこを やめました」＝以前吸，现在不吸了，对应「いまは たばこを すいません」。\n词义：「やめる」＝停止、戒掉，不再继续某种习惯或事情，常说「たばこを やめる」「会社を やめる」（辞职）。",
+      "en": "Clue: the underlined 「たばこを やめました」 — he used to smoke and doesn't now — matches 「いまは たばこを すいません」.\nMeaning: 「やめる」 is to stop or give up a habit or activity: 「たばこを やめる」, 「会社を やめる」 (quit a job)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“还在大量吸烟”和戒烟相反。",
+        "en": "Still smoking a lot is the opposite."
+      },
+      {
+        "zh": "“还偶尔吸”说明没戒掉。",
+        "en": "Still smoking sometimes means he hasn't quit."
+      },
+      {
+        "zh": "“去买烟”说明还在吸。",
+        "en": "Going to buy cigarettes means he still smokes."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-422",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "<<となりの へやが うるさいです。>>",
+    "options": [
+      "となりの へやの 音が 大きいです。",
+      "となりの へやは しずかです。",
+      "となりの へやは せまいです。",
+      "となりの へやは くらいです。"
+    ],
+    "okj": [
+      "隣の部屋の音が大きいです。",
+      "隣の部屋は静かです。",
+      "隣の部屋は狭いです。",
+      "隣の部屋は暗いです。"
+    ],
+    "kj": "隣の部屋がうるさいです。",
+    "answer": 0,
+    "tr": {
+      "zh": "隔壁房间很吵。",
+      "en": "The room next door is noisy."
+    },
+    "why": {
+      "zh": "线索：划线的「うるさいです」＝声音大、吵得让人烦，对应「音が 大きいです」。\n词义：「うるさい」＝吵、嘈杂，常说「となりが うるさい」「テレビの 音が うるさい」；说人时也可指啰嗦、挑剔。",
+      "en": "Clue: the underlined 「うるさいです」 — loud, annoying noise — matches 「音が 大きいです」.\nMeaning: 「うるさい」 is noisy in an annoying way: 「となりが うるさい」, 「テレビの 音が うるさい」; of a person it can also mean fussy or nagging."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しずか」（安静）和吵相反。",
+        "en": "「しずか」 (quiet) is the opposite."
+      },
+      {
+        "zh": "“窄”说的是大小，不是声音。",
+        "en": "Small is about size, not noise."
+      },
+      {
+        "zh": "“暗”说的是光线，不是声音。",
+        "en": "Dark is about light, not noise."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-423",
+    "type": "iikae",
+    "refs": [
+      "lesson21#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "<<この みちは きけんです。>>",
+    "options": [
+      "この みちは あぶないです。",
+      "この みちは あんぜんです。",
+      "この みちは せまいです。",
+      "この みちは しずかです。"
+    ],
+    "okj": [
+      "この道は危ないです。",
+      "この道は安全です。",
+      "この道は狭いです。",
+      "この道は静かです。"
+    ],
+    "kj": "この道は危険です。",
+    "answer": 0,
+    "tr": {
+      "zh": "这条路很危险。",
+      "en": "This road is dangerous."
+    },
+    "why": {
+      "zh": "线索：划线的「きけんです」＝可能出事、不安全，对应「あぶないです」。\n词义：「きけん」（危険）＝危险，比口语的「あぶない」稍书面，常说「きけんな ところ」「きけんですから 入らないで ください」；反义是「あんぜん」。",
+      "en": "Clue: the underlined 「きけんです」 — not safe — matches 「あぶないです」.\nMeaning: 「きけん」 (危険) is dangerous, a little more formal than everyday 「あぶない」: 「きけんな ところ」, 「きけんですから 入らないで ください」. The opposite is 「あんぜん」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「あんぜん」（安全）和危险相反。",
+        "en": "「あんぜん」 (safe) is the opposite."
+      },
+      {
+        "zh": "“窄”不等于危险。",
+        "en": "Narrow isn't the same as dangerous."
+      },
+      {
+        "zh": "“安静”不等于危险。",
+        "en": "Quiet isn't the same as dangerous."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-424",
+    "type": "iikae",
+    "refs": [
+      "lesson25#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<リンさんは わたしより としうえです。>>",
+    "options": [
+      "リンさんは わたしより 先に 生まれました。",
+      "リンさんは わたしより あとに 生まれました。",
+      "リンさんは わたしより せが 高いです。",
+      "リンさんは わたしと おなじ としです。"
+    ],
+    "okj": [
+      "リンさんは私より先に生まれました。",
+      "リンさんは私より後に生まれました。",
+      "リンさんは私より背が高いです。",
+      "リンさんは私と同じ年です。"
+    ],
+    "kj": "リンさんは私より年上です。",
+    "answer": 0,
+    "tr": {
+      "zh": "林比我年长。",
+      "en": "Lin is older than me."
+    },
+    "why": {
+      "zh": "线索：划线的「わたしより としうえ」＝年纪比我大，也就是比我先出生，对应「先に 生まれました」。\n词义：「としうえ」（年上）＝年长，常说「〜より としうえ」「としうえの 人」；反义是「としした」（年下）。",
+      "en": "Clue: the underlined 「わたしより としうえ」 — older than me, so born first — matches 「先に 生まれました」.\nMeaning: 「としうえ」 (年上) is older in age: 「〜より としうえ」, 「としうえの 人」; the opposite is 「としした」 (年下)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“比我晚出生”是年纪小，和年长相反。",
+        "en": "Born after me means younger — the opposite."
+      },
+      {
+        "zh": "个子高不等于年纪大。",
+        "en": "Being taller isn't being older."
+      },
+      {
+        "zh": "“同岁”就不是年长。",
+        "en": "Being the same age isn't being older."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-425",
+    "type": "iikae",
+    "refs": [
+      "lesson33#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<けさ じゅぎょうに おくれました。>>",
+    "options": [
+      "けさ じゅぎょうに まにあいませんでした。",
+      "けさ じゅぎょうに まにあいました。",
+      "けさ じゅぎょうを 休みました。",
+      "けさ じゅぎょうが はやく おわりました。"
+    ],
+    "okj": [
+      "今朝授業に間に合いませんでした。",
+      "今朝授業に間に合いました。",
+      "今朝授業を休みました。",
+      "今朝授業が早く終わりました。"
+    ],
+    "kj": "今朝授業に遅れました。",
+    "answer": 0,
+    "tr": {
+      "zh": "今天早上上课迟到了。",
+      "en": "I was late for class this morning."
+    },
+    "why": {
+      "zh": "线索：划线的「じゅぎょうに おくれました」＝没在规定时间到，对应「まにあいませんでした」。\n词义：「おくれる」（遅れる）＝迟到、晚了，常说「〜に おくれる」「でんしゃが おくれる」；赶上是「まにあう」。",
+      "en": "Clue: the underlined 「じゅぎょうに おくれました」 — I didn't get there on time — matches 「まにあいませんでした」.\nMeaning: 「おくれる」 (遅れる) is to be late: 「〜に おくれる」, 「でんしゃが おくれる」; being in time is 「まにあう」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“赶上了”和迟到相反。",
+        "en": "\"Made it in time\" is the opposite."
+      },
+      {
+        "zh": "“请假没去”是缺课，不是迟到。",
+        "en": "Skipping class is absence, not lateness."
+      },
+      {
+        "zh": "“课提前结束”和我迟到无关。",
+        "en": "The class ending early isn't me being late."
+      }
+    ]
+  }
+]

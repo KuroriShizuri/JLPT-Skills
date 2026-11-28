@@ -1,0 +1,666 @@
+[
+  {
+    "id": "n3-l56-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#1"
+    ],
+    "difficulty": 2,
+    "stem": "明日は大事な会議があるから、熱が少しあっても会社を休む（　）。",
+    "options": [
+      "わけにはいかない",
+      "しかない",
+      "ことになっている",
+      "ことがある"
+    ],
+    "answer": 0,
+    "full": "明日は大事な会議があるから、熱が少しあっても会社を休むわけにはいかない。",
+    "tr": {
+      "zh": "明天有重要的会议，所以即使有点发烧也不能请假。",
+      "en": "There's an important meeting tomorrow, so I can't take the day off even with a bit of a temperature."
+    },
+    "why": {
+      "zh": "线索：前面有理由「大事な会議があるから」，又说「熱が少しあっても」（即使有点发烧），说话人的意思是“这时候休不得”。\n规则：「辞书形（「休む」「行く」）＋わけにはいかない」表示出于责任、情理或立场不能那样做，不是能力上做不到。\n辨析：「わけにはいかない」和「しかない」方向正好相反：先看前文是“有理由不该做”，还是“没办法只能做”。",
+      "en": "Clue: There's a reason, 「大事な会議があるから」, and 「熱が少しあっても」 (even with a bit of a temperature): the speaker means \"I can't take today off\".\nRule: Dictionary form (「休む」「行く」) ＋ 「わけにはいかない」 says duty, decency or your position rules something out — not that you're unable to do it.\nContrast: 「わけにはいかない」 and 「しかない」 point in opposite directions — ask whether the context gives a reason not to, or leaves no other way."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しかない」是“只能请假”，和“即使发烧也……”、有重要会议的语境相反。",
+        "en": "「しかない」 would mean \"I have no choice but to take the day off\" — the opposite of \"even with a fever\" and the meeting."
+      },
+      {
+        "zh": "「ことになっている」是“规定请假”，有重要会议时不会规定请假。",
+        "en": "「ことになっている」 would make taking the day off the rule — nonsense when there's an important meeting."
+      },
+      {
+        "zh": "「ことがある」是“有时会请假”，和“明天”这一具体的事对不上。",
+        "en": "「ことがある」 means \"I sometimes take days off\"; it doesn't fit one specific day, tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "n3-l56-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#1"
+    ],
+    "difficulty": 2,
+    "stem": "先輩に誘われたら、飲み会に行かない（　）。本当は早く帰りたいんだけど。",
+    "options": [
+      "わけにはいかない",
+      "はずがない",
+      "しかない",
+      "ものだ"
+    ],
+    "answer": 0,
+    "full": "先輩に誘われたら、飲み会に行かないわけにはいかない。本当は早く帰りたいんだけど。",
+    "tr": {
+      "zh": "被前辈邀请的话，就不能不去聚会。其实我想早点回家。",
+      "en": "If a senior colleague invites me, I can't not go to the drinks. I'd really rather go home early, though."
+    },
+    "why": {
+      "zh": "线索：空格前是否定「行かない」，后面又说「本当は早く帰りたい」：心里不想去，却还是得去。\n规则：「ない形（「行かない」）＋わけにはいかない」＝不能不做，也就是出于人情或立场必须做。\n容易错：看到「ない」就以为是“不去”。「ない」加「わけにはいかない」是双重否定，意思是“必须去”。",
+      "en": "Clue: Before the blank is the negative 「行かない」, and then 「本当は早く帰りたい」: I don't want to go, yet I have to.\nRule: ない-form (「行かない」) ＋ 「わけにはいかない」 = I can't not do it, i.e. social ties or my position oblige me to.\nTrap: Reading the 「ない」 as \"not go\". 「ない」 ＋ 「わけにはいかない」 is a double negative: it means \"I have to go\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はずがない」是对别人的推测“不可能不去”，和后面说自己“其实想回家”对不上。",
+        "en": "「はずがない」 is a guess about someone (\"there's no way they won't go\"); it doesn't fit me saying I'd rather go home."
+      },
+      {
+        "zh": "「しかない」接在动词辞书形后，不接「ない」形。",
+        "en": "「しかない」 follows the dictionary form, not the nai-form."
+      },
+      {
+        "zh": "「ものだ」是一般道理，“被邀请就不去才是常理”说不通。",
+        "en": "「ものだ」 states what's normal; \"one doesn't go when invited\" makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n3-l56-003",
+    "type": "narabe",
+    "refs": [
+      "lesson56#1"
+    ],
+    "difficulty": 2,
+    "stem": "お客様がまだ待っているので、ここで [_] [_] [★] [_] 。",
+    "options": [
+      "いかない",
+      "わけ",
+      "帰る",
+      "には"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "お客様がまだ待っているので、ここで帰るわけにはいかない。",
+    "tr": {
+      "zh": "客人还在等着，所以不能就这样回去。",
+      "en": "The client is still waiting, so I can't just leave now."
+    },
+    "why": {
+      "zh": "线索：选项里有「わけ」「には」「いかない」，合起来是固定句型「〜わけにはいかない」；前面「お客様がまだ待っているので」是不能走的理由。\n怎么排：先把「わけ → には → いかない」连成一块，中间不插别的；动词辞书形「帰る」放最前面修饰「わけ」。顺序：帰る → わけ → には → いかない，★ 是「には」。\n容易错：把「には」放到「わけ」前面。「には」夹在「わけ」和「いかない」之间，是句型本身的一部分。",
+      "en": "Clue: The pieces 「わけ」「には」「いかない」 make the set pattern 「〜わけにはいかない」, and 「お客様がまだ待っているので」 gives the reason I can't leave.\nOrder: Join 「わけ → には → いかない」 first, with nothing in between; the dictionary form 「帰る」 goes in front to modify 「わけ」: 帰る → わけ → には → いかない. The ★ is 「には」.\nTrap: Putting 「には」 before 「わけ」. 「には」 sits between 「わけ」 and 「いかない」 — it's part of the pattern itself."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l56-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#2"
+    ],
+    "difficulty": 1,
+    "stem": "終電に乗り遅れてしまった。お金もないし、駅から家まで歩いて帰る（　）。",
+    "options": [
+      "しかない",
+      "わけにはいかない",
+      "べきではない",
+      "ことにしている"
+    ],
+    "answer": 0,
+    "full": "終電に乗り遅れてしまった。お金もないし、駅から家まで歩いて帰るしかない。",
+    "tr": {
+      "zh": "没赶上末班车。也没钱，只能从车站走回家了。",
+      "en": "I missed the last train. I've no money either, so I'll just have to walk home from the station."
+    },
+    "why": {
+      "zh": "线索：「終電に乗り遅れてしまった」「お金もないし」两条理由，把坐车、打车这些办法都排除了。\n规则：「辞书形（「帰る」「歩く」）＋しかない」＝除此之外没有办法，只能这样做，带无奈的语气。\n辨析：「しかない」和「わけにはいかない」方向正好相反：看前文是在排除别的办法，还是在说这件事不该做。",
+      "en": "Clue: Two reasons — 「終電に乗り遅れてしまった」 and 「お金もないし」 — rule out the train and a taxi.\nRule: Dictionary form (「帰る」「歩く」) ＋ 「しかない」 = there's no other way, so this is what I'll have to do, with a resigned feel.\nContrast: 「しかない」 and 「わけにはいかない」 point in opposite directions — ask whether the context is ruling out alternatives or saying something isn't acceptable."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「わけにはいかない」是“不能走回去”，那就没办法回家了，和语境相反。",
+        "en": "「わけにはいかない」 would mean walking home isn't acceptable — leaving no way home at all."
+      },
+      {
+        "zh": "「べきではない」是“不应该走回去”，没有理由这样说。",
+        "en": "「べきではない」 (shouldn't walk) has no basis here."
+      },
+      {
+        "zh": "「ことにしている」是平时的习惯，这里是今晚没办法的情况。",
+        "en": "「ことにしている」 is a habit; this is a one-night predicament."
+      }
+    ]
+  },
+  {
+    "id": "n3-l56-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#2"
+    ],
+    "difficulty": 1,
+    "stem": "誰も手伝ってくれないなら、自分で（　）しかない。",
+    "options": [
+      "やる",
+      "やって",
+      "やり",
+      "やった"
+    ],
+    "answer": 0,
+    "full": "誰も手伝ってくれないなら、自分でやるしかない。",
+    "tr": {
+      "zh": "如果谁都不帮忙，那只能自己做了。",
+      "en": "If nobody will help, I'll just have to do it myself."
+    },
+    "why": {
+      "zh": "线索：空格后面紧接「しかない」，前面「誰も手伝ってくれないなら」说明别无选择，要选能接「しかない」的动词形式。\n规则：表示“只能做……”的「しかない」接动词辞书形（「やる」「歩く」）：「やるしかない」。",
+      "en": "Clue: The blank is followed straight by 「しかない」, and 「誰も手伝ってくれないなら」 leaves no other choice: pick the verb form that can take 「しかない」.\nRule: 「しかない」 in the sense \"can only do…\" follows the dictionary form (「やる」「歩く」): 「やるしかない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "て形不能接「しかない」。",
+        "en": "The te-form can't take 「しかない」."
+      },
+      {
+        "zh": "ます形词干不能接「しかない」。",
+        "en": "The masu-stem can't take 「しかない」."
+      },
+      {
+        "zh": "「しかない」不接た形，要用辞书形。",
+        "en": "「しかない」 doesn't follow the ta-form; it takes the dictionary form."
+      }
+    ]
+  },
+  {
+    "id": "n3-l56-006",
+    "type": "narabe",
+    "refs": [
+      "lesson56#2"
+    ],
+    "difficulty": 1,
+    "stem": "ここまで来たら、[_] [_] [_] [★] 。",
+    "options": [
+      "しか",
+      "頑張る",
+      "ない",
+      "最後まで"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "ここまで来たら、最後まで頑張るしかない。",
+    "tr": {
+      "zh": "都走到这一步了，只能坚持到最后。",
+      "en": "Having come this far, all I can do is keep going to the end."
+    },
+    "why": {
+      "zh": "线索：选项里有「しか」和「ない」，前面「ここまで来たら」（都到这一步了）说明没有退路，想到「〜しかない」。\n怎么排：「しか → ない」连在一起放句尾；它前面是动词辞书形「頑張る」；「最後まで」修饰「頑張る」，放最前面。顺序：最後まで → 頑張る → しか → ない，★ 是「ない」。\n容易错：把「最後まで」放到「頑張る」后面。「最後まで」说的是坚持到哪里，要放在动词前面修饰它。",
+      "en": "Clue: The pieces include 「しか」 and 「ない」, and 「ここまで来たら」 (having come this far) means there's no turning back: think 「〜しかない」.\nOrder: 「しか → ない」 go together at the end; before them comes the dictionary form 「頑張る」, and 「最後まで」 modifies 「頑張る」, so it goes first: 最後まで → 頑張る → しか → ない. The ★ is 「ない」.\nTrap: Putting 「最後まで」 after 「頑張る」. 「最後まで」 says how far you keep going, so it comes before the verb it modifies."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l56-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#3"
+    ],
+    "difficulty": 1,
+    "stem": "約束の時間に遅れそうなときは、早めに相手に連絡する（　）。",
+    "options": [
+      "べきだ",
+      "ものか",
+      "ことか",
+      "わけがない"
+    ],
+    "answer": 0,
+    "full": "約束の時間に遅れそうなときは、早めに相手に連絡するべきだ。",
+    "tr": {
+      "zh": "快要迟到的时候，应该尽早联系对方。",
+      "en": "When you look like being late, you should let the other person know early."
+    },
+    "why": {
+      "zh": "线索：「遅れそうなときは、早めに」是在说遇到这种情况时该怎么做，是一种劝告。\n规则：「辞书形（「連絡する」「守る」）＋べきだ」＝说话人认为这样做才对、是应尽的义务，语气比较强。",
+      "en": "Clue: 「遅れそうなときは、早めに」 is about what to do in that situation — it's advice.\nRule: Dictionary form (「連絡する」「守る」) ＋ 「べきだ」 = the speaker thinks this is the right thing, a duty; the tone is fairly strong."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ものか」是“怎么会……！”的强烈否定，和“应该联系”的意思相反。",
+        "en": "「ものか」 is an emphatic \"as if I would!\" — the opposite of advising contact."
+      },
+      {
+        "zh": "「ことか」是“多么……啊”的感叹，要和「どんなに」等一起用，这里不是感叹。",
+        "en": "「ことか」 is an exclamation used with 「どんなに」 etc.; this isn't one."
+      },
+      {
+        "zh": "「わけがない」是“不可能联系”，和“快迟到时”的建议不符。",
+        "en": "「わけがない」 means \"there's no way they'd contact\"; it isn't advice."
+      }
+    ]
+  },
+  {
+    "id": "n3-l56-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#3"
+    ],
+    "difficulty": 2,
+    "stem": "あのとき、もっと早く上司に相談（　）。今思うと後悔している。",
+    "options": [
+      "すべきだった",
+      "すべきだ",
+      "するところだった",
+      "しなくてもよかった"
+    ],
+    "answer": 0,
+    "full": "あのとき、もっと早く上司に相談すべきだった。今思うと後悔している。",
+    "tr": {
+      "zh": "那时应该更早找上司商量的。现在想来很后悔。",
+      "en": "I should have talked to my boss sooner back then. Looking back, I regret it."
+    },
+    "why": {
+      "zh": "线索：「あのとき」指过去，后面又说「後悔している」，说的是当时没做到的事。\n规则：「べきだった」＝当时应该做却没做，带后悔的语气。「する」接「べき」可说「するべき」或「すべき」，这里是「相談すべきだった」。",
+      "en": "Clue: 「あのとき」 points to the past, and 「後悔している」 follows: it's about something I didn't do back then.\nRule: 「べきだった」 = should have done (but didn't), with a note of regret. 「する」 ＋ 「べき」 can be 「するべき」 or 「すべき」; here it's 「相談すべきだった」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「すべきだ」是现在的“应该”，和「あのとき」「後悔している」的过去不符。",
+        "en": "「すべきだ」 is a present \"should\"; it doesn't fit 「あのとき」 and regret."
+      },
+      {
+        "zh": "「するところだった」是“差点就……了”，和“现在想来很后悔”接不上。",
+        "en": "「するところだった」 is \"I almost did\", which doesn't fit \"looking back, I regret it\"."
+      },
+      {
+        "zh": "「しなくてもよかった」是“本来不用商量”，和“后悔没早点商量”意思相反。",
+        "en": "「しなくてもよかった」 is \"I needn't have\", the opposite of regretting not doing it sooner."
+      }
+    ]
+  },
+  {
+    "id": "n3-l56-009",
+    "type": "narabe",
+    "refs": [
+      "lesson56#3"
+    ],
+    "difficulty": 1,
+    "stem": "自分のことは [_] [_] [_] [★] 思う。",
+    "options": [
+      "べきだ",
+      "と",
+      "自分で",
+      "決める"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "自分のことは自分で決めるべきだと思う。",
+    "tr": {
+      "zh": "我认为自己的事应该自己决定。",
+      "en": "I think you should decide things about yourself on your own."
+    },
+    "why": {
+      "zh": "线索：句尾是「思う」，前面需要引用的「と」；选项里还有「べきだ」，想到「辞书形＋べきだ」。\n怎么排：「決める → べきだ」先连；「自分で」修饰「決める」放前面；「と」把这整句意见引向「思う」，紧贴句尾。顺序：自分で → 決める → べきだ → と，★ 是「と」。\n容易错：把「と」放到「べきだ」前面。「と思う」引用的是完整的一句「自分で決めるべきだ」，「と」要放在它后面。",
+      "en": "Clue: The sentence ends in 「思う」, which needs a quoting 「と」 before it; there's also 「べきだ」, so think dictionary form ＋ 「べきだ」.\nOrder: Join 「決める → べきだ」 first; 「自分で」 modifies 「決める」 and goes in front; 「と」 hands the whole opinion to 「思う」, right before it: 自分で → 決める → べきだ → と. The ★ is 「と」.\nTrap: Putting 「と」 before 「べきだ」. 「と思う」 quotes the complete statement 「自分で決めるべきだ」, so 「と」 comes after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l56-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#4"
+    ],
+    "difficulty": 2,
+    "stem": "体調が悪いときは、無理を（　）。",
+    "options": [
+      "すべきではない",
+      "するべきだ",
+      "せざるを得ない",
+      "したものだ"
+    ],
+    "answer": 0,
+    "full": "体調が悪いときは、無理をすべきではない。",
+    "tr": {
+      "zh": "身体不舒服的时候，不应该勉强。",
+      "en": "When you're unwell, you shouldn't push yourself."
+    },
+    "why": {
+      "zh": "线索：「体調が悪いときは」是在说身体不舒服时该怎么做，「無理を」（勉强自己）显然是不该做的事。\n规则：“不应该做”是「辞书形＋べきではない」，否定的是「べき」本身：「無理をすべきではない」，一般不说「しないべきだ」。",
+      "en": "Clue: 「体調が悪いときは」 is about what to do when you're unwell, and 「無理を」 (pushing yourself) is clearly the thing not to do.\nRule: \"Shouldn't\" is dictionary form ＋ 「べきではない」 — the negation goes on 「べき」, not the verb: 「無理をすべきではない」; 「しないべきだ」 isn't the usual form."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「するべきだ」是“应该勉强”，身体不舒服时这么说不合常理。",
+        "en": "「するべきだ」 is \"you should push yourself\", which makes no sense when you're unwell."
+      },
+      {
+        "zh": "「せざるを得ない」是“不得不勉强”，这里是一般性的劝告，不是迫不得已。",
+        "en": "「せざるを得ない」 is \"have no choice but to\"; this is general advice, not something forced."
+      },
+      {
+        "zh": "「したものだ」是回忆过去的习惯（以前常常……），和“身体不舒服的时候”这种劝告不符。",
+        "en": "「したものだ」 recalls a past habit (\"I used to\"); it doesn't fit advice about when you're unwell."
+      }
+    ]
+  },
+  {
+    "id": "n3-l56-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#4"
+    ],
+    "difficulty": 2,
+    "stem": "信頼を失うので、人の秘密を勝手にほかの人に話す（　）。",
+    "options": [
+      "べきではない",
+      "しかない",
+      "ことがある",
+      "ものだ"
+    ],
+    "answer": 0,
+    "full": "信頼を失うので、人の秘密を勝手にほかの人に話すべきではない。",
+    "tr": {
+      "zh": "会失去信任，所以不应该擅自把别人的秘密告诉其他人。",
+      "en": "You'll lose people's trust, so you shouldn't pass on someone's secrets without asking."
+    },
+    "why": {
+      "zh": "线索：前面的理由「信頼を失うので」（会失去信任），「勝手に」（擅自）也带批评的语气。\n规则：「辞书形（「話す」「言う」）＋べきではない」＝说话人认为不该这样做，语气强，带批评。",
+      "en": "Clue: The reason 「信頼を失うので」 (you'll lose trust), and 「勝手に」 (without asking) also sounds critical.\nRule: Dictionary form (「話す」「言う」) ＋ 「べきではない」 = the speaker judges it wrong to do; strong and critical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しかない」是“只能说出去”，和“会失去信任”矛盾。",
+        "en": "「しかない」 (no choice but to tell) contradicts \"you'll lose trust\"."
+      },
+      {
+        "zh": "「ことがある」是“有时会说出去”，“因为会失去信任所以有时会说”不合逻辑。",
+        "en": "「ことがある」 (sometimes tell) doesn't follow from \"you'll lose trust\"."
+      },
+      {
+        "zh": "「ものだ」表示“理应如此”，“理应把秘密说出去”和前因矛盾。",
+        "en": "「ものだ」 would make telling secrets the natural thing — the opposite of the reason given."
+      }
+    ]
+  },
+  {
+    "id": "n3-l56-012",
+    "type": "narabe",
+    "refs": [
+      "lesson56#4"
+    ],
+    "difficulty": 1,
+    "stem": "子供の前でそんな言葉を [_] [_] [_] [★] 。",
+    "options": [
+      "ない",
+      "べき",
+      "使う",
+      "では"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "子供の前でそんな言葉を使うべきではない。",
+    "tr": {
+      "zh": "不应该在孩子面前用那种词。",
+      "en": "You shouldn't use words like that in front of children."
+    },
+    "why": {
+      "zh": "线索：选项里有「べき」「では」「ない」，正是「べきではない」（不应该）拆开的三块。\n怎么排：「べき → では → ない」连成一块放句尾；动词辞书形「使う」放在「べき」前面，它的宾语是前面的「言葉を」。顺序：使う → べき → では → ない，★ 是「ない」。\n容易错：把「では」放到「べき」前面。顺序固定是「べき＋では＋ない」，否定跟在「べき」后面。",
+      "en": "Clue: 「べき」「では」「ない」 are 「べきではない」 (shouldn't) split into three pieces.\nOrder: 「べき → では → ない」 go together at the end; the dictionary form 「使う」 comes before 「べき」, with 「言葉を」 in the stem as its object: 使う → べき → では → ない. The ★ is 「ない」.\nTrap: Putting 「では」 before 「べき」. The order is fixed: 「べき」 ＋ 「では」 ＋ 「ない」 — the negation follows 「べき」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l56-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#5"
+    ],
+    "difficulty": 1,
+    "stem": "誰でも初めは失敗する（　）。だから、あまり気にしないで。",
+    "options": [
+      "ものだ",
+      "べきだ",
+      "わけにはいかない",
+      "ことになっている"
+    ],
+    "answer": 0,
+    "full": "誰でも初めは失敗するものだ。だから、あまり気にしないで。",
+    "tr": {
+      "zh": "谁一开始都会失败的。所以别太在意。",
+      "en": "Everyone makes mistakes at first. So don't worry about it too much."
+    },
+    "why": {
+      "zh": "线索：「誰でも初めは」（谁一开始都……）说的是普遍情况，后面「だから気にしないで」是在安慰对方。\n规则：「辞书形（「失敗する」「老いる」）＋ものだ」表示一般规律，“本来就是这样”。",
+      "en": "Clue: 「誰でも初めは」 (everyone, at first) states a general fact, and 「だから気にしないで」 is comforting the listener.\nRule: Dictionary form (「失敗する」「老いる」) ＋ 「ものだ」 states a general truth: that's just how things are."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「べきだ」是“应该失败”，失败不是义务。",
+        "en": "「べきだ」 would make failing an obligation."
+      },
+      {
+        "zh": "「わけにはいかない」是“不能失败”，和后面“别在意”矛盾。",
+        "en": "「わけにはいかない」 (mustn't fail) contradicts \"don't worry about it\"."
+      },
+      {
+        "zh": "「ことになっている」是规定，失败不是规定。",
+        "en": "「ことになっている」 makes it a rule; failing isn't a rule."
+      }
+    ]
+  },
+  {
+    "id": "n3-l56-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#5"
+    ],
+    "difficulty": 1,
+    "stem": "子供のころは、よくこの川で友達と（　）ものだ。",
+    "options": [
+      "遊んだ",
+      "遊ぶ",
+      "遊んで",
+      "遊ぼう"
+    ],
+    "answer": 0,
+    "full": "子供のころは、よくこの川で友達と遊んだものだ。",
+    "tr": {
+      "zh": "小时候常和朋友在这条河边玩。",
+      "en": "When I was a kid, I used to play by this river with my friends."
+    },
+    "why": {
+      "zh": "线索：「子供のころは」加上「よく」（常常），是在回忆小时候反复做过的事。\n规则：「た形（「遊んだ」「通った」）＋ものだ」表示带着怀念回忆过去常做的事。",
+      "en": "Clue: 「子供のころは」 plus 「よく」 (often): the speaker is recalling something done again and again as a child.\nRule: た-form (「遊んだ」「通った」) ＋ 「ものだ」 fondly recalls what one used to do."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "辞书形＋ものだ是一般道理（孩子本来就会玩），和「子供のころは」的回忆不符。",
+        "en": "Dictionary form ＋ ものだ is a general truth, not a memory of 「子供のころ」."
+      },
+      {
+        "zh": "て形不能接「ものだ」。",
+        "en": "The te-form can't take 「ものだ」."
+      },
+      {
+        "zh": "意向形不能接「ものだ」。",
+        "en": "The volitional can't take 「ものだ」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l56-015",
+    "type": "narabe",
+    "refs": [
+      "lesson56#5"
+    ],
+    "difficulty": 2,
+    "stem": "もう年末か。[_] [_] [_] [★] ね。",
+    "options": [
+      "ものです",
+      "時間がたつ",
+      "早い",
+      "のは"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "もう年末か。時間がたつのは早いものですね。",
+    "tr": {
+      "zh": "已经年底了啊。时间过得真快啊。",
+      "en": "End of the year already? Time really flies, doesn't it."
+    },
+    "why": {
+      "zh": "线索：「もう年末か」是在感慨时间过得快；选项里有「のは」「ものです」，想到「〜のは早いものだ」这种感叹。\n怎么排：「時間がたつ → のは」先连，把“时间流逝”变成主题；「早い」是对它的评价，后接「ものです」表示感慨，再接句尾「ね」。顺序：時間がたつ → のは → 早い → ものです，★ 是「ものです」。\n容易错：把「早い」放在「時間がたつ」前面。这里「早い」是谓语“快”，要放在「のは」后面。",
+      "en": "Clue: 「もう年末か」 is a sigh about how fast time goes, and the pieces 「のは」「ものです」 suggest the exclamation 「〜のは早いものだ」.\nOrder: Join 「時間がたつ → のは」 first to make \"time passing\" the topic; 「早い」 is the comment on it, followed by 「ものです」 for the feeling, then the final 「ね」: 時間がたつ → のは → 早い → ものです. The ★ is 「ものです」.\nTrap: Putting 「早い」 before 「時間がたつ」. Here 「早い」 is the predicate (\"is fast\"), so it comes after 「のは」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l56-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#1"
+    ],
+    "difficulty": 2,
+    "stem": "これは友だちに借りた大切な本だから、どんなに気に入っても、自分のものに（　）。",
+    "options": [
+      "することになっている",
+      "したほうがいいと思う",
+      "しないわけにはいかない",
+      "するわけにはいかない"
+    ],
+    "answer": 3,
+    "full": "これは友だちに借りた大切な本だから、どんなに気に入っても、自分のものにするわけにはいかない。",
+    "tr": {
+      "zh": "这是向朋友借的重要的书，所以不管多喜欢，也不能据为己有。",
+      "en": "It's a precious book I borrowed from a friend, so however much I like it, I can't keep it for myself."
+    },
+    "why": {
+      "zh": "线索：理由是「友だちに借りた大切な本だから」，后面有「どんなに気に入っても」：想要，但情理上不行。\n规则：「动词辞书形＋わけにはいかない」＝（从常识、情理上）不能……，不是能力上做不到，而是不应该那样做。",
+      "en": "Clue: The reason is 「友だちに借りた大切な本だから」, then 「どんなに気に入っても」: the speaker would like to, but it wouldn't be right.\nRule: Verb dictionary form + 「わけにはいかない」 = \"can't (by common sense or duty)\": not a lack of ability, but something one shouldn't do."
+    },
+    "wrong": [
+      {
+        "zh": "「ことになっている」表示规定或约定，借来的书不会规定变成自己的东西。",
+        "en": "「ことになっている」 states a rule or arrangement; no rule makes a borrowed book yours."
+      },
+      {
+        "zh": "「たほうがいい」是建议“最好……”，和「借りた本だから」这个理由矛盾。",
+        "en": "「たほうがいい」 advises \"had better\", which contradicts the reason 「借りた本だから」."
+      },
+      {
+        "zh": "「しないわけにはいかない」是“不能不……”，即必须据为己有，和理由相反。",
+        "en": "「しないわけにはいかない」 means \"can't not\", i.e. must keep it, the opposite of what the reason leads to."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n3-l56-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson56#4"
+    ],
+    "difficulty": 2,
+    "stem": "人にはそれぞれ事情があるのだから、自分がよく知らない人のことを簡単に（　）。",
+    "options": [
+      "悪く言うしかないだろう",
+      "悪く言うべきではない",
+      "悪く言わないことはない",
+      "悪く言ったほうがいい"
+    ],
+    "answer": 1,
+    "full": "人にはそれぞれ事情があるのだから、自分がよく知らない人のことを簡単に悪く言うべきではない。",
+    "tr": {
+      "zh": "每个人都有各自的情况，所以不应该随便说自己不太了解的人的坏话。",
+      "en": "Everyone has their own circumstances, so you shouldn't speak ill of people you don't know well so easily."
+    },
+    "why": {
+      "zh": "线索：理由是「人にはそれぞれ事情があるのだから」，后面是「よく知らない人のことを簡単に」：说话人认为这样做不对。\n规则：「动词辞书形＋べきではない」＝不应该……，根据道理、常识，劝对方或一般人不要那样做。",
+      "en": "Clue: The reason is 「人にはそれぞれ事情があるのだから」, followed by 「よく知らない人のことを簡単に」: the speaker thinks doing so is wrong.\nRule: Verb dictionary form + 「べきではない」 = \"shouldn't\": telling the listener or people in general, on grounds of reason or common sense, not to do something."
+    },
+    "wrong": [
+      {
+        "zh": "「しかない」是“只能……”，“每个人都有各自的情况”不是只能说坏话的理由。",
+        "en": "「しかない」 means \"can only\"; that everyone has their circumstances is no reason for having to speak ill of them."
+      },
+      null,
+      {
+        "zh": "「ないことはない」是“也不是不……”，是消极的肯定，和「のだから」后面要接的主张不合。",
+        "en": "「ないことはない」 means \"it's not that … not\", a reluctant yes; it doesn't fit the claim that 「のだから」 leads to."
+      },
+      {
+        "zh": "「たほうがいい」是建议去做，和「事情があるのだから」这个理由的方向相反。",
+        "en": "「たほうがいい」 advises doing it, which goes against the reason 「事情があるのだから」."
+      }
+    ]
+  }
+]

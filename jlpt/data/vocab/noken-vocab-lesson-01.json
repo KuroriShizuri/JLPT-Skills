@@ -1,0 +1,416 @@
+{
+  "level": "n5",
+  "lesson": 1,
+  "words": [
+    {
+      "id": "watashi",
+      "word": "私[わたし]",
+      "kana": "わたし",
+      "meaning": {
+        "es": "yo",
+        "en": "I"
+      },
+      "type": "pronoun"
+    },
+    {
+      "id": "anata",
+      "word": "あなた",
+      "kana": "あなた",
+      "meaning": {
+        "es": "tú, usted",
+        "en": "you"
+      },
+      "type": "pronoun"
+    },
+    {
+      "id": "ano-hito",
+      "word": "あの 人[ひと]",
+      "kana": "あのひと",
+      "meaning": {
+        "es": "aquella persona, él/ella",
+        "en": "that person, he/she"
+      },
+      "type": "pronoun"
+    },
+    {
+      "id": "ano-kata",
+      "word": "あの 方[かた]",
+      "kana": "あのかた",
+      "meaning": {
+        "es": "aquella persona (respetuoso)",
+        "en": "that person (polite)"
+      },
+      "type": "pronoun"
+    },
+    {
+      "id": "san",
+      "word": "〜さん",
+      "kana": "さん",
+      "meaning": {
+        "es": "Sr., Sra. (sufijo de respeto)",
+        "en": "Mr, Ms (polite suffix)"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "chan",
+      "word": "〜ちゃん",
+      "kana": "ちゃん",
+      "meaning": {
+        "es": "sufijo cariñoso para niños",
+        "en": "affectionate suffix for children"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "jin",
+      "word": "〜人[じん]",
+      "kana": "じん",
+      "meaning": {
+        "es": "sufijo de nacionalidad",
+        "en": "nationality suffix"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "sensei",
+      "word": "先生[せんせい]",
+      "kana": "せんせい",
+      "meaning": {
+        "es": "profesor (al dirigirse a él)",
+        "en": "teacher (when addressing them)"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kyoushi",
+      "word": "教師[きょうし]",
+      "kana": "きょうし",
+      "meaning": {
+        "es": "profesor (profesión)",
+        "en": "teacher (profession)"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "gakusei",
+      "word": "学生[がくせい]",
+      "kana": "がくせい",
+      "meaning": {
+        "es": "estudiante",
+        "en": "student"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kaishain",
+      "word": "会社員[かいしゃいん]",
+      "kana": "かいしゃいん",
+      "meaning": {
+        "es": "empleado de empresa",
+        "en": "company employee"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "shain",
+      "word": "社員[しゃいん]",
+      "kana": "しゃいん",
+      "meaning": {
+        "es": "empleado (de una empresa concreta)",
+        "en": "employee (of a particular company)"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "ginkouin",
+      "word": "銀行員[ぎんこういん]",
+      "kana": "ぎんこういん",
+      "meaning": {
+        "es": "empleado de banco",
+        "en": "bank clerk"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "isha",
+      "word": "医者[いしゃ]",
+      "kana": "いしゃ",
+      "meaning": {
+        "es": "médico",
+        "en": "doctor"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kenkyuusha",
+      "word": "研究者[けんきゅうしゃ]",
+      "kana": "けんきゅうしゃ",
+      "meaning": {
+        "es": "investigador",
+        "en": "researcher"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "daigaku",
+      "word": "大学[だいがく]",
+      "kana": "だいがく",
+      "meaning": {
+        "es": "universidad",
+        "en": "university"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "byouin",
+      "word": "病院[びょういん]",
+      "kana": "びょういん",
+      "meaning": {
+        "es": "hospital",
+        "en": "hospital"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "dare",
+      "word": "誰[だれ]",
+      "kana": "だれ",
+      "meaning": {
+        "es": "quién",
+        "en": "who"
+      },
+      "type": "interrogative"
+    },
+    {
+      "id": "donata",
+      "word": "どなた",
+      "kana": "どなた",
+      "meaning": {
+        "es": "quién (respetuoso)",
+        "en": "who (polite)"
+      },
+      "type": "interrogative"
+    },
+    {
+      "id": "sai",
+      "word": "〜歳[さい]",
+      "kana": "さい",
+      "meaning": {
+        "es": "contador de años de edad",
+        "en": "counter for years of age"
+      },
+      "type": "counter"
+    },
+    {
+      "id": "nansai",
+      "word": "何歳[なんさい]",
+      "kana": "なんさい",
+      "meaning": {
+        "es": "cuántos años",
+        "en": "how old"
+      },
+      "type": "interrogative"
+    },
+    {
+      "id": "oikutsu",
+      "word": "おいくつ",
+      "kana": "おいくつ",
+      "meaning": {
+        "es": "cuántos años (respetuoso)",
+        "en": "how old (polite)"
+      },
+      "type": "interrogative"
+    },
+    {
+      "id": "hai",
+      "word": "はい",
+      "kana": "はい",
+      "meaning": {
+        "es": "sí",
+        "en": "yes"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "iie",
+      "word": "いいえ",
+      "kana": "いいえ",
+      "meaning": {
+        "es": "no",
+        "en": "no"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "shitsurei-desu-ga",
+      "word": "失礼[しつれい]ですが",
+      "kana": "しつれいですが",
+      "meaning": {
+        "es": "disculpe, pero… (antes de una pregunta personal)",
+        "en": "excuse me, but… (before a personal question)"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "onamae-wa",
+      "word": "お 名前[なまえ]は？",
+      "kana": "おなまえは",
+      "meaning": {
+        "es": "¿cómo se llama?",
+        "en": "what is it called?"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "hajimemashite",
+      "word": "はじめまして",
+      "kana": "はじめまして",
+      "meaning": {
+        "es": "encantado (al conocer a alguien)",
+        "en": "pleased to meet you"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "douzo-yoroshiku",
+      "word": "どうぞよろしくお 願[ねが]いします",
+      "kana": "どうぞよろしくおねがいします",
+      "meaning": {
+        "es": "mucho gusto, cuento con usted",
+        "en": "nice to meet you, I look forward to it"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "kochira-wa",
+      "word": "こちらは〜さんです",
+      "kana": "こちらは…さんです",
+      "meaning": {
+        "es": "le presento al Sr./Sra. …",
+        "en": "let me introduce Mr/Ms …"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "kara-kimashita",
+      "word": "〜から 来[き]ました",
+      "kana": "からきました",
+      "meaning": {
+        "es": "vengo de… (país o lugar)",
+        "en": "I'm from… (country or place)"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "amerika",
+      "word": "アメリカ",
+      "kana": "アメリカ",
+      "meaning": {
+        "es": "Estados Unidos",
+        "en": "the United States"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "igirisu",
+      "word": "イギリス",
+      "kana": "イギリス",
+      "meaning": {
+        "es": "Reino Unido",
+        "en": "the United Kingdom"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "indo",
+      "word": "インド",
+      "kana": "インド",
+      "meaning": {
+        "es": "India",
+        "en": "India"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "indoneshia",
+      "word": "インドネシア",
+      "kana": "インドネシア",
+      "meaning": {
+        "es": "Indonesia",
+        "en": "Indonesia"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kankoku",
+      "word": "韓国[かんこく]",
+      "kana": "かんこく",
+      "meaning": {
+        "es": "Corea del Sur",
+        "en": "South Korea"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "tai",
+      "word": "タイ",
+      "kana": "タイ",
+      "meaning": {
+        "es": "Tailandia",
+        "en": "Thailand"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "chuugoku",
+      "word": "中国[ちゅうごく]",
+      "kana": "ちゅうごく",
+      "meaning": {
+        "es": "China",
+        "en": "China"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "doitsu",
+      "word": "ドイツ",
+      "kana": "ドイツ",
+      "meaning": {
+        "es": "Alemania",
+        "en": "Germany"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "nihon",
+      "word": "日本[にほん]",
+      "kana": "にほん",
+      "meaning": {
+        "es": "Japón",
+        "en": "Japan"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "furansu",
+      "word": "フランス",
+      "kana": "フランス",
+      "meaning": {
+        "es": "Francia",
+        "en": "France"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "burajiru",
+      "word": "ブラジル",
+      "kana": "ブラジル",
+      "meaning": {
+        "es": "Brasil",
+        "en": "Brazil"
+      },
+      "type": "noun"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "character": "名",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["nombre"],
+    "en": ["name"]
+  },
+  "onyomi": ["メイ", "ミョウ"],
+  "kunyomi": ["な"],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "名前[なまえ]",
+      "meaning": {
+        "es": "nombre",
+        "en": "name"
+      }
+    },
+    {
+      "word": "有名[ゆうめい]",
+      "meaning": {
+        "es": "famoso",
+        "en": "famous"
+      }
+    },
+    {
+      "word": "名刺[めいし]",
+      "meaning": {
+        "es": "tarjeta de visita",
+        "en": "business card"
+      }
+    },
+    {
+      "word": "仮名[かな]",
+      "meaning": {
+        "es": "kana (silabarios japoneses)",
+        "en": "kana (Japanese syllabaries)"
+      }
+    },
+    {
+      "word": "指名[しめい]",
+      "meaning": {
+        "es": "nombramiento",
+        "en": "appointment, nomination"
+      }
+    }
+  ],
+  "similar": ["多"]
+}

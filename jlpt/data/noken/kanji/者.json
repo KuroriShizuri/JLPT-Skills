@@ -1,0 +1,49 @@
+{
+  "character": "者",
+  "level": "n5",
+  "meanings": {
+    "es": ["persona"],
+    "en": ["person"]
+  },
+  "onyomi": ["シャ"],
+  "kunyomi": ["もの"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "若者[わかもの]",
+      "meaning": {
+        "es": "joven",
+        "en": "young"
+      }
+    },
+    {
+      "word": "何者[なにもの]",
+      "meaning": {
+        "es": "quién, qué clase de persona",
+        "en": "who, what sort of person"
+      }
+    },
+    {
+      "word": "学者[がくしゃ]",
+      "meaning": {
+        "es": "erudito",
+        "en": "scholar"
+      }
+    },
+    {
+      "word": "医者[いしゃ]",
+      "meaning": {
+        "es": "médico",
+        "en": "doctor"
+      }
+    },
+    {
+      "word": "芸者[げいしゃ]",
+      "meaning": {
+        "es": "geisha",
+        "en": "geisha"
+      }
+    }
+  ],
+  "similar": ["暑"]
+}

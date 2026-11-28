@@ -1,0 +1,63 @@
+{
+  "character": "五",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["cinco"],
+    "en": ["five"]
+  },
+  "onyomi": ["ゴ"],
+  "kunyomi": ["いつ.つ"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "五[ご]",
+      "meaning": {
+        "es": "cinco",
+        "en": "five"
+      }
+    },
+    {
+      "word": "五[いつ]つ",
+      "meaning": {
+        "es": "cinco cosas",
+        "en": "five things"
+      }
+    },
+    {
+      "word": "五分[ごふん]",
+      "meaning": {
+        "es": "cinco minutos",
+        "en": "five minutes"
+      }
+    },
+    {
+      "word": "五感[ごかん]",
+      "meaning": {
+        "es": "los cinco sentidos",
+        "en": "the five senses"
+      }
+    },
+    {
+      "word": "五月[ごがつ]",
+      "meaning": {
+        "es": "mayo",
+        "en": "May"
+      }
+    },
+    {
+      "word": "五百[ごひゃく]",
+      "meaning": {
+        "es": "quinientos",
+        "en": "five hundred"
+      }
+    },
+    {
+      "word": "五日[いつか]",
+      "meaning": {
+        "es": "día 5",
+        "en": "5th day"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "character": "力",
+  "level": "n5",
+  "meanings": {
+    "es": ["fuerza"],
+    "en": ["strength"]
+  },
+  "onyomi": ["リョク", "リキ"],
+  "kunyomi": ["ちから"],
+  "strokes": 2,
+  "examples": [
+    {
+      "word": "力[ちから]",
+      "meaning": {
+        "es": "fuerza",
+        "en": "strength"
+      }
+    },
+    {
+      "word": "協力[きょうりょく]",
+      "meaning": {
+        "es": "cooperación",
+        "en": "cooperation"
+      }
+    },
+    {
+      "word": "体力[たいりょく]",
+      "meaning": {
+        "es": "fuerza física, resistencia",
+        "en": "physical strength, stamina"
+      }
+    },
+    {
+      "word": "能力[のうりょく]",
+      "meaning": {
+        "es": "capacidad",
+        "en": "ability, capacity"
+      }
+    },
+    {
+      "word": "暴力[ぼうりょく]",
+      "meaning": {
+        "es": "violencia",
+        "en": "violence"
+      }
+    },
+    {
+      "word": "力士[りきし]",
+      "meaning": {
+        "es": "luchador de sumo",
+        "en": "sumo wrestler"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "character": "九",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["nueve"],
+    "en": ["nine"]
+  },
+  "onyomi": ["キュウ", "ク"],
+  "kunyomi": ["ここの.つ"],
+  "strokes": 2,
+  "examples": [
+    {
+      "word": "九[きゅう]",
+      "meaning": {
+        "es": "nueve",
+        "en": "nine"
+      }
+    },
+    {
+      "word": "九[ここの]つ",
+      "meaning": {
+        "es": "nueve cosas",
+        "en": "nine things"
+      }
+    },
+    {
+      "word": "九月[くがつ]",
+      "meaning": {
+        "es": "septiembre",
+        "en": "September"
+      }
+    },
+    {
+      "word": "九州[きゅうしゅう]",
+      "meaning": {
+        "es": "isla de Kyūshū",
+        "en": "the island of Kyushu"
+      }
+    },
+    {
+      "word": "九日[ここのか]",
+      "meaning": {
+        "es": "día 9",
+        "en": "9th day"
+      }
+    }
+  ]
+}

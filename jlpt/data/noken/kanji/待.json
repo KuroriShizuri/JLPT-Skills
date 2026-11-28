@@ -1,0 +1,49 @@
+{
+  "character": "待",
+  "level": "n5",
+  "meanings": {
+    "es": ["esperar"],
+    "en": ["to wait"]
+  },
+  "onyomi": ["タイ"],
+  "kunyomi": ["ま.つ"],
+  "strokes": 9,
+  "examples": [
+    {
+      "word": "待[ま]つ",
+      "meaning": {
+        "es": "esperar",
+        "en": "to wait"
+      }
+    },
+    {
+      "word": "信号待[しんごうま]ち",
+      "meaning": {
+        "es": "esperar en el semáforo",
+        "en": "to wait at the traffic light"
+      }
+    },
+    {
+      "word": "期待[きたい]",
+      "meaning": {
+        "es": "expectativa",
+        "en": "expectation"
+      }
+    },
+    {
+      "word": "招待[しょうたい]",
+      "meaning": {
+        "es": "invitación",
+        "en": "invitation"
+      }
+    },
+    {
+      "word": "接待[せったい]",
+      "meaning": {
+        "es": "recibir, atender",
+        "en": "to receive, to attend to"
+      }
+    }
+  ],
+  "similar": ["持", "時"]
+}

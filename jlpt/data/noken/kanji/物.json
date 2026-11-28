@@ -1,0 +1,48 @@
+{
+  "character": "物",
+  "level": "n5",
+  "meanings": {
+    "es": ["cosa", "objeto"],
+    "en": ["thing", "object"]
+  },
+  "onyomi": ["ブツ", "モツ"],
+  "kunyomi": ["もの"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "物[もの]",
+      "meaning": {
+        "es": "cosa, objeto",
+        "en": "thing, object"
+      }
+    },
+    {
+      "word": "物語[ものがたり]",
+      "meaning": {
+        "es": "historia, relato",
+        "en": "story, tale"
+      }
+    },
+    {
+      "word": "建物[たてもの]",
+      "meaning": {
+        "es": "edificio",
+        "en": "building"
+      }
+    },
+    {
+      "word": "植物[しょくぶつ]",
+      "meaning": {
+        "es": "planta",
+        "en": "plant"
+      }
+    },
+    {
+      "word": "荷物[にもつ]",
+      "meaning": {
+        "es": "equipaje",
+        "en": "luggage"
+      }
+    }
+  ]
+}

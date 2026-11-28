@@ -1,0 +1,3400 @@
+[
+  {
+    "id": "n3-ck-201",
+    "type": "point",
+    "scene": "会社で女の人と男の人が話しています。",
+    "question": "男の人はどうして自転車で会社に来るようになりましたか。",
+    "lines": [
+      [
+        "F",
+        "田中さん、最近自転車で来てるんですって？"
+      ],
+      [
+        "M",
+        "ええ。先月引っ越したら、駅まで歩いて20分もかかるようになっちゃって。自転車なら、会社まで直接来ても25分なんです。"
+      ],
+      [
+        "F",
+        "へえ。運動にもなるし、いいですね。"
+      ],
+      [
+        "M",
+        "運動は週末にジムでしてるので、そっちはあまり考えてないんですよ。"
+      ],
+      [
+        "F",
+        "電車代も浮くでしょう？"
+      ],
+      [
+        "M",
+        "定期代は会社が出してくれるから、それも関係ないんです。"
+      ],
+      [
+        "F",
+        "朝の満員電車に乗らなくていいのは楽でしょう。"
+      ],
+      [
+        "M",
+        "満員電車は慣れてるから、別に気にならないんですけどね。"
+      ]
+    ],
+    "options": [
+      "駅まで遠くなったから",
+      "運動不足だから",
+      "電車代が高いから",
+      "満員電車が嫌だから"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个女人和一个男人在说话。",
+        "question": "男人为什么开始骑自行车来公司了？",
+        "lines": [
+          "田中，听说你最近骑自行车来上班？",
+          "嗯。上个月搬家以后，走到车站要20分钟了。骑自行车的话，直接到公司也就25分钟。",
+          "哦。还能运动，挺好的。",
+          "运动我周末在健身房做，那方面倒没怎么考虑。",
+          "电车钱也能省下来吧？",
+          "月票钱是公司出的，所以那个也没关系。",
+          "早上不用挤满员电车很轻松吧。",
+          "满员电车我习惯了，倒不太在意。"
+        ],
+        "options": [
+          "因为离车站远了",
+          "因为运动不足",
+          "因为电车费贵",
+          "因为讨厌满员电车"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking at the office.",
+        "question": "Why has the man started cycling to work?",
+        "lines": [
+          "Tanaka-san, I hear you've been cycling to work lately.",
+          "Yes. Since I moved last month, it takes twenty minutes just to walk to the station. By bike I can come straight to the office in twenty-five.",
+          "Oh. And it's good exercise too.",
+          "I work out at the gym at weekends, so I wasn't really thinking about that.",
+          "And you save on train fares, right?",
+          "The company pays for my commuter pass, so that doesn't come into it either.",
+          "It must be nice not to ride the packed morning trains.",
+          "I'm used to crowded trains, so that doesn't really bother me."
+        ],
+        "options": [
+          "The station is now further away",
+          "He doesn't get enough exercise",
+          "Train fares are expensive",
+          "He hates crowded trains"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「先月引っ越したら、駅まで歩いて20分もかかるようになっちゃって。」\n推理：原因在他第一句：搬家后走到车站变远了，骑车直接到公司也只要25分钟。女的后面猜的运动、电车费、满员电车，他分别用「あまり考えてない」「関係ない」「別に気にならない」否定了。",
+      "en": "Evidence: The man says: 「先月引っ越したら、駅まで歩いて20分もかかるようになっちゃって。」\nReasoning: The reason is in his first answer: since moving, the station is a long walk, while cycling straight to work takes only 25 minutes. The woman's later guesses — exercise, train fares, crowded trains — he rejects with 「あまり考えてない」, 「関係ない」 and 「別に気にならない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "运动他周末在健身房做，「あまり考えてない」。",
+        "en": "He exercises at the gym at weekends and wasn't thinking about that."
+      },
+      {
+        "zh": "月票钱公司出，「関係ない」。",
+        "en": "The company pays for his pass."
+      },
+      {
+        "zh": "他说满员电车「慣れてる」，不在意。",
+        "en": "He says he's used to crowded trains."
+      }
+    ],
+    "traps": [
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-202",
+    "type": "point",
+    "scene": "男の人と女の人が話しています。",
+    "question": "女の人は新しい仕事の何が大変だと言っていますか。",
+    "lines": [
+      [
+        "M",
+        "新しい仕事、どう？もう慣れた？"
+      ],
+      [
+        "F",
+        "うーん、まだまだ。覚えることが多くて。でも、それは楽しいからいいの。"
+      ],
+      [
+        "M",
+        "会社、前より遠くなったんじゃない？"
+      ],
+      [
+        "F",
+        "電車一本で行けるし、座って本も読めるから、かえって楽なくらい。"
+      ],
+      [
+        "M",
+        "上司は？厳しい人だって言ってなかった？"
+      ],
+      [
+        "F",
+        "厳しいけど、教え方が丁寧だから助かってる。それよりつらいのは朝なんだよね。8時から始まるから、毎朝6時前に起きなきゃいけなくて。"
+      ],
+      [
+        "M",
+        "前は10時からだったもんね。"
+      ],
+      [
+        "F",
+        "そうなの。夜型だから、なかなか慣れなくて。"
+      ]
+    ],
+    "options": [
+      "覚えることが多いこと",
+      "会社が遠いこと",
+      "上司が厳しいこと",
+      "朝が早いこと"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "一个男人和一个女人在说话。",
+        "question": "女人说新工作的什么很辛苦？",
+        "lines": [
+          "新工作怎么样？习惯了吗？",
+          "嗯……还差得远。要记的东西很多。不过那个挺有意思的，没关系。",
+          "公司比以前远了吧？",
+          "坐一趟电车就到，还能坐着看书，反而更轻松。",
+          "上司呢？你不是说很严格吗？",
+          "严格是严格，不过教得很细心，帮了大忙。倒是早上难熬。8点开始上班，每天早上6点前就得起床。",
+          "以前是10点开始的嘛。",
+          "是啊。我是夜猫子，怎么也习惯不了。"
+        ],
+        "options": [
+          "要记的东西多",
+          "公司远",
+          "上司严格",
+          "早上起得早"
+        ]
+      },
+      "en": {
+        "scene": "A man and a woman are talking.",
+        "question": "What does the woman say is hard about her new job?",
+        "lines": [
+          "How's the new job? Used to it yet?",
+          "Not really. There's so much to learn. But that's fun, so it's fine.",
+          "Isn't the office further away than before?",
+          "It's one train, and I can sit and read, so if anything it's easier.",
+          "And your boss? Didn't you say she's strict?",
+          "She's strict, but she explains things carefully, which helps. What's really tough is the mornings. Work starts at eight, so I have to get up before six every day.",
+          "Your old job started at ten, didn't it?",
+          "Exactly. I'm a night owl, so I just can't get used to it."
+        ],
+        "options": [
+          "There's a lot to learn",
+          "The office is far",
+          "Her boss is strict",
+          "She has to start early"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「それよりつらいのは朝なんだよね。8時から始まるから、毎朝6時前に起きなきゃいけなくて。」\n推理：男的问的几样都被她化解：要记的多但「楽しいからいいの」，通勤「かえって楽なくらい」，上司严格但「助かってる」。「それより」引出真正辛苦的：早上8点上班，6点前就得起床。",
+      "en": "Evidence: The woman says: 「それよりつらいのは朝なんだよね。8時から始まるから、毎朝6時前に起きなきゃいけなくて。」\nReasoning: Each thing he asks about she brushes aside: lots to learn but 「楽しいからいいの」, the commute is 「かえって楽なくらい」, the boss is strict but she's 「助かってる」. 「それより」 brings in the real hardship: work starts at eight, so she's up before six."
+    },
+    "wrong": [
+      {
+        "zh": "要记的东西多，但她说「楽しいからいいの」。",
+        "en": "There's a lot to learn, but she finds it fun."
+      },
+      {
+        "zh": "一趟电车能坐着看书，「かえって楽」。",
+        "en": "One train where she can sit and read — easier, if anything."
+      },
+      {
+        "zh": "上司严格，但教得细心，「助かってる」。",
+        "en": "Her boss is strict but helpful."
+      },
+      null
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-203",
+    "type": "point",
+    "scene": "会社で女の人と部長が話しています。",
+    "question": "会議はいつになりましたか。",
+    "lines": [
+      [
+        "F",
+        "部長、来週の企画会議ですが、月曜日の午後でよろしいでしょうか。"
+      ],
+      [
+        "M",
+        "月曜は午後から出かける予定が入っちゃったんだ。火曜日はどう？"
+      ],
+      [
+        "F",
+        "火曜日は、会議室が一日全部ふさがっています。"
+      ],
+      [
+        "M",
+        "そうか。じゃあ、水曜日の朝は？"
+      ],
+      [
+        "F",
+        "水曜日は山田さんが休みを取っていて……。今回は山田さんの説明が中心なので、いないと困ります。"
+      ],
+      [
+        "M",
+        "それなら木曜日にしよう。午前でも午後でもいいよ。"
+      ],
+      [
+        "F",
+        "木曜日の午後は、山田さんがお客様の所へ行くことになっているので、午前にしておきます。"
+      ]
+    ],
+    "options": [
+      "月曜日の午後",
+      "水曜日の朝",
+      "木曜日の午前",
+      "木曜日の午後"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个女人和部长在说话。",
+        "question": "会议定在什么时候了？",
+        "lines": [
+          "部长，下周的企划会议，定在星期一下午可以吗？",
+          "星期一下午我有外出的安排了。星期二怎么样？",
+          "星期二会议室一整天都被占满了。",
+          "这样啊。那星期三早上呢？",
+          "星期三山田请假……这次主要是山田来说明，他不在不行。",
+          "那就定星期四吧。上午下午都行。",
+          "星期四下午山田要去客户那里，所以我定在上午。"
+        ],
+        "options": [
+          "星期一下午",
+          "星期三早上",
+          "星期四上午",
+          "星期四下午"
+        ]
+      },
+      "en": {
+        "scene": "A woman and her department head are talking at the office.",
+        "question": "When will the meeting be?",
+        "lines": [
+          "About next week's planning meeting — would Monday afternoon be all right?",
+          "I've got to go out on Monday afternoon now. How about Tuesday?",
+          "On Tuesday the meeting rooms are all booked the whole day.",
+          "I see. Then Wednesday morning?",
+          "Yamada-san has the day off on Wednesday… He's doing most of the presenting this time, so we need him there.",
+          "Then let's make it Thursday. Morning or afternoon, either's fine.",
+          "On Thursday afternoon Yamada-san is visiting a client, so I'll put it in the morning."
+        ],
+        "options": [
+          "Monday afternoon",
+          "Wednesday morning",
+          "Thursday morning",
+          "Thursday afternoon"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「木曜日の午後は、山田さんがお客様の所へ行くことになっているので、午前にしておきます。」\n推理：星期一下午部长外出，星期二会议室满，星期三山田请假，所以部长定星期四，「午前でも午後でもいい」；但山田下午要去客户那里，女的就定在上午。",
+      "en": "Evidence: The woman says: 「木曜日の午後は、山田さんがお客様の所へ行くことになっているので、午前にしておきます。」\nReasoning: Monday afternoon the manager is out, Tuesday the room is full, Wednesday Yamada is off, so the manager picks Thursday, 「午前でも午後でもいい」; but Yamada visits a client in the afternoon, so she books the morning."
+    },
+    "wrong": [
+      {
+        "zh": "星期一下午部长要外出。",
+        "en": "The boss is going out on Monday afternoon."
+      },
+      {
+        "zh": "星期三山田请假，他不在不行。",
+        "en": "Yamada is off on Wednesday, and he's needed."
+      },
+      null,
+      {
+        "zh": "星期四下午山田要去客户那里。",
+        "en": "Yamada is visiting a client on Thursday afternoon."
+      }
+    ],
+    "traps": [
+      "half-right",
+      "condition-conflict"
+    ]
+  },
+  {
+    "id": "n3-ck-204",
+    "type": "point",
+    "scene": "女の人と男の人が話しています。",
+    "question": "男の人はどうしてピアノを習い始めましたか。",
+    "lines": [
+      [
+        "F",
+        "佐藤さん、最近ピアノを習い始めたんですって？子どものころ、やっていたんですか。"
+      ],
+      [
+        "M",
+        "いえ、全然。楽譜も読めなかったんですよ。"
+      ],
+      [
+        "F",
+        "へえ。指を動かすと頭にいいって言いますよね。それで？"
+      ],
+      [
+        "M",
+        "そう言う人もいますけど、そういうわけじゃないんです。実は、娘がピアノを習っていて、来年の発表会で一緒に弾こうって言われたんです。"
+      ],
+      [
+        "F",
+        "すてきですね。"
+      ],
+      [
+        "M",
+        "練習は大変ですけど、娘が先生みたいに教えてくれるんですよ。"
+      ]
+    ],
+    "options": [
+      "子どものころ習っていたから",
+      "娘と一緒に弾きたいから",
+      "頭にいいと聞いたから",
+      "娘に教えたいから"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在说话。",
+        "question": "男人为什么开始学钢琴？",
+        "lines": [
+          "佐藤，听说你最近开始学钢琴了？小时候学过吗？",
+          "没有，完全没学过。连乐谱都看不懂。",
+          "哦。都说动手指对大脑好嘛。是因为这个？",
+          "也有人这么说，不过不是因为这个。其实是我女儿在学钢琴，她叫我明年的汇报演出跟她一起弹。",
+          "真好啊。",
+          "练习挺辛苦的，不过女儿像老师一样教我。"
+        ],
+        "options": [
+          "因为小时候学过",
+          "因为想和女儿一起弹",
+          "因为听说对大脑好",
+          "因为想教女儿"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking.",
+        "question": "Why did the man start learning the piano?",
+        "lines": [
+          "Sato-san, I hear you've started piano lessons. Did you play as a child?",
+          "No, not at all. I couldn't even read music.",
+          "Really. They say moving your fingers is good for the brain. Is that why?",
+          "Some people say that, but that's not the reason. Actually, my daughter takes piano lessons, and she asked me to play with her at next year's recital.",
+          "How lovely.",
+          "Practising is hard, but my daughter teaches me like a real teacher."
+        ],
+        "options": [
+          "He learned as a child",
+          "He wants to play with his daughter",
+          "He heard it's good for the brain",
+          "He wants to teach his daughter"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「実は、娘がピアノを習っていて、来年の発表会で一緒に弾こうって言われたんです。」\n推理：女的猜「頭にいい」，他用「そういうわけじゃないんです」否定，「実は」后面才是真正原因：女儿叫他在汇报演出上一起弹。他小时候「全然」没学过；是女儿「教えてくれる」，他是学的一方。",
+      "en": "Evidence: The man says: 「実は、娘がピアノを習っていて、来年の発表会で一緒に弾こうって言われたんです。」\nReasoning: She guesses 「頭にいい」, he denies it with 「そういうわけじゃないんです」, and the real reason follows 「実は」: his daughter asked him to play with her at the recital. As a child he didn't learn at all (「全然」); it's his daughter who 「教えてくれる」, so he's the learner."
+    },
+    "wrong": [
+      {
+        "zh": "他小时候完全没学过，连乐谱都看不懂。",
+        "en": "He never played as a child."
+      },
+      null,
+      {
+        "zh": "他说「そういうわけじゃないんです」。",
+        "en": "He says that isn't the reason."
+      },
+      {
+        "zh": "是女儿教他，不是他教女儿。",
+        "en": "It's his daughter who teaches him, not the other way round."
+      }
+    ],
+    "traps": [
+      "denied-guess",
+      "twisted"
+    ]
+  },
+  {
+    "id": "n3-ck-205",
+    "type": "point",
+    "scene": "女の人と男の人が話しています。",
+    "question": "男の人は新しい図書館の何が一番いいと言っていますか。",
+    "lines": [
+      [
+        "F",
+        "駅前にできた図書館、もう行った？"
+      ],
+      [
+        "M",
+        "うん、きのう行ってきた。広くて、本も多かったよ。"
+      ],
+      [
+        "F",
+        "駐車場も広いんでしょう？"
+      ],
+      [
+        "M",
+        "らしいね。でも、僕は自転車だから、それはあんまり関係ないかな。"
+      ],
+      [
+        "F",
+        "カフェもあるって聞いたけど。"
+      ],
+      [
+        "M",
+        "ああ、あるけど、ちょっと高いんだよ。それより、一人ずつ分かれた机がたくさんあって、パソコンも使えるんだ。家だと集中できないから、それが一番助かってる。"
+      ],
+      [
+        "F",
+        "へえ、私も行ってみよう。"
+      ]
+    ],
+    "options": [
+      "本の数が多いこと",
+      "駐車場が広いこと",
+      "カフェがあること",
+      "一人用の机があること"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在说话。",
+        "question": "男人说新图书馆最好的是什么？",
+        "lines": [
+          "车站前新开的图书馆，你去过了吗？",
+          "嗯，昨天去了。很宽敞，书也很多。",
+          "停车场也很大吧？",
+          "好像是。不过我骑自行车，那个跟我没什么关系。",
+          "听说还有咖啡馆。",
+          "啊，有是有，不过有点贵。比起那个，有很多一人一格的桌子，还能用电脑。在家没法集中精神，这个最帮我的忙。",
+          "哦，我也去看看。"
+        ],
+        "options": [
+          "书多",
+          "停车场大",
+          "有咖啡馆",
+          "有单人用的桌子"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking.",
+        "question": "What does the man say is best about the new library?",
+        "lines": [
+          "Have you been to the new library by the station yet?",
+          "Yeah, I went yesterday. It's spacious and has lots of books.",
+          "And the car park's big too, isn't it?",
+          "So I hear. But I go by bike, so that doesn't really matter to me.",
+          "I heard there's a café as well.",
+          "Yes, but it's a bit pricey. More than that, there are lots of individual desks, and you can use a laptop. I can't concentrate at home, so that's what helps me most.",
+          "Oh, I'll go and try it too."
+        ],
+        "options": [
+          "It has lots of books",
+          "The car park is big",
+          "There's a café",
+          "There are individual desks"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「それより、一人ずつ分かれた机がたくさんあって、パソコンも使えるんだ。」「それが一番助かってる。」\n推理：书多只是开头的印象；停车场他骑车「あんまり関係ない」，咖啡馆「ちょっと高い」；「それより」转到单人桌，在家没法集中精神，用「一番」点明这是最好的地方。",
+      "en": "Evidence: The man says: 「それより、一人ずつ分かれた机がたくさんあって、パソコンも使えるんだ。」 and 「それが一番助かってる。」\nReasoning: Lots of books is just his first impression; the car park is 「あんまり関係ない」 since he cycles, and the café is 「ちょっと高い」; 「それより」 moves to the individual desks — he can't focus at home — and 「一番」 marks them as the best part."
+    },
+    "wrong": [
+      {
+        "zh": "书多是他提到的优点之一，但最后说最好的是单人桌。",
+        "en": "Lots of books is one plus, but he says the desks matter most."
+      },
+      {
+        "zh": "他骑自行车，停车场「あんまり関係ない」。",
+        "en": "He cycles, so the car park doesn't matter to him."
+      },
+      {
+        "zh": "咖啡馆有，但「ちょっと高い」。",
+        "en": "There's a café, but it's pricey."
+      },
+      null
+    ],
+    "traps": [
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-206",
+    "type": "point",
+    "scene": "女の人と男の人が話しています。",
+    "question": "男の人が車を売ることにした一番の理由は何ですか。",
+    "lines": [
+      [
+        "F",
+        "車、売っちゃうんだって？"
+      ],
+      [
+        "M",
+        "うん。春から家で仕事をするようになって、車に乗ることがほとんどなくなっちゃったんだ。月に1、2回のために持ってるのは、もったいないと思って。"
+      ],
+      [
+        "F",
+        "そうなんだ。駐車場代も高いって言ってたもんね。"
+      ],
+      [
+        "M",
+        "まあ、それもあるけど、一番はやっぱり乗らなくなったことかな。駐車場代だけなら、何とか払えるし。"
+      ],
+      [
+        "F",
+        "古くなったわけじゃないよね。"
+      ],
+      [
+        "M",
+        "うん、まだ3年しか乗ってないから、けっこういい値段で売れそうなんだ。"
+      ],
+      [
+        "F",
+        "新しいのに買い替えたりは？"
+      ],
+      [
+        "M",
+        "しないよ。乗りたいときは、レンタカーを借りればいいからね。"
+      ]
+    ],
+    "options": [
+      "車が古くなったから",
+      "新しい車が欲しいから",
+      "あまり使わなくなったから",
+      "駐車場代が高いから"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在说话。",
+        "question": "男人决定卖车的最主要原因是什么？",
+        "lines": [
+          "听说你要把车卖了？",
+          "嗯。从春天开始在家工作，几乎不怎么开车了。为了一个月一两次留着车，觉得太浪费了。",
+          "这样啊。你也说过停车费很贵嘛。",
+          "嗯，那个也有，不过最主要还是不开了吧。光是停车费的话，也还付得起。",
+          "车也不是旧了吧。",
+          "嗯，才开了3年，好像能卖个不错的价钱。",
+          "不换辆新的吗？",
+          "不换。想开的时候租车就行了。"
+        ],
+        "options": [
+          "因为车旧了",
+          "因为想要新车",
+          "因为不怎么用了",
+          "因为停车费贵"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking.",
+        "question": "What is the main reason the man decided to sell his car?",
+        "lines": [
+          "I hear you're selling your car.",
+          "Yes. Since spring I've been working from home, and I hardly ever drive now. It seemed a waste to keep a car for once or twice a month.",
+          "I see. You did say the parking was expensive, too.",
+          "Well, there's that too, but the main thing is that I've stopped driving. I could manage the parking on its own.",
+          "It's not that it's getting old, is it?",
+          "No, I've only had it three years, so I should get a decent price for it.",
+          "Will you get a new one?",
+          "No. When I want to drive, I can just rent one."
+        ],
+        "options": [
+          "The car is getting old",
+          "He wants a new car",
+          "He hardly uses it now",
+          "Parking is expensive"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「一番はやっぱり乗らなくなったことかな。」\n推理：女的提停车费，他用「それもあるけど」承认是次要的，「一番は」说出主因：在家工作后几乎不开车了；还说「駐車場代だけなら、何とか払えるし」。车才开「3年」不旧，也不换新的，想开就租车。",
+      "en": "Evidence: The man says: 「一番はやっぱり乗らなくなったことかな。」\nReasoning: When she mentions parking fees, 「それもあるけど」 admits it as minor, and 「一番は」 gives the main reason: since working from home he hardly drives; he adds 「駐車場代だけなら、何とか払えるし」. The car is only 「3年」 old, and he won't buy another — he'll rent."
+    },
+    "wrong": [
+      {
+        "zh": "车才开了3年，还能卖个好价钱。",
+        "en": "It's only three years old."
+      },
+      {
+        "zh": "他不买新车，想开时租车。",
+        "en": "He won't buy another car; he'll rent when needed."
+      },
+      null,
+      {
+        "zh": "停车费「それもあるけど」，最主要的是不开车了；光是停车费他还付得起。",
+        "en": "Parking is a minor factor; the main thing is he no longer drives, and he could afford the parking alone."
+      }
+    ],
+    "traps": [
+      "half-right",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-207",
+    "type": "point",
+    "scene": "ホテルのフロントで女の人とホテルの人が話しています。",
+    "question": "女の人の予約は何が違っていましたか。",
+    "lines": [
+      [
+        "F",
+        "すみません、予約した林ですが。"
+      ],
+      [
+        "M",
+        "林様ですね。……2名様、今晩から2泊でございますね。"
+      ],
+      [
+        "F",
+        "はい、そうです。"
+      ],
+      [
+        "M",
+        "お部屋は禁煙のツインでご用意しております。"
+      ],
+      [
+        "F",
+        "え？禁煙はいいんですが、予約したときは和室をお願いしたんですが。"
+      ],
+      [
+        "M",
+        "大変失礼いたしました。確認いたします。……申し訳ございません、こちらの間違いでした。今晩は和室が空いておりませんので、明日からお移りいただけますか。"
+      ],
+      [
+        "F",
+        "分かりました。"
+      ]
+    ],
+    "options": [
+      "泊まる人数",
+      "泊まる日数",
+      "部屋の種類",
+      "禁煙かどうか"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "酒店前台，一个女人和酒店工作人员在说话。",
+        "question": "女人的预订哪里不对？",
+        "lines": [
+          "你好，我是预订过的林。",
+          "林女士是吧。……两位，从今晚开始住两晚，对吗？",
+          "对，没错。",
+          "房间为您准备的是禁烟双床房。",
+          "诶？禁烟是没错，不过我预订的时候要的是和室。",
+          "非常抱歉。我确认一下。……对不起，是我们弄错了。今晚和室没有空房，能请您明天再换过去吗？",
+          "好的。"
+        ],
+        "options": [
+          "住宿人数",
+          "住宿天数",
+          "房间的类型",
+          "是否禁烟"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a hotel clerk are talking at the front desk.",
+        "question": "What was wrong with the woman's booking?",
+        "lines": [
+          "Hello, I have a reservation. The name is Hayashi.",
+          "Ms Hayashi… Two guests, two nights from tonight, is that right?",
+          "Yes, that's right.",
+          "We've prepared a non-smoking twin room for you.",
+          "What? Non-smoking is fine, but when I booked I asked for a Japanese-style room.",
+          "I'm very sorry. Let me check. …I apologise, the mistake was ours. We have no Japanese-style rooms free tonight — could you move from tomorrow?",
+          "All right."
+        ],
+        "options": [
+          "The number of guests",
+          "The number of nights",
+          "The type of room",
+          "Whether it's non-smoking"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「禁煙はいいんですが、予約したときは和室をお願いしたんですが。」\n推理：两位、两晚，她答「はい、そうです」确认没错；「禁煙はいいんですが」说明禁烟也对，「〜が」后面才是问题：她订的是和室，酒店准备的是双床房，酒店也承认「こちらの間違いでした」。",
+      "en": "Evidence: The woman says: 「禁煙はいいんですが、予約したときは和室をお願いしたんですが。」\nReasoning: Two guests, two nights — she confirms with 「はい、そうです」; 「禁煙はいいんですが」 says non-smoking is right too, and the problem comes after 「〜が」: she booked a Japanese-style room but got a twin, which the hotel admits: 「こちらの間違いでした」."
+    },
+    "wrong": [
+      {
+        "zh": "两位，她说「はい、そうです」。",
+        "en": "Two guests — she confirms it."
+      },
+      {
+        "zh": "住两晚，她确认没错。",
+        "en": "Two nights — she confirms it."
+      },
+      null,
+      {
+        "zh": "她说「禁煙はいいんですが」，这一点没错。",
+        "en": "She says non-smoking is fine."
+      }
+    ],
+    "traps": [
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-208",
+    "type": "point",
+    "scene": "不動産屋で女の人と店の人が話しています。",
+    "question": "女の人はどの部屋に決めましたか。",
+    "lines": [
+      [
+        "M",
+        "こちらの四つが、ご希望に近いお部屋です。"
+      ],
+      [
+        "F",
+        "駅から近いのはどれですか。"
+      ],
+      [
+        "M",
+        "こちらの2階のお部屋と、5階のお部屋ですね。どちらも歩いて5分です。"
+      ],
+      [
+        "F",
+        "2階はちょっと……。前の部屋が1階で、夜、外の声が気になったので。"
+      ],
+      [
+        "M",
+        "では、5階のお部屋はいかがですか。ただ、エレベーターがないんですが……。"
+      ],
+      [
+        "F",
+        "毎日5階まで階段はきついですね。駅から少し遠くてもいいので、エレベーターがある所は？"
+      ],
+      [
+        "M",
+        "それなら、こちらの8階のお部屋か、3階のお部屋です。8階は家賃がご予算より少し高くなりますが、3階はご予算の中です。"
+      ],
+      [
+        "F",
+        "じゃあ、予算の中のほうでお願いします。"
+      ]
+    ],
+    "options": [
+      "2階の部屋",
+      "3階の部屋",
+      "5階の部屋",
+      "8階の部屋"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "房产中介店里一个女人和店员在说话。",
+        "question": "女人选定了哪间房？",
+        "lines": [
+          "这四间是比较接近您要求的房间。",
+          "离车站近的是哪间？",
+          "这间2楼的和5楼的。都是走路5分钟。",
+          "2楼有点……我之前的房间在1楼，晚上外面的说话声很烦。",
+          "那5楼的怎么样？不过没有电梯……",
+          "每天爬楼梯上5楼太累了。离车站稍远点也行，有电梯的呢？",
+          "那就是这间8楼的或者3楼的。8楼的房租比您的预算稍高一点，3楼的在预算之内。",
+          "那就要预算之内的那间。"
+        ],
+        "options": [
+          "2楼的房间",
+          "3楼的房间",
+          "5楼的房间",
+          "8楼的房间"
+        ]
+      },
+      "en": {
+        "scene": "A woman and an estate agent are talking.",
+        "question": "Which flat did the woman choose?",
+        "lines": [
+          "These four are the flats closest to what you're looking for.",
+          "Which ones are near the station?",
+          "This one on the second floor and the one on the fifth. Both are a five-minute walk.",
+          "The second floor's not ideal… My last place was on the ground floor, and voices outside bothered me at night.",
+          "Then how about the fifth floor? The only thing is, there's no lift…",
+          "Climbing to the fifth floor every day would be hard. I don't mind being a bit further from the station — what's there with a lift?",
+          "Then it's this one on the eighth floor or the one on the third. The eighth floor is a little over your budget; the third floor is within it.",
+          "Then the one within my budget, please."
+        ],
+        "options": [
+          "The second-floor flat",
+          "The third-floor flat",
+          "The fifth-floor flat",
+          "The eighth-floor flat"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：店员说：「8階は家賃がご予算より少し高くなりますが、3階はご予算の中です。」女的说：「じゃあ、予算の中のほうでお願いします。」\n推理：2楼她怕晚上外面吵，5楼「エレベーターがない」；她放宽条件「駅から少し遠くてもいい」，要有电梯的，剩8楼和3楼；8楼超预算，「予算の中のほう」就是3楼。\n容易错：答案没直接说楼层，要把「予算の中のほう」对应回3楼。",
+      "en": "Evidence: The agent says: 「8階は家賃がご予算より少し高くなりますが、3階はご予算の中です。」 The woman says: 「じゃあ、予算の中のほうでお願いします。」\nReasoning: The second floor she rejects for night noise, the fifth has 「エレベーターがない」; she relaxes her terms — 「駅から少し遠くてもいい」 — for a lift, leaving the eighth and third floors; the eighth is over budget, so 「予算の中のほう」 is the third.\nTrap: she doesn't name the floor; you must map 「予算の中のほう」 back to the third."
+    },
+    "wrong": [
+      {
+        "zh": "2楼她担心晚上外面吵。",
+        "en": "She worries about noise on a low floor."
+      },
+      null,
+      {
+        "zh": "5楼没有电梯，每天爬楼梯太累。",
+        "en": "The fifth floor has no lift."
+      },
+      {
+        "zh": "8楼房租超出预算。",
+        "en": "The eighth floor is over her budget."
+      }
+    ],
+    "traps": [
+      "condition-conflict",
+      "other-option-attribute"
+    ]
+  },
+  {
+    "id": "n3-ck-209",
+    "type": "point",
+    "scene": "会社で男の人と女の人が話しています。",
+    "question": "女の人はどうして会議に遅れましたか。",
+    "lines": [
+      [
+        "M",
+        "鈴木さん、けさの会議、どうしたの？寝坊？"
+      ],
+      [
+        "F",
+        "いえ、いつもどおり起きたんですけど……。"
+      ],
+      [
+        "M",
+        "じゃあ、電車が遅れたとか？雨で止まった線があったって聞いたけど。"
+      ],
+      [
+        "F",
+        "私の乗る線は大丈夫でした。実は、駅で具合の悪そうなおばあさんがいて、駅員さんを呼んだりしていたんです。"
+      ],
+      [
+        "M",
+        "そうだったんだ。それはしかたないね。"
+      ],
+      [
+        "F",
+        "すぐ連絡しようと思ったんですけど、あいにく携帯を家に忘れてしまっていて……。"
+      ],
+      [
+        "M",
+        "次からは、誰かの電話を借りてでも連絡してね。"
+      ]
+    ],
+    "options": [
+      "人を助けていたから",
+      "寝坊したから",
+      "電車が止まったから",
+      "携帯を忘れたから"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个男人和一个女人在说话。",
+        "question": "女人为什么开会迟到了？",
+        "lines": [
+          "铃木，今天早上开会怎么了？睡过头了？",
+          "没有，我跟平时一样起床的……",
+          "那是电车晚点了？听说有线路因为下雨停了。",
+          "我坐的线路没问题。其实是在车站有个看起来不舒服的老奶奶，我去叫站务员什么的。",
+          "原来是这样。那也没办法。",
+          "我本来想马上联系的，可是不巧把手机忘在家里了……",
+          "下次就算借别人的电话也要联系一下哦。"
+        ],
+        "options": [
+          "因为在帮助别人",
+          "因为睡过头了",
+          "因为电车停了",
+          "因为忘了带手机"
+        ]
+      },
+      "en": {
+        "scene": "A man and a woman are talking at the office.",
+        "question": "Why was the woman late for the meeting?",
+        "lines": [
+          "Suzuki-san, what happened this morning at the meeting? Did you oversleep?",
+          "No, I got up at the usual time…",
+          "Then was your train late? I heard some lines stopped because of the rain.",
+          "My line was fine. Actually, there was an elderly woman at the station who looked unwell, and I was calling the station staff and so on.",
+          "Oh, I see. That couldn't be helped.",
+          "I wanted to let you know right away, but unfortunately I'd left my phone at home…",
+          "Next time, get in touch even if you have to borrow someone's phone."
+        ],
+        "options": [
+          "She was helping someone",
+          "She overslept",
+          "Her train stopped",
+          "She forgot her phone"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「実は、駅で具合の悪そうなおばあさんがいて、駅員さんを呼んだりしていたんです。」\n推理：睡过头被「いつもどおり起きた」否定，电车停被「私の乗る線は大丈夫でした」否定；「実は」后面才是真正原因：在车站帮不舒服的老奶奶叫站务员。忘带手机是没能「すぐ連絡」的原因，不是迟到的原因。",
+      "en": "Evidence: The woman says: 「実は、駅で具合の悪そうなおばあさんがいて、駅員さんを呼んだりしていたんです。」\nReasoning: Oversleeping is denied with 「いつもどおり起きた」, a stopped train with 「私の乗る線は大丈夫でした」; the real reason follows 「実は」: she was getting staff for an elderly woman who seemed unwell. The forgotten phone explains why she couldn't 「すぐ連絡」, not why she was late."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "她说「いつもどおり起きた」。",
+        "en": "She got up at the usual time."
+      },
+      {
+        "zh": "她坐的线路「大丈夫でした」。",
+        "en": "Her line was running normally."
+      },
+      {
+        "zh": "忘带手机是没能联系的原因，不是迟到的原因。",
+        "en": "Forgetting her phone is why she couldn't call, not why she was late."
+      }
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-210",
+    "type": "point",
+    "scene": "大学で男の先輩と女の学生が話しています。",
+    "question": "男の先輩は面接で何が一番大切だと言っていますか。",
+    "lines": [
+      [
+        "F",
+        "先輩、来週初めての面接なんです。どんな服で行けばいいですか。"
+      ],
+      [
+        "M",
+        "服は普通のスーツでいいよ。みんな同じだから、あまり気にしなくて大丈夫。"
+      ],
+      [
+        "F",
+        "敬語も心配で……。"
+      ],
+      [
+        "M",
+        "少しぐらい間違えても、それで落とされることはないよ。それより、会社のことをよく調べておくことかな。"
+      ],
+      [
+        "F",
+        "ホームページは全部読みました。"
+      ],
+      [
+        "M",
+        "読むだけじゃだめだよ。どうしてその会社で働きたいのか、自分の言葉で言えるようにしておくことが何より大事なんだ。覚えた文を読むように話す人は、すぐ分かるからね。"
+      ]
+    ],
+    "options": [
+      "服装に気をつけること",
+      "正しい敬語を使うこと",
+      "ホームページをよく読むこと",
+      "自分の言葉で理由を話すこと"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "大学里一个男前辈和一个女学生在说话。",
+        "question": "男前辈说面试时最重要的是什么？",
+        "lines": [
+          "前辈，我下周第一次面试。穿什么衣服去好呢？",
+          "衣服穿普通的西装就行。大家都一样，不用太在意。",
+          "我还担心敬语……",
+          "稍微说错一点，也不会因此被刷掉。比起那个，要好好了解一下公司吧。",
+          "官网我全看了。",
+          "光看是不行的。为什么想在那家公司工作，要能用自己的话说出来，这比什么都重要。像念背好的句子一样说话的人，一听就知道。"
+        ],
+        "options": [
+          "注意服装",
+          "使用正确的敬语",
+          "好好看官网",
+          "用自己的话说理由"
+        ]
+      },
+      "en": {
+        "scene": "An older male student and a female student are talking at university.",
+        "question": "What does he say matters most in an interview?",
+        "lines": [
+          "I've got my first job interview next week. What should I wear?",
+          "An ordinary suit is fine. Everyone wears the same, so don't worry about it.",
+          "I'm worried about my keigo too…",
+          "Even if you slip up a little, they won't fail you for it. More important is to find out about the company properly.",
+          "I've read their whole website.",
+          "Just reading isn't enough. Being able to say in your own words why you want to work there — that matters more than anything. They can tell straight away when someone's reciting something memorised."
+        ],
+        "options": [
+          "Paying attention to clothes",
+          "Using correct keigo",
+          "Reading the website carefully",
+          "Giving reasons in your own words"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：前辈说：「どうしてその会社で働きたいのか、自分の言葉で言えるようにしておくことが何より大事なんだ。」\n推理：服装「あまり気にしなくて大丈夫」，敬语错一点「落とされることはない」；他先说「会社のことをよく調べておく」，听她说看完官网，又说「読むだけじゃだめだよ」，最后用「何より大事」点出最重要的：用自己的话说出理由。",
+      "en": "Evidence: The senior student says: 「どうしてその会社で働きたいのか、自分の言葉で言えるようにしておくことが何より大事なんだ。」\nReasoning: Clothes — 「あまり気にしなくて大丈夫」; small keigo slips — 「落とされることはない」. He first says 「会社のことをよく調べておく」, then, hearing she read the website, 「読むだけじゃだめだよ」, and 「何より大事」 marks the top point: give your reason in your own words."
+    },
+    "wrong": [
+      {
+        "zh": "衣服穿普通西装，「気にしなくて大丈夫」。",
+        "en": "An ordinary suit is fine; don't worry about it."
+      },
+      {
+        "zh": "敬语说错一点「落とされることはない」。",
+        "en": "Small keigo mistakes won't fail you."
+      },
+      {
+        "zh": "他说只看官网「だめ」，这还不够。",
+        "en": "He says just reading the website isn't enough."
+      },
+      null
+    ],
+    "traps": [
+      "half-right",
+      "denied-guess"
+    ]
+  },
+  {
+    "id": "n3-ck-211",
+    "type": "point",
+    "scene": "自転車屋で女の人と店の人が話しています。",
+    "question": "女の人はいつ自転車を取りに来ますか。",
+    "lines": [
+      [
+        "F",
+        "すみません、ブレーキの修理、どのくらいかかりますか。"
+      ],
+      [
+        "M",
+        "部品を取り寄せるので、早くても金曜日になりますね。"
+      ],
+      [
+        "F",
+        "金曜日は仕事で遅くなるんです。お店は何時までですか。"
+      ],
+      [
+        "M",
+        "平日は7時までです。"
+      ],
+      [
+        "F",
+        "それだと間に合わないですね。土曜日はどうですか。"
+      ],
+      [
+        "M",
+        "土曜日は6時まで開いています。日曜日は休みです。"
+      ],
+      [
+        "F",
+        "じゃあ、土曜日に来ます。午前中は用事があるので、夕方になりますけど。"
+      ],
+      [
+        "M",
+        "6時までなら大丈夫ですよ。"
+      ]
+    ],
+    "options": [
+      "金曜日の夜",
+      "土曜日の午前",
+      "土曜日の夕方",
+      "日曜日の午前"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "自行车店里一个女人和店员在说话。",
+        "question": "女人什么时候来取自行车？",
+        "lines": [
+          "不好意思，修刹车要多长时间？",
+          "要调零件，最快也得星期五。",
+          "星期五我工作要到很晚。店开到几点？",
+          "平日开到7点。",
+          "那就赶不上了。星期六呢？",
+          "星期六开到6点。星期天休息。",
+          "那我星期六来。上午有事，所以会是傍晚。",
+          "6点之前就没问题。"
+        ],
+        "options": [
+          "星期五晚上",
+          "星期六上午",
+          "星期六傍晚",
+          "星期天上午"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a shop assistant are talking at a bicycle shop.",
+        "question": "When will the woman come to collect her bicycle?",
+        "lines": [
+          "Excuse me, how long will it take to fix the brakes?",
+          "We have to order the part, so Friday at the earliest.",
+          "I'll be working late on Friday. What time do you close?",
+          "Seven on weekdays.",
+          "Then I won't make it. What about Saturday?",
+          "We're open until six on Saturday. We're closed on Sunday.",
+          "Then I'll come on Saturday. I've got something on in the morning, so it'll be in the evening.",
+          "Any time before six is fine."
+        ],
+        "options": [
+          "Friday evening",
+          "Saturday morning",
+          "Saturday evening",
+          "Sunday morning"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「じゃあ、土曜日に来ます。午前中は用事があるので、夕方になりますけど。」\n推理：最快星期五修好，但她工作到很晚，赶不上「平日は7時まで」；星期天「休み」；星期六开到6点，上午有事，所以傍晚来，店员也说「6時までなら大丈夫」。",
+      "en": "Evidence: The woman says: 「じゃあ、土曜日に来ます。午前中は用事があるので、夕方になりますけど。」\nReasoning: The repair is ready Friday at the earliest, but she works late and can't make 「平日は7時まで」; Sunday is 「休み」; Saturday is open until six and her morning is busy, so she'll come in the evening, and the clerk says 「6時までなら大丈夫」."
+    },
+    "wrong": [
+      {
+        "zh": "星期五她工作到很晚，赶不上7点关门。",
+        "en": "She works late on Friday and can't make it before seven."
+      },
+      {
+        "zh": "星期六上午她有事。",
+        "en": "She has plans on Saturday morning."
+      },
+      null,
+      {
+        "zh": "星期天店休息。",
+        "en": "The shop is closed on Sunday."
+      }
+    ],
+    "traps": [
+      "half-right",
+      "condition-conflict"
+    ]
+  },
+  {
+    "id": "n3-ck-212",
+    "type": "point",
+    "scene": "会社で男の人と女の人が話しています。",
+    "question": "女の人はどうして毎日お弁当を作っていますか。",
+    "lines": [
+      [
+        "M",
+        "吉田さん、毎日お弁当作ってるよね。節約？"
+      ],
+      [
+        "F",
+        "節約っていうより……。社員食堂も安いしね。"
+      ],
+      [
+        "M",
+        "じゃあ、ダイエットとか？"
+      ],
+      [
+        "F",
+        "ううん、普通の量は食べてるよ。実はね、朝料理をしてると、頭がすっきりして、仕事のことを考える時間になるの。今日は何からやろうかな、とか。"
+      ],
+      [
+        "M",
+        "へえ、そうなんだ。"
+      ],
+      [
+        "F",
+        "食堂も嫌いじゃないから、週に一回は行くけどね。"
+      ]
+    ],
+    "options": [
+      "お金を節約したいから",
+      "仕事のことを考えられるから",
+      "ダイエットをしているから",
+      "食堂の料理が嫌いだから"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个男人和一个女人在说话。",
+        "question": "女人为什么每天做便当？",
+        "lines": [
+          "吉田，你每天都做便当啊。是为了省钱？",
+          "与其说是省钱……员工食堂也挺便宜的。",
+          "那是减肥？",
+          "不是，饭量很正常。其实啊，早上做饭的时候脑子很清醒，能变成想工作的时间。比如今天先从什么做起之类的。",
+          "哦，原来是这样。",
+          "食堂我也不讨厌，一周也会去一次。"
+        ],
+        "options": [
+          "因为想省钱",
+          "因为能考虑工作的事",
+          "因为在减肥",
+          "因为讨厌食堂的饭菜"
+        ]
+      },
+      "en": {
+        "scene": "A man and a woman are talking at the office.",
+        "question": "Why does the woman make a packed lunch every day?",
+        "lines": [
+          "Yoshida-san, you make your own lunch every day, don't you? To save money?",
+          "It's not really about saving… The staff canteen's cheap anyway.",
+          "Then are you on a diet?",
+          "No, I eat a normal amount. Actually, when I cook in the morning, my head clears and it becomes my time to think about work — like what to start on today.",
+          "Huh, I see.",
+          "I don't dislike the canteen, though — I go once a week."
+        ],
+        "options": [
+          "She wants to save money",
+          "It gives her time to think about work",
+          "She's on a diet",
+          "She dislikes the canteen food"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「実はね、朝料理をしてると、頭がすっきりして、仕事のことを考える時間になるの。」\n推理：男的猜的理由都被否定：「節約っていうより」否定省钱（食堂也便宜），「普通の量は食べてるよ」否定减肥，「食堂も嫌いじゃない」。「実はね」后面才是真正原因：早上做饭时能想工作的事。",
+      "en": "Evidence: The woman says: 「実はね、朝料理をしてると、頭がすっきりして、仕事のことを考える時間になるの。」\nReasoning: His guesses are all denied: 「節約っていうより」 rules out saving (the canteen is cheap too), 「普通の量は食べてるよ」 rules out dieting, and 「食堂も嫌いじゃない」. The real reason follows 「実はね」: cooking in the morning gives her time to think about work."
+    },
+    "wrong": [
+      {
+        "zh": "她说「節約っていうより」，不是为了省钱，而且食堂也便宜。",
+        "en": "She says 「節約っていうより」 — it isn't about saving, and the canteen is cheap too."
+      },
+      null,
+      {
+        "zh": "她说「普通の量は食べてるよ」，不是减肥。",
+        "en": "She eats a normal amount — no diet."
+      },
+      {
+        "zh": "她说「食堂も嫌いじゃない」。",
+        "en": "She says she doesn't dislike the canteen."
+      }
+    ],
+    "traps": [
+      "denied-guess"
+    ]
+  },
+  {
+    "id": "n3-ck-213",
+    "type": "point",
+    "scene": "女の人と男の人が話しています。",
+    "question": "男の人は新しいスマートフォンの何が不便だと言っていますか。",
+    "lines": [
+      [
+        "F",
+        "新しいスマホにしたんだ。どう？"
+      ],
+      [
+        "M",
+        "画面が大きくて見やすいし、写真もきれいに撮れるよ。"
+      ],
+      [
+        "F",
+        "大きいと重くない？"
+      ],
+      [
+        "M",
+        "それが、前のより軽いくらいなんだ。電池も二日ぐらいもつし。"
+      ],
+      [
+        "F",
+        "じゃあ、言うことないね。"
+      ],
+      [
+        "M",
+        "ただね、大きすぎてズボンのポケットに入らないんだよ。いつもかばんに入れておかなきゃいけなくて、電話がかかって来ても気がつかないことがあるんだ。"
+      ]
+    ],
+    "options": [
+      "画面が見にくいこと",
+      "重くて疲れること",
+      "ポケットに入らないこと",
+      "電池がすぐなくなること"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在说话。",
+        "question": "男人说新智能手机什么地方不方便？",
+        "lines": [
+          "你换新手机了啊。怎么样？",
+          "屏幕大，看得清楚，照片也拍得很漂亮。",
+          "大的话不重吗？",
+          "那倒没有，比以前的还轻一点。电池也能用两天左右。",
+          "那就没得挑了。",
+          "不过啊，太大了放不进裤子口袋。总得放在包里，有时候来电话了都没注意到。"
+        ],
+        "options": [
+          "屏幕看不清",
+          "太重，拿着累",
+          "放不进口袋",
+          "电池很快没电"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking.",
+        "question": "What does the man say is inconvenient about his new smartphone?",
+        "lines": [
+          "You've got a new phone. How is it?",
+          "The screen's big and easy to see, and it takes nice photos.",
+          "Isn't a big one heavy?",
+          "Actually, it's even lighter than my old one. And the battery lasts about two days.",
+          "Then it's perfect.",
+          "The thing is, it's too big to fit in my trouser pocket. I always have to keep it in my bag, and sometimes I don't notice when someone calls."
+        ],
+        "options": [
+          "The screen is hard to see",
+          "It's heavy and tiring",
+          "It doesn't fit in his pocket",
+          "The battery runs out fast"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「ただね、大きすぎてズボンのポケットに入らないんだよ。」\n推理：前面说的都是优点：「見やすい」，比以前的「軽い」，电池「二日ぐらいもつ」。「ただね」一转，引出不方便的地方：太大放不进裤子口袋，只能放包里，有时漏接电话。",
+      "en": "Evidence: The man says: 「ただね、大きすぎてズボンのポケットに入らないんだよ。」\nReasoning: Everything before is a plus: 「見やすい」, 「軽い」 than his old one, a battery that lasts 「二日ぐらいもつ」. 「ただね」 turns to the drawback: too big for his trouser pocket, so it lives in his bag and he sometimes misses calls."
+    },
+    "wrong": [
+      {
+        "zh": "屏幕大，「見やすい」。",
+        "en": "The screen is big and easy to see."
+      },
+      {
+        "zh": "比以前的还轻。",
+        "en": "It's lighter than his old phone."
+      },
+      null,
+      {
+        "zh": "电池能用两天左右。",
+        "en": "The battery lasts about two days."
+      }
+    ],
+    "traps": [
+      "mentioned-not-asked",
+      "twisted"
+    ]
+  },
+  {
+    "id": "n3-ck-214",
+    "type": "point",
+    "scene": "会社で女の人と男の人が話しています。",
+    "question": "女の人は資料の翻訳を誰に頼みますか。",
+    "lines": [
+      [
+        "F",
+        "この資料、英語にしなきゃいけないんだけど、誰か頼める人いないかな。"
+      ],
+      [
+        "M",
+        "英語なら山本さんが一番上手だよ。アメリカに住んでたし。"
+      ],
+      [
+        "F",
+        "山本さん、今週は出張でいないの。"
+      ],
+      [
+        "M",
+        "そうか。じゃあ、田中さんは？"
+      ],
+      [
+        "F",
+        "田中さんは、自分の仕事で手がいっぱいだって言ってた。"
+      ],
+      [
+        "M",
+        "新しく入った林さんはどう？大学で英語を勉強してたって聞いたよ。"
+      ],
+      [
+        "F",
+        "そうなんだ。じゃあ、林さんにお願いしてみる。山本さんが帰って来たら、一度見てもらえば安心だし。"
+      ],
+      [
+        "M",
+        "僕も少しなら手伝えるけど。"
+      ],
+      [
+        "F",
+        "ありがとう。でも、大丈夫。"
+      ]
+    ],
+    "options": [
+      "林さん",
+      "山本さん",
+      "田中さん",
+      "男の人"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个女人和一个男人在说话。",
+        "question": "女人要请谁翻译资料？",
+        "lines": [
+          "这份资料得翻成英语，有没有能拜托的人呢？",
+          "英语的话山本最好。他在美国住过。",
+          "山本这周出差不在。",
+          "这样啊。那田中呢？",
+          "田中说自己的工作已经忙不过来了。",
+          "新来的林怎么样？听说他在大学学过英语。",
+          "是吗。那我拜托林试试。等山本回来再请他看一遍，就放心了。",
+          "我也可以帮一点忙。",
+          "谢谢。不过不用了。"
+        ],
+        "options": [
+          "林",
+          "山本",
+          "田中",
+          "男人"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking at the office.",
+        "question": "Who will the woman ask to translate the document?",
+        "lines": [
+          "This document has to go into English. Is there anyone I could ask?",
+          "Yamamoto-san's English is the best. He used to live in America.",
+          "Yamamoto-san's away on business this week.",
+          "Oh. Then what about Tanaka-san?",
+          "Tanaka-san said she's got her hands full with her own work.",
+          "How about Hayashi-san, who just joined? I heard he studied English at university.",
+          "Really? Then I'll ask Hayashi-san. And if Yamamoto-san checks it once he's back, I'll feel safe.",
+          "I could help a bit too, you know.",
+          "Thanks. But it's fine."
+        ],
+        "options": [
+          "Hayashi-san",
+          "Yamamoto-san",
+          "Tanaka-san",
+          "The man"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「じゃあ、林さんにお願いしてみる。」\n推理：山本英语最好，但「今週は出張でいない」，回来后只是「一度見てもらえば」帮忙检查；田中自己的工作「手がいっぱい」；男的说能帮一点，她用「でも、大丈夫」谢绝。所以翻译拜托林。",
+      "en": "Evidence: The woman says: 「じゃあ、林さんにお願いしてみる。」\nReasoning: Yamamoto is best at English but 「今週は出張でいない」, and after he's back she'll only have him 「一度見てもらえば」 to check it; Tanaka's 「手がいっぱい」; the man offers a little help and she declines with 「でも、大丈夫」. So Hayashi does the translation."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "山本这周出差，回来后只是帮忙看一遍。",
+        "en": "Yamamoto is away; he'll only check it after he's back."
+      },
+      {
+        "zh": "田中自己的工作忙不过来。",
+        "en": "Tanaka is too busy with her own work."
+      },
+      {
+        "zh": "男人说能帮忙，她说「大丈夫」谢绝了。",
+        "en": "She thanks the man but declines his offer."
+      }
+    ],
+    "traps": [
+      "condition-conflict",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-215",
+    "type": "point",
+    "scene": "男の人と女の人が話しています。",
+    "question": "女の人はどうして旅行に行かないことにしましたか。",
+    "lines": [
+      [
+        "M",
+        "夏休み、北海道に行くんだよね。楽しみだね。"
+      ],
+      [
+        "F",
+        "それがね、行かないことにしたの。最初は、休みが取れないかもしれないって言われて、やめようかと思ってたんだけど、休みは何とか取れたんだ。"
+      ],
+      [
+        "M",
+        "よかったじゃない。"
+      ],
+      [
+        "F",
+        "うん。でもそのあと、実家の店で働いてる人がけがをしちゃって、しばらく来られなくなったの。夏は一番忙しいから、手伝いに帰ることにしたんだ。"
+      ],
+      [
+        "M",
+        "そっか。それは大変だね。飛行機のチケットは？"
+      ],
+      [
+        "F",
+        "もう取ってあったんだけど、キャンセルした。北海道は冬に行こうかなと思ってる。"
+      ]
+    ],
+    "options": [
+      "飛行機の席がなかったから",
+      "実家の店を手伝うから",
+      "休みが取れなかったから",
+      "冬に行きたくなったから"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "一个男人和一个女人在说话。",
+        "question": "女人为什么决定不去旅行了？",
+        "lines": [
+          "暑假要去北海道吧。真期待啊。",
+          "其实啊，我决定不去了。一开始被告知可能请不到假，本来想算了，不过假总算请到了。",
+          "那不是挺好的嘛。",
+          "嗯。可后来老家店里干活的人受了伤，有一阵子来不了了。夏天最忙，所以我决定回去帮忙。",
+          "这样啊。那可真不容易。机票呢？",
+          "已经订好了，不过取消了。北海道打算冬天再去。"
+        ],
+        "options": [
+          "因为没有机票",
+          "因为要帮老家的店",
+          "因为请不到假",
+          "因为想冬天去了"
+        ]
+      },
+      "en": {
+        "scene": "A man and a woman are talking.",
+        "question": "Why did the woman decide not to go on her trip?",
+        "lines": [
+          "You're off to Hokkaido for the summer holidays, right? Must be looking forward to it.",
+          "Actually, I've decided not to go. At first I was told I might not get the time off and thought about giving up, but in the end I managed to get it.",
+          "Well, that's good.",
+          "Yeah. But after that, someone who works at my family's shop got hurt and can't come in for a while. Summer's the busiest time, so I decided to go home and help.",
+          "I see. That's tough. What about your plane ticket?",
+          "I'd already booked it, but I cancelled. I'm thinking of going to Hokkaido in the winter instead."
+        ],
+        "options": [
+          "There were no seats on the plane",
+          "She's going to help at the family shop",
+          "She couldn't get time off",
+          "She'd rather go in winter"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「夏は一番忙しいから、手伝いに帰ることにしたんだ。」\n推理：她先提担心请不到假，但「休みは何とか取れたんだ」，这个原因已经不成立；「でもそのあと」老家店里的人受伤，夏天最忙，才决定回去帮忙。机票是她自己「キャンセルした」，冬天去是以后的打算。",
+      "en": "Evidence: The woman says: 「夏は一番忙しいから、手伝いに帰ることにしたんだ。」\nReasoning: She first mentions worrying about time off, but 「休みは何とか取れたんだ」, so that reason no longer holds; 「でもそのあと」 someone at the family shop got hurt, summer is the busiest time, so she's going home to help. She 「キャンセルした」 the ticket herself, and winter is a later plan."
+    },
+    "wrong": [
+      {
+        "zh": "机票已经订好了，是她自己取消的。",
+        "en": "She had booked a ticket and cancelled it herself."
+      },
+      null,
+      {
+        "zh": "一开始担心请不到假，但「何とか取れた」。",
+        "en": "She worried about the time off at first, but she got it."
+      },
+      {
+        "zh": "冬天去是取消以后的打算，不是不去的原因。",
+        "en": "Going in winter is her plan after cancelling, not the reason."
+      }
+    ],
+    "traps": [
+      "mentioned-not-asked",
+      "tense"
+    ]
+  },
+  {
+    "id": "n3-ck-216",
+    "type": "point",
+    "scene": "喫茶店で女の人と男の人が話しています。",
+    "question": "男の人がこの店によく来る一番の理由は何ですか。",
+    "lines": [
+      [
+        "F",
+        "この喫茶店、よく来るんですか。"
+      ],
+      [
+        "M",
+        "ええ、週に三回ぐらい。コーヒーもまあまあおいしいし、値段も駅前の店と変わらないし、昼間は静かで本も読めるし。"
+      ],
+      [
+        "F",
+        "いいところばかりですね。"
+      ],
+      [
+        "M",
+        "でも、一番の理由は時間かな。ここ、夜11時までやってるんです。仕事が遅く終わっても寄れる店って、この辺にはここしかなくて。"
+      ],
+      [
+        "F",
+        "なるほど。じゃあ、夜も静かなんですか。"
+      ],
+      [
+        "M",
+        "いや、夜は仕事帰りの人で、けっこうにぎやかですよ。"
+      ]
+    ],
+    "options": [
+      "コーヒーがおいしいから",
+      "値段が安いから",
+      "店の中が静かだから",
+      "遅くまで開いているから"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "咖啡店里一个女人和一个男人在说话。",
+        "question": "男人常来这家店的最主要原因是什么？",
+        "lines": [
+          "这家咖啡店你常来吗？",
+          "嗯，一周三次左右。咖啡还算好喝，价格也跟车站前的店差不多，白天安静，还能看书。",
+          "全是优点啊。",
+          "不过最主要的原因是时间吧。这里开到晚上11点。工作结束得晚也能顺路来的店，这附近只有这一家。",
+          "原来如此。那晚上也安静吗？",
+          "不，晚上下班的人很多，挺热闹的。"
+        ],
+        "options": [
+          "因为咖啡好喝",
+          "因为价格便宜",
+          "因为店里安静",
+          "因为开到很晚"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking in a café.",
+        "question": "What is the main reason the man often comes to this café?",
+        "lines": [
+          "Do you come to this café a lot?",
+          "Yes, about three times a week. The coffee's pretty good, the prices are the same as the place by the station, and in the daytime it's quiet enough to read.",
+          "Nothing but good points, then.",
+          "But the main reason is the hours. This place is open until eleven at night. It's the only café around here I can drop into even when I finish work late.",
+          "I see. So is it quiet at night too?",
+          "No, at night it's quite lively with people on their way home from work."
+        ],
+        "options": [
+          "The coffee is good",
+          "It's cheap",
+          "It's quiet inside",
+          "It's open late"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「でも、一番の理由は時間かな。ここ、夜11時までやってるんです。」\n推理：他先列咖啡、价格、安静几个优点，「でも、一番の理由は」转到营业时间：开到晚上11点，下班晚也能来。价格只是「駅前の店と変わらない」，没说便宜；安静只在「昼間」，晚上「けっこうにぎやか」。",
+      "en": "Evidence: The man says: 「でも、一番の理由は時間かな。ここ、夜11時までやってるんです。」\nReasoning: He lists the coffee, the prices and the quiet, then 「でも、一番の理由は」 turns to the hours: open till eleven, so he can drop in after working late. Prices are only 「駅前の店と変わらない」, not cheap; it's quiet only 「昼間」, and at night 「けっこうにぎやか」."
+    },
+    "wrong": [
+      {
+        "zh": "咖啡「まあまあおいしい」只是优点之一。",
+        "en": "The coffee being fairly good is only one plus."
+      },
+      {
+        "zh": "价格只是「駅前の店と変わらない」，没说便宜。",
+        "en": "He says the prices are the same as elsewhere, not cheap."
+      },
+      {
+        "zh": "只有白天安静，晚上「けっこうにぎやか」。",
+        "en": "It's quiet only in the daytime; at night it's lively."
+      },
+      null
+    ],
+    "traps": [
+      "mentioned-not-asked",
+      "twisted"
+    ]
+  },
+  {
+    "id": "n3-ck-217",
+    "type": "point",
+    "scene": "バス停で女の人と男の人が話しています。",
+    "question": "女の人は何時のバスに乗りますか。",
+    "lines": [
+      [
+        "F",
+        "すみません、市民ホールへ行きたいんですが、ここからバスで行けますか。"
+      ],
+      [
+        "M",
+        "ええ。でも、次の2時10分のバスは急行なので、ホールの前には止まりませんよ。"
+      ],
+      [
+        "F",
+        "そうなんですか。その次は？"
+      ],
+      [
+        "M",
+        "2時25分です。そのあとは2時40分。ホールまでは30分ぐらいですね。"
+      ],
+      [
+        "F",
+        "3時に始まるんです。入る前に受付もあるので、2時25分だとぎりぎりですね。"
+      ],
+      [
+        "M",
+        "それなら、急行に乗って、一つ手前の公園前で降りるといいですよ。そこまで15分で、歩いて10分です。"
+      ],
+      [
+        "F",
+        "じゃあ、そうします。ありがとうございます。"
+      ]
+    ],
+    "options": [
+      "2時10分",
+      "2時25分",
+      "2時35分",
+      "2時40分"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "公交车站一个女人和一个男人在说话。",
+        "question": "女人坐几点的公交车？",
+        "lines": [
+          "不好意思，我想去市民会馆，从这里能坐公交车去吗？",
+          "能。不过下一班2点10分的是快车，不停会馆门口。",
+          "是吗。再下一班呢？",
+          "2点25分。再后面是2点40分。到会馆大概30分钟。",
+          "3点开始。进去之前还要登记，坐2点25分的就太赶了。",
+          "那就坐快车，在前一站公园前下车比较好。到那里15分钟，再走10分钟。",
+          "那我就这么办。谢谢。"
+        ],
+        "options": [
+          "2点10分",
+          "2点25分",
+          "2点35分",
+          "2点40分"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking at a bus stop.",
+        "question": "Which bus will the woman take?",
+        "lines": [
+          "Excuse me, I want to go to the Civic Hall. Can I get there by bus from here?",
+          "Yes. But the next bus, at 2:10, is an express, so it doesn't stop outside the hall.",
+          "Oh, really? And the one after that?",
+          "2:25, and after that 2:40. It takes about thirty minutes to the hall.",
+          "It starts at three. There's a reception desk before you go in, so the 2:25 would be cutting it fine.",
+          "In that case, take the express and get off one stop before, at Kōen-mae. It's fifteen minutes there and a ten-minute walk.",
+          "Then I'll do that. Thank you."
+        ],
+        "options": [
+          "2:10",
+          "2:25",
+          "2:35",
+          "2:40"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「それなら、急行に乗って、一つ手前の公園前で降りるといいですよ。」女的说：「じゃあ、そうします。」\n推理：2点10分那班是急行，「ホールの前には止まりません」，她才问下一班；2点25分到会馆约2点55分，还要登记，「ぎりぎり」。男的建议坐急行在前一站下车：坐15分钟，走10分钟，约2点35分到。急行就是2点10分那班。\n容易错：一开始被排除的2点10分那班，最后成了答案。",
+      "en": "Evidence: The man says: 「それなら、急行に乗って、一つ手前の公園前で降りるといいですよ。」 The woman says: 「じゃあ、そうします。」\nReasoning: The 2:10 is an express that 「ホールの前には止まりません」, so she asks about the next; the 2:25 reaches the hall about 2:55, and with registration that's 「ぎりぎり」. He suggests the express to the stop before: fifteen minutes plus a ten-minute walk, arriving about 2:35. The express is the 2:10.\nTrap: the 2:10, ruled out at first, ends up as the answer."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "2点25分的车到会馆大约2点55分，她说「ぎりぎり」。",
+        "en": "The 2:25 arrives about 2:55, which she says is too tight."
+      },
+      {
+        "zh": "2点35分是坐快车再走路到会馆的大概时间，不是发车时间。",
+        "en": "2:35 is roughly when the express plus the walk gets her to the hall, not a bus time."
+      },
+      {
+        "zh": "2点40分的车到会馆已经过了3点。",
+        "en": "The 2:40 bus would reach the hall after three."
+      }
+    ],
+    "traps": [
+      "number",
+      "condition-conflict"
+    ]
+  },
+  {
+    "id": "n3-ck-218",
+    "type": "point",
+    "scene": "会社で女の人と男の人が話しています。",
+    "question": "男の人はどうして引っ越したいと思っていますか。",
+    "lines": [
+      [
+        "F",
+        "佐藤さん、引っ越し先を探してるんだって？今のアパート、駅から遠いの？"
+      ],
+      [
+        "M",
+        "歩いて20分かな。でも、いい運動になるし、それは別にいいんだ。"
+      ],
+      [
+        "F",
+        "じゃあ、家賃？"
+      ],
+      [
+        "M",
+        "いや、このへんにしては安いほうだよ。となりで工事をやってて、朝からうるさいのは困ってるけど、来月で終わるらしいし。"
+      ],
+      [
+        "F",
+        "ふうん。"
+      ],
+      [
+        "M",
+        "南側に大きなマンションが建ってから、昼でも電気をつけないといけないくらいなんだよ。洗濯物も全然乾かないし。"
+      ],
+      [
+        "F",
+        "ああ、それはつらいね。"
+      ]
+    ],
+    "options": [
+      "駅から遠いから",
+      "家賃が高いから",
+      "となりの工事がうるさいから",
+      "部屋に日が当たらないから"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个女人和一个男人在说话。",
+        "question": "男人为什么想搬家？",
+        "lines": [
+          "佐藤，听说你在找新住处？现在的公寓离车站远吗？",
+          "走路20分钟吧。不过正好当运动，那倒无所谓。",
+          "那是房租？",
+          "不，在这一带算便宜的。旁边在施工，一大早就吵，这点挺烦，不过听说下个月就完了。",
+          "哦。",
+          "南边建起一栋大公寓楼以后，白天都得开灯。洗的衣服也完全晾不干。",
+          "啊，那真受不了。"
+        ],
+        "options": [
+          "因为离车站远",
+          "因为房租贵",
+          "因为隔壁施工吵",
+          "因为房间晒不到太阳"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking at the office.",
+        "question": "Why does the man want to move?",
+        "lines": [
+          "Sato-san, I hear you're looking for a new place. Is your flat far from the station?",
+          "About twenty minutes' walk. But it's good exercise, so I don't mind that.",
+          "The rent, then?",
+          "No, it's cheap for the area. There's building work next door and it's noisy from the morning, which is a pain, but apparently it finishes next month.",
+          "Hmm.",
+          "Ever since a big block of flats went up on the south side, I have to switch the lights on even at midday. And the washing never dries.",
+          "Oh, that's tough."
+        ],
+        "options": [
+          "Because it's far from the station",
+          "Because the rent is high",
+          "Because the building work next door is noisy",
+          "Because the flat gets no sun"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说「南側に大きなマンションが建ってから、昼でも電気をつけないといけないくらいなんだよ。洗濯物も全然乾かないし」。\n推理：白天要开灯、衣服晾不干，是因为南边被大楼挡住，房间晒不到太阳。离车站远他说「別にいい」；房租「安いほう」；施工「来月で終わる」。",
+      "en": "Evidence: He says 「南側に大きなマンションが建ってから、昼でも電気をつけないといけないくらいなんだよ。洗濯物も全然乾かないし」.\nReasoning: Lights on at midday and washing that won't dry mean the new building blocks the sun. The distance is 「別にいい」; the rent is 「安いほう」; the work 「来月で終わる」."
+    },
+    "wrong": [
+      {
+        "zh": "他说走路是「いい運動」，「別にいい」。",
+        "en": "He calls the walk 「いい運動」 — 「別にいい」."
+      },
+      {
+        "zh": "房租「このへんにしては安いほう」。",
+        "en": "The rent is 「このへんにしては安いほう」."
+      },
+      {
+        "zh": "施工吵，但「来月で終わるらしい」。",
+        "en": "Noisy, but 「来月で終わるらしい」."
+      },
+      null
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-219",
+    "type": "point",
+    "scene": "女の人と男の人が、高校の同窓会について話しています。",
+    "question": "女の人は同窓会で何が一番うれしかったと言っていますか。",
+    "lines": [
+      [
+        "M",
+        "きのうの同窓会、どうだった？"
+      ],
+      [
+        "F",
+        "楽しかったよ。料理もホテルのだから、すごくおいしかった。話すのに忙しくて、あんまり食べられなかったけどね。"
+      ],
+      [
+        "M",
+        "久しぶりに会う友だちも多かったでしょう？"
+      ],
+      [
+        "F",
+        "うーん、仲がよかった子とは、ふだんからSNSでやりとりしてるから、そんなに久しぶりって感じでもなかったんだ。"
+      ],
+      [
+        "M",
+        "そうか。"
+      ],
+      [
+        "F",
+        "担任の先生も来てくださってね。もう二十年も前なのに、私が文化祭で劇の主役をやったこと、覚えていてくださったの。あれは本当にうれしかったなあ。"
+      ],
+      [
+        "M",
+        "へえ、すごいね。"
+      ]
+    ],
+    "options": [
+      "先生が自分のことを覚えていたこと",
+      "ホテルの料理がおいしかったこと",
+      "友だちと久しぶりに話せたこと",
+      "文化祭で劇の主役をやったこと"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在谈高中同学会。",
+        "question": "女人说同学会上最高兴的是什么？",
+        "lines": [
+          "昨天的同学会怎么样？",
+          "很开心。菜是酒店做的，特别好吃。不过忙着说话，没怎么吃。",
+          "很多朋友是好久没见了吧？",
+          "嗯……关系好的几个平时就在社交网络上联系，所以也没觉得特别久违。",
+          "这样啊。",
+          "班主任老师也来了。都二十年前的事了，老师还记得我在文化节上演过话剧主角。那真是太高兴了。",
+          "哇，真厉害。"
+        ],
+        "options": [
+          "老师记得自己",
+          "酒店的菜好吃",
+          "和朋友久别重逢聊了天",
+          "在文化节演了话剧主角"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking about a high-school reunion.",
+        "question": "What does the woman say made her happiest at the reunion?",
+        "lines": [
+          "How was the reunion yesterday?",
+          "It was fun. The food was the hotel's, so it was really good — though I was too busy talking to eat much.",
+          "You must have seen lots of friends you hadn't seen in ages.",
+          "Well, I'm in touch with my close friends on social media all the time, so it didn't feel like that long.",
+          "I see.",
+          "Our homeroom teacher came too. It was twenty years ago, but she remembered me playing the lead in the school-festival play. That really made me happy.",
+          "Wow, amazing."
+        ],
+        "options": [
+          "That her teacher remembered her",
+          "That the hotel food was good",
+          "That she could talk with friends after a long time",
+          "That she played the lead in the festival play"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说老师「私が文化祭で劇の主役をやったこと、覚えていてくださったの。あれは本当にうれしかったなあ」。\n推理：「あれ」指老师二十年后还记得她，这是她说「本当にうれしかった」的事。菜好吃但「あんまり食べられなかった」；朋友平时就联系，「そんなに久しぶりって感じでもなかった」。",
+      "en": "Evidence: She says her teacher 「私が文化祭で劇の主役をやったこと、覚えていてくださったの。あれは本当にうれしかったなあ」.\nReasoning: 「あれ」 is the teacher remembering her after twenty years — what she calls 「本当にうれしかった」. The food was good but she 「あんまり食べられなかった」; her friends she sees online, so 「そんなに久しぶりって感じでもなかった」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "菜好吃，但她忙着说话「あんまり食べられなかった」，没说最高兴。",
+        "en": "Good food, but she 「あんまり食べられなかった」 and doesn't call it the best part."
+      },
+      {
+        "zh": "平时就在网上联系，「そんなに久しぶりって感じでもなかった」。",
+        "en": "They chat online, so 「そんなに久しぶりって感じでもなかった」."
+      },
+      {
+        "zh": "演主角是二十年前的事，不是同学会上的事。",
+        "en": "The play was twenty years ago, not at the reunion."
+      }
+    ],
+    "traps": [
+      "mentioned-not-asked",
+      "tense"
+    ]
+  },
+  {
+    "id": "n3-ck-220",
+    "type": "point",
+    "scene": "会社で男の人と女の人が話しています。",
+    "question": "女の人はどうして新しいプロジェクトに入りたいのですか。",
+    "lines": [
+      [
+        "M",
+        "新しいプロジェクトに、自分から手を挙げたんだって？"
+      ],
+      [
+        "F",
+        "うん。三年前に似たようなシステムを作ったとき、私の担当のところがうまくいかなくて、途中で中止になったでしょう。あれがずっと気になってて。"
+      ],
+      [
+        "M",
+        "ああ、あったね。今度のは海外出張も多いらしいじゃない。それも楽しみなんでしょう？"
+      ],
+      [
+        "F",
+        "年に一回ぐらいだって。私、飛行機は苦手だし、それはどっちでもいいかな。"
+      ],
+      [
+        "M",
+        "山田さんに誘われたって聞いたけど。"
+      ],
+      [
+        "F",
+        "声はかけてもらったけど、それがなくても手を挙げてたと思う。今度こそ、最後までやってみたいんだ。"
+      ],
+      [
+        "M",
+        "そっか。がんばってね。"
+      ]
+    ],
+    "options": [
+      "海外出張が多いから",
+      "山田さんに誘われたから",
+      "前の失敗を取り返したいから",
+      "似た仕事をしたことがあるから"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个男人和一个女人在说话。",
+        "question": "女人为什么想加入新项目？",
+        "lines": [
+          "听说新项目是你自己报名的？",
+          "嗯。三年前做类似系统的时候，我负责的部分没做好，中途就停掉了，对吧？那件事我一直放不下。",
+          "啊，有过那么回事。这次的好像海外出差也多，那也让你期待吧？",
+          "听说一年一次左右。我又怕坐飞机，那个无所谓吧。",
+          "我听说是山田邀请你的。",
+          "他是跟我打过招呼，不过就算没有，我也会报名的。这次我想一定做到最后。",
+          "这样啊。加油。"
+        ],
+        "options": [
+          "因为海外出差多",
+          "因为被山田邀请了",
+          "因为想挽回以前的失败",
+          "因为做过类似的工作"
+        ]
+      },
+      "en": {
+        "scene": "A man and a woman are talking at the office.",
+        "question": "Why does the woman want to join the new project?",
+        "lines": [
+          "I hear you volunteered for the new project?",
+          "Yes. Three years ago, when we built a similar system, my part didn't work out and the whole thing was cancelled halfway, remember? It's been on my mind ever since.",
+          "Ah, yes. This one's supposed to have lots of overseas trips, too. You must be looking forward to that.",
+          "Apparently it's about once a year. And I don't like flying, so I'm not bothered either way.",
+          "I heard Yamada-san asked you.",
+          "He did ask, but I think I'd have volunteered anyway. This time I want to see it through to the end.",
+          "I see. Good luck."
+        ],
+        "options": [
+          "Because there are many overseas trips",
+          "Because Yamada-san asked her",
+          "Because she wants to make up for a past failure",
+          "Because she has done similar work"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说三年前「私の担当のところがうまくいかなくて、途中で中止になった」「あれがずっと気になってて」，最后又说「今度こそ、最後までやってみたい」。\n推理：上次失败一直放不下，这次想做到最后，就是想挽回以前的失败。海外出差「どっちでもいい」；山田邀请「それがなくても手を挙げてた」。",
+      "en": "Evidence: She says three years ago 「私の担当のところがうまくいかなくて、途中で中止になった」 and 「あれがずっと気になってて」, then 「今度こそ、最後までやってみたい」.\nReasoning: The failure has stayed with her and she wants to finish this time — making up for it. The trips are 「どっちでもいい」; Yamada's invitation: 「それがなくても手を挙げてた」."
+    },
+    "wrong": [
+      {
+        "zh": "海外出差一年只有一次左右，她又怕坐飞机，觉得「どっちでもいい」。",
+        "en": "The trips abroad are only about once a year, she dislikes flying, and she finds them 「どっちでもいい」."
+      },
+      {
+        "zh": "她说「それがなくても手を挙げてた」。",
+        "en": "She says 「それがなくても手を挙げてた」."
+      },
+      null,
+      {
+        "zh": "做过类似系统是事实，但她在意的是当时失败了。",
+        "en": "She did similar work, but what matters to her is that it failed."
+      }
+    ],
+    "traps": [
+      "half-right",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-221",
+    "type": "point",
+    "scene": "かばんの店で女の人と男の人が話しています。",
+    "question": "男の人はどうしてこのかばんを買わないことにしましたか。",
+    "lines": [
+      [
+        "F",
+        "そのかばん、いいじゃない。色も落ち着いてるし。"
+      ],
+      [
+        "M",
+        "うん、形は気に入ってるんだ。セールで三割引きだし。"
+      ],
+      [
+        "F",
+        "パソコン、入る？"
+      ],
+      [
+        "M",
+        "ちょっと入れてみようか。……うん、ちょうど入るね。"
+      ],
+      [
+        "F",
+        "じゃあ、決まりだね。"
+      ],
+      [
+        "M",
+        "あ、待って。これ、上が開いたままで、閉めるところがないんだ。毎日自転車で通ってるから、雨が降ったら中までぬれちゃうな。"
+      ],
+      [
+        "F",
+        "ああ、それは困るね。"
+      ],
+      [
+        "M",
+        "残念だけど、やめとくよ。"
+      ]
+    ],
+    "options": [
+      "値段が高いから",
+      "中がぬれそうだから",
+      "パソコンが入らないから",
+      "色が派手だから"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "包店里一个女人和一个男人在说话。",
+        "question": "男人为什么决定不买这个包？",
+        "lines": [
+          "那个包不错嘛。颜色也很稳重。",
+          "嗯，样子我挺喜欢的。打折还便宜三成。",
+          "电脑放得进去吗？",
+          "放进去试试。……嗯，刚好放得下。",
+          "那就定了吧。",
+          "啊，等等。这个上面一直敞着，没有能关的地方。我每天骑自行车上班，下雨的话里面也会湿的。",
+          "啊，那可麻烦了。",
+          "可惜，不买了。"
+        ],
+        "options": [
+          "因为价格贵",
+          "因为里面可能会湿",
+          "因为放不进电脑",
+          "因为颜色太花"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking in a bag shop.",
+        "question": "Why does the man decide not to buy this bag?",
+        "lines": [
+          "That bag's nice. The colour's nice and subdued, too.",
+          "Yeah, I like the shape. And it's thirty percent off in the sale.",
+          "Will your laptop fit?",
+          "Let me try... Yes, it fits just right.",
+          "Then that's settled.",
+          "Oh, wait. The top stays open — there's nothing to close it with. I cycle to work every day, so if it rains, everything inside will get wet.",
+          "Oh, that's no good.",
+          "Shame, but I'll pass."
+        ],
+        "options": [
+          "Because it's expensive",
+          "Because the inside might get wet",
+          "Because his laptop won't fit",
+          "Because the colour is too loud"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说「上が開いたままで、閉めるところがない」「雨が降ったら中までぬれちゃうな」，然后「やめとくよ」。\n推理：包口关不上，骑车遇雨里面会湿，所以不买。价格打「三割引き」；电脑「ちょうど入る」；颜色女的说「落ち着いてる」。\n容易错：前面一连串优点听起来像要买，决定在最后才改。",
+      "en": "Evidence: He says 「上が開いたままで、閉めるところがない」 and 「雨が降ったら中までぬれちゃうな」, then 「やめとくよ」.\nReasoning: The bag can't be closed, so on his bike in the rain the contents would get wet — that's why he passes. It's 「三割引き」; the laptop 「ちょうど入る」; the colour is 「落ち着いてる」.\nTrap: all the good points make it sound like a purchase; the decision flips only at the end."
+    },
+    "wrong": [
+      {
+        "zh": "正在打折「三割引き」，没说贵。",
+        "en": "It's 「三割引き」 in the sale; he never calls it expensive."
+      },
+      null,
+      {
+        "zh": "试过了，「ちょうど入る」。",
+        "en": "He tries it: 「ちょうど入る」."
+      },
+      {
+        "zh": "女的说颜色「落ち着いてる」，不是花哨。",
+        "en": "She calls the colour 「落ち着いてる」, not loud."
+      }
+    ],
+    "traps": [
+      "denied-guess",
+      "twisted"
+    ]
+  },
+  {
+    "id": "n3-ck-222",
+    "type": "point",
+    "scene": "女の人と男の人が、夜行バスの席について話しています。",
+    "question": "男の人はどの席を選びましたか。",
+    "lines": [
+      [
+        "F",
+        "来週の夜行バス、席が選べるんだって。どこにする？窓側だと、寄りかかって眠れるよ。"
+      ],
+      [
+        "M",
+        "ふつうはそうなんだけど、僕、夜中に何回か起きちゃうから、となりの人を起こしたくないんだよね。"
+      ],
+      [
+        "F",
+        "ああ、そうか。前のほうは揺れが少ないらしいよ。"
+      ],
+      [
+        "M",
+        "前は……通路側がもう埋まってるな。後ろのほうなら、通路側が空いてる。トイレも近いし、ちょうどいいよ。"
+      ],
+      [
+        "F",
+        "じゃあ、私はそのとなりの窓側にする。"
+      ]
+    ],
+    "options": [
+      "前のほうの窓側の席",
+      "後ろのほうの通路側の席",
+      "前のほうの通路側の席",
+      "後ろのほうの窓側の席"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在谈夜班大巴的座位。",
+        "question": "男人选了哪个座位？",
+        "lines": [
+          "下周的夜班大巴可以选座位。选哪儿？靠窗的话能靠着睡。",
+          "一般是这样，可我半夜会醒好几次，不想吵醒旁边的人。",
+          "啊，这样啊。听说前面晃得少。",
+          "前面……靠过道的已经满了。后面的话，靠过道的还空着。离厕所也近，正合适。",
+          "那我坐它旁边靠窗的。"
+        ],
+        "options": [
+          "前面靠窗的座位",
+          "后面靠过道的座位",
+          "前面靠过道的座位",
+          "后面靠窗的座位"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking about seats on an overnight bus.",
+        "question": "Which seat did the man choose?",
+        "lines": [
+          "We can choose our seats on next week's night bus. Where do you want? By the window you can lean on it and sleep.",
+          "Normally, yes, but I wake up a few times in the night, and I don't want to wake whoever's next to me.",
+          "Ah, right. Apparently it's less bumpy at the front.",
+          "At the front... the aisle seats are taken already. At the back, there's an aisle seat free. It's near the toilet, too — perfect.",
+          "Then I'll take the window seat next to it."
+        ],
+        "options": [
+          "A window seat at the front",
+          "An aisle seat at the back",
+          "An aisle seat at the front",
+          "A window seat at the back"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说「後ろのほうなら、通路側が空いてる。トイレも近いし、ちょうどいいよ」。\n推理：他半夜会醒，不想吵到邻座，所以要靠过道；前面靠过道的「もう埋まってる」，只能选后面靠过道。后面靠窗的是女的「そのとなりの窓側」。",
+      "en": "Evidence: He says 「後ろのほうなら、通路側が空いてる。トイレも近いし、ちょうどいいよ」.\nReasoning: He wakes in the night and doesn't want to disturb a neighbour, so he needs an aisle seat; the front aisle seats are 「もう埋まってる」, leaving the back aisle seat. The back window seat is hers: 「そのとなりの窓側」."
+    },
+    "wrong": [
+      {
+        "zh": "他不想坐靠窗的，怕吵醒旁边的人。",
+        "en": "He doesn't want a window seat — he'd wake his neighbour."
+      },
+      null,
+      {
+        "zh": "前面靠过道的「もう埋まってる」。",
+        "en": "The front aisle seats are 「もう埋まってる」."
+      },
+      {
+        "zh": "后面靠窗的是女的要坐的座位。",
+        "en": "The back window seat is the one the woman takes."
+      }
+    ],
+    "traps": [
+      "half-right",
+      "other-option-attribute"
+    ]
+  },
+  {
+    "id": "n3-ck-223",
+    "type": "point",
+    "scene": "大学で男の学生と女の学生が話しています。",
+    "question": "女の学生はどうして本屋のアルバイトをやめましたか。",
+    "lines": [
+      [
+        "M",
+        "本屋のバイト、やめたんだって？"
+      ],
+      [
+        "F",
+        "うん。四月から実習が始まって、夕方まで大学にいなきゃいけない日が増えたの。お店は夕方からの人は足りてるから、昼に入れないなら難しいって言われて。"
+      ],
+      [
+        "M",
+        "そっか。時給も安いって言ってたしね。"
+      ],
+      [
+        "F",
+        "それは、本が好きだったから気にならなかったよ。店長もいい人だったし、本当は続けたかったんだけどね。"
+      ],
+      [
+        "M",
+        "次はどうするの？"
+      ],
+      [
+        "F",
+        "駅前のカフェで、夜だけ働くことにした。家からはちょっと遠いけど。"
+      ]
+    ],
+    "options": [
+      "時給が安かったから",
+      "家から遠かったから",
+      "大学にいる時間が増えたから",
+      "店長と合わなかったから"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "大学里一个男学生和一个女学生在说话。",
+        "question": "女学生为什么辞掉了书店的打工？",
+        "lines": [
+          "听说你辞掉书店的打工了？",
+          "嗯。四月开始有实习，要在学校待到傍晚的日子变多了。店里傍晚以后的人手是够的，说我白天来不了的话就难办了。",
+          "这样啊。你也说过时薪低嘛。",
+          "那个嘛，因为我喜欢书，没在意。店长人也好，其实我是想继续干的。",
+          "接下来怎么办？",
+          "决定在车站前的咖啡店只上晚班。离家稍微有点远。"
+        ],
+        "options": [
+          "因为时薪低",
+          "因为离家远",
+          "因为在学校的时间变多了",
+          "因为和店长合不来"
+        ]
+      },
+      "en": {
+        "scene": "A male and a female student are talking at university.",
+        "question": "Why did the female student quit her bookshop job?",
+        "lines": [
+          "I hear you quit the bookshop job?",
+          "Yeah. Practical training started in April, so there are more days I have to stay at uni till the evening. The shop has enough people for evenings, and they said it was difficult if I couldn't do daytimes.",
+          "I see. You did say the pay was low, too.",
+          "I didn't mind that because I love books. The manager was nice too — I really wanted to stay.",
+          "What are you doing next?",
+          "I'm going to work evenings only at a café by the station. It's a bit far from home, though."
+        ],
+        "options": [
+          "Because the pay was low",
+          "Because it was far from home",
+          "Because she has to spend more time at university",
+          "Because she didn't get on with the manager"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说「四月から実習が始まって、夕方まで大学にいなきゃいけない日が増えた」「昼に入れないなら難しいって言われて」。\n推理：实习让她白天来不了，而店里要的是白天的人，所以打工和学校的时间对不上了。时薪低她「気にならなかった」；店长「いい人」；「家から遠い」说的是新的咖啡店。",
+      "en": "Evidence: She says 「四月から実習が始まって、夕方まで大学にいなきゃいけない日が増えた」 and 「昼に入れないなら難しいって言われて」.\nReasoning: Training keeps her at uni in the daytime, which is when the shop needs her, so the job no longer fits her timetable. The low pay she 「気にならなかった」; the manager was 「いい人」; 「家から遠い」 is about the new café."
+    },
+    "wrong": [
+      {
+        "zh": "时薪低，但她说「気にならなかった」。",
+        "en": "Low pay, but she 「気にならなかった」."
+      },
+      {
+        "zh": "「家からはちょっと遠い」说的是新的咖啡店。",
+        "en": "「家からはちょっと遠い」 describes the new café."
+      },
+      null,
+      {
+        "zh": "她说店长「いい人だった」。",
+        "en": "She says the manager was 「いい人」."
+      }
+    ],
+    "traps": [
+      "other-option-attribute",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-224",
+    "type": "point",
+    "scene": "女の人と男の人が話しています。",
+    "question": "男の人は何が一番心配だと言っていますか。",
+    "lines": [
+      [
+        "F",
+        "来月、友だちの結婚式でスピーチするんでしょう？緊張しない？"
+      ],
+      [
+        "M",
+        "人前で話すのは仕事で慣れてるから、それは平気なんだ。時間も計ってみたら3分ぐらいだったし。"
+      ],
+      [
+        "F",
+        "じゃあ、準備はばっちりだね。"
+      ],
+      [
+        "M",
+        "それがね……。大学のとき二人で旅行して、あいつが駅で迷子になった話をしようと思ってるんだけど、相手の家族の前で話して、いやな気持ちにさせないかなって。"
+      ],
+      [
+        "F",
+        "ああ、笑い話でも、聞く人によってはね。"
+      ],
+      [
+        "M",
+        "名前の読み方なんかは本人に確かめたから、大丈夫なんだけど。"
+      ]
+    ],
+    "options": [
+      "緊張して話せなくなること",
+      "スピーチが長くなること",
+      "名前を読み間違えること",
+      "話の内容が失礼にならないか"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在说话。",
+        "question": "男人说他最担心的是什么？",
+        "lines": [
+          "下个月你要在朋友的婚礼上致辞吧？不紧张吗？",
+          "在人前讲话工作上已经习惯了，那个没问题。时间我也试着计过，大概3分钟。",
+          "那准备得很充分啊。",
+          "问题是……我想讲大学时我们俩去旅行，他在车站迷路的事，可是在新娘家人面前讲，会不会让人家不舒服。",
+          "啊，就算是笑话，也要看听的人。",
+          "名字的读法之类的我跟本人确认过了，那倒没问题。"
+        ],
+        "options": [
+          "紧张得说不出话",
+          "致辞太长",
+          "读错名字",
+          "讲的内容会不会失礼"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking.",
+        "question": "What does the man say he is most worried about?",
+        "lines": [
+          "You're giving a speech at your friend's wedding next month, aren't you? Aren't you nervous?",
+          "I'm used to speaking in front of people for work, so that's fine. And I timed it — about three minutes.",
+          "So you're all set, then.",
+          "Well... I'm planning to tell the story of when we travelled together at university and he got lost at a station, but I wonder if it'll upset the bride's family.",
+          "Ah, even a funny story can go down badly with some people.",
+          "Things like how to read their names I've checked with him, so those are fine."
+        ],
+        "options": [
+          "Getting too nervous to speak",
+          "The speech running long",
+          "Misreading names",
+          "Whether his story will be rude"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说要讲朋友迷路的事，「相手の家族の前で話して、いやな気持ちにさせないかなって」。\n推理：怕对方家人听了不舒服，就是担心内容失礼。紧张「平気」；时长「3分ぐらい」；名字「確かめたから、大丈夫」。",
+      "en": "Evidence: He plans the story of his friend getting lost and says 「相手の家族の前で話して、いやな気持ちにさせないかなって」.\nReasoning: Fearing it will upset the family means worrying the content is rude. Nerves are 「平気」; the length is 「3分ぐらい」; the names he 「確かめたから、大丈夫」."
+    },
+    "wrong": [
+      {
+        "zh": "他说讲话「仕事で慣れてるから、それは平気」。",
+        "en": "He says 「仕事で慣れてるから、それは平気」."
+      },
+      {
+        "zh": "计过时间，「3分ぐらい」。",
+        "en": "He timed it: 「3分ぐらい」."
+      },
+      {
+        "zh": "名字「本人に確かめたから、大丈夫」。",
+        "en": "The names: 「本人に確かめたから、大丈夫」."
+      },
+      null
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-225",
+    "type": "point",
+    "scene": "女の人と男の人が話しています。",
+    "question": "男の人の妹は今どんな仕事をしていますか。",
+    "lines": [
+      [
+        "F",
+        "妹さん、小学校の先生だったよね。元気？"
+      ],
+      [
+        "M",
+        "元気だよ。先生は去年やめちゃったけどね。"
+      ],
+      [
+        "F",
+        "え、そうなの？次の仕事は？"
+      ],
+      [
+        "M",
+        "半年ぐらい、病院の食堂で働いてたんだ。たくさんの料理を一度に作る練習がしたいって言って。"
+      ],
+      [
+        "F",
+        "へえ、料理の仕事がしたかったんだ。"
+      ],
+      [
+        "M",
+        "うん。で、先月とうとう自分の店を開いたんだよ。毎日朝早くからパンを焼いてる。"
+      ],
+      [
+        "F",
+        "すごい。行ってみたいな。"
+      ],
+      [
+        "M",
+        "市役所の近くだから、今度場所を送るよ。"
+      ]
+    ],
+    "options": [
+      "パン屋をしている",
+      "小学校の先生をしている",
+      "病院の食堂で働いている",
+      "市役所で働いている"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在说话。",
+        "question": "男人的妹妹现在做什么工作？",
+        "lines": [
+          "你妹妹是小学老师来着吧？还好吗？",
+          "挺好的。不过老师去年辞了。",
+          "啊，是吗？下一份工作呢？",
+          "在医院食堂干了半年左右。说想练习一次做很多份饭菜。",
+          "哦，原来她想做跟做饭有关的工作。",
+          "嗯。然后上个月终于开了自己的店。每天一大早就烤面包。",
+          "真厉害。我想去看看。",
+          "在市政府附近，下次把地址发给你。"
+        ],
+        "options": [
+          "开面包店",
+          "当小学老师",
+          "在医院食堂工作",
+          "在市政府工作"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking.",
+        "question": "What does the man's sister do now?",
+        "lines": [
+          "Your sister was a primary-school teacher, wasn't she? How is she?",
+          "She's fine. She quit teaching last year, though.",
+          "Oh, really? What's she doing now?",
+          "She worked in a hospital canteen for about six months. She said she wanted practice cooking lots of food at once.",
+          "Huh, so she wanted to work with food.",
+          "Yeah. And last month she finally opened her own shop. She's up early every day baking bread.",
+          "Amazing. I'd love to go.",
+          "It's near the city hall — I'll send you the location."
+        ],
+        "options": [
+          "She runs a bakery",
+          "She teaches at a primary school",
+          "She works in a hospital canteen",
+          "She works at the city hall"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说「先月とうとう自分の店を開いたんだよ。毎日朝早くからパンを焼いてる」。\n推理：自己开店、每天烤面包＝现在开面包店。老师「去年やめちゃった」；在医院食堂工作了「半年ぐらい」，那是以前的事（「働いてた」）；市政府只是店的位置。\n容易错：注意时态，「働いてた」是过去，「焼いてる」是现在。",
+      "en": "Evidence: He says 「先月とうとう自分の店を開いたんだよ。毎日朝早くからパンを焼いてる」.\nReasoning: Her own shop, baking bread every day — she runs a bakery now. Teaching she 「去年やめちゃった」; the canteen job, for about half a year, was before (「働いてた」); city hall is just where the shop is.\nTrap: mind the tense — 「働いてた」 is past, 「焼いてる」 is now."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "老师「去年やめちゃった」。",
+        "en": "She 「去年やめちゃった」 teaching."
+      },
+      {
+        "zh": "医院食堂是以前的事：「働いてたんだ」。",
+        "en": "The canteen was in the past: 「働いてたんだ」."
+      },
+      {
+        "zh": "市政府只是说店在「市役所の近く」。",
+        "en": "City hall is only where the shop is: 「市役所の近く」."
+      }
+    ],
+    "traps": [
+      "tense",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-226",
+    "type": "point",
+    "scene": "会社で女の人と男の人が、会議について話しています。",
+    "question": "男の人は会議の何が一番問題だと言っていますか。",
+    "lines": [
+      [
+        "F",
+        "毎週の会議、長いよね。きのうも2時間。部長ばっかり話してるし。"
+      ],
+      [
+        "M",
+        "部長の話は、聞いておいたほうがいいことも多いからね。長いのも、まあ、話し合うことが多いから仕方ないよ。"
+      ],
+      [
+        "F",
+        "資料も毎回すごい量だし。"
+      ],
+      [
+        "M",
+        "資料は前の日に届くから、読んでおけば何とかなるよ。ただ、あれだけ時間をかけて、最後は「続きは来週」でしょう。誰が何をするのか決まらないまま終わっちゃう。あれはもったいないなあ。"
+      ],
+      [
+        "F",
+        "たしかに。"
+      ]
+    ],
+    "options": [
+      "会議の時間が長いこと",
+      "資料が多いこと",
+      "部長ばかり話すこと",
+      "何も決まらずに終わること"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个女人和一个男人在谈会议。",
+        "question": "男人说会议最大的问题是什么？",
+        "lines": [
+          "每周的会好长啊。昨天也开了2小时。而且总是部长一个人在说。",
+          "部长讲的很多也是该听的。长嘛，要讨论的事情多，也没办法。",
+          "资料每次也多得吓人。",
+          "资料前一天就会发来，提前看了总能应付。只是花了那么多时间，最后总是一句「下周继续」。谁做什么都没定下来就结束了。那太浪费了。",
+          "确实。"
+        ],
+        "options": [
+          "开会时间长",
+          "资料多",
+          "总是部长在讲",
+          "什么都没定就结束"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking about meetings at the office.",
+        "question": "What does the man say is the biggest problem with the meetings?",
+        "lines": [
+          "The weekly meetings are so long. Two hours again yesterday. And it's always the manager talking.",
+          "A lot of what the manager says is worth hearing, though. And the length — well, there's a lot to discuss, so it can't be helped.",
+          "And the handouts are huge every time.",
+          "The handouts come the day before, so if you read them you can manage. But after all that time, it always ends with 'we'll continue next week'. We finish without deciding who's doing what. That's such a waste.",
+          "That's true."
+        ],
+        "options": [
+          "The meetings are long",
+          "There are too many handouts",
+          "Only the manager talks",
+          "They end without deciding anything"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说「誰が何をするのか決まらないまま終わっちゃう。あれはもったいないなあ」。\n推理：时间长、资料多、部长说得多都是女的的不满，男的一一替它们辩解（「仕方ない」「何とかなる」「聞いておいたほうがいい」），他自己觉得可惜的是什么都没决定就结束。",
+      "en": "Evidence: He says 「誰が何をするのか決まらないまま終わっちゃう。あれはもったいないなあ」.\nReasoning: The length, the handouts and the manager talking are her complaints, and he defends each one (「仕方ない」, 「何とかなる」, 「聞いておいたほうがいい」); what he calls a waste is ending with nothing decided."
+    },
+    "wrong": [
+      {
+        "zh": "男的说长「話し合うことが多いから仕方ない」。",
+        "en": "He says the length 「話し合うことが多いから仕方ない」."
+      },
+      {
+        "zh": "资料前一天到，「読んでおけば何とかなる」。",
+        "en": "The handouts come early — 「読んでおけば何とかなる」."
+      },
+      {
+        "zh": "这是女的的不满；男的说部长的话「聞いておいたほうがいいことも多い」。",
+        "en": "That's her complaint; he says the manager's talk is often 「聞いておいたほうがいい」."
+      },
+      null
+    ],
+    "traps": [
+      "denied-guess",
+      "other-option-attribute"
+    ]
+  },
+  {
+    "id": "n3-ck-227",
+    "type": "point",
+    "scene": "男の人と女の人が、旅行について話しています。",
+    "question": "女の人は旅行で何が一番困ったと言っていますか。",
+    "lines": [
+      [
+        "M",
+        "北海道、どうだった？雨ばっかりだったんじゃない？"
+      ],
+      [
+        "F",
+        "降ったのは一日だけ。その日は美術館に行ったから、かえってよかったよ。"
+      ],
+      [
+        "M",
+        "そっか。ホテルが駅から遠いって心配してなかった？"
+      ],
+      [
+        "F",
+        "送り迎えのバスがあったから、平気。二日目にスマホを落として、画面が割れちゃったのが痛かったなあ。地図も切符も全部スマホに入れてたから、何も見られなくなっちゃって。"
+      ],
+      [
+        "M",
+        "うわ、それは大変だ。"
+      ],
+      [
+        "F",
+        "駅の人に紙の地図をもらって、何とかなったけどね。"
+      ]
+    ],
+    "options": [
+      "雨が多かったこと",
+      "ホテルが駅から遠かったこと",
+      "美術館が休みだったこと",
+      "スマホが使えなくなったこと"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "一个男人和一个女人在谈旅行。",
+        "question": "女人说旅行中最头疼的是什么？",
+        "lines": [
+          "北海道怎么样？是不是一直在下雨？",
+          "只下了一天。那天去了美术馆，反而挺好的。",
+          "这样啊。你不是担心酒店离车站远吗？",
+          "有接送巴士，没问题。第二天手机掉了，屏幕摔碎了，那才要命。地图、车票全在手机里，什么都看不了了。",
+          "哇，那可惨了。",
+          "从车站工作人员那儿要了纸质地图，总算应付过去了。"
+        ],
+        "options": [
+          "雨多",
+          "酒店离车站远",
+          "美术馆休馆",
+          "手机用不了了"
+        ]
+      },
+      "en": {
+        "scene": "A man and a woman are talking about a trip.",
+        "question": "What does the woman say was the biggest problem on her trip?",
+        "lines": [
+          "How was Hokkaido? Didn't it rain the whole time?",
+          "Only one day. I went to an art museum that day, so it actually worked out well.",
+          "Good. Weren't you worried the hotel was far from the station?",
+          "There was a shuttle bus, so that was fine. What hurt was dropping my phone on day two and cracking the screen. My maps and tickets were all on it, so I couldn't see anything.",
+          "Ouch, that's rough.",
+          "I got a paper map from the station staff and managed somehow."
+        ],
+        "options": [
+          "That it rained a lot",
+          "That the hotel was far from the station",
+          "That the art museum was closed",
+          "That her phone stopped working"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说「スマホを落として、画面が割れちゃったのが痛かったなあ」「何も見られなくなっちゃって」。\n推理：「痛かった」＝很吃亏、很头疼；屏幕碎了地图车票都看不了，就是手机用不了。雨只下了「一日だけ」还「かえってよかった」；酒店有接送巴士「平気」。",
+      "en": "Evidence: She says 「スマホを落として、画面が割れちゃったのが痛かったなあ」 and 「何も見られなくなっちゃって」.\nReasoning: 「痛かった」 means it really hurt; with the screen broken she couldn't see her maps or tickets — the phone was useless. Rain fell 「一日だけ」 and was 「かえってよかった」; the hotel had a shuttle — 「平気」."
+    },
+    "wrong": [
+      {
+        "zh": "只下了「一日だけ」，而且「かえってよかった」。",
+        "en": "Rain fell 「一日だけ」 and was 「かえってよかった」."
+      },
+      {
+        "zh": "有接送巴士，「平気」。",
+        "en": "There was a shuttle bus — 「平気」."
+      },
+      {
+        "zh": "下雨那天她去了美术馆，没说休馆。",
+        "en": "She went to the museum on the rainy day; it wasn't closed."
+      },
+      null
+    ],
+    "traps": [
+      "denied-guess",
+      "twisted"
+    ]
+  },
+  {
+    "id": "n3-ck-228",
+    "type": "point",
+    "scene": "会社で女の人と男の人が話しています。",
+    "question": "男の人はいつ実家に帰りますか。",
+    "lines": [
+      [
+        "F",
+        "今週末、実家に帰るんだって？"
+      ],
+      [
+        "M",
+        "うん。日曜日に祖母の八十歳のお祝いがあってね。最初は土曜日の朝の新幹線で帰るつもりだったんだ。"
+      ],
+      [
+        "F",
+        "うん。"
+      ],
+      [
+        "M",
+        "ところが母から、料理の準備を手伝ってほしいって頼まれてね。それで、一日早めることにしたんだ。"
+      ],
+      [
+        "F",
+        "じゃあ、金曜日は休むの？"
+      ],
+      [
+        "M",
+        "いや、仕事が終わってから、夜の新幹線で。"
+      ],
+      [
+        "F",
+        "あれ、金曜日って課の飲み会じゃなかった？"
+      ],
+      [
+        "M",
+        "あれは来週の金曜日に延びたんだって。だから大丈夫。"
+      ]
+    ],
+    "options": [
+      "今週の金曜日の夜",
+      "今週の土曜日の朝",
+      "今週の金曜日の朝",
+      "来週の金曜日の夜"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个女人和一个男人在说话。",
+        "question": "男人什么时候回老家？",
+        "lines": [
+          "听说你这周末回老家？",
+          "嗯。周日有奶奶的八十大寿。本来打算坐周六早上的新干线回去。",
+          "嗯。",
+          "结果我妈让我帮忙准备饭菜。所以决定提前一天。",
+          "那周五你请假？",
+          "不，下班以后坐晚上的新干线。",
+          "咦，周五不是科里聚餐吗？",
+          "那个听说推到下周五了。所以没问题。"
+        ],
+        "options": [
+          "这周五晚上",
+          "这周六早上",
+          "这周五早上",
+          "下周五晚上"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking at the office.",
+        "question": "When will the man go back to his parents' home?",
+        "lines": [
+          "I hear you're going home to your parents' this weekend?",
+          "Yeah, it's my grandmother's eightieth birthday party on Sunday. At first I was going to take the Saturday morning shinkansen.",
+          "Uh-huh.",
+          "Then my mother asked me to help get the food ready, so I decided to go a day earlier.",
+          "So you're taking Friday off?",
+          "No, I'll take an evening shinkansen after work.",
+          "Hang on, isn't the section drinks party on Friday?",
+          "Apparently that's been put back to next Friday. So it's fine."
+        ],
+        "options": [
+          "This Friday evening",
+          "This Saturday morning",
+          "This Friday morning",
+          "Next Friday evening"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说「一日早めることにしたんだ」，又说「仕事が終わってから、夜の新幹線で」。\n推理：本来周六早上，提前一天就是这周五；他不请假，下班后坐晚上的车，所以是这周五晚上。聚餐已经「来週の金曜日に延びた」，跟回家没关系。",
+      "en": "Evidence: He says 「一日早めることにしたんだ」 and 「仕事が終わってから、夜の新幹線で」.\nReasoning: The plan was Saturday morning; a day earlier is this Friday, and since he isn't taking the day off, he goes in the evening after work. The drinks party 「来週の金曜日に延びた」 and has nothing to do with his trip."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "这是「最初は」的打算，后来「一日早めることにした」。",
+        "en": "That was the plan 「最初は」, before he 「一日早めることにした」."
+      },
+      {
+        "zh": "他不请假：「いや、仕事が終わってから」。",
+        "en": "He isn't taking the day off: 「いや、仕事が終わってから」."
+      },
+      {
+        "zh": "下周五是聚餐「延びた」的日子，不是他回家的时间。",
+        "en": "Next Friday is when the party 「延びた」 to, not his trip."
+      }
+    ],
+    "traps": [
+      "half-right",
+      "condition-conflict"
+    ]
+  },
+  {
+    "id": "n3-ck-229",
+    "type": "point",
+    "scene": "男の人と女の人が話しています。",
+    "question": "女の人はどうして息子にスマホを持たせることにしましたか。",
+    "lines": [
+      [
+        "M",
+        "息子さんにスマホ買ったんだって？まだ小学生だよね。"
+      ],
+      [
+        "F",
+        "そう、五年生。クラスでも持ってる子が増えてて、本人もずっと欲しがってたんだけど、ずっとだめって言ってたの。"
+      ],
+      [
+        "M",
+        "前は、まだ早いって言ってなかった？"
+      ],
+      [
+        "F",
+        "四月から塾に通い始めたんだけど、終わるのが夜の8時半で、帰りが暗いのよ。どこにいるか分からないと心配で。"
+      ],
+      [
+        "M",
+        "ああ、それなら安心だね。"
+      ],
+      [
+        "F",
+        "ゲームは入れないって約束させたけどね。勉強のアプリくらいならいいけど。"
+      ]
+    ],
+    "options": [
+      "クラスの友だちが持っているから",
+      "塾の帰りが遅くなったから",
+      "息子がずっと欲しがっていたから",
+      "勉強のアプリが使えるから"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "一个男人和一个女人在说话。",
+        "question": "女人为什么决定让儿子带手机？",
+        "lines": [
+          "听说你给儿子买了手机？他还是小学生吧。",
+          "对，五年级。班上有手机的孩子越来越多，他自己也一直想要，可我一直不同意。",
+          "你以前不是说还太早吗？",
+          "四月开始上补习班了，结束是晚上8点半，回家路上天都黑了。不知道他在哪儿我不放心。",
+          "啊，那样就放心了。",
+          "不过我让他保证不装游戏。学习的应用倒是可以。"
+        ],
+        "options": [
+          "因为班上同学有",
+          "因为补习班回来得晚",
+          "因为儿子一直想要",
+          "因为能用学习的应用"
+        ]
+      },
+      "en": {
+        "scene": "A man and a woman are talking.",
+        "question": "Why did the woman decide to let her son have a smartphone?",
+        "lines": [
+          "I hear you bought your son a smartphone? He's still in primary school, isn't he?",
+          "Yes, fifth grade. More kids in his class have one, and he'd wanted one for ages, but I always said no.",
+          "Didn't you use to say it was too early?",
+          "He started cram school in April, and it finishes at half past eight, so it's dark on the way home. I worry if I don't know where he is.",
+          "Ah, that'll put your mind at rest.",
+          "I made him promise not to put games on it, though. Study apps are OK."
+        ],
+        "options": [
+          "Because his classmates have them",
+          "Because he comes home late from cram school",
+          "Because her son had wanted one for ages",
+          "Because he can use study apps"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说「塾に通い始めたんだけど、終わるのが夜の8時半で、帰りが暗いのよ。どこにいるか分からないと心配で」。\n推理：补习班结束晚、回家天黑，想知道孩子在哪里，所以才买。同学有、儿子想要，这些她以前都「ずっとだめって言ってた」；学习应用只是买了以后的规定。",
+      "en": "Evidence: She says 「塾に通い始めたんだけど、終わるのが夜の8時半で、帰りが暗いのよ。どこにいるか分からないと心配で」.\nReasoning: Cram school ends late and it's dark, so she wants to know where he is — that's why she bought it. Classmates having phones and his wanting one were true before, when she 「ずっとだめって言ってた」; study apps are just a rule for afterwards."
+    },
+    "wrong": [
+      {
+        "zh": "同学有手机的时候她还是「だめって言ってた」。",
+        "en": "Classmates had them, and she still 「だめって言ってた」."
+      },
+      null,
+      {
+        "zh": "儿子一直想要，她「ずっとだめって言ってた」。",
+        "en": "He wanted one for ages; she 「ずっとだめって言ってた」."
+      },
+      {
+        "zh": "学习应用只是用法上的约定，不是买的理由。",
+        "en": "Study apps are a usage rule, not the reason."
+      }
+    ],
+    "traps": [
+      "mentioned-not-asked",
+      "denied-guess"
+    ]
+  },
+  {
+    "id": "n3-ck-230",
+    "type": "point",
+    "scene": "講演会で、野菜を作っている男の人が話しています。",
+    "question": "男の人は何がいちばん大変だったと言っていますか。",
+    "lines": [
+      [
+        "M",
+        "私は三年前に会社をやめて、このまちで野菜を作り始めました。"
+      ],
+      [
+        "M",
+        "始める前は、朝早く起きることや、体を使う仕事が大変だろうと思っていました。でも、それは一か月もすると慣れました。お金のことも心配でしたが、役所が畑を安く貸してくれたので、思ったほど困りませんでした。"
+      ],
+      [
+        "M",
+        "実は、いちばん苦労したのは、作った野菜を買ってくれる人を見つけることです。最初の年は、店に何度お願いしても置いてもらえなくて、たくさん捨てることになってしまいました。"
+      ],
+      [
+        "M",
+        "今は、近くのレストランが毎週使ってくれています。"
+      ]
+    ],
+    "options": [
+      "朝早く起きること",
+      "野菜を買う人を探すこと",
+      "畑を借りるお金のこと",
+      "体を使う仕事に慣れること"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "演讲会上，一个种蔬菜的男人在讲话。",
+        "question": "男人说什么最辛苦？",
+        "lines": [
+          "我三年前辞掉了公司的工作，在这个镇上开始种蔬菜。",
+          "开始之前，我以为早起和体力活会很辛苦。可是，这些过了一个月左右就习惯了。钱的事也担心过，不过镇公所把田地便宜地租给了我，所以没有想象的那么为难。",
+          "其实，最费劲的是找到愿意买我种的菜的人。第一年，不管去店里拜托多少次，都不肯让我摆出来卖，结果扔掉了很多。",
+          "现在，附近的餐厅每个星期都在用我的菜。"
+        ],
+        "options": [
+          "早起",
+          "找买蔬菜的人",
+          "租田地的钱",
+          "习惯体力活"
+        ]
+      },
+      "en": {
+        "scene": "At a public talk, a man who grows vegetables is speaking.",
+        "question": "What does the man say was the hardest thing?",
+        "lines": [
+          "Three years ago I left my company and started growing vegetables in this town.",
+          "Before I started, I thought getting up early and the physical work would be hard. But I got used to those within a month or so. I was worried about money too, but the town office rented me a field cheaply, so that was less of a problem than I'd expected.",
+          "Actually, what I struggled with most was finding people to buy the vegetables I'd grown. In the first year, however many times I asked the shops, they wouldn't stock them, and I ended up throwing a lot away.",
+          "Now a restaurant nearby uses them every week."
+        ],
+        "options": [
+          "Getting up early",
+          "Finding people to buy the vegetables",
+          "The money to rent a field",
+          "Getting used to physical work"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男人说「実は、いちばん苦労したのは、作った野菜を買ってくれる人を見つけることです」。\n推理：「いちばん苦労した」就是问题里的「いちばん大変だった」，「見つける」换成了「探す」。早起和体力活是开始前的担心，「一か月もすると慣れました」；钱的事因为田地租得便宜，「思ったほど困りませんでした」。\n容易错：「大変だろうと思っていました」说的是开始前的预想，不是实际情况。",
+      "en": "Evidence: The man says 「実は、いちばん苦労したのは、作った野菜を買ってくれる人を見つけることです」.\nReasoning: 「いちばん苦労した」 is the question's 「いちばん大変だった」, and 「見つける」 becomes 「探す」. Early mornings and physical work were worries beforehand — 「一か月もすると慣れました」; money, thanks to the cheap field, 「思ったほど困りませんでした」.\nTrap: 「大変だろうと思っていました」 is what he expected beforehand, not what happened."
+    },
+    "wrong": [
+      {
+        "zh": "早起是开始前以为会辛苦的事，「一か月もすると慣れました」。",
+        "en": "Early mornings were what he expected to be hard; 「一か月もすると慣れました」."
+      },
+      null,
+      {
+        "zh": "镇公所把田地便宜地租给他，钱的事「思ったほど困りませんでした」。",
+        "en": "The town office rented him a field cheaply; money 「思ったほど困りませんでした」."
+      },
+      {
+        "zh": "体力活也是「一か月もすると慣れました」，不是最辛苦的。",
+        "en": "He got used to the physical work too within a month — not the hardest."
+      }
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-231",
+    "type": "point",
+    "scene": "ラジオで、番組の司会の女の人が話しています。",
+    "question": "来月から、この番組は何が変わりますか。",
+    "lines": [
+      [
+        "F",
+        "いつも聞いてくださって、ありがとうございます。今日はみなさんにお知らせがあります。来月から、この番組が少し変わります。"
+      ],
+      [
+        "F",
+        "放送する曜日は、今までどおり毎週土曜日です。番組をもっと長くしてほしいというおたよりもたくさんいただきましたが、残念ながら、これも今のまま、1時間です。"
+      ],
+      [
+        "F",
+        "変わるのは始まる時間です。今までは朝の9時からでしたが、来月からは夕方の5時からになります。仕事で朝は聞けないという方が多かったからです。"
+      ],
+      [
+        "F",
+        "みなさんの好きな音楽を紹介するコーナーも、もちろん続けます。これからも、どうぞよろしくお願いします。"
+      ]
+    ],
+    "options": [
+      "放送する曜日",
+      "番組の長さ",
+      "音楽のコーナー",
+      "始まる時間"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "广播里，节目的女主持人在讲话。",
+        "question": "从下个月起，这个节目什么会改变？",
+        "lines": [
+          "感谢大家一直收听。今天有一件事要通知大家。从下个月起，这个节目会有一点变化。",
+          "播出的日子和以前一样，是每周六。我们也收到了很多希望把节目延长的来信，但很遗憾，这一点也保持不变，还是1小时。",
+          "改变的是开始的时间。以前是早上9点开始，从下个月起改为傍晚5点开始。因为很多听众说早上要工作，听不了。",
+          "介绍大家喜欢的音乐的环节，当然也会继续。今后也请多多关照。"
+        ],
+        "options": [
+          "播出的星期",
+          "节目的长度",
+          "音乐环节",
+          "开始的时间"
+        ]
+      },
+      "en": {
+        "scene": "On the radio, the host of a programme is speaking.",
+        "question": "What will change about this programme from next month?",
+        "lines": [
+          "Thank you for always listening. Today I have an announcement for you. From next month, this programme will change a little.",
+          "The day it goes out stays the same: every Saturday. We also received many letters asking us to make the programme longer, but I'm sorry to say that stays as it is too, at one hour.",
+          "What changes is the starting time. Until now it has started at nine in the morning, but from next month it will start at five in the evening. That's because many of you said you can't listen in the morning because of work.",
+          "And of course we'll keep the corner where we play your favourite music. Thank you for your continued support."
+        ],
+        "options": [
+          "The day it is broadcast",
+          "The length of the programme",
+          "The music corner",
+          "The starting time"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：主持人说「変わるのは始まる時間です。今までは朝の9時からでしたが、来月からは夕方の5時からになります」。\n推理：先说了两样不变的：星期「今までどおり毎週土曜日」，长度虽然有人希望延长，但「これも今のまま、1時間です」。然后才说「変わるのは」开始时间。音乐环节「もちろん続けます」。\n容易错：听到「もっと長くしてほしい」就以为节目变长，那只是听众的希望。",
+      "en": "Evidence: The host says 「変わるのは始まる時間です。今までは朝の9時からでしたが、来月からは夕方の5時からになります」.\nReasoning: Two things are first said not to change: the day is 「今までどおり毎週土曜日」, and the length, though listeners asked for more, is 「これも今のまま、1時間です」. Only then comes 「変わるのは」 — the starting time. The music corner 「もちろん続けます」.\nTrap: 「もっと長くしてほしい」 is the listeners' wish, not what will happen."
+    },
+    "wrong": [
+      {
+        "zh": "星期「今までどおり毎週土曜日です」，没有变。",
+        "en": "The day is 「今までどおり毎週土曜日です」 — unchanged."
+      },
+      {
+        "zh": "延长只是听众的希望，「残念ながら、これも今のまま、1時間です」。",
+        "en": "Longer was only the listeners' wish: 「残念ながら、これも今のまま、1時間です」."
+      },
+      {
+        "zh": "音乐环节「もちろん続けます」，照旧。",
+        "en": "The music corner 「もちろん続けます」 — it stays."
+      },
+      null
+    ],
+    "traps": [
+      "mentioned-not-asked",
+      "denied-guess"
+    ]
+  },
+  {
+    "id": "n3-ck-232",
+    "type": "point",
+    "scene": "デパートで、店の男の人が放送で話しています。",
+    "question": "この店は、今日どうして早く閉まりますか。",
+    "lines": [
+      [
+        "M",
+        "本日もご来店くださいまして、ありがとうございます。お客様に閉店時間のお知らせをいたします。本日、当店は、いつもより2時間早く、午後6時に閉店いたします。"
+      ],
+      [
+        "M",
+        "先週は大雪のため早く閉店いたしましたが、本日は、夜の間に店内の電気の工事を行うためでございます。7階のレストランも、本日は5時半までとなります。"
+      ],
+      [
+        "M",
+        "工事はこんやじゅうに終わりますので、あしたは朝10時から、いつもどおり営業いたします。"
+      ],
+      [
+        "M",
+        "なお、あしたからふゆもののセールを行いますので、ぜひお越しください。"
+      ]
+    ],
+    "options": [
+      "電気の工事をするから",
+      "大雪が降っているから",
+      "セールの準備をするから",
+      "レストランが休みだから"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "百货商店里，男店员在广播。",
+        "question": "这家店今天为什么提前关门？",
+        "lines": [
+          "感谢各位今天光临本店。现在通知各位顾客关门时间。今天本店比平时早2小时，在下午6点关门。",
+          "上周是因为大雪提前关门，而今天是因为夜间要在店内进行电气施工。7楼的餐厅今天也只营业到5点半。",
+          "施工今晚就会结束，所以明天从早上10点起照常营业。",
+          "另外，从明天起将举行冬季商品的特卖，欢迎光临。"
+        ],
+        "options": [
+          "因为要做电气施工",
+          "因为在下大雪",
+          "因为要准备特卖",
+          "因为餐厅休息"
+        ]
+      },
+      "en": {
+        "scene": "In a department store, a staff member is making an announcement.",
+        "question": "Why is the store closing early today?",
+        "lines": [
+          "Thank you for visiting us today. We have an announcement about closing time. Today the store will close at 6 p.m., two hours earlier than usual.",
+          "Last week we closed early because of heavy snow, but today it is because electrical work will be carried out in the store during the night. The restaurants on the seventh floor will also be open only until 5:30 today.",
+          "The work will be finished tonight, so tomorrow we will be open as usual from 10 a.m.",
+          "Our winter sale also starts tomorrow, so please do come."
+        ],
+        "options": [
+          "Because of electrical work",
+          "Because it is snowing heavily",
+          "Because they are preparing for a sale",
+          "Because the restaurants are closed"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：店员说「先週は大雪のため早く閉店いたしましたが、本日は、夜の間に店内の電気の工事を行うためでございます」。\n推理：「〜ため」表示原因。大雪是「先週は」的原因，「が」后面的「本日は」才是今天的：夜里做电气施工。餐厅只是同样提前到5点半；特卖是「なお」后面的补充，从明天开始，没说要准备。\n容易错：听到「大雪のため早く閉店」就选，没注意前面的「先週は」。",
+      "en": "Evidence: The announcer says 「先週は大雪のため早く閉店いたしましたが、本日は、夜の間に店内の電気の工事を行うためでございます」.\nReasoning: 「〜ため」 gives a reason. The snow was the reason 「先週は」; after 「が」, 「本日は」 gives today's — electrical work overnight. The restaurants simply close early too, at 5:30; the sale comes after 「なお」 as an aside, starts tomorrow, and no preparation is mentioned.\nTrap: choosing snow on 「大雪のため早く閉店」 and missing 「先週は」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "大雪是「先週は」提前关门的原因，不是今天的。",
+        "en": "The snow was why they closed early 「先週は」, not today."
+      },
+      {
+        "zh": "特卖是「なお」后面的通知，从明天开始，没说为了准备而关门。",
+        "en": "The sale is an aside after 「なお」, starting tomorrow; nothing says they close to prepare."
+      },
+      {
+        "zh": "餐厅不是休息，是「本日は5時半まで」，也不是关门的原因。",
+        "en": "The restaurants aren't closed — 「本日は5時半まで」 — and that isn't the reason."
+      }
+    ],
+    "traps": [
+      "tense",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-ck-233",
+    "type": "point",
+    "scene": "女の人が、友だちの留守番電話にメッセージを入れています。",
+    "question": "女の人はどうして土曜日に行けなくなりましたか。",
+    "lines": [
+      [
+        "F",
+        "もしもし、さやかだけど。今度の土曜日の映画のことで電話したの。ごめん、土曜日、行けなくなっちゃった。"
+      ],
+      [
+        "F",
+        "仕事が忙しいのは先週で終わったから、それは大丈夫なんだけど、実は、ガス会社の人が部屋のガスを調べに来るのがその日になっちゃって、私が家にいなきゃいけないの。"
+      ],
+      [
+        "F",
+        "かぜのほうは、もうすっかりよくなったから、心配しないでね。"
+      ],
+      [
+        "F",
+        "日曜日なら行けるんだけど、どうかな。チケットはまだ買ってないよね。また夜に電話するね。"
+      ]
+    ],
+    "options": [
+      "仕事が忙しいから",
+      "かぜをひいているから",
+      "ガス会社の人が来るから",
+      "チケットが買えなかったから"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "一个女人在朋友的电话答录机上留言。",
+        "question": "女人为什么星期六去不了了？",
+        "lines": [
+          "喂，我是沙也加。我打电话是想说这个星期六看电影的事。对不起，星期六我去不了了。",
+          "工作忙到上周就结束了，那个倒没问题，其实是燃气公司的人来检查房间燃气的日子定在了那天，我得在家。",
+          "感冒已经完全好了，别担心。",
+          "星期天的话我能去，你看怎么样？票还没买吧。晚上我再给你打电话。"
+        ],
+        "options": [
+          "因为工作忙",
+          "因为感冒了",
+          "因为燃气公司的人要来",
+          "因为没买到票"
+        ]
+      },
+      "en": {
+        "scene": "A woman is leaving a message on her friend's answering machine.",
+        "question": "Why can't the woman go on Saturday any more?",
+        "lines": [
+          "Hi, it's Sayaka. I'm calling about the film this Saturday. Sorry, I can't make it on Saturday after all.",
+          "The busy spell at work ended last week, so that's fine, but actually the gas company's visit to check the gas in my flat has ended up on that day, and I have to be at home.",
+          "My cold is completely better now, so don't worry about that.",
+          "I could go on Sunday, though — how about that? You haven't bought the tickets yet, have you? I'll call you again tonight."
+        ],
+        "options": [
+          "Because she is busy at work",
+          "Because she has a cold",
+          "Because someone from the gas company is coming",
+          "Because she couldn't buy tickets"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说「実は、ガス会社の人が部屋のガスを調べに来るのがその日になっちゃって、私が家にいなきゃいけないの」。\n推理：「実は」后面是真正的理由：燃气公司的人那天来检查，她必须在家。工作忙「先週で終わったから、それは大丈夫」；感冒「もうすっかりよくなった」；票只是确认「まだ買ってないよね」，不是买不到。",
+      "en": "Evidence: She says 「実は、ガス会社の人が部屋のガスを調べに来るのがその日になっちゃって、私が家にいなきゃいけないの」.\nReasoning: 「実は」 introduces the real reason: the gas company is coming that day and she has to be in. Work was busy but 「先週で終わったから、それは大丈夫」; her cold is 「もうすっかりよくなった」; the tickets are only a check — 「まだ買ってないよね」 — not something she failed to buy."
+    },
+    "wrong": [
+      {
+        "zh": "工作忙「先週で終わったから、それは大丈夫」。",
+        "en": "Work was busy, but 「先週で終わったから、それは大丈夫」."
+      },
+      {
+        "zh": "感冒「もうすっかりよくなった」，已经好了。",
+        "en": "Her cold is 「もうすっかりよくなった」."
+      },
+      null,
+      {
+        "zh": "她只是确认「チケットはまだ買ってないよね」，没说买不到。",
+        "en": "She only checks 「チケットはまだ買ってないよね」 — nothing about failing to buy them."
+      }
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "character": "西",
+  "level": "n5",
+  "meanings": {
+    "es": ["oeste"],
+    "en": ["west"]
+  },
+  "onyomi": ["セイ", "サイ"],
+  "kunyomi": ["にし"],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "西[にし]",
+      "meaning": {
+        "es": "oeste",
+        "en": "west"
+      }
+    },
+    {
+      "word": "関西[かんさい]",
+      "meaning": {
+        "es": "región de Kansai",
+        "en": "the Kansai region"
+      }
+    },
+    {
+      "word": "西口[にしぐち]",
+      "meaning": {
+        "es": "salida oeste",
+        "en": "west exit"
+      }
+    },
+    {
+      "word": "西欧[せいおう]",
+      "meaning": {
+        "es": "Europa Occidental",
+        "en": "Western Europe"
+      }
+    },
+    {
+      "word": "北西[ほくせい]",
+      "meaning": {
+        "es": "noroeste",
+        "en": "north-west"
+      }
+    }
+  ],
+  "similar": ["四"]
+}

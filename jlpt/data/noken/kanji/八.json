@@ -1,0 +1,49 @@
+{
+  "character": "八",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["ocho"],
+    "en": ["eight"]
+  },
+  "onyomi": ["ハチ"],
+  "kunyomi": ["や.つ", "やっ.つ"],
+  "strokes": 2,
+  "examples": [
+    {
+      "word": "八[はち]",
+      "meaning": {
+        "es": "ocho",
+        "en": "eight"
+      }
+    },
+    {
+      "word": "八[やっ]つ",
+      "meaning": {
+        "es": "ocho cosas",
+        "en": "eight things"
+      }
+    },
+    {
+      "word": "八月[はちがつ]",
+      "meaning": {
+        "es": "agosto",
+        "en": "August"
+      }
+    },
+    {
+      "word": "八日[ようか]",
+      "meaning": {
+        "es": "día 8",
+        "en": "8th day"
+      }
+    },
+    {
+      "word": "八百屋[やおや]",
+      "meaning": {
+        "es": "verdulería",
+        "en": "greengrocer's"
+      }
+    }
+  ]
+}

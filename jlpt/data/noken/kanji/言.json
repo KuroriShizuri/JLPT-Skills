@@ -1,0 +1,57 @@
+{
+  "character": "言",
+  "level": "n5",
+  "lesson": 21,
+  "meanings": {
+    "es": ["decir", "palabra"],
+    "en": ["to say", "word"]
+  },
+  "onyomi": ["ゲン", "ゴン"],
+  "kunyomi": ["い.う", "こと"],
+  "strokes": 7,
+  "examples": [
+    {
+      "word": "言[い]います",
+      "meaning": {
+        "es": "decir",
+        "en": "to say"
+      }
+    },
+    {
+      "word": "言葉[ことば]",
+      "meaning": {
+        "es": "palabra",
+        "en": "word"
+      }
+    },
+    {
+      "word": "言[い]う",
+      "meaning": {
+        "es": "decir",
+        "en": "to say"
+      }
+    },
+    {
+      "word": "発言[はつげん]",
+      "meaning": {
+        "es": "declaración",
+        "en": "statement"
+      }
+    },
+    {
+      "word": "方言[ほうげん]",
+      "meaning": {
+        "es": "dialecto",
+        "en": "dialect"
+      }
+    },
+    {
+      "word": "無言[むごん]",
+      "meaning": {
+        "es": "silencio",
+        "en": "silence"
+      }
+    }
+  ],
+  "similar": ["話", "読"]
+}

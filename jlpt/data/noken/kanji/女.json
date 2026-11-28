@@ -1,0 +1,63 @@
+{
+  "character": "女",
+  "level": "n5",
+  "lesson": 5,
+  "meanings": {
+    "es": ["mujer"],
+    "en": ["woman"]
+  },
+  "onyomi": ["ジョ", "ニョ"],
+  "kunyomi": ["おんな"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "女[おんな]",
+      "meaning": {
+        "es": "mujer",
+        "en": "woman"
+      }
+    },
+    {
+      "word": "女[おんな]の 人[ひと]",
+      "meaning": {
+        "es": "mujer",
+        "en": "woman"
+      }
+    },
+    {
+      "word": "女[おんな]の 子[こ]",
+      "meaning": {
+        "es": "niña",
+        "en": "girl"
+      }
+    },
+    {
+      "word": "女[おんな]らしい",
+      "meaning": {
+        "es": "femenina",
+        "en": "feminine"
+      }
+    },
+    {
+      "word": "女性[じょせい]",
+      "meaning": {
+        "es": "mujer, femenino",
+        "en": "woman, female"
+      }
+    },
+    {
+      "word": "少女[しょうじょ]",
+      "meaning": {
+        "es": "chica",
+        "en": "girl"
+      }
+    },
+    {
+      "word": "女優[じょゆう]",
+      "meaning": {
+        "es": "actriz",
+        "en": "actress"
+      }
+    }
+  ]
+}

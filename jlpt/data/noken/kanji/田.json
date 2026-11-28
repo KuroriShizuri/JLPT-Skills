@@ -1,0 +1,49 @@
+{
+  "character": "田",
+  "level": "n5",
+  "meanings": {
+    "es": ["arrozal"],
+    "en": ["rice field"]
+  },
+  "onyomi": ["デン"],
+  "kunyomi": ["た"],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "田[た]",
+      "meaning": {
+        "es": "arrozal",
+        "en": "rice field"
+      }
+    },
+    {
+      "word": "田[た]んぼ",
+      "meaning": {
+        "es": "arrozal",
+        "en": "rice field"
+      }
+    },
+    {
+      "word": "乾田[かんでん]",
+      "meaning": {
+        "es": "arrozal seco",
+        "en": "dry rice field"
+      }
+    },
+    {
+      "word": "油田[ゆでん]",
+      "meaning": {
+        "es": "yacimiento petrolífero",
+        "en": "oil field"
+      }
+    },
+    {
+      "word": "炭田[たんでん]",
+      "meaning": {
+        "es": "yacimiento de carbón",
+        "en": "coalfield"
+      }
+    }
+  ],
+  "similar": ["男", "思"]
+}

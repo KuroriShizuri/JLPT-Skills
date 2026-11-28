@@ -1,0 +1,524 @@
+[
+ {
+  "id": "n3-m1-ck-501",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "あれ、その本、もう読み終わったの？"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "ううん、まだ借りてないんだ。",
+   "うん、読んでくれてありがとう。",
+   "うん、一晩で読んじゃった。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "咦，那本书你已经看完了？"
+    ],
+    "options": [
+     "没有，我还没借呢。",
+     "嗯，谢谢你看。",
+     "嗯，一个晚上就看完了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Oh, have you finished that book already?"
+    ],
+    "options": [
+     "No, I haven't borrowed it yet.",
+     "Yes, thanks for reading it.",
+     "Yes, I read it in one night."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「あれ、その本、もう読み終わったの？」\n推理：「あれ」「もう」表示他吃惊她这么快就看完了。她用「うん」肯定，再说「一晩で読んじゃった」（一个晚上就看完了），「〜ちゃった」带出“一下子就……”的语气。\n容易错：书就在她手里，「まだ借りてない」前后矛盾；「読んでくれてありがとう」立场反了。",
+   "en": "Evidence: The man asks: 「あれ、その本、もう読み終わったの？」\nReasoning: 「あれ」 and 「もう」 show he's surprised she finished so fast. She confirms 「うん」 and says 「一晩で読んじゃった」 — in one night; 「〜ちゃった」 adds \"before I knew it\".\nTrap: she's holding the book, so 「まだ借りてない」 makes no sense; 「読んでくれてありがとう」 is the wrong side."
+  },
+  "wrong": [
+   {
+    "zh": "书就在她手里，「まだ借りてない」前后矛盾。",
+    "en": "The book is in her hands — 「まだ借りてない」 makes no sense."
+   },
+   {
+    "zh": "「読んでくれてありがとう」是作者或借书给别人的人说的，立场反了。",
+    "en": "「読んでくれてありがとう」 is what the writer or lender would say — the wrong side."
+   },
+   null
+  ],
+  "traps": [
+   "contradiction",
+   "perspective"
+  ]
+ },
+ {
+  "id": "n3-m1-ck-502",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "あれ、田中さん、まだ帰ってなかったんですか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "ええ、これだけ終わらせてから帰ります。",
+   "ええ、もうとっくに帰りましたよ。",
+   "いえ、まだ来ていないみたいですよ。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "咦，田中，你还没回去吗？"
+    ],
+    "options": [
+     "嗯，把这个做完再走。",
+     "嗯，我早就回去了。",
+     "没有，好像还没来。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Oh, Tanaka-san, you haven't gone home yet?"
+    ],
+    "options": [
+     "No, I'll head off once I've finished this.",
+     "Yes, I went home ages ago.",
+     "No, it seems they haven't come yet."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的问：「あれ、田中さん、まだ帰ってなかったんですか。」\n推理：她吃惊田中还在公司。田中用「ええ」承认还没走，再说明理由「これだけ終わらせてから帰ります」（把这个做完再走）。\n容易错：人就在眼前，「もうとっくに帰りました」矛盾；照搬「まだ」说成别人还没来。",
+   "en": "Evidence: The woman asks: 「あれ、田中さん、まだ帰ってなかったんですか。」\nReasoning: She's surprised Tanaka is still at work. He confirms with 「ええ」 and explains: 「これだけ終わらせてから帰ります」 — he'll leave once this is done.\nTrap: he's right there, so 「もうとっくに帰りました」 contradicts it; echoing 「まだ」 to talk about someone not arriving."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "他明明还在这里，「もうとっくに帰りました」前后矛盾。",
+    "en": "He's standing right there — 「もうとっくに帰りました」 makes no sense."
+   },
+   {
+    "zh": "「まだ来ていない」说的是别人没来，可是问的是他自己。",
+    "en": "「まだ来ていない」 talks about someone not arriving — she's asking about him."
+   }
+  ],
+  "traps": [
+   "contradiction",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n3-m1-ck-503",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "先週の旅行、私も行けたらよかったんだけど……。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "よかったね。行けることになって。",
+   "残念だったね。今度写真見せるね。",
+   "うん、楽しんできてね。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "上周的旅行，我要是也能去就好了……"
+    ],
+    "options": [
+     "太好了，你能去了。",
+     "真遗憾。下次给你看照片。",
+     "嗯，好好玩哦。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "I wish I could have come on last week's trip too..."
+    ],
+    "options": [
+     "That's great — so you can come after all.",
+     "Shame you missed it. I'll show you the photos.",
+     "Yes, have fun."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「先週の旅行、私も行けたらよかったんだけど……。」\n推理：「〜たらよかったんだけど」表示遗憾：她其实没能去。旅行是「先週」，已经结束，所以男的先安慰「残念だったね」，再说「今度写真見せるね」。\n容易错：把「よかった」听成好消息；旅行已经结束，「楽しんできてね」时态不对。",
+   "en": "Evidence: The woman says: 「先週の旅行、私も行けたらよかったんだけど……。」\nReasoning: 「〜たらよかったんだけど」 expresses regret: she couldn't go. The trip was 「先週」 and is over, so he sympathises 「残念だったね」 and offers 「今度写真見せるね」.\nTrap: hearing 「よかった」 as good news; the trip is over, so 「楽しんできてね」 has the wrong time."
+  },
+  "wrong": [
+   {
+    "zh": "把「よかった」听成了好消息，其实她没能去。",
+    "en": "Takes 「よかった」 as good news — she couldn't go."
+   },
+   null,
+   {
+    "zh": "旅行是上周的事，已经结束了，「楽しんできてね」时态不对。",
+    "en": "The trip was last week and is over — 「楽しんできてね」 is the wrong time."
+   }
+  ],
+  "traps": [
+   "repeat-word",
+   "tense"
+  ]
+ },
+ {
+  "id": "n3-m1-ck-504",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "田中さんって、甘いもの、嫌いなんですか。いつもケーキ断ってますよね。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "ええ、ケーキは断っておきました。",
+   "いえ、嫌いなわけじゃないんです。",
+   "いえ、断られたことはないですよ。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "田中，你不喜欢吃甜的吗？总是不要蛋糕。"
+    ],
+    "options": [
+     "嗯，蛋糕我已经推掉了。",
+     "不，倒不是不喜欢。",
+     "不，我从来没被拒绝过。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Tanaka-san, don't you like sweet things? You always turn down cake."
+    ],
+    "options": [
+     "Yes, I've turned the cake down.",
+     "No, it's not that I dislike them.",
+     "No, I've never been turned down."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的问：「田中さんって、甘いもの、嫌いなんですか。いつもケーキ断ってますよね。」\n推理：她问的是讨不讨厌甜食。「嫌いなわけじゃないんです」＝并不是讨厌，用「〜わけじゃない」否定她的推测，后面还留着说真正原因的余地。\n容易错：照搬「断る」说某一次的事；「断られた」是被拒绝，方向反了。",
+   "en": "Evidence: The woman asks: 「田中さんって、甘いもの、嫌いなんですか。いつもケーキ断ってますよね。」\nReasoning: She asks whether he dislikes sweets. 「嫌いなわけじゃないんです」 = it's not that I dislike them: 「〜わけじゃない」 denies her guess and leaves room for the real reason.\nTrap: echoing 「断る」 about one occasion; 「断られた」 means being refused — the wrong direction."
+  },
+  "wrong": [
+   {
+    "zh": "照搬「断る」，说的是某一次推掉了蛋糕，没有回答喜不喜欢。",
+    "en": "Echoes 「断る」 about one occasion and never answers whether he likes them."
+   },
+   null,
+   {
+    "zh": "「断られた」是被别人拒绝，立场反了，拒绝的是他自己。",
+    "en": "「断られた」 means being turned down — but he's the one who refuses."
+   }
+  ],
+  "traps": [
+   "repeat-word",
+   "perspective"
+  ]
+ },
+ {
+  "id": "n3-m1-ck-505",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "雨、降ってきたね。よかったら、この傘使って。僕、もう一本あるから。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "ううん、雨は降ってないよ。",
+   "うん、使ってくれてありがとう。",
+   "え、いいの？ありがとう、助かる。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "下起雨来了。不介意的话用这把伞吧。我还有一把。"
+    ],
+    "options": [
+     "没有，没在下雨啊。",
+     "嗯，谢谢你用。",
+     "啊，可以吗？谢谢，帮大忙了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "It's started raining. Take this umbrella if you like — I've got another one."
+    ],
+    "options": [
+     "No, it isn't raining.",
+     "Yes, thanks for using it.",
+     "Really? Thanks, that's a big help."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「よかったら、この傘使って。僕、もう一本あるから。」\n推理：男的主动借伞给她。她先用「え、いいの？」确认，再说「ありがとう、助かる」接受好意，朋友之间用简体。\n容易错：「使ってくれてありがとう」是借出的人说的；「雨は降ってないよ」和对方的话矛盾。",
+   "en": "Evidence: The man says: 「よかったら、この傘使って。僕、もう一本あるから。」\nReasoning: He's offering to lend her his umbrella. She checks 「え、いいの？」 and accepts with 「ありがとう、助かる」, casual between friends.\nTrap: 「使ってくれてありがとう」 is the lender's line; 「雨は降ってないよ」 contradicts him."
+  },
+  "wrong": [
+   {
+    "zh": "对方说下雨了，「雨は降ってないよ」前后矛盾，也没有回应借伞。",
+    "en": "He says it's raining; 「雨は降ってないよ」 contradicts that and ignores the offer."
+   },
+   {
+    "zh": "「使ってくれてありがとう」是借出东西的人说的，立场反了。",
+    "en": "「使ってくれてありがとう」 is what the lender says — the wrong side."
+   },
+   null
+  ],
+  "traps": [
+   "contradiction",
+   "perspective"
+  ]
+ },
+ {
+  "id": "n3-m1-ck-506",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "小林くん、今日はなんだか元気ないね。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "うん、実はちょっと嫌なことがあって。",
+   "うん、おかげさまで元気になったよ。",
+   "うん、今日もとても元気だよ。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "小林，你今天好像没什么精神啊。"
+    ],
+    "options": [
+     "嗯，其实遇到了点不开心的事。",
+     "嗯，托你的福，我好了。",
+     "嗯，我今天也很有精神。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Kobayashi, you seem a bit down today."
+    ],
+    "options": [
+     "Yeah, actually something bad happened.",
+     "Yes, thanks to you I'm better now.",
+     "Yes, I'm full of energy today too."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「小林くん、今日はなんだか元気ないね。」\n推理：她看出他没精神，是在关心他。他用「うん」承认，再用「実は」说出原因：「ちょっと嫌なことがあって」。\n容易错：「うん」之后又说「元気だよ」，前后矛盾；「おかげさまで」用错了场合。",
+   "en": "Evidence: The woman says: 「小林くん、今日はなんだか元気ないね。」\nReasoning: She notices he seems down and is showing concern. He admits it with 「うん」 and gives the reason with 「実は」: 「ちょっと嫌なことがあって」.\nTrap: 「うん」 followed by 「元気だよ」 contradicts itself; 「おかげさまで」 is out of place."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「おかげさまで元気になった」和「元気ない」对不上，也没有可以感谢的事。",
+    "en": "「おかげさまで元気になった」 contradicts looking down, and there's nothing to thank her for."
+   },
+   {
+    "zh": "「うん」表示同意没精神，后面却说「元気だよ」，前后矛盾。",
+    "en": "「うん」 agrees he's down, then 「元気だよ」 says the opposite."
+   }
+  ],
+  "traps": [
+   "repeat-word",
+   "contradiction"
+  ]
+ },
+ {
+  "id": "n3-m1-ck-507",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "すみません、このシャツ、試着してもいいですか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "はい、よくお似合いでしたよ。",
+   "はい、試着させていただきます。",
+   "はい、試着室はあちらでございます。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "不好意思，这件衬衫可以试穿吗？"
+    ],
+    "options": [
+     "好的，您穿着很合适。",
+     "好的，那我就试穿了。",
+     "好的，试衣间在那边。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Excuse me, may I try this shirt on?"
+    ],
+    "options": [
+     "Yes, it suited you very well.",
+     "Yes, I'll try it on.",
+     "Of course, the fitting room is over there."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男顾客问：「すみません、このシャツ、試着してもいいですか。」\n推理：顾客请求试穿，回答的女的是店员：同意并带路，用郑重的「でございます」：「試着室はあちらでございます」。\n容易错：还没试穿，「お似合いでした」时机不对；「試着させていただきます」是顾客的话。",
+   "en": "Evidence: The male customer asks: 「すみません、このシャツ、試着してもいいですか。」\nReasoning: The customer asks to try it on, and the woman answering is the clerk: she agrees and shows the way, using the formal 「でございます」: 「試着室はあちらでございます」.\nTrap: he hasn't tried it yet, so 「お似合いでした」 is too early; 「試着させていただきます」 is the customer's line."
+  },
+  "wrong": [
+   {
+    "zh": "还没试穿，「お似合いでした」时机不对。",
+    "en": "He hasn't tried it on yet — 「お似合いでした」 is too early."
+   },
+   {
+    "zh": "「試着させていただきます」是顾客自己的话，立场反了。",
+    "en": "「試着させていただきます」 is what the customer would say — wrong side."
+   },
+   null
+  ],
+  "traps": [
+   "timing",
+   "perspective"
+  ]
+ },
+ {
+  "id": "n3-m1-ck-508",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "ここから美術館まで歩くと、けっこうあるよ。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "へえ、美術館にあるんだ。",
+   "じゃあ、バスで行こうか。",
+   "うん、歩いてよかったね。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "从这儿走到美术馆，还挺远的哦。"
+    ],
+    "options": [
+     "哦，在美术馆有啊。",
+     "那我们坐公交去吧。",
+     "嗯，走过来真好。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "It's quite a way to the art museum from here on foot."
+    ],
+    "options": [
+     "Oh, so it's at the museum.",
+     "Then shall we take the bus?",
+     "Yeah, good thing we walked."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「ここから美術館まで歩くと、けっこうあるよ。」\n推理：「けっこうある」说的是距离挺远，暗示走路不方便。男的接着提出别的办法：「じゃあ、バスで行こうか」。\n容易错：把「ある」听成“有东西”；还没走，「歩いてよかった」时态不对。",
+   "en": "Evidence: The woman says: 「ここから美術館まで歩くと、けっこうあるよ。」\nReasoning: 「けっこうある」 means it's quite a distance, hinting that walking is a bad idea. He suggests another way: 「じゃあ、バスで行こうか」.\nTrap: hearing 「ある」 as \"something is there\"; they haven't walked yet, so 「歩いてよかった」 has the wrong tense."
+  },
+  "wrong": [
+   {
+    "zh": "把「ある」听成了“有东西”，误解了意思。",
+    "en": "Hears 「ある」 as 'there is something' — misses the meaning."
+   },
+   null,
+   {
+    "zh": "还没走，「歩いてよかった」时态不对，也和“很远”对不上。",
+    "en": "They haven't walked yet — wrong tense, and it ignores 'far'."
+   }
+  ],
+  "traps": [
+   "repeat-word",
+   "tense"
+  ]
+ },
+ {
+  "id": "n3-m1-ck-509",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "あ、もうこんな時間。そろそろ失礼します。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "そうですか。また来てくださいね。",
+   "いらっしゃい。どうぞ上がってください。",
+   "はい、お先に失礼します。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "啊，都这个时间了。我该告辞了。"
+    ],
+    "options": [
+     "是吗。欢迎再来啊。",
+     "欢迎欢迎，请进。",
+     "好的，我先走了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Oh, look at the time. I should be going."
+    ],
+    "options": [
+     "Oh, I see. Please come again.",
+     "Welcome. Please come in.",
+     "Yes, I'll be off first."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「あ、もうこんな時間。そろそろ失礼します。」\n推理：「そろそろ失礼します」是客人要告辞，回答的男的是主人，送客时说「そうですか。また来てくださいね」。\n容易错：照搬「失礼」——「お先に失礼します」是要走的人说的；「いらっしゃい」是客人刚到时说。",
+   "en": "Evidence: The woman says: 「あ、もうこんな時間。そろそろ失礼します。」\nReasoning: 「そろそろ失礼します」 is a guest about to leave; the man answering is the host, who sees her off with 「そうですか。また来てくださいね」.\nTrap: echoing 「失礼」 — 「お先に失礼します」 is for the one leaving; 「いらっしゃい」 is for when a guest arrives."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「いらっしゃい、上がって」是客人刚到时说的，时机不对。",
+    "en": "「いらっしゃい、上がって」 is for when a guest arrives — wrong moment."
+   },
+   {
+    "zh": "「お先に失礼します」是要离开的人说的，主人不走，照搬「失礼」不对。",
+    "en": "「お先に失礼します」 is said by the one leaving — the host isn't going anywhere."
+   }
+  ],
+  "traps": [
+   "timing",
+   "repeat-word"
+  ]
+ }
+]

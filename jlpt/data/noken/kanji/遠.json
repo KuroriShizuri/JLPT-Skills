@@ -1,0 +1,48 @@
+{
+  "character": "遠",
+  "level": "n5",
+  "meanings": {
+    "es": ["lejos"],
+    "en": ["far"]
+  },
+  "onyomi": ["エン"],
+  "kunyomi": ["とお.い"],
+  "strokes": 13,
+  "examples": [
+    {
+      "word": "遠[とお]い",
+      "meaning": {
+        "es": "lejos",
+        "en": "far"
+      }
+    },
+    {
+      "word": "遠足[えんそく]",
+      "meaning": {
+        "es": "excursión",
+        "en": "excursion"
+      }
+    },
+    {
+      "word": "永遠[えいえん]",
+      "meaning": {
+        "es": "eternidad",
+        "en": "eternity"
+      }
+    },
+    {
+      "word": "遠景[えんけい]",
+      "meaning": {
+        "es": "vista lejana",
+        "en": "distant view"
+      }
+    },
+    {
+      "word": "遠視[えんし]",
+      "meaning": {
+        "es": "hipermetropía",
+        "en": "long-sightedness"
+      }
+    }
+  ]
+}

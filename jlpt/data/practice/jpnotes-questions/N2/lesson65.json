@@ -1,0 +1,746 @@
+[
+  {
+    "id": "n2-l65-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#1"
+    ],
+    "difficulty": 2,
+    "stem": "何度メールを送っても返事が来ないということは、彼はこの話に興味がない（　）。",
+    "options": [
+      "ということだ",
+      "というものだ",
+      "というわけではない",
+      "というところだ"
+    ],
+    "answer": 0,
+    "full": "何度メールを送っても返事が来ないということは、彼はこの話に興味がないということだ。",
+    "tr": {
+      "zh": "发了好几次邮件都没有回音，也就是说他对这件事没兴趣。",
+      "en": "He hasn't replied however many emails I send — which means he isn't interested in this."
+    },
+    "why": {
+      "zh": "线索：前半句用「〜ということは」把事实摆出来，后半句要给出对应的结论。\n规则：「AということはBということだ」＝A这件事，也就是说B；这里的「ということだ」是由事实推出结论，前接普通形「興味がない」。",
+      "en": "Clue: The first half lays out a fact with 「〜ということは」, so the second half has to give the conclusion it leads to.\nRule: 「A ということは B ということだ」 = A means B; this 「ということだ」 draws a conclusion from a fact and follows the plain form 「興味がない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「というものだ」表示“这才叫……/本来就是……”的本质论断，不用于由事实推出结论。",
+        "en": "「というものだ」 states what something essentially is; it doesn't draw a conclusion from a fact."
+      },
+      {
+        "zh": "「というわけではない」是“并不是……”，前面「何度送っても返事が来ないということは」已经在推出结论，接否定结论前后矛盾。",
+        "en": "「というわけではない」 means 'it isn't that…'; 「ということは」 sets up a conclusion, so denying it contradicts the sentence."
+      },
+      {
+        "zh": "「というところだ」表示“大致是……的程度”（多接数量、程度），不能用来推出“他没兴趣”的结论。",
+        "en": "「というところだ」 means 'about / roughly' (with amounts or degrees); it can't state the conclusion 'he isn't interested'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#1"
+    ],
+    "difficulty": 1,
+    "stem": "天気予報によると、明日は関東地方で大雨になる（　）。",
+    "options": [
+      "ということだ",
+      "ところだ",
+      "ものだ",
+      "べきだ"
+    ],
+    "answer": 0,
+    "full": "天気予報によると、明日は関東地方で大雨になるということだ。",
+    "tr": {
+      "zh": "据天气预报说，明天关东地区会下大雨。",
+      "en": "According to the weather forecast, there will be heavy rain in the Kanto region tomorrow."
+    },
+    "why": {
+      "zh": "线索：句首「天気予報によると」点明了消息的来源。\n规则：「〜によると、普通形＋ということだ」＝据说……，转述听来的消息，意思和传闻的「そうだ」相近；动词辞书形「なる」直接接。\n辨析：「ということだ」有两种用法：前面是消息来源（「〜によると」「〜の話では」）就是传闻；前面是推理（「〜ということは」「つまり」）就是结论。",
+      "en": "Clue: The opening 「天気予報によると」 names where the information comes from.\nRule: 「〜によると, plain form ＋ ということだ」 = they say…, relaying something heard, close to hearsay 「そうだ」; the dictionary form 「なる」 goes straight in.\nContrast: 「ということだ」 has two uses: after a source (「〜によると」, 「〜の話では」) it is hearsay; after reasoning (「〜ということは」, 「つまり」) it is a conclusion."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ところだ」是“正要……”，和「明日」以及「によると」都对不上。",
+        "en": "「ところだ」 means \"just about to\" — it clashes with 「明日」 and with a quoted source."
+      },
+      {
+        "zh": "「ものだ」表示一般规律或感慨，不能和「〜によると」呼应转述消息。",
+        "en": "「ものだ」 states a general truth or feeling; it can't report what a source says."
+      },
+      {
+        "zh": "「べきだ」是“应该”，“应该下大雨”说不通。",
+        "en": "「べきだ」 means \"should\"; \"it should rain heavily\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-003",
+    "type": "narabe",
+    "refs": [
+      "lesson65#1"
+    ],
+    "difficulty": 2,
+    "stem": "試験に合格した [_] [★] [_] [_] ということだ。",
+    "options": [
+      "ある",
+      "実力が",
+      "十分な",
+      "ということは"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "試験に合格したということは十分な実力があるということだ。",
+    "tr": {
+      "zh": "考试合格了，也就是说有足够的实力。",
+      "en": "Passing the exam means you have enough ability."
+    },
+    "why": {
+      "zh": "线索：句尾是「ということだ」，四块里又有「ということは」，是句型「AということはBということだ」（A也就是说B）。\n怎么排：「試験に合格した」后先接「ということは」，提出前提；结论是「十分な実力がある」：名词修饰形「十分な」修饰名词「実力」，「実力が」后接「ある」。顺序：ということは → 十分な → 実力が → ある，★ 是「十分な」。\n容易错：把「十分な」放在「ある」前面。带「な」的「十分な」后面要接名词，所以紧贴「実力」。",
+      "en": "Clue: The sentence ends in 「ということだ」, and one piece is 「ということは」: the pattern 「A ということは B ということだ」 (A means B).\nOrder: 「試験に合格した」 takes 「ということは」 first, setting up the premise; the conclusion is 「十分な実力がある」: 「十分な」, the noun-modifying form, describes the noun 「実力」, and 「実力が」 is followed by 「ある」: ということは → 十分な → 実力が → ある. The ★ is 「十分な」.\nTrap: Putting 「十分な」 right before 「ある」. With 「な」 it must be followed by a noun, so it sits right before 「実力」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l65-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#2"
+    ],
+    "difficulty": 2,
+    "stem": "毎朝の満員電車は本当につらい。何とかもう少し楽に通勤でき（　）。",
+    "options": [
+      "ないものか",
+      "ないわけがない",
+      "ないに相違ない",
+      "ないわけにはいかない"
+    ],
+    "answer": 0,
+    "full": "毎朝の満員電車は本当につらい。何とかもう少し楽に通勤できないものか。",
+    "tr": {
+      "zh": "每天早上的满员电车真难受。能不能想办法让通勤轻松一点呢。",
+      "en": "The packed train every morning is really hard. Isn't there some way I could commute a bit more easily?"
+    },
+    "why": {
+      "zh": "线索：「本当につらい」在抱怨现状，「何とか」（想个办法）表示很想改变。\n规则：「ない形＋ものか」＝能不能……呢，表示明知困难仍强烈希望实现，常和「何とか」连用；常接可能形的否定，如「通勤できない」。\n容易错：看到「ない」就以为在否定。「ないものか」虽然带「ない」，盼的却是“能做到”。",
+      "en": "Clue: 「本当につらい」 complains about the situation, and 「何とか」 (somehow) shows a wish to change it.\nRule: 「nai-form ＋ ものか」 = isn't there some way…, a strong wish for something that seems hard, often with 「何とか」; it often takes a negative potential like 「通勤できない」.\nTrap: Taking the 「ない」 as a denial. Despite it, 「ないものか」 hopes that something CAN happen."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ないわけがない」是“不可能不能轻松通勤”＝一定能，和“真难受”矛盾，也和「何とか」不搭。",
+        "en": "「ないわけがない」 asserts it's surely possible — contradicting \"it's really hard\" and not fitting 「何とか」."
+      },
+      {
+        "zh": "「ないに相違ない」是“一定不能”，是书面断定，和「何とか」表达的愿望不符。",
+        "en": "「ないに相違ない」 is a formal certainty that it can't be done; 「何とか」 calls for a wish."
+      },
+      {
+        "zh": "「ないわけにはいかない」是“不能不……”的义务，“不能不轻松通勤”说不通。",
+        "en": "「ないわけにはいかない」 expresses obligation; \"I must commute easily\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#2"
+    ],
+    "difficulty": 2,
+    "stem": "この病気には、まだ有効な治療法がない。早く効く薬が開発され（　）と、多くの患者が願っている。",
+    "options": [
+      "ないものか",
+      "ないものだ",
+      "ないわけだ",
+      "ないはずだ"
+    ],
+    "answer": 0,
+    "full": "この病気には、まだ有効な治療法がない。早く効く薬が開発されないものかと、多くの患者が願っている。",
+    "tr": {
+      "zh": "这种病还没有有效的治疗方法。很多患者都盼望着：能不能早点研发出有效的药呢。",
+      "en": "There is still no effective treatment for this disease. Many patients are hoping that an effective drug might somehow be developed soon."
+    },
+    "why": {
+      "zh": "线索：引用的内容后面是「と願っている」，引号里装的应该是一个愿望。\n规则：「ない形＋ものか」＝能不能……呢，表示对难以实现之事的期盼；这里接被动形「開発され」，即“能不能被研发出来”。",
+      "en": "Clue: The quoted part is followed by 「と願っている」 (hope), so what's inside the quote must be a wish.\nRule: 「nai-form ＋ ものか」 = if only… could, a hope for something hard to achieve; here it follows the passive 「開発され」, \"could it be developed\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ないものだ」是“（一般来说）是不会……的”，作为“盼望”的内容不成立。",
+        "en": "「ないものだ」 states \"that's just how it is — it doesn't happen\"; that isn't something one hopes for."
+      },
+      {
+        "zh": "「ないわけだ」是“难怪不……/所以不……”的结论，不能作为愿望的内容。",
+        "en": "「ないわけだ」 draws a conclusion (\"so that's why it isn't\"), not a wish."
+      },
+      {
+        "zh": "「ないはずだ」是“应该不会……”的推测，和「願っている」对不上。",
+        "en": "「ないはずだ」 is an expectation that it won't happen — it can't be what patients hope for."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-006",
+    "type": "narabe",
+    "refs": [
+      "lesson65#2"
+    ],
+    "difficulty": 2,
+    "stem": "何とか [_] [_] [_] [★] と、毎日考えている。",
+    "options": [
+      "改善",
+      "この状況を",
+      "ものか",
+      "できない"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "full": "何とかこの状況を改善できないものかと、毎日考えている。",
+    "tr": {
+      "zh": "每天都在想：能不能设法改善这个状况呢。",
+      "en": "Every day I think about whether there's some way to improve this situation."
+    },
+    "why": {
+      "zh": "线索：句尾「と、毎日考えている」引出想法，前面有「何とか」，是「〜ないものか」（能不能……呢）。\n怎么排：「改善」＋「できない」组成「改善できない」（「改善する」的可能形否定），后接「ものか」；「この状況を」是改善的对象，放最前。顺序：この状況を → 改善 → できない → ものか，★ 是「ものか」。\n容易错：不知道名词「改善」和「できない」要拼在一起。「〜する」类动词的可能形是「〜できる」：「改善できる」「改善できない」。",
+      "en": "Clue: 「と、毎日考えている」 quotes a thought, and 「何とか」 comes before it: the pattern 「〜ないものか」 (isn't there some way…).\nOrder: 「改善」 ＋ 「できない」 make 「改善できない」 (negative potential of 「改善する」), followed by 「ものか」; 「この状況を」 is what gets improved, so it goes first: この状況を → 改善 → できない → ものか. The ★ is 「ものか」.\nTrap: Not seeing that the noun 「改善」 joins 「できない」. A 「〜する」 verb's potential is 「〜できる」: 「改善できる」, 「改善できない」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l65-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#3"
+    ],
+    "difficulty": 2,
+    "stem": "子供が自分で決めたことでも、親（　）、危険な仕事には就いてほしくない。",
+    "options": [
+      "としては",
+      "にしては",
+      "に反して",
+      "にかけては"
+    ],
+    "answer": 0,
+    "full": "子供が自分で決めたことでも、親としては、危険な仕事には就いてほしくない。",
+    "tr": {
+      "zh": "即使是孩子自己决定的事，作为父母来说，也不希望他从事危险的工作。",
+      "en": "Even if it's my child's own decision, as a parent I'd rather they didn't take a dangerous job."
+    },
+    "why": {
+      "zh": "线索：「親（　）」后面是「危険な仕事には就いてほしくない」，说的是父母这个身份的愿望。\n规则：「名詞＋としては」＝站在……的立场来说，引出这个身份、角色的看法或心情。",
+      "en": "Clue: 「親（　）」 is followed by 「危険な仕事には就いてほしくない」, a wish that comes with being a parent.\nRule: 「noun ＋ としては」 = speaking from the position of…, introducing the view or feeling that goes with that role."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にしては」是“就……而言（出乎意料）”，表示与预期不符，这里没有意外的意思。",
+        "en": "「にしては」 means \"for a…, (surprisingly)\"; nothing here is unexpected."
+      },
+      {
+        "zh": "「に反して」是“与……相反”，“与父母相反”说不通。",
+        "en": "「に反して」 means \"contrary to\"; \"contrary to a parent\" makes no sense."
+      },
+      {
+        "zh": "「にかけては」是“在……方面（很擅长）”，后面要接能力评价，不能接“不希望孩子做危险工作”。",
+        "en": "「にかけては」 means 'when it comes to (a skill)' and needs an evaluation of ability, not a parent's wish."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「この案について、ご意見をお聞かせください。」\nB「私（　）、この案には賛成できません。」",
+    "options": [
+      "としては",
+      "にしては",
+      "にかけては",
+      "に限って"
+    ],
+    "answer": 0,
+    "full": "A「この案について、ご意見をお聞かせください。」 B「私としては、この案には賛成できません。」",
+    "tr": {
+      "zh": "A：关于这个方案，请谈谈您的意见。 B：就我个人而言，我不能赞成这个方案。",
+      "en": "A: Please tell us your opinion on this proposal. B: Speaking for myself, I can't support it."
+    },
+    "why": {
+      "zh": "线索：A 说「ご意見をお聞かせください」，B 要表明自己的态度。\n规则：「私としては」＝就我个人的立场来说，常用来引出自己的意见，口气比直接说「私は」稳重一些。",
+      "en": "Clue: A asks 「ご意見をお聞かせください」, so B is stating a position.\nRule: 「私としては」 = speaking for myself, a common lead-in to one's own view, a little more measured than plain 「私は」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にしては」表示“与（身份）不符，出乎意料”，“对我来说意外地不能赞成”说不通。",
+        "en": "「にしては」 means \"surprisingly, for…\"; that doesn't fit giving one's opinion."
+      },
+      {
+        "zh": "「にかけては」用于夸某方面的能力，“我在……方面不能赞成”说不通。",
+        "en": "「にかけては」 praises a skill; it can't introduce someone's stance on a proposal."
+      },
+      {
+        "zh": "「に限って」是“偏偏……/唯独……”，用于出乎意料的事或“只有……不会”，这里只是表明自己的立场。",
+        "en": "「に限って」 means 'of all people / only' for surprising cases; B is simply stating a position."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-009",
+    "type": "narabe",
+    "refs": [
+      "lesson65#3"
+    ],
+    "difficulty": 2,
+    "stem": "保護者からの苦情が相次いでおり、この問題は [_] [_] [★] [_] 。",
+    "options": [
+      "おけない",
+      "放って",
+      "としても",
+      "学校側"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "保護者からの苦情が相次いでおり、この問題は学校側としても放っておけない。",
+    "tr": {
+      "zh": "家长的投诉接连不断，这个问题即便从校方的立场来说也不能放任不管。",
+      "en": "Complaints from parents keep coming in, so even from the school's side this problem can't be left alone."
+    },
+    "why": {
+      "zh": "线索：「放って」＋「おけない」是固定说法「放っておけない」（不能放着不管）；前句说的是家长，「としても」表示学校这一方也一样。\n怎么排：「学校側」后接「としても」，即“就算从校方的立场也”；「放って」和「おけない」连成「放っておけない」放最后。顺序：学校側 → としても → 放って → おけない，★ 是「放って」。\n容易错：把「としても」当成接动词的“即使……也”（「行くとしても」）。这里前接名词「学校側」，表示立场。",
+      "en": "Clue: 「放って」 ＋ 「おけない」 is the set phrase 「放っておけない」 (can't leave alone); the parents come first with 「保護者からの苦情」, and 「としても」 says the school is no exception.\nOrder: 「学校側」 takes 「としても」, \"even from the school's side\"; 「放って」 and 「おけない」 join as 「放っておけない」 at the end: 学校側 → としても → 放って → おけない. The ★ is 「放って」.\nTrap: Reading 「としても」 as the \"even if\" that follows a verb (「行くとしても」) and putting it after one. Here it follows the noun 「学校側」 and marks a standpoint."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l65-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#4"
+    ],
+    "difficulty": 2,
+    "stem": "自分は何もしないで、人の仕事に文句ばかり言うのは、無責任（　）。少しは手伝ったらどうだ。",
+    "options": [
+      "というものではない",
+      "というところだ",
+      "というものだ",
+      "だけのことはある"
+    ],
+    "answer": 2,
+    "full": "自分は何もしないで、人の仕事に文句ばかり言うのは、無責任というものだ。少しは手伝ったらどうだ。",
+    "tr": {
+      "zh": "自己什么都不做，只会对别人的工作挑三拣四，那就叫不负责任。你也多少帮帮忙吧。",
+      "en": "Doing nothing yourself and just complaining about other people's work — that's what you call irresponsible. Why not help a bit?"
+    },
+    "why": {
+      "zh": "线索：前面描述了一个具体行为（自己不做、只挑别人的毛病），后句「少しは手伝ったらどうだ」在责备。\n规则：「名詞＋というものだ」＝那就叫……，对具体的行为下断定，常用于批评；名词「無責任」直接接。",
+      "en": "Clue: What comes before describes a specific act (doing nothing, only criticizing), and 「少しは手伝ったらどうだ」 is a reproach.\nRule: 「noun ＋ というものだ」 = that's what you call…, a verdict on a specific act, often critical; the noun 「無責任」 goes straight in."
+    },
+    "wrong": [
+      {
+        "zh": "「というものではない」是“并不是……”，否定了不负责任，和后句「少しは手伝ったらどうだ」的责备矛盾。",
+        "en": "「というものではない」 denies it (\"it's not irresponsible\"), which clashes with the reproach that follows."
+      },
+      {
+        "zh": "「というところだ」表示“大致是……的程度”，多接数量或程度，不能用来下评价。",
+        "en": "「というところだ」 means \"about / roughly\" for amounts or degrees; it can't pass a verdict."
+      },
+      null,
+      {
+        "zh": "「だけのことはある」是“不愧是……”的正面评价，“不愧是不负责任”说不通。",
+        "en": "「だけのことはある」 is praise (\"lives up to…\"); \"lives up to irresponsibility\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#4"
+    ],
+    "difficulty": 2,
+    "stem": "料理は、高い材料を使えばおいしくなる（　）。大事なのは作る人の腕だ。",
+    "options": [
+      "ばかりだ",
+      "というものではない",
+      "わけだ",
+      "というものだ"
+    ],
+    "answer": 1,
+    "full": "料理は、高い材料を使えばおいしくなるというものではない。大事なのは作る人の腕だ。",
+    "tr": {
+      "zh": "做菜并不是用了贵的食材就会好吃。重要的是做菜人的手艺。",
+      "en": "Using expensive ingredients doesn't automatically make food taste good. What matters is the cook's skill."
+    },
+    "why": {
+      "zh": "线索：「高い材料を使えばおいしくなる」是“只要A就B”的常见想法，后句「大事なのは作る人の腕だ」把它推翻。\n规则：「AばBというものではない」＝并不是A就一定B，是部分否定，用来反驳常见看法；前面常有「〜ば」「〜さえ〜ば」。",
+      "en": "Clue: 「高い材料を使えばおいしくなる」 is a common \"if A, then B\" belief, and 「大事なのは作る人の腕だ」 knocks it down.\nRule: 「A ば B というものではない」 = A doesn't automatically bring B, a partial denial that pushes back on a common belief; it often follows 「〜ば」 or 「〜さえ〜ば」."
+    },
+    "wrong": [
+      {
+        "zh": "「ばかりだ」是“一味地……下去”，表示变化越来越……，和「〜ば」以及后句的反驳都不搭。",
+        "en": "「ばかりだ」 means \"keeps on (getting)…\"; it fits neither 「〜ば」 nor the rebuttal that follows."
+      },
+      null,
+      {
+        "zh": "「わけだ」是“当然会……”，等于肯定了贵食材就好吃，和后句矛盾。",
+        "en": "「わけだ」 (\"naturally…\") affirms the belief, contradicting the next sentence."
+      },
+      {
+        "zh": "「というものだ」是肯定的断定“这才叫……”，同样和后句「大事なのは作る人の腕だ」矛盾。",
+        "en": "「というものだ」 affirms it as a truth, again contradicting \"what matters is the cook's skill.\""
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-012",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#4"
+    ],
+    "difficulty": 2,
+    "stem": "A「部長が、明日までに100ページの資料を全部翻訳しろって。」\nB「一日で100ページなんて、それは無理（　）よ。」",
+    "options": [
+      "というものではない",
+      "どころではない",
+      "というものだ",
+      "というところだ"
+    ],
+    "answer": 2,
+    "full": "A「部長が、明日までに100ページの資料を全部翻訳しろって。」\nB「一日で100ページなんて、それは無理というものだよ。」",
+    "tr": {
+      "zh": "A：“部长说明天之前要把100页的资料全部翻译完。”\nB：“一天翻100页？那根本是不可能的嘛。”",
+      "en": "A: \"The manager says to translate all 100 pages of the documents by tomorrow.\"\nB: \"100 pages in one day? That's simply impossible.\""
+    },
+    "why": {
+      "zh": "线索：B 用「一日で100ページなんて」表示难以置信，接着对这个要求下评语。\n规则：「名詞＋というものだ」＝那就叫……，对具体的事下断定；「無理」直接接，意思是“这根本办不到、强人所难”。",
+      "en": "Clue: B's 「一日で100ページなんて」 shows disbelief, and then B passes judgment on the demand.\nRule: 「noun ＋ というものだ」 = that's what you call…, a verdict on something specific; 「無理」 goes straight in: \"that's simply asking the impossible\"."
+    },
+    "wrong": [
+      {
+        "zh": "「というものではない」是“并不是不可能”，和「〜なんて」表示的不满相反。",
+        "en": "「というものではない」 would say \"it's not impossible,\" the opposite of B's 「〜なんて」 disbelief."
+      },
+      {
+        "zh": "「どころではない」是“哪顾得上……/根本谈不上……”，接在「無理」后说不通。",
+        "en": "「どころではない」 means 'in no position for…'; it doesn't follow 「無理」 as a verdict."
+      },
+      null,
+      {
+        "zh": "「というところだ」是“大概……的程度”，用于数量或程度的估计，不能用来断定“不可能”。",
+        "en": "「というところだ」 gives a rough estimate ('about…'); it can't pass the verdict 'impossible'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-013",
+    "type": "narabe",
+    "refs": [
+      "lesson65#4"
+    ],
+    "difficulty": 2,
+    "stem": "外国語は、たくさん [_] [★] [_] [_]。毎日使うことが大切だ。",
+    "options": [
+      "話せるようになる",
+      "というものではない",
+      "単語を",
+      "覚えれば"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "外国語は、たくさん単語を覚えれば話せるようになるというものではない。毎日使うことが大切だ。",
+    "tr": {
+      "zh": "外语并不是背了很多单词就能说的。每天用才是关键。",
+      "en": "Memorizing lots of words doesn't mean you'll be able to speak a foreign language. Using it every day is what matters."
+    },
+    "why": {
+      "zh": "线索：后句「毎日使うことが大切だ」推翻一个常见看法，加上「覚えれば」「というものではない」，是「AばBというものではない」。\n怎么排：「というものではない」放最后，前接结果「話せるようになる」；条件「覚えれば」在结果前；宾语「単語を」接在「たくさん」后、「覚えれば」前。顺序：単語を → 覚えれば → 話せるようになる → というものではない，★ 是「覚えれば」。\n容易错：把「話せるようになる」放到「覚えれば」前面。条件「〜ば」先说，结果后说。",
+      "en": "Clue: The next sentence, 「毎日使うことが大切だ」, overturns a common belief, and the pieces include 「覚えれば」 and 「というものではない」: 「A ば B というものではない」 (A doesn't automatically mean B).\nOrder: 「というものではない」 goes last, preceded by the result 「話せるようになる」; the condition 「覚えれば」 comes before the result; 「たくさん」 is followed by the object 「単語を」, before 「覚えれば」: 単語を → 覚えれば → 話せるようになる → というものではない. The ★ is 「覚えれば」.\nTrap: Putting 「話せるようになる」 before 「覚えれば」. The 「〜ば」 condition comes first, the result after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l65-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#4"
+    ],
+    "difficulty": 2,
+    "stem": "健康を保つために運動は欠かせないが、自分の体調や年齢を考えずに、ただ長い時間（　）。",
+    "options": [
+      "続ければいいに決まっている",
+      "続ければいいということになる",
+      "続けないわけにはいかないだろう",
+      "続ければいいというものではない"
+    ],
+    "answer": 3,
+    "full": "健康を保つために運動は欠かせないが、自分の体調や年齢を考えずに、ただ長い時間続ければいいというものではない。",
+    "tr": {
+      "zh": "要保持健康，运动必不可少，但并不是不考虑自己的身体状况和年龄，只要长时间坚持就行。",
+      "en": "Exercise is essential for staying healthy, but it is not simply a matter of keeping at it for a long time without regard to your condition or age."
+    },
+    "why": {
+      "zh": "线索：「欠かせないが」的「が」是转折；后面有「考えずに」「ただ」，是在否定一种简单的想法。\n规则：「〜ばいいというものではない」＝并不是只要……就行，否定“理所当然”的看法。",
+      "en": "Clue: The 「が」 in 「欠かせないが」 turns the sentence; 「考えずに」 and 「ただ」 show a simplistic idea is being rejected.\nRule: 「〜ばいいというものではない」 = it isn't true that just doing… is enough; it denies what might seem obvious."
+    },
+    "wrong": [
+      {
+        "zh": "「〜に決まっている」是“肯定……”，和转折的「が」以及「考えずに」「ただ」的否定语气矛盾。",
+        "en": "「〜に決まっている」 (surely) contradicts the turn made by 「が」 and the dismissive 「考えずに」「ただ」."
+      },
+      {
+        "zh": "「〜ということになる」是“也就是说……”，顺着前面得出结论，接不上转折。",
+        "en": "「〜ということになる」 (that means…) draws a conclusion in line with what precedes; it can't follow the turn."
+      },
+      {
+        "zh": "「〜ないわけにはいかない」是“不能不……”，不顾身体也不能不坚持，和前面的转折不通。",
+        "en": "「〜ないわけにはいかない」 (cannot not) would say one must keep going regardless of one's body, which the turn rules out."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l65-015",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#2"
+    ],
+    "difficulty": 2,
+    "stem": "この駅前の道路は朝夕いつも渋滞していて、バスが時間通りに来たことがない。もう少し何とか（　）。",
+    "options": [
+      "なるというものだろうか",
+      "ならないものだろうか",
+      "ならないわけだろうか",
+      "なったということだろうか"
+    ],
+    "answer": 1,
+    "full": "この駅前の道路は朝夕いつも渋滞していて、バスが時間通りに来たことがない。もう少し何とかならないものだろうか。",
+    "tr": {
+      "zh": "这条站前的路早晚总是堵车，公交车从来没有准点来过。难道就不能想点办法改善一下吗？",
+      "en": "The road in front of this station is jammed every morning and evening, and the bus has never once come on time. Can't something be done about it?"
+    },
+    "why": {
+      "zh": "线索：前一句是抱怨（いつも渋滞・来たことがない），后一句有「もう少し何とか」，是盼望情况改善。\n规则：动词ない形（「ならない」）＋「もの（だろう）か」＝难道不能……吗，表示强烈的愿望；「何とかならないものか」是固定说法。",
+      "en": "Clue: The first sentence complains (「いつも渋滞」「来たことがない」), and 「もう少し何とか」 in the second shows a wish for things to improve.\nRule: ない-form (「ならない」) ＋ 「もの（だろう）か」 = can't … somehow?, a strong wish; 「何とかならないものか」 is a set phrase."
+    },
+    "wrong": [
+      {
+        "zh": "「〜というものだ」是“这才叫……”的评价，没有「〜というものだろうか」这种表示愿望的说法。",
+        "en": "「〜というものだ」 is an evaluation (that's what … is); 「〜というものだろうか」 doesn't express a wish."
+      },
+      null,
+      {
+        "zh": "「〜わけだ」是“怪不得/也就是说……”，表示理解了原因，不表示愿望。",
+        "en": "「〜わけだ」 (no wonder / that means) shows one has grasped a reason, not a wish."
+      },
+      {
+        "zh": "「なったということだろうか」是“是说已经解决了吗”，和还在抱怨的前文矛盾。",
+        "en": "「なったということだろうか」 (does that mean it got sorted out?) contradicts the complaint before it."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#1"
+    ],
+    "difficulty": 1,
+    "stem": "先ほど田中さんから電話があり、電車が止まっているので会議に30分ほど遅れる（　）。",
+    "options": [
+      "ことです",
+      "ものです",
+      "わけがありません",
+      "とのことです"
+    ],
+    "answer": 3,
+    "full": "先ほど田中さんから電話があり、電車が止まっているので会議に30分ほど遅れるとのことです。",
+    "tr": {
+      "zh": "刚才田中打来电话，说电车停了，开会要晚到30分钟左右。",
+      "en": "Mr. Tanaka just called — the trains have stopped, so he'll be about thirty minutes late for the meeting."
+    },
+    "why": {
+      "zh": "线索：「田中さんから電話があり」说明后面的内容是田中说的话，由说话人转达。\n规则：普通形＋「とのことです」＝（某人）说……／据说……，用于礼貌地转达别人的话或留言。\n辨析：「ことです」是“应该……”的建议，不是转述。",
+      "en": "Clue: 「田中さんから電話があり」 shows what follows is what Tanaka said, passed on by the speaker.\nRule: plain form ＋ 「とのことです」 = (someone) says… / I'm told…, a polite way to relay someone's words or message.\nContrast: 「ことです」 gives advice (you should…), it doesn't relay anything."
+    },
+    "wrong": [
+      {
+        "zh": "「ことです」是“最好……、应该……”的建议，“应该迟到”不合情理，也不是转述。",
+        "en": "「ことです」 is advice (you should…); \"you should be late\" makes no sense and isn't relaying."
+      },
+      {
+        "zh": "「ものです」表示一般道理或感慨，不能用来转达田中的留言。",
+        "en": "「ものです」 states a general truth or a feeling; it can't pass on Tanaka's message."
+      },
+      {
+        "zh": "「わけがありません」是“不可能……”，和田中打电话说要迟到矛盾。",
+        "en": "「わけがありません」 (there's no way…) contradicts Tanaka calling to say he'll be late."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l65-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#1"
+    ],
+    "difficulty": 2,
+    "stem": "取引先の担当者から、見積書を金曜日までに送ってほしい（　）。",
+    "options": [
+      "どころではなかった",
+      "とのことだった",
+      "ことはなかった",
+      "にすぎなかった"
+    ],
+    "answer": 1,
+    "full": "取引先の担当者から、見積書を金曜日までに送ってほしいとのことだった。",
+    "tr": {
+      "zh": "客户的负责人说，希望我们星期五之前把报价单发过去。",
+      "en": "The contact at our client said they'd like the quote sent by Friday."
+    },
+    "why": {
+      "zh": "线索：「担当者から」＋「〜てほしい」，是对方提出的要求，由说话人转述。\n规则：「〜とのことだ」前面可以放原话的内容，包括请求「〜てほしい」，表示“（对方）说……”。\n辨析：「ことはなかった」是“没必要……”，不能接「ほしい」表示转述。",
+      "en": "Clue: 「担当者から」 plus 「〜てほしい」 is the other side's request, reported by the speaker.\nRule: 「〜とのことだ」 can take the content of what was said, including a request (「〜てほしい」), meaning \"(they) said….\"\nContrast: 「ことはなかった」 (there was no need to…) can't follow 「ほしい」 to report a request."
+    },
+    "wrong": [
+      {
+        "zh": "「どころではなかった」是“哪顾得上……”，前面要接活动，不接“希望发过去”。",
+        "en": "「どころではなかった」 (in no position to…) follows an activity, not \"would like it sent.\""
+      },
+      null,
+      {
+        "zh": "「ことはなかった」是“没必要……”，接动词辞书形，不接「ほしい」。",
+        "en": "「ことはなかった」 (there was no need to…) follows a dictionary-form verb, not 「ほしい」."
+      },
+      {
+        "zh": "「にすぎなかった」是“只不过是……”，和转达对方的要求无关。",
+        "en": "「にすぎなかった」 (was merely…) has nothing to do with passing on a request."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-018",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#5"
+    ],
+    "difficulty": 2,
+    "stem": "専門家の間では、適度な昼寝は午後の仕事の効率を上げるのに効果がある（　）。",
+    "options": [
+      "ばかりだ",
+      "とされている",
+      "までもない",
+      "かねない"
+    ],
+    "answer": 1,
+    "full": "専門家の間では、適度な昼寝は午後の仕事の効率を上げるのに効果があるとされている。",
+    "tr": {
+      "zh": "专家们普遍认为，适度午睡对提高下午的工作效率有效。",
+      "en": "Among experts, a moderate nap is considered effective for boosting work efficiency in the afternoon."
+    },
+    "why": {
+      "zh": "线索：「専門家の間では」说明后面是专家们普遍接受的看法，不是说话人自己的判断。\n规则：普通形＋「とされている」＝一般认为……／被视为……，客观地陈述公认的看法。\n辨析：「かねない」是“有可能（导致坏事）”，接ます形，「効果があるかねない」接法不对，意思也不对。",
+      "en": "Clue: 「専門家の間では」 shows a view widely accepted by experts follows, not the speaker's own judgment.\nRule: plain form ＋ 「とされている」 = is considered / is regarded as, stating an accepted view objectively.\nContrast: 「かねない」 (could lead to something bad) takes a masu-stem; 「効果があるかねない」 is wrong in both form and meaning."
+    },
+    "wrong": [
+      {
+        "zh": "「ばかりだ」是“越来越……”（变化）或“只等……”，“有效果越来越”说不通。",
+        "en": "「ばかりだ」 (keeps getting… / just waiting to…) doesn't work after 「効果がある」."
+      },
+      null,
+      {
+        "zh": "「までもない」是“用不着……”，接动词辞书形表示没必要做，不接「効果がある」。",
+        "en": "「までもない」 (no need to…) follows a verb for an unnecessary action, not 「効果がある」."
+      },
+      {
+        "zh": "「かねない」接ます形，表示“可能导致坏结果”，接法和意思都不对。",
+        "en": "「かねない」 takes a masu-stem and means \"could cause something bad\"; both form and meaning are wrong."
+      }
+    ]
+  },
+  {
+    "id": "n2-l65-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#5"
+    ],
+    "difficulty": 2,
+    "stem": "かつては体によくない（　）卵だが、最近の研究では一日に二、三個食べても問題ないと言われている。",
+    "options": [
+      "ことにしていた",
+      "わけだった",
+      "とされていた",
+      "ものだった"
+    ],
+    "answer": 2,
+    "full": "かつては体によくないとされていた卵だが、最近の研究では一日に二、三個食べても問題ないと言われている。",
+    "tr": {
+      "zh": "鸡蛋过去被认为对身体不好，但最近的研究说一天吃两三个也没问题。",
+      "en": "Eggs were once considered bad for you, but recent research says two or three a day are fine."
+    },
+    "why": {
+      "zh": "线索：「かつては」（过去）和「最近の研究では」形成对比：过去的普遍看法被新研究推翻。\n规则：「〜とされていた」＝过去被认为……，常暗示现在看法已经变了；可以修饰后面的名词「卵」。\n辨析：「ことにしていた」是自己决定的习惯（“我一直规定自己……”），不是社会的看法。",
+      "en": "Clue: 「かつては」 (once) contrasts with 「最近の研究では」: an old common view overturned by new research.\nRule: 「〜とされていた」 = was once considered…, often hinting the view has changed; it can modify the noun 「卵」.\nContrast: 「ことにしていた」 is a personal rule one made for oneself, not a common view."
+    },
+    "wrong": [
+      {
+        "zh": "「ことにしていた」是“自己一直坚持……的习惯”，鸡蛋“对身体不好”不是谁的决定。",
+        "en": "「ことにしていた」 is a habit one decided on; eggs being bad for you isn't anyone's decision."
+      },
+      {
+        "zh": "「わけだった」是“原来是……”的理由说明，不能修饰「卵」表示过去的看法。",
+        "en": "「わけだった」 explains a reason (so that's why); it can't modify 「卵」 as a past view."
+      },
+      null,
+      {
+        "zh": "「ものだった」是“过去常常……”的回忆，修饰「卵」也说不通。",
+        "en": "「ものだった」 recalls past habits (used to…), and doesn't fit before 「卵」."
+      }
+    ]
+  }
+]

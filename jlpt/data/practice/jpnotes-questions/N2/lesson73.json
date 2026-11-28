@@ -1,0 +1,663 @@
+[
+  {
+    "id": "n2-l73-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「今日は道がひどく混んでいるね。」\nB「連休の初日だから、仕方ないよ。」\nA「（　）、さっきから全然進まないね。」",
+    "options": [
+      "ところで",
+      "ただし",
+      "それにしても",
+      "なぜなら"
+    ],
+    "answer": 2,
+    "full": "A「今日は道がひどく混んでいるね。」 B「連休の初日だから、仕方ないよ。」 A「それにしても、さっきから全然進まないね。」",
+    "tr": {
+      "zh": "A：今天路堵得好厉害啊。 B：连休第一天嘛，没办法。 A：话虽如此，从刚才起就一点都没动啊。",
+      "en": "A: The roads are terribly crowded today. B: It's the first day of the holidays — can't be helped. A: Even so, we haven't moved at all for ages."
+    },
+    "why": {
+      "zh": "线索：B给了理由「連休の初日だから、仕方ない」，A没有反驳，接着说「全然進まない」——就算有理由，也堵得太厉害了。\n规则：「それにしても」放在句首：先承认前面的情况，再说程度还是超出预期，带惊讶或不满。",
+      "en": "Clue: B gives a reason, 「連休の初日だから、仕方ない」; A doesn't argue but goes on, 「全然進まない」 — reason or not, it's still too much.\nRule: 「それにしても」 opens a sentence: it grants what was just said, then says the degree still goes beyond what you'd expect, with surprise or annoyance."
+    },
+    "wrong": [
+      {
+        "zh": "「ところで」用于转换话题，A接着说的还是堵车的事，没有换话题。",
+        "en": "「ところで」 changes the subject, but A keeps talking about the traffic."
+      },
+      {
+        "zh": "「ただし」是补充例外或条件（“但是要注意……”），不用于发感慨。",
+        "en": "「ただし」 adds an exception or condition; it doesn't introduce an exclamation."
+      },
+      null,
+      {
+        "zh": "「なぜなら」引出理由，句尾要用「からだ」，“一直不动”也不是前面的理由。",
+        "en": "「なぜなら」 introduces a reason and ends in 「からだ」; \"not moving\" isn't a reason for anything said."
+      }
+    ]
+  },
+  {
+    "id": "n2-l73-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#1"
+    ],
+    "difficulty": 2,
+    "stem": "彼が毎日忙しいのはよくわかっている。（　）、返事ぐらいはくれてもいいのではないか。",
+    "options": [
+      "それにしても",
+      "したがって",
+      "ちなみに",
+      "なぜなら"
+    ],
+    "answer": 0,
+    "full": "彼が毎日忙しいのはよくわかっている。それにしても、返事ぐらいはくれてもいいのではないか。",
+    "tr": {
+      "zh": "我很清楚他每天都很忙。即便如此，至少也该回个信吧。",
+      "en": "I know full well he's busy every day. Even so, couldn't he at least reply?"
+    },
+    "why": {
+      "zh": "线索：前句「よくわかっている」是在承认对方的情况，后句「返事ぐらいはくれてもいいのではないか」是不满。\n规则：「それにしても」＝那个情况我承认，可即便考虑到这一点，还是说不过去。前句让步，后句表达惊讶或不满。",
+      "en": "Clue: 「よくわかっている」 grants his situation, and 「返事ぐらいはくれてもいいのではないか」 is a complaint.\nRule: 「それにしても」 = I accept that, but even allowing for it, this is too much. The first sentence concedes; the second voices surprise or irritation."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「したがって」是“因此”，可“他很忙”推不出“至少该回个信”。",
+        "en": "「したがって」 means \"therefore\", but \"he's busy\" doesn't lead to \"he could at least reply\"."
+      },
+      {
+        "zh": "「ちなみに」用于顺便补充相关信息，后面不接表达不满的要求。",
+        "en": "「ちなみに」 adds a side note; it doesn't lead into a complaint."
+      },
+      {
+        "zh": "「なぜなら」引出理由（句尾「からだ」），“至少该回个信”不是“他忙”的理由。",
+        "en": "「なぜなら」 introduces a reason ending in 「からだ」; \"he could at least reply\" isn't a reason."
+      }
+    ]
+  },
+  {
+    "id": "n2-l73-003",
+    "type": "narabe",
+    "refs": [
+      "lesson73#1"
+    ],
+    "difficulty": 3,
+    "stem": "田舎だから店が少ないのは当然だ。[_] [_] [_] [★] とは思わなかった。",
+    "options": [
+      "ない",
+      "一軒も",
+      "コンビニの",
+      "それにしても"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "田舎だから店が少ないのは当然だ。それにしても コンビニの 一軒も ない とは思わなかった。",
+    "tr": {
+      "zh": "乡下店少是理所当然的。但即便如此，没想到连一家便利店都没有。",
+      "en": "Of course there are few shops in the countryside. Even so, I never thought there wouldn't be a single convenience store."
+    },
+    "why": {
+      "zh": "线索：前句「当然だ」先承认事实，选项里有「それにしても」。另外「一軒も」后面要接否定。\n怎么排：「それにしても」连接两句，放在这一句开头；「名词＋の＋一軒も＋ない」＝连一家……都没有（和「水の一滴もない」同类）。顺序：それにしても → コンビニの → 一軒も → ない，★ 是「ない」。\n容易错：把「それにしても」放到中间。它承接前一句，要放在后一句的最前面。",
+      "en": "Clue: The first sentence grants a fact with 「当然だ」, and 「それにしても」 is among the pieces. Also, 「一軒も」 needs a negative after it.\nOrder: 「それにしても」 links the two sentences, so it opens this one; noun ＋ 「の」 ＋ 「一軒も」 ＋ 「ない」 = not even a single … (like 「水の一滴もない」): それにしても → コンビニの → 一軒も → ない. The ★ is 「ない」.\nTrap: Putting 「それにしても」 in the middle. It picks up the previous sentence, so it goes at the very start of the new one."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l73-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#2"
+    ],
+    "difficulty": 1,
+    "stem": "この一か月、毎日ジムに通って、食事にも気をつけてきた。（　）、体重は1キロも減っていない。",
+    "options": [
+      "そのため",
+      "それなのに",
+      "つまり",
+      "そのうえ"
+    ],
+    "answer": 1,
+    "full": "この一か月、毎日ジムに通って、食事にも気をつけてきた。それなのに、体重は1キロも減っていない。",
+    "tr": {
+      "zh": "这一个月每天去健身房，饮食也很注意。尽管如此，体重却一公斤都没减。",
+      "en": "For a month I've gone to the gym every day and watched what I eat. And yet I haven't lost even a kilo."
+    },
+    "why": {
+      "zh": "线索：前句是努力（「毎日ジムに通って」「食事にも気をつけてきた」），后句「1キロも減っていない」和这份努力该有的结果正相反。\n规则：「それなのに」＝前提摆在那里，结果却相反，常带失望、不满。",
+      "en": "Clue: The first sentence is effort (「毎日ジムに通って」, 「食事にも気をつけてきた」), and 「1キロも減っていない」 is the opposite of what that effort should bring.\nRule: 「それなのに」 = given that, the result went the other way, often with disappointment or annoyance."
+    },
+    "wrong": [
+      {
+        "zh": "「そのため」表示因果，“坚持锻炼”的结果不会是“一公斤都没减”，前后是逆接关系。",
+        "en": "「そのため」 marks cause and effect, but not losing weight is the opposite of what training should cause."
+      },
+      null,
+      {
+        "zh": "「つまり」是换一种说法总结前文，后句并不是前句的换说法。",
+        "en": "「つまり」 restates what came before; the second sentence isn't a restatement."
+      },
+      {
+        "zh": "「そのうえ」是追加同方向的信息，而后句和前句的预期相反，要用逆接。",
+        "en": "「そのうえ」 adds more of the same kind; the second sentence contradicts what you'd expect."
+      }
+    ]
+  },
+  {
+    "id": "n2-l73-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#2"
+    ],
+    "difficulty": 3,
+    "stem": "午後から雨が降るかもしれない。（　）、私は予定どおり山に登るつもりだ。",
+    "options": [
+      "そのため",
+      "さもないと",
+      "それなのに",
+      "それでも"
+    ],
+    "answer": 3,
+    "full": "午後から雨が降るかもしれない。それでも、私は予定どおり山に登るつもりだ。",
+    "tr": {
+      "zh": "下午可能会下雨。即使这样，我还是打算照计划去爬山。",
+      "en": "It may rain in the afternoon. Even so, I intend to climb the mountain as planned."
+    },
+    "why": {
+      "zh": "线索：后句是说话人自己的打算「登るつもりだ」，前句是不利的条件「雨が降るかもしれない」。\n规则：「それでも」＝即使那样也……，后面可以接说话人的意志、决定。",
+      "en": "Clue: The second sentence is the speaker's own plan, 「登るつもりだ」, after a drawback, 「雨が降るかもしれない」.\nRule: 「それでも」 = even so; it can be followed by the speaker's own intention or decision."
+    },
+    "wrong": [
+      {
+        "zh": "「そのため」表示因果，“可能下雨”不是“照计划登山”的原因。",
+        "en": "「そのため」 marks a cause, but possible rain is no reason to climb as planned."
+      },
+      {
+        "zh": "「さもないと」是“否则就……”，前面要是命令或建议，这里接不上。",
+        "en": "「さもないと」 (otherwise ~) follows an instruction or advice, which isn't here."
+      },
+      {
+        "zh": "「それなのに」后面不能接说话人自己的意志（「つもりだ」），它用来叙述与预期相反的既成事实。",
+        "en": "「それなのに」 can't be followed by the speaker's own intention (「つもりだ」); it reports a fact that went against expectation."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l73-006",
+    "type": "narabe",
+    "refs": [
+      "lesson73#2"
+    ],
+    "difficulty": 2,
+    "stem": "毎日できるだけ節約している。それなのに、[★] [_] [_] [_] ばかりだ。",
+    "options": [
+      "減る",
+      "どころか",
+      "増える",
+      "貯金は"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "毎日できるだけ節約している。それなのに、貯金は 増える どころか 減る ばかりだ。",
+    "tr": {
+      "zh": "每天都尽量节约。尽管如此，存款不但没增加，反而一直在减少。",
+      "en": "I save as much as I can every day. And yet, far from growing, my savings just keep shrinking."
+    },
+    "why": {
+      "zh": "线索：「どころか」→「AどころかB」（别说A，反而B）；句尾「ばかりだ」接动词辞书形，表示一直朝坏的方向变。\n怎么排：主语「貯金は」放最前；「増える＋どころか」是落空的期望；「減る＋ばかりだ」是实际情况。顺序：貯金は → 増える → どころか → 減る，★ 是「貯金は」。\n容易错：把「増える」「減る」对调。「どころか」前面放预期（节约了，应该增加），后面放相反的现实。",
+      "en": "Clue: 「どころか」 → 「A どころか B」 (far from A, B), and 「ばかりだ」 at the end takes a dictionary-form verb: a steady change for the worse.\nOrder: The subject 「貯金は」 comes first; 「増える」 ＋ 「どころか」 is the dashed hope; 「減る」 ＋ 「ばかりだ」 is what's really happening: 貯金は → 増える → どころか → 減る. The ★ is 「貯金は」.\nTrap: Swapping 「増える」 and 「減る」. Before 「どころか」 goes the expectation (saving should make it grow), after it the opposite reality."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l73-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#3"
+    ],
+    "difficulty": 1,
+    "stem": "このレストランは料理がとてもおいしい。（　）、店員の対応も丁寧で気持ちがいい。",
+    "options": [
+      "しかも",
+      "ところが",
+      "つまり",
+      "そこで"
+    ],
+    "answer": 0,
+    "full": "このレストランは料理がとてもおいしい。しかも、店員の対応も丁寧で気持ちがいい。",
+    "tr": {
+      "zh": "这家餐厅的菜非常好吃。而且店员服务周到，让人很舒服。",
+      "en": "The food at this restaurant is delicious. What's more, the staff are polite and pleasant."
+    },
+    "why": {
+      "zh": "线索：前句夸菜好吃，后句「店員の対応も丁寧」又是一个优点，「も」表示再加一条。\n规则：「しかも」＝而且：在前面的基础上追加同方向的信息，好上加好或坏上加坏。",
+      "en": "Clue: The first sentence praises the food, and 「店員の対応も丁寧」 adds another plus; 「も」 signals \"as well\".\nRule: 「しかも」 = what's more: it adds information pointing the same way — good on top of good, or bad on top of bad."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ところが」是逆接，表示出乎意料，而“好吃”和“服务好”是同方向的好评。",
+        "en": "「ところが」 introduces something unexpected; tasty food and polite staff point the same way."
+      },
+      {
+        "zh": "「つまり」用于换说法总结，“服务周到”不是“好吃”的换说法。",
+        "en": "「つまり」 restates; polite service isn't a restatement of good food."
+      },
+      {
+        "zh": "「そこで」表示“于是（采取行动）”，后面要接某人的行动，不接对餐厅的评价。",
+        "en": "「そこで」 (so, therefore someone did ~) leads to an action, not another description."
+      }
+    ]
+  },
+  {
+    "id": "n2-l73-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#3"
+    ],
+    "difficulty": 2,
+    "stem": "彼は約束の時間に1時間も遅れてきた。（　）、一言も謝らなかった。",
+    "options": [
+      "そこで",
+      "すなわち",
+      "しかも",
+      "ただし"
+    ],
+    "answer": 2,
+    "full": "彼は約束の時間に1時間も遅れてきた。しかも、一言も謝らなかった。",
+    "tr": {
+      "zh": "他比约定时间晚到了整整一个小时。而且连一句道歉都没有。",
+      "en": "He showed up a full hour late. On top of that, he didn't say a word of apology."
+    },
+    "why": {
+      "zh": "线索：前句是坏事（迟到一小时），后句「一言も謝らなかった」是更让人生气的事，方向相同。\n规则：「しかも」不只用于追加好事，也能坏上加坏，后面常是更进一步的内容。",
+      "en": "Clue: The first sentence is bad (an hour late), and 「一言も謝らなかった」 is something even more annoying, in the same direction.\nRule: 「しかも」 isn't only for adding good points; it piles bad on bad too, often with a step further."
+    },
+    "wrong": [
+      {
+        "zh": "「そこで」是“于是（针对情况采取行动）”，“一句也没道歉”不是针对迟到所采取的措施。",
+        "en": "「そこで」 leads to an action taken in response; not apologising isn't such an action."
+      },
+      {
+        "zh": "「すなわち」用于换说法（也就是），“没道歉”不是“迟到”的换说法。",
+        "en": "「すなわち」 restates; not apologising isn't a restatement of being late."
+      },
+      null,
+      {
+        "zh": "「ただし」是补充例外或条件，这里是在追加更让人生气的事实，要用「しかも」。",
+        "en": "「ただし」 adds an exception; here a further, worse fact is added, which is 「しかも」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l73-009",
+    "type": "narabe",
+    "refs": [
+      "lesson73#3"
+    ],
+    "difficulty": 2,
+    "stem": "この辞書は説明がわかりやすい。[_] [_] [★] [_] とても使いやすい。",
+    "options": [
+      "ので",
+      "しかも",
+      "豊富な",
+      "例文が"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "この辞書は説明がわかりやすい。しかも 例文が 豊富な ので とても使いやすい。",
+    "tr": {
+      "zh": "这本词典解释易懂。而且例句丰富，所以非常好用。",
+      "en": "This dictionary's explanations are easy to follow. What's more, it has plenty of example sentences, so it's very easy to use."
+    },
+    "why": {
+      "zh": "线索：前句已经是一个优点，选项里有「しかも」，用来追加优点；「ので」前面要一个小句。\n怎么排：「しかも」放在这一句开头；「例文が豊富」是追加的理由，な形容词接「ので」要说「豊富な」；「ので」后接结果「とても使いやすい」。顺序：しかも → 例文が → 豊富な → ので，★ 是「豊富な」。\n容易错：把「しかも」放到「ので」后面。「しかも」连接前一句和这一句，要放在这一句最前面。",
+      "en": "Clue: The first sentence is already a plus, and 「しかも」 is among the pieces to add another; 「ので」 needs a clause before it.\nOrder: 「しかも」 opens the sentence; 「例文が豊富」 is the added reason, and a na-adjective before 「ので」 takes 「な」: 「豊富な」; after 「ので」 comes the result 「とても使いやすい」: しかも → 例文が → 豊富な → ので. The ★ is 「豊富な」.\nTrap: Putting 「しかも」 after 「ので」. It links the previous sentence to this one, so it comes first."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l73-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#4"
+    ],
+    "difficulty": 2,
+    "stem": "本製品には防水加工がされていない。（　）、雨天時の屋外での使用は避けること。",
+    "options": [
+      "したがって",
+      "なぜなら",
+      "それでも",
+      "もっとも"
+    ],
+    "answer": 0,
+    "full": "本製品には防水加工がされていない。したがって、雨天時の屋外での使用は避けること。",
+    "tr": {
+      "zh": "本产品未做防水处理。因此，雨天请避免在户外使用。",
+      "en": "This product is not waterproofed. Therefore, avoid using it outdoors in the rain."
+    },
+    "why": {
+      "zh": "线索：前句是事实「防水加工がされていない」，后句「使用は避けること」是由此而来的要求；文体是说明书式的书面语。\n规则：「したがって」＝因此：从前面的事实推出后面的结论或要求，书面、正式。",
+      "en": "Clue: The first sentence is a fact, 「防水加工がされていない」, and 「使用は避けること」 is the instruction that follows from it, in written-manual style.\nRule: 「したがって」 = therefore: a conclusion or instruction drawn from the fact before it; written and formal."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なぜなら」引出理由，句尾应是「からだ」，而后句是注意事项。",
+        "en": "「なぜなら」 introduces a reason ending in 「からだ」; the second sentence is an instruction."
+      },
+      {
+        "zh": "「それでも」是“即使那样也……”，而“避免雨天在户外使用”正是不防水的自然结果，是顺接。",
+        "en": "「それでも」 (even so) is concessive, but avoiding rain follows naturally from not being waterproof."
+      },
+      {
+        "zh": "「もっとも」用于对前文加以补充修正（“不过……”），而后句是由前句得出的结论。",
+        "en": "「もっとも」 qualifies what was said (\"though ~\"); the second sentence is a conclusion drawn from it."
+      }
+    ]
+  },
+  {
+    "id": "n2-l73-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#4"
+    ],
+    "difficulty": 2,
+    "stem": "今年度は応募者数が定員を大幅に上回った。（　）、例年より選考の基準を厳しくすることとした。",
+    "options": [
+      "ところが",
+      "ただし",
+      "したがって",
+      "ちなみに"
+    ],
+    "answer": 2,
+    "full": "今年度は応募者数が定員を大幅に上回った。したがって、例年より選考の基準を厳しくすることとした。",
+    "tr": {
+      "zh": "今年报名人数大大超过了名额。因此决定比往年更严格地设定选拔标准。",
+      "en": "This year the number of applicants far exceeded the places available. Therefore, we have decided to make the selection criteria stricter than usual."
+    },
+    "why": {
+      "zh": "线索：前句是情况「応募者数が定員を大幅に上回った」，后句「厳しくすることとした」是据此作出的决定。\n规则：「したがって」用在正式文章里，表示由前面的事实顺理成章地得出后面的结果或决定；口语里多说「だから」「そのため」。\n容易错：别因为「例年より」带对比的意思就选逆接，这里前后是因果关系。",
+      "en": "Clue: The first sentence is the situation, 「応募者数が定員を大幅に上回った」, and 「厳しくすることとした」 is the decision based on it.\nRule: 「したがって」 is used in formal writing for a result or decision that follows logically from the facts before it; in speech people mostly say 「だから」 or 「そのため」.\nTrap: Don't pick a contrastive word just because 「例年より」 sounds like a comparison; the two sentences are cause and effect."
+    },
+    "wrong": [
+      {
+        "zh": "「ところが」是逆接，而“提高标准”正是“报名人数大大超过名额”的自然结果。",
+        "en": "「ところが」 is contrastive, but stricter selection follows naturally from too many applicants."
+      },
+      {
+        "zh": "「ただし」用于补充例外或条件，这里是根据前文作出的决定，是因果关系。",
+        "en": "「ただし」 adds an exception; this is a decision that follows from the previous sentence."
+      },
+      null,
+      {
+        "zh": "「ちなみに」用于顺便补充，“提高选拔标准”是前面情况导致的结论，不是附带信息。",
+        "en": "「ちなみに」 adds a side note; the stricter standard is a consequence, not an aside."
+      }
+    ]
+  },
+  {
+    "id": "n2-l73-012",
+    "type": "narabe",
+    "refs": [
+      "lesson73#4"
+    ],
+    "difficulty": 2,
+    "stem": "この地域では昔から大きな揺れがたびたび起きている。[_] [★] [_] [_] 求められる。",
+    "options": [
+      "強い",
+      "地震に",
+      "建物が",
+      "したがって"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "この地域では昔から大きな揺れがたびたび起きている。したがって 地震に 強い 建物が 求められる。",
+    "tr": {
+      "zh": "这个地区自古以来经常发生强烈的摇晃。因此需要抗震能力强的建筑。",
+      "en": "Strong tremors have struck this area often since long ago. Therefore, buildings that can withstand earthquakes are needed."
+    },
+    "why": {
+      "zh": "线索：前句是原因（大地震频发），这一句是结论，选项里有「したがって」；「〜に強い」＝经得起……\n怎么排：「したがって」放句首；「地震に強い」修饰「建物」；「建物が」是「求められる」的主语。顺序：したがって → 地震に → 強い → 建物が，★ 是「地震に」。\n容易错：排成「強い地震に建物が」，读成“强烈的地震”。这里要的是“抗震的建筑”，「強い」要和「地震に」组成「地震に強い」去修饰「建物」。",
+      "en": "Clue: The first sentence is the cause (frequent big quakes), this one is the conclusion, and 「したがって」 is among the pieces; 「〜に強い」 = able to withstand ….\nOrder: 「したがって」 opens the sentence; 「地震に強い」 describes 「建物」; 「建物が」 is the subject of 「求められる」: したがって → 地震に → 強い → 建物が. The ★ is 「地震に」.\nTrap: 「強い地震に建物が」, reading it as \"strong earthquakes\". The point is earthquake-proof buildings, so 「強い」 pairs with 「地震に」 as 「地震に強い」 to describe 「建物」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l73-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#5"
+    ],
+    "difficulty": 2,
+    "stem": "日本には「もったいない」、（　）物を無駄にしないことを大切にする考え方がある。",
+    "options": [
+      "そのうえ",
+      "すなわち",
+      "ところが",
+      "ただし"
+    ],
+    "answer": 1,
+    "full": "日本には「もったいない」、すなわち物を無駄にしないことを大切にする考え方がある。",
+    "tr": {
+      "zh": "日本有“もったいない”，即重视不浪费东西的观念。",
+      "en": "Japan has the idea of \"mottainai\" — that is, valuing not wasting things."
+    },
+    "why": {
+      "zh": "线索：「もったいない」后面紧接着一段话「物を無駄にしないことを大切にする（考え方）」，是在解释这个词的意思。\n规则：「A、すなわちB」＝A也就是B：B是对A的解释或定义，两者指同一个东西；书面语。",
+      "en": "Clue: Right after 「もったいない」 comes a phrase, 「物を無駄にしないことを大切にする（考え方）」, explaining what the word means.\nRule: 「A、すなわち B」 = A, that is, B: B explains or defines A, and both refer to the same thing; written style."
+    },
+    "wrong": [
+      {
+        "zh": "「そのうえ」是追加另一件事（而且），而后面是在解释「もったいない」的含义，是同一件事的换说法。",
+        "en": "「そのうえ」 adds a further point, but what follows explains what 「もったいない」 means."
+      },
+      null,
+      {
+        "zh": "「ところが」是逆接，前后没有对立关系。",
+        "en": "「ところが」 is contrastive; nothing contrasts here."
+      },
+      {
+        "zh": "「ただし」是补充例外或条件，后面是对「もったいない」的解释，不是例外。",
+        "en": "「ただし」 adds an exception; what follows defines 「もったいない」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l73-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#5"
+    ],
+    "difficulty": 2,
+    "stem": "本校の創立者、（　）初代校長の田中一郎は、生涯を教育にささげた人物である。",
+    "options": [
+      "ところで",
+      "すなわち",
+      "それとも",
+      "かえって"
+    ],
+    "answer": 1,
+    "full": "本校の創立者、すなわち初代校長の田中一郎は、生涯を教育にささげた人物である。",
+    "tr": {
+      "zh": "本校的创立者，即首任校长田中一郎，是一位将一生献给教育的人。",
+      "en": "The founder of our school — that is, its first principal, Ichiro Tanaka — devoted his whole life to education."
+    },
+    "why": {
+      "zh": "线索：「本校の創立者」和「初代校長の田中一郎」是两个名词短语，指的是同一个人，后面共用一个谓语「〜人物である」。\n规则：「すなわち」可以夹在两个名词之间：名词＋「、すなわち」＋名词＝前者也就是后者。",
+      "en": "Clue: 「本校の創立者」 and 「初代校長の田中一郎」 are two noun phrases naming the same person, sharing one predicate, 「〜人物である」.\nRule: 「すなわち」 can sit between two nouns: noun ＋ 「、すなわち」 ＋ noun = the first is the same as the second."
+    },
+    "wrong": [
+      {
+        "zh": "「ところで」用于转换话题，不能夹在一个名词短语中间。",
+        "en": "「ところで」 changes the subject; it can't sit inside a noun phrase."
+      },
+      null,
+      {
+        "zh": "「それとも」用于疑问句中的二选一（还是），这里是陈述句，“创立者”和“第一任校长”是同一人。",
+        "en": "「それとも」 offers alternatives in a question; here founder and first principal are the same person."
+      },
+      {
+        "zh": "「かえって」是副词“反而”，不能用来连接两个名词表示同一人物。",
+        "en": "「かえって」 is an adverb (\"on the contrary\"); it can't link two nouns naming one person."
+      }
+    ]
+  },
+  {
+    "id": "n2-l73-015",
+    "type": "narabe",
+    "refs": [
+      "lesson73#5"
+    ],
+    "difficulty": 2,
+    "stem": "CPU、[_] [_] [_] [★] 部分だ。",
+    "options": [
+      "中央処理装置は",
+      "コンピューターの",
+      "すなわち",
+      "頭脳にあたる"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "full": "CPU、すなわち 中央処理装置は コンピューターの 頭脳にあたる 部分だ。",
+    "tr": {
+      "zh": "CPU，即中央处理器，是相当于电脑大脑的部分。",
+      "en": "The CPU — that is, the central processing unit — is the part that acts as the computer's brain."
+    },
+    "why": {
+      "zh": "线索：「CPU、」后面是逗号，选项里有「すなわち」：用「A、すなわちB」给出同一个东西的另一个名称。\n怎么排：「すなわち＋中央処理装置は」紧接「CPU、」，给出正式名称并作主语；「コンピューターの＋頭脳にあたる」（相当于电脑的大脑）修饰句尾的「部分」。顺序：すなわち → 中央処理装置は → コンピューターの → 頭脳にあたる，★ 是「頭脳にあたる」。\n容易错：把「コンピューターの」放在「すなわち」后面。「すなわち」后面要接和「CPU」对等的名称。",
+      "en": "Clue: 「CPU、」 ends in a comma and 「すなわち」 is among the pieces: 「A、すなわち B」 gives another name for the same thing.\nOrder: 「すなわち」 ＋ 「中央処理装置は」 follows 「CPU、」 directly, giving the full name as the subject; 「コンピューターの」 ＋ 「頭脳にあたる」 (corresponds to the computer's brain) describes the final 「部分」: すなわち → 中央処理装置は → コンピューターの → 頭脳にあたる. The ★ is 「頭脳にあたる」.\nTrap: Putting 「コンピューターの」 right after 「すなわち」. What follows 「すなわち」 must be a name equal to 「CPU」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l73-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「今日の会議、ずいぶん長引いていますね。」\nB「重要な案件だとは聞いていたけど、（　）三時間は長すぎるよ。」",
+    "options": [
+      "それどころか",
+      "したがって",
+      "それにしても",
+      "そういえば"
+    ],
+    "answer": 2,
+    "full": "A「今日の会議、ずいぶん長引いていますね。」\nB「重要な案件だとは聞いていたけど、それにしても三時間は長すぎるよ。」",
+    "tr": {
+      "zh": "A“今天的会开得真久啊。” B“是听说过案子很重要，可就算这样，三个小时也太长了。”",
+      "en": "A: \"Today's meeting is really dragging on, isn't it?\" B: \"I'd heard it was an important matter, but even so, three hours is too long.\""
+    },
+    "why": {
+      "zh": "线索：B 先承认「重要な案件だとは聞いていた」（会长是有原因的），接着仍然说「長すぎる」。\n规则：「それにしても」＝前面的情况我承认，即便如此，程度还是超出了预想；后面多是惊讶、不满（「高すぎる」「遅い」）。",
+      "en": "Clue: B first grants 「重要な案件だとは聞いていた」 (there is a reason for a long meeting) and still says 「長すぎる」.\nRule: 「それにしても」 = I accept what was just said, but even so the degree is beyond what I expected; surprise or complaint usually follows (「高すぎる」「遅い」)."
+    },
+    "wrong": [
+      {
+        "zh": "「それどころか」后面接更进一步或相反的事实；这里是承认理由后仍然抱怨。",
+        "en": "「それどころか」 introduces a fact that goes further or the opposite way; here B grants the reason and still complains."
+      },
+      {
+        "zh": "「したがって」是书面的“因此”；“因为重要，所以三小时太长”因果不通。",
+        "en": "「したがって」 is a written \"therefore\"; \"it's important, therefore three hours is too long\" isn't a logical result."
+      },
+      null,
+      {
+        "zh": "「そういえば」是“说起来”，用来想起另一个话题；这里话题没有变。",
+        "en": "「そういえば」 means \"come to think of it\" and brings up another topic; the topic hasn't changed here."
+      }
+    ]
+  },
+  {
+    "id": "n2-l73-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson73#5",
+      "lesson73#3"
+    ],
+    "difficulty": 2,
+    "stem": "当社の調査では、二十代の社会人の三人に一人、（　）約33％が、月に一冊も本を読まないと答えている。",
+    "options": [
+      "すなわち",
+      "それなのに",
+      "それにしても",
+      "しかも"
+    ],
+    "answer": 0,
+    "full": "当社の調査では、二十代の社会人の三人に一人、すなわち約33％が、月に一冊も本を読まないと答えている。",
+    "tr": {
+      "zh": "本公司的调查显示，二十多岁的上班族中每三人就有一人，也就是约33％的人回答说一个月连一本书都不读。",
+      "en": "In our survey, one in three working people in their twenties, that is, about 33 percent, answered that they don't read even one book a month."
+    },
+    "why": {
+      "zh": "线索：空格前后是「三人に一人」和「約33％」，说的是同一个数量，只是换了个说法。\n规则：「A、すなわちB」＝A 换句话说就是 B，A 和 B 内容相等；多用于报告、论文等书面语。",
+      "en": "Clue: 「三人に一人」 before the blank and 「約33％」 after it are the same quantity in different words.\nRule: 「A、すなわちB」 = A, in other words B; A and B are equal in content. It belongs to written language such as reports and papers."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「それなのに」是“尽管如此却……”，表示和预想相反；「三人に一人」和「約33％」并不矛盾。",
+        "en": "「それなのに」 means \"and yet\", for something contrary to expectation; 「三人に一人」 and 「約33％」 don't conflict."
+      },
+      {
+        "zh": "「それにしても」是“即便如此也……”，表示承认前面的话后仍感意外，不能把两个相同的数量连起来。",
+        "en": "「それにしても」 means \"even so\": it grants a point and is still surprised; it can't join two equal quantities."
+      },
+      {
+        "zh": "「しかも」是“而且”，要追加另一条信息；「約33％」只是「三人に一人」的另一种说法。",
+        "en": "「しかも」 means \"moreover\" and must add another piece of information; 「約33％」 is just 「三人に一人」 said another way."
+      }
+    ]
+  }
+]

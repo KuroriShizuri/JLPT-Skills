@@ -1,0 +1,49 @@
+{
+  "character": "暑",
+  "level": "n5",
+  "meanings": {
+    "es": ["caluroso"],
+    "en": ["hot"]
+  },
+  "onyomi": ["ショ"],
+  "kunyomi": ["あつ.い"],
+  "strokes": 12,
+  "examples": [
+    {
+      "word": "暑[あつ]い",
+      "meaning": {
+        "es": "caluroso",
+        "en": "hot"
+      }
+    },
+    {
+      "word": "蒸[む]し 暑[あつ]い",
+      "meaning": {
+        "es": "bochornoso",
+        "en": "humid, muggy"
+      }
+    },
+    {
+      "word": "暑気[しょき]",
+      "meaning": {
+        "es": "tiempo caluroso",
+        "en": "hot weather"
+      }
+    },
+    {
+      "word": "残暑[ざんしょ]",
+      "meaning": {
+        "es": "calor de final de verano",
+        "en": "late summer heat"
+      }
+    },
+    {
+      "word": "暑中[しょちゅう]",
+      "meaning": {
+        "es": "pleno verano",
+        "en": "midsummer"
+      }
+    }
+  ],
+  "similar": ["者"]
+}

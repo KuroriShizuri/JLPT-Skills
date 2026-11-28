@@ -1,0 +1,64 @@
+{
+  "character": "会",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["reunirse", "encontrarse", "sociedad", "reunión"],
+    "en": ["to meet", "society", "meeting"]
+  },
+  "onyomi": ["カイ"],
+  "kunyomi": ["あ.う"],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "会[あ]います",
+      "meaning": {
+        "es": "encontrarse",
+        "en": "to meet"
+      }
+    },
+    {
+      "word": "会社[かいしゃ]",
+      "meaning": {
+        "es": "empresa",
+        "en": "company"
+      }
+    },
+    {
+      "word": "会議[かいぎ]",
+      "meaning": {
+        "es": "reunión",
+        "en": "meeting"
+      }
+    },
+    {
+      "word": "会[あ]う",
+      "meaning": {
+        "es": "encontrarse",
+        "en": "to meet"
+      }
+    },
+    {
+      "word": "出会[であ]い",
+      "meaning": {
+        "es": "encuentro",
+        "en": "meeting, encounter"
+      }
+    },
+    {
+      "word": "会話[かいわ]",
+      "meaning": {
+        "es": "conversación",
+        "en": "conversation"
+      }
+    },
+    {
+      "word": "会員[かいいん]",
+      "meaning": {
+        "es": "miembro",
+        "en": "member"
+      }
+    }
+  ],
+  "similar": ["今"]
+}

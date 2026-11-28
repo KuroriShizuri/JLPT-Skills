@@ -1,0 +1,509 @@
+[
+  {
+    "id": "n3-l40-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson40#1"
+    ],
+    "difficulty": 1,
+    "stem": "合格の知らせを聞いたとき、涙が出る（　）うれしかった。",
+    "options": [
+      "ほど",
+      "まで",
+      "だけ",
+      "ばかり"
+    ],
+    "answer": 0,
+    "full": "合格の知らせを聞いたとき、涙が出るほどうれしかった。",
+    "tr": {
+      "zh": "听到合格的消息时，高兴得都要流泪了。",
+      "en": "When I heard I'd passed, I was so happy I could have cried."
+    },
+    "why": {
+      "zh": "线索：空格前是「涙が出る」，后面紧跟形容词「うれしかった」：在说高兴到什么程度。\n规则：「ほど」接动词辞书形或ない形（「出る」「見えない」），表示“到……的地步”，修饰后面的形容词，常带夸张。",
+      "en": "Clue: The blank comes after 「涙が出る」 and right before the adjective 「うれしかった」: the sentence says how happy.\nRule: 「ほど」 follows a dictionary or ない-form (「出る」, 「見えない」) and means \"so … that …, to the point of …\", describing the adjective after it, often with exaggeration."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まで」说的是动作达到的终点，「涙が出るまでうれしかった」不自然；形容词的程度要用「ほど」。",
+        "en": "「まで」 marks how far an action goes; 「涙が出るまでうれしかった」 sounds wrong — the degree of an adjective takes 「ほど」."
+      },
+      {
+        "zh": "「だけ」表示限定（只），“只流泪那样高兴”不成立。",
+        "en": "「だけ」 limits (only); it can't express degree here."
+      },
+      {
+        "zh": "「ばかり」表示“净是／光是”，不能表示程度。",
+        "en": "「ばかり」 means \"nothing but\"; it doesn't express degree."
+      }
+    ]
+  },
+  {
+    "id": "n3-l40-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson40#1"
+    ],
+    "difficulty": 2,
+    "stem": "今年の夏（　）暑い夏は、これまで一度もなかった。",
+    "options": [
+      "ほど",
+      "まで",
+      "さえ",
+      "だけ"
+    ],
+    "answer": 0,
+    "full": "今年の夏ほど暑い夏は、これまで一度もなかった。",
+    "tr": {
+      "zh": "像今年夏天这么热的夏天，以前一次都没有过。",
+      "en": "There has never been a summer as hot as this one."
+    },
+    "why": {
+      "zh": "线索：前后都是「夏」，句尾是否定「なかった」：在拿今年夏天和以往的夏天比。\n规则：「Bほど〜Nはない」＝没有比B更……的N，也就是“B最……”。「ほど」接名词「今年の夏」，句尾要配否定。",
+      "en": "Clue: 「夏」 appears on both sides, and the sentence ends in the negative 「なかった」: this summer is being compared with past ones.\nRule: 「Bほど〜Nはない」 = \"no N is as … as B\", i.e. B is the most …. 「ほど」 follows the noun 「今年の夏」, and the sentence ends in a negative."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まで」表示范围终点，“到今年夏天为止热的夏天”不成句。",
+        "en": "「まで」 marks an end point; it doesn't form a comparison."
+      },
+      {
+        "zh": "「さえ」是“连……都”，“连今年夏天都热的夏天”意思不通。",
+        "en": "「さえ」 means \"even\"; \"a summer even this summer is hot\" makes no sense."
+      },
+      {
+        "zh": "「だけ」是“只有”，“只有今年夏天热的夏天没有过”自相矛盾。",
+        "en": "「だけ」 means \"only\"; \"there has never been a summer that only this summer is hot\" contradicts itself."
+      }
+    ]
+  },
+  {
+    "id": "n3-l40-003",
+    "type": "narabe",
+    "refs": [
+      "lesson40#1"
+    ],
+    "difficulty": 2,
+    "stem": "停電で、部屋の中は隣の人の [_] [_] [_] [★]。",
+    "options": [
+      "顔が",
+      "見えない",
+      "ほど",
+      "暗かった"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "停電で、部屋の中は隣の人の顔が見えないほど暗かった。",
+    "tr": {
+      "zh": "因为停电，屋里黑得连旁边人的脸都看不见。",
+      "en": "In the blackout, the room was so dark I couldn't see the face of the person next to me."
+    },
+    "why": {
+      "zh": "线索：「隣の人の」后面要接名词「顔が」；句尾只能是谓语「暗かった」，「ほど」提示“到……的程度”。\n怎么排：先组「顔が見えない」（看不见脸），接「ほど」表示程度，整体修饰句尾的「暗かった」。顺序：顔が → 見えない → ほど → 暗かった，★ 是「暗かった」。\n容易错：把「暗かった」放到「ほど」前面。「ほど」前面是程度的内容「顔が見えない」，后面才是被形容的「暗かった」。",
+      "en": "Clue: 「隣の人の」 needs a noun next, 「顔が」; the end of the sentence must be the predicate 「暗かった」, and 「ほど」 signals \"to the point of …\".\nOrder: Build 「顔が見えない」 (couldn't see the face) and add 「ほど」 for degree; the whole thing describes the final 「暗かった」: 顔が → 見えない → ほど → 暗かった. The ★ is 「暗かった」.\nTrap: Putting 「暗かった」 before 「ほど」. Before 「ほど」 goes the degree, 「顔が見えない」; after it comes what is described, 「暗かった」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l40-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson40#2"
+    ],
+    "difficulty": 1,
+    "stem": "いくら忙しくても、朝のあいさつ（　）できるでしょう。",
+    "options": [
+      "ぐらい",
+      "ほど",
+      "しか",
+      "ばかり"
+    ],
+    "answer": 0,
+    "full": "いくら忙しくても、朝のあいさつぐらいできるでしょう。",
+    "tr": {
+      "zh": "再忙，早上打个招呼总做得到吧。",
+      "en": "However busy you are, you can at least say good morning."
+    },
+    "why": {
+      "zh": "线索：前面「いくら忙しくても」，后面「できるでしょう」：在说“这点小事总能做到”。\n规则：「くらい／ぐらい」接名词，可以表示最低限度：「あいさつぐらい」＝起码打个招呼，暗含“这么简单的事”。",
+      "en": "Clue: 「いくら忙しくても」 before and 「できるでしょう」 after: \"surely you can manage this much\".\nRule: 「くらい／ぐらい」 after a noun can mark a bare minimum: 「あいさつぐらい」 = at least a greeting, implying it's a small thing."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ほど」表示程度高，不能表示“起码／至少”的最低限度。",
+        "en": "「ほど」 expresses a high degree, not a bare minimum."
+      },
+      {
+        "zh": "「しか」必须和否定一起用，这里是肯定的「できる」。",
+        "en": "「しか」 needs a negative, but 「できる」 is positive."
+      },
+      {
+        "zh": "「ばかり」是“净是／光是”，说的是光做这一件事，不是“起码做到这一点”。",
+        "en": "「ばかり」 means \"nothing but\", doing only this one thing, not \"at least this much\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l40-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson40#2"
+    ],
+    "difficulty": 2,
+    "stem": "この説明書は、子供でもわかる（　）簡単に書かれている。",
+    "options": [
+      "くらい",
+      "しか",
+      "さえ",
+      "ばかり"
+    ],
+    "answer": 0,
+    "full": "この説明書は、子供でもわかるくらい簡単に書かれている。",
+    "tr": {
+      "zh": "这本说明书写得简单到连小孩都能看懂。",
+      "en": "This manual is written so simply that even a child could understand it."
+    },
+    "why": {
+      "zh": "线索：「子供でもわかる」后面接「簡単に書かれている」：在说简单到什么程度。\n规则：「くらい」接普通形（「わかる」），表示“到……的程度”，和「ほど」意思接近，更口语。\n容易错：看到“连小孩都”就想选「さえ」，可“连”已经由「子供でも」的「でも」表达了。",
+      "en": "Clue: 「子供でもわかる」 is followed by 「簡単に書かれている」: the sentence says how simple.\nRule: 「くらい」 follows the plain form (「わかる」) and means \"so … that …, to the extent that …\"; close to 「ほど」, more conversational.\nTrap: Picking 「さえ」 because of the \"even a child\" idea — but 「でも」 in 「子供でも」 already says \"even\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しか」要和否定搭配，这里没有否定。",
+        "en": "「しか」 needs a negative; there isn't one."
+      },
+      {
+        "zh": "「さえ」接在名词后表示“连”（子供さえわかる），不能接在动词辞书形后面表示程度。",
+        "en": "「さえ」 attaches to a noun for \"even\" (子供さえわかる); it can't follow a dictionary-form verb to express degree."
+      },
+      {
+        "zh": "「ばかり」是“净是”，不表示程度。",
+        "en": "「ばかり」 means \"nothing but\" and doesn't express degree."
+      }
+    ]
+  },
+  {
+    "id": "n3-l40-006",
+    "type": "narabe",
+    "refs": [
+      "lesson40#2"
+    ],
+    "difficulty": 2,
+    "stem": "この問題は [★] [_] [_] [_] 簡単だ。",
+    "options": [
+      "小学生",
+      "でも",
+      "わかる",
+      "くらい"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "この問題は小学生でもわかるくらい簡単だ。",
+    "tr": {
+      "zh": "这道题简单到连小学生都会。",
+      "en": "This question is so easy even an elementary school kid could do it."
+    },
+    "why": {
+      "zh": "线索：句尾「簡単だ」前面要一个表示程度的修饰语；「でも」和「くらい」提示“简单到连……都……”。\n怎么排：先组「小学生でも」（连小学生都），作「わかる」的主语；「わかる」接「くらい」，整体修饰「簡単だ」。顺序：小学生 → でも → わかる → くらい，★ 是「小学生」。\n容易错：把「くらい」放在「小学生」后面（小学生くらい…）。这里的「くらい」表示程度，接在「わかる」后面、紧挨「簡単だ」。",
+      "en": "Clue: 「簡単だ」 at the end needs a degree phrase before it; 「でも」 and 「くらい」 point to \"so easy that even … can …\".\nOrder: Build 「小学生でも」 (even an elementary schooler) as the subject of 「わかる」; 「わかる」 takes 「くらい」, and the whole phrase describes 「簡単だ」: 小学生 → でも → わかる → くらい. The ★ is 「小学生」.\nTrap: Putting 「くらい」 right after 「小学生」 (小学生くらい…). Here 「くらい」 shows degree, so it follows 「わかる」 and sits right before 「簡単だ」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l40-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson40#3"
+    ],
+    "difficulty": 2,
+    "stem": "この仕事はやればやる（　）おもしろくなる。",
+    "options": [
+      "ほど",
+      "まで",
+      "さえ",
+      "しか"
+    ],
+    "answer": 0,
+    "full": "この仕事はやればやるほどおもしろくなる。",
+    "tr": {
+      "zh": "这份工作越做越有意思。",
+      "en": "The more you do this job, the more interesting it gets."
+    },
+    "why": {
+      "zh": "线索：「やれば やる」——同一个动词先用ば形、再用辞书形，重复出现。\n规则：「〜ば〜ほど」＝越……越……：动词ば形＋同一动词辞书形＋ほど（「やればやるほど」「考えれば考えるほど」），后项随前项同方向变化。",
+      "en": "Clue: 「やれば やる」 — the same verb twice, first in the ば-form, then in the dictionary form.\nRule: 「〜ば〜ほど」 = \"the more …, the more …\": ば-form ＋ the same verb's dictionary form ＋ ほど (「やればやるほど」, 「考えれば考えるほど」); the second part changes along with the first."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まで」是“直到”，「やればやるまで」不成句。",
+        "en": "「まで」 means \"until\"; 「やればやるまで」 isn't a pattern."
+      },
+      {
+        "zh": "「さえ」要放在「ば」之前（やりさえすれば），不能放在句子这个位置。",
+        "en": "「さえ」 goes before 「ば」 (やりさえすれば), not here."
+      },
+      {
+        "zh": "「しか」要接否定，这里是肯定的「おもしろくなる」。",
+        "en": "「しか」 needs a negative, but the clause is positive."
+      }
+    ]
+  },
+  {
+    "id": "n3-l40-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson40#3"
+    ],
+    "difficulty": 2,
+    "stem": "部屋は駅に近ければ（　）、家賃が高くなる。",
+    "options": [
+      "近いほど",
+      "近いのに",
+      "近いうちに",
+      "近いから"
+    ],
+    "answer": 0,
+    "full": "部屋は駅に近ければ近いほど、家賃が高くなる。",
+    "tr": {
+      "zh": "房子离车站越近，房租越贵。",
+      "en": "The closer a flat is to the station, the higher the rent."
+    },
+    "why": {
+      "zh": "线索：空格前是「近ければ」，选项都以「近い」开头：同一个形容词要重复一次。\n规则：い形容词的「〜ば〜ほど」：〜ければ＋〜い＋ほど（「近ければ近いほど」「高ければ高いほど」），表示越……越……。",
+      "en": "Clue: The blank follows 「近ければ」, and every option starts with 「近い」: the same adjective is repeated.\nRule: For an i-adjective, 「〜ば〜ほど」 is 〜ければ ＋ 〜い ＋ ほど (「近ければ近いほど」, 「高ければ高いほど」), \"the closer …, the …\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「のに」是逆接，“越近房租越贵”是程度的比例关系，不是转折；「近ければ近いのに」也不成立。",
+        "en": "「のに」 is \"even though\"; the sentence is a proportion (the closer, the higher), and 「近ければ近いのに」 isn't a pattern."
+      },
+      {
+        "zh": "「うちに」是“趁……”，前面已经有「近ければ」，「近ければ近いうちに」不成立。",
+        "en": "「うちに」 is \"while\"; after 「近ければ」, 「近いうちに」 doesn't make a pattern."
+      },
+      {
+        "zh": "「から」表示原因，「近ければ近いから」不成立；“越……越……”要用「ば〜ほど」。",
+        "en": "「から」 gives a reason, and 「近ければ近いから」 isn't a pattern; \"the more…, the more\" is 「ば〜ほど」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l40-009",
+    "type": "narabe",
+    "refs": [
+      "lesson40#3"
+    ],
+    "difficulty": 2,
+    "stem": "試験が [_] [★] [_] [_] 眠れなくなる。",
+    "options": [
+      "近づけば",
+      "近づく",
+      "ほど",
+      "緊張して"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "試験が近づけば近づくほど緊張して眠れなくなる。",
+    "tr": {
+      "zh": "考试越近越紧张，都睡不着了。",
+      "en": "The closer the exam gets, the more nervous I get, until I can't sleep."
+    },
+    "why": {
+      "zh": "线索：「近づけば」「近づく」「ほど」是「〜ば〜ほど」的三部分；「緊張して」是て形，要连到后面的「眠れなくなる」。\n怎么排：先排固定句型：近づけば → 近づく → ほど（ば形在前，辞书形在后）；剩下「緊張して」放最后，连到「眠れなくなる」。顺序：近づけば → 近づく → ほど → 緊張して，★ 是「近づく」。\n容易错：把两个动词的顺序弄反（近づく → 近づけば）。规则是先ば形，再辞书形＋「ほど」。",
+      "en": "Clue: 「近づけば」, 「近づく」 and 「ほど」 are the three parts of 「〜ば〜ほど」; 「緊張して」 is a て-form that links to 「眠れなくなる」 after the blanks.\nOrder: Lay out the fixed pattern first: 近づけば → 近づく → ほど (ば-form first, dictionary form second); 「緊張して」 goes last, leading into 「眠れなくなる」: 近づけば → 近づく → ほど → 緊張して. The ★ is 「近づく」.\nTrap: Swapping the two verbs (近づく → 近づけば). The ば-form comes first, then the dictionary form ＋ 「ほど」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l40-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson40#4"
+    ],
+    "difficulty": 1,
+    "stem": "世の中には、お金（　）あれば何でもできると思っている人もいる。",
+    "options": [
+      "さえ",
+      "しか",
+      "ほど",
+      "ばかり"
+    ],
+    "answer": 0,
+    "full": "世の中には、お金さえあれば何でもできると思っている人もいる。",
+    "tr": {
+      "zh": "世上也有人认为只要有钱什么都能做。",
+      "en": "Some people think that as long as they have money, they can do anything."
+    },
+    "why": {
+      "zh": "线索：空格后是「あれば」（如果有），再接「何でもできる」：只要有钱这一个条件就够了。\n规则：「名词＋さえ＋〜ば」＝只要……就……：强调只要满足这一个最低条件，结果就成立（「お金さえあれば」「電気さえあれば」）。",
+      "en": "Clue: The blank is followed by 「あれば」 (if there is) and then 「何でもできる」: money is the one condition that's enough.\nRule: Noun ＋ 「さえ」 ＋ 〜ば = \"as long as …\": once this one minimal condition is met, the result follows (「お金さえあれば」, 「電気さえあれば」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しか」必须接否定，「お金しかあれば」不成句。",
+        "en": "「しか」 needs a negative; 「お金しかあれば」 isn't grammatical."
+      },
+      {
+        "zh": "「ほど」表示程度，「お金ほどあれば」不成句。",
+        "en": "「ほど」 expresses degree; 「お金ほどあれば」 isn't a phrase."
+      },
+      {
+        "zh": "「ばかり」是“净是”，不和「〜ば」构成“只要”的意思。",
+        "en": "「ばかり」 means \"nothing but\" and doesn't combine with 「ば」 to mean \"as long as\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l40-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson40#4"
+    ],
+    "difficulty": 2,
+    "stem": "この書類に名前を書き（　）、手続きは終わりです。",
+    "options": [
+      "さえすれば",
+      "はしたが",
+      "もしないで",
+      "かけたら"
+    ],
+    "answer": 0,
+    "full": "この書類に名前を書きさえすれば、手続きは終わりです。",
+    "tr": {
+      "zh": "只要在这份文件上写上名字，手续就办完了。",
+      "en": "All you need to do is write your name on this form, and that's it."
+    },
+    "why": {
+      "zh": "线索：空格前是ます形词干「書き」，后面「手続きは終わりです」：写上名字就行了。\n规则：动词接「さえ〜ば」：ます形去掉「ます」＋さえ＋すれば（「書きさえすれば」「努力しさえすれば」），表示只要做这一件事就够了。",
+      "en": "Clue: The blank follows the ます-stem 「書き」, and 「手続きは終わりです」 comes after: writing your name is all it takes.\nRule: With a verb, 「さえ〜ば」 is the ます-stem ＋ さえ ＋ すれば (「書きさえすれば」, 「努力しさえすれば」): doing just this one thing is enough."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「書きはしたが」是“写是写了，但是……”，后面要接转折，和“手续就办完了”接不上。",
+        "en": "「書きはしたが」 is \"I did write it, but…\"; it needs a contrast, not \"and that's it\"."
+      },
+      {
+        "zh": "「書きもしないで」是“连写都不写”，没写名字手续不可能办完。",
+        "en": "「書きもしないで」 is \"without even writing\"; the procedure can't be finished without your name."
+      },
+      {
+        "zh": "「書きかけたら」是“刚写到一半的话”，写一半手续不算完。",
+        "en": "「書きかけたら」 is \"if you start writing\"; half-written doesn't finish the procedure."
+      }
+    ]
+  },
+  {
+    "id": "n3-l40-012",
+    "type": "narabe",
+    "refs": [
+      "lesson40#4"
+    ],
+    "difficulty": 2,
+    "stem": "部屋が [_] [★] [_] [_] 遠くてもかまわない。",
+    "options": [
+      "広く",
+      "さえ",
+      "あれば",
+      "駅から"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "部屋が広くさえあれば駅から遠くてもかまわない。",
+    "tr": {
+      "zh": "只要房间宽敞，离车站远也没关系。",
+      "en": "As long as the room is spacious, I don't mind it being far from the station."
+    },
+    "why": {
+      "zh": "线索：「部屋が」后面要谓语，选项里只有「広く」能当；「さえ」「あれば」提示「〜さえ〜ば」（只要……就……）。\n怎么排：い形容词接「さえ〜ば」用く形：広く → さえ → あれば；「駅から」连着后面的「遠くても」，放最后。顺序：広く → さえ → あれば → 駅から，★ 是「さえ」。\n容易错：说成「広いさえ」。い形容词要先变成「〜く」再接「さえあれば」：「広くさえあれば」。",
+      "en": "Clue: 「部屋が」 needs a predicate, and only 「広く」 can be one; 「さえ」 and 「あれば」 point to 「〜さえ〜ば」 (as long as).\nOrder: An i-adjective takes 「さえ〜ば」 in its く-form: 広く → さえ → あれば; 「駅から」 goes with 「遠くても」 after the blanks, so it comes last: 広く → さえ → あれば → 駅から. The ★ is 「さえ」.\nTrap: Saying 「広いさえ」. The i-adjective changes to 「〜く」 before 「さえあれば」: 「広くさえあれば」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l40-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson40#2"
+    ],
+    "difficulty": 2,
+    "stem": "昨日は朝から晩まで町の中を歩き回ったので、ホテルに着いたときには、もう一歩も（　）。",
+    "options": [
+      "歩かないうちに疲れていた",
+      "歩けないために疲れていた",
+      "歩けないくらい疲れていた",
+      "歩かないように疲れていた"
+    ],
+    "answer": 2,
+    "full": "昨日は朝から晩まで町の中を歩き回ったので、ホテルに着いたときには、もう一歩も歩けないくらい疲れていた。",
+    "tr": {
+      "zh": "昨天从早到晚在城里到处走，到酒店的时候，已经累得一步也走不动了。",
+      "en": "I walked around town from morning till night yesterday, so by the time I got to the hotel I was so tired I couldn't take another step."
+    },
+    "why": {
+      "zh": "线索：「歩き回ったので」是原因，后面要说累到什么程度；「もう一歩も」后面要接否定。\n规则：「动词普通形＋くらい／ぐらい」＝……到……的程度，用一个具体的状态来说明后面「疲れていた」的程度。",
+      "en": "Clue: 「歩き回ったので」 is the reason, and what follows should say how tired; 「もう一歩も」 needs a negative after it.\nRule: Verb plain form + 「くらい／ぐらい」 = \"so … that …\": a concrete state shows the degree of 「疲れていた」."
+    },
+    "wrong": [
+      {
+        "zh": "「ないうちに」是“还没……的时候就”，“一步还没走就累了”和走了一整天矛盾。",
+        "en": "「ないうちに」 means \"before …ing\"; \"tired before walking a single step\" contradicts having walked all day."
+      },
+      {
+        "zh": "「ために」表示原因，“因为走不动所以累了”把因果关系说反了。",
+        "en": "「ために」 gives a cause; \"tired because I couldn't walk\" turns cause and result around."
+      },
+      null,
+      {
+        "zh": "「ないように」是“为了不……”，表示目的，“为了不走而累”意思不通。",
+        "en": "「ないように」 means \"so as not to\", a purpose; \"tired so as not to walk\" makes no sense."
+      }
+    ]
+  }
+]

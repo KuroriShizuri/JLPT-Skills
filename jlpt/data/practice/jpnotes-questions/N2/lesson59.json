@@ -1,0 +1,862 @@
+[
+  {
+    "id": "n2-l59-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#1"
+    ],
+    "difficulty": 1,
+    "stem": "ブランド品だ（　）、品質がいいとは限らない。",
+    "options": [
+      "からといって",
+      "からには",
+      "からこそ",
+      "ばかりに"
+    ],
+    "answer": 0,
+    "full": "ブランド品だからといって、品質がいいとは限らない。",
+    "tr": {
+      "zh": "虽说是名牌货，但质量不一定好。",
+      "en": "Just because it's a brand-name product doesn't mean the quality is good."
+    },
+    "why": {
+      "zh": "线索：后半句是「とは限らない」（不一定），在否定“名牌→质量好”这个推论。\n规则：「AからといってB（否定）」＝“不能因为A就认定B”，后面常接「とは限らない」「わけではない」。",
+      "en": "Clue: The second half, 「とは限らない」 (not necessarily), denies the inference \"brand-name → good quality\".\nRule: 「A からといって B (negative)」 = \"A alone doesn't make B true\"; it typically ends in 「とは限らない」 or 「わけではない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「からには」是“既然……就（应该）……”，后面要接决心或义务，不接「とは限らない」。",
+        "en": "「からには」 (now that…) leads to a resolve or obligation, not to 「とは限らない」."
+      },
+      {
+        "zh": "「からこそ」是“正因为……才”，强调原因，和“不一定好”的否定推论矛盾。",
+        "en": "「からこそ」 (precisely because) stresses the reason, which clashes with \"not necessarily good\"."
+      },
+      {
+        "zh": "「ばかりに」接名词时要用「である」，而且表示“就因为……导致坏结果”，和这里的意思不符。",
+        "en": "「ばかりに」 needs 「である」 after a noun, and means \"only because… (bad result)\", which isn't the point here."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#1"
+    ],
+    "difficulty": 2,
+    "stem": "留学したからといって、誰でも外国語が話せるように（　）。",
+    "options": [
+      "なるに違いない",
+      "なるわけではない",
+      "なるはずだ",
+      "なるに決まっている"
+    ],
+    "answer": 1,
+    "full": "留学したからといって、誰でも外国語が話せるようになるわけではない。",
+    "tr": {
+      "zh": "虽说去留过学，但并不是谁都能说外语。",
+      "en": "Just because you studied abroad doesn't mean anyone can speak a foreign language."
+    },
+    "why": {
+      "zh": "线索：句首「留学したからといって」，后面又有「誰でも」，说话人要否定“留学→会说外语”这个推论。\n规则：「からといって」后面接否定推论的说法，如「わけではない」「とは限らない」；配上「誰でも」就是“并不是谁都……”。",
+      "en": "Clue: The sentence opens with 「留学したからといって」, and 「誰でも」 follows: the speaker is denying the inference \"studied abroad → can speak the language\".\nRule: 「からといって」 is answered by a denial such as 「わけではない」 or 「とは限らない」; with 「誰でも」, it means \"not everyone…\"."
+    },
+    "wrong": [
+      {
+        "zh": "「に違いない」是“一定会”，肯定了推论，和「からといって」的反驳语气相反。",
+        "en": "「に違いない」 (must) affirms the inference that 「からといって」 is there to reject."
+      },
+      null,
+      {
+        "zh": "「はずだ」是“理应会”，同样是肯定推论，和「からといって」冲突。",
+        "en": "「はずだ」 (should) also affirms the inference, clashing with 「からといって」."
+      },
+      {
+        "zh": "「に決まっている」是“肯定会”，同样是肯定推论，不能接在「からといって」后面。",
+        "en": "「に決まっている」 (bound to) affirms the inference too, so it can't follow 「からといって」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-003",
+    "type": "narabe",
+    "refs": [
+      "lesson59#1"
+    ],
+    "difficulty": 2,
+    "stem": "試験に一度落ちた [_] [_] [★] [_]。",
+    "options": [
+      "ない",
+      "からといって",
+      "わけではない",
+      "才能が"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "試験に一度落ちたからといって才能がないわけではない。",
+    "tr": {
+      "zh": "虽说考试落榜过一次，但并不是就没有才能。",
+      "en": "Failing an exam once doesn't mean you have no talent."
+    },
+    "why": {
+      "zh": "线索：有「からといって」和「わけではない」，是固定搭配「AからといってBわけではない」（不能因为A就说B）。\n怎么排：「落ちた」后面直接接「からといって」；被否定的结论「才能がない」整个放在「わけではない」前面。顺序：からといって → 才能が → ない → わけではない，★ 是「ない」。\n容易错：觉得「ない」和「わけではない」重复，不知道「ない」放哪。被否定的是“没有才能”这整件事，所以两个否定都要。",
+      "en": "Clue: 「からといって」 and 「わけではない」 together make the set pattern 「A からといって B わけではない」 (A doesn't mean B).\nOrder: 「落ちた」 is followed directly by 「からといって」; the conclusion being denied, 「才能がない」, sits whole before 「わけではない」: からといって → 才能が → ない → わけではない. The ★ is 「ない」.\nTrap: Treating 「ない」 as redundant next to 「わけではない」. What's being denied is \"having no talent\" as a whole, so both negatives are needed."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l59-004",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson59#2"
+    ],
+    "difficulty": 1,
+    "stem": "無駄遣いだと分かり（　）、セールになるとつい買ってしまう。",
+    "options": [
+      "次第",
+      "つつある",
+      "つつも",
+      "かけて"
+    ],
+    "answer": 2,
+    "full": "無駄遣いだと分かりつつも、セールになるとつい買ってしまう。",
+    "tr": {
+      "zh": "虽然知道是浪费钱，一到打折还是忍不住买。",
+      "en": "I know it's a waste of money, yet when there's a sale I end up buying anyway."
+    },
+    "why": {
+      "zh": "线索：「分かり」是ます形词干（「分かります」去掉「ます」），逗号后是相反的行为「つい買ってしまう」。\n规则：ます形词干＋「つつも」＝虽然……却……，书面语，同「ながらも」。",
+      "en": "Clue: 「分かり」 is the masu-stem (「分かります」 minus 「ます」), and after the comma comes the opposite action, 「つい買ってしまう」.\nRule: masu-stem ＋ 「つつも」 = \"although…, still…\", a written-style equivalent of 「ながらも」."
+    },
+    "wrong": [
+      {
+        "zh": "「分かり次第」是“一知道就马上……”，与后半“却忍不住买”的转折不符。",
+        "en": "「分かり次第」 means 'as soon as I know', which doesn't give the 'although… yet' contrast."
+      },
+      {
+        "zh": "「つつある」表示变化正在逐步进行，一般用在句末，不能后接逗号连接后半句，也没有转折义。",
+        "en": "「つつある」 marks a change in progress and usually ends the sentence; it can't link to a second clause and has no 'although' meaning."
+      },
+      null,
+      {
+        "zh": "「分かりかけて」是“开始明白”，与后面的转折关系不符。",
+        "en": "「分かりかけて」 means 'starting to understand', not 'although I know'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#2"
+    ],
+    "difficulty": 2,
+    "stem": "近年、地球の温暖化は確実に進み（　）。",
+    "options": [
+      "つつも",
+      "つつある",
+      "かねる",
+      "がたい"
+    ],
+    "answer": 1,
+    "full": "近年、地球の温暖化は確実に進みつつある。",
+    "tr": {
+      "zh": "近年来，全球变暖确实在不断加剧。",
+      "en": "In recent years global warming has been steadily advancing."
+    },
+    "why": {
+      "zh": "线索：空格在句末，前面有「近年」「確実に」，说的是一个还在推进中的变化。\n规则：ます形词干＋「つつある」＝某种变化正在一步步进行（多为书面），可以直接结句；常和「増える」「進む」「変わる」这类表示变化的动词一起用。",
+      "en": "Clue: The blank ends the sentence, and 「近年」 and 「確実に」 describe a change still under way.\nRule: masu-stem ＋ 「つつある」 = a change is steadily in progress (mostly written); it can end a sentence and usually goes with change verbs like 「増える」「進む」「変わる」."
+    },
+    "wrong": [
+      {
+        "zh": "「つつも」是“虽然……却……”，后面必须还有一个分句，不能结句。",
+        "en": "「つつも」 (although…) needs a following clause; it can't end the sentence."
+      },
+      null,
+      {
+        "zh": "「かねる」是“难以（做）”，表示说话人不便做某事，不能用于“温暖化”这种自然变化。",
+        "en": "「かねる」 means someone finds it hard to bring themselves to do something; it doesn't fit a natural process like warming."
+      },
+      {
+        "zh": "「がたい」是“难以……”，和「確実に進み」（确实在推进）意思矛盾。",
+        "en": "「がたい」 (hard to…) contradicts 「確実に」 (steadily)."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-006",
+    "type": "narabe",
+    "refs": [
+      "lesson59#2"
+    ],
+    "difficulty": 2,
+    "stem": "彼は [_] [★] [_] [_]、上司の指示に従った。",
+    "options": [
+      "つつも",
+      "納得",
+      "と思い",
+      "できない"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "彼は納得できないと思いつつも、上司の指示に従った。",
+    "tr": {
+      "zh": "他虽然觉得无法接受，却还是听从了上司的指示。",
+      "en": "Although he felt he couldn't accept it, he followed his boss's instructions."
+    },
+    "why": {
+      "zh": "线索：有「つつも」，它前面要接ます形词干，四块里只有「と思い」（「思います」的词干）符合。\n怎么排：先定「と思い＋つつも」；「と」前面放想的内容，「納得」和「できない」合成「納得できない」。顺序：納得 → できない → と思い → つつも，★ 是「できない」。\n容易错：把「つつも」直接接在「できない」后面。「つつ」接ます形词干，不接「ない」形，所以要靠「思い」来接。",
+      "en": "Clue: 「つつも」 must follow a masu-stem, and the only stem among the pieces is 「と思い」 (from 「思います」).\nOrder: Fix 「と思い ＋ つつも」 first; 「と」 quotes what he thought, so 「納得」 and 「できない」 join as 「納得できない」 in front: 納得 → できない → と思い → つつも. The ★ is 「できない」.\nTrap: Attaching 「つつも」 straight to 「できない」. 「つつ」 takes a masu-stem, not a 「ない」 form, so 「思い」 is needed as the bridge."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l59-007",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson59#3"
+    ],
+    "difficulty": 1,
+    "stem": "進学するにせよ就職する（　）、自分でよく考えて決めなさい。",
+    "options": [
+      "にしては",
+      "にせよ",
+      "からには",
+      "にもかかわらず"
+    ],
+    "answer": 1,
+    "full": "進学するにせよ就職するにせよ、自分でよく考えて決めなさい。",
+    "tr": {
+      "zh": "无论是升学还是就业，都要自己好好想清楚再决定。",
+      "en": "Whether you go on to university or get a job, think it over carefully and decide for yourself."
+    },
+    "why": {
+      "zh": "线索：前面已有「進学するにせよ」，空格接在另一个选择「就職する」后面。\n规则：「AにせよBにせよ」＝无论A还是B，结论都一样；动词普通形直接接，成对使用。",
+      "en": "Clue: 「進学するにせよ」 is already there, and the blank follows a second option, 「就職する」.\nRule: 「A にせよ B にせよ」 = whether A or B, the conclusion is the same; it attaches directly to the verb's plain form and comes as a pair."
+    },
+    "wrong": [
+      {
+        "zh": "「にしては」是“就……而言（出乎意料）”，不能和「にせよ」成对表示两种选择。",
+        "en": "「にしては」 means 'for a…, surprisingly'; it can't pair with 「にせよ」 to list alternatives."
+      },
+      null,
+      {
+        "zh": "「からには」是“既然……就”，只能承接一个已定的事实，不能与「進学するにせよ」并列。",
+        "en": "「からには」 means 'now that…' for one settled fact; it can't pair with 「進学するにせよ」."
+      },
+      {
+        "zh": "「にもかかわらず」是“尽管……”，表示逆接，不能用于并列两种选择。",
+        "en": "「にもかかわらず」 means 'despite'; it doesn't list alternatives."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#3"
+    ],
+    "difficulty": 2,
+    "stem": "たとえ冗談だった（　）、人を傷つけるような発言は許されない。",
+    "options": [
+      "ものだから",
+      "ばかりに",
+      "にせよ",
+      "だけに"
+    ],
+    "answer": 2,
+    "full": "たとえ冗談だったにせよ、人を傷つけるような発言は許されない。",
+    "tr": {
+      "zh": "即使是开玩笑，伤人的发言也是不能容许的。",
+      "en": "Even if it was a joke, remarks that hurt people are not acceptable."
+    },
+    "why": {
+      "zh": "线索：句首的「たとえ」，空格前是简体过去「冗談だった」。\n规则：「たとえ」要和让步的说法呼应（「ても／でも／としても／にせよ」）；「にせよ」接简体（普通形），「だった」可以直接接。",
+      "en": "Clue: 「たとえ」 at the start, and the blank follows the plain past 「冗談だった」.\nRule: 「たとえ」 needs a concessive partner (「ても／でも／としても／にせよ」); 「にせよ」 follows the plain form, so 「だった」 takes it directly."
+    },
+    "wrong": [
+      {
+        "zh": "「ものだから」是辩解的理由（因为……嘛），和「たとえ」不呼应，意思也不通。",
+        "en": "「ものだから」 gives an excuse (because…), which doesn't go with 「たとえ」."
+      },
+      {
+        "zh": "「ばかりに」是“就因为……导致坏结果”，表示原因，不能和「たとえ」搭配。",
+        "en": "「ばかりに」 (only because… bad result) gives a cause and can't go with 「たとえ」."
+      },
+      null,
+      {
+        "zh": "「だけに」是“正因为……更加……”，表示原因，和「たとえ」的让步不呼应。",
+        "en": "「だけに」 (all the more because) is causal, not concessive, so it doesn't fit 「たとえ」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-009",
+    "type": "narabe",
+    "refs": [
+      "lesson59#3"
+    ],
+    "difficulty": 2,
+    "stem": "どんな理由がある [★] [_] [_] [_] ことは許されない。",
+    "options": [
+      "なしに",
+      "にせよ",
+      "休む",
+      "連絡"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "どんな理由があるにせよ連絡なしに休むことは許されない。",
+    "tr": {
+      "zh": "无论有什么理由，不联系就请假都是不允许的。",
+      "en": "Whatever the reason, taking time off without notice is not allowed."
+    },
+    "why": {
+      "zh": "线索：「どんな理由がある」后面要一个让步的说法：「どんな〜にせよ」＝不管什么……都；句尾「ことは許されない」前面要一个修饰「こと」的动词。\n怎么排：「ある」后直接接「にせよ」；「なしに」接名词，组成「連絡なしに」（不联系就），修饰「休む」，「休む」再修饰「こと」。顺序：にせよ → 連絡 → なしに → 休む，★ 是「にせよ」。\n容易错：排成「休むなしに」。「なしに」前面放名词（「連絡なしに」「断りなしに」），不直接接动词。",
+      "en": "Clue: 「どんな理由がある」 needs a concession after it (「どんな〜にせよ」 = whatever…), and 「ことは許されない」 at the end needs a verb describing 「こと」.\nOrder: 「ある」 takes 「にせよ」 directly; 「なしに」 follows a noun, giving 「連絡なしに」 (without notice), which modifies 「休む」, which in turn modifies 「こと」: にせよ → 連絡 → なしに → 休む. The ★ is 「にせよ」.\nTrap: Making 「休むなしに」. 「なしに」 follows a noun (「連絡なしに」「断りなしに」), not a bare verb."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l59-010",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson59#4"
+    ],
+    "difficulty": 1,
+    "stem": "今さら謝った（　）、彼女はもう許してくれないだろう。",
+    "options": [
+      "ところ",
+      "ばかりに",
+      "ところで",
+      "からには"
+    ],
+    "answer": 2,
+    "full": "今さら謝ったところで、彼女はもう許してくれないだろう。",
+    "tr": {
+      "zh": "事到如今就算道歉，她也不会原谅我了吧。",
+      "en": "Even if I apologize now, she probably won't forgive me."
+    },
+    "why": {
+      "zh": "线索：「今さら」＋た形「謝った」，后面是消极的推测「もう許してくれないだろう」。\n规则：动词た形＋「ところで」＝就算做了也没用、改变不了结果，后半句多是否定或消极的判断。",
+      "en": "Clue: 「今さら」 plus the ta-form 「謝った」, followed by a pessimistic guess, 「もう許してくれないだろう」.\nRule: Verb ta-form ＋ 「ところで」 = even if you do it, it won't help or change the outcome; the second half is usually a negative or pessimistic judgment."
+    },
+    "wrong": [
+      {
+        "zh": "「たところ」表示“做了之后发现……”，后面接已发生的结果，不接推测「だろう」。",
+        "en": "「たところ」 means 'when I did it, it turned out…' and reports a past result, not a guess with 「だろう」."
+      },
+      {
+        "zh": "「ばかりに」是“就因为……才（导致坏结果）”，后接已发生的事，与“即使道歉也没用”不符。",
+        "en": "「ばかりに」 means 'just because… (a bad result happened)'; it doesn't give 'even if'."
+      },
+      null,
+      {
+        "zh": "「からには」是“既然……就应该”，后面接决心或义务，不接“不会原谅”。",
+        "en": "「からには」 means 'now that…, (one must)' and leads to a resolve or duty, not 'she won't forgive'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#4"
+    ],
+    "difficulty": 2,
+    "stem": "いくら説明した（　）、彼は聞く耳を持たないだろう。",
+    "options": [
+      "ばかりに",
+      "あまり",
+      "末に",
+      "ところで"
+    ],
+    "answer": 3,
+    "full": "いくら説明したところで、彼は聞く耳を持たないだろう。",
+    "tr": {
+      "zh": "无论怎么解释，他大概都听不进去吧。",
+      "en": "No matter how much I explain, he probably won't listen."
+    },
+    "why": {
+      "zh": "线索：「いくら」＋た形「説明した」，后面是否定的推测「聞く耳を持たないだろう」。\n规则：た形＋「ところで」＝就算做了也白费；配「いくら」就是“再怎么……也没用”。",
+      "en": "Clue: 「いくら」 plus the ta-form 「説明した」, followed by the negative guess 「聞く耳を持たないだろう」.\nRule: ta-form ＋ 「ところで」 = doing it would be futile; with 「いくら」 it becomes \"however much…, it's no use\"."
+    },
+    "wrong": [
+      {
+        "zh": "「ばかりに」是“就因为……导致坏结果”，和「いくら」（再怎么）不搭配。",
+        "en": "「ばかりに」 (only because…) doesn't go with 「いくら」 (however much)."
+      },
+      {
+        "zh": "「あまり」表示“过度……导致”，前面多是感情或状态，“解释过度”在这里说不通，也不和「いくら」搭配。",
+        "en": "「あまり」 (so much… that) usually follows a feeling or state and doesn't pair with 「いくら」."
+      },
+      {
+        "zh": "「末に」是“经过……最终”，叙述已有的结果，不和「いくら」及推测的「だろう」搭配。",
+        "en": "「末に」 (after much…, finally) reports an outcome reached; it doesn't fit 「いくら」 or the guess 「だろう」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l59-012",
+    "type": "narabe",
+    "refs": [
+      "lesson59#4"
+    ],
+    "difficulty": 2,
+    "stem": "失った信頼は、今さら [_] [_] [_] [★] こない。",
+    "options": [
+      "簡単には",
+      "謝った",
+      "戻って",
+      "ところで"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "失った信頼は、今さら謝ったところで簡単には戻ってこない。",
+    "tr": {
+      "zh": "失去的信任，事到如今就算道歉也不会轻易回来。",
+      "en": "Lost trust won't come back easily, even if you apologize now."
+    },
+    "why": {
+      "zh": "线索：「謝った」和「ところで」组成「たところで」（就算……也没用）；句尾「こない」要和「戻って」连成「戻ってこない」。\n怎么排：「今さら」后接「謝ったところで」；「戻って」紧挨「こない」；「簡単には」修饰「戻ってこない」，放在「戻って」前面。顺序：謝った → ところで → 簡単には → 戻って，★ 是「戻って」。\n容易错：把「簡単には」放到最前面。它说的是结果“不会轻易回来”，修饰的是「戻ってこない」，不是「謝った」。",
+      "en": "Clue: 「謝った」 and 「ところで」 form 「たところで」 (even if… it's no use), and 「こない」 at the end must join 「戻って」 as 「戻ってこない」.\nOrder: 「今さら」 is followed by 「謝ったところで」; 「戻って」 sits right before 「こない」; 「簡単には」 modifies 「戻ってこない」, so it goes just before 「戻って」: 謝った → ところで → 簡単には → 戻って. The ★ is 「戻って」.\nTrap: Putting 「簡単には」 first. It describes the result (won't come back easily), so it belongs with 「戻ってこない」, not with 「謝った」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l59-013",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson59#5"
+    ],
+    "difficulty": 1,
+    "stem": "母が急に入院してしまって、今はのんびり花見をする（　）。",
+    "options": [
+      "までもない",
+      "どころではない",
+      "に越したことはない",
+      "ほどではない"
+    ],
+    "answer": 1,
+    "full": "母が急に入院してしまって、今はのんびり花見をするどころではない。",
+    "tr": {
+      "zh": "母亲突然住院了，现在哪有心思悠闲地赏花。",
+      "en": "My mother was suddenly hospitalized, so this is no time to be enjoying the cherry blossoms."
+    },
+    "why": {
+      "zh": "线索：前半句「母が急に入院してしまって」是严重的情况，空格前是休闲活动「のんびり花見をする」。\n规则：动词辞书形（「する」「行く」）或名词＋「どころではない」＝情况太严重，根本没有余裕做……。",
+      "en": "Clue: The first half, 「母が急に入院してしまって」, is a serious situation, and the blank follows a leisure activity, 「のんびり花見をする」.\nRule: Dictionary form (「する」「行く」) or a noun ＋ 「どころではない」 = things are too serious to leave any room for…."
+    },
+    "wrong": [
+      {
+        "zh": "「までもない」是“用不着……”，表示没必要，不是“没心思”。",
+        "en": "「までもない」 means 'there's no need to', not 'no time/mood for'."
+      },
+      null,
+      {
+        "zh": "「に越したことはない」是“最好……”，和母亲住院的情况相反。",
+        "en": "「に越したことはない」 means 'it's best to…', the opposite of the situation."
+      },
+      {
+        "zh": "「ほどではない」是“没到……的程度”，用于比较程度，这里说不通。",
+        "en": "「ほどではない」 means 'not to the extent of'; it compares degree and makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#5"
+    ],
+    "difficulty": 1,
+    "stem": "大地震の直後で、被災地の人々は正月（　）。",
+    "options": [
+      "に過ぎなかった",
+      "どころではなかった",
+      "に限った",
+      "に違いなかった"
+    ],
+    "answer": 1,
+    "full": "大地震の直後で、被災地の人々は正月どころではなかった。",
+    "tr": {
+      "zh": "大地震刚过，灾区的人们根本顾不上过年。",
+      "en": "Right after the big earthquake, the people in the disaster area were in no state to celebrate New Year."
+    },
+    "why": {
+      "zh": "线索：「大地震の直後」是非常时期，空格前直接是名词「正月」。\n规则：名词可以直接接「どころではない」，表示情况严重，根本顾不上这件事；过去的事用「どころではなかった」。\n容易错：四个选项都能直接接名词，接续帮不上忙，只能看意思。",
+      "en": "Clue: 「大地震の直後」 is a time of crisis, and the blank follows the bare noun 「正月」.\nRule: A noun can take 「どころではない」 directly: the situation is too serious for this even to be considered; for the past, 「どころではなかった」.\nTrap: All four options can follow a noun, so the connection doesn't help; only the meaning does."
+    },
+    "wrong": [
+      {
+        "zh": "「に過ぎない」是“只不过是”，“人们只不过是正月”说不通。",
+        "en": "「に過ぎない」 (merely) makes no sense: \"the people were merely New Year\"."
+      },
+      null,
+      {
+        "zh": "「に限る」是“……最好”，而且一般用现在形，这里意思不通。",
+        "en": "「に限る」 (… is best) doesn't make sense here, and it is normally non-past."
+      },
+      {
+        "zh": "「に違いない」是“一定是”，“人们一定是正月”意思不通。",
+        "en": "「に違いない」 (must be) gives \"the people must have been New Year\", which is nonsense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-015",
+    "type": "narabe",
+    "refs": [
+      "lesson59#5"
+    ],
+    "difficulty": 1,
+    "stem": "母が入院したと聞いて、[_] [★] [_] [_]。",
+    "options": [
+      "どころでは",
+      "なかった",
+      "仕事に",
+      "集中する"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "母が入院したと聞いて、仕事に集中するどころではなかった。",
+    "tr": {
+      "zh": "听说母亲住院了，根本没心思专心工作。",
+      "en": "When I heard my mother had been hospitalized, I was in no state to concentrate on work."
+    },
+    "why": {
+      "zh": "线索：「どころでは」和「なかった」合成「どころではなかった」（根本顾不上），前半「母が入院したと聞いて」是严重的情况。\n怎么排：「どころでは＋なかった」放最后；前面接辞书形「集中する」；「集中する」要用「に」，「仕事に」放在它前面。顺序：仕事に → 集中する → どころでは → なかった，★ 是「集中する」。\n容易错：以为动词后要加「の」「こと」才能接「どころ」。辞书形和名词都直接接：「集中するどころではない」「仕事どころではない」。",
+      "en": "Clue: 「どころでは」 and 「なかった」 together make 「どころではなかった」 (was in no state for), and 「母が入院したと聞いて」 is the serious situation.\nOrder: 「どころでは ＋ なかった」 goes last; before it comes the dictionary-form verb 「集中する」, and since 「集中する」 takes 「に」, 「仕事に」 goes in front of it: 仕事に → 集中する → どころでは → なかった. The ★ is 「集中する」.\nTrap: Thinking the verb needs 「の」 or 「こと」 before 「どころ」. The dictionary form attaches directly (「集中するどころではない」), and so does a noun (「仕事どころではない」)."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l59-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#6"
+    ],
+    "difficulty": 1,
+    "stem": "たとえ給料が（　）、やりがいのある仕事を選びたい。",
+    "options": [
+      "安ければ",
+      "安いなら",
+      "安くても",
+      "安かったら"
+    ],
+    "answer": 2,
+    "full": "たとえ給料が安くても、やりがいのある仕事を選びたい。",
+    "tr": {
+      "zh": "即使工资低，也想选有意义的工作。",
+      "en": "Even if the pay is low, I want to choose work that's worth doing."
+    },
+    "why": {
+      "zh": "线索：句首的「たとえ」，后半句是不变的决心「やりがいのある仕事を選びたい」。\n规则：「たとえ」只是加强语气，真正表示让步的是后面的「ても／でも」，两者要呼应；い形容词「安い」→「安くても」。",
+      "en": "Clue: 「たとえ」 at the start, and the second half is a resolve that won't change, 「やりがいのある仕事を選びたい」.\nRule: 「たとえ」 only adds emphasis; the concession itself is carried by 「ても／でも」, so the two go together. The i-adjective 「安い」 becomes 「安くても」."
+    },
+    "wrong": [
+      {
+        "zh": "「ば」是顺接条件“如果……就……”，不能和「たとえ」搭配，意思也成了“工资低就选”。",
+        "en": "「ば」 is a plain condition and can't go with 「たとえ」; it would mean \"if it's low, then I'll choose it\"."
+      },
+      {
+        "zh": "「なら」是条件，不和表示让步的「たとえ」搭配。",
+        "en": "「なら」 is conditional and doesn't pair with the concessive 「たとえ」."
+      },
+      null,
+      {
+        "zh": "「たら」是条件“如果……”，不和「たとえ」搭配；这里需要的是“即使……也”。",
+        "en": "「たら」 is conditional and doesn't pair with 「たとえ」; the sentence needs \"even if\"."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#6"
+    ],
+    "difficulty": 2,
+    "stem": "たとえ社長の（　）、間違っていることには反対すべきだ。",
+    "options": [
+      "意見だから",
+      "意見でも",
+      "意見なら",
+      "意見にしては"
+    ],
+    "answer": 1,
+    "full": "たとえ社長の意見でも、間違っていることには反対すべきだ。",
+    "tr": {
+      "zh": "即使是社长的意见，错误的事情也应该反对。",
+      "en": "Even if it's the president's opinion, you should oppose what's wrong."
+    },
+    "why": {
+      "zh": "线索：句首的「たとえ」，空格是名词「意見」后面要接的部分。\n规则：「たとえ」要配让步的「ても／でも」；名词后面用「でも」：「たとえ社長の意見でも」。",
+      "en": "Clue: 「たとえ」 at the start; the blank is what follows the noun 「意見」.\nRule: 「たとえ」 needs the concessive 「ても／でも」, and after a noun it's 「でも」: 「たとえ社長の意見でも」."
+    },
+    "wrong": [
+      {
+        "zh": "「だから」是“因为”，“因为是社长的意见所以反对”不通，也不和「たとえ」搭配。",
+        "en": "「だから」 (because) gives \"oppose it because it's the president's\" and doesn't pair with 「たとえ」."
+      },
+      null,
+      {
+        "zh": "「なら」是条件“如果是……就”，不和「たとえ」搭配；后半句「反対すべきだ」需要的是“即使……也”的让步。",
+        "en": "「なら」 is a condition ('if it's…, then') and doesn't pair with 「たとえ」; 「反対すべきだ」 calls for 'even if'."
+      },
+      {
+        "zh": "「にしては」是“作为……来说却……”，表示与预期不符，不和「たとえ」搭配。",
+        "en": "「にしては」 (surprisingly, for…) marks a gap from expectations and doesn't pair with 「たとえ」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-018",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#6"
+    ],
+    "difficulty": 2,
+    "stem": "（　）明日世界が終わるとしても、私は今日りんごの木を植える。",
+    "options": [
+      "いくら",
+      "せっかく",
+      "たとえ",
+      "まさか"
+    ],
+    "answer": 2,
+    "full": "たとえ明日世界が終わるとしても、私は今日りんごの木を植える。",
+    "tr": {
+      "zh": "即使明天世界就要毁灭，我今天也要种下苹果树。",
+      "en": "Even if the world were to end tomorrow, I would plant an apple tree today."
+    },
+    "why": {
+      "zh": "线索：从句结尾是「としても」，内容「明日世界が終わる」是一个极端的假设。\n规则：「たとえ〜としても」＝即使（假设）……也……；「たとえ」放在开头，提前告诉读者后面是让步。",
+      "en": "Clue: The clause ends in 「としても」, and its content, 「明日世界が終わる」, is an extreme supposition.\nRule: 「たとえ〜としても」 = even supposing…, still…; 「たとえ」 at the front signals early that a concession is coming."
+    },
+    "wrong": [
+      {
+        "zh": "「いくら」强调程度、数量（再怎么……），「世界が終わる」没有程度可言。",
+        "en": "「いくら」 stresses degree or amount; the world ending has no degree."
+      },
+      {
+        "zh": "「せっかく」是“好不容易”，后面接珍惜机会的内容，不和「としても」搭配。",
+        "en": "「せっかく」 (having gone to the trouble) leads to making the most of a chance and doesn't pair with 「としても」."
+      },
+      null,
+      {
+        "zh": "「まさか」是“难道……/万万没想到”，与否定推测呼应，不和「としても」搭配。",
+        "en": "「まさか」 (surely not) goes with negative guesses, not 「としても」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-019",
+    "type": "narabe",
+    "refs": [
+      "lesson59#6"
+    ],
+    "difficulty": 1,
+    "stem": "[_] [_] [★] [_]、この仕事は今日中に終わらせるつもりだ。",
+    "options": [
+      "徹夜する",
+      "なっても",
+      "たとえ",
+      "ことに"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "たとえ徹夜することになっても、この仕事は今日中に終わらせるつもりだ。",
+    "tr": {
+      "zh": "即使要熬通宵，这项工作我也打算今天之内做完。",
+      "en": "Even if it means staying up all night, I intend to finish this job today."
+    },
+    "why": {
+      "zh": "线索：有「たとえ」和「なっても」，是「たとえ〜ても」；「ことに」和「なっても」连成「〜ことになる」（结果变成要……）。\n怎么排：「たとえ」放在最前面；辞书形「徹夜する」修饰「こと」；「ことに＋なっても」相连，放在逗号前。顺序：たとえ → 徹夜する → ことに → なっても，★ 是「ことに」。\n容易错：以为「たとえ」要紧挨着「ても」。「たとえ」是副词，放在让步部分的开头，「ても」在末尾，中间可以隔好几个词。",
+      "en": "Clue: 「たとえ」 and 「なっても」 signal 「たとえ〜ても」, and 「ことに」 ＋ 「なっても」 form 「〜ことになる」 (end up having to…).\nOrder: 「たとえ」 opens the clause; the dictionary form 「徹夜する」 modifies 「こと」; 「ことに ＋ なっても」 come together right before the comma: たとえ → 徹夜する → ことに → なっても. The ★ is 「ことに」.\nTrap: Thinking 「たとえ」 must sit right next to 「ても」. It's an adverb that opens the concessive part, while 「ても」 closes it, with several words in between."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l59-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#5"
+    ],
+    "difficulty": 2,
+    "stem": "決算の時期と部下の急な退職が重なって、毎日夜遅くまで残業が続いており、夏休みの旅行の計画を（　）。",
+    "options": [
+      "立てずにはいられない",
+      "立てるに決まっている",
+      "立てるどころではない",
+      "立てるほかしかたがない"
+    ],
+    "answer": 2,
+    "full": "決算の時期と部下の急な退職が重なって、毎日夜遅くまで残業が続いており、夏休みの旅行の計画を立てるどころではない。",
+    "tr": {
+      "zh": "结算期又碰上下属突然辞职，每天都加班到深夜，哪还顾得上做暑假旅行的计划。",
+      "en": "With the closing of the books and a subordinate's sudden resignation coming at once, I've been working late every night; this is no time to be planning a summer trip."
+    },
+    "why": {
+      "zh": "线索：前面说「毎日夜遅くまで残業が続いており」，忙得没有余力；空格前的「旅行の計画」却是轻松的事。\n规则：「辞书形（立てる）＋どころではない」＝情况紧迫，根本谈不上做……。",
+      "en": "Clue: The first half says 「毎日夜遅くまで残業が続いており」: no time or energy to spare, while 「旅行の計画」 is a leisure matter.\nRule: dictionary form (「立てる」) ＋ 「どころではない」 = the situation is far too pressing for …"
+    },
+    "wrong": [
+      {
+        "zh": "「〜ずにはいられない」是“忍不住要……”，和忙得没空的前文矛盾。",
+        "en": "「〜ずにはいられない」 means \"can't help doing\", which contradicts being too busy."
+      },
+      {
+        "zh": "「〜に決まっている」是“肯定会……”的断定，忙成这样却说肯定会做计划，前后不通。",
+        "en": "「〜に決まっている」 asserts \"will surely…\"; being this busy doesn't lead to surely making plans."
+      },
+      null,
+      {
+        "zh": "「〜ほかしかたがない」是“只好……”，做旅行计划并不是被迫的唯一选择。",
+        "en": "「〜ほかしかたがない」 means \"have no choice but to\"; planning a trip is not something the overtime forces on you."
+      }
+    ]
+  },
+  {
+    "id": "n2-l59-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#1"
+    ],
+    "difficulty": 2,
+    "stem": "インターネットで何でもすぐに調べられる時代になったが、情報が多いからといって、正しい判断が（　）。",
+    "options": [
+      "できるに決まっている",
+      "できずにはいられない",
+      "できないわけにはいかない",
+      "できるというわけではない"
+    ],
+    "answer": 3,
+    "full": "インターネットで何でもすぐに調べられる時代になったが、情報が多いからといって、正しい判断ができるというわけではない。",
+    "tr": {
+      "zh": "如今是什么都能马上在网上查到的时代，但并不是信息多就能做出正确的判断。",
+      "en": "We live in an age when anything can be looked up online at once, but having a lot of information doesn't mean you can judge correctly."
+    },
+    "why": {
+      "zh": "线索：「情報が多いからといって」。「からといって」后面一定是否定“由此就能得出的结论”的说法。\n规则：「AからといってB（という）わけではない／とは限らない」＝不能因为 A 就说 B。",
+      "en": "Clue: 「情報が多いからといって」. After 「からといって」 the sentence has to deny the conclusion one would naturally draw.\nRule: 「AからといってB（という）わけではない／とは限らない」 = A is no ground for saying B."
+    },
+    "wrong": [
+      {
+        "zh": "「〜に決まっている」是肯定的断定，「からといって」后面不能接顺着前项的结论。",
+        "en": "「〜に決まっている」 is a firm affirmative; 「からといって」 can't be followed by the conclusion it sets up."
+      },
+      {
+        "zh": "「〜ずにはいられない」是“忍不住……”，不接可能动词「できる」，意思也不通。",
+        "en": "「〜ずにはいられない」 means \"can't help doing\"; it doesn't attach to 「できる」 and makes no sense here."
+      },
+      {
+        "zh": "「〜ないわけにはいかない」是“不能不……”，表示义务，不是对推论的否定。",
+        "en": "「〜ないわけにはいかない」 means \"cannot not do\", an obligation, not the denial of an inference."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l59-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson59#4"
+    ],
+    "difficulty": 2,
+    "stem": "A「部長にもう一度頼んでみたらどうですか。」\nB「いや、会議で決まったことだから、今さら（　）、結論は変わらないよ。」",
+    "options": [
+      "何度頼んでみたからには",
+      "何度頼んでみたところで",
+      "何度頼んでみたとたんに",
+      "何度頼んでみたばかりに"
+    ],
+    "answer": 1,
+    "full": "A「部長にもう一度頼んでみたらどうですか。」\nB「いや、会議で決まったことだから、今さら何度頼んでみたところで、結論は変わらないよ。」",
+    "tr": {
+      "zh": "A：“再去求一次部长怎么样？”\nB：“不行，这是会上定下来的，事到如今求多少次，结论也不会变。”",
+      "en": "A: \"Why not try asking the department head once more?\"\nB: \"No, it was decided at the meeting, so however many times we ask now, the conclusion won't change.\""
+    },
+    "why": {
+      "zh": "线索：后面是否定的预测「結論は変わらない」，前面有「今さら」「何度」。\n规则：「た形（頼んだ・頼んでみた）＋ところで」＝就算做了……也没用，后面接“不会有好结果”的判断；常和「何度」「いくら」「今さら」搭配。",
+      "en": "Clue: What follows is a negative prediction, 「結論は変わらない」, with 「今さら」 and 「何度」 before the blank.\nRule: た-form (「頼んだ」「頼んでみた」) ＋ 「ところで」 = even if one does…, it's no use; it often comes with 「何度」「いくら」「今さら」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜たからには」是“既然……就要……”，后面接决心、义务，接不上「変わらない」。",
+        "en": "「〜たからには」 (now that…) leads to resolve or duty, not to 「変わらない」."
+      },
+      null,
+      {
+        "zh": "「〜たとたんに」是“刚一……就发生了……”，后面是实际发生的变化，不和「何度」及否定的预测搭配。",
+        "en": "「〜たとたんに」 (the moment…) is followed by a change that actually happened; it doesn't go with 「何度」 or a negative prediction."
+      },
+      {
+        "zh": "「〜たばかりに」是“就因为……才落得坏结果”，说已经发生的事，这里是还没做的假设。",
+        "en": "「〜たばかりに」 (just because… a bad result) is about something that already happened; here it's a supposition."
+      }
+    ]
+  }
+]

@@ -1,0 +1,276 @@
+{
+  "level": "n5",
+  "slug": "adjectives",
+  "title": {
+    "es": "Adjetivos",
+    "en": "Adjectives"
+  },
+  "description": {
+    "es": "Cómo se conjugan los dos tipos de adjetivos japoneses y cómo acompañan al sustantivo.",
+    "en": "How the two kinds of Japanese adjective conjugate and how they attach to a noun."
+  },
+  "order": 9,
+  "sections": [
+    {
+      "id": "conjugation",
+      "title": {
+        "es": "Conjugación",
+        "en": "Conjugation"
+      },
+      "tables": [
+        {
+          "headers": [
+            {
+              "es": ""
+            },
+            {
+              "es": "Adjetivo -い (高[たか]い)",
+              "en": "-い adjective (高[たか]い)"
+            },
+            {
+              "es": "Adjetivo -な (静[しず]か[な])",
+              "en": "-な adjective (静[しず]か[な])"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "es": "Afirmativo",
+                "en": "Affirmative"
+              },
+              "高[たか]いです",
+              "静[しず]かです"
+            ],
+            [
+              {
+                "es": "Negativo",
+                "en": "Negative"
+              },
+              "高[たか]くないです",
+              "静[しず]かじゃありません"
+            ],
+            [
+              {
+                "es": "Pasado",
+                "en": "Past"
+              },
+              "高[たか]かったです",
+              "静[しず]かでした"
+            ],
+            [
+              {
+                "es": "Pasado negativo",
+                "en": "Past negative"
+              },
+              "高[たか]くなかったです",
+              "静[しず]かじゃありませんでした"
+            ],
+            [
+              {
+                "es": "+ sustantivo",
+                "en": "+ noun"
+              },
+              "高[たか]い 山[やま]",
+              "静[しず]かな 町[まち]"
+            ],
+            [
+              {
+                "es": "Unir dos adjetivos",
+                "en": "Joining two adjectives"
+              },
+              "安[やす]くて おいしい",
+              "静[しず]かで きれい"
+            ],
+            [
+              {
+                "es": "Convertirse en…",
+                "en": "To become…"
+              },
+              "高[たか]く なります",
+              "静[しず]かに なります"
+            ]
+          ]
+        }
+      ],
+      "note": {
+        "es": "いい es irregular: よくないです, よかったです, よくなかったです.",
+        "en": "いい is irregular: よくないです, よかったです, よくなかったです."
+      }
+    },
+    {
+      "id": "common",
+      "title": {
+        "es": "Adjetivos frecuentes por parejas",
+        "en": "Common adjectives in pairs"
+      },
+      "tables": [
+        {
+          "headers": [
+            {
+              "es": "Adjetivo",
+              "en": "Adjective"
+            },
+            {
+              "es": "Significado",
+              "en": "Meaning"
+            },
+            {
+              "es": "Opuesto",
+              "en": "Opposite"
+            },
+            {
+              "es": "Significado",
+              "en": "Meaning"
+            }
+          ],
+          "rows": [
+            [
+              "大[おお]きい",
+              {
+                "es": "grande",
+                "en": "big"
+              },
+              "小[ちい]さい",
+              {
+                "es": "pequeño",
+                "en": "small"
+              }
+            ],
+            [
+              "新[あたら]しい",
+              {
+                "es": "nuevo",
+                "en": "new"
+              },
+              "古[ふる]い",
+              {
+                "es": "viejo",
+                "en": "old"
+              }
+            ],
+            [
+              "高[たか]い",
+              {
+                "es": "caro, alto",
+                "en": "expensive, high"
+              },
+              "安[やす]い",
+              {
+                "es": "barato",
+                "en": "cheap"
+              }
+            ],
+            [
+              "高[たか]い",
+              {
+                "es": "alto",
+                "en": "tall"
+              },
+              "低[ひく]い",
+              {
+                "es": "bajo",
+                "en": "short"
+              }
+            ],
+            [
+              "暑[あつ]い",
+              {
+                "es": "caluroso",
+                "en": "hot"
+              },
+              "寒[さむ]い",
+              {
+                "es": "frío (clima)",
+                "en": "cold (weather)"
+              }
+            ],
+            [
+              "難[むずか]しい",
+              {
+                "es": "difícil",
+                "en": "difficult"
+              },
+              "易[やさ]しい",
+              {
+                "es": "fácil",
+                "en": "easy"
+              }
+            ],
+            [
+              "おもしろい",
+              {
+                "es": "interesante",
+                "en": "interesting"
+              },
+              "つまらない",
+              {
+                "es": "aburrido",
+                "en": "boring"
+              }
+            ],
+            [
+              "忙[いそが]しい",
+              {
+                "es": "ocupado",
+                "en": "busy"
+              },
+              "暇[ひま][な]",
+              {
+                "es": "libre",
+                "en": "free"
+              }
+            ],
+            [
+              "近[ちか]い",
+              {
+                "es": "cercano",
+                "en": "near"
+              },
+              "遠[とお]い",
+              {
+                "es": "lejano",
+                "en": "far"
+              }
+            ],
+            [
+              "多[おお]い",
+              {
+                "es": "mucho",
+                "en": "a lot"
+              },
+              "少[すく]ない",
+              {
+                "es": "poco",
+                "en": "few, little"
+              }
+            ],
+            [
+              "長[なが]い",
+              {
+                "es": "largo",
+                "en": "long"
+              },
+              "短[みじか]い",
+              {
+                "es": "corto",
+                "en": "short"
+              }
+            ],
+            [
+              "明[あか]るい",
+              {
+                "es": "claro",
+                "en": "light, bright"
+              },
+              "暗[くら]い",
+              {
+                "es": "oscuro",
+                "en": "dark"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

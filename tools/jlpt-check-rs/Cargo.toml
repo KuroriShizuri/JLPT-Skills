@@ -1,0 +1,13 @@
+[package]
+name = "jlpt-check"
+version = "2.0.0"
+edition = "2021"
+description = "Port Rust (std-only) dari metrik.py skill jlpt — diagnostik level teks Jepang N5-N1"
+license = "MIT OR Apache-2.0"
+
+[[bin]]
+name = "jlpt-check"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3

@@ -1,0 +1,57 @@
+{
+  "character": "目",
+  "level": "n5",
+  "lesson": 16,
+  "meanings": {
+    "es": ["ojo"],
+    "en": ["eye"]
+  },
+  "onyomi": ["モク"],
+  "kunyomi": ["め"],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "目[め]",
+      "meaning": {
+        "es": "ojo",
+        "en": "eye"
+      }
+    },
+    {
+      "word": "2つ 目[め]",
+      "meaning": {
+        "es": "el segundo",
+        "en": "the second"
+      }
+    },
+    {
+      "word": "目指[めざ]す",
+      "meaning": {
+        "es": "aspirar a",
+        "en": "to aim for"
+      }
+    },
+    {
+      "word": "一番目[いちばんめ]",
+      "meaning": {
+        "es": "el primero",
+        "en": "the first"
+      }
+    },
+    {
+      "word": "注目[ちゅうもく]",
+      "meaning": {
+        "es": "atención",
+        "en": "attention"
+      }
+    },
+    {
+      "word": "目的[もくてき]",
+      "meaning": {
+        "es": "objetivo",
+        "en": "objective"
+      }
+    }
+  ],
+  "similar": ["日", "自"]
+}

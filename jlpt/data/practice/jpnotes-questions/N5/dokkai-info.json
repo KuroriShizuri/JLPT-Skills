@@ -1,0 +1,532 @@
+[
+  {
+    "id": "n5-dk-401",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "トムさんは この 土曜日（十五日）、午後 六時から 一時間ぐらい としょかんで べんきょうしたいです。",
+    "passage": "まちの としょかん\n| | 月〜金 | 土 | 日 |\n| みなみとしょかん | 9:00〜19:00 | 9:00〜17:00 | 休み |\n| きたとしょかん | 10:00〜20:00 | 10:00〜18:00 | 10:00〜17:00 |\n| ひがしとしょかん | 10:00〜18:00 | 10:00〜20:00 | 休み |\n| にしとしょかん | 9:00〜21:00 | 9:00〜21:00 | 9:00〜20:00 |\n＊にしとしょかんは 十五日（土）は 休みです。",
+    "kj": "町の図書館\n| | 月〜金 | 土 | 日 |\n| 南図書館 | 9:00〜19:00 | 9:00〜17:00 | 休み |\n| 北図書館 | 10:00〜20:00 | 10:00〜18:00 | 10:00〜17:00 |\n| 東図書館 | 10:00〜18:00 | 10:00〜20:00 | 休み |\n| 西図書館 | 9:00〜21:00 | 9:00〜21:00 | 9:00〜20:00 |\n＊西図書館は十五日（土）は休みです。",
+    "tr": {
+      "zh": "本市的图书馆。\n南图书馆：周一至周五 9:00–19:00，周六 9:00–17:00，周日休息。\n北图书馆：周一至周五 10:00–20:00，周六 10:00–18:00，周日 10:00–17:00。\n东图书馆：周一至周五 10:00–18:00，周六 10:00–20:00，周日休息。\n西图书馆：周一至周五 9:00–21:00，周六 9:00–21:00，周日 9:00–20:00。\n＊西图书馆15日（周六）休息。",
+      "en": "Town libraries.\nMinami: Mon–Fri 9:00–19:00, Sat 9:00–17:00, closed Sun.\nKita: Mon–Fri 10:00–20:00, Sat 10:00–18:00, Sun 10:00–17:00.\nHigashi: Mon–Fri 10:00–18:00, Sat 10:00–20:00, closed Sun.\nNishi: Mon–Fri 9:00–21:00, Sat 9:00–21:00, Sun 9:00–20:00.\n* Nishi Library is closed on Saturday the 15th."
+    },
+    "questions": [
+      {
+        "q": "トムさんは どの としょかんへ 行きますか。",
+        "tr": {
+          "zh": "汤姆去哪个图书馆？",
+          "en": "Which library will Tom go to?"
+        },
+        "options": [
+          "みなみとしょかん",
+          "きたとしょかん",
+          "ひがしとしょかん",
+          "にしとしょかん"
+        ],
+        "okj": [
+          "南図書館",
+          "北図書館",
+          "東図書館",
+          "西図書館"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「にしとしょかんは 十五日（土）は 休みです」；东图书馆「土」一栏是「10:00〜20:00」\n推理：看「土」那一列：要从18点学到19点左右。南（到17:00）、北（到18:00）都不行；东（到20:00）和西（到21:00）开着，但注意事项说西图书馆15日休息，所以去东图书馆。",
+          "en": "Evidence: 「にしとしょかんは 十五日（土）は 休みです」; the east library's 「土」 cell reads 「10:00〜20:00」\nReasoning: Use the 「土」 column: Tom needs about 6 to 7 p.m. South (to 17:00) and North (to 18:00) close too early; East (to 20:00) and West (to 21:00) are open, but the note says West is closed on the 15th, so East."
+        },
+        "wrong": [
+          {
+            "zh": "南图书馆星期六17:00就关门了。",
+            "en": "Minami closes at 17:00 on Saturdays."
+          },
+          {
+            "zh": "北图书馆星期六18:00关门，正好是汤姆要开始学习的时间。",
+            "en": "Kita closes at 18:00 on Saturdays — just when Tom wants to start."
+          },
+          null,
+          {
+            "zh": "西图书馆星期六开到21:00，但注意事项写着15日（周六）休息。",
+            "en": "Nishi is open till 21:00 on Saturdays, but the note says it's closed on the 15th."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-402",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "アンナさんは にくを 食べません。レストランで ランチを 食べて、コーヒーも 飲みたいです。お金は 1,000円 あります。",
+    "passage": "レストラン さくら　ランチ\n| ランチ | りょうり | ねだん |\n| A | ハンバーグ・ごはん・スープ | 850円 |\n| B | 魚の フライ・ごはん・スープ | 900円 |\n| C | やさいの カレー・サラダ | 800円 |\n| D | ぎゅうにくの カレー・サラダ | 750円 |\n＊コーヒー・こうちゃは 200円です。\n＊ランチは 午前 十一時から 午後 二時までです。",
+    "kj": "レストラン さくら　ランチ\n| ランチ | 料理 | 値段 |\n| A | ハンバーグ・ご飯・スープ | 850円 |\n| B | 魚のフライ・ご飯・スープ | 900円 |\n| C | 野菜のカレー・サラダ | 800円 |\n| D | 牛肉のカレー・サラダ | 750円 |\n＊コーヒー・紅茶は200円です。\n＊ランチは午前十一時から午後二時までです。",
+    "tr": {
+      "zh": "樱花餐厅·午餐。\nA：汉堡肉饼、米饭、汤，850日元。\nB：炸鱼、米饭、汤，900日元。\nC：蔬菜咖喱、沙拉，800日元。\nD：牛肉咖喱、沙拉，750日元。\n＊咖啡、红茶200日元。\n＊午餐供应时间为上午11点到下午2点。",
+      "en": "Restaurant Sakura — lunch.\nA: hamburg steak, rice, soup ¥850.\nB: fried fish, rice, soup ¥900.\nC: vegetable curry, salad ¥800.\nD: beef curry, salad ¥750.\n* Coffee or tea ¥200.\n* Lunch is served 11 a.m.–2 p.m."
+    },
+    "questions": [
+      {
+        "q": "アンナさんは どの ランチを 食べますか。",
+        "tr": {
+          "zh": "安娜吃哪种午餐？",
+          "en": "Which lunch will Anna have?"
+        },
+        "options": [
+          "Aランチ",
+          "Bランチ",
+          "Cランチ",
+          "Dランチ"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「コーヒー・こうちゃは 200円です」；C是「やさいの カレー・サラダ」\n推理：她不吃肉，去掉A（汉堡肉饼）和D（牛肉咖喱）。再加咖啡200日元：B是900＋200＝1100日元，超过1000日元；C是800＋200＝1000日元，正好够。",
+          "en": "Evidence: 「コーヒー・こうちゃは 200円です」; C is 「やさいの カレー・サラダ」\nReasoning: She eats no meat, so A (hamburger steak) and D (beef curry) are out. Add 200 yen for coffee: B is 900 + 200 = 1,100 yen, over her 1,000; C is 800 + 200 = 1,000 yen, exactly enough."
+        },
+        "wrong": [
+          {
+            "zh": "汉堡肉饼是肉做的，安娜不吃肉。",
+            "en": "Hamburg steak is meat, and Anna doesn't eat meat."
+          },
+          {
+            "zh": "鱼可以吃，但900日元加上咖啡200日元是1100日元，钱不够。",
+            "en": "Fish is fine, but ¥900 plus ¥200 coffee is ¥1,100 — more than she has."
+          },
+          null,
+          {
+            "zh": "D最便宜，但是牛肉咖喱，安娜不吃肉。",
+            "en": "D is cheapest, but it's beef curry and Anna doesn't eat meat."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-403",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "ワンさんは 十さいの むすこと いっしょに クラスで ならいたいです。ワンさんは 月曜日から 金曜日まで、よる 七時まで しごとが あります。",
+    "passage": "みどりしみんセンター　クラスの あんない\n| クラス | 曜日 | 時間 | だれが 入れますか |\n| すいえい | 水 | 18:00〜19:00 | 大人・子ども |\n| テニス | 土 | 10:00〜12:00 | 大人・子ども（10さいから） |\n| ピアノ | 日 | 14:00〜15:00 | 大人・子ども（12さいから） |\n| りょうり | 日 | 10:00〜12:00 | 大人だけ |\n＊お金は いっかい 大人 500円、子ども 300円です。",
+    "kj": "みどり市民センター　クラスの案内\n| クラス | 曜日 | 時間 | 誰が入れますか |\n| 水泳 | 水 | 18:00〜19:00 | 大人・子ども |\n| テニス | 土 | 10:00〜12:00 | 大人・子ども（10歳から） |\n| ピアノ | 日 | 14:00〜15:00 | 大人・子ども（12歳から） |\n| 料理 | 日 | 10:00〜12:00 | 大人だけ |\n＊お金は一回大人500円、子ども300円です。",
+    "tr": {
+      "zh": "绿市民中心·课程介绍。\n游泳：周三 18:00–19:00，大人、儿童均可。\n网球：周六 10:00–12:00，大人、儿童（10岁以上）。\n钢琴：周日 14:00–15:00，大人、儿童（12岁以上）。\n烹饪：周日 10:00–12:00，仅限大人。\n＊费用每次大人500日元，儿童300日元。",
+      "en": "Midori Community Centre — classes.\nSwimming: Wed 18:00–19:00, adults and children.\nTennis: Sat 10:00–12:00, adults and children (10 and over).\nPiano: Sun 14:00–15:00, adults and children (12 and over).\nCooking: Sun 10:00–12:00, adults only.\n* Each session costs ¥500 for adults, ¥300 for children."
+    },
+    "questions": [
+      {
+        "q": "ワンさんと むすこが いっしょに 入る ことが できる クラスは どれですか。",
+        "tr": {
+          "zh": "王先生和儿子可以一起参加的课程是哪一个？",
+          "en": "Which class can Mr Wang and his son take together?"
+        },
+        "options": [
+          "すいえい",
+          "テニス",
+          "ピアノ",
+          "りょうり"
+        ],
+        "okj": [
+          "水泳",
+          null,
+          null,
+          "料理"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：网球的条件是「大人・子ども（10さいから）」；钢琴是「大人・子ども（12さいから）」，烹饪是「大人だけ」\n推理：王先生周一到周五晚上七点前上班，星期三18:00的游泳去不了。周末的课里，钢琴要12岁以上，烹饪只限大人；星期六的网球「10さいから」，10岁的儿子可以参加。\n容易错：「10さいから」是“从10岁起”，包括10岁。",
+          "en": "Evidence: Tennis is open to 「大人・子ども（10さいから）」; piano to 「大人・子ども（12さいから）」, and cooking is 「大人だけ」\nReasoning: Wang works until 7 p.m. on weekdays, so Wednesday swimming at 18:00 is out. Of the weekend classes, piano needs age 12 and cooking is adults only; Saturday tennis is 「10さいから」, so his 10-year-old son can join.\nTrap: 「10さいから」 means \"from age 10\", which includes 10."
+        },
+        "wrong": [
+          {
+            "zh": "游泳是星期三18:00开始，王先生那时还在上班（到晚上七点）。",
+            "en": "Swimming is Wednesday at 18:00, while Mr Wang is still at work (until 7 p.m.)."
+          },
+          null,
+          {
+            "zh": "钢琴在星期日可以去，但儿童要12岁以上，儿子才10岁。",
+            "en": "Piano is on Sunday, but children must be 12 or over; his son is 10."
+          },
+          {
+            "zh": "烹饪在星期日，但「大人だけ」，儿子不能参加。",
+            "en": "Cooking is on Sunday but 「大人だけ」 — his son can't join."
+          }
+        ]
+      },
+      {
+        "q": "ワンさんと むすこは 二人で いっかい いくら はらいますか。",
+        "tr": {
+          "zh": "王先生和儿子两个人一次付多少钱？",
+          "en": "How much do Mr Wang and his son pay together for one session?"
+        },
+        "options": [
+          "500円",
+          "600円",
+          "800円",
+          "1,000円"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「お金は いっかい 大人 500円、子ども 300円です」\n推理：两个人是一个大人、一个孩子：大人500日元＋孩子300日元＝800日元。",
+          "en": "Evidence: 「お金は いっかい 大人 500円、子ども 300円です」\nReasoning: The two are one adult and one child: 500 yen + 300 yen = 800 yen."
+        },
+        "wrong": [
+          {
+            "zh": "500日元只是王先生一个人的钱，没算儿子。",
+            "en": "¥500 is only Mr Wang's fee; the son isn't counted."
+          },
+          {
+            "zh": "600日元是两个儿童的价钱，王先生是大人，要500日元。",
+            "en": "¥600 is two child fees; Mr Wang is an adult and pays ¥500."
+          },
+          null,
+          {
+            "zh": "1000日元是两个大人的价钱，儿子是儿童，只要300日元。",
+            "en": "¥1,000 is two adult fees; the son is a child and pays ¥300."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-404",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "リサさんは 日曜日に どうぶつえんへ 行きます。十時に どうぶつえんの 前で 友だちと 会います。でも、あさ 九時まで うちで しごとが あります。うちから 駅までは あるいて 二十分 かかります。",
+    "passage": "バスの 時間（駅 → どうぶつえん）\n| | 駅を 出る 時間 | どうぶつえんに つく 時間 |\n| ① | 8:50 | 9:15 |\n| ② | 9:20 | 9:45 |\n| ③ | 9:30 | 9:55 |\n| ④ | 9:45 | 10:10 |\n＊土曜日と 日曜日は ②の バスは ありません。",
+    "kj": "バスの時間（駅 → 動物園）\n| | 駅を出る時間 | 動物園に着く時間 |\n| ① | 8:50 | 9:15 |\n| ② | 9:20 | 9:45 |\n| ③ | 9:30 | 9:55 |\n| ④ | 9:45 | 10:10 |\n＊土曜日と日曜日は②のバスはありません。",
+    "tr": {
+      "zh": "巴士时刻（车站→动物园）。\n①8:50发车，9:15到达。\n②9:20发车，9:45到达。\n③9:30发车，9:55到达。\n④9:45发车，10:10到达。\n＊周六和周日没有②号车。",
+      "en": "Bus times (station → zoo).\n① leaves 8:50, arrives 9:15.\n② leaves 9:20, arrives 9:45.\n③ leaves 9:30, arrives 9:55.\n④ leaves 9:45, arrives 10:10.\n* Bus ② doesn't run on Saturdays and Sundays."
+    },
+    "questions": [
+      {
+        "q": "リサさんは 何時の バスに のりますか。",
+        "tr": {
+          "zh": "丽莎坐几点的巴士？",
+          "en": "Which bus (what time) will Lisa take?"
+        },
+        "options": [
+          "8:50の バス",
+          "9:20の バス",
+          "9:30の バス",
+          "9:45の バス"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「土曜日と 日曜日は ②の バスは ありません」\n推理：九点做完工作，走20分钟，9:20到车站。9:20的②号车星期日没有，下一班是9:30的③号车，9:55到，赶得上十点见面；9:45那班10:10才到，晚了。",
+          "en": "Evidence: 「土曜日と 日曜日は ②の バスは ありません」\nReasoning: Work ends at nine and the walk takes 20 minutes, so she reaches the station at 9:20. Bus ② (9:20) doesn't run on Sundays; the next is ③ at 9:30, arriving 9:55, in time for ten. The 9:45 bus arrives at 10:10, too late."
+        },
+        "wrong": [
+          {
+            "zh": "8:50的时候丽莎还在家工作（到九点）。",
+            "en": "At 8:50 Lisa is still working at home (until 9)."
+          },
+          {
+            "zh": "注意事项写着周六、周日没有②号车（9:20）。",
+            "en": "The note says bus ② (9:20) doesn't run on weekends."
+          },
+          null,
+          {
+            "zh": "9:45的车10:10才到动物园，比十点见面晚了。",
+            "en": "The 9:45 bus arrives at 10:10 — too late for the ten o'clock meeting."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-405",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "やまださんは 四十さいです。水曜日に、八さいの むすめと 十五さいの むすこと 三人で えいがを 見に 行きます。",
+    "passage": "ひかりえいがかん　チケットの ねだん\n| | 月・火・木・金・土・日 | 水曜日 |\n| 大人 | 1,800円 | 1,200円 |\n| 中学生・高校生 | 1,200円 | 1,000円 |\n| 子ども（5〜12さい） | 900円 | 900円 |\n＊4さいまでは お金は いりません。",
+    "kj": "ひかり映画館　チケットの値段\n| | 月・火・木・金・土・日 | 水曜日 |\n| 大人 | 1,800円 | 1,200円 |\n| 中学生・高校生 | 1,200円 | 1,000円 |\n| 子ども（5〜12歳） | 900円 | 900円 |\n＊4歳まではお金はいりません。",
+    "tr": {
+      "zh": "光电影院·票价。\n周一、二、四、五、六、日：大人1800日元，初中生·高中生1200日元，儿童（5–12岁）900日元。\n周三：大人1200日元，初中生·高中生1000日元，儿童900日元。\n＊4岁以下免费。",
+      "en": "Hikari Cinema — ticket prices.\nMon, Tue, Thu–Sun: adults ¥1,800, junior/senior high students ¥1,200, children (5–12) ¥900.\nWednesday: adults ¥1,200, students ¥1,000, children ¥900.\n* Free for ages 4 and under."
+    },
+    "questions": [
+      {
+        "q": "三人で いくら はらいますか。",
+        "tr": {
+          "zh": "三个人付多少钱？",
+          "en": "How much do the three of them pay?"
+        },
+        "options": [
+          "3,100円",
+          "3,300円",
+          "3,600円",
+          "3,900円"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「中学生・高校生」；「子ども（5〜12さい）」\n推理：看「水曜日」那一列：山田先生40岁，大人1200日元；15岁的儿子是初中或高中生，1000日元；8岁的女儿在5〜12岁之间，900日元。1200＋1000＋900＝3100日元。",
+          "en": "Evidence: 「中学生・高校生」; 「子ども（5〜12さい）」\nReasoning: Use the 「水曜日」 column: Mr. Yamada, 40, pays the adult 1,200 yen; the 15-year-old son is a junior high or high school student, 1,000 yen; the 8-year-old daughter falls in 5–12, 900 yen. 1,200 + 1,000 + 900 = 3,100 yen."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "3300日元是把儿子算成了平日的学生价1200日元，星期三是1000日元。",
+            "en": "¥3,300 charges the son the normal-day student price of ¥1,200; on Wednesday it's ¥1,000."
+          },
+          {
+            "zh": "3600日元是三个人都按星期三大人价1200日元算了，孩子们更便宜。",
+            "en": "¥3,600 charges all three the Wednesday adult price; the children pay less."
+          },
+          {
+            "zh": "3900日元是平日的价钱（1800+1200+900），他们星期三去。",
+            "en": "¥3,900 is the normal-day total (1,800+1,200+900); they go on Wednesday."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-406",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "チンさんは アパートに すんで います。今週 もえる ごみを 出したいです。でも、日曜日の よるから 火曜日の よるまで りょこうに 行きます。",
+    "passage": "ごみを 出す 日\n| 曜日 | 出す もの |\n| 月・木 | もえる ごみ |\n| 火 | びん・かん |\n| 水 | 古い かみ・本・ざっし |\n| 金 | プラスチック |\n＊ごみは あさ 八時の 前に 出して ください。\n＊今週の 木曜日は 休みの 日ですから、もえる ごみは 金曜日に 出して ください。",
+    "kj": "ごみを出す日\n| 曜日 | 出すもの |\n| 月・木 | 燃えるごみ |\n| 火 | 瓶・缶 |\n| 水 | 古い紙・本・雑誌 |\n| 金 | プラスチック |\n＊ごみは朝八時の前に出してください。\n＊今週の木曜日は休みの日ですから、燃えるごみは金曜日に出してください。",
+    "tr": {
+      "zh": "倒垃圾的日子。\n周一、周四：可燃垃圾。\n周二：瓶子、罐子。\n周三：旧纸、书、杂志。\n周五：塑料。\n＊请在早上八点前把垃圾拿出去。\n＊本周四是节假日，可燃垃圾请在周五拿出去。",
+      "en": "Rubbish collection days.\nMon & Thu: burnable rubbish.\nTue: bottles and cans.\nWed: old paper, books, magazines.\nFri: plastic.\n* Put rubbish out before 8 a.m.\n* This Thursday is a holiday, so put burnable rubbish out on Friday."
+    },
+    "questions": [
+      {
+        "q": "チンさんは 今週 何曜日に もえる ごみを 出しますか。",
+        "tr": {
+          "zh": "陈先生这周星期几倒可燃垃圾？",
+          "en": "On which day this week will Mr Chin put out the burnable rubbish?"
+        },
+        "options": [
+          "月曜日",
+          "水曜日",
+          "木曜日",
+          "金曜日"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「今週の 木曜日は 休みの 日ですから、もえる ごみは 金曜日に 出して ください」\n推理：可燃垃圾平时是「月・木」。星期一陈先生在旅行（星期日晚上到星期二晚上）；这周四是节假日，注意事项说改到星期五。所以是星期五。",
+          "en": "Evidence: 「今週の 木曜日は 休みの 日ですから、もえる ごみは 金曜日に 出して ください」\nReasoning: Burnable rubbish normally goes out on 「月・木」. On Monday Chin is away (Sunday night to Tuesday night); this Thursday is a holiday, and the note moves it to Friday. So Friday."
+        },
+        "wrong": [
+          {
+            "zh": "周一是可燃垃圾日，但陈先生周日晚上到周二晚上都在旅行。",
+            "en": "Monday is a burnable day, but Chin is away from Sunday night to Tuesday night."
+          },
+          {
+            "zh": "周三收的是旧纸、书和杂志，不收可燃垃圾。",
+            "en": "Wednesday is for old paper, books and magazines, not burnable rubbish."
+          },
+          {
+            "zh": "本周四是节假日，注意事项说可燃垃圾改到周五。",
+            "en": "This Thursday is a holiday; the note moves burnable rubbish to Friday."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-407",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "リーさんは 二十さいの 大学生です。土曜日の 午後 四時から 二時間ぐらい プールで およぎたいです。",
+    "passage": "まちの プール\n| | 月〜金 | 土・日 | 大人 | 学生 |\n| ひがしプール | 9:00〜21:00 | 9:00〜17:00 | 400円 | 300円 |\n| 駅前プール | 10:00〜22:00 | 10:00〜20:00 | 600円 | 500円 |\n| みどりプール | 9:00〜20:00 | 9:00〜19:00 | 500円 | 500円 |\n| 川の プール | 12:00〜21:00 | 休み | 300円 | 200円 |\n＊みどりプールは 毎週 土曜日の 午後、子どもの クラスが ありますから、大人は 入る ことが できません。",
+    "kj": "町のプール\n| | 月〜金 | 土・日 | 大人 | 学生 |\n| ひがしプール | 9:00〜21:00 | 9:00〜17:00 | 400円 | 300円 |\n| 駅前プール | 10:00〜22:00 | 10:00〜20:00 | 600円 | 500円 |\n| みどりプール | 9:00〜20:00 | 9:00〜19:00 | 500円 | 500円 |\n| 川のプール | 12:00〜21:00 | 休み | 300円 | 200円 |\n＊みどりプールは毎週土曜日の午後、子どものクラスがありますから、大人は入ることができません。",
+    "tr": {
+      "zh": "镇上的游泳池\n东泳池：周一至周五 9:00–21:00，周六日 9:00–17:00；大人400日元，学生300日元。\n站前泳池：周一至周五 10:00–22:00，周六日 10:00–20:00；大人600日元，学生500日元。\n绿泳池：周一至周五 9:00–20:00，周六日 9:00–19:00；大人500日元，学生500日元。\n河边泳池：周一至周五 12:00–21:00，周六日休息；大人300日元，学生200日元。\n＊绿泳池每周六下午有儿童课，大人不能进入。",
+      "en": "Pools in town\nHigashi Pool: Mon–Fri 9:00–21:00, Sat–Sun 9:00–17:00; adults ¥400, students ¥300.\nEkimae Pool: Mon–Fri 10:00–22:00, Sat–Sun 10:00–20:00; adults ¥600, students ¥500.\nMidori Pool: Mon–Fri 9:00–20:00, Sat–Sun 9:00–19:00; adults ¥500, students ¥500.\nRiver Pool: Mon–Fri 12:00–21:00, closed Sat–Sun; adults ¥300, students ¥200.\n* Midori Pool has children's classes every Saturday afternoon, so adults can't use it then."
+    },
+    "questions": [
+      {
+        "q": "リーさんは どの プールへ 行きますか。",
+        "tr": {
+          "zh": "李同学去哪个游泳池？",
+          "en": "Which pool will Lee go to?"
+        },
+        "options": ["みどりプール", "ひがしプール", "駅前プール", "川の プール"],
+        "answer": 2,
+        "why": {
+          "zh": "依据：站前泳池周六日「10:00〜20:00」；「みどりプールは 毎週 土曜日の 午後…大人は 入る ことが できません」\n推理：李同学要星期六下午四点起游两个小时，到六点左右。东泳池周末17:00关门，河边泳池周末休息，绿泳池周六下午大人不能进，只有站前泳池开到20:00。",
+          "en": "Evidence: Ekimae Pool is open 「10:00〜20:00」 at weekends; 「みどりプールは 毎週 土曜日の 午後…大人は 入る ことが できません」\nReasoning: Lee wants to swim Saturday from 4 to about 6 p.m. Higashi closes at 17:00 at weekends, River Pool is closed at weekends, and adults can't use Midori on Saturday afternoons. Only Ekimae, open to 20:00, works."
+        },
+        "wrong": [
+          { "zh": "绿泳池周六开到19:00，但周六下午有儿童课，「大人は 入る ことが できません」。", "en": "Midori is open to 19:00 on Saturday, but on Saturday afternoons 「大人は 入る ことが できません」." },
+          { "zh": "东泳池周六日只开到17:00，四点开始游不了两个小时。", "en": "Higashi closes at 17:00 at weekends — no two hours from 4 p.m." },
+          null,
+          { "zh": "河边泳池周六日「休み」。", "en": "River Pool is 「休み」 at weekends." }
+        ]
+      },
+      {
+        "q": "リーさんは いくら はらいますか。",
+        "tr": {
+          "zh": "李同学付多少钱？",
+          "en": "How much will Lee pay?"
+        },
+        "options": ["300円", "600円", "500円", "400円"],
+        "answer": 2,
+        "why": {
+          "zh": "依据：站前泳池「600円 | 500円」（大人｜学生）\n推理：李同学去站前泳池，他是大学生，按学生价付500日元。",
+          "en": "Evidence: Ekimae Pool: 「600円 | 500円」 (adult | student)\nReasoning: Lee goes to Ekimae Pool and is a university student, so he pays the student price, ¥500."
+        },
+        "wrong": [
+          { "zh": "300日元是东泳池的学生价，李同学去的是站前泳池。", "en": "¥300 is Higashi's student price; Lee goes to Ekimae." },
+          { "zh": "600日元是站前泳池的大人价，李同学是学生。", "en": "¥600 is Ekimae's adult price; Lee is a student." },
+          null,
+          { "zh": "400日元是东泳池的大人价，泳池和身份都不对。", "en": "¥400 is Higashi's adult price — wrong pool and wrong rate." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-408",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "マリさんは あしたの ばん、うちで 友だち 六人と パーティーを します。みんなで 食べる ケーキを 一つ 買いたいです。マリさんは チョコレートが すきじゃ ありません。三千円までの ケーキが いいです。",
+    "passage": "ケーキの みせ　ポム\n| ケーキ | 何人で 食べますか | ねだん |\n| いちごケーキ | 4〜5人 | 2,500円 |\n| チョコレートケーキ | 6〜8人 | 2,800円 |\n| チーズケーキ | 6〜8人 | 2,900円 |\n| フルーツケーキ | 8〜10人 | 3,500円 |\n＊いちごケーキは 大きい ケーキ（8〜10人）も あります。3,200円です。\n＊前の 日の 午後 五時までに 電話して ください。",
+    "kj": "ケーキの店　ポム\n| ケーキ | 何人で食べますか | 値段 |\n| いちごケーキ | 4〜5人 | 2,500円 |\n| チョコレートケーキ | 6〜8人 | 2,800円 |\n| チーズケーキ | 6〜8人 | 2,900円 |\n| フルーツケーキ | 8〜10人 | 3,500円 |\n＊いちごケーキは大きいケーキ（8〜10人）もあります。3,200円です。\n＊前の日の午後五時までに電話してください。",
+    "tr": {
+      "zh": "蛋糕店 Pomme\n草莓蛋糕：4–5人份，2,500日元。\n巧克力蛋糕：6–8人份，2,800日元。\n芝士蛋糕：6–8人份，2,900日元。\n水果蛋糕：8–10人份，3,500日元。\n＊草莓蛋糕也有大号（8–10人份），3,200日元。\n＊请在前一天下午五点之前打电话预订。",
+      "en": "Cake shop Pomme\nStrawberry cake: serves 4–5, ¥2,500.\nChocolate cake: serves 6–8, ¥2,800.\nCheesecake: serves 6–8, ¥2,900.\nFruit cake: serves 8–10, ¥3,500.\n* The strawberry cake also comes in a large size (serves 8–10) for ¥3,200.\n* Please phone by 5 p.m. the day before."
+    },
+    "questions": [
+      {
+        "q": "マリさんは どの ケーキを 買いますか。",
+        "tr": {
+          "zh": "真理买哪个蛋糕？",
+          "en": "Which cake will Mari buy?"
+        },
+        "options": ["チーズケーキ", "いちごケーキ", "チョコレートケーキ", "フルーツケーキ"],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「チーズケーキ | 6〜8人 | 2,900円」\n推理：朋友六人加上玛丽自己，一共七个人。不要巧克力、三千日元以内、够七个人吃的，只有芝士蛋糕。\n容易错：草莓蛋糕普通的只够4–5人，大号的要3,200日元，超过三千。",
+          "en": "Evidence: 「チーズケーキ | 6〜8人 | 2,900円」\nReasoning: Six friends plus Mari makes seven. No chocolate, ¥3,000 or less, enough for seven: only the cheesecake.\nTrap: The regular strawberry cake serves only 4–5, and the large one is ¥3,200 — over budget."
+        },
+        "wrong": [
+          null,
+          { "zh": "普通草莓蛋糕只够4–5人；够吃的大号要3,200日元，超过三千日元。", "en": "The regular strawberry cake serves 4–5; the large one is ¥3,200, over ¥3,000." },
+          { "zh": "人数和价钱都合适，但玛丽「チョコレートが すきじゃ ありません」。", "en": "Size and price fit, but Mari 「チョコレートが すきじゃ ありません」." },
+          { "zh": "水果蛋糕3,500日元，超过三千日元。", "en": "The fruit cake is ¥3,500 — over ¥3,000." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-409",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "キムさんは かんじを べんきょうしたいです。キムさんは 月曜日から 金曜日まで、午前 九時から 午後 五時まで 会社で はたらいて います。日曜日は 一日中 アルバイトが あります。",
+    "passage": "あおば町の 日本語きょうしつ\n| きょうしつ | 曜日 | 時間 | べんきょうする こと |\n| A | 火 | 10:00〜12:00 | かんじ |\n| B | 木 | 19:00〜20:30 | かんじ |\n| C | 土 | 10:00〜11:30 | かいわ |\n| D | 日 | 14:00〜16:00 | かんじ |\n＊お金は いりません。\n＊はじめて 来る 人は、前の 日までに 電話して ください。",
+    "kj": "あおば町の日本語教室\n| 教室 | 曜日 | 時間 | 勉強すること |\n| A | 火 | 10:00〜12:00 | 漢字 |\n| B | 木 | 19:00〜20:30 | 漢字 |\n| C | 土 | 10:00〜11:30 | 会話 |\n| D | 日 | 14:00〜16:00 | 漢字 |\n＊お金はいりません。\n＊初めて来る人は、前の日までに電話してください。",
+    "tr": {
+      "zh": "青叶町日语教室\nA：周二 10:00–12:00，学汉字。\nB：周四 19:00–20:30，学汉字。\nC：周六 10:00–11:30，学会话。\nD：周日 14:00–16:00，学汉字。\n＊免费。\n＊第一次来的人请在前一天之前打电话。",
+      "en": "Aoba Town Japanese classes\nA: Tue 10:00–12:00, kanji.\nB: Thu 19:00–20:30, kanji.\nC: Sat 10:00–11:30, conversation.\nD: Sun 14:00–16:00, kanji.\n* Free of charge.\n* First-timers, please phone by the day before."
+    },
+    "questions": [
+      {
+        "q": "キムさんは どの きょうしつに 行きますか。",
+        "tr": {
+          "zh": "金先生去哪个教室？",
+          "en": "Which class will Mr Kim go to?"
+        },
+        "options": ["B", "A", "C", "D"],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「B | 木 | 19:00〜20:30 | かんじ」\n推理：金先生要学汉字，平日九点到五点上班，星期日整天打工。学汉字的A在星期二上午，D在星期日，都去不了；C在星期六但学的是会话。只有星期四晚上七点的B可以。",
+          "en": "Evidence: 「B | 木 | 19:00〜20:30 | かんじ」\nReasoning: Kim wants kanji, works 9 to 5 on weekdays and has a job all day Sunday. Kanji class A is Tuesday morning and D is Sunday, both impossible; C is Saturday but is conversation. Only B, Thursday at 7 p.m., works."
+        },
+        "wrong": [
+          null,
+          { "zh": "A是星期二上午10点，金先生那时在公司上班。", "en": "A is Tuesday at 10 a.m., when Kim is at work." },
+          { "zh": "C是星期六，时间可以，但学的是「かいわ」，不是汉字。", "en": "C is on Saturday, which fits, but it's 「かいわ」, not kanji." },
+          { "zh": "D是星期日，金先生「日曜日は 一日中 アルバイトが あります」。", "en": "D is on Sunday, and 「日曜日は 一日中 アルバイトが あります」." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-410",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "ソンさんは 日曜日に ふつうの じてんしゃを かりて、午前 十時から 午後 三時まで 町を 見たいです。",
+    "passage": "じてんしゃ かします　駅前 サイクル\n| | 1時間 | 1日（9:00〜18:00） |\n| ふつうの じてんしゃ | 300円 | 1,200円 |\n| でんきの じてんしゃ | 500円 | 2,000円 |\n| 子どもの じてんしゃ | 200円 | 800円 |\n＊土曜日と 日曜日は「1日」は ありません。1時間で かして います。\n＊じてんしゃを かりる とき、お金を はらって ください。",
+    "kj": "自転車貸します　駅前サイクル\n| | 1時間 | 1日（9:00〜18:00） |\n| 普通の自転車 | 300円 | 1,200円 |\n| 電気の自転車 | 500円 | 2,000円 |\n| 子どもの自転車 | 200円 | 800円 |\n＊土曜日と日曜日は「1日」はありません。1時間で貸しています。\n＊自転車を借りる時、お金を払ってください。",
+    "tr": {
+      "zh": "自行车出租　站前单车\n普通自行车：1小时300日元，1天（9:00–18:00）1,200日元。\n电动自行车：1小时500日元，1天2,000日元。\n儿童自行车：1小时200日元，1天800日元。\n＊星期六和星期日没有“1天”的价格，按小时出租。\n＊借车时请付钱。",
+      "en": "Bikes for hire — Ekimae Cycle\nStandard bike: ¥300 per hour, ¥1,200 per day (9:00–18:00).\nElectric bike: ¥500 per hour, ¥2,000 per day.\nChildren's bike: ¥200 per hour, ¥800 per day.\n* No day rate on Saturdays and Sundays; bikes are hired by the hour.\n* Please pay when you hire the bike."
+    },
+    "questions": [
+      {
+        "q": "ソンさんは いくら はらいますか。",
+        "tr": {
+          "zh": "孙先生付多少钱？",
+          "en": "How much will Mr Son pay?"
+        },
+        "options": ["1,200円", "1,500円", "1,800円", "2,500円"],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「土曜日と 日曜日は「1日」は ありません。1時間で かして います」\n推理：上午十点到下午三点是五个小时。星期日不能按天租，只能按小时：普通自行车300日元×5＝1,500日元。\n容易错：1,200日元是一天的价格，星期日没有。",
+          "en": "Evidence: 「土曜日と 日曜日は「1日」は ありません。1時間で かして います」\nReasoning: 10 a.m. to 3 p.m. is five hours. There's no day rate on Sunday, so it's hourly: ¥300 × 5 = ¥1,500 for a standard bike.\nTrap: ¥1,200 is the day rate, which isn't offered on Sundays."
+        },
+        "wrong": [
+          { "zh": "1,200日元是“1天”的价格，但「日曜日は「1日」は ありません」。", "en": "¥1,200 is the day rate, but on Sundays 「「1日」は ありません」." },
+          null,
+          { "zh": "这是按六个小时算的；十点到三点是五个小时。", "en": "That counts six hours; 10 to 3 is five." },
+          { "zh": "这是电动自行车的价格（500日元×5），孙先生借的是普通自行车。", "en": "That's the electric-bike price (¥500 × 5); Son hires a standard bike." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-dk-411",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "田中さんは 十一月の 土曜日に、おくさんと 二人で りょかんに とまりたいです。へやで ばんごはんを 食べたいです。へやに おふろが ほしいです。",
+    "passage": "やまびこ りょかん　へやの あんない\n| へや | へやの おふろ | ばんごはん | 一人の ねだん |\n| うめ | あります | へやで | 12,000円 |\n| さくら | ありません | へやで | 9,000円 |\n| もみじ | あります | 一かいの レストランで | 10,000円 |\n| ふじ | あります | へやで | 15,000円 |\n＊土曜日は 一人 2,000円 高く なります。\n＊十一月の 土曜日は、うめの へやは もう ありません。",
+    "kj": "やまびこ旅館　部屋の案内\n| 部屋 | 部屋のお風呂 | 晩ご飯 | 一人の値段 |\n| うめ | あります | 部屋で | 12,000円 |\n| さくら | ありません | 部屋で | 9,000円 |\n| もみじ | あります | 一階のレストランで | 10,000円 |\n| ふじ | あります | 部屋で | 15,000円 |\n＊土曜日は一人2,000円高くなります。\n＊十一月の土曜日は、うめの部屋はもうありません。",
+    "tr": {
+      "zh": "山彦旅馆　房间介绍\n梅：房间里有浴室，晚饭在房间吃，每人12,000日元。\n樱：房间里没有浴室，晚饭在房间吃，每人9,000日元。\n红叶：房间里有浴室，晚饭在一楼餐厅吃，每人10,000日元。\n富士：房间里有浴室，晚饭在房间吃，每人15,000日元。\n＊星期六每人贵2,000日元。\n＊十一月的星期六，梅房间已经没有了。",
+      "en": "Yamabiko Inn — rooms\nUme: private bath; dinner in the room; ¥12,000 per person.\nSakura: no private bath; dinner in the room; ¥9,000 per person.\nMomiji: private bath; dinner in the first-floor restaurant; ¥10,000 per person.\nFuji: private bath; dinner in the room; ¥15,000 per person.\n* Saturdays cost ¥2,000 more per person.\n* Ume rooms are already gone for the Saturdays in November."
+    },
+    "questions": [
+      {
+        "q": "田中さんは どの へやに とまりますか。",
+        "tr": {
+          "zh": "田中先生住哪个房间？",
+          "en": "Which room will Mr Tanaka stay in?"
+        },
+        "options": ["ふじ", "うめ", "さくら", "もみじ"],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「十一月の 土曜日は、うめの へやは もう ありません」；「ふじ | あります | へやで」\n推理：要房间里有浴室、在房间吃晚饭。梅符合，但十一月星期六已经没有了；樱没有浴室；红叶在餐厅吃饭。剩下富士。",
+          "en": "Evidence: 「十一月の 土曜日は、うめの へやは もう ありません」; 「ふじ | あります | へやで」\nReasoning: He wants a private bath and dinner in the room. Ume fits but is gone for November Saturdays; Sakura has no bath; Momiji serves dinner in the restaurant. That leaves Fuji."
+        },
+        "wrong": [
+          null,
+          { "zh": "梅的条件都符合，但「十一月の 土曜日は、うめの へやは もう ありません」。", "en": "Ume fits, but 「十一月の 土曜日は、うめの へやは もう ありません」." },
+          { "zh": "樱房间「へやの おふろ」是「ありません」。", "en": "Sakura's 「へやの おふろ」 is 「ありません」." },
+          { "zh": "红叶的晚饭在「一かいの レストランで」，不是在房间。", "en": "At Momiji dinner is 「一かいの レストランで」, not in the room." }
+        ]
+      },
+      {
+        "q": "田中さんは 二人で いくら はらいますか。",
+        "tr": {
+          "zh": "田中先生两个人付多少钱？",
+          "en": "How much will Mr Tanaka pay for the two of them?"
+        },
+        "options": ["34,000円", "30,000円", "32,000円", "17,000円"],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「ふじ…15,000円」；「土曜日は 一人 2,000円 高く なります」\n推理：富士每人15,000日元，星期六每人加2,000日元，是17,000日元。两个人：17,000×2＝34,000日元。",
+          "en": "Evidence: 「ふじ…15,000円」; 「土曜日は 一人 2,000円 高く なります」\nReasoning: Fuji is ¥15,000 per person, plus ¥2,000 each on Saturday = ¥17,000. For two: ¥17,000 × 2 = ¥34,000."
+        },
+        "wrong": [
+          null,
+          { "zh": "30,000日元没有加星期六的2,000日元。", "en": "¥30,000 leaves out the Saturday ¥2,000." },
+          { "zh": "星期六是「一人」加2,000日元，两个人要加4,000日元，不是2,000日元。", "en": "The Saturday extra is per person (「一人」), so ¥4,000 for two, not ¥2,000." },
+          { "zh": "17,000日元只是一个人的钱，要住的是两个人。", "en": "¥17,000 is for one person; two are staying." }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "character": "上",
+  "level": "n5",
+  "lesson": 7,
+  "meanings": {
+    "es": ["arriba", "encima", "subir"],
+    "en": ["above, up", "on top", "to go up"]
+  },
+  "onyomi": ["ジョウ"],
+  "kunyomi": ["うえ", "あ.げる", "あ.がる", "のぼ.る"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "上[うえ]",
+      "meaning": {
+        "es": "encima",
+        "en": "on top"
+      }
+    },
+    {
+      "word": "上手[じょうず]",
+      "meaning": {
+        "es": "hábil",
+        "en": "skilful"
+      }
+    },
+    {
+      "word": "上着[うわぎ]",
+      "meaning": {
+        "es": "chaqueta",
+        "en": "jacket"
+      }
+    },
+    {
+      "word": "上[あ]がる",
+      "meaning": {
+        "es": "subir, elevarse",
+        "en": "to go up, to rise"
+      }
+    },
+    {
+      "word": "上[のぼ]る",
+      "meaning": {
+        "es": "subir (escaleras)",
+        "en": "to go up (stairs)"
+      }
+    },
+    {
+      "word": "屋上[おくじょう]",
+      "meaning": {
+        "es": "azotea",
+        "en": "rooftop"
+      }
+    },
+    {
+      "word": "以上[いじょう]",
+      "meaning": {
+        "es": "más de",
+        "en": "more than"
+      }
+    }
+  ],
+  "similar": ["土"]
+}

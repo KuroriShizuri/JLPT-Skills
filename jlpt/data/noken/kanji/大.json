@@ -1,0 +1,57 @@
+{
+  "character": "大",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["grande", "universidad"],
+    "en": ["big", "university"]
+  },
+  "onyomi": ["ダイ", "タイ"],
+  "kunyomi": ["おお.きい"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "大[おお]きい",
+      "meaning": {
+        "es": "grande",
+        "en": "big"
+      }
+    },
+    {
+      "word": "大学[だいがく]",
+      "meaning": {
+        "es": "universidad",
+        "en": "university"
+      }
+    },
+    {
+      "word": "大切[たいせつ]",
+      "meaning": {
+        "es": "importante",
+        "en": "important"
+      }
+    },
+    {
+      "word": "大型[おおがた]",
+      "meaning": {
+        "es": "de gran tamaño",
+        "en": "large-sized"
+      }
+    },
+    {
+      "word": "大事[だいじ]",
+      "meaning": {
+        "es": "importante",
+        "en": "important"
+      }
+    },
+    {
+      "word": "大会[たいかい]",
+      "meaning": {
+        "es": "reunión, congreso",
+        "en": "meeting, convention"
+      }
+    }
+  ],
+  "similar": ["太"]
+}

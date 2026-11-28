@@ -1,0 +1,57 @@
+{
+  "character": "今",
+  "level": "n5",
+  "lesson": 4,
+  "meanings": {
+    "es": ["ahora"],
+    "en": ["now"]
+  },
+  "onyomi": ["コン", "キン"],
+  "kunyomi": ["いま"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "今[いま]",
+      "meaning": {
+        "es": "ahora",
+        "en": "now"
+      }
+    },
+    {
+      "word": "今日[きょう]",
+      "meaning": {
+        "es": "hoy",
+        "en": "today"
+      }
+    },
+    {
+      "word": "今月[こんげつ]",
+      "meaning": {
+        "es": "este mes",
+        "en": "this month"
+      }
+    },
+    {
+      "word": "今頃[いまごろ]",
+      "meaning": {
+        "es": "en estos momentos",
+        "en": "at the moment"
+      }
+    },
+    {
+      "word": "今週[こんしゅう]",
+      "meaning": {
+        "es": "esta semana",
+        "en": "this week"
+      }
+    },
+    {
+      "word": "今回[こんかい]",
+      "meaning": {
+        "es": "esta vez",
+        "en": "this time"
+      }
+    }
+  ],
+  "similar": ["会", "分"]
+}

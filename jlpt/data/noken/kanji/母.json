@@ -1,0 +1,56 @@
+{
+  "character": "母",
+  "level": "n5",
+  "lesson": 7,
+  "meanings": {
+    "es": ["madre"],
+    "en": ["mother"]
+  },
+  "onyomi": ["ボ"],
+  "kunyomi": ["はは"],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "母[はは]",
+      "meaning": {
+        "es": "mi madre",
+        "en": "my mother"
+      }
+    },
+    {
+      "word": "お 母[かあ]さん",
+      "meaning": {
+        "es": "su madre",
+        "en": "his/her mother"
+      }
+    },
+    {
+      "word": "母[はは]の 日[ひ]",
+      "meaning": {
+        "es": "Día de la Madre",
+        "en": "Mother's Day"
+      }
+    },
+    {
+      "word": "母親[ははおや]",
+      "meaning": {
+        "es": "madre",
+        "en": "mother"
+      }
+    },
+    {
+      "word": "祖母[そぼ]",
+      "meaning": {
+        "es": "abuela",
+        "en": "grandmother"
+      }
+    },
+    {
+      "word": "母国[ぼこく]",
+      "meaning": {
+        "es": "país natal",
+        "en": "home country"
+      }
+    }
+  ]
+}

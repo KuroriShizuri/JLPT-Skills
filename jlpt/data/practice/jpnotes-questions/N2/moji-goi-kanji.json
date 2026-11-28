@@ -1,0 +1,3254 @@
+[
+  {
+    "id": "n2-mg-291",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "長い時間同じ姿勢で座っていると、<<背骨>>に負担がかかる。",
+    "options": [
+      "せぼね",
+      "せほね",
+      "はいこつ",
+      "せいこつ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "长时间保持同一个姿势坐着，会给脊柱造成负担。",
+      "en": "Sitting in the same position for a long time puts a strain on your spine."
+    },
+    "why": {
+      "zh": "训读「背（せ）」+「骨（ほね）」，连在一起浊化成「せぼね」。",
+      "en": "Kun readings 「背」 せ + 「骨」 ほね, voiced in the compound: せぼね."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "后一个词要浊化，「ほね」变成「ぼね」。",
+        "en": "The second part is voiced: ぼね, not ほね."
+      },
+      {
+        "zh": "这个词用训读，不读音读「はいこつ」。",
+        "en": "This word uses kun readings, not the on reading はいこつ."
+      },
+      {
+        "zh": "「背」读「せ」，不是长音「せい」；「せいこつ」是「整骨」（正骨）。",
+        "en": "「背」 is せ, not せい; せいこつ is 「整骨」 (bone-setting)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-292",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "この店の野菜は、<<農薬>>をほとんど使わずに育てられている。",
+    "options": [
+      "のうやく",
+      "のやく",
+      "のうがく",
+      "のうらく"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这家店的蔬菜几乎不用农药栽培。",
+      "en": "This shop's vegetables are grown with hardly any pesticides."
+    },
+    "why": {
+      "zh": "「農（のう）」+「薬（やく）」：「のうやく」。「薬」音读「やく」，如「薬局」。",
+      "en": "「農」 is のう and 「薬」 is やく (as in 「薬局」): のうやく."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「農」是长音「のう」，不能缩短。",
+        "en": "「農」 is the long のう — don't shorten it."
+      },
+      {
+        "zh": "「のうがく」是「農学」（农学）；「薬」读「やく」。",
+        "en": "のうがく is 「農学」 (agricultural science); 「薬」 is やく."
+      },
+      {
+        "zh": "「薬」读「やく」，不是「らく」（「楽」才读らく）。",
+        "en": "「薬」 is やく; らく is 「楽」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-103",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "要らないファイルを<<削除>>した。",
+    "options": [
+      "さくじょ",
+      "しょうじょ",
+      "さくじょう",
+      "さくしょ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我删除了不需要的文件。",
+      "en": "I deleted the files I didn't need."
+    },
+    "why": {
+      "zh": "「削（さく）」+「除（じょ）」：「さくじょ」。",
+      "en": "「削」 is さく and 「除」 is じょ: さくじょ."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「削」读「さく」（训读「けずる」）；「しょうじょ」是「少女」。",
+        "en": "「削」 is さく (kun: けずる); しょうじょ is 「少女」 (girl)."
+      },
+      {
+        "zh": "「除」是短音「じょ」，没有长音。",
+        "en": "「除」 is the short じょ — no long vowel."
+      },
+      {
+        "zh": "「除」读浊音「じょ」，不是「しょ」。",
+        "en": "「除」 is voiced: じょ, not しょ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-104",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "大家さんから家賃の支払いを<<催促>>された。",
+    "options": [
+      "さいそく",
+      "さいぞく",
+      "さいしょく",
+      "せいそく"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "房东催我交房租。",
+      "en": "My landlord pressed me to pay the rent."
+    },
+    "why": {
+      "zh": "「催（さい）」+「促（そく）」：「さいそく」，都是清音。",
+      "en": "「催」 is さい and 「促」 is そく: さいそく, both unvoiced."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「促」不浊化，是「そく」。",
+        "en": "「促」 isn't voiced: そく."
+      },
+      {
+        "zh": "「促」读「そく」；「さいしょく」是「菜食」（素食）。",
+        "en": "「促」 is そく; さいしょく is 「菜食」 (vegetarian diet)."
+      },
+      {
+        "zh": "「催」读「さい」（如「開催」），不是「せい」。",
+        "en": "「催」 is さい (as in 「開催」), not せい."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-293",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "秋になると、山の木々が<<鮮やかな>>赤や黄色に変わる。",
+    "options": [
+      "あざやかな",
+      "おだやかな",
+      "さわやかな",
+      "なごやかな"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "到了秋天，山上的树木变成鲜艳的红色和黄色。",
+      "en": "In autumn the trees on the hills turn vivid reds and yellows."
+    },
+    "why": {
+      "zh": "「鮮やか（あざやか）」：鲜艳、鲜明（「鮮やかな色」）。",
+      "en": "「鮮やか」 is あざやか: vivid, bright (「鮮やかな色」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「おだやか」是「穏やか」（平稳、温和）。",
+        "en": "おだやか is 「穏やか」 (calm, gentle)."
+      },
+      {
+        "zh": "「さわやか」是「爽やか」（清爽）。",
+        "en": "さわやか is 「爽やか」 (refreshing)."
+      },
+      {
+        "zh": "「なごやか」是「和やか」（和睦、融洽）。",
+        "en": "なごやか is 「和やか」 (harmonious, friendly)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-106",
+    "rev": 2,
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "経費を<<削減>>するため、出張の回数を減らした。",
+    "options": [
+      "さくげん",
+      "しょうげん",
+      "さくけん",
+      "さっげん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "为了削减经费，减少了出差次数。",
+      "en": "To cut costs, we reduced the number of business trips."
+    },
+    "why": {
+      "zh": "「削（さく）」+「減（げん）」：「さくげん」。「経費削減」「人員削減」常一起出现。",
+      "en": "「削」 is さく and 「減」 is げん: さくげん, as in 「経費削減」 and 「人員削減」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しょうげん」是「証言」的读音；「削」读「さく」。",
+        "en": "しょうげん is 「証言」; 「削」 is さく."
+      },
+      {
+        "zh": "「減」读浊音「げん」，不读「けん」。",
+        "en": "「減」 is voiced: げん, not けん."
+      },
+      {
+        "zh": "「削減」中间没有促音，是「さく・げん」。",
+        "en": "There's no small っ in 削減: さく・げん."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-107",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "会社は組合の要求を<<拒否>>した。",
+    "options": [
+      "きょひ",
+      "きょうひ",
+      "きょび",
+      "こひ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "公司拒绝了工会的要求。",
+      "en": "The company rejected the union's demands."
+    },
+    "why": {
+      "zh": "「拒（きょ）」+「否（ひ）」：「きょひ」。",
+      "en": "「拒」 is きょ and 「否」 is ひ: きょひ."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「拒」是短音「きょ」，没有长音。",
+        "en": "「拒」 is the short きょ — no long vowel."
+      },
+      {
+        "zh": "「否」读清音「ひ」，不浊化。",
+        "en": "否 stays unvoiced: ひ, not び."
+      },
+      {
+        "zh": "「拒」是拗音「きょ」，不是「こ」。",
+        "en": "「拒」 is the contracted きょ, not こ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-108",
+    "type": "kanji",
+    "refs": [
+      "lesson69#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "大事なことなので、<<慎重>>に判断してください。",
+    "options": [
+      "しんちょう",
+      "しんじゅう",
+      "じんちょう",
+      "しんちょ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这是件大事，请慎重判断。",
+      "en": "It's important, so please decide carefully."
+    },
+    "why": {
+      "zh": "「慎（しん）」+「重（ちょう）」：「しんちょう」。「重」在这里读「ちょう」（如「貴重」）。",
+      "en": "「慎」 is しん and 「重」 is ちょう here (as in 「貴重」): しんちょう."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「重」读「じゅう」或「ちょう」，这个词里是「ちょう」。",
+        "en": "「重」 can be じゅう or ちょう; here it's ちょう."
+      },
+      {
+        "zh": "「慎」不浊化，是「しん」。",
+        "en": "「慎」 isn't voiced: しん."
+      },
+      {
+        "zh": "「重」是长音「ちょう」，不能缩短。",
+        "en": "「重」 is the long ちょう — don't shorten it."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-196",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "毎朝五時に起きるのは、正直<<辛い>>。",
+    "options": [
+      "つらい",
+      "からい",
+      "くるしい",
+      "にがい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "每天早上五点起床，说实话很痛苦。",
+      "en": "Honestly, getting up at five every morning is hard."
+    },
+    "why": {
+      "zh": "「辛い」有两个读音：「からい」（辣）和「つらい」（难受、痛苦）。早起说的是难受，读「つらい」。",
+      "en": "「辛い」 has two readings: からい (spicy) and つらい (hard, painful). Getting up early is hard, so it's つらい."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「からい」也写作「辛い」，但意思是辣、咸，不能形容早起。",
+        "en": "からい is also written 「辛い」, but it means spicy or salty — not getting up early."
+      },
+      {
+        "zh": "「くるしい」是「苦しい」，汉字不同。",
+        "en": "くるしい is 「苦しい」 — a different kanji."
+      },
+      {
+        "zh": "「にがい」是「苦い」（味道苦），汉字不同。",
+        "en": "にがい is 「苦い」 (bitter) — a different kanji."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-110",
+    "type": "kanji",
+    "refs": [
+      "lesson62#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "地域の発展に<<貢献>>したい。",
+    "options": [
+      "こうけん",
+      "こうげん",
+      "こうこん",
+      "きょうけん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我想为地区的发展做贡献。",
+      "en": "I want to contribute to the region's development."
+    },
+    "why": {
+      "zh": "「貢（こう）」+「献（けん）」：「こうけん」。",
+      "en": "「貢」 is こう and 「献」 is けん: こうけん."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「献」不浊化，是「けん」；「こうげん」是「高原」。",
+        "en": "「献」 isn't voiced: けん; こうげん is 「高原」 (plateau)."
+      },
+      {
+        "zh": "「献」在这里读「けん」；「こん」只用在「献立」等少数词里。",
+        "en": "「献」 is けん here; こん only appears in a few words like 「献立」."
+      },
+      {
+        "zh": "「貢」读「こう」，不是拗音「きょう」。",
+        "en": "「貢」 is こう, not きょう."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-111",
+    "type": "kanji",
+    "refs": [
+      "lesson63#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "新年の<<抱負>>を一人ずつ発表した。",
+    "options": [
+      "ほうふ",
+      "ほうぶ",
+      "ほふ",
+      "ぼうふ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "大家轮流发表了新年的抱负。",
+      "en": "We each announced our resolutions for the new year."
+    },
+    "why": {
+      "zh": "「抱（ほう）」+「負（ふ）」：「ほうふ」。",
+      "en": "「抱」 is ほう and 「負」 is ふ: ほうふ."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「負」不浊化，是「ふ」。",
+        "en": "「負」 isn't voiced: ふ."
+      },
+      {
+        "zh": "「抱」是长音「ほう」，不能缩短。",
+        "en": "「抱」 is the long ほう — don't shorten it."
+      },
+      {
+        "zh": "「抱」读「ほう」，不浊化成「ぼう」。",
+        "en": "抱 is ほう, unvoiced — not ぼう."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-197",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "アンケートの結果を<<分析>>して、来月の会議で報告する。",
+    "options": [
+      "ぶんせき",
+      "ふんせき",
+      "ぶんぜき",
+      "ぶんさい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "分析问卷结果，在下个月的会议上汇报。",
+      "en": "I'll analyse the survey results and report on them at next month's meeting."
+    },
+    "why": {
+      "zh": "「分（ぶん）」+「析（せき）」：「ぶんせき」。",
+      "en": "「分」 is ぶん and 「析」 is せき: ぶんせき."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「分」在这里读浊音「ぶん」；「ふん」是「〜分」（分钟）的读法。",
+        "en": "「分」 is voiced ぶん here; ふん is its reading for minutes."
+      },
+      {
+        "zh": "「析」不浊化，是「せき」。",
+        "en": "「析」 isn't voiced: せき."
+      },
+      {
+        "zh": "「析」读「せき」，不是「さい」。",
+        "en": "「析」 is せき, not さい."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-113",
+    "type": "kanji",
+    "refs": [
+      "lesson69#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "車の値段について店の人と<<交渉>>した。",
+    "options": [
+      "こうしょう",
+      "こうしゅう",
+      "こうしょ",
+      "きょうしょう"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我和店员就车价进行了交涉。",
+      "en": "I negotiated the price of the car with the dealer."
+    },
+    "why": {
+      "zh": "「交（こう）」+「渉（しょう）」：「こうしょう」。",
+      "en": "「交」 is こう and 「渉」 is しょう: こうしょう."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「渉」读「しょう」；「こうしゅう」是「公衆」或「講習」。",
+        "en": "「渉」 is しょう; こうしゅう is 「公衆」 or 「講習」."
+      },
+      {
+        "zh": "「渉」是长音「しょう」，不能缩短。",
+        "en": "「渉」 is the long しょう — don't shorten it."
+      },
+      {
+        "zh": "「交」读「こう」，不是「きょう」。",
+        "en": "「交」 is こう, not きょう."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-114",
+    "type": "kanji",
+    "refs": [
+      "lesson70#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "若いころはよく親に<<逆らった>>。",
+    "options": [
+      "さからった",
+      "はからった",
+      "さがらった",
+      "ためらった"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "年轻时经常违抗父母。",
+      "en": "When I was young I often defied my parents."
+    },
+    "why": {
+      "zh": "「逆らう（さからう）」：违抗、逆着。",
+      "en": "「逆らう」 is さからう: to go against, defy."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はからう」是「計らう」（安排）。",
+        "en": "はからう is 「計らう」 (to arrange)."
+      },
+      {
+        "zh": "第二个音是清音「か」，不是「が」。",
+        "en": "The second sound is unvoiced か, not が."
+      },
+      {
+        "zh": "「ためらう」（躊躇）是另一个词，意思是犹豫，不是「逆らう」的读音。",
+        "en": "ためらう (hesitate) is a different word, not the reading of 「逆らう」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-115",
+    "type": "kanji",
+    "refs": [
+      "lesson70#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "会議の内容が外部に<<漏れて>>しまった。",
+    "options": [
+      "もれて",
+      "ぬれて",
+      "こぼれて",
+      "たれて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "会议内容泄露到了外面。",
+      "en": "What was said in the meeting leaked out."
+    },
+    "why": {
+      "zh": "「漏れる（もれる）」：泄露、漏出。",
+      "en": "「漏れる」 is もれる: to leak."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ぬれる」是「濡れる」（淋湿）。",
+        "en": "ぬれる is 「濡れる」 (to get wet)."
+      },
+      {
+        "zh": "「こぼれる」是「零れる」（洒出），写法不同。",
+        "en": "こぼれる is 「零れる」 (to spill) — a different kanji."
+      },
+      {
+        "zh": "「たれる」是「垂れる」（垂下、滴下）。",
+        "en": "たれる is 「垂れる」 (to drip, hang down)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-116",
+    "type": "kanji",
+    "refs": [
+      "lesson71#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "彼女の作品は海外でも高く<<称賛>>された。",
+    "options": [
+      "しょうさん",
+      "しょうざん",
+      "しょさん",
+      "しょうさい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "她的作品在海外也获得了高度赞扬。",
+      "en": "Her work was highly praised abroad as well."
+    },
+    "why": {
+      "zh": "「称（しょう）」+「賛（さん）」：「しょうさん」。",
+      "en": "「称」 is しょう and 「賛」 is さん: しょうさん."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「賛」不浊化，是「さん」（如「賛成」）。",
+        "en": "「賛」 isn't voiced: さん (as in 「賛成」)."
+      },
+      {
+        "zh": "「称」是长音「しょう」，不能缩短。",
+        "en": "「称」 is the long しょう — don't shorten it."
+      },
+      {
+        "zh": "「賛」读「さん」；「しょうさい」是「詳細」（详细）。",
+        "en": "「賛」 is さん; しょうさい is 「詳細」 (details)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-117",
+    "type": "kanji",
+    "refs": [
+      "lesson72#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "同じ<<過ち>>を二度と繰り返さない。",
+    "options": [
+      "あやまち",
+      "すぎち",
+      "あやみち",
+      "かち"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "同样的错误不会再犯第二次。",
+      "en": "I won't make the same mistake again."
+    },
+    "why": {
+      "zh": "「過ち（あやまち）」：过错。送假名「ち」就是读音的最后一个音。\n辨析：「誤り（あやまり）」也是错误：「過ち」偏指行为、道德上的过失（「過ちを犯す」），「誤り」指答案、判断上的错误（「計算の誤り」）。",
+      "en": "「過ち」 is あやまち (a mistake); the okurigana ち is its last sound.\nContrast: 「誤り」 (あやまり) also means a mistake: 「過ち」 is a wrong act or moral lapse (「過ちを犯す」); 「誤り」 is an error in an answer or judgement (「計算の誤り」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「すぎ」是「過ぎる」的读音；名词「過ち」读「あやまち」。",
+        "en": "すぎ is the reading in 「過ぎる」; the noun 「過ち」 is あやまち."
+      },
+      {
+        "zh": "「過」读「あやま」，不是「あやみ」。",
+        "en": "「過」 is read あやま, not あやみ."
+      },
+      {
+        "zh": "「か」是「過」的音读（如「過去」），这里是训读。",
+        "en": "か is the on reading (as in 「過去」); this word uses the kun reading."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-119",
+    "type": "kanji",
+    "refs": [
+      "lesson73#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<仮説>>を立てて、実験で確かめる。",
+    "options": [
+      "かせつ",
+      "けせつ",
+      "かぜつ",
+      "かいせつ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "先提出假说，再用实验验证。",
+      "en": "You form a hypothesis and test it by experiment."
+    },
+    "why": {
+      "zh": "「仮（か）」+「説（せつ）」：「かせつ」。",
+      "en": "「仮」 is か and 「説」 is せつ: かせつ."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「仮」读「け」只在「仮病（けびょう）」等少数词里。",
+        "en": "「仮」 is け only in a few words like 「仮病」."
+      },
+      {
+        "zh": "「説」不浊化，是「せつ」。",
+        "en": "「説」 isn't voiced: せつ."
+      },
+      {
+        "zh": "「かいせつ」是「解説」的读音；「仮説」没有「い」。",
+        "en": "かいせつ is 「解説」; 「仮説」 has no い."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-198",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "彼女はオリンピックで水泳の三つの<<競技>>に出場する。",
+    "options": [
+      "きょうぎ",
+      "きょうき",
+      "けいぎ",
+      "きょぎ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "她将在奥运会上参加三个游泳项目。",
+      "en": "She'll compete in three swimming events at the Olympics."
+    },
+    "why": {
+      "zh": "「競（きょう）」+「技（ぎ）」：「きょうぎ」。「技」读「ぎ」，如「演技」「技術」。",
+      "en": "「競」 is きょう and 「技」 is ぎ (as in 「演技」, 「技術」): きょうぎ."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「技」是浊音「ぎ」；「きょうき」是「狂気」等别的词。",
+        "en": "「技」 is voiced ぎ; きょうき is a different word (「狂気」)."
+      },
+      {
+        "zh": "「競」在「競馬（けいば）」里读「けい」，但「競技」读「きょう」。",
+        "en": "「競」 is けい in 「競馬」, but きょう in 「競技」."
+      },
+      {
+        "zh": "「競」是长音「きょう」；「きょぎ」是「虚偽」（虚假）。",
+        "en": "「競」 is the long きょう; きょぎ is 「虚偽」 (falsehood)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-121",
+    "type": "kanji",
+    "refs": [
+      "lesson74#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "<<天候>>によっては、試合が中止になることもある。",
+    "options": [
+      "てんこう",
+      "てんご",
+      "でんこう",
+      "てんそう"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "根据天气情况，比赛也有可能取消。",
+      "en": "Depending on the weather, the match may be called off."
+    },
+    "why": {
+      "zh": "「天（てん）」+「候（こう）」：「てんこう」。",
+      "en": "「天」 is てん and 「候」 is こう: てんこう."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「候」读清音、长音的「こう」，不是「ご」。",
+        "en": "「候」 is こう: unvoiced and long, not ご."
+      },
+      {
+        "zh": "「天」不浊化，是「てん」。",
+        "en": "「天」 isn't voiced: てん."
+      },
+      {
+        "zh": "「候」读「こう」（如「気候」），不是「そう」。",
+        "en": "「候」 is こう (as in 「気候」), not そう."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-199",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "けがをしたところを、水で洗ってから<<消毒>>した。",
+    "options": [
+      "しょうどく",
+      "しょうとく",
+      "しょどく",
+      "しょうどう"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "把受伤的地方用水冲洗后消了毒。",
+      "en": "I washed the cut with water and then disinfected it."
+    },
+    "why": {
+      "zh": "「消（しょう）」+「毒（どく）」：「しょうどく」。「毒」读浊音「どく」。",
+      "en": "「消」 is しょう and 「毒」 is どく: しょうどく."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「毒」是浊音「どく」，不是「とく」。",
+        "en": "「毒」 is voiced どく, not とく."
+      },
+      {
+        "zh": "「消」是长音「しょう」，不能缩短。",
+        "en": "「消」 is the long しょう — don't shorten it."
+      },
+      {
+        "zh": "「毒」读「どく」；「しょうどう」是「衝動」（冲动）。",
+        "en": "「毒」 is どく; しょうどう is 「衝動」 (impulse)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-287",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "時間はかかっても<<構わない>>ので、丁寧に作業してください。",
+    "options": [
+      "かまわない",
+      "かばわない",
+      "かなわない",
+      "かよわない"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "花点时间也没关系，请仔细作业。",
+      "en": "It doesn't matter if it takes time — please work carefully."
+    },
+    "why": {
+      "zh": "「構う（かまう）」：在意、介意；「〜ても構わない」＝……也没关系。",
+      "en": "「構う」 is かまう: to mind; 「〜ても構わない」 means it's fine even if ~."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「かばう」是「庇う」（袒护）。",
+        "en": "かばう is 「庇う」 (to protect, cover for)."
+      },
+      {
+        "zh": "「かなう」是「叶う」「敵う」（实现、比得上）。",
+        "en": "かなう is 「叶う」 / 「敵う」 (to come true; to match)."
+      },
+      {
+        "zh": "「かよう」是「通う」（往来、上学）。",
+        "en": "かよう is 「通う」 (to go regularly, commute)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-288",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "地震で家の<<柱>>が少し傾いてしまった。",
+    "options": [
+      "はしら",
+      "はしご",
+      "はやし",
+      "はたけ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "因为地震，房子的柱子有点倾斜了。",
+      "en": "The earthquake left one of the house's pillars slightly tilted."
+    },
+    "why": {
+      "zh": "「柱（はしら）」：柱子；音读是「ちゅう」（「電柱」）。",
+      "en": "「柱」 is はしら (pillar); its on reading is ちゅう (「電柱」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はしご」是「梯子」（梯子）。",
+        "en": "はしご is 「梯子」 (ladder)."
+      },
+      {
+        "zh": "「はやし」是「林」（树林）。",
+        "en": "はやし is 「林」 (woods)."
+      },
+      {
+        "zh": "「はたけ」是「畑」（旱地）。",
+        "en": "はたけ is 「畑」 (field)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-125",
+    "type": "kanji",
+    "refs": [
+      "lesson66#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "水不足は<<深刻>>な問題になっている。",
+    "options": [
+      "しんこく",
+      "しんごく",
+      "しんこう",
+      "じんこく"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "缺水已经成为严重的问题。",
+      "en": "Water shortages have become a serious problem."
+    },
+    "why": {
+      "zh": "「深（しん）」+「刻（こく）」：「しんこく」。",
+      "en": "「深」 is しん and 「刻」 is こく: しんこく."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「刻」不浊化，是「こく」。",
+        "en": "「刻」 isn't voiced: こく."
+      },
+      {
+        "zh": "「刻」读「こく」；「しんこう」是「進行」或「信仰」。",
+        "en": "「刻」 is こく; しんこう is 「進行」 or 「信仰」."
+      },
+      {
+        "zh": "「深」不浊化，是「しん」。",
+        "en": "「深」 isn't voiced: しん."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-126",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "売り上げが落ちたため、会社は事業を<<縮小>>した。",
+    "options": [
+      "しゅくしょう",
+      "しゅうしょう",
+      "しゅくしょ",
+      "しゅっしょう"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "由于销售额下降，公司缩小了业务规模。",
+      "en": "With sales down, the company scaled back its business."
+    },
+    "why": {
+      "zh": "「縮（しゅく）」+「小（しょう）」：「しゅくしょう」。",
+      "en": "「縮」 is しゅく and 「小」 is しょう: しゅくしょう."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「縮」读「しゅく」，有「く」；「しゅうしょう」不是这个词。",
+        "en": "「縮」 is しゅく, with く; しゅうしょう isn't this word."
+      },
+      {
+        "zh": "「小」是长音「しょう」，不能缩短。",
+        "en": "「小」 is the long しょう — don't shorten it."
+      },
+      {
+        "zh": "「しゅっしょう」是「出生」的读音；「縮」读「しゅく」。",
+        "en": "しゅっしょう is 「出生」; 縮 is しゅく."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-128",
+    "type": "kanji",
+    "refs": [
+      "lesson59#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "大雨のため、住民は近くの小学校に<<避難>>した。",
+    "options": [
+      "ひなん",
+      "びなん",
+      "ひかん",
+      "ひらん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "由于大雨，居民避难到了附近的小学。",
+      "en": "Because of the heavy rain, residents took refuge in a nearby primary school."
+    },
+    "why": {
+      "zh": "「避（ひ）」+「難（なん）」：「ひなん」。",
+      "en": "「避」 is ひ and 「難」 is なん: ひなん."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「避」不浊化，是「ひ」；「びなん」是「美男」。",
+        "en": "「避」 isn't voiced: ひ; びなん is 「美男」 (handsome man)."
+      },
+      {
+        "zh": "「難」读「なん」；「ひかん」是「悲観」（悲观）。",
+        "en": "「難」 is なん; ひかん is 「悲観」 (pessimism)."
+      },
+      {
+        "zh": "「難」读「なん」，不是「らん」。",
+        "en": "「難」 is なん, not らん."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-129",
+    "type": "kanji",
+    "refs": [
+      "lesson60#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "毎朝走って、体を<<鍛えて>>いる。",
+    "options": [
+      "きたえて",
+      "ささえて",
+      "かまえて",
+      "きだえて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我每天早上跑步锻炼身体。",
+      "en": "I run every morning to build up my body."
+    },
+    "why": {
+      "zh": "「鍛える（きたえる）」：锻炼。",
+      "en": "「鍛える」 is きたえる: to train, build up."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ささえる」是「支える」（支撑）。",
+        "en": "ささえる is 「支える」 (to support)."
+      },
+      {
+        "zh": "「かまえる」是「構える」（摆好架势）。",
+        "en": "かまえる is 「構える」 (to take a stance)."
+      },
+      {
+        "zh": "第二个音是清音「た」，不是「だ」。",
+        "en": "The second sound is unvoiced た, not だ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-130",
+    "type": "kanji",
+    "refs": [
+      "lesson61#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "毎日残業が続いて、<<疲労>>がたまっている。",
+    "options": [
+      "ひろう",
+      "ひりょう",
+      "ひろ",
+      "びろう"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "每天持续加班，疲劳不断积累。",
+      "en": "With overtime every day, the fatigue is building up."
+    },
+    "why": {
+      "zh": "「疲（ひ）」+「労（ろう）」：「ひろう」。",
+      "en": "「疲」 is ひ and 「労」 is ろう: ひろう."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「労」读「ろう」（如「苦労」），不是「りょう」；「ひりょう」是「肥料」。",
+        "en": "「労」 is ろう (as in 「苦労」), not りょう; ひりょう is 「肥料」 (fertiliser)."
+      },
+      {
+        "zh": "「労」是长音「ろう」，不能缩短。",
+        "en": "「労」 is the long ろう — don't shorten it."
+      },
+      {
+        "zh": "「疲」不浊化，是「ひ」。",
+        "en": "「疲」 isn't voiced: ひ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-131",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "この町は、昔は港町として<<栄えた>>。",
+    "options": [
+      "さかえた",
+      "さがえた",
+      "ささえた",
+      "さえた"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这座城镇过去作为港口城市繁荣一时。",
+      "en": "This town once flourished as a port."
+    },
+    "why": {
+      "zh": "「栄える（さかえる）」：繁荣、兴盛。",
+      "en": "「栄える」 is さかえる: to flourish."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第二个音是清音「か」，不是「が」。",
+        "en": "The second sound is unvoiced か, not が."
+      },
+      {
+        "zh": "「ささえる」是「支える」（支撑），不是「栄える」。",
+        "en": "ささえる is 「支える」 (to support), not 「栄える」."
+      },
+      {
+        "zh": "「さえる」是「冴える」（清醒、出色），不是「栄える」的读音。",
+        "en": "さえる is 「冴える」 (be clear, sharp), not the reading of 「栄える」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-132",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "状況に合わせて、<<柔軟>>に対応してほしい。",
+    "options": [
+      "じゅうなん",
+      "じゅうざん",
+      "にゅうなん",
+      "じゅなん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "希望能根据情况灵活应对。",
+      "en": "I'd like you to respond flexibly to the situation."
+    },
+    "why": {
+      "zh": "「柔（じゅう）」+「軟（なん）」：「じゅうなん」。",
+      "en": "「柔」 is じゅう and 「軟」 is なん: じゅうなん."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「軟」读「なん」，不是「ざん」。",
+        "en": "「軟」 is なん, not ざん."
+      },
+      {
+        "zh": "「柔」读「じゅう」（如「柔道」），不是「にゅう」。",
+        "en": "「柔」 is じゅう (as in 「柔道」), not にゅう."
+      },
+      {
+        "zh": "「柔」是长音「じゅう」，不能缩短。",
+        "en": "「柔」 is the long じゅう — don't shorten it."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-133",
+    "type": "kanji",
+    "difficulty": 3,
+    "stem": "父は三十年間、教育に<<携わって>>きた。",
+    "options": [
+      "たずさわって",
+      "たすさわって",
+      "たずざわって",
+      "かかわって"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "父亲三十年来一直从事教育工作。",
+      "en": "My father has worked in education for thirty years."
+    },
+    "why": {
+      "zh": "「携わる（たずさわる）」：从事、参与（「〜に携わる」）。",
+      "en": "「携わる」 is たずさわる: to be engaged in (「〜に携わる」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第二个音是浊音「ず」，不是「す」。",
+        "en": "The second sound is voiced ず, not す."
+      },
+      {
+        "zh": "第三个音是清音「さ」，不是「ざ」。",
+        "en": "The third sound is unvoiced さ, not ざ."
+      },
+      {
+        "zh": "「かかわる」是「関わる」（有关、牵涉），意思相近但字不同。",
+        "en": "かかわる is 「関わる」 (to be involved): close in meaning, but a different kanji."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-134",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "隣の工事の音が、赤ちゃんの眠りを<<妨げて>>いる。",
+    "options": [
+      "さまたげて",
+      "さまだげて",
+      "かかげて",
+      "ささげて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "隔壁施工的声音妨碍了宝宝睡觉。",
+      "en": "The construction noise next door is disturbing the baby's sleep."
+    },
+    "why": {
+      "zh": "「妨げる（さまたげる）」：妨碍。",
+      "en": "「妨げる」 is さまたげる: to hinder, disturb."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第三个音是清音「た」，不是「だ」。",
+        "en": "The third sound is unvoiced た, not だ."
+      },
+      {
+        "zh": "「かかげる」是「掲げる」（举起、揭示）。",
+        "en": "かかげる is 「掲げる」 (to hold up, display)."
+      },
+      {
+        "zh": "「ささげる」是「捧げる」（献上）。",
+        "en": "ささげる is 「捧げる」 (to offer up)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-135",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "引っ越してからも、母とは<<頻繁>>に連絡を取っている。",
+    "options": [
+      "ひんぱん",
+      "ひんばん",
+      "びんぱん",
+      "ひんはん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "搬家以后，我也和母亲频繁联系。",
+      "en": "Even after moving out, I'm in frequent contact with my mother."
+    },
+    "why": {
+      "zh": "「頻（ひん）」+「繁（ぱん）」：「ひんぱん」。「繁」单独读「はん」（「繁栄」「繁華街」），「頻繁」一词习惯读成半浊音「ぱん」，要整词记住，不是通用规则。",
+      "en": "「頻」 is ひん and 「繁」 is ぱん: ひんぱん. 「繁」 is normally はん (「繁栄」, 「繁華街」); ぱん is simply how this word is read, so learn 頻繁 as a whole — it isn't a general rule."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「繁」在这里是半浊音「ぱん」，不是浊音「ばん」。",
+        "en": "「繁」 is ぱん here, not ばん."
+      },
+      {
+        "zh": "「頻」不浊化，是「ひん」。",
+        "en": "「頻」 isn't voiced: ひん."
+      },
+      {
+        "zh": "「繁」平时读「はん」，但「頻繁」这个词固定读「ひんぱん」。",
+        "en": "「繁」 is usually はん, but this word is always read ひんぱん."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-136",
+    "type": "kanji",
+    "difficulty": 3,
+    "stem": "この十年で、町の人口は<<著しく>>増えた。",
+    "options": [
+      "いちじるしく",
+      "いちしるしく",
+      "おびただしく",
+      "あわただしく"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这十年里，镇上人口显著增加。",
+      "en": "The town's population has grown remarkably over the past ten years."
+    },
+    "why": {
+      "zh": "「著しい（いちじるしい）」：显著的。",
+      "en": "「著しい」 is いちじるしい: remarkable, marked."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第三个音是浊音「じ」，不是「し」。",
+        "en": "The third sound is voiced じ, not し."
+      },
+      {
+        "zh": "「おびただしい」写作「夥しい」（大量的），是别的词。",
+        "en": "おびただしい is 「夥しい」 (vast numbers of), a different word."
+      },
+      {
+        "zh": "「あわただしい」是「慌ただしい」（匆忙），不是「著しい」的读音。",
+        "en": "あわただしい is 「慌ただしい」 (hectic), not the reading of 「著しい」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-137",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "運転中は、ハンドルをしっかり<<握って>>ください。",
+    "options": [
+      "にぎって",
+      "にごって",
+      "くぎって",
+      "ねじって"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "开车时请握紧方向盘。",
+      "en": "Keep a firm grip on the wheel while driving."
+    },
+    "why": {
+      "zh": "「握る（にぎる）」：握、抓。",
+      "en": "「握る」 is にぎる: to grip."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にごる」是「濁る」（变浑浊）。",
+        "en": "にごる is 「濁る」 (to become cloudy)."
+      },
+      {
+        "zh": "「くぎる」是「区切る」（隔开）。",
+        "en": "くぎる is 「区切る」 (to divide)."
+      },
+      {
+        "zh": "「ねじる」是「捻じる」（拧）。",
+        "en": "ねじる is 「捻じる」 (to twist)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-138",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "健康を<<維持>>するために、毎日歩いている。",
+    "options": [
+      "いじ",
+      "いち",
+      "ゆいじ",
+      "いし"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "为了保持健康，我每天走路。",
+      "en": "I walk every day to stay healthy."
+    },
+    "why": {
+      "zh": "「維（い）」+「持（じ）」：「いじ」。",
+      "en": "「維」 is い and 「持」 is じ: いじ."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「持」读「じ」，不是「ち」；「いち」是「位置」或「一」。",
+        "en": "「持」 is じ, not ち; いち is 「位置」 (position) or 「一」."
+      },
+      {
+        "zh": "「維」读「い」；「ゆい」是「唯」的读音。",
+        "en": "「維」 is い; ゆい is a reading of 「唯」."
+      },
+      {
+        "zh": "「持」是浊音「じ」；「いし」是「意志」或「石」。",
+        "en": "「持」 is voiced じ; いし is 「意志」 (will) or 「石」 (stone)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-139",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "台風で、農家は大きな<<損害>>を受けた。",
+    "options": [
+      "そんがい",
+      "そんかい",
+      "そうがい",
+      "ぞんがい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "由于台风，农户遭受了巨大损失。",
+      "en": "Farmers suffered heavy losses from the typhoon."
+    },
+    "why": {
+      "zh": "「損（そん）」+「害（がい）」：「そんがい」。",
+      "en": "「損」 is そん and 「害」 is がい: そんがい."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「害」是浊音「がい」（如「被害」）。",
+        "en": "「害」 is voiced がい (as in 「被害」)."
+      },
+      {
+        "zh": "「損」读「そん」；「そうがい」不是这个词。",
+        "en": "「損」 is そん; そうがい isn't this word."
+      },
+      {
+        "zh": "「損」不浊化；「ぞんがい」是「存外」（意外地）。",
+        "en": "「損」 isn't voiced; ぞんがい is 「存外」 (unexpectedly)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-140",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "記者から<<鋭い>>質問が出た。",
+    "options": [
+      "するどい",
+      "するとい",
+      "にぶい",
+      "けわしい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "记者提出了尖锐的问题。",
+      "en": "A reporter asked a sharp question."
+    },
+    "why": {
+      "zh": "「鋭い（するどい）」：尖锐、敏锐。",
+      "en": "「鋭い」 is するどい: sharp, keen."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第三个音是浊音「ど」，不是「と」。",
+        "en": "The third sound is voiced ど, not と."
+      },
+      {
+        "zh": "「にぶい」是「鈍い」（迟钝），意思正好相反。",
+        "en": "にぶい is 「鈍い」 (dull) — the opposite."
+      },
+      {
+        "zh": "「けわしい」是「険しい」（险峻）。",
+        "en": "けわしい is 「険しい」 (steep, stern)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-141",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "相手の意見を<<尊重>>することが大切だ。",
+    "options": [
+      "そうちょう",
+      "ぞんちょう",
+      "そんちょう",
+      "そんちょ"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "尊重对方的意见很重要。",
+      "en": "It's important to respect other people's opinions."
+    },
+    "why": {
+      "zh": "「尊（そん）」+「重（ちょう）」：「そんちょう」。「重」在这里读「ちょう」（如「慎重」「貴重」）。",
+      "en": "「尊」 is そん and 「重」 is ちょう here (as in 「慎重」, 「貴重」): そんちょう."
+    },
+    "wrong": [
+      {
+        "zh": "「尊」读「そん」，结尾是「ん」，不是「そう」。",
+        "en": "「尊」 is そん, ending in ん, not そう."
+      },
+      {
+        "zh": "「尊」是清音「そん」，不浊化成「ぞん」。",
+        "en": "「尊」 is unvoiced そん, not ぞん."
+      },
+      null,
+      {
+        "zh": "「重」是长音「ちょう」，不能缩短成「ちょ」。",
+        "en": "「重」 is the long ちょう — don't shorten it to ちょ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-142",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "日本は多くの国と<<貿易>>をしている。",
+    "options": [
+      "ぼえき",
+      "ぼうえき",
+      "ほうえき",
+      "ぼうやく"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "日本和很多国家进行贸易。",
+      "en": "Japan trades with many countries."
+    },
+    "why": {
+      "zh": "「貿（ぼう）」+「易（えき）」：「ぼうえき」。",
+      "en": "「貿」 is ぼう and 「易」 is えき: ぼうえき."
+    },
+    "wrong": [
+      {
+        "zh": "「貿」是长音「ぼう」，不能缩短。",
+        "en": "「貿」 is the long ぼう — don't shorten it."
+      },
+      null,
+      {
+        "zh": "「貿」是浊音「ぼう」，不是「ほう」。",
+        "en": "「貿」 is voiced ぼう, not ほう."
+      },
+      {
+        "zh": "「易」在这里读「えき」（「容易」里读「い」），没有「やく」的读法。",
+        "en": "「易」 is えき here (い in 「容易」); it's never やく."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-289",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "犯人を追って、二人の<<刑事>>が駅に向かった。",
+    "options": [
+      "けいじ",
+      "けいし",
+      "げいじ",
+      "けんじ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "两名刑警追着犯人赶往车站。",
+      "en": "Two detectives headed for the station in pursuit of the culprit."
+    },
+    "why": {
+      "zh": "「刑（けい）」+「事（じ）」：「けいじ」，刑警。",
+      "en": "「刑」 is けい and 「事」 is じ: けいじ, a police detective."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「事」在这里读浊音「じ」。",
+        "en": "「事」 is voiced じ here."
+      },
+      {
+        "zh": "「刑」是清音「けい」；「げい」是「芸」的读音。",
+        "en": "「刑」 is unvoiced けい; げい is 「芸」."
+      },
+      {
+        "zh": "「けんじ」是「検事」（检察官），读音和意思都不同。",
+        "en": "けんじ is 「検事」 (public prosecutor) — a different word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-144",
+    "rev": 2,
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "長い時間をかけて<<築いた>>信頼を、一度の失敗で失いたくない。",
+    "options": [
+      "きづいた",
+      "ちくいた",
+      "きついた",
+      "きずいた"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "花了很长时间建立起来的信任，不想因为一次失误就失去。",
+      "en": "I don't want to lose, through one mistake, the trust I spent so long building."
+    },
+    "why": {
+      "zh": "「築く」读「きずく」（建立、构筑），常说「信頼を築く」「関係を築く」。",
+      "en": "「築く」 is きずく (to build up): 「信頼を築く」, 「関係を築く」."
+    },
+    "wrong": [
+      {
+        "zh": "「きづいた」是「気づいた」（察觉到）；「築く」写「ず」：「きずく」。",
+        "en": "きづいた is 「気づいた」 (noticed); 築く is spelled with ず: きずく."
+      },
+      {
+        "zh": "「ちく」是「建築」的音读，后接送假名「いた」时用训读「きず」。",
+        "en": "ちく is the on-reading (as in 「建築」); with the kana いた it's the kun-reading きず."
+      },
+      {
+        "zh": "「築く」是浊音「ず」，不是「きつく」。",
+        "en": "築く has a voiced ず; it isn't きつく."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-145",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "母はプレゼントを押し入れに<<隠して>>おいた。",
+    "options": [
+      "かこして",
+      "かくして",
+      "かぐして",
+      "かえして"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "妈妈把礼物藏在了壁橱里。",
+      "en": "Mum hid the present in the closet."
+    },
+    "why": {
+      "zh": "「隠す（かくす）」：藏、隐藏。",
+      "en": "「隠す」 is かくす: to hide."
+    },
+    "wrong": [
+      {
+        "zh": "第二个音是「く」，不是「こ」；「かこす」不是词。",
+        "en": "The second sound is く, not こ; かこす isn't a word."
+      },
+      null,
+      {
+        "zh": "第二个音是清音「く」，不是「ぐ」。",
+        "en": "The second sound is unvoiced く, not ぐ."
+      },
+      {
+        "zh": "「かえす」是「返す」（归还），不是「隠す」。",
+        "en": "かえす is 「返す」 (to return), not 「隠す」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-146",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "今年は天気がよく、米の<<収穫>>が多かった。",
+    "options": [
+      "しゅうかく",
+      "しゅかく",
+      "しゅうがく",
+      "しゅうかつ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "今年天气好，大米收成很多。",
+      "en": "The weather was good this year, so the rice harvest was big."
+    },
+    "why": {
+      "zh": "「収（しゅう）」+「穫（かく）」：「しゅうかく」。",
+      "en": "「収」 is しゅう and 「穫」 is かく: しゅうかく."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「収」是长音「しゅう」，不能缩短。",
+        "en": "「収」 is the long しゅう — don't shorten it."
+      },
+      {
+        "zh": "「穫」是清音「かく」；「しゅうがく」是「修学」「就学」。",
+        "en": "「穫」 is unvoiced かく; しゅうがく is 「修学」 or 「就学」."
+      },
+      {
+        "zh": "「穫」读「かく」；「しゅうかつ」是「就活」（求职活动）。",
+        "en": "「穫」 is かく; しゅうかつ is 「就活」 (job hunting)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-147",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "この工場では自動車の部品を<<製造>>している。",
+    "options": [
+      "せいそう",
+      "せいぞ",
+      "ぜいぞう",
+      "せいぞう"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "这家工厂制造汽车零件。",
+      "en": "This factory makes car parts."
+    },
+    "why": {
+      "zh": "「製（せい）」+「造（ぞう）」：「せいぞう」。",
+      "en": "「製」 is せい and 「造」 is ぞう: せいぞう."
+    },
+    "wrong": [
+      {
+        "zh": "「造」的音读本身就是浊音「ぞう」；「せいそう」是「清掃」（清扫）。",
+        "en": "「造」 is read ぞう (voiced) to begin with; せいそう is 「清掃」 (cleaning)."
+      },
+      {
+        "zh": "「造」是长音「ぞう」，不能缩短。",
+        "en": "「造」 is the long ぞう — don't shorten it."
+      },
+      {
+        "zh": "「製」是清音「せい」，不是「ぜい」。",
+        "en": "「製」 is unvoiced せい, not ぜい."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-148",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "父は自分の仕事に<<誇り>>を持っている。",
+    "options": [
+      "ほごり",
+      "おごり",
+      "いかり",
+      "ほこり"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "父亲对自己的工作感到自豪。",
+      "en": "My father takes pride in his work."
+    },
+    "why": {
+      "zh": "「誇り（ほこり）」：自豪、骄傲。「誇りを持つ」是固定搭配。",
+      "en": "「誇り」 is ほこり: pride. 「誇りを持つ」 is the set phrase."
+    },
+    "wrong": [
+      {
+        "zh": "第二个音是清音「こ」，不是「ご」。",
+        "en": "The second sound is unvoiced こ, not ご."
+      },
+      {
+        "zh": "「おごり」是「驕り」（骄傲自大），意思相近但字不同。",
+        "en": "おごり is 「驕り」 (arrogance): close in meaning, but a different kanji."
+      },
+      {
+        "zh": "「いかり」是「怒り」（愤怒），不是「誇り」。",
+        "en": "いかり is 「怒り」 (anger), not 「誇り」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-149",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "長時間パソコンを使うときは、<<姿勢>>に気をつけたほうがいい。",
+    "options": [
+      "しぜい",
+      "しいせい",
+      "しせい",
+      "じせい"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "长时间用电脑时，最好注意姿势。",
+      "en": "When you use a computer for hours, mind your posture."
+    },
+    "why": {
+      "zh": "「姿（し）」+「勢（せい）」：「しせい」。",
+      "en": "「姿」 is し and 「勢」 is せい: しせい."
+    },
+    "wrong": [
+      {
+        "zh": "「勢」在这里是清音「せい」，不浊化。",
+        "en": "「勢」 stays unvoiced せい here."
+      },
+      {
+        "zh": "「姿」是短音「し」，不拉长。",
+        "en": "「姿」 is the short し, not しい."
+      },
+      null,
+      {
+        "zh": "「姿」是清音「し」；「じせい」是「自制」「時世」等。",
+        "en": "「姿」 is unvoiced し; じせい is 「自制」, 「時世」 etc."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-290",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "先生が間に入って、二人のけんかはやっと<<収まった>>。",
+    "options": [
+      "おさまった",
+      "ちぢまった",
+      "かたまった",
+      "しずまった"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "老师从中调解，两人的争吵终于平息了。",
+      "en": "The teacher stepped in, and the two of them finally stopped quarrelling."
+    },
+    "why": {
+      "zh": "「収まる（おさまる）」：平息、收场（「けんかが収まる」）；也指装得下（「箱に収まる」）。",
+      "en": "「収まる」 is おさまる: to settle down (「けんかが収まる」), or to fit inside (「箱に収まる」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ちぢまる」是「縮まる」（缩短）。",
+        "en": "ちぢまる is 「縮まる」 (to shrink, narrow)."
+      },
+      {
+        "zh": "「かたまる」是「固まる」（凝固）。",
+        "en": "かたまる is 「固まる」 (to harden)."
+      },
+      {
+        "zh": "意思相近，但那是「静まる」，「収」不读「しず」。",
+        "en": "Close in meaning, but that's 「静まる」; 「収」 is never read しず."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-151",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "工場の排水で川が<<汚染>>された。",
+    "options": [
+      "おせん",
+      "おぜん",
+      "おうせん",
+      "おそん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "工厂的废水污染了河流。",
+      "en": "The river was polluted by waste water from the factory."
+    },
+    "why": {
+      "zh": "「汚（お）」+「染（せん）」：「おせん」。",
+      "en": "「汚」 is お and 「染」 is せん: おせん."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「染」是清音「せん」；「おぜん」是「お膳」。",
+        "en": "「染」 is unvoiced せん; おぜん is 「お膳」 (a meal tray)."
+      },
+      {
+        "zh": "「汚」是短音「お」；「おうせん」是「応戦」。",
+        "en": "「汚」 is the short お; おうせん is 「応戦」 (fighting back)."
+      },
+      {
+        "zh": "「染」读「せん」，不读「そん」。",
+        "en": "「染」 is せん, not そん."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-152",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "先ほどの説明に、少し<<補足>>します。",
+    "options": [
+      "ほうそく",
+      "ほそく",
+      "ほぞく",
+      "ほたく"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "我对刚才的说明稍作补充。",
+      "en": "Let me add a little to what I explained earlier."
+    },
+    "why": {
+      "zh": "「補（ほ）」+「足（そく）」：「ほそく」。",
+      "en": "「補」 is ほ and 「足」 is そく: ほそく."
+    },
+    "wrong": [
+      {
+        "zh": "「補」是短音「ほ」；「ほうそく」是「法則」（法则）。",
+        "en": "「補」 is the short ほ; ほうそく is 「法則」 (a law, rule)."
+      },
+      null,
+      {
+        "zh": "「足」是清音「そく」，不浊化。",
+        "en": "「足」 stays unvoiced そく."
+      },
+      {
+        "zh": "「足」读「そく」，不读「たく」。",
+        "en": "「足」 is そく, not たく."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-153",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "医者に運動を<<勧められて>>、ジムに通い始めた。",
+    "options": [
+      "すすめられて",
+      "すずめられて",
+      "もとめられて",
+      "あらためられて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "医生建议我运动，于是我开始去健身房。",
+      "en": "My doctor told me to exercise, so I started going to a gym."
+    },
+    "why": {
+      "zh": "「勧める（すすめる）」：劝、建议。这里是被动「勧められる」。",
+      "en": "「勧める」 is すすめる: to recommend, urge. Here in the passive 「勧められる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第二个音是清音「す」，不是「ず」。",
+        "en": "The second sound is unvoiced す, not ず."
+      },
+      {
+        "zh": "「もとめる」是「求める」（要求），不是「勧める」。",
+        "en": "もとめる is 「求める」 (to ask for), not 「勧める」."
+      },
+      {
+        "zh": "「あらためる」是「改める」（改正），不是「勧める」。",
+        "en": "あらためる is 「改める」 (to revise), not 「勧める」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-154",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "新しい製品は、性能の面で他社のものに<<劣って>>いる。",
+    "options": [
+      "おどって",
+      "おとって",
+      "おそって",
+      "おくって"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "新产品在性能方面不如其他公司的产品。",
+      "en": "The new product falls short of the competitors' in performance."
+    },
+    "why": {
+      "zh": "「劣る（おとる）」：比不上、逊色。",
+      "en": "「劣る」 is おとる: to be inferior to."
+    },
+    "wrong": [
+      {
+        "zh": "第二个音是清音「と」；「おどる」是「踊る」（跳舞）。",
+        "en": "The second sound is unvoiced と; おどる is 「踊る」 (to dance)."
+      },
+      null,
+      {
+        "zh": "「おそう」是「襲う」（袭击），不是「劣る」。",
+        "en": "おそう is 「襲う」 (to attack), not 「劣る」."
+      },
+      {
+        "zh": "「おくる」是「送る」，不是「劣る」。",
+        "en": "おくる is 「送る」 (to send), not 「劣る」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-155",
+    "rev": 2,
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "医者に勧められて、来月から入院して<<治療>>を受けることになった。",
+    "options": [
+      "じりょう",
+      "ちりょ",
+      "ちいりょう",
+      "ちりょう"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "在医生的建议下，下个月开始住院接受治疗。",
+      "en": "On the doctor's advice, I'll go into hospital next month for treatment."
+    },
+    "why": {
+      "zh": "「治（ち）」+「療（りょう）」：「ちりょう」。「治」在「政治（せいじ）」里读「じ」，在「治療」里读「ち」。",
+      "en": "「治」 is ち and 「療」 is りょう: ちりょう. 「治」 is じ in 「政治」 but ち in 治療."
+    },
+    "wrong": [
+      {
+        "zh": "「じ」是「政治」「退治」中的读法，「治療」读「ち」。",
+        "en": "じ is the reading in 「政治」; in 治療 it's ち."
+      },
+      {
+        "zh": "「療」是长音「りょう」，不能缩短成「りょ」。",
+        "en": "「療」 is the long りょう, not りょ."
+      },
+      {
+        "zh": "「治」读短音「ち」，不拉长。",
+        "en": "「治」 is the short ち."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-156",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "お忙しいところ<<恐縮>>ですが、資料を確認していただけますか。",
+    "options": [
+      "きょしゅく",
+      "きょうしゅく",
+      "きょうじゅく",
+      "こうしゅく"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "百忙之中实在抱歉，能请您确认一下资料吗？",
+      "en": "I'm sorry to trouble you when you're busy, but could you check the documents?"
+    },
+    "why": {
+      "zh": "「恐（きょう）」+「縮（しゅく）」：「きょうしゅく」，客气地表示过意不去。",
+      "en": "「恐」 is きょう and 「縮」 is しゅく: きょうしゅく, a polite 'I'm sorry to trouble you'."
+    },
+    "wrong": [
+      {
+        "zh": "「恐」是长音「きょう」，不能缩短。",
+        "en": "「恐」 is the long きょう — don't shorten it."
+      },
+      null,
+      {
+        "zh": "「縮」是清音「しゅく」，不浊化。",
+        "en": "「縮」 stays unvoiced しゅく."
+      },
+      {
+        "zh": "「恐」读「きょう」，不读「こう」。",
+        "en": "「恐」 is きょう, not こう."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-157",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "鳩は平和の<<象徴>>だと言われている。",
+    "options": [
+      "ぞうちょう",
+      "しょうちょう",
+      "しょうちょ",
+      "しょうちょく"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "鸽子被认为是和平的象征。",
+      "en": "The dove is said to be a symbol of peace."
+    },
+    "why": {
+      "zh": "「象（しょう）」+「徴（ちょう）」：「しょうちょう」。",
+      "en": "「象」 is しょう and 「徴」 is ちょう: しょうちょう."
+    },
+    "wrong": [
+      {
+        "zh": "「象」读「ぞう」是大象，这个词里读「しょう」。",
+        "en": "「象」 is ぞう for 'elephant'; in this word it's しょう."
+      },
+      null,
+      {
+        "zh": "「徴」是长音「ちょう」，不能缩短。",
+        "en": "「徴」 is the long ちょう — don't shorten it."
+      },
+      {
+        "zh": "「徴」读「ちょう」，没有「ちょく」的读法。",
+        "en": "「徴」 is ちょう; it's never ちょく."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-158",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "売り上げが伸びず、その会社は日本市場から<<撤退>>した。",
+    "options": [
+      "てつたい",
+      "てんたい",
+      "てったく",
+      "てったい"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "销售额上不去，那家公司撤出了日本市场。",
+      "en": "Sales didn't grow, so the company pulled out of the Japanese market."
+    },
+    "why": {
+      "zh": "「撤（てつ）」+「退（たい）」，「つ」变成促音：「てったい」。",
+      "en": "「撤」 てつ + 「退」 たい, with つ becoming small っ: てったい."
+    },
+    "wrong": [
+      {
+        "zh": "「てつ」后接「た」行时变成促音「てっ」。",
+        "en": "てつ before a t-sound becomes てっ."
+      },
+      {
+        "zh": "没有拨音「ん」；「てんたい」是「天体」。",
+        "en": "There's no ん; てんたい is 「天体」 (a celestial body)."
+      },
+      {
+        "zh": "「退」读「たい」，不读「たく」。",
+        "en": "「退」 is たい, not たく."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-159",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "兄は今、駅前のレストランに<<雇われて>>働いている。",
+    "options": [
+      "やどわれて",
+      "かこわれて",
+      "やとわれて",
+      "やしなわれて"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "哥哥现在受雇于车站前的一家餐厅。",
+      "en": "My brother is now employed at a restaurant by the station."
+    },
+    "why": {
+      "zh": "「雇う（やとう）」：雇用。被动「雇われる」。",
+      "en": "「雇う」 is やとう: to employ. Passive 「雇われる」."
+    },
+    "wrong": [
+      {
+        "zh": "第二个音是清音「と」，不是「ど」。",
+        "en": "The second sound is unvoiced と, not ど."
+      },
+      {
+        "zh": "「かこう」是「囲う」（围起来），不是「雇う」。",
+        "en": "かこう is 「囲う」 (to enclose), not 「雇う」."
+      },
+      null,
+      {
+        "zh": "「やしなう」是「養う」（抚养），不是「雇う」。",
+        "en": "やしなう is 「養う」 (to support, raise), not 「雇う」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-160",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "大雨で山の斜面が<<崩れて>>、道路が通れなくなった。",
+    "options": [
+      "くづれて",
+      "こわれて",
+      "くずれて",
+      "つぶれて"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "大雨导致山坡塌方，道路无法通行。",
+      "en": "Heavy rain brought the hillside down and the road was blocked."
+    },
+    "why": {
+      "zh": "「崩れる（くずれる）」：崩塌、垮。现代假名写「ず」。",
+      "en": "「崩れる」 is くずれる: to collapse. Modern spelling uses ず."
+    },
+    "wrong": [
+      {
+        "zh": "现代假名用法写「くずれる」，「づ」是旧写法。",
+        "en": "Modern kana spelling is くずれる; づ is the old spelling."
+      },
+      {
+        "zh": "「こわれる」是「壊れる」，汉字「崩」不读「こわ」。",
+        "en": "こわれる is 「壊れる」; 「崩」 is never read こわ."
+      },
+      null,
+      {
+        "zh": "「つぶれる」是「潰れる」（压坏、倒闭），不是「崩れる」。",
+        "en": "つぶれる is 「潰れる」 (to be crushed, go under), not 「崩れる」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-161",
+    "rev": 2,
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "来年度から、新しい評価制度を<<導入>>する予定だ。",
+    "options": [
+      "どうにゅう",
+      "どうにゅ",
+      "とうにゅう",
+      "どうにょう"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "预计从下一年度起引进新的评价制度。",
+      "en": "A new appraisal system is to be introduced from next fiscal year."
+    },
+    "why": {
+      "zh": "「導（どう）」+「入（にゅう）」：「どうにゅう」，两个都是长音。",
+      "en": "「導」 is どう and 「入」 is にゅう — both long: どうにゅう."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「入」是长音「にゅう」，不能缩短成「にゅ」。",
+        "en": "「入」 is the long にゅう, not にゅ."
+      },
+      {
+        "zh": "「導」是浊音「どう」，不读「とう」。",
+        "en": "「導」 is voiced: どう, not とう."
+      },
+      {
+        "zh": "「入」读「にゅう」，不读「にょう」。",
+        "en": "「入」 is にゅう, not にょう."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-162",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "新しい制度には、社員の<<抵抗>>が強かった。",
+    "options": [
+      "ていこ",
+      "てきこう",
+      "たいこう",
+      "ていこう"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "员工对新制度的抵触很强烈。",
+      "en": "Staff pushed back hard against the new system."
+    },
+    "why": {
+      "zh": "「抵（てい）」+「抗（こう）」：「ていこう」。",
+      "en": "「抵」 is てい and 「抗」 is こう: ていこう."
+    },
+    "wrong": [
+      {
+        "zh": "「抗」是长音「こう」，不能缩短。",
+        "en": "「抗」 is the long こう — don't shorten it."
+      },
+      {
+        "zh": "「抵」读「てい」，不读「てき」。",
+        "en": "「抵」 is てい, not てき."
+      },
+      {
+        "zh": "「抵」读「てい」；「たいこう」是「対抗」（对抗）。",
+        "en": "「抵」 is てい; たいこう is 「対抗」 (rivalry, opposing)."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-163",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "彼は自分をだました相手を、今でも<<憎んで>>いる。",
+    "options": [
+      "にがんで",
+      "にくんで",
+      "うらんで",
+      "ぞうんで"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "他到现在还憎恨骗了自己的人。",
+      "en": "He still hates the person who cheated him."
+    },
+    "why": {
+      "zh": "「憎む（にくむ）」：憎恨。",
+      "en": "「憎む」 is にくむ: to hate."
+    },
+    "wrong": [
+      {
+        "zh": "第二个音是「く」；「にがむ」不是词（「苦い」是にがい）。",
+        "en": "The second sound is く; にがむ isn't a word (「苦い」 is にがい)."
+      },
+      null,
+      {
+        "zh": "「うらむ」是「恨む」（怨恨），不是「憎む」。",
+        "en": "うらむ is 「恨む」 (to resent), not 「憎む」."
+      },
+      {
+        "zh": "「ぞう」是音读（「憎悪」），动词用训读「にくむ」。",
+        "en": "ぞう is the on reading (「憎悪」); the verb uses the kun reading にくむ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-164",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "この鳥は<<絶滅>>のおそれがある。",
+    "options": [
+      "せつめつ",
+      "ぜつめい",
+      "ぜつめつ",
+      "ぜんめつ"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "这种鸟有灭绝的危险。",
+      "en": "This bird is in danger of extinction."
+    },
+    "why": {
+      "zh": "「絶（ぜつ）」+「滅（めつ）」：「ぜつめつ」。",
+      "en": "「絶」 is ぜつ and 「滅」 is めつ: ぜつめつ."
+    },
+    "wrong": [
+      {
+        "zh": "「絶」是浊音「ぜつ」，不是「せつ」。",
+        "en": "「絶」 is voiced ぜつ, not せつ."
+      },
+      {
+        "zh": "「滅」读「めつ」；「ぜつめい」是「絶命」（断气）。",
+        "en": "「滅」 is めつ; ぜつめい is 「絶命」 (death)."
+      },
+      null,
+      {
+        "zh": "「ぜんめつ」是「全滅」（全军覆没），汉字不同。",
+        "en": "ぜんめつ is 「全滅」 (total destruction) — a different word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-165",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "食べ物を<<粗末>>にしてはいけない。",
+    "options": [
+      "そうまつ",
+      "あらまつ",
+      "そまつ",
+      "そばつ"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "不能浪费食物。",
+      "en": "You mustn't waste food."
+    },
+    "why": {
+      "zh": "「粗（そ）」+「末（まつ）」：「そまつ」。「粗末にする」是不珍惜、糟蹋。",
+      "en": "「粗」 is そ and 「末」 is まつ: そまつ. 「粗末にする」 is to waste or treat carelessly."
+    },
+    "wrong": [
+      {
+        "zh": "「粗」是短音「そ」，不拉长。",
+        "en": "「粗」 is the short そ, not そう."
+      },
+      {
+        "zh": "「粗」训读「あら（い）」，但这个词用音读「そ」。",
+        "en": "「粗」 has the kun reading あら(い), but this word uses the on reading そ."
+      },
+      null,
+      {
+        "zh": "「末」读「まつ」，不是「ばつ」。",
+        "en": "「末」 is まつ, not ばつ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-166",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "この川が、二つの県の<<境>>になっている。",
+    "options": [
+      "さかえ",
+      "きょう",
+      "さかい",
+      "かぎり"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "这条河是两个县的分界。",
+      "en": "This river forms the border between the two prefectures."
+    },
+    "why": {
+      "zh": "「境」单独用时读训读「さかい」（分界、交界）。",
+      "en": "On its own, 「境」 is read さかい: a border or boundary."
+    },
+    "wrong": [
+      {
+        "zh": "「さかえ」是「栄え」（繁荣），不是「境」。",
+        "en": "さかえ is 「栄え」 (prosperity), not 「境」."
+      },
+      {
+        "zh": "「きょう」是音读，用在「国境」「境界」等词里，单独不这么读。",
+        "en": "きょう is the on reading used in compounds (「国境」, 「境界」); on its own it's さかい."
+      },
+      null,
+      {
+        "zh": "「かぎり」是「限り」（限度），不是「境」。",
+        "en": "かぎり is 「限り」 (a limit), not 「境」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-167",
+    "rev": 2,
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "おぼれている子どもを助けた少年の<<勇敢>>な行動が、新聞で紹介された。",
+    "options": [
+      "ゆかん",
+      "ゆうがん",
+      "ゆうかん",
+      "ようかん"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "救起溺水儿童的少年的勇敢行为登上了报纸。",
+      "en": "The brave act of the boy who saved a drowning child was reported in the paper."
+    },
+    "why": {
+      "zh": "「勇（ゆう）」+「敢（かん）」：「ゆうかん」。「勇」是长音，「敢」不浊化。",
+      "en": "「勇」 is ゆう and 「敢」 is かん: ゆうかん — long ゆう, unvoiced かん."
+    },
+    "wrong": [
+      {
+        "zh": "「勇」是长音「ゆう」，不能缩短成「ゆ」。",
+        "en": "「勇」 is the long ゆう, not ゆ."
+      },
+      {
+        "zh": "「敢」不浊化，是「かん」。",
+        "en": "「敢」 isn't voiced: かん."
+      },
+      null,
+      {
+        "zh": "「ようかん」是点心「羊羹」；「勇」读「ゆう」。",
+        "en": "ようかん is the sweet 「羊羹」; 「勇」 is ゆう."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-168",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "犯人は、お年寄りを<<狙って>>電話をかけていた。",
+    "options": [
+      "ねがって",
+      "ねばって",
+      "うかがって",
+      "ねらって"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "犯人专门瞄准老年人打电话。",
+      "en": "The criminals were targeting elderly people with their calls."
+    },
+    "why": {
+      "zh": "「狙う（ねらう）」：瞄准、以……为目标。",
+      "en": "「狙う」 is ねらう: to aim at, target."
+    },
+    "wrong": [
+      {
+        "zh": "「ねがう」是「願う」（希望），不是「狙う」。",
+        "en": "ねがう is 「願う」 (to wish), not 「狙う」."
+      },
+      {
+        "zh": "「ねばる」是「粘る」（坚持），不是「狙う」。",
+        "en": "ねばる is 「粘る」 (to persist), not 「狙う」."
+      },
+      {
+        "zh": "「うかがう」是「伺う」「窺う」，不是「狙う」。",
+        "en": "うかがう is 「伺う」 or 「窺う」, not 「狙う」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-169",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "この地域は、天然資源に<<乏しい>>。",
+    "options": [
+      "とぼしい",
+      "まずしい",
+      "とばしい",
+      "とおしい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这个地区天然资源匮乏。",
+      "en": "This region is poor in natural resources."
+    },
+    "why": {
+      "zh": "「乏しい（とぼしい）」：缺乏、不足。",
+      "en": "「乏しい」 is とぼしい: scarce, lacking."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まずしい」是「貧しい」（贫穷），汉字不同。",
+        "en": "まずしい is 「貧しい」 (poor), a different kanji."
+      },
+      {
+        "zh": "「乏」读「とぼ」，不是「とば」。",
+        "en": "「乏」 is read とぼ, not とば."
+      },
+      {
+        "zh": "「乏」读「とぼ」，不是「とお」。",
+        "en": "「乏」 is read とぼ, not とお."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-170",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "彼の話には<<矛盾>>がある。",
+    "options": [
+      "むじゅん",
+      "むしゅん",
+      "むじゅう",
+      "ほこじゅん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他的话里有矛盾。",
+      "en": "There's a contradiction in what he says."
+    },
+    "why": {
+      "zh": "「矛（む）」+「盾（じゅん）」：「むじゅん」。",
+      "en": "「矛」 is む and 「盾」 is じゅん: むじゅん."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「盾」在这个词里是浊音「じゅん」。",
+        "en": "「盾」 is voiced じゅん in this word."
+      },
+      {
+        "zh": "「盾」读「じゅん」，最后是「ん」不是长音。",
+        "en": "「盾」 is じゅん — it ends in ん, not a long vowel."
+      },
+      {
+        "zh": "「矛」训读「ほこ」，但这个词用音读「む」。",
+        "en": "「矛」 has the kun reading ほこ, but this word uses the on reading む."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-171",
+    "rev": 2,
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "彼女は仕事に対する姿勢がまじめで、新人の<<模範>>となっている。",
+    "options": [
+      "もばん",
+      "ぼはん",
+      "もはん",
+      "もうはん"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "她对工作的态度很认真，成了新人的榜样。",
+      "en": "Her serious attitude to work makes her a model for new staff."
+    },
+    "why": {
+      "zh": "「模（も）」+「範（はん）」：「もはん」。「範」不浊化，「模」读短音「も」。",
+      "en": "「模」 is も and 「範」 is はん: もはん — no voicing, no long vowel."
+    },
+    "wrong": [
+      {
+        "zh": "「範」不浊化，是「はん」，不读「ばん」。",
+        "en": "「範」 isn't voiced: はん, not ばん."
+      },
+      {
+        "zh": "「模」在这里读「も」；「ぼ」是「規模（きぼ）」里的读法。",
+        "en": "「模」 is も here; ぼ is its reading in 「規模」."
+      },
+      null,
+      {
+        "zh": "「模」是短音「も」，不拉长成「もう」。",
+        "en": "「模」 is the short も, not もう."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-172",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "その件については、部長も<<承知>>している。",
+    "options": [
+      "しょち",
+      "しょうち",
+      "じょうち",
+      "しょうじ"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "那件事部长也知道。",
+      "en": "The department head is aware of that matter too."
+    },
+    "why": {
+      "zh": "「承（しょう）」+「知（ち）」：「しょうち」，知道、同意。",
+      "en": "「承」 is しょう and 「知」 is ち: しょうち — to be aware, to agree."
+    },
+    "wrong": [
+      {
+        "zh": "「承」是长音「しょう」；「しょち」是「処置」。",
+        "en": "「承」 is the long しょう; しょち is 「処置」 (measures)."
+      },
+      null,
+      {
+        "zh": "「承」是清音「しょう」，不是「じょう」。",
+        "en": "「承」 is unvoiced しょう, not じょう."
+      },
+      {
+        "zh": "「知」是清音「ち」；「しょうじ」是「障子」。",
+        "en": "「知」 is unvoiced ち; しょうじ is 「障子」 (a paper screen)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-173",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "この二つの図形は面積が<<等しい>>。",
+    "options": [
+      "ひとしい",
+      "ひどしい",
+      "ひさしい",
+      "とうしい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这两个图形的面积相等。",
+      "en": "These two figures are equal in area."
+    },
+    "why": {
+      "zh": "「等（ひと）しい」：相等、一样。训读，送假名「しい」。",
+      "en": "「等しい」 is ひとしい: equal, the same. A kun reading with the ending しい."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第二个音是清音「と」，不是「ど」。",
+        "en": "The second sound is unvoiced と, not ど."
+      },
+      {
+        "zh": "「ひさしい」是「久しい」（很久），形近但不同词。",
+        "en": "ひさしい is 「久しい」 (long-standing), a different word."
+      },
+      {
+        "zh": "「等」的音读是「とう」，但这里是训读的形容词，读「ひとしい」。",
+        "en": "「等」 has the on reading とう, but this adjective is read ひとしい."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-174",
+    "type": "kanji",
+    "difficulty": 3,
+    "stem": "図書館は来年、蔵書を<<拡充>>する計画だ。",
+    "options": [
+      "かくじゅう",
+      "かくちゅう",
+      "かくじゅ",
+      "こくじゅう"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "图书馆计划明年扩充藏书。",
+      "en": "The library plans to expand its collection next year."
+    },
+    "why": {
+      "zh": "「拡（かく）」+「充（じゅう）」：「かくじゅう」，扩大充实。",
+      "en": "「拡」 is かく and 「充」 is じゅう: かくじゅう, to expand and enrich."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「充」读「じゅう」（如「充実」），不是「ちゅう」。",
+        "en": "「充」 is じゅう (as in 「充実」), not ちゅう."
+      },
+      {
+        "zh": "「充」是长音「じゅう」，不能缩短。",
+        "en": "「充」 is the long じゅう — don't shorten it."
+      },
+      {
+        "zh": "「拡」读「かく」（如「拡大」），不是「こく」。",
+        "en": "「拡」 is かく (as in 「拡大」), not こく."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-175",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "彼は<<腕>>を組んで、じっと考え込んでいた。",
+    "options": [
+      "うで",
+      "わん",
+      "うて",
+      "ふで"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他抱着胳膊，一动不动地沉思。",
+      "en": "He sat with his arms folded, lost in thought."
+    },
+    "why": {
+      "zh": "「腕」单独作名词读训读「うで」（胳膊）。",
+      "en": "On its own, 「腕」 is read うで (arm)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「わん」是音读，只出现在「腕力」「手腕」等复合词里，单独的「腕」不读「わん」。",
+        "en": "わん is the on reading, found in compounds like 「腕力」 and 「手腕」, not in the bare word."
+      },
+      {
+        "zh": "第二个音是浊音「で」，不是「て」。",
+        "en": "The second sound is voiced で, not て."
+      },
+      {
+        "zh": "「ふで」是「筆」（毛笔）。",
+        "en": "ふで is 「筆」 (brush)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-176",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "今朝は<<濃い>>霧が出て、前がよく見えなかった。",
+    "options": [
+      "こい",
+      "ごい",
+      "こうい",
+      "のい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "今天早上起了浓雾，前面看不清。",
+      "en": "There was thick fog this morning and I couldn't see ahead."
+    },
+    "why": {
+      "zh": "「濃（こ）い」：浓、深（颜色、味道、雾）。「濃厚」的「濃」读「のう」，单独的形容词读「こい」。",
+      "en": "「濃い」 is こい: thick, dark, strong (colour, taste, fog). In 「濃厚」 it is のう, but the bare adjective is こい."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第一个音是清音「こ」，不是「ご」。",
+        "en": "The first sound is unvoiced こ, not ご."
+      },
+      {
+        "zh": "「濃」没有「こうい」这种读法。",
+        "en": "「濃」 has no reading こうい."
+      },
+      {
+        "zh": "「のい」只取了音读「のう」的一部分，形容词读「こい」。",
+        "en": "のい is a fragment of the on reading のう; the adjective is こい."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-177",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "彼女は大きな不安を<<抱えて>>、面接に臨んだ。",
+    "options": [
+      "かかえて",
+      "かたえて",
+      "かがえて",
+      "だかえて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "她怀着很大的不安去参加面试。",
+      "en": "She went into the interview carrying a great deal of anxiety."
+    },
+    "why": {
+      "zh": "「抱える（かかえる）」：抱、怀着（问题、不安）。",
+      "en": "「抱える」 is かかえる: to hold in the arms, to carry (a problem, worry)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「抱」的训读是「かか」，没有「かた」。",
+        "en": "The kun reading of 「抱」 here is かか, not かた."
+      },
+      {
+        "zh": "第二个音是清音「か」，不是「が」。",
+        "en": "The second sound is unvoiced か, not が."
+      },
+      {
+        "zh": "「だく」「いだく」才是「抱」的其他读法，「だかえる」不存在。",
+        "en": "「だく」 and 「いだく」 are the other readings; 「だかえる」 doesn't exist."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-178",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "地震で、古い家が少し<<傾いて>>しまった。",
+    "options": [
+      "かたむいて",
+      "かたまいて",
+      "かたよいて",
+      "かだむいて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "地震把老房子震得有点倾斜了。",
+      "en": "The earthquake left the old house leaning a little."
+    },
+    "why": {
+      "zh": "「傾く（かたむく）」：倾斜。",
+      "en": "「傾く」 is かたむく: to tilt, lean."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「かたまる」是「固まる」（变硬），不是「傾く」。",
+        "en": "かたまる is 「固まる」 (to harden), not 「傾く」."
+      },
+      {
+        "zh": "「かたよる」是「偏る」（偏向），读音和「傾く」不同。",
+        "en": "かたよる is 「偏る」 (to be biased), a different word."
+      },
+      {
+        "zh": "第二个音是清音「た」，不是「だ」。",
+        "en": "The second sound is unvoiced た, not だ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-179",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "二つの会社が市場のシェアを<<争って>>いる。",
+    "options": [
+      "あらそって",
+      "あらがって",
+      "あそらって",
+      "あらぞって"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "两家公司在争夺市场份额。",
+      "en": "Two companies are fighting over market share."
+    },
+    "why": {
+      "zh": "「争う（あらそう）」：争夺、竞争。",
+      "en": "「争う」 is あらそう: to compete, to contend."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「あらがう」是「抗う」（抵抗），不是「争う」。",
+        "en": "あらがう is 「抗う」 (to resist), not 「争う」."
+      },
+      {
+        "zh": "音的顺序是「あ・ら・そ・う」，不是「あそら」。",
+        "en": "The order is あ・ら・そ・う, not あそら."
+      },
+      {
+        "zh": "第三个音是清音「そ」，不是「ぞ」。",
+        "en": "The third sound is unvoiced そ, not ぞ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-180",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "釣り糸が木の枝に<<絡まって>>、なかなか取れない。",
+    "options": [
+      "からまって",
+      "はさまって",
+      "つかまって",
+      "こまって"
+    ],
+    "tr": {
+      "zh": "钓鱼线缠在树枝上，怎么也弄不下来。",
+      "en": "The fishing line got tangled in a branch and won't come loose."
+    },
+    "why": {
+      "zh": "「絡まる（からまる）」：缠绕、缠住。他动词是「絡める」，近义「絡む（からむ）」。",
+      "en": "「絡まる」 is からまる: to get tangled. Related: 「絡む」 (からむ), transitive 「絡める」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はさまる」是「挟まる」（夹住）。",
+        "en": "はさまる is 「挟まる」, to get caught between."
+      },
+      {
+        "zh": "「つかまる」是「捕まる・掴まる」（被抓住；抓住）。",
+        "en": "つかまる is 「捕まる／掴まる」, to be caught / to hold on."
+      },
+      {
+        "zh": "「こまる」是「困る」（为难），「絡」不读「こ」。",
+        "en": "こまる is 「困る」, to be troubled; 「絡」 isn't read こ."
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "id": "n2-mg-182",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "電車の遅れでダイヤが大きく<<乱れた>>。",
+    "options": [
+      "みだれた",
+      "みたれた",
+      "まだれた",
+      "あれた"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "电车晚点，运行时刻表大乱。",
+      "en": "Train delays threw the timetable into disarray."
+    },
+    "why": {
+      "zh": "「乱れる（みだれる）」：乱、紊乱。音读「らん」（「混乱」）。",
+      "en": "「乱れる」 is みだれる: to be disordered. The on reading is らん (「混乱」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第二个音是浊音「だ」，不是「た」。",
+        "en": "The second sound is voiced だ, not た."
+      },
+      {
+        "zh": "第一个音是「み」，不是「ま」。",
+        "en": "The first sound is み, not ま."
+      },
+      {
+        "zh": "「あれた」是「荒れた」（变得混乱、荒废），意思相近但字不同。",
+        "en": "あれた is 「荒れた」 (became rough): close in meaning, but a different kanji."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-183",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "駅前で、新しい会員になるよう<<勧誘>>された。",
+    "options": [
+      "かんゆう",
+      "かんゆ",
+      "かんにゅう",
+      "げんゆう"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "在车站前被劝诱加入成为新会员。",
+      "en": "I was solicited to become a new member in front of the station."
+    },
+    "why": {
+      "zh": "「勧（かん）」+「誘（ゆう）」：「かんゆう」，劝说拉人加入。",
+      "en": "「勧」 is かん and 「誘」 is ゆう: かんゆう, soliciting someone to join."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「誘」是长音「ゆう」，不能缩短。",
+        "en": "「誘」 is the long ゆう — don't shorten it."
+      },
+      {
+        "zh": "「かんにゅう」像「加入（かにゅう）」，但「誘」读「ゆう」。",
+        "en": "かんにゅう resembles 「加入」 (かにゅう), but 「誘」 is ゆう."
+      },
+      {
+        "zh": "「勧」读「かん」，不是「げん」。",
+        "en": "「勧」 is かん, not げん."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-184",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "二つのチームは優勝を<<競って>>、最後まで一歩も譲らなかった。",
+    "options": [
+      "きそって",
+      "ぎそって",
+      "きおって",
+      "きょうって"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "两支队伍争夺冠军，到最后一步也不让。",
+      "en": "The two teams vied for the title and didn't give an inch until the end."
+    },
+    "why": {
+      "zh": "「競う（きそう）」：竞争、争着做。音读「きょう」（「競争」）。",
+      "en": "「競う」 is きそう: to compete. The on reading is きょう (「競争」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第一个音是清音「き」，不是「ぎ」。",
+        "en": "The first sound is unvoiced き, not ぎ."
+      },
+      {
+        "zh": "「きおう」是「気負う」，不是「競う」。",
+        "en": "きおう is 「気負う」, not 「競う」."
+      },
+      {
+        "zh": "「きょう」是音读（「競争」），动词读训读「きそう」。",
+        "en": "きょう is the on reading (「競争」); the verb is きそう."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-187",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "環境問題をめぐって、学生たちが活発に<<討論>>した。",
+    "options": [
+      "とうろん",
+      "とうろう",
+      "どうろん",
+      "とろん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "学生们围绕环境问题展开了热烈的讨论。",
+      "en": "Students held a lively debate on environmental issues."
+    },
+    "why": {
+      "zh": "「討（とう）」+「論（ろん）」：「とうろん」，辩论、讨论。",
+      "en": "「討」 is とう and 「論」 is ろん: とうろん, debate."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「論」读「ろん」，不是「ろう」。",
+        "en": "「論」 is ろん, not ろう."
+      },
+      {
+        "zh": "第一个音是清音「と」，不是「ど」。",
+        "en": "The first sound is unvoiced と, not ど."
+      },
+      {
+        "zh": "「討」是长音「とう」，不能缩短。",
+        "en": "「討」 is the long とう — don't shorten it."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-188",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "祖母の<<介護>>のために、仕事を減らすことにした。",
+    "options": [
+      "かいご",
+      "かいこ",
+      "かいごう",
+      "がいご"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "为了护理祖母，我决定减少工作。",
+      "en": "I decided to cut back on work to care for my grandmother."
+    },
+    "why": {
+      "zh": "「介（かい）」+「護（ご）」：「かいご」，护理、照护。",
+      "en": "「介」 is かい and 「護」 is ご: かいご, nursing care."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「護」是浊音「ご」，不是「こ」。",
+        "en": "「護」 is voiced ご, not こ."
+      },
+      {
+        "zh": "「護」是短音「ご」，没有长音。",
+        "en": "「護」 is the short ご — no long vowel."
+      },
+      {
+        "zh": "第一个音是清音「か」，不是「が」。",
+        "en": "The first sound is unvoiced か, not が."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-189",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "会社は三つの部署を一つに<<統一>>することにした。",
+    "options": [
+      "とういつ",
+      "とういち",
+      "どういつ",
+      "とうえつ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "公司决定把三个部门合并统一为一个。",
+      "en": "The company decided to unify the three departments into one."
+    },
+    "why": {
+      "zh": "「統（とう）」+「一（いつ）」：「とういつ」。「一」在这里读「いつ」（如「唯一」「均一」）。",
+      "en": "「統」 is とう and 「一」 is いつ here (as in 「唯一」, 「均一」): とういつ."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「一」在这个词里读「いつ」，不是「いち」。",
+        "en": "In this word 「一」 is いつ, not いち."
+      },
+      {
+        "zh": "「どういつ」是「同一」，「統」读清音「とう」。",
+        "en": "どういつ is 「同一」; 「統」 is the unvoiced とう."
+      },
+      {
+        "zh": "「一」读「いち」或「いつ」，没有「えつ」。",
+        "en": "「一」 is いち or いつ, never えつ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-191",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "学んだ知識を実際の仕事で<<実践>>することが大切だ。",
+    "options": [
+      "じっせん",
+      "じっぜん",
+      "じつせん",
+      "じっさん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "重要的是把学到的知识在实际工作中付诸实践。",
+      "en": "It is important to put what you've learned into practice in real work."
+    },
+    "why": {
+      "zh": "「実（じつ）」+「践（せん）」：「実践」读「じっせん」，「実」后接「せ」行时促音化。",
+      "en": "「実」+「践」 is じっせん: じつ becomes じっ before the せ sound."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「践」读清音「せん」，不是「ぜん」。",
+        "en": "「践」 is unvoiced せん, not ぜん."
+      },
+      {
+        "zh": "「実」在这里要促音化为「じっ」，不读「じつ」。",
+        "en": "「実」 turns into じっ here, not じつ."
+      },
+      {
+        "zh": "「践」读「せん」，不是「さん」。",
+        "en": "「践」 is せん, not さん."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-192",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "棒を地面に<<垂直>>に立てて、高さを測った。",
+    "options": [
+      "すいちょく",
+      "ずいちょく",
+      "すいじょく",
+      "すいちょ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "把棍子垂直立在地上，测量高度。",
+      "en": "I stood the pole vertically on the ground and measured its height."
+    },
+    "why": {
+      "zh": "「垂（すい）」+「直（ちょく）」：「すいちょく」，垂直。",
+      "en": "「垂」 is すい and 「直」 is ちょく: すいちょく, perpendicular."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "第一个音是清音「す」，不是「ず」。",
+        "en": "The first sound is unvoiced す, not ず."
+      },
+      {
+        "zh": "「直」读「ちょく」，不是「じょく」。",
+        "en": "「直」 is ちょく, not じょく."
+      },
+      {
+        "zh": "「直」读「ちょく」，不能缺少「く」。",
+        "en": "「直」 is ちょく; the final く can't be dropped."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-193",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "その会社は新しい営業担当者の<<求人>>を出している。",
+    "options": [
+      "きゅうじん",
+      "きゅうにん",
+      "ぐうじん",
+      "きゅじん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "那家公司正在招聘新的销售人员。",
+      "en": "The company is advertising for new sales staff."
+    },
+    "why": {
+      "zh": "「求（きゅう）」+「人（じん）」：「きゅうじん」，招聘人才。",
+      "en": "「求」 is きゅう and 「人」 is じん: きゅうじん, a job opening."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「人」在这个词里读「じん」，不是「にん」。",
+        "en": "In this word 「人」 is じん, not にん."
+      },
+      {
+        "zh": "第一个音是「きゅう」，不是「ぐう」。",
+        "en": "The first sound is きゅう, not ぐう."
+      },
+      {
+        "zh": "「求」是长音「きゅう」，不能缩短。",
+        "en": "「求」 is the long きゅう — don't shorten it."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-194",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "床にガラスの<<破片>>が散らばっていた。",
+    "options": [
+      "はへん",
+      "はぺん",
+      "ばへん",
+      "はっぺん"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "地板上散落着玻璃碎片。",
+      "en": "Shards of glass were scattered over the floor."
+    },
+    "why": {
+      "zh": "「破（は）」+「片（へん）」：「はへん」，碎片。",
+      "en": "「破」 is は and 「片」 is へん: はへん, a fragment."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「片」读「へん」，不是「ぺん」。",
+        "en": "「片」 is へん, not ぺん."
+      },
+      {
+        "zh": "第一个音是清音「は」，不是「ば」。",
+        "en": "The first sound is unvoiced は, not ば."
+      },
+      {
+        "zh": "「破」后面不促音化，读「はへん」。",
+        "en": "There is no small っ after 「破」 in this word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-195",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "消防士たちは<<勇ましい>>姿で火の中へ入っていった。",
+    "options": [
+      "いさましい",
+      "ゆうましい",
+      "いざましい",
+      "いたましい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "消防员们以英勇的身姿冲进了火场。",
+      "en": "The firefighters walked into the flames, looking brave and gallant."
+    },
+    "why": {
+      "zh": "「勇（いさ）ましい」：勇敢的。音读「ゆう」（「勇気」）。",
+      "en": "「勇ましい」 is いさましい: brave. The on reading is ゆう (「勇気」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「勇」在形容词里读训读「いさ」，不是音读「ゆう」。",
+        "en": "In the adjective 「勇」 is the kun いさ, not the on ゆう."
+      },
+      {
+        "zh": "第二个音是清音「さ」，不是「ざ」。",
+        "en": "The second sound is unvoiced さ, not ざ."
+      },
+      {
+        "zh": "「いたましい」是「痛ましい」（令人心痛），不是「勇ましい」。",
+        "en": "いたましい is 「痛ましい」 (pitiful), not 「勇ましい」."
+      }
+    ]
+  }
+]

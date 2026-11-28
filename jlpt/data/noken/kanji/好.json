@@ -1,0 +1,49 @@
+{
+  "character": "好",
+  "level": "n5",
+  "meanings": {
+    "es": ["gustar"],
+    "en": ["to like"]
+  },
+  "onyomi": ["コウ"],
+  "kunyomi": ["す.き"],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "好[す]き",
+      "meaning": {
+        "es": "gustar",
+        "en": "to like"
+      }
+    },
+    {
+      "word": "好況[こうきょう]",
+      "meaning": {
+        "es": "buena coyuntura económica",
+        "en": "good economic conditions"
+      }
+    },
+    {
+      "word": "好都合[こうつごう]",
+      "meaning": {
+        "es": "favorable",
+        "en": "favourable"
+      }
+    },
+    {
+      "word": "好意[こうい]",
+      "meaning": {
+        "es": "amabilidad",
+        "en": "kindness"
+      }
+    },
+    {
+      "word": "好物[こうぶつ]",
+      "meaning": {
+        "es": "plato preferido",
+        "en": "favourite dish"
+      }
+    }
+  ],
+  "similar": ["姉", "始"]
+}

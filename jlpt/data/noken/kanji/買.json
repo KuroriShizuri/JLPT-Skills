@@ -1,0 +1,57 @@
+{
+  "character": "買",
+  "level": "n5",
+  "lesson": 6,
+  "meanings": {
+    "es": ["comprar"],
+    "en": ["to buy"]
+  },
+  "onyomi": ["バイ"],
+  "kunyomi": ["か.う"],
+  "strokes": 12,
+  "examples": [
+    {
+      "word": "買[か]います",
+      "meaning": {
+        "es": "comprar",
+        "en": "to buy"
+      }
+    },
+    {
+      "word": "買[か]い 物[もの]",
+      "meaning": {
+        "es": "compras",
+        "en": "shopping"
+      }
+    },
+    {
+      "word": "買[か]う",
+      "meaning": {
+        "es": "comprar",
+        "en": "to buy"
+      }
+    },
+    {
+      "word": "買[か]い 手[て]",
+      "meaning": {
+        "es": "comprador",
+        "en": "buyer"
+      }
+    },
+    {
+      "word": "売買[ばいばい]",
+      "meaning": {
+        "es": "compraventa",
+        "en": "buying and selling"
+      }
+    },
+    {
+      "word": "購買[こうばい]",
+      "meaning": {
+        "es": "adquisición",
+        "en": "purchase, acquisition"
+      }
+    }
+  ],
+  "similar": ["見"]
+}

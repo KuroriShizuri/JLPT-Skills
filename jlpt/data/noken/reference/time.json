@@ -1,0 +1,185 @@
+{
+  "level": "n5",
+  "slug": "time",
+  "title": {
+    "es": "La hora",
+    "en": "Telling the time"
+  },
+  "description": {
+    "es": "Cómo decir la hora, los minutos y cuánto dura algo.",
+    "en": "How to tell the time, count minutes and say how long something lasts."
+  },
+  "order": 3,
+  "sections": [
+    {
+      "id": "hours",
+      "title": {
+        "es": "Las horas — 〜時[じ]",
+        "en": "Hours — 〜時[じ]"
+      },
+      "tables": [
+        {
+          "headers": [
+            {
+              "es": "Hora",
+              "en": "Hour"
+            },
+            {
+              "es": "Lectura",
+              "en": "Reading"
+            }
+          ],
+          "rows": [
+            ["1", "いちじ"],
+            ["2", "にじ"],
+            ["3", "さんじ"],
+            ["4", "よじ"],
+            ["5", "ごじ"],
+            ["6", "ろくじ"],
+            ["7", "しちじ"],
+            ["8", "はちじ"],
+            ["9", "くじ"],
+            ["10", "じゅうじ"],
+            ["11", "じゅういちじ"],
+            ["12", "じゅうにじ"],
+            ["?", "なんじ"]
+          ]
+        }
+      ],
+      "note": {
+        "es": "Ojo con 4 よじ, 7 しちじ y 9 くじ, que no siguen la lectura habitual.",
+        "en": "Watch out for 4 よじ, 7 しちじ and 9 くじ, which don't follow the usual reading."
+      }
+    },
+    {
+      "id": "minutes",
+      "title": {
+        "es": "Los minutos — 〜分[ふん]",
+        "en": "Minutes — 〜分[ふん]"
+      },
+      "tables": [
+        {
+          "headers": [
+            {
+              "es": "Minuto",
+              "en": "Minute"
+            },
+            {
+              "es": "Lectura",
+              "en": "Reading"
+            }
+          ],
+          "rows": [
+            ["1", "いっぷん"],
+            ["2", "にふん"],
+            ["3", "さんぷん"],
+            ["4", "よんぷん"],
+            ["5", "ごふん"],
+            ["6", "ろっぷん"],
+            ["7", "ななふん"],
+            ["8", "はっぷん"],
+            ["9", "きゅうふん"],
+            ["10", "じゅっぷん、じっぷん"],
+            ["15", "じゅうごふん"],
+            ["30", "さんじゅっぷん、さんじっぷん、はん"],
+            ["?", "なんぷん"]
+          ]
+        }
+      ],
+      "note": {
+        "es": "«Y media» se dice 半[はん]: 9 時半[じはん] son las nueve y media.",
+        "en": "\"Half past\" is 半[はん]: 9 時半[じはん] is half past nine."
+      }
+    },
+    {
+      "id": "duration",
+      "title": {
+        "es": "Duración — 〜時間[じかん]",
+        "en": "Duration — 〜時間[じかん]"
+      },
+      "tables": [
+        {
+          "headers": [
+            {
+              "es": "Cantidad",
+              "en": "Quantity"
+            },
+            {
+              "es": "Horas",
+              "en": "Hours"
+            }
+          ],
+          "rows": [
+            ["1", "いちじかん"],
+            ["2", "にじかん"],
+            ["3", "さんじかん"],
+            ["4", "よじかん"],
+            ["5", "ごじかん"],
+            ["6", "ろくじかん"],
+            ["7", "ななじかん、しちじかん"],
+            ["8", "はちじかん"],
+            ["9", "くじかん"],
+            ["10", "じゅうじかん"],
+            ["?", "なんじかん"]
+          ]
+        }
+      ],
+      "note": {
+        "es": "No confundas 4 時[じ] (las cuatro) con 4 時間[じかん] (cuatro horas).",
+        "en": "Don't confuse 4 時[じ] (four o'clock) with 4 時間[じかん] (four hours)."
+      }
+    },
+    {
+      "id": "period",
+      "title": {
+        "es": "Períodos",
+        "en": "Periods"
+      },
+      "tables": [
+        {
+          "headers": [
+            {
+              "es": "Cantidad",
+              "en": "Quantity"
+            },
+            {
+              "es": "Días",
+              "en": "Days"
+            },
+            {
+              "es": "Semanas",
+              "en": "Weeks"
+            },
+            {
+              "es": "Meses",
+              "en": "Months"
+            },
+            {
+              "es": "Años",
+              "en": "Years"
+            }
+          ],
+          "rows": [
+            ["1", "いちにち", "いっしゅうかん", "いっかげつ", "いちねん"],
+            ["2", "ふつか", "にしゅうかん", "にかげつ", "にねん"],
+            ["3", "みっか", "さんしゅうかん", "さんかげつ", "さんねん"],
+            ["4", "よっか", "よんしゅうかん", "よんかげつ", "よねん"],
+            ["5", "いつか", "ごしゅうかん", "ごかげつ", "ごねん"],
+            ["6", "むいか", "ろくしゅうかん", "ろっかげつ、はんとし", "ろくねん"],
+            ["7", "なのか", "ななしゅうかん", "ななかげつ", "ななねん、しちねん"],
+            ["8", "ようか", "はっしゅうかん", "はちかげつ、はっかげつ", "はちねん"],
+            ["9", "ここのか", "きゅうしゅうかん", "きゅうかげつ", "きゅうねん"],
+            [
+              "10",
+              "とおか",
+              "じゅっしゅうかん、じっしゅうかん",
+              "じゅっかげつ、じっかげつ",
+              "じゅうねん"
+            ],
+            ["?", "なんにち", "なんしゅうかん", "なんかげつ", "なんねん"]
+          ]
+        }
+      ]
+    }
+  ]
+}

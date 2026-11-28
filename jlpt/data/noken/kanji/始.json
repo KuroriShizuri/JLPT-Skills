@@ -1,0 +1,49 @@
+{
+  "character": "始",
+  "level": "n5",
+  "meanings": {
+    "es": ["empezar"],
+    "en": ["to begin"]
+  },
+  "onyomi": ["シ"],
+  "kunyomi": ["はじ.める"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "始[はじ]める",
+      "meaning": {
+        "es": "empezar",
+        "en": "to begin"
+      }
+    },
+    {
+      "word": "開始[かいし]",
+      "meaning": {
+        "es": "inicio",
+        "en": "start"
+      }
+    },
+    {
+      "word": "始動[しどう]",
+      "meaning": {
+        "es": "puesta en marcha",
+        "en": "start-up"
+      }
+    },
+    {
+      "word": "始業式[しぎょうしき]",
+      "meaning": {
+        "es": "ceremonia de apertura",
+        "en": "opening ceremony"
+      }
+    },
+    {
+      "word": "始末[しまつ]",
+      "meaning": {
+        "es": "ocuparse de, arreglar",
+        "en": "to deal with, to sort out"
+      }
+    }
+  ],
+  "similar": ["姉", "妹"]
+}

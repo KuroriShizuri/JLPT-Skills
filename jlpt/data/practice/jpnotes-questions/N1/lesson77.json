@@ -1,0 +1,895 @@
+[
+  {
+    "id": "n1-l77-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#1"
+    ],
+    "difficulty": 2,
+    "stem": "この複雑な事件を解決できる刑事は、署内では佐藤さん（　）ほかにいないだろう。",
+    "options": [
+      "をめぐって",
+      "をおいて",
+      "にとどまらず",
+      "を皮切りに"
+    ],
+    "answer": 1,
+    "full": "この複雑な事件を解決できる刑事は、署内では佐藤さんをおいてほかにいないだろう。",
+    "tr": {
+      "zh": "能解决这桩复杂案件的刑警，在警署里恐怕非佐藤莫属。",
+      "en": "In the whole station, there's probably no detective but Sato who could solve this complicated case."
+    },
+    "why": {
+      "zh": "线索：空格后是「ほかにいない」，是否定；句子在说能破这个案子的只有佐藤一个人。\n规则：「名词＋をおいて（ほかに）〜ない」＝除了A再没有别的，非A莫属，带很高的评价；后项是「いない」「ない」这类否定。",
+      "en": "Clue: After the blank comes 「ほかにいない」, a negative: the sentence says Sato is the one person who could solve the case.\nRule: 「noun ＋ をおいて（ほかに）〜ない」 = nobody / nothing but A, with high praise; the main clause is a negative such as 「いない」 or 「ない」."
+    },
+    "wrong": [
+      {
+        "zh": "「をめぐって」是“围绕……（争论、展开）”，和「ほかにいない」接不上。",
+        "en": "「をめぐって」 (concerning, over) doesn't connect with 「ほかにいない」."
+      },
+      null,
+      {
+        "zh": "「にとどまらず」表示范围扩大，后项应是“还扩展到……”，不和「ほかにいない」呼应。",
+        "en": "「にとどまらず」 (going beyond) needs a wider scope after it, not 「ほかにいない」."
+      },
+      {
+        "zh": "「を皮切りに」表示一连串事情的开端，和挑选人选无关。",
+        "en": "「を皮切りに」 marks the start of a series, nothing to do with choosing a person."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#1",
+      "lesson77#7"
+    ],
+    "difficulty": 2,
+    "stem": "長年の懸案だった本社移転を決断するなら、景気が回復しつつある今（　）ほかに時機はない。",
+    "options": [
+      "を限りに",
+      "を皮切りに",
+      "をおいて",
+      "に至って"
+    ],
+    "answer": 2,
+    "full": "長年の懸案だった本社移転を決断するなら、景気が回復しつつある今をおいてほかに時機はない。",
+    "tr": {
+      "zh": "如果要下决心解决多年悬而未决的总部搬迁，除了经济正在复苏的现在，再没有别的时机了。",
+      "en": "If we're going to decide on the long-pending head-office move, there's no time but now, while the economy is recovering."
+    },
+    "why": {
+      "zh": "线索：空格前是「今」，后面是「ほかに時機はない」；句子说现在是唯一合适的时机。\n规则：「名词＋をおいてほかに〜ない」＝除了A再没有更合适的；A也可以是时间：「今をおいてほかに機会はない」。",
+      "en": "Clue: Before the blank is 「今」, and after it 「ほかに時機はない」: now is the one right moment.\nRule: 「noun ＋ をおいてほかに〜ない」 = there is nothing better than A; A can be a time too: 「今をおいてほかに機会はない」."
+    },
+    "wrong": [
+      {
+        "zh": "「を限りに」表示到某时点为止、此后不再，后项应是“结束”，不是「ほかに〜ない」。",
+        "en": "「を限りに」 marks a point after which something stops; it isn't followed by 「ほかに〜ない」."
+      },
+      {
+        "zh": "「を皮切りに」表示一连串事情的开端，不和「ほかに〜ない」呼应。",
+        "en": "「を皮切りに」 marks the first of a series and doesn't pair with 「ほかに〜ない」."
+      },
+      null,
+      {
+        "zh": "「に至って」是“到了……地步才……”，和「ほかに〜ない」接不上。",
+        "en": "「に至って」 (only when it came to…) doesn't lead into 「ほかに〜ない」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-003",
+    "type": "narabe",
+    "refs": [
+      "lesson77#1"
+    ],
+    "difficulty": 2,
+    "stem": "この難しい役を演じられる俳優は、[_] [_] [★] [_] だろう。",
+    "options": [
+      "ほかにいない",
+      "山本さん",
+      "ベテランの",
+      "をおいて"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "この難しい役を演じられる俳優は、ベテランの山本さんをおいてほかにいないだろう。",
+    "tr": {
+      "zh": "能演好这个难度很大的角色的演员，恐怕非资深演员山本莫属。",
+      "en": "The only actor who could play this difficult role is probably the veteran Yamamoto."
+    },
+    "why": {
+      "zh": "线索：「をおいて」后面要接否定，选项里的「ほかにいない」正好放在句尾「だろう」前面。\n怎么排：先拼「をおいて＋ほかにいない」；「をおいて」前面接人名，「ベテランの」修饰「山本さん」。顺序：ベテランの → 山本さん → をおいて → ほかにいない，★ 是「をおいて」。\n容易错：把「ベテランの」放在「山本さん」后面。「〜の」修饰名词，要放在名词前：「ベテランの山本さん」。",
+      "en": "Clue: 「をおいて」 needs a negative after it, and 「ほかにいない」 fits right before 「だろう」 at the end.\nOrder: Build 「をおいて ＋ ほかにいない」; a person goes before 「をおいて」, with 「ベテランの」 modifying 「山本さん」: ベテランの → 山本さん → をおいて → ほかにいない. The ★ is 「をおいて」.\nTrap: Putting 「ベテランの」 after 「山本さん」. 「〜の」 modifies a noun and goes in front of it: 「ベテランの山本さん」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l77-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#2"
+    ],
+    "difficulty": 2,
+    "stem": "この祭りでは、雪国（　）幻想的な風景を楽しむことができる。",
+    "options": [
+      "たる",
+      "をおいて",
+      "ならではの",
+      "にとどまらず"
+    ],
+    "answer": 2,
+    "full": "この祭りでは、雪国ならではの幻想的な風景を楽しむことができる。",
+    "tr": {
+      "zh": "在这个节日里，可以欣赏到雪国特有的梦幻般的风景。",
+      "en": "At this festival you can enjoy dreamlike scenery found only in snow country."
+    },
+    "why": {
+      "zh": "线索：空格后面直接是名词短语「幻想的な風景」，前面是有特色的地方「雪国」，句子在称赞这种风景。\n规则：「名词＋ならではの＋名词」＝只有A才有的……，别处没有，带赞赏；修饰名词时用「ならではの」。",
+      "en": "Clue: Right after the blank is the noun phrase 「幻想的な風景」, and before it a place with its own character, 「雪国」; the sentence praises the scenery.\nRule: 「noun ＋ ならではの ＋ noun」 = a … only A has, not found elsewhere, said with admiration; before a noun it takes 「ならではの」."
+    },
+    "wrong": [
+      {
+        "zh": "「たる」接表示身份、资格的名词，表示“作为……应有的”，「雪国たる」不能修饰「風景」。",
+        "en": "「たる」 marks a role or status (\"as befits a …\"); 「雪国たる」 can't describe scenery."
+      },
+      {
+        "zh": "「をおいて」后项必须是「ほかに〜ない」这样的否定，这里没有。",
+        "en": "「をおいて」 needs a negative like 「ほかに〜ない」, which isn't here."
+      },
+      null,
+      {
+        "zh": "「にとどまらず」后接“还扩展到……”的句子，不能直接修饰名词「幻想的な風景」。",
+        "en": "「にとどまらず」 leads into a wider clause; it can't modify the noun 「幻想的な風景」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#2"
+    ],
+    "difficulty": 2,
+    "stem": "素材の味を最大限に引き出したこの一皿は、さすが老舗の料理人（　）。",
+    "options": [
+      "に限ったことではない",
+      "ならではだ",
+      "にとどまらない",
+      "をおいてほかにない"
+    ],
+    "answer": 1,
+    "full": "素材の味を最大限に引き出したこの一皿は、さすが老舗の料理人ならではだ。",
+    "tr": {
+      "zh": "这道菜把食材的味道发挥到了极致，不愧是只有老字号的厨师才做得出来。",
+      "en": "This dish brings out the very best of its ingredients — only a chef from a long-established restaurant could manage that."
+    },
+    "why": {
+      "zh": "线索：句中有「さすが」，是称赞；空格在句末，前面是名词「老舗の料理人」。\n规则：「名词＋ならではだ」放在句末，表示“这是只有A才做得到的”，常和「さすが」一起用。",
+      "en": "Clue: 「さすが」 signals praise, and the blank ends the sentence after the noun 「老舗の料理人」.\nRule: Sentence-final 「noun ＋ ならではだ」 = only A could do this; it often goes with 「さすが」."
+    },
+    "wrong": [
+      {
+        "zh": "「に限ったことではない」说某种（多为负面的）现象不只A才有，和「さすが」的称赞相反。",
+        "en": "「に限ったことではない」 says a (usually negative) thing isn't unique to A — the opposite of 「さすが」 praise."
+      },
+      null,
+      {
+        "zh": "「にとどまらない」表示超出某个范围，“不止于老店厨师”不符合句意。",
+        "en": "「にとどまらない」 (doesn't stop at) doesn't fit \"truly the work of a veteran chef\"."
+      },
+      {
+        "zh": "「をおいてほかにない」说“唯一的人选”，主语「この一皿」是菜，这里不是在挑人。",
+        "en": "「をおいてほかにない」 names the only candidate; the subject is a dish, not a choice of person."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-006",
+    "type": "narabe",
+    "refs": [
+      "lesson77#2"
+    ],
+    "difficulty": 2,
+    "stem": "職人の話を直接聞けるのは、[★] [_] [_] [_] 魅力だ。",
+    "options": [
+      "ならではの",
+      "この",
+      "工場",
+      "見学ツアー"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "full": "職人の話を直接聞けるのは、この工場見学ツアーならではの魅力だ。",
+    "tr": {
+      "zh": "能直接听工匠讲解，是这个工厂参观之旅独有的魅力。",
+      "en": "Hearing straight from the craftspeople is a draw you get only on this factory tour."
+    },
+    "why": {
+      "zh": "线索：「ならではの」前面接名词，后面接名词「魅力」；剩下的「この」「工場」「見学ツアー」要拼成一个名词。\n怎么排：「工場＋見学ツアー」组成「工場見学ツアー」，「この」放在它前面，再接「ならではの」修饰「魅力」。顺序：この → 工場 → 見学ツアー → ならではの，★ 是「この」。\n容易错：把「ならではの」放在中间（「この工場ならではの見学ツアー」）。句尾已经有名词「魅力」，「ならではの」要紧挨着它，所以放在最后一格。",
+      "en": "Clue: 「ならではの」 follows a noun and modifies the noun 「魅力」; the other pieces, 「この」「工場」「見学ツアー」, have to form one noun.\nOrder: 「工場 ＋ 見学ツアー」 makes 「工場見学ツアー」, 「この」 goes in front of it, and then 「ならではの」 modifies 「魅力」: この → 工場 → 見学ツアー → ならではの. The ★ is 「この」.\nTrap: Putting 「ならではの」 in the middle (「この工場ならではの見学ツアー」). The noun 「魅力」 is already at the end, and 「ならではの」 has to sit right before it, in the last slot."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l77-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#3"
+    ],
+    "difficulty": 2,
+    "stem": "その企業の不正問題は一社（　）、業界全体の信頼を揺るがす事態となった。",
+    "options": [
+      "に限って",
+      "にとどまらず",
+      "をおいて",
+      "ならではの"
+    ],
+    "answer": 1,
+    "full": "その企業の不正問題は一社にとどまらず、業界全体の信頼を揺るがす事態となった。",
+    "tr": {
+      "zh": "那家企业的违规问题不止于一家公司，演变成了动摇整个行业信誉的事态。",
+      "en": "The company's misconduct didn't stop at one firm; it shook trust in the entire industry."
+    },
+    "why": {
+      "zh": "线索：空格前是「一社」，后面是「業界全体の信頼を揺るがす」，问题从一家公司扩大到了整个行业。\n规则：「名词＋にとどまらず」＝不停留在A的范围里，扩展到更广的B；好事坏事都能用，多见于新闻。",
+      "en": "Clue: Before the blank is 「一社」, after it 「業界全体の信頼を揺るがす」: the problem spread from one company to the whole industry.\nRule: 「noun ＋ にとどまらず」 = not staying within A, but spreading to a wider B; fine for good or bad things, common in news."
+    },
+    "wrong": [
+      {
+        "zh": "「に限って」是“偏偏在……的时候”，不表示范围扩大。",
+        "en": "「に限って」 (of all times) doesn't express spreading beyond a scope."
+      },
+      null,
+      {
+        "zh": "「をおいて」后面要有「ほかに〜ない」的否定，这里没有。",
+        "en": "「をおいて」 needs 「ほかに〜ない」 after it."
+      },
+      {
+        "zh": "「ならではの」后面接名词，而且是称赞独有的特色，不符合句意。",
+        "en": "「ならではの」 needs a noun after it and praises something unique — neither fits."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#3"
+    ],
+    "difficulty": 3,
+    "stem": "彼の研究は新しい理論を提示する（　）、実際の政策づくりにも生かされている。",
+    "options": [
+      "はおろか",
+      "もさることながら",
+      "にとどまらず",
+      "に限らず"
+    ],
+    "answer": 2,
+    "full": "彼の研究は新しい理論を提示するにとどまらず、実際の政策づくりにも生かされている。",
+    "tr": {
+      "zh": "他的研究不止于提出新的理论，还被运用到了实际的政策制定中。",
+      "en": "His research goes beyond proposing a new theory; it is also being put to use in real policymaking."
+    },
+    "why": {
+      "zh": "线索：空格前是动词辞书形「提示する」，后面「実際の政策づくりにも生かされている」，研究走得比提出理论更远。\n规则：「名词／辞书形＋にとどまらず」＝不止于A这个范围或阶段，扩展到B；后项常有「にも」「にまで」。",
+      "en": "Clue: Before the blank is the dictionary form 「提示する」, and after it 「実際の政策づくりにも生かされている」: the research went further than proposing a theory.\nRule: 「noun / dictionary form ＋ にとどまらず」 = not stopping at the scope or stage A, but reaching B; the main clause often has 「にも」 or 「にまで」."
+    },
+    "wrong": [
+      {
+        "zh": "「はおろか」接名词，后项多为否定（连……都不），这里是积极的扩展。",
+        "en": "「はおろか」 takes a noun and is mostly negative (not even…); this is a positive extension."
+      },
+      {
+        "zh": "「もさることながら」接名词，不能接动词「提示する」。",
+        "en": "「もさることながら」 takes a noun, not the verb 「提示する」."
+      },
+      null,
+      {
+        "zh": "「に限らず」一般接名词，表示同类中的一个例子，不直接接动词辞书形。",
+        "en": "「に限らず」 normally takes a noun (one example of a group), not a dictionary-form verb."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-009",
+    "type": "narabe",
+    "refs": [
+      "lesson77#3"
+    ],
+    "difficulty": 2,
+    "stem": "彼女の活動は [_] [★] [_] [_] 及んでいる。",
+    "options": [
+      "にとどまらず",
+      "教育支援にまで",
+      "途上国の",
+      "国内"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "彼女の活動は国内にとどまらず途上国の教育支援にまで及んでいる。",
+    "tr": {
+      "zh": "她的活动不止于国内，已经扩展到发展中国家的教育援助。",
+      "en": "Her work doesn't stop at home; it extends to educational aid in developing countries."
+    },
+    "why": {
+      "zh": "线索：句尾是「及んでいる」，选项里有「教育支援にまで」，想到「AにとどまらずBにまで及ぶ」。\n怎么排：先拼「国内＋にとどまらず」；扩展到的B是「途上国の教育支援にまで」，「途上国の」修饰「教育支援」，B紧挨「及んでいる」。顺序：国内 → にとどまらず → 途上国の → 教育支援にまで，★ 是「にとどまらず」。\n容易错：把「途上国の」放在「国内」前面。「〜の」修饰的是后面的「教育支援」，不是「国内」。",
+      "en": "Clue: The sentence ends with 「及んでいる」, and one piece is 「教育支援にまで」: think 「A にとどまらず B にまで及ぶ」.\nOrder: Build 「国内 ＋ にとどまらず」 first. The wider scope B is 「途上国の教育支援にまで」, with 「途上国の」 modifying 「教育支援」, and B sits right before 「及んでいる」: 国内 → にとどまらず → 途上国の → 教育支援にまで. The ★ is 「にとどまらず」.\nTrap: Putting 「途上国の」 before 「国内」. What 「〜の」 modifies here is 「教育支援」, not 「国内」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l77-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#4"
+    ],
+    "difficulty": 2,
+    "stem": "事故の後遺症で、彼は走ること（　）、一人で歩くことさえ難しくなった。",
+    "options": [
+      "にとどまらず",
+      "はおろか",
+      "もさることながら",
+      "に限らず"
+    ],
+    "answer": 1,
+    "full": "事故の後遺症で、彼は走ることはおろか、一人で歩くことさえ難しくなった。",
+    "tr": {
+      "zh": "由于事故后遗症，他别说跑步了，连一个人走路都困难了。",
+      "en": "Because of the after-effects of the accident, he can't even walk on his own, let alone run."
+    },
+    "why": {
+      "zh": "线索：后半句有「一人で歩くことさえ難しくなった」，「さえ」是“连……都”；「走ること」比「歩くこと」更难。\n规则：「名词＋はおろか、Bさえ／も〜」＝别说A了，连更基本的B都……；后项多为否定或负面，带惊讶、无奈。",
+      "en": "Clue: The second half, 「一人で歩くことさえ難しくなった」, has 「さえ」 (even), and 「走ること」 is harder than 「歩くこと」.\nRule: 「noun ＋ はおろか、B さえ／も〜」 = let alone A, not even the more basic B; usually negative, with surprise or resignation."
+    },
+    "wrong": [
+      {
+        "zh": "「にとどまらず」是范围向外扩大，而“走路”比“跑步”更基本，方向相反。",
+        "en": "「にとどまらず」 widens the scope outward, but walking is more basic than running — the wrong direction."
+      },
+      null,
+      {
+        "zh": "「もさることながら」用于正面评价、重点在后者，不和「さえ〜難しい」这样的否定呼应。",
+        "en": "「もさることながら」 is for positive evaluation focused on B, not 「さえ〜難しい」."
+      },
+      {
+        "zh": "「に限らず」是同类的平行举例，不和「さえ」构成“别说A，连B都……”。",
+        "en": "「に限らず」 lists items side by side; it doesn't build \"let alone A, not even B\" with 「さえ」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#4"
+    ],
+    "difficulty": 2,
+    "stem": "この辺りは開発が遅れていて、鉄道（　）、路線バスさえ一日に数本しか走っていない。",
+    "options": [
+      "に至っては",
+      "はおろか",
+      "をおいて",
+      "もさることながら"
+    ],
+    "answer": 1,
+    "full": "この辺りは開発が遅れていて、鉄道はおろか、路線バスさえ一日に数本しか走っていない。",
+    "tr": {
+      "zh": "这一带开发滞后，别说铁路了，连公交车一天也只有几班。",
+      "en": "Development lags behind here: there's no railway, of course, and even the buses run only a few times a day."
+    },
+    "why": {
+      "zh": "线索：后面「路線バスさえ」有「さえ」：连更基本的公交都很少，比它高一级的「鉄道」就更不用说了。\n规则：「名词＋はおろか、Bさえ〜」＝别说A，连B都……；A是更高、更难达到的，B是更基本的。\n辨析：「に至っては」是把A本身当作最极端的例子；这里极端的情况落在B「路線バス」上，用「はおろか」。",
+      "en": "Clue: 「路線バスさえ」 has 「さえ」: even the basic buses are few, so a railway, one step higher, is out of the question.\nRule: 「noun ＋ はおろか、B さえ〜」 = let alone A, not even B; A is the higher, harder-to-reach thing and B the more basic one.\nContrast: With 「に至っては」, A itself is the extreme case. Here the extreme falls on B, 「路線バス」, so 「はおろか」."
+    },
+    "wrong": [
+      {
+        "zh": "「に至っては」是先描述整体、再举出最极端的一个，「鉄道に至っては、路線バスさえ」说不通。",
+        "en": "「に至っては」 picks the extreme case after a general statement; 「鉄道に至っては、路線バスさえ」 makes no sense."
+      },
+      null,
+      {
+        "zh": "「をおいて」后项要是「ほかに〜ない」，这里没有。",
+        "en": "「をおいて」 needs 「ほかに〜ない」 after it."
+      },
+      {
+        "zh": "「もさることながら」用于正面评价、重点在后者，不用于“连……都没有”的否定。",
+        "en": "「もさることながら」 is for positive evaluation, not \"not even…\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-012",
+    "type": "narabe",
+    "refs": [
+      "lesson77#4"
+    ],
+    "difficulty": 2,
+    "stem": "祖母は機械が苦手で、[_] [_] [★] [_] 一人ではできない。",
+    "options": [
+      "はおろか",
+      "電話を",
+      "メール",
+      "かけることさえ"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "full": "祖母は機械が苦手で、メールはおろか電話をかけることさえ一人ではできない。",
+    "tr": {
+      "zh": "祖母不擅长摆弄机器，别说发邮件了，连打电话都没法一个人完成。",
+      "en": "My grandmother is hopeless with gadgets — she can't even make a phone call on her own, let alone send an email."
+    },
+    "why": {
+      "zh": "线索：「はおろか」前面接名词，后面要有「さえ」呼应；选项里有名词「メール」和「かけることさえ」。\n怎么排：先拼「メール＋はおろか」；B是「電話をかけること」，「電話を」是「かける」的宾语，带上「さえ」接「一人ではできない」。顺序：メール → はおろか → 電話を → かけることさえ，★ 是「電話を」。\n容易错：把「電話を」放在「はおろか」前面。更难的A「メール」在「はおろか」前，更基本的B「電話をかけることさえ」在后。",
+      "en": "Clue: 「はおろか」 follows a noun and needs 「さえ」 later; the pieces include the noun 「メール」 and 「かけることさえ」.\nOrder: Build 「メール ＋ はおろか」 first. B is 「電話をかけること」: 「電話を」 is the object of 「かける」, which carries 「さえ」 into 「一人ではできない」: メール → はおろか → 電話を → かけることさえ. The ★ is 「電話を」.\nTrap: Putting 「電話を」 before 「はおろか」. The harder A, 「メール」, goes before 「はおろか」; the more basic B, 「電話をかけることさえ」, after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l77-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#5"
+    ],
+    "difficulty": 3,
+    "stem": "この小説が多くの読者を引きつけるのは、筋書きの面白さ（　）、登場人物の描写の細やかさによるところが大きい。",
+    "options": [
+      "はおろか",
+      "もさることながら",
+      "に限らず",
+      "をよそに"
+    ],
+    "answer": 1,
+    "full": "この小説が多くの読者を引きつけるのは、筋書きの面白さもさることながら、登場人物の描写の細やかさによるところが大きい。",
+    "tr": {
+      "zh": "这部小说之所以吸引众多读者，情节的趣味固然是一方面，但更主要在于人物描写的细腻。",
+      "en": "This novel draws so many readers partly for its gripping plot, but even more for its finely drawn characters."
+    },
+    "why": {
+      "zh": "线索：前面先提「筋書きの面白さ」，后面用「〜によるところが大きい」把重点放在「登場人物の描写の細やかさ」上。\n规则：「名词＋もさることながら」＝A固然不错，B更突出；先承认A，真正要强调的是B，多为正面评价。",
+      "en": "Clue: 「筋書きの面白さ」 comes first, and 「〜によるところが大きい」 then puts the weight on 「登場人物の描写の細やかさ」.\nRule: 「noun ＋ もさることながら」 = A is fine in itself, but B stands out more; A is acknowledged and B is the real point; mostly positive."
+    },
+    "wrong": [
+      {
+        "zh": "「はおろか」后项多为否定（连……都不），这里是称赞。",
+        "en": "「はおろか」 is mostly followed by a negative; this is praise."
+      },
+      null,
+      {
+        "zh": "「に限らず」是“不限于A，B也……”的平行列举，后面一般用「も」，不把重点放到B上。",
+        "en": "「に限らず」 lists A and B as equals (usually with 「も」); it doesn't shift the weight onto B."
+      },
+      {
+        "zh": "「をよそに」是“不顾（担心、反对等）”，前面要接别人的情绪或态度；“情节的趣味”不是要被无视的东西。",
+        "en": "「をよそに」 means ignoring others' worries or objections; a gripping plot isn't something being ignored."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#5"
+    ],
+    "difficulty": 2,
+    "stem": "就職先を選ぶ際は、給与（　）、職場の雰囲気や人間関係もよく見ておきたい。",
+    "options": [
+      "に至っては",
+      "はおろか",
+      "をおいて",
+      "もさることながら"
+    ],
+    "answer": 3,
+    "full": "就職先を選ぶ際は、給与もさることながら、職場の雰囲気や人間関係もよく見ておきたい。",
+    "tr": {
+      "zh": "选择工作单位时，工资固然重要，我也想好好看看职场的氛围和人际关系。",
+      "en": "When choosing an employer, salary matters, but I also want to take a good look at the atmosphere and relationships at work."
+    },
+    "why": {
+      "zh": "线索：前面先提「給与」，后面「職場の雰囲気や人間関係も」带「も」，句尾是愿望「よく見ておきたい」。\n规则：「名词＋もさることながら」＝A固然重要，B也要重视；B后面用「が」或「も」都可以，重点落在B上。",
+      "en": "Clue: 「給与」 comes first, then 「職場の雰囲気や人間関係も」 with 「も」, and the sentence ends in a wish, 「よく見ておきたい」.\nRule: 「noun ＋ もさることながら」 = A matters, but B deserves attention too; B can take 「が」 or 「も」, and the weight is on B."
+    },
+    "wrong": [
+      {
+        "zh": "「に至っては」用来举出最极端的（多为负面的）一个例子；这里是在说选工作要看哪些方面，不是举极端的例子。",
+        "en": "「に至っては」 singles out the most extreme (usually negative) case; here the sentence lists what to look at when choosing a job."
+      },
+      {
+        "zh": "「はおろか」后项多为否定，不能接「〜ておきたい」这样的意志表达。",
+        "en": "「はおろか」 is mostly negative and can't lead into a wish like 「〜ておきたい」."
+      },
+      {
+        "zh": "「をおいて」后项要是「ほかに〜ない」，这里没有。",
+        "en": "「をおいて」 needs 「ほかに〜ない」 after it."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l77-015",
+    "type": "narabe",
+    "refs": [
+      "lesson77#5"
+    ],
+    "difficulty": 2,
+    "stem": "この映画は、[_] [_] [_] [★] 映像の美しさが高く評価されている。",
+    "options": [
+      "ストーリーの",
+      "も",
+      "さることながら",
+      "面白さ"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "full": "この映画は、ストーリーの面白さもさることながら映像の美しさが高く評価されている。",
+    "tr": {
+      "zh": "这部电影故事精彩固然不错，但画面之美更是备受好评。",
+      "en": "The film's story is gripping, but it is its visual beauty that has won the highest praise."
+    },
+    "why": {
+      "zh": "线索：「さることながら」前面要有「も」，组成「もさることながら」；它前面接名词。\n怎么排：「ストーリーの」修饰「面白さ」，组成名词「ストーリーの面白さ」；后面接「も＋さることながら」，再接重点B「映像の美しさが」。顺序：ストーリーの → 面白さ → も → さることながら，★ 是「さることながら」。\n容易错：把「も」放在「ストーリーの」后面。「〜の」后面要先接名词「面白さ」，「も」接在整个名词「ストーリーの面白さ」后面。",
+      "en": "Clue: 「さることながら」 needs 「も」 in front to make 「もさることながら」, which follows a noun.\nOrder: 「ストーリーの」 modifies 「面白さ」, giving the noun 「ストーリーの面白さ」; then comes 「も ＋ さることながら」, and after it the real focus, 「映像の美しさが」: ストーリーの → 面白さ → も → さることながら. The ★ is 「さることながら」.\nTrap: Putting 「も」 right after 「ストーリーの」. 「〜の」 needs its noun 「面白さ」 first; 「も」 goes after the whole noun 「ストーリーの面白さ」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l77-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#6"
+    ],
+    "difficulty": 2,
+    "stem": "彼女が会議の資料を忘れてくるのは、今回（　）。これでもう三度目だ。",
+    "options": [
+      "に限る",
+      "を限りにする",
+      "に限ったことではない",
+      "をおいてほかにない"
+    ],
+    "answer": 2,
+    "full": "彼女が会議の資料を忘れてくるのは、今回に限ったことではない。これでもう三度目だ。",
+    "tr": {
+      "zh": "她忘带会议资料又不是这一次才有的事，这已经是第三次了。",
+      "en": "It's not just this once that she's forgotten the meeting papers — this is already the third time."
+    },
+    "why": {
+      "zh": "线索：后句「これでもう三度目だ」说明这种事不只这一次；空格在句末，前面是「今回」。\n规则：「名词＋に限ったことではない」放在句末作谓语，说这种（多为负面的）情况不只A才有；「今回に限ったことではない」＝又不是只有这一次，带不满。",
+      "en": "Clue: The next sentence, 「これでもう三度目だ」, shows it isn't just this once; the blank ends the sentence after 「今回」.\nRule: Sentence-final 「noun ＋ に限ったことではない」 = this (usually negative) situation isn't limited to A; 「今回に限ったことではない」 = it's not just this time, said with irritation."
+    },
+    "wrong": [
+      {
+        "zh": "「に限る」是“……最好”，“这次最好”意思不通。",
+        "en": "「に限る」 (… is best) makes no sense here."
+      },
+      {
+        "zh": "「を限りに」表示以某时为限此后不再，后面要接“结束”的动作，不能这样作谓语。",
+        "en": "「を限りに」 marks a cut-off and needs an ending verb after it; it can't stand as the predicate like this."
+      },
+      null,
+      {
+        "zh": "「をおいてほかにない」意为“非……莫属”，和“已经第三次了”矛盾。",
+        "en": "「をおいてほかにない」 (none but) contradicts \"the third time already\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#6"
+    ],
+    "difficulty": 2,
+    "stem": "ネット上の誹謗中傷は有名人（　）、ごく普通の人も被害に遭っている。",
+    "options": [
+      "ともなると",
+      "に限ったことではなく",
+      "をおいて",
+      "に限って"
+    ],
+    "answer": 1,
+    "full": "ネット上の誹謗中傷は有名人に限ったことではなく、ごく普通の人も被害に遭っている。",
+    "tr": {
+      "zh": "网络上的诽谤中伤并不只针对名人，很普通的人也会受害。",
+      "en": "Online abuse isn't something only celebrities face; perfectly ordinary people suffer from it too."
+    },
+    "why": {
+      "zh": "线索：后半句「ごく普通の人も被害に遭っている」带「も」，说受害的不只名人；空格在句中，后面还有句子。\n规则：「名词＋に限ったことではない」用在句中时变成「に限ったことではなく」，说这种负面现象不只A才有，B也有。",
+      "en": "Clue: The second half, 「ごく普通の人も被害に遭っている」, has 「も」: it isn't only celebrities. The blank is mid-sentence, with a clause after it.\nRule: Mid-sentence, 「noun ＋ に限ったことではない」 becomes 「に限ったことではなく」: this negative phenomenon isn't confined to A; B has it too."
+    },
+    "wrong": [
+      {
+        "zh": "「ともなると」是“一到了……的地步，就自然……”，「有名人ともなると、普通の人も」前后矛盾。",
+        "en": "「ともなると」 is \"once you reach the level of …\"; it clashes with \"ordinary people too\"."
+      },
+      null,
+      {
+        "zh": "「をおいて」后项要是「ほかに〜ない」，这里没有。",
+        "en": "「をおいて」 needs 「ほかに〜ない」 after it."
+      },
+      {
+        "zh": "「に限って」是“偏偏……”，不表示“不只是……”。",
+        "en": "「に限って」 means \"of all people/times\", not \"not only\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-018",
+    "type": "narabe",
+    "refs": [
+      "lesson77#6"
+    ],
+    "difficulty": 2,
+    "stem": "休日に仕事のメールを確認してしまうのは、[_] [★] [_] [_]。",
+    "options": [
+      "何も",
+      "ことではない",
+      "限った",
+      "管理職に"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "full": "休日に仕事のメールを確認してしまうのは、何も管理職に限ったことではない。",
+    "tr": {
+      "zh": "休息日忍不住查看工作邮件的，并不只是管理层。",
+      "en": "It's by no means only managers who end up checking work email on their days off."
+    },
+    "why": {
+      "zh": "线索：「限った」和「ことではない」能拼成句末的「に限ったことではない」，需要的「に」在「管理職に」里；「何も」放在否定前加强语气。\n怎么排：先拼「管理職に＋限った＋ことではない」（不只管理层才这样）；「何も〜ない」＝“并不是……”，「何も」放在最前面。顺序：何も → 管理職に → 限った → ことではない，★ 是「管理職に」。\n容易错：把「何も」当成宾语（“什么都”），放在「限った」前面。这里的「何も」是加强否定的副词，放在整个谓语前面。",
+      "en": "Clue: 「限った」 and 「ことではない」 make the sentence-final 「に限ったことではない」, and the needed 「に」 is in 「管理職に」; 「何も」 strengthens a negative.\nOrder: Build 「管理職に ＋ 限った ＋ ことではない」 (not only managers); 「何も〜ない」 means \"by no means\", so 「何も」 goes first: 何も → 管理職に → 限った → ことではない. The ★ is 「管理職に」.\nTrap: Treating 「何も」 as an object (\"anything\") and putting it before 「限った」. Here 「何も」 is an adverb that strengthens the negative and comes before the whole predicate."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l77-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#7"
+    ],
+    "difficulty": 2,
+    "stem": "創業五十年の当館は、本年三月末（　）営業を終了いたします。長らくのご愛顧に心より御礼申し上げます。",
+    "options": [
+      "をよそに",
+      "を皮切りに",
+      "を限りに",
+      "に至って"
+    ],
+    "answer": 2,
+    "full": "創業五十年の当館は、本年三月末を限りに営業を終了いたします。長らくのご愛顧に心より御礼申し上げます。",
+    "tr": {
+      "zh": "创业五十年的本馆将于今年三月底停止营业。衷心感谢多年来的惠顾。",
+      "en": "After fifty years in business, we will close at the end of March this year. Thank you sincerely for your long patronage."
+    },
+    "why": {
+      "zh": "线索：空格前是时间名词「三月末」，后面是表示结束的「営業を終了いたします」，后句又是感谢惠顾的告别语。\n规则：「时间名词＋を限りに」＝以这个时点为限，此后不再继续；后项是「やめる」「閉店する」「終了する」这类表示结束的词，常带惜别之情。",
+      "en": "Clue: Before the blank is the time noun 「三月末」, after it the ending 「営業を終了いたします」, and the next sentence is a farewell thanking customers.\nRule: 「time noun ＋ を限りに」 = as of that point, it stops; the main clause has an ending word such as 「やめる」「閉店する」「終了する」, often with a sense of farewell."
+    },
+    "wrong": [
+      {
+        "zh": "「をよそに」是“不顾……”，和时间名词「三月末」接不上。",
+        "en": "「をよそに」 (paying no heed to) doesn't attach to a date like 「三月末」."
+      },
+      {
+        "zh": "「を皮切りに」表示一连串事情的开端，和“结束营业”相反。",
+        "en": "「を皮切りに」 marks a start, the opposite of closing."
+      },
+      null,
+      {
+        "zh": "「に至って」是“事态发展到……地步才……”，和“到三月底结束营业”不符。",
+        "en": "「に至って」 (only when things reached…) doesn't fit a planned closing date."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#7"
+    ],
+    "difficulty": 3,
+    "stem": "迷子になった子どもの名前を、母親は声（　）呼び続けた。",
+    "options": [
+      "にとどまらず",
+      "を限りに",
+      "をおいて",
+      "を皮切りに"
+    ],
+    "answer": 1,
+    "full": "迷子になった子どもの名前を、母親は声を限りに呼び続けた。",
+    "tr": {
+      "zh": "母亲声嘶力竭地不停呼喊着走失孩子的名字。",
+      "en": "The mother kept calling her lost child's name at the top of her voice."
+    },
+    "why": {
+      "zh": "线索：空格前是「声」，后面是「呼び続けた」；母亲在拼命地喊孩子的名字。\n规则：「声を限りに」是固定说法，＝用尽全力、扯着嗓子（喊）；这里的「を限りに」是“用到极限”，和时间无关。\n辨析：「を限りに」接时间名词时是“到……为止，此后不再”；「声」不是时间点，这里取的是“极限”的意思。",
+      "en": "Clue: Before the blank is 「声」, after it 「呼び続けた」: the mother is calling her child's name as hard as she can.\nRule: 「声を限りに」 is a set phrase = at the top of one's voice; here 「を限りに」 means \"to the limit\", not a time.\nContrast: After a time noun, 「を限りに」 means \"as of then, no more\"; 「声」 isn't a point in time, so here it's the \"to the limit\" sense."
+    },
+    "wrong": [
+      {
+        "zh": "「声にとどまらず」意为“不止声音”，和「呼び続けた」接不上。",
+        "en": "「声にとどまらず」 (not just the voice) doesn't lead into 「呼び続けた」."
+      },
+      null,
+      {
+        "zh": "「をおいて」后项要是「ほかに〜ない」，这里没有。",
+        "en": "「をおいて」 needs 「ほかに〜ない」 after it."
+      },
+      {
+        "zh": "「声を皮切りに」没有意义，「を皮切りに」表示一连串事情的开端。",
+        "en": "「声を皮切りに」 means nothing; 「を皮切りに」 marks the start of a series."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-021",
+    "type": "narabe",
+    "refs": [
+      "lesson77#7"
+    ],
+    "difficulty": 2,
+    "stem": "この路線バスは、[★] [_] [_] [_] ことが決まった。",
+    "options": [
+      "を限りに",
+      "終了する",
+      "運行",
+      "本年度"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "この路線バスは、本年度を限りに運行終了することが決まった。",
+    "tr": {
+      "zh": "这条公交线路已确定将于本年度结束后停运。",
+      "en": "It has been decided that this bus route will stop running at the end of this fiscal year."
+    },
+    "why": {
+      "zh": "线索：「を限りに」前面接时间名词，选项里的「本年度」正好；后项要是表示结束的动作，选项里有「運行」「終了する」。\n怎么排：先拼「本年度＋を限りに」；「運行」和「終了する」连成「運行終了する」，再接「ことが決まった」。顺序：本年度 → を限りに → 運行 → 終了する，★ 是「本年度」。\n容易错：把「運行」放在最前面。「運行」后面没有助词，只能和「終了する」连成「運行終了する」，「運行本年度を限りに」接不上。",
+      "en": "Clue: 「を限りに」 follows a time noun, and 「本年度」 is one; the main clause needs an ending verb, and 「運行」 and 「終了する」 are among the pieces.\nOrder: Build 「本年度 ＋ を限りに」 first; 「運行」 joins 「終了する」 as 「運行終了する」, which leads into 「ことが決まった」: 本年度 → を限りに → 運行 → 終了する. The ★ is 「本年度」.\nTrap: Putting 「運行」 first. It has no particle, so it can only combine with 「終了する」 as 「運行終了する」; 「運行本年度を限りに」 doesn't connect."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l77-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#6"
+    ],
+    "difficulty": 3,
+    "stem": "統計によれば中高年の読書量も年々減っており、本を読まなくなったのは何も若い世代（　）。",
+    "options": [
+      "をおいてほかにあるまい",
+      "に限った話ではあるまい",
+      "ならではのことであろう",
+      "にとどまるものであろう"
+    ],
+    "answer": 1,
+    "full": "統計によれば中高年の読書量も年々減っており、本を読まなくなったのは何も若い世代に限った話ではあるまい。",
+    "tr": {
+      "zh": "据统计，中老年人的阅读量也在逐年减少，不读书的恐怕并不只是年轻一代。",
+      "en": "According to the statistics, middle-aged and older people are also reading less every year; it is surely not only the younger generation that has stopped reading."
+    },
+    "why": {
+      "zh": "线索：前半句说「中高年の読書量も」减少，空格前又有「何も」（并不是……）。\n规则：「何も〜に限ったことではない／に限った話ではない」＝并不只是……才这样，别处也一样；「あるまい」是书面的「ないだろう」。",
+      "en": "Clue: The first half says 「中高年の読書量も」 is falling, and 「何も」 (not particularly …) stands before the blank.\nRule: 「何も〜に限ったことではない／に限った話ではない」 = it isn't only … — the same is true elsewhere; 「あるまい」 is written-style 「ないだろう」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜をおいてほかにあるまい」是“除了年轻一代没有别人”，和前面“中老年人也在减少”矛盾。",
+        "en": "「〜をおいてほかにあるまい」 would mean \"none other than the young\", contradicting the first half about older people."
+      },
+      null,
+      {
+        "zh": "「〜ならではのこと」是“只有年轻一代才有的事”，带褒义，也和前半句矛盾。",
+        "en": "「〜ならではのこと」 means \"something only the young could do\", usually as praise, and also contradicts the first half."
+      },
+      {
+        "zh": "「〜にとどまる」是“只限于年轻一代”，和「中高年も」矛盾，前面的「何も」也没有着落。",
+        "en": "「〜にとどまる」 means \"is confined to the young\", contradicting 「中高年も」 and leaving 「何も」 with nothing to attach to."
+      }
+    ]
+  },
+  {
+    "id": "n1-l77-023",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#7"
+    ],
+    "difficulty": 2,
+    "stem": "創業以来百年にわたり地域の人々に親しまれてきたこの書店も、今月末（　）その歴史に幕を下ろすことになった。",
+    "options": [
+      "を皮切りに",
+      "をおいて",
+      "をよそに",
+      "を限りに"
+    ],
+    "answer": 3,
+    "full": "創業以来百年にわたり地域の人々に親しまれてきたこの書店も、今月末を限りにその歴史に幕を下ろすことになった。",
+    "tr": {
+      "zh": "这家创业百年来一直受到当地人喜爱的书店，也将在本月底结束它的历史。",
+      "en": "This bookshop, loved by local people for a hundred years since its founding, will also bring its history to a close at the end of this month."
+    },
+    "why": {
+      "zh": "线索：空格前是时间「今月末」，后面是「歴史に幕を下ろす」（落幕、结束）。\n规则：「时间＋を限りに」＝以……为最后，此后不再继续：「今日を限りに」「今年度を限りに」。",
+      "en": "Clue: A time, 「今月末」, comes before the blank, and 「歴史に幕を下ろす」 (bring down the curtain) after it.\nRule: time + 「を限りに」 = with … as the last, never again afterwards: 「今日を限りに」「今年度を限りに」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜を皮切りに」表示开端，后面要接陆续展开的事，和“落幕”相反。",
+        "en": "「〜を皮切りに」 marks a beginning followed by more of the same — the opposite of closing down."
+      },
+      {
+        "zh": "「〜をおいて」要和「ほかにない」呼应，表示“除了……没有别的”，这里后面没有否定。",
+        "en": "「〜をおいて」 pairs with 「ほかにない」 (\"none but …\"); there is no negative here."
+      },
+      {
+        "zh": "「〜をよそに」是“不顾（别人的担心、反对）”，前面接担心、批评等，不接时间。",
+        "en": "「〜をよそに」 means \"ignoring (worries, opposition)\"; it follows words like concern or criticism, not a date."
+      },
+      null
+    ]
+  }
+]

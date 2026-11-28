@@ -1,0 +1,821 @@
+[
+  {
+    "id": "n3-l47-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#1"
+    ],
+    "difficulty": 1,
+    "stem": "田中さんは会社の代表（　）、来週の国際会議に出席することになった。",
+    "options": [
+      "として",
+      "にしては",
+      "向けに",
+      "の割に"
+    ],
+    "answer": 0,
+    "full": "田中さんは会社の代表として、来週の国際会議に出席することになった。",
+    "tr": {
+      "zh": "田中先生作为公司代表，决定出席下周的国际会议。",
+      "en": "Mr. Tanaka is going to attend next week's international conference as the company's representative."
+    },
+    "why": {
+      "zh": "线索：空格前是身份「会社の 代表」，后面只是陈述“出席会议”这件事，没有任何评价。\n规则：「名词＋として」＝以某种身份、资格、立场做事：「代表として出席する」。",
+      "en": "Clue: Before the blank is a role, 「会社の 代表」, and the rest just states that he'll attend — no judgement at all.\nRule: Noun ＋ 「として」 = in the capacity of, as: 「代表として出席する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にしては」表示“就……来说出乎意料”，后面要接和预期不符的评价，这里只是陈述事实。",
+        "en": "「にしては」 sets up a result that defies expectation; this sentence just states a fact."
+      },
+      {
+        "zh": "「向けに」是“面向……（制作）”，用于商品、节目等的对象，不能表示人出席的身份。",
+        "en": "「向けに」 marks the target audience of something made; it can't give the role in which a person attends."
+      },
+      {
+        "zh": "「の割に」表示程度不相称，需要后面有出乎意料的评价，和“出席会议”接不上。",
+        "en": "「の割に」 points out a mismatch in degree; \"attend a conference\" isn't such a result."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#1",
+      "lesson47#2"
+    ],
+    "difficulty": 2,
+    "stem": "A「この計画について、どう思いますか。」\nB「私（　）、もう少し時間をかけて検討したほうがいいと思います。」",
+    "options": [
+      "としては",
+      "にしては",
+      "向けには",
+      "の割には"
+    ],
+    "answer": 0,
+    "full": "A「この計画について、どう思いますか。」 B「私としては、もう少し時間をかけて検討したほうがいいと思います。」",
+    "tr": {
+      "zh": "A：关于这个计划，你怎么看？ B：就我来说，我觉得最好再花点时间研究一下。",
+      "en": "A: What do you think about this plan? B: Personally, I think we should take a bit more time to consider it."
+    },
+    "why": {
+      "zh": "线索：A问「どう 思いますか」，B用「〜と 思います」回答，是在说自己的意见。\n规则：「名词＋としては」＝从某人的立场来说；「私としては」是表达个人看法时常用的开头，语气委婉。",
+      "en": "Clue: A asks 「どう 思いますか」 and B answers with 「〜と 思います」: B is giving an opinion.\nRule: Noun ＋ 「としては」 = from someone's standpoint; 「私としては」 is a common, soft way to open a personal view."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「私にしては」是“就我来说（出乎意料地）……”，后面要接一个出乎意料的结果，不是陈述意见。",
+        "en": "「私にしては」 means \"(surprisingly) for me\" and needs an unexpected result, not an opinion."
+      },
+      {
+        "zh": "「向けには」表示“面向……”，说的是东西的对象，不能引出自己的意见。",
+        "en": "「向けには」 marks who something is made for; it can't introduce one's own opinion."
+      },
+      {
+        "zh": "「の割には」后面要接和预想不相称的结果，B是在说自己的意见，接不上。",
+        "en": "「の割には」 needs a result out of line with expectations; B is giving an opinion, so it doesn't fit."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-003",
+    "type": "narabe",
+    "refs": [
+      "lesson47#1"
+    ],
+    "difficulty": 2,
+    "stem": "入社して三年、やっと [_] [_] [_] [★] ようになった。",
+    "options": [
+      "自信が",
+      "社会人",
+      "持てる",
+      "としての"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "入社して三年、やっと社会人としての自信が持てるようになった。",
+    "tr": {
+      "zh": "进公司三年，终于对自己作为社会人有了自信。",
+      "en": "Three years after joining the company, I've finally come to feel confident as a working adult."
+    },
+    "why": {
+      "zh": "线索：「としての」后面要接名词；句尾「ように なった」前面要动词，选项里只有「持てる」。\n怎么排：「社会人＋としての」修饰「自信」，组成「社会人としての自信が」；「自信が持てる」（能有自信），再接「ように なった」。顺序：社会人 → としての → 自信が → 持てる，★ 是「持てる」。\n容易错：把「としての」直接接动词「持てる」。「としての」是修饰名词的形式（「教師としての責任」），后面要的是名词「自信」。",
+      "en": "Clue: 「としての」 must be followed by a noun, and 「ように なった」 at the end needs a verb before it — the only one is 「持てる」.\nOrder: 「社会人＋としての」 modifies 「自信」, giving 「社会人としての自信が」; 「自信が持てる」 (can feel confident) then takes 「ように なった」: 社会人 → としての → 自信が → 持てる. The ★ is 「持てる」.\nTrap: Attaching 「としての」 straight to the verb 「持てる」. 「としての」 is the noun-modifying form (「教師としての責任」), so the noun 「自信」 follows it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l47-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#2"
+    ],
+    "difficulty": 2,
+    "stem": "田中さんは日本に来てまだ半年（　）、日本語がとても上手だ。",
+    "options": [
+      "にしては",
+      "として",
+      "割に",
+      "ために"
+    ],
+    "answer": 0,
+    "full": "田中さんは日本に来てまだ半年にしては、日本語がとても上手だ。",
+    "tr": {
+      "zh": "田中来日本才半年，就这一点来说日语非常好。",
+      "en": "For someone who's been in Japan only half a year, Mr. Tanaka's Japanese is very good."
+    },
+    "why": {
+      "zh": "线索：「まだ 半年」说时间很短，后面却是「とても 上手だ」：结果超出了“才半年”应有的水平。\n规则：「名词＋にしては」＝按A的一般标准来看，结果出乎意料；名词直接接：「半年にしては」。",
+      "en": "Clue: 「まだ 半年」 stresses how short the time is, yet 「とても 上手だ」 follows: better than \"only six months\" would lead you to expect.\nRule: Noun ＋ 「にしては」 = judged by the usual standard for A, the result is surprising; the noun attaches directly: 「半年にしては」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「半年として」是“作为半年”，没有“出乎意料”的意思，句子不通。",
+        "en": "「半年として」 (\"in the role of half a year\") makes no sense."
+      },
+      {
+        "zh": "「割に」接名词时要加「の」（半年の割に），直接接「半年」不对。",
+        "en": "「割に」 needs 「の」 after a noun (半年の割に); 「半年割に」 is wrong."
+      },
+      {
+        "zh": "「ために」接名词要「の」，而且“因为才半年所以日语好”也不合逻辑。",
+        "en": "「ために」 needs 「の」 after a noun, and \"because it's only half a year, his Japanese is good\" is illogical."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#2"
+    ],
+    "difficulty": 2,
+    "stem": "この作文は一時間で書いた（　）、とてもよくできている。",
+    "options": [
+      "にしては",
+      "としては",
+      "せいで",
+      "ために"
+    ],
+    "answer": 0,
+    "full": "この作文は一時間で書いたにしては、とてもよくできている。",
+    "tr": {
+      "zh": "这篇作文就一小时写成的来说，写得非常好。",
+      "en": "For an essay written in an hour, this is very well done."
+    },
+    "why": {
+      "zh": "线索：「一時間で 書いた」说写得很快，后面「とても よく できて いる」却说质量很高，和预期不一致。\n规则：动词简体（「書いた」「行く」）＋「にしては」＝从A的情况来看，结果出乎意料。",
+      "en": "Clue: 「一時間で 書いた」 says it was written quickly, but 「とても よく できて いる」 says it's very good — not what you'd expect.\nRule: Plain-form verb (「書いた」「行く」) ＋ 「にしては」 = considering A, the result is surprising."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「としては」只表示立场（「私としては賛成だ」），前面接名词，不接「書いた」，也没有意外的语气。",
+        "en": "「としては」 only gives a standpoint (「私としては賛成だ」); it follows a noun, not 「書いた」, and carries no surprise."
+      },
+      {
+        "zh": "「せいで」用于坏结果的原因，“写得很好”是好结果。",
+        "en": "「せいで」 gives the cause of a bad result; a well-written essay is a good one."
+      },
+      {
+        "zh": "「ために」是“因为”，“因为一小时写完所以写得好”因果不通，也表达不出意外。",
+        "en": "「ために」 means \"because\"; writing it in an hour isn't why it's good, and the surprise is lost."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-006",
+    "type": "narabe",
+    "refs": [
+      "lesson47#2"
+    ],
+    "difficulty": 2,
+    "stem": "このワインは [★] [_] [_] [_] と思う。",
+    "options": [
+      "いい",
+      "にしては",
+      "千円",
+      "味が"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "このワインは千円にしては味がいいと思う。",
+    "tr": {
+      "zh": "我觉得这瓶红酒就一千日元来说味道不错。",
+      "en": "I think this wine tastes good for a thousand yen."
+    },
+    "why": {
+      "zh": "线索：有「にしては」，前面要接名词或动词，选项中能接的是「千円」；「味が」「いい」组成评价。\n怎么排：「千円＋にしては」先连（就一千日元来说）；后面跟出乎意料的评价「味が＋いい」，再接「と 思う」。顺序：千円 → にしては → 味が → いい，★ 是「千円」。\n容易错：把「味が いい」放在「にしては」前面。「にしては」前面是判断的标准（价格），后面才是评价。",
+      "en": "Clue: 「にしては」 needs a noun or verb before it, and the one that fits is 「千円」; 「味が」 and 「いい」 form the judgement.\nOrder: 「千円＋にしては」 joins first (\"for a thousand yen\"); the surprising judgement 「味が＋いい」 follows, then 「と 思う」: 千円 → にしては → 味が → いい. The ★ is 「千円」.\nTrap: Putting 「味が いい」 before 「にしては」. What precedes 「にしては」 is the yardstick (the price); the judgement comes after."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l47-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#3"
+    ],
+    "difficulty": 2,
+    "stem": "この料理は作り方が簡単な（　）、とてもおいしい。",
+    "options": [
+      "割に",
+      "にしては",
+      "せいで",
+      "うちに"
+    ],
+    "answer": 0,
+    "full": "この料理は作り方が簡単な割に、とてもおいしい。",
+    "tr": {
+      "zh": "这道菜做法简单，却非常好吃。",
+      "en": "This dish is very tasty for how easy it is to make."
+    },
+    "why": {
+      "zh": "线索：空格前是带「な」的な形容词「簡単な」；做法简单，后面却「とても おいしい」，好吃的程度和做法的简单不相称。\n规则：「〜割に」＝A和B的程度不成正比；な形容词接「な割に」，い形容词、动词也能接。",
+      "en": "Clue: Before the blank is 「簡単な」, a な-adjective with its 「な」. The dish is easy to make, yet 「とても おいしい」: the taste is out of proportion to the effort.\nRule: 「〜割に」 = A and B don't match in degree; a な-adjective takes 「な割に」, and い-adjectives and verbs attach too."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にしては」不接形容词，「簡単なにしては」不对。",
+        "en": "「にしては」 doesn't attach to adjectives; 「簡単なにしては」 is wrong."
+      },
+      {
+        "zh": "「せいで」用于坏结果的原因，“好吃”是好结果，因果也不通。",
+        "en": "「せいで」 gives the cause of a bad result; tasting good is a good one, and simplicity doesn't cause it."
+      },
+      {
+        "zh": "「うちに」是“趁……的时候”，“趁简单的时候好吃”意思不通。",
+        "en": "「うちに」 means \"while (it's still)…\" — \"while it's easy, it's tasty\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#3"
+    ],
+    "difficulty": 2,
+    "stem": "このかばんは値段が高い（　）、すぐに壊れてしまった。",
+    "options": [
+      "割に",
+      "にしては",
+      "代わりに",
+      "うちに"
+    ],
+    "answer": 0,
+    "full": "このかばんは値段が高い割に、すぐに壊れてしまった。",
+    "tr": {
+      "zh": "这个包价格那么贵，却很快就坏了。",
+      "en": "This bag broke quickly considering how expensive it was."
+    },
+    "why": {
+      "zh": "线索：「値段が 高い」本该意味着质量好，后面却是「すぐに 壊れて しまった」，质量和价格不相称。\n规则：「〜割に」＝从A的程度来看，B不相称；い形容词直接接：「高い割に」。",
+      "en": "Clue: 「値段が 高い」 should mean good quality, but 「すぐに 壊れて しまった」 follows: the quality doesn't match the price.\nRule: 「〜割に」 = given the degree of A, B is out of proportion; an い-adjective attaches directly: 「高い割に」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にしては」不接い形容词，「高いにしては」不对。",
+        "en": "「にしては」 doesn't follow い-adjectives; 「高いにしては」 is wrong."
+      },
+      {
+        "zh": "「代わりに」表示有得有失（「高い代わりに丈夫だ」），“贵”换来的应是好处，“很快坏了”接不上。",
+        "en": "「代わりに」 is a trade-off (「高い代わりに丈夫だ」); being expensive would be balanced by something good, not by breaking quickly."
+      },
+      {
+        "zh": "「うちに」是“趁……”，“趁贵的时候坏了”意思不通。",
+        "en": "「うちに」 means \"while still…\" — \"while it's expensive, it broke\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-009",
+    "type": "narabe",
+    "refs": [
+      "lesson47#3"
+    ],
+    "difficulty": 1,
+    "stem": "兄は [_] [★] [_] [_] 太らない。",
+    "options": [
+      "割に",
+      "全然",
+      "食べる",
+      "よく"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "full": "兄はよく食べる割に全然太らない。",
+    "tr": {
+      "zh": "哥哥吃得很多，却一点都不胖。",
+      "en": "My brother eats a lot but doesn't gain any weight at all."
+    },
+    "why": {
+      "zh": "线索：有「割に」，句尾是否定「太らない」；「全然」一般和否定一起用。\n怎么排：「よく」修饰动词「食べる」，「よく 食べる＋割に」（吃得多却……）；「全然」修饰「太らない」，紧挨在它前面。顺序：よく → 食べる → 割に → 全然，★ 是「食べる」。\n容易错：把「全然」放在「食べる」前面。「全然」要和后面的否定「太らない」搭配，「全然 食べる」意思不对。",
+      "en": "Clue: There's 「割に」, the sentence ends in the negative 「太らない」, and 「全然」 usually goes with a negative.\nOrder: 「よく」 modifies the verb 「食べる」, and 「よく 食べる＋割に」 means \"eats a lot, yet …\"; 「全然」 modifies 「太らない」 and sits right before it: よく → 食べる → 割に → 全然. The ★ is 「食べる」.\nTrap: Putting 「全然」 before 「食べる」. 「全然」 pairs with the negative 「太らない」; 「全然 食べる」 says the wrong thing."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l47-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#4"
+    ],
+    "difficulty": 2,
+    "stem": "この雑誌は二十代の女性（　）作られていて、ファッションや仕事の記事が多い。",
+    "options": [
+      "向けに",
+      "として",
+      "にしては",
+      "に比べて"
+    ],
+    "answer": 0,
+    "full": "この雑誌は二十代の女性向けに作られていて、ファッションや仕事の記事が多い。",
+    "tr": {
+      "zh": "这本杂志是面向二十多岁女性做的，时尚和工作方面的文章很多。",
+      "en": "This magazine is made for women in their twenties, with many articles on fashion and work."
+    },
+    "why": {
+      "zh": "线索：空格后是「作られて いて」（被制作），后面又说杂志里多是时尚和工作的文章——说的是这本杂志为谁而做。\n规则：「名词＋向け」＝以A为对象专门制作、设计；后接动词用「向けに」，修饰名词用「向けの」。",
+      "en": "Clue: After the blank comes 「作られて いて」 (is made), and the magazine is full of fashion and work articles: the sentence is about who it's made for.\nRule: Noun ＋ 「向け」 = made or designed with A as the target; before a verb it's 「向けに」, before a noun 「向けの」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「女性として作られて」是“作为女性被制作”，意思不通。",
+        "en": "「女性として作られて」 would mean \"made as a woman\" — nonsense."
+      },
+      {
+        "zh": "「にしては」要接出乎意料的评价，这里只是说明对象。",
+        "en": "「にしては」 needs an unexpected result; here the sentence only names the readership."
+      },
+      {
+        "zh": "「に比べて」是比较，“和女性相比被制作”讲不通。",
+        "en": "「に比べて」 compares; \"made compared with women\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#4"
+    ],
+    "difficulty": 2,
+    "stem": "留学生（　）日本語の授業が、来月から始まるそうです。",
+    "options": [
+      "向けの",
+      "向けに",
+      "としての",
+      "にしては"
+    ],
+    "answer": 0,
+    "full": "留学生向けの日本語の授業が、来月から始まるそうです。",
+    "tr": {
+      "zh": "听说面向留学生的日语课下个月开始。",
+      "en": "I hear Japanese classes for international students start next month."
+    },
+    "why": {
+      "zh": "线索：空格后面紧跟名词「日本語の 授業」，空格要修饰这个名词。\n规则：「向け」修饰名词时用「向けの＋名词」（「留学生向けの授業」）；后面接动词时才用「向けに」（「留学生向けに作る」）。",
+      "en": "Clue: Right after the blank comes the noun phrase 「日本語の 授業」, so the blank has to modify it.\nRule: Before a noun, 「向け」 becomes 「向けの」 (「留学生向けの授業」); 「向けに」 is for when a verb follows (「留学生向けに作る」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「向けに」后面接动词，不能直接修饰名词「日本語の授業」。",
+        "en": "「向けに」 goes with a verb; it can't modify the noun 日本語の授業."
+      },
+      {
+        "zh": "「留学生としての授業」是“作为留学生的课”，意思不通，开课对象应用「向け」。",
+        "en": "「留学生としての授業」 (\"classes as international students\") makes no sense; the audience is 「向け」."
+      },
+      {
+        "zh": "「にしては」要接出乎意料的结果，后面不能接名词。",
+        "en": "「にしては」 needs an unexpected result and can't modify a noun."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-012",
+    "type": "narabe",
+    "refs": [
+      "lesson47#4"
+    ],
+    "difficulty": 2,
+    "stem": "市役所では毎月、[_] [_] [_] [★] 開いている。",
+    "options": [
+      "生活",
+      "外国人",
+      "相談会を",
+      "向けの"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "市役所では毎月、外国人向けの生活相談会を開いている。",
+    "tr": {
+      "zh": "市政府每月都举办面向外国人的生活咨询会。",
+      "en": "The city office holds a living-advice session for foreign residents every month."
+    },
+    "why": {
+      "zh": "线索：「向けの」后面要接名词；句尾「開いて いる」要宾语「〜を」，选项里是「相談会を」。\n怎么排：「外国人＋向けの」（面向外国人的）修饰后面的名词；「生活＋相談会」合成一个词“生活咨询会”，带「を」接「開いて いる」。顺序：外国人 → 向けの → 生活 → 相談会を，★ 是「相談会を」。\n容易错：把「生活」放在「向けの」前面。「向け」前面是对象（人），「外国人向け」才对；「生活」和「相談会」是一个复合词，连在一起。",
+      "en": "Clue: 「向けの」 must be followed by a noun, and 「開いて いる」 at the end needs an object with 「を」 — that's 「相談会を」.\nOrder: 「外国人＋向けの」 (aimed at foreign residents) modifies the noun after it; 「生活＋相談会」 is one compound, \"living-advice session\", whose 「を」 links to 「開いて いる」: 外国人 → 向けの → 生活 → 相談会を. The ★ is 「相談会を」.\nTrap: Putting 「生活」 before 「向けの」. What comes before 「向け」 is the target audience, so 「外国人向け」; 「生活」 and 「相談会」 form one compound and stay together."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l47-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#5"
+    ],
+    "difficulty": 1,
+    "stem": "ここは駐車場が広くて子ども用のいすもある、家族（　）レストランだ。",
+    "options": [
+      "向きの",
+      "としての",
+      "にしては",
+      "の割に"
+    ],
+    "answer": 0,
+    "full": "ここは駐車場が広くて子ども用のいすもある、家族向きのレストランだ。",
+    "tr": {
+      "zh": "这里停车场宽敞，还有儿童椅，是一家适合家庭的餐厅。",
+      "en": "With a big parking lot and children's chairs, this is a family-friendly restaurant."
+    },
+    "why": {
+      "zh": "线索：前面列出「駐車場が 広くて」「子ども用の いすも ある」，这些条件让这家店很适合带家人去；空格后面紧接名词「レストラン」。\n规则：「名词＋向き」＝（从条件看）适合A；修饰名词用「向きの＋名词」：「家族向きのレストラン」。",
+      "en": "Clue: The sentence lists 「駐車場が 広くて」 and 「子ども用の いすも ある」 — features that make the place good for families — and the noun 「レストラン」 follows the blank.\nRule: Noun ＋ 「向き」 = suited to A (judging by its features); before a noun it's 「向きの」: 「家族向きのレストラン」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「家族としてのレストラン」是“作为家庭的餐厅”，意思不通。",
+        "en": "「家族としてのレストラン」 (\"a restaurant as a family\") makes no sense."
+      },
+      {
+        "zh": "「にしては」后面不能直接接名词，也没有出乎意料的内容。",
+        "en": "「にしては」 can't modify a noun, and nothing unexpected follows."
+      },
+      {
+        "zh": "「の割に」表示不相称，后面不能直接接名词「レストラン」。",
+        "en": "「の割に」 marks a mismatch and can't modify the noun レストラン."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#5",
+      "lesson47#4"
+    ],
+    "difficulty": 3,
+    "stem": "このゲームは子ども用に作られたものではないが、ルールが簡単なので子ども（　）だ。",
+    "options": [
+      "向き",
+      "向け",
+      "として",
+      "にしては"
+    ],
+    "answer": 0,
+    "full": "このゲームは子ども用に作られたものではないが、ルールが簡単なので子ども向きだ。",
+    "tr": {
+      "zh": "这个游戏并不是为孩子做的，但规则简单，所以适合孩子。",
+      "en": "This game wasn't made for children, but its simple rules make it suitable for them."
+    },
+    "why": {
+      "zh": "线索：前半句明说「子ども用に 作られた ものでは ない」（不是为孩子做的），理由是「ルールが 簡単なので」。\n规则：「名词＋向き」＝从性质上看适合A，不管原本是不是为A做的。",
+      "en": "Clue: The first half says outright 「子ども用に 作られた ものでは ない」 (it wasn't made for kids), and the reason given is 「ルールが 簡単なので」.\nRule: Noun ＋ 「向き」 = suited to A by its nature, whether or not it was made for A."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「向け」是“专门面向……制作”，和前面“不是为孩子做的”矛盾。",
+        "en": "「向け」 means made for that audience, contradicting \"it wasn't made for children\"."
+      },
+      {
+        "zh": "「子どもとしてだ」不成立，「として」表示身份。",
+        "en": "「子どもとしてだ」 doesn't work; 「として」 gives a role."
+      },
+      {
+        "zh": "「にしては」后面要接评价，不能直接加「だ」结句。",
+        "en": "「にしては」 needs a following judgment; it can't end the sentence with 「だ」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-015",
+    "type": "narabe",
+    "refs": [
+      "lesson47#5"
+    ],
+    "difficulty": 2,
+    "stem": "この靴は軽くて歩きやすいので、[★] [_] [_] [_] と思う。",
+    "options": [
+      "向き",
+      "旅行",
+      "だ",
+      "長い"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "この靴は軽くて歩きやすいので、長い旅行向きだと思う。",
+    "tr": {
+      "zh": "这双鞋轻便好走，我觉得适合长途旅行。",
+      "en": "These shoes are light and comfortable, so I think they're good for long trips."
+    },
+    "why": {
+      "zh": "线索：「向き」前面要接名词；「長い」是い形容词，要修饰名词「旅行」；「だ」接在「と 思う」前面。\n怎么排：「長い＋旅行」先组成“长途旅行”，再接「向き」（适合……）＋「だ」，后接「と 思う」。顺序：長い → 旅行 → 向き → だ，★ 是「長い」。\n容易错：把「長い」放到「向き」后面。「向き」紧接在名词后面，「長い」修饰的是「旅行」，要放在它前面。",
+      "en": "Clue: 「向き」 needs a noun before it; 「長い」 is an い-adjective and must modify the noun 「旅行」; 「だ」 goes right before 「と 思う」.\nOrder: 「長い＋旅行」 makes \"a long trip\", then 「向き」 (suited to) ＋ 「だ」, then 「と 思う」: 長い → 旅行 → 向き → だ. The ★ is 「長い」.\nTrap: Putting 「長い」 after 「向き」. 「向き」 attaches straight to a noun, and 「長い」 describes 「旅行」, so it comes before it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l47-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#6"
+    ],
+    "difficulty": 2,
+    "stem": "あのまじめな田中さんが会社を休んで遊びに行く（　）、信じられない。",
+    "options": [
+      "なんて",
+      "なんか",
+      "うちに",
+      "ように"
+    ],
+    "answer": 0,
+    "full": "あのまじめな田中さんが会社を休んで遊びに行くなんて、信じられない。",
+    "tr": {
+      "zh": "那么认真的田中居然请假去玩，真不敢相信。",
+      "en": "To think that serious Mr. Tanaka would skip work to go out and have fun — I can't believe it."
+    },
+    "why": {
+      "zh": "线索：空格前是动词「行く」，后面是「信じられない」（不敢相信）；「あの まじめな」更说明这件事出乎意料。\n规则：动词简体（「行く」「休んだ」）＋「なんて」＝居然……，表示惊讶、意外，后面常接「信じられない」「ひどい」这类评价。",
+      "en": "Clue: Before the blank is the verb 「行く」 and after it 「信じられない」 (unbelievable); 「あの まじめな」 makes it all the more surprising.\nRule: Plain-form verb (「行く」「休んだ」) ＋ 「なんて」 = \"to think that …\", showing surprise, usually followed by a reaction like 「信じられない」 or 「ひどい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なんか」一般接名词表示轻视或举例，不接在动词后表示惊讶。",
+        "en": "「なんか」 usually follows nouns (dismissive / examples); it doesn't express surprise after a verb."
+      },
+      {
+        "zh": "「うちに」是“趁……”，和“不敢相信”接不上。",
+        "en": "「うちに」 means \"while still…\", which doesn't lead to \"I can't believe it\"."
+      },
+      {
+        "zh": "「ように」表示目的或样态，后面接「信じられない」意思不通。",
+        "en": "「ように」 gives a purpose or manner; it doesn't fit before 「信じられない」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#6"
+    ],
+    "difficulty": 2,
+    "stem": "A「部長、このプロジェクトのリーダーをお願いできませんか。」\nB「いや、私（　）には無理だよ。もっと若い人に頼んでくれ。」",
+    "options": [
+      "なんか",
+      "なんて",
+      "として",
+      "にしては"
+    ],
+    "answer": 0,
+    "full": "A「部長、このプロジェクトのリーダーをお願いできませんか。」 B「いや、私なんかには無理だよ。もっと若い人に頼んでくれ。」",
+    "tr": {
+      "zh": "A：部长，能请您担任这个项目的负责人吗？ B：不，我这种人做不来。去找更年轻的人吧。",
+      "en": "A: Manager, could you lead this project? B: No, someone like me couldn't do it. Ask someone younger."
+    },
+    "why": {
+      "zh": "线索：空格后面还有助词「には」；B在推辞，自谦地说“我这种人”。\n规则：「名词＋なんか」＝……之类，口语里用来轻视或自谦；后面还可以再接「に」「が」等助词：「私なんかには」。",
+      "en": "Clue: The blank is followed by the particle 「には」, and B is turning the job down, modestly calling himself \"someone like me\".\nRule: Noun ＋ 「なんか」 = the likes of …, casual, dismissive or self-deprecating; a particle like 「に」 or 「が」 can still follow: 「私なんかには」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なんて」后面一般不接「に」，「私なんてには」不自然。",
+        "en": "「なんて」 isn't normally followed by 「に」; 「私なんてには」 sounds wrong."
+      },
+      {
+        "zh": "「私としてには」不成立；「として」是身份，后面不能接「には」。",
+        "en": "「私としてには」 isn't grammatical; 「として」 can't take 「には」."
+      },
+      {
+        "zh": "「にしては」后面不能接「には」，也没有出乎意料的意思。",
+        "en": "「にしては」 can't be followed by 「には」, and nothing unexpected is meant."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-018",
+    "type": "narabe",
+    "refs": [
+      "lesson47#6"
+    ],
+    "difficulty": 2,
+    "stem": "入社して [_] [_] [_] [★] 、もったいないと思う。",
+    "options": [
+      "なんて",
+      "一年で",
+      "辞める",
+      "たった"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "入社してたった一年で辞めるなんて、もったいないと思う。",
+    "tr": {
+      "zh": "进公司才一年就辞职，我觉得太可惜了。",
+      "en": "Quitting after just one year at the company — I think that's a waste."
+    },
+    "why": {
+      "zh": "线索：「たった」（仅仅）修饰数量；句尾「もったいないと 思う」是评价，前面的「なんて」表示意外。\n怎么排：「たった＋一年で」（才一年）修饰动词「辞める」；「辞める＋なんて」表示“居然辞职”，后接逗号和评价。顺序：たった → 一年で → 辞める → なんて，★ 是「なんて」。\n容易错：把「たった」放在「辞める」前面。「たった」修饰的是数量「一年で」，要紧挨在它前面。",
+      "en": "Clue: 「たった」 (only) goes with an amount; 「もったいないと 思う」 at the end is a judgement, and 「なんて」 before it shows surprise.\nOrder: 「たった＋一年で」 (after just one year) modifies the verb 「辞める」; 「辞める＋なんて」 means \"to quit, of all things\", then the comma and the judgement: たった → 一年で → 辞める → なんて. The ★ is 「なんて」.\nTrap: Putting 「たった」 right before 「辞める」. 「たった」 modifies the amount 「一年で」 and sits directly in front of it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l47-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#3"
+    ],
+    "difficulty": 2,
+    "stem": "この店の昼の定食は、800円という値段の（　）量が多くて味もいいので、いつも込んでいる。",
+    "options": [
+      "上に",
+      "割に",
+      "ために",
+      "とおりに"
+    ],
+    "answer": 1,
+    "full": "この店の昼の定食は、800円という値段の割に量が多くて味もいいので、いつも込んでいる。",
+    "tr": {
+      "zh": "这家店的午间套餐，就800日元这个价钱来说量又多味道又好，所以总是很挤。",
+      "en": "For a price of 800 yen, this shop's lunch set is generous and tastes good, so the place is always crowded."
+    },
+    "why": {
+      "zh": "线索：前面是便宜的「800円という値段」，后面是「量が多くて味もいい」：结果比从价钱预想的要好。\n规则：「名词＋の＋割に」＝就……来说却……，表示和从前面的事预想的程度不相称。",
+      "en": "Clue: A low price, 「800円という値段」, then 「量が多くて味もいい」: better than the price would suggest.\nRule: Noun + の + 「割に」 = \"considering …, for …\": the result is out of proportion to what one would expect."
+    },
+    "wrong": [
+      {
+        "zh": "「上に」是“而且、再加上”，叠加同方向的事；「値段の上に」表达不出“和价钱不相称”。",
+        "en": "「上に」 means \"and what's more\", adding something in the same direction; 「値段の上に」 can't say the portions are out of line with the price."
+      },
+      null,
+      {
+        "zh": "「ために」表示原因或目的，“因为800日元的价钱所以量多”因果不合。",
+        "en": "「ために」 gives a cause or purpose; \"the portions are large because of the 800-yen price\" isn't logical."
+      },
+      {
+        "zh": "「とおりに」是“按照……、正如……”，“按照价钱量多”意思不通。",
+        "en": "「とおりに」 means \"exactly as\"; \"large portions exactly as the price\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#7"
+    ],
+    "difficulty": 1,
+    "stem": "A「鈴木さん、今日は来ていないね。」\nB「うん、風邪（　）で休んでいるらしいよ。」",
+    "options": [
+      "こそ",
+      "さえ",
+      "か何か",
+      "ばかり"
+    ],
+    "answer": 2,
+    "full": "A「鈴木さん、今日は来ていないね。」\nB「うん、風邪か何かで休んでいるらしいよ。」",
+    "tr": {
+      "zh": "A：“铃木今天没来啊。”\nB：“嗯，好像是感冒还是怎么了请假了。”",
+      "en": "A: \"Suzuki isn't in today.\"\nB: \"No, apparently he's off with a cold or something.\""
+    },
+    "why": {
+      "zh": "线索：「らしい」说明B只是听说、不确定原因。\n规则：名词＋「か何か」＝……或者类似的什么，不确定或不想说死时举一个大概的例子；常见「〜か何かで休む」。\n辨析：「こそ」是强调“正是”，和不确定的「らしい」语气相反。",
+      "en": "Clue: 「らしい」 shows B has only heard it and isn't sure of the cause.\nRule: Noun + 「か何か」 = … or something like it: one rough example when unsure; 「〜か何かで休む」 is common.\nContrast: 「こそ」 stresses \"precisely\", the opposite of the unsure 「らしい」."
+    },
+    "wrong": [
+      {
+        "zh": "「こそ」（第52课）是强调“正是”，和「らしい」的不确定语气矛盾，也不说「風邪こそで」。",
+        "en": "「こそ」 (lesson 52) stresses \"precisely\", clashing with the unsure 「らしい」; 「風邪こそで」 isn't said either."
+      },
+      {
+        "zh": "「さえ」是“连……都”，「風邪さえで」不成立。",
+        "en": "「さえ」 means \"even\"; 「風邪さえで」 doesn't work."
+      },
+      null,
+      {
+        "zh": "「ばかり」是“光是、总是”，“光是感冒请假”和这里的猜测不合。",
+        "en": "「ばかり」 means \"nothing but\"; it doesn't fit a guess about today's absence."
+      }
+    ]
+  },
+  {
+    "id": "n3-l47-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson47#7"
+    ],
+    "difficulty": 2,
+    "stem": "この机は重くて一人では運べないから、山田さん（　）に手伝ってもらおう。",
+    "options": [
+      "か何か",
+      "か誰か",
+      "かどこか",
+      "かいつか"
+    ],
+    "answer": 1,
+    "full": "この机は重くて一人では運べないから、山田さんか誰かに手伝ってもらおう。",
+    "tr": {
+      "zh": "这张桌子太重，一个人搬不动，找山田或者别的谁来帮忙吧。",
+      "en": "This desk is too heavy to carry alone, so let's get Yamada or someone to help."
+    },
+    "why": {
+      "zh": "线索：「山田さん」是人，后面「に手伝ってもらう」也需要一个人。\n规则：人＋「か誰か」，东西＋「か何か」，地方＋「かどこか」：举一个例子，同时表示别的同类也可以。\n辨析：「か何か」用于东西，帮忙的是人，所以要用「か誰か」。",
+      "en": "Clue: 「山田さん」 is a person, and 「に手伝ってもらう」 needs a person too.\nRule: Person + 「か誰か」, thing + 「か何か」, place + 「かどこか」: one example, and others of the same kind would do.\nContrast: 「か何か」 is for things; a helper is a person, so 「か誰か」."
+    },
+    "wrong": [
+      {
+        "zh": "「か何か」用于东西，山田是人。",
+        "en": "「か何か」 is for things, and Yamada is a person."
+      },
+      null,
+      {
+        "zh": "「かどこか」用于地方，山田是人。",
+        "en": "「かどこか」 is for places, and Yamada is a person."
+      },
+      {
+        "zh": "「かいつか」用于时间，和「山田さん」接不上。",
+        "en": "「かいつか」 is for times; it doesn't fit 「山田さん」."
+      }
+    ]
+  }
+]

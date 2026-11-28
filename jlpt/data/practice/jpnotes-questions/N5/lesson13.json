@@ -1,0 +1,519 @@
+[
+  {
+    "id": "n5-l13-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson13#1"
+    ],
+    "difficulty": 1,
+    "stem": "天気よほうを 見ましたか。あしたは たぶん 雨（　）。",
+    "options": [
+      "でしょう",
+      "でした",
+      "だったでしょう",
+      "ではありませんでした"
+    ],
+    "answer": 0,
+    "full": "天気よほうを 見ましたか。あしたは たぶん 雨でしょう。",
+    "kj": "天気予報を見ましたか。明日はたぶん雨でしょう。",
+    "tr": {
+      "zh": "你看天气预报了吗？明天大概会下雨吧。",
+      "en": "Did you see the forecast? It'll probably rain tomorrow."
+    },
+    "why": {
+      "zh": "线索：「天気よほう」「あしたは たぶん」：说的是明天，而且是推测。\n规则：推测用「でしょう」；名词后面直接接，不加「だ」：「雨でしょう」。",
+      "en": "Clue: 「天気よほう」 and 「あしたは たぶん」 — it's about tomorrow, and it's a guess.\nRule: A guess ends in 「でしょう」, and a noun takes it directly, with no 「だ」: 「雨でしょう」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「でした」是过去式，说的是「あした」，不能用过去。",
+        "en": "「でした」 is past, but this is about 「あした」."
+      },
+      {
+        "zh": "「だったでしょう」是推测过去，说「あした」的天气不能用过去。",
+        "en": "「だったでしょう」 guesses about the past; tomorrow's weather can't be past."
+      },
+      {
+        "zh": "「ではありませんでした」是过去否定，和「あした」「たぶん」都不符。",
+        "en": "「ではありませんでした」 is past negative; it fits neither 「あした」 nor 「たぶん」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l13-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson13#1",
+      "lesson13#2"
+    ],
+    "difficulty": 2,
+    "stem": "たなかさんは 毎日 あんなに べんきょうしたから、きっと しけんに ごうかくする（　）。",
+    "options": [
+      "でしょう",
+      "かもしれません",
+      "つもりです",
+      "たいです"
+    ],
+    "answer": 0,
+    "full": "たなかさんは 毎日 あんなに べんきょうしたから、きっと しけんに ごうかくする でしょう。",
+    "kj": "田中さんは毎日あんなに勉強したから、きっと試験に合格するでしょう。",
+    "tr": {
+      "zh": "田中每天那么用功，一定会通过考试吧。",
+      "en": "Tanaka studied that hard every day, so he'll surely pass the exam."
+    },
+    "why": {
+      "zh": "线索：「あんなに べんきょうしたから」给出了根据，「きっと」（一定）表示很有把握。\n规则：有根据、比较有把握的推测用「でしょう」，和「きっと」相配。",
+      "en": "Clue: 「あんなに べんきょうしたから」 gives the grounds, and 「きっと」 (surely) shows confidence.\nRule: A fairly confident guess with grounds is 「でしょう」, which goes with 「きっと」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「かもしれません」只是“说不定”，把握低，和表示有把握的「きっと」不搭。",
+        "en": "「かもしれません」 is only \"maybe\" — low confidence, which clashes with 「きっと」 (surely)."
+      },
+      {
+        "zh": "「つもり」是人的打算；这里「〜から、きっと」是说话人根据田中的努力推测结果，不是在说田中的计划。",
+        "en": "「つもり」 is a person's plan; here 「〜から、きっと」 is the speaker predicting the outcome from Tanaka's effort, not stating his plan."
+      },
+      {
+        "zh": "「たい」接ます形词干，而且只用于说自己的愿望，不能说第三人称田中。",
+        "en": "「たい」 follows the ます-stem and is for your own wishes, not Tanaka's."
+      }
+    ]
+  },
+  {
+    "id": "n5-l13-003",
+    "type": "narabe",
+    "refs": [
+      "lesson13#1"
+    ],
+    "difficulty": 1,
+    "stem": "あしたは [_] [_] [_] [★] 。",
+    "options": [
+      "なる",
+      "でしょう",
+      "さむく",
+      "たぶん"
+    ],
+    "okj": [
+      null,
+      null,
+      "寒く",
+      null
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "full": "あしたは たぶん さむく なる でしょう。",
+    "kj": "明日はたぶん寒くなるでしょう。",
+    "tr": {
+      "zh": "明天大概会变冷吧。",
+      "en": "It'll probably get cold tomorrow."
+    },
+    "why": {
+      "zh": "线索：碎片有「たぶん」「でしょう」，是推测句；「さむく」「なる」是“变冷”。\n怎么排：い形容词说“变得……”用「〜く なる」：「さむい」→「さむく なる」；「でしょう」接在简体「なる」后面，放句尾；「たぶん」放在推测内容最前面。顺序：たぶん → さむく → なる → でしょう，★ 是「でしょう」。\n容易错：把「さむく」和「なる」分开。「〜く」形后面要紧跟「なる」。",
+      "en": "Clue: The pieces 「たぶん」 and 「でしょう」 make it a guess, and 「さむく」「なる」 mean \"get cold\".\nOrder: An い-adjective \"becoming\" is 「〜く なる」 (「さむい」 → 「さむく なる」); 「でしょう」 follows the plain 「なる」 at the end; 「たぶん」 opens the guess: たぶん → さむく → なる → でしょう. The ★ is 「でしょう」.\nTrap: Splitting 「さむく」 from 「なる」. The 〜く form must be followed right away by 「なる」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n5-l13-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson13#2"
+    ],
+    "difficulty": 1,
+    "stem": "あの 人は わかいですね。学生（　）。",
+    "options": [
+      "かもしれません",
+      "でした",
+      "じゃありませんでした",
+      "だったかもしれません"
+    ],
+    "answer": 0,
+    "full": "あの 人は わかいですね。学生かもしれません。",
+    "kj": "あの人は若いですね。学生かもしれません。",
+    "tr": {
+      "zh": "那个人好年轻啊。说不定是学生。",
+      "en": "That person looks young. Maybe they're a student."
+    },
+    "why": {
+      "zh": "线索：「わかいですね」只是从外表猜，说话人并不确定那人是不是学生；说的是现在。\n规则：没把握的推测用「かもしれません」（说不定）；名词直接接，不加「だ」：「学生かもしれません」。",
+      "en": "Clue: 「わかいですね」 is a guess from looks alone; the speaker isn't sure the person is a student, and it's about now.\nRule: An unsure guess is 「かもしれません」 (might be); a noun takes it directly, with no 「だ」: 「学生かもしれません」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「でした」是过去式“以前是学生”，说话人是看着眼前的人在推测现在。",
+        "en": "「でした」 (was a student) is past; the speaker is guessing about the person now."
+      },
+      {
+        "zh": "「じゃありませんでした」是过去否定，和“看着很年轻”的推测对不上。",
+        "en": "「じゃありませんでした」 is past negative and doesn't follow from \"they look young\"."
+      },
+      {
+        "zh": "「だったかもしれません」是推测过去“以前也许是学生”，这里推测的是现在。",
+        "en": "「だったかもしれません」 guesses about the past; the guess here is about now."
+      }
+    ]
+  },
+  {
+    "id": "n5-l13-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson13#2"
+    ],
+    "difficulty": 2,
+    "stem": "午後は 雨が ふる（　）から、かさを もって 行きます。",
+    "options": [
+      "かもしれない",
+      "つもりだ",
+      "よていだ",
+      "たい"
+    ],
+    "okj": [
+      null,
+      null,
+      "予定だ",
+      null
+    ],
+    "answer": 0,
+    "full": "午後は 雨が ふるかもしれないから、かさを もって 行きます。",
+    "kj": "午後は雨が降るかもしれないから、傘を持って行きます。",
+    "tr": {
+      "zh": "下午说不定会下雨，所以我带伞去。",
+      "en": "It might rain this afternoon, so I'll take an umbrella."
+    },
+    "why": {
+      "zh": "线索：主语是「雨が」，后面「から、かさを もって 行きます」：带伞是以防万一。\n规则：不确定会不会发生用「かもしれない」，接在动词简体后面：「ふる かもしれない」。",
+      "en": "Clue: The subject is 「雨が」, and 「から、かさを もって 行きます」 follows — taking an umbrella just in case.\nRule: Something that may or may not happen is 「かもしれない」 after the plain verb: 「ふる かもしれない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「つもり」是人的打算，雨不会“打算”下。",
+        "en": "「つもり」 is a person's intention; rain can't intend to fall."
+      },
+      {
+        "zh": "「予定」是已经安排好的日程，天气不是安排出来的。",
+        "en": "「予定」 is a fixed schedule; weather isn't scheduled."
+      },
+      {
+        "zh": "「たい」接ます形词干（ふりたい），而且表示人的愿望，不能用于雨。",
+        "en": "「たい」 follows the ます-stem and expresses a person's wish, not the rain's."
+      }
+    ]
+  },
+  {
+    "id": "n5-l13-006",
+    "type": "narabe",
+    "refs": [
+      "lesson13#2"
+    ],
+    "difficulty": 2,
+    "stem": "もう 9時ですから、その みせは [_] [_] [_] [★] よ。",
+    "options": [
+      "かもしれません",
+      "しまって",
+      "もう",
+      "いる"
+    ],
+    "okj": [
+      null,
+      "閉まって",
+      null,
+      null
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "もう 9時ですから、その みせは もう しまって いる かもしれませんよ。",
+    "kj": "もう9時ですから、その店はもう閉まっているかもしれませんよ。",
+    "tr": {
+      "zh": "已经9点了，那家店说不定已经关门了哦。",
+      "en": "It's already nine, so that shop might be closed by now."
+    },
+    "why": {
+      "zh": "线索：「もう 9時ですから」是根据，碎片有「かもしれません」，推测店已经关门了。\n怎么排：「しまって」＋「いる」连成「しまって いる」（关着的状态）；「かもしれません」接在简体「いる」后面，放在句尾「よ」前；「もう」（已经）放最前面。顺序：もう → しまって → いる → かもしれません，★ 是「かもしれません」。\n容易错：把「かもしれません」放到「いる」前面。它要接在整句话的末尾后面。",
+      "en": "Clue: 「もう 9時ですから」 gives the grounds, and the piece 「かもしれません」 makes it a guess that the shop is already shut.\nOrder: 「しまって」 ＋ 「いる」 make 「しまって いる」 (is closed); 「かもしれません」 follows the plain 「いる」, before the final 「よ」; 「もう」 (already) comes first: もう → しまって → いる → かもしれません. The ★ is 「かもしれません」.\nTrap: Putting 「かもしれません」 before 「いる」. It attaches after the end of the whole statement."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n5-l13-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson13#3"
+    ],
+    "difficulty": 2,
+    "stem": "わあ、（　）ケーキですね。一つ ください。",
+    "options": [
+      "おいしそうな",
+      "おいしそうに",
+      "おいしくない",
+      "おいしそうの"
+    ],
+    "answer": 0,
+    "full": "わあ、おいしそうな ケーキですね。一つ ください。",
+    "kj": "わあ、おいしそうなケーキですね。一つください。",
+    "tr": {
+      "zh": "哇，看起来好好吃的蛋糕啊。请给我一个。",
+      "en": "Wow, that cake looks delicious. I'll take one, please."
+    },
+    "why": {
+      "zh": "线索：「わあ」是看到眼前的蛋糕发出的感叹，空格后面紧接名词「ケーキ」。\n规则：“看起来……”用「〜そう」：「おいしい」去掉「い」加「そう」；它像な形容词，修饰名词时用「そうな」。",
+      "en": "Clue: 「わあ」 is a reaction to the cake in front of you, and the noun 「ケーキ」 follows the blank directly.\nRule: \"Looks …\" is 「〜そう」: 「おいしい」 drops 「い」 and adds 「そう」. It behaves like a な-adjective, so before a noun it's 「そうな」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「そうに」修饰动词（如 おいしそうに食べる），不能修饰名词。",
+        "en": "「そうに」 modifies a verb (おいしそうに食べる), not a noun."
+      },
+      {
+        "zh": "「おいしくない」是“不好吃”，和「わあ」「一つ ください」矛盾。",
+        "en": "「おいしくない」 (not tasty) contradicts 「わあ」 and 「一つ ください」."
+      },
+      {
+        "zh": "样态「そうだ」像な形容词，修饰名词用「な」，不用「の」。",
+        "en": "Appearance 「そうだ」 behaves like a な-adjective: 「な」 before a noun, not 「の」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l13-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson13#3"
+    ],
+    "difficulty": 1,
+    "stem": "そらが くらいですね。今にも 雨が（　）です。",
+    "options": [
+      "ふりそう",
+      "ふるそう",
+      "ふりそうな",
+      "ふりそうに"
+    ],
+    "okj": [
+      "降りそう",
+      "降るそう",
+      "降りそうな",
+      "降りそうに"
+    ],
+    "answer": 0,
+    "full": "そらが くらいですね。今にも 雨が ふりそうです。",
+    "kj": "空が暗いですね。今にも雨が降りそうです。",
+    "tr": {
+      "zh": "天好暗啊。眼看就要下雨了。",
+      "en": "The sky is dark. It looks like it's about to rain."
+    },
+    "why": {
+      "zh": "线索：「そらが くらい」是眼前看到的样子，「今にも」（眼看就要）也说明是看样子判断。\n规则：看样子“快要……”用「ます形去掉ます＋そう」：「ふります」→「ふりそう」，后面直接接「です」。接在原形后的「ふるそうです」是“听说会下”。",
+      "en": "Clue: 「そらが くらい」 is what you see, and 「今にも」 (any moment now) also points to judging by appearance.\nRule: \"Looks about to\" is the ます-stem ＋ 「そう」: 「ふります」 → 「ふりそう」, followed directly by 「です」. After the dictionary form, 「ふるそうです」 means \"I hear it will rain\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「降るそうです」是传闻“听说会下雨”，「今にも」和看到天黑说明是看样子，要用「降りそう」。",
+        "en": "「降るそうです」 is hearsay; 「今にも」 and the dark sky call for the looks-like 「降りそう」."
+      },
+      {
+        "zh": "「そうな」用于修饰名词，后面接「です」时不需要「な」。",
+        "en": "「そうな」 is used before a noun; before 「です」 there's no 「な」."
+      },
+      {
+        "zh": "「そうに」修饰动词，不能直接接「です」。",
+        "en": "「そうに」 modifies a verb and can't be followed directly by 「です」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l13-009",
+    "type": "narabe",
+    "refs": [
+      "lesson13#3"
+    ],
+    "difficulty": 2,
+    "stem": "あの 子は [_] [_] [_] [★] して います。",
+    "options": [
+      "かお",
+      "なき",
+      "を",
+      "そうな"
+    ],
+    "okj": [
+      "顔",
+      "泣き",
+      null,
+      null
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "あの 子は なきそうな かおを して います。",
+    "kj": "あの子は泣きそうな顔をしています。",
+    "tr": {
+      "zh": "那个孩子一脸快要哭的样子。",
+      "en": "That child looks like they're about to cry."
+    },
+    "why": {
+      "zh": "线索：句尾是「して います」，碎片有「かお」「を」，是「〜かおを して いる」（露出……的表情）。\n怎么排：「かお」＋「を」接在「して います」前面；「なき」＋「そうな」（「泣きます」去掉「ます」加「そうな」）修饰「かお」，放在它前面。顺序：なき → そうな → かお → を，★ 是「を」。\n容易错：把「を」放到「そうな」后面。「そうな」后面必须直接跟名词「かお」。",
+      "en": "Clue: The sentence ends in 「して います」, and the pieces 「かお」「を」 point to 「〜かおを して いる」 (wear a … look).\nOrder: 「かお」 ＋ 「を」 goes before 「して います」; 「なき」 ＋ 「そうな」 (「泣きます」 minus 「ます」, plus 「そうな」) describes 「かお」 and comes before it: なき → そうな → かお → を. The ★ is 「を」.\nTrap: Putting 「を」 right after 「そうな」. 「そうな」 must be followed directly by the noun 「かお」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n5-l13-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson13#4"
+    ],
+    "difficulty": 1,
+    "stem": "天気よほうに よると、あしたは ゆき（　）。",
+    "options": [
+      "だそうです",
+      "だったそうです",
+      "でした",
+      "ではありませんでした"
+    ],
+    "answer": 0,
+    "full": "天気よほうに よると、あしたは ゆきだそうです。",
+    "kj": "天気予報によると、明日は雪だそうです。",
+    "tr": {
+      "zh": "据天气预报说，明天会下雪。",
+      "en": "According to the forecast, it's going to snow tomorrow."
+    },
+    "why": {
+      "zh": "线索：「天気よほうに よると」（据天气预报说）告诉你消息是听来的；说的是「あした」。\n规则：转述听来的消息用传闻「そうです」，接在简体后面；名词要先加「だ」：「ゆきだ そうです」。",
+      "en": "Clue: 「天気よほうに よると」 (according to the forecast) says the news is second-hand, and it's about 「あした」.\nRule: Passing on what you heard is hearsay 「そうです」 after the plain form; a noun first takes 「だ」: 「ゆきだ そうです」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「だったそうです」是听说“过去下了雪”，可说的是「あした」。",
+        "en": "「だったそうです」 reports past snow, but this is about 「あした」."
+      },
+      {
+        "zh": "「でした」是过去式，说「あした」不能用过去，也没有表示消息来源。",
+        "en": "「でした」 is past — wrong for 「あした」 — and doesn't mark a report."
+      },
+      {
+        "zh": "「ではありませんでした」是过去否定，和「あした」不符。",
+        "en": "「ではありませんでした」 is past negative and doesn't fit 「あした」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l13-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson13#4",
+      "lesson13#3"
+    ],
+    "difficulty": 3,
+    "stem": "けさ たなかさんの お母さんから 電話が ありました。たなかさんは もう（　）。",
+    "options": [
+      "げんきだそうです",
+      "げんきそうです",
+      "げんきに なりたいです",
+      "げんきに なりましょう"
+    ],
+    "okj": [
+      "元気だそうです",
+      "元気そうです",
+      "元気に なりたいです",
+      "元気に なりましょう"
+    ],
+    "answer": 0,
+    "full": "けさ たなかさんの お母さんから 電話が ありました。たなかさんは もう げんきだそうです。",
+    "kj": "今朝田中さんのお母さんから電話がありました。田中さんはもう元気だそうです。",
+    "tr": {
+      "zh": "今天早上田中的妈妈打来电话。听说田中已经好了。",
+      "en": "Tanaka's mother called this morning. She says he's fine now."
+    },
+    "why": {
+      "zh": "线索：消息来自「たなかさんの お母さんから 電話」，说话人没有亲眼见到田中。\n规则：听别人说的用传闻「そうです」，な形容词要保留「だ」：「げんきだ そうです」；「げんきそうです」是自己看到时说的“看起来很精神”。",
+      "en": "Clue: The news came from 「たなかさんの お母さんから 電話」; the speaker hasn't seen Tanaka.\nRule: What you heard from someone is hearsay 「そうです」, and a な-adjective keeps 「だ」: 「げんきだ そうです」. 「げんきそうです」 (looks well) is for when you see the person yourself."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「元気そうです」是样态（看起来很精神），要自己看到田中才用；这里只是听他妈妈说的。",
+        "en": "「元気そうです」 is appearance (\"looks well\"), used when you see Tanaka yourself — here you only heard it from his mother."
+      },
+      {
+        "zh": "「〜たいです」只能说自己的愿望，不能直接说别人（田中さん）想怎样。",
+        "en": "「〜たいです」 is for your own wishes; it can't say directly what Tanaka wants."
+      },
+      {
+        "zh": "「〜ましょう」是邀请“一起……吧”，转述别人的消息不用这个。",
+        "en": "「〜ましょう」 is an invitation; it doesn't pass on news about someone."
+      }
+    ]
+  },
+  {
+    "id": "n5-l13-012",
+    "type": "narabe",
+    "refs": [
+      "lesson13#4"
+    ],
+    "difficulty": 2,
+    "stem": "たなかさんの 話では、[_] [_] [_] [★] そうです。",
+    "options": [
+      "とても",
+      "おいしい",
+      "レストランは",
+      "あの"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "full": "たなかさんの 話では、あの レストランは とても おいしい そうです。",
+    "kj": "田中さんの話では、あのレストランはとてもおいしいそうです。",
+    "tr": {
+      "zh": "听田中说，那家餐厅非常好吃。",
+      "en": "According to Tanaka, that restaurant is really good."
+    },
+    "why": {
+      "zh": "线索：「たなかさんの 話では」是消息来源，句尾「そうです」是传闻。\n怎么排：传闻「そうです」前面是一句完整的简体句，所以「おいしい」紧挨着「そうです」；「あの」直接接「レストランは」，放最前；「とても」修饰「おいしい」，放在它前面。顺序：あの → レストランは → とても → おいしい，★ 是「おいしい」。\n容易错：把「とても」放到「あの」和「レストランは」中间。「あの」后面必须直接接名词。",
+      "en": "Clue: 「たなかさんの 話では」 names the source, and the final 「そうです」 is hearsay.\nOrder: Hearsay 「そうです」 follows a complete plain sentence, so 「おいしい」 sits right before it; 「あの」 takes 「レストランは」 directly, at the start; 「とても」 modifies 「おいしい」 and goes before it: あの → レストランは → とても → おいしい. The ★ is 「おいしい」.\nTrap: Putting 「とても」 between 「あの」 and 「レストランは」. 「あの」 must be followed directly by a noun."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "character": "何",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["qué"],
+    "en": ["what"]
+  },
+  "onyomi": ["カ"],
+  "kunyomi": ["なに", "なん"],
+  "strokes": 7,
+  "examples": [
+    {
+      "word": "何[なに]",
+      "meaning": {
+        "es": "qué",
+        "en": "what"
+      }
+    },
+    {
+      "word": "何時[なんじ]",
+      "meaning": {
+        "es": "qué hora",
+        "en": "what time"
+      }
+    },
+    {
+      "word": "何[なん]ですか",
+      "meaning": {
+        "es": "¿qué es?",
+        "en": "what is it?"
+      }
+    }
+  ]
+}

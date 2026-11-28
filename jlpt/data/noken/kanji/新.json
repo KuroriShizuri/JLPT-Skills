@@ -1,0 +1,56 @@
+{
+  "character": "新",
+  "level": "n5",
+  "lesson": 2,
+  "meanings": {
+    "es": ["nuevo", "fresco"],
+    "en": ["new", "fresh"]
+  },
+  "onyomi": ["シン"],
+  "kunyomi": ["あたら.しい"],
+  "strokes": 13,
+  "examples": [
+    {
+      "word": "新[あたら]しい",
+      "meaning": {
+        "es": "nuevo",
+        "en": "new"
+      }
+    },
+    {
+      "word": "新聞[しんぶん]",
+      "meaning": {
+        "es": "periódico",
+        "en": "newspaper"
+      }
+    },
+    {
+      "word": "新幹線[しんかんせん]",
+      "meaning": {
+        "es": "Shinkansen",
+        "en": "Shinkansen"
+      }
+    },
+    {
+      "word": "最新[さいしん]",
+      "meaning": {
+        "es": "lo más nuevo",
+        "en": "the latest"
+      }
+    },
+    {
+      "word": "新鮮[しんせん]",
+      "meaning": {
+        "es": "fresco",
+        "en": "fresh"
+      }
+    },
+    {
+      "word": "革新[かくしん]",
+      "meaning": {
+        "es": "reforma",
+        "en": "reform"
+      }
+    }
+  ]
+}

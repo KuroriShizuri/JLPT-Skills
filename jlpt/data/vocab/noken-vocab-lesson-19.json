@@ -1,0 +1,266 @@
+{
+  "level": "n5",
+  "lesson": 19,
+  "words": [
+    {
+      "id": "noborimasu",
+      "word": "登[のぼ]ります",
+      "kana": "のぼります",
+      "meaning": {
+        "es": "subir, escalar",
+        "en": "to climb"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "tomarimasu",
+      "word": "泊[と]まります[ホテルに〜]",
+      "kana": "とまります",
+      "meaning": {
+        "es": "alojarse [en un hotel]",
+        "en": "to stay [at a hotel]"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "souji-shimasu",
+      "word": "掃除[そうじ]します",
+      "kana": "そうじします",
+      "meaning": {
+        "es": "limpiar (una habitación)",
+        "en": "to clean (a room)"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "sentaku-shimasu",
+      "word": "洗濯[せんたく]します",
+      "kana": "せんたくします",
+      "meaning": {
+        "es": "lavar (la ropa)",
+        "en": "to wash (clothes)"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "narimasu",
+      "word": "なります",
+      "kana": "なります",
+      "meaning": {
+        "es": "convertirse en, hacerse",
+        "en": "to become"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "nemui",
+      "word": "眠[ねむ]い",
+      "kana": "ねむい",
+      "meaning": {
+        "es": "tener sueño",
+        "en": "to be sleepy"
+      },
+      "type": "adjective-i"
+    },
+    {
+      "id": "tsuyoi",
+      "word": "強[つよ]い",
+      "kana": "つよい",
+      "meaning": {
+        "es": "fuerte",
+        "en": "strong"
+      },
+      "type": "adjective-i"
+    },
+    {
+      "id": "yowai",
+      "word": "弱[よわ]い",
+      "kana": "よわい",
+      "meaning": {
+        "es": "débil",
+        "en": "weak"
+      },
+      "type": "adjective-i"
+    },
+    {
+      "id": "renshuu",
+      "word": "練習[れんしゅう]",
+      "kana": "れんしゅう",
+      "meaning": {
+        "es": "práctica, ensayo",
+        "en": "practice, rehearsal"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "gorufu",
+      "word": "ゴルフ",
+      "kana": "ゴルフ",
+      "meaning": {
+        "es": "golf",
+        "en": "golf"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "sumou",
+      "word": "相撲[すもう]",
+      "kana": "すもう",
+      "meaning": {
+        "es": "sumo",
+        "en": "sumo"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "ocha-ceremonia",
+      "word": "お 茶[ちゃ]",
+      "kana": "おちゃ",
+      "meaning": {
+        "es": "ceremonia del té",
+        "en": "tea ceremony"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "hi",
+      "word": "日[ひ]",
+      "kana": "ひ",
+      "meaning": {
+        "es": "día, fecha",
+        "en": "day, date"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "choushi",
+      "word": "調子[ちょうし]",
+      "kana": "ちょうし",
+      "meaning": {
+        "es": "forma, condición",
+        "en": "shape, condition"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "ichido",
+      "word": "一度[いちど]",
+      "kana": "いちど",
+      "meaning": {
+        "es": "una vez",
+        "en": "once"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "ichidomo",
+      "word": "一度[いちど]も",
+      "kana": "いちども",
+      "meaning": {
+        "es": "nunca (con negación)",
+        "en": "never (with a negative)"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "dandan",
+      "word": "だんだん",
+      "kana": "だんだん",
+      "meaning": {
+        "es": "poco a poco",
+        "en": "little by little"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "mousugu",
+      "word": "もうすぐ",
+      "kana": "もうすぐ",
+      "meaning": {
+        "es": "dentro de poco, pronto",
+        "en": "soon, before long"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "okagesamade",
+      "word": "おかげさまで",
+      "kana": "おかげさまで",
+      "meaning": {
+        "es": "gracias a usted / a Dios",
+        "en": "thanks to you"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "demo",
+      "word": "でも",
+      "kana": "でも",
+      "meaning": {
+        "es": "pero, sin embargo",
+        "en": "but, however"
+      },
+      "type": "conjunction"
+    },
+    {
+      "id": "kanpai",
+      "word": "乾杯[かんぱい]",
+      "kana": "かんぱい",
+      "meaning": {
+        "es": "¡salud!",
+        "en": "cheers!"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "daietto",
+      "word": "ダイエット",
+      "kana": "ダイエット",
+      "meaning": {
+        "es": "dieta, régimen",
+        "en": "diet"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "muri",
+      "word": "無理[むり][な]",
+      "kana": "むり",
+      "meaning": {
+        "es": "excesivo, imposible",
+        "en": "excessive, impossible"
+      },
+      "type": "adjective-na"
+    },
+    {
+      "id": "karada-ni-ii",
+      "word": "体[からだ]にいい",
+      "kana": "からだにいい",
+      "meaning": {
+        "es": "bueno para la salud",
+        "en": "good for your health"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "toukyou-sukaitsurii",
+      "word": "東京[とうきょう]スカイツリー",
+      "kana": "とうきょうスカイツリー",
+      "meaning": {
+        "es": "Tokyo Sky Tree",
+        "en": "Tokyo Skytree"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "katsushika-hokusai",
+      "word": "葛飾北斎[かつしかほくさい]",
+      "kana": "かつしかほくさい",
+      "meaning": {
+        "es": "Katsushika Hokusai (pintor de la era Edo)",
+        "en": "Katsushika Hokusai (Edo-period painter)"
+      },
+      "type": "noun"
+    }
+  ]
+}

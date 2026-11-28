@@ -1,0 +1,49 @@
+{
+  "character": "友",
+  "level": "n5",
+  "lesson": 5,
+  "meanings": {
+    "es": ["amigo"],
+    "en": ["friend"]
+  },
+  "onyomi": ["ユウ"],
+  "kunyomi": ["とも"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "友達[ともだち]",
+      "meaning": {
+        "es": "amigo",
+        "en": "friend"
+      }
+    },
+    {
+      "word": "親友[しんゆう]",
+      "meaning": {
+        "es": "mejor amigo",
+        "en": "best friend"
+      }
+    },
+    {
+      "word": "友人[ゆうじん]",
+      "meaning": {
+        "es": "amigo",
+        "en": "friend"
+      }
+    },
+    {
+      "word": "友情[ゆうじょう]",
+      "meaning": {
+        "es": "amistad",
+        "en": "friendship"
+      }
+    },
+    {
+      "word": "友軍[ゆうぐん]",
+      "meaning": {
+        "es": "ejército aliado",
+        "en": "allied army"
+      }
+    }
+  ]
+}

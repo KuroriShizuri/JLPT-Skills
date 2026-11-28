@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "n1-m1-p1",
+    "type": "bunshou",
+    "difficulty": 3,
+    "intro": "次の文章は、新聞のコラムである。",
+    "passage": "最近、「させていただく」という言い方を耳にする機会が増えた。「本日はこちらで説明させていただきます」「来月から料金を改定させていただきます」。店の張り紙から会社の通知、テレビの記者会見に至るまで、この言い方を見聞きしない日はない。丁寧に聞こえるので、使う側としては安心なのだろう。[[1]]、この表現の多用に違和感を覚える人も少なくない。\n本来「させていただく」は、相手の許可を得て、その恩恵を受けて何かをする場合に使うものだ。「明日休ませていただけますか」と頼むのは、休めるかどうかを相手が決められるからである。[[2]]、料金の改定のように、相手の許可を求めず一方的に決めたことにまで使うと、へりくだっているように見えて、実は責任の所在をぼかしているのではないかと受け取られる。そう感じる人がいる[[3]]。言われた側からすれば、断る余地のない決定を、あたかも自分が許可を与えたかのように扱われることになるからだ。\nとはいえ、言葉は使われる中で変わっていくものだ。多くの人が使ううちに、「させていただく」は単に丁寧さを表す表現として定着しつつあるのかもしれない。かつては誤りとされた言い方が、いつの間にか辞書に載るようになった例はいくらでもある。厳密には誤用だと[[4]]、そこまで目くじらを立てる必要はないという意見もあるだろう。\n大切なのは、形の上での丁寧さではなく、相手への配慮が伝わるかどうかである。どれほど丁寧な言葉を重ねても、中身が伴わなければ、かえって相手に不快感を与えかねない。便利な決まり文句に頼る前に、自分の言葉が相手にどう届くかを考えてみたい。",
+    "tr": {
+      "zh": "最近，听到“させていただく”这种说法的机会多了：“今天由我在这里为大家说明”“下个月起将调整收费”。从店里的告示、公司的通知，到电视上的记者会，没有一天看不到、听不到这种说法。因为听起来很客气，对使用的一方来说大概很安心吧。另一方面，对这种表达的滥用感到别扭的人也不少。\n“させていただく”本来用于得到对方许可、承蒙对方恩惠而做某事的场合。请求“明天可以让我休息吗”，是因为能不能休息由对方决定。然而，如果连调整收费这种不征求对方许可、单方面决定的事也用它，看起来是在谦让，实际上会被认为是在模糊责任所在。有人这样觉得也不无道理。因为对听的一方来说，一个没有拒绝余地的决定，却被当作仿佛是自己批准了似的。\n话虽如此，语言是在使用中不断变化的。在很多人的使用中，“させていただく”或许正逐渐固定为单纯表示礼貌的表达。过去被视为错误的说法，不知不觉间被收进辞典的例子比比皆是。也会有人认为，虽说严格来讲是误用，但没必要那么吹毛求疵。\n重要的不是形式上的礼貌，而是能否传达出对对方的体贴。无论堆砌多么礼貌的言辞，如果没有实际内容，反而可能让对方感到不快。在依赖方便的套话之前，我想先想一想自己的话会怎样传到对方那里。",
+      "en": "We hear the phrase 「させていただく」 more and more these days: \"Today I will (humbly) give the explanation here\", \"From next month we will (humbly) revise our charges\". From shop notices and company announcements to televised press conferences, not a day goes by without seeing or hearing it. It sounds polite, so it presumably feels safe to the speaker. On the other hand, many people find its overuse jarring.\nOriginally 「させていただく」 is used when you do something with the other person's permission, as a favour from them. You ask 「明日休ませていただけますか」 because whether you can take the day off is theirs to decide. But use it even for things decided unilaterally without asking anyone's permission, like a change in charges, and it comes across as looking humble while actually blurring who is responsible. It's understandable that some people feel that way. For the listener, a decision they had no chance to refuse is being treated as though they had given their permission.\nThat said, language changes as it is used. As many people use it, 「させていただく」 may be settling into a simple marker of politeness. There are countless expressions once considered mistakes that have quietly found their way into dictionaries. Some will say that though it is strictly a misuse, there's no need to make such a fuss.\nWhat matters is not politeness of form but whether consideration for the other person comes across. However many polite words you pile up, without substance behind them they may only end up giving offence. Before leaning on a handy set phrase, I would like us to think about how our words will reach the other person."
+    },
+    "questions": [
+      {
+        "options": [
+          "したがって",
+          "すなわち",
+          "一方で",
+          "なぜなら"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：前一句「丁寧に聞こえるので、使う側としては安心なのだろう」讲使用者一方的感受，后一句「この表現の多用に違和感を覚える人も少なくない」讲另一群人的看法，两者是对照。\n规则：「一方で」＝“另一方面”，把同一件事的另一面、另一方并列提出来对比。\n辨析：「したがって」＝前因后果（「雨だ。したがって中止」）；使用者安心并不是有人觉得别扭的原因，这里是两种立场的对照，不是因果。",
+          "en": "Clue: The sentence before, 「丁寧に聞こえるので、使う側としては安心なのだろう」, gives the users' side; the one after, 「この表現の多用に違和感を覚える人も少なくない」, gives another group's view: a contrast.\nRule: 「一方で」 = \"on the other hand\": it sets another side or another party beside the first for comparison.\nContrast: 「したがって」 = cause then result (「雨だ。したがって中止」); users feeling safe is not why others feel uneasy, so this is a contrast of positions, not cause and effect."
+        },
+        "wrong": [
+          {
+            "zh": "「したがって」是“因此”，“使用者安心”不是“有人觉得别扭”的原因。",
+            "en": "「したがって」 (\"therefore\") — the speaker feeling safe isn't why others find it jarring."
+          },
+          {
+            "zh": "「すなわち」是换个说法重述，后句说的是相反的看法。",
+            "en": "「すなわち」 (\"that is\") restates; the next sentence gives an opposing view."
+          },
+          null,
+          {
+            "zh": "「なぜなら」后面要说理由（〜からだ），后句不是前句的理由。",
+            "en": "「なぜなら」 introduces a reason (〜からだ); the next sentence isn't one."
+          }
+        ]
+      },
+      {
+        "options": [
+          "だからこそ",
+          "ところが",
+          "そのうえ",
+          "いわば"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：前面讲本来的用法：「休めるかどうかを相手が決められるからである」（需要对方许可）；后面「相手の許可を求めず一方的に決めたことにまで使うと」是与本来用法相反的情况。\n规则：「ところが」连接两句，后句的事实与前句所说的情况或预期相反，是转折。\n辨析：「そのうえ」＝同方向再加一条（「安い。そのうえ近い」）；「だからこそ」＝强调因果。后面是“违背本来用法的用法”，方向相反，只能用转折。",
+          "en": "Clue: Before the blank is the proper use, 「休めるかどうかを相手が決められるからである」 (the other person grants permission); after it, 「相手の許可を求めず一方的に決めたことにまで使うと」 is the opposite case.\nRule: 「ところが」 links two sentences where the second runs against what the first set up: a contrast.\nContrast: 「そのうえ」 = one more point in the same direction (「安い。そのうえ近い」); 「だからこそ」 stresses cause and effect. What follows goes against the proper use, so only a contrast fits."
+        },
+        "wrong": [
+          {
+            "zh": "「だからこそ」强调因果“正因为如此”，后文和本来的用法相反，不是结果。",
+            "en": "「だからこそ」 (\"that's exactly why\") marks a consequence; what follows departs from the original use."
+          },
+          null,
+          {
+            "zh": "「そのうえ」是追加同方向的内容，后文是和本来用法相反的情况。",
+            "en": "「そのうえ」 (\"what's more\") adds in the same direction; what follows runs against it."
+          },
+          {
+            "zh": "「いわば」是“可以说、打个比方”，后文不是对前文的比喻性概括。",
+            "en": "「いわば」 (\"so to speak\") sums up figuratively; that's not what follows."
+          }
+        ]
+      },
+      {
+        "options": [
+          "のも無理はない",
+          "わけにはいかない",
+          "どころではない",
+          "までもない"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格接在「そう感じる人がいる」后面，「そう」指前一句“看似谦逊，其实在模糊责任”的感受。作者刚解释完本来用法，等于给这种感受提供了理由。\n规则：「〜のも無理はない」接简体，表示“……也难怪、也是情有可原”，承认别人的反应有道理。\n辨析：「わけにはいかない」＝出于情理不能做（「休むわけにはいかない」）；「までもない」＝不必做（「言うまでもない」）。两者都接在某个要不要去做的动作后面，接“有人这样觉得”意思不通。",
+          "en": "Clue: The blank follows 「そう感じる人がいる」, and 「そう」 is the feeling just described (humble on the surface, blurring responsibility). The writer has just explained the proper use, which gives that feeling a basis.\nRule: 「〜のも無理はない」 after a plain form = \"it's no wonder that…\": granting that a reaction is understandable.\nContrast: 「わけにはいかない」 = can't, for reasons of duty (「休むわけにはいかない」); 「までもない」 = no need to (「言うまでもない」). Both follow an action one might or might not do; after \"some people feel so\" they make no sense."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「わけにはいかない」是“（出于情理）不能……”，“不能有人这样觉得”说不通。",
+            "en": "「わけにはいかない」 (\"can't very well\") makes no sense with people feeling something."
+          },
+          {
+            "zh": "「どころではない」是“哪顾得上……”，和文意不符。",
+            "en": "「どころではない」 (\"in no position to\") doesn't fit."
+          },
+          {
+            "zh": "「までもない」接在需要做的动作后表示“不必……”，不能用于“有人这样觉得”。",
+            "en": "「までもない」 (\"no need to\") follows an action you might take, not people's feelings."
+          }
+        ]
+      },
+      {
+        "options": [
+          "あって",
+          "あれば",
+          "もなると",
+          "はいうものの"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：前面「厳密には誤用だと」先承认一点，后面「そこまで目くじらを立てる必要はないという意見もあるだろう」却说不必挑剔，前后是让步关系；段首「とはいえ」也定下了这个语气。\n规则：「〜とはいうものの」＝“虽说……但是……”，先承认前项，后项说出与之不完全一致的看法。\n辨析：「とあれば」＝如果是为了…就（「子どものためとあれば」）；「ともなると」＝一到…这种程度或身份（「社長ともなると」）。都不是让步。\n容易错：四个选项都能接在「と」后，要看意思是不是“虽然……但”。",
+          "en": "Clue: 「厳密には誤用だと」 concedes a point, and 「そこまで目くじらを立てる必要はないという意見もあるだろう」 then says there's no need to fuss: a concession, a tone already set by 「とはいえ」 at the paragraph's start.\nRule: 「〜とはいうものの」 = \"although…, still…\": it grants the first part, then states a view that doesn't fully follow from it.\nContrast: 「とあれば」 = if it's for… (「子どものためとあれば」); 「ともなると」 = once it reaches that level or status (「社長ともなると」). Neither is a concession.\nTrap: All four can follow 「と」; what decides it is the \"although… still\" meaning."
+        },
+        "wrong": [
+          {
+            "zh": "「とあって」后项是因特殊情况而观察到的事实，“因为是误用所以不必挑剔”逻辑不通。",
+            "en": "「とあって」 leads to an observed result of a special situation; \"because it's a misuse, no need to fuss\" is illogical."
+          },
+          {
+            "zh": "「とあれば」是“如果是为了……（也愿意）”，“如果是误用就不必挑剔”逻辑相反。",
+            "en": "「とあれば」 (\"if it's for …\") gives the reverse logic: \"if it's a misuse, no need to fuss\"."
+          },
+          {
+            "zh": "「ともなると」接表示程度、地位的名词，不接「誤用だ」这样的判断。",
+            "en": "「ともなると」 follows a level or status, not a judgement like 「誤用だ」."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p2",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "次は、ある図書館が出した文書である。",
+    "passage": "関係各位\n当館では、本年11月より、所蔵する古文書および郷土資料のデジタル化作業を実施いたします。これに伴い、11月1日から翌年3月31日までの間、対象資料の原本の閲覧は、原則として停止させていただきます。ただし、研究上どうしても原本を確認する必要がある場合に限り、事前にご申請いただいたうえで、作業の進捗状況を勘案し、個別に対応いたします。なお、デジタル化を終えた資料は、順次当館ウェブサイトにて公開してまいります。\nご不便をおかけいたしますが、何卒ご理解賜りますようお願い申し上げます。",
+    "tr": {
+      "zh": "致各位相关人士：\n本馆将从今年11月起，对馆藏古文书及乡土资料进行数字化。为此，11月1日至次年3月31日期间，原则上暂停相关资料原件的阅览。但仅限于研究上确实需要查看原件的情况，请事先提出申请，本馆将视作业进度个别处理。此外，完成数字化的资料将陆续在本馆网站上公开。\n给您带来不便，敬请谅解。",
+      "en": "To all concerned:\nfrom November this year the library will digitise its holdings of historical documents and local materials. Accordingly, from 1 November to 31 March next year, viewing of the original materials concerned will in principle be suspended. However, only where examining an original is genuinely necessary for research, we will deal with requests individually, in light of the progress of the work, provided an application is made in advance. Materials will be published on the library website one by one as their digitisation is completed.\nWe apologise for the inconvenience and ask for your understanding."
+    },
+    "questions": [
+      {
+        "q": "この文書で伝えられていることは何か。",
+        "tr": {
+          "zh": "这份文件传达的是什么？",
+          "en": "What does this document communicate?"
+        },
+        "options": [
+          "期間中も、事前に申請して作業に支障がないと認められれば、目的を問わず誰でも原本を閲覧できる。",
+          "期間中、原本の閲覧は原則停止となるが、研究上欠かせない場合は申請に応じて個別に検討される。",
+          "原本の閲覧が停止される期間中は、ウェブサイトで公開される画像によって資料を確認するしかない。",
+          "デジタル化した資料は、作業期間が終わる4月以降に、当館のウェブサイトでまとめて公開される。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「対象資料の原本の閲覧は、原則として停止させていただきます」；「研究上どうしても原本を確認する必要がある場合に限り、事前にご申請いただいたうえで、作業の進捗状況を勘案し、個別に対応いたします」。\n推理：「原則として」说明有例外，「ただし」和「に限り」引出的就是例外：只有研究上非看原本不可的情况，申请后「個別に対応」＝“个别研究处理”。\n容易错：「に限り」排除了“任何目的都行”；「なお」后的网站公开是「順次」，不是期满后一起公开。",
+          "en": "Evidence: 「対象資料の原本の閲覧は、原則として停止させていただきます」; 「研究上どうしても原本を確認する必要がある場合に限り、事前にご申請いただいたうえで、作業の進捗状況を勘案し、個別に対応いたします」.\nReasoning: 「原則として」 signals an exception, and what 「ただし」 and 「に限り」 bring in is it: only when research truly requires the original, after applying, 「個別に対応」 = case-by-case handling.\nTrap: 「に限り」 rules out \"for any purpose\"; the web release after 「なお」 is 「順次」, gradual, not all at once at the end."
+        },
+        "wrong": [
+          {
+            "zh": "申请只限于「研究上どうしても」需要的情况，并不是「目的を問わず誰でも」；「作業の進捗状況を勘案」是审批时的考虑因素，不是放开阅览的条件。",
+            "en": "Requests are only for cases where research really requires it, not for anyone for any purpose; progress of the work is something the library weighs, not a condition that opens access."
+          },
+          null,
+          {
+            "zh": "研究上必须看原本时，可以申请个别处理，所以并非「只能看网站图片」；而且网站是陆续公开，不是所有资料都已上线。",
+            "en": "Researchers who need the originals can apply, so the website images aren't the only way; and items go online one by one, not all at once."
+          },
+          {
+            "zh": "文书说数字化完成的资料「順次」在网站公开，不是等作业期结束后一次性公开。",
+            "en": "The notice says finished items are published 「順次」 — as they're done, not all together after the work period."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p3",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "ある工場では、事故には至らなかった小さな失敗も、すべて記録に残すことにしている。記録を書くのは失敗した本人だが、それによって責任を問われることはない。始めた当初は、誰も書きたがらなかったという。自分の失敗を人目にさらすのは、誰にとっても気の進まないものだ。しかし、記録が積み重なるにつれ、同じような失敗が別の部署でも繰り返されていたことが分かってきた。一人の失敗は恥ではなく、組織全体の財産になり得るのである。",
+    "tr": {
+      "zh": "某家工厂规定，连没有酿成事故的小失误也要全部记录下来。记录由出错的本人来写，但不会因此被追究责任。据说刚开始时，谁都不愿意写。把自己的失误暴露在别人眼前，对谁来说都是不情愿的事。但是，随着记录的积累，人们发现类似的失误在别的部门也在反复发生。一个人的失误不是耻辱，而可能成为整个组织的财富。",
+      "en": "At one factory, every small mistake, even one that didn't lead to an accident, is recorded. The person who made the mistake writes the record, but isn't held responsible for it. At first, they say, no one wanted to write anything. Nobody is keen to expose their own mistakes to others. But as the records piled up, it became clear that similar mistakes had been happening again and again in other departments too. One person's mistake is not a disgrace; it can become an asset for the whole organisation."
+    },
+    "questions": [
+      {
+        "q": "筆者がこの工場の例を通して最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者通过这家工厂的例子最想说的是什么？",
+          "en": "What does the writer most want to say through the example of this factory?"
+        },
+        "options": [
+          "失敗した本人の責任を問わないようにすれば、記録は正直に書かれるようになる。",
+          "自分の失敗を記録に残して人目にさらすことには、誰もが抵抗を感じるものである。",
+          "失敗を記録させるには、まず、本人が責任を問われないという安心感が欠かせない。",
+          "一人の失敗であっても、記録として積み重ねられれば、組織全体の役に立ちうる。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「記録が積み重なるにつれ、同じような失敗が別の部署でも繰り返されていたことが分かってきた」；「一人の失敗は恥ではなく、組織全体の財産になり得るのである」。\n推理：「しかし」把话题从“起初没人愿写”转到结果；末句「〜のである」是结论。「財産になり得る」＝“能为整个组织所用”。\n容易错：不追究责任只是背景细节，而且即便如此起初也没人愿写，所以“不追责就会如实记录”不是主旨。",
+          "en": "Evidence: 「記録が積み重なるにつれ、同じような失敗が別の部署でも繰り返されていたことが分かってきた」; 「一人の失敗は恥ではなく、組織全体の財産になり得るのである」.\nReasoning: 「しかし」 turns from \"no one wanted to write\" to the result, and the closing 「〜のである」 is the conclusion: 「財産になり得る」 = can serve the whole organisation.\nTrap: No-blame is background, and even with it no one wrote at first, so \"no blame means honest records\" is not the point."
+        },
+        "wrong": [
+          {
+            "zh": "文中确实说不追究责任，但即便如此一开始「誰も書きたがらなかった」；不追责能让人如实记录，并不是文章想说的重点。",
+            "en": "The text does say no one is blamed, yet at first 「誰も書きたがらなかった」 anyway; blame-free honesty isn't the point being made."
+          },
+          {
+            "zh": "「自分の失敗を人目にさらすのは…気の進まないものだ」是文中的一个细节，用来说明起初没人愿写，并非主旨。",
+            "en": "That exposing one's mistakes is unpleasant is a detail explaining why no one wrote at first, not the main point."
+          },
+          {
+            "zh": "文中说即使不追责，起初仍没人愿写；文章并没有说「安心感」是让人记录的关键。",
+            "en": "Even without blame, nobody wanted to write at first; the passage never names a sense of safety as the key."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p4",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "次は、ある会社が取引先に送ったメールである。",
+    "passage": "件名：部品B-200の納品について\n株式会社みどり産業　購買部　高木様\nいつもお世話になっております。東和精工の森でございます。\n先日ご注文いただきました部品B-200につきまして、当初11月20日に納品の予定でおりましたが、材料の調達が遅れている関係で、全数を期日までにご用意することが難しくなりました。誠に申し訳ございません。\nつきましては、ご注文数1,000個のうち600個を予定どおり20日に、残りの400個を12月4日にお届けするという形でお受けいただけないでしょうか。全数を一度にお受け取りになりたい場合は、12月4日の一括納品となります。\nお手数ですが、いずれをご希望か、今週中にご返信いただけますと幸いです。",
+    "tr": {
+      "zh": "主题：关于零件B-200的交货。\n绿产业股份有限公司采购部高木先生/女士：\n承蒙一直以来的关照，我是东和精工的森。\n关于前几天您订购的零件B-200，原定于11月20日交货，但由于材料采购延迟，难以在期限前备齐全部数量，非常抱歉。\n因此，订购的1,000个中，600个按原计划于20日送达，剩下的400个于12月4日送达，不知您能否接受这样的安排？如果希望一次性收到全部货物，则将于12月4日统一交货。\n麻烦您在本周内回复希望采用哪种方式。",
+      "en": "Subject: Delivery of part B-200.\nTo Mr/Ms Takagi, Purchasing, Midori Sangyo:\nThank you as always; this is Mori at Towa Seiko.\nRegarding the B-200 parts you recently ordered, we had planned to deliver on 20 November, but because of a delay in obtaining materials it has become difficult to have the full quantity ready by that date. We sincerely apologise.\nWould you therefore be willing to accept 600 of the 1,000 ordered on the 20th as planned, and the remaining 400 on 4 December? If you would prefer to receive everything at once, it will be a single delivery on 4 December.\nWe would be grateful if you could let us know which you prefer by the end of this week."
+    },
+    "questions": [
+      {
+        "q": "このメールを読んだ高木さんは、何をしなければならないか。",
+        "tr": {
+          "zh": "读了这封邮件的高木必须做什么？",
+          "en": "After reading this email, what must Takagi do?"
+        },
+        "options": [
+          "分けて納品してもらうか、12月4日に一括で納品してもらうかを選び、今週中に返信する。",
+          "11月20日に600個が届くので、それに間に合うよう社内の受け入れ準備を急いで整える。",
+          "12月4日に届く予定の残り400個について、改めて注文書を作成して森さんに送り直す。",
+          "材料の調達が遅れている理由と今後の見通しを、今週中に森さんに問い合わせて確かめる。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「全数を一度にお受け取りになりたい場合は、12月4日の一括納品となります」；「いずれをご希望か、今週中にご返信いただけますと幸いです」。\n推理：邮件给了两个方案：分批（20日600个、12月4日400个）或12月4日一次交齐。「いずれ」＝两者中哪一个，「ご返信いただけますと幸いです」是对高木的请求。\n容易错：20日到600个只是其中一个方案；选一次交齐的话20日没有货，所以先要回复选哪种。",
+          "en": "Evidence: 「全数を一度にお受け取りになりたい場合は、12月4日の一括納品となります」; 「いずれをご希望か、今週中にご返信いただけますと幸いです」.\nReasoning: The mail offers two plans: split delivery (600 on the 20th, 400 on Dec 4) or everything on Dec 4. 「いずれ」 = which of the two, and 「ご返信いただけますと幸いです」 is the request to Takagi.\nTrap: 600 on the 20th is only one option; with the single delivery nothing comes on the 20th, so the first step is to reply with a choice."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "600个在20日到货只是选项之一；如果选择一次性交货，20日就没有货。高木先要做的是回复选哪种。",
+            "en": "600 arriving on the 20th is only one option — choosing a single delivery means nothing comes that day. What Takagi must do first is reply with a choice."
+          },
+          {
+            "zh": "剩下的400个属于原订单1,000个的一部分，邮件没有要求重新下单。",
+            "en": "The remaining 400 are part of the original order of 1,000; no new order form is requested."
+          },
+          {
+            "zh": "材料采购延迟是东和精工方面的原因说明，邮件请求的是回复交货方式，不是询问原因。",
+            "en": "The delayed materials are the supplier's explanation; the email asks for a choice of delivery, not for questions about the cause."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p5",
+    "type": "short",
+    "difficulty": 3,
+    "passage": "引っ越しの荷物をすべて運び出すと、部屋は思っていたよりずっと広かった。最後に戸締まりを確かめようとして、台所の柱に目が留まった。鉛筆で引かれた何本もの横線と、その脇に小さく書かれた日付。息子の背丈を、毎年誕生日に測った跡だ。新しい家の柱に、もうこの印が刻まれることはないだろう。息子は来年の春、この町を離れて一人で暮らし始める。私は線をそっと指でなぞってから、静かに玄関の扉を閉めた。",
+    "tr": {
+      "zh": "搬家的行李全部搬出去后，房间比想象的宽敞得多。最后想检查一下门窗时，目光停在了厨房的柱子上：用铅笔画的好几条横线，旁边小小地写着日期。那是每年生日给儿子量身高留下的痕迹。新家的柱子上，大概再也不会刻下这样的记号了吧。儿子明年春天就要离开这个城市，开始独自生活。我用手指轻轻抚过那些线，然后静静地关上了大门。",
+      "en": "Once all our belongings had been carried out for the move, the room was much bigger than I'd thought. Going to check the doors and windows one last time, my eye fell on the pillar in the kitchen: a row of pencilled lines, each with a small date beside it. The marks of my son's height, measured every birthday. No such marks will be made on a pillar in the new house, I suppose. Next spring my son leaves this town to start living on his own. I traced the lines gently with my finger, then quietly closed the front door."
+    },
+    "questions": [
+      {
+        "q": "「私」が「新しい家の柱に、もうこの印が刻まれることはないだろう」と思ったのはなぜか。",
+        "tr": {
+          "zh": "「私」为什么认为「新しい家の柱に、もうこの印が刻まれることはないだろう」？",
+          "en": "Why did 「私」 think 「新しい家の柱に、もうこの印が刻まれることはないだろう」?"
+        },
+        "options": [
+          "新しい家の柱には、鉛筆で線を引くことができないから",
+          "息子が間もなく家を離れ、一緒に暮らさなくなるから",
+          "息子が、背丈を測られるのを嫌がるようになったから",
+          "引っ越しの準備で忙しく、誕生日を祝う余裕がなくなったから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「息子は来年の春、この町を離れて一人で暮らし始める」。\n推理：柱子上的线是每年生日在家里给儿子量身高的记号；紧接的这句说儿子明年春天要离开小镇独自生活，「一人で暮らし始める」＝不再一起住，新家也就不会再量了。\n容易错：原因要从紧接的下一句找；文中没有提柱子材质、儿子的态度或忙不忙。",
+          "en": "Evidence: 「息子は来年の春、この町を離れて一人で暮らし始める」.\nReasoning: The lines are the son's height, measured at home every birthday; the very next sentence says he leaves town next spring to live alone. 「一人で暮らし始める」 = they won't live together, so no more marks in the new house.\nTrap: The reason is in the next sentence; nothing is said about the pillar, the son's attitude or being busy."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有提到新家的柱子不能画线。",
+            "en": "Nothing is said about the new pillars."
+          },
+          null,
+          {
+            "zh": "文中没有说儿子讨厌量身高。",
+            "en": "Nothing says the son minds being measured."
+          },
+          {
+            "zh": "文中没有这样的内容；原因是儿子要独立生活。",
+            "en": "No such thing is said; the reason is the son leaving."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p6",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "鉄道が各地を結ぶまで、人々はそれぞれの土地での太陽の動きを基準に時刻を定めていた。正午とは太陽が真南に来る瞬間のことであり、東の町と西の町とで時計の針が数十分ずれていても、困る者はほとんどいなかった。人も物も、一日に移動できる距離はたかが知れていたからである。\n事情を一変させたのは鉄道だった。何百キロも離れた駅を一つの時刻表で結ぶのに、駅ごとに異なる時刻を用いていては混乱を招く。こうして、国全体で一つの時刻を共有する「標準時」が定められることになった。私たちが当たり前のように受け入れている「全国どこでも同じ時刻」は、もとから存在していたわけではなく、交通という技術が要請した、きわめて人為的な取り決めなのである。\n興味深いのは、この取り決めが人々の感覚そのものを変えていったことだ。太陽の位置で時を知っていた人々は、やがて時計の文字盤によって一日を区切るようになった。何時に起きるかは、空の明るさではなく、針の位置によって決まる。現代の私たちが、季節による日の長さとは関わりなく、毎朝同じ時刻に起き、同じ時刻の電車に乗ることを疑わないのも、その延長線上にある。\n時間とは、誰にとっても同じように流れる絶対的なものだと考えられがちである。だが、少なくとも私たちが日々用いている「時刻」は、社会が必要に応じて作り上げてきた制度の一つにすぎない。そう考えてみると、時計に追われる毎日も、少し違って見えてくるのではないだろうか。",
+    "tr": {
+      "zh": "在铁路连接各地之前，人们以各自所在地的太阳运行为基准来确定时刻。正午就是太阳正好位于正南方的那一刻，即使东边的城镇和西边的城镇钟表指针相差几十分钟，也几乎没有人为此困扰。因为无论人还是物，一天能移动的距离都很有限。\n使情况彻底改变的是铁路。要用一张时刻表把相距几百公里的车站连接起来，如果每个车站用不同的时刻，就会造成混乱。就这样，全国共享一个时刻的“标准时”被确定下来。我们理所当然地接受的“全国各地时刻相同”，并不是本来就存在的，而是交通这种技术所要求的、极其人为的约定。\n有意思的是，这种约定改变了人们的感觉本身。原本靠太阳的位置知道时间的人们，渐渐开始用钟表的表盘来划分一天。几点起床，不再由天色的明暗决定，而是由指针的位置决定。现代的我们不论季节带来的昼长变化，每天早上同一时刻起床、乘坐同一时刻的电车而毫不怀疑，也是这一变化的延续。\n人们往往认为，时间是对谁都同样流逝的绝对之物。但是，至少我们每天使用的“时刻”，不过是社会根据需要建立起来的制度之一。这样想来，被钟表追赶的每一天，看起来是不是也会有些不同呢？",
+      "en": "Until railways linked one place to another, people set the time by the movement of the sun where they were. Noon was the moment the sun stood due south, and even if clocks in a town to the east and one to the west differed by tens of minutes, hardly anyone was troubled. People and goods could only travel so far in a day.\nWhat changed everything was the railway. To link stations hundreds of kilometres apart on one timetable, using a different time at each station would cause chaos. So a \"standard time\" shared across the whole country came to be fixed. The \"same time everywhere in the country\" that we accept as a matter of course did not exist from the start; it is a highly artificial arrangement demanded by the technology of transport.\nInterestingly, this arrangement changed people's very sense of things. People who had known the time by the sun's position came to divide their day by a clock face. When to get up was decided not by the light in the sky but by the position of the hands. That we today get up at the same time every morning and catch the same train regardless of how the length of the day changes with the seasons, never questioning it, is an extension of the same thing.\nTime tends to be thought of as something absolute that flows the same for everyone. But at least the \"time of day\" we use daily is merely one of the institutions society has built as it needed them. Seen that way, our clock-driven days may look a little different."
+    },
+    "questions": [
+      {
+        "q": "鉄道が普及する前、土地によって時刻が違っていても困らなかったのはなぜか。",
+        "tr": {
+          "zh": "在铁路普及之前，各地时间不一样也不会造成困扰，这是为什么？",
+          "en": "Before railways spread, why did it cause no trouble that the time differed from place to place?"
+        },
+        "options": [
+          "太陽が真南に来る時刻は、どの土地でも同じだったから",
+          "各地の時刻のずれは、数分程度にすぎなかったから",
+          "人や物が一日に移動できる範囲が限られていたから",
+          "多くの人が、時刻を気にせずに暮らしていたから"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「人も物も、一日に移動できる距離はたかが知れていたからである」。\n推理：「〜からである」给前一句「困る者はほとんどいなかった」说明原因。「たかが知れていた」＝“有限、不过如此”，对应“一天能移动的范围有限”。\n容易错：文中说钟表差「数十分」，不是几分钟；正因为各地太阳到正南的时刻不同，才会有差。",
+          "en": "Evidence: 「人も物も、一日に移動できる距離はたかが知れていたからである」.\nReasoning: 「〜からである」 gives the reason for 「困る者はほとんどいなかった」 just before. 「たかが知れていた」 = limited, nothing much: the range people and goods could cover in a day was small.\nTrap: The clocks differed by 「数十分」, not a few minutes, and that was because the sun reaches due south at different times in different places."
+        },
+        "wrong": [
+          {
+            "zh": "正因为各地太阳到正南的时刻不同，钟表才会相差几十分钟，意思相反。",
+            "en": "Clocks differed precisely because the sun reached due south at different times."
+          },
+          {
+            "zh": "文中说相差「数十分」，不是几分钟。",
+            "en": "The text says 「数十分」 — tens of minutes, not a few."
+          },
+          null,
+          {
+            "zh": "当时人们是按太阳确定时刻的，文中没有说人们不在意时刻。",
+            "en": "People did keep time, by the sun; nothing says they ignored it."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "这篇文章中作者最想说的是什么？",
+          "en": "What is the writer's main point in this passage?"
+        },
+        "options": [
+          "時計に追われる生活を改め、太陽の動きに合わせた暮らしを取り戻すべきである。",
+          "標準時が定められたことで、人々は初めて時刻を正確に守って暮らすようになった。",
+          "時間は、誰にとっても同じように流れる絶対的なものであり、社会とは関わりがない。",
+          "日々用いている時刻は、時代の要請に応じて社会が作り上げた取り決めにすぎない。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「だが、少なくとも私たちが日々用いている「時刻」は、社会が必要に応じて作り上げてきた制度の一つにすぎない」。\n推理：末段先引一般看法「〜と考えられがちである」，「だが」后是笔者观点。「必要に応じて」＝“应时代的要求”，「制度の一つにすぎない」＝“不过是一种约定”，与第二段「人為的な取り決め」一致。\n容易错：“时间是绝对的”正是「だが」之前被反驳的看法；末句只说日常会显得不同，没劝人回到按太阳生活。",
+          "en": "Evidence: 「だが、少なくとも私たちが日々用いている「時刻」は、社会が必要に応じて作り上げてきた制度の一つにすぎない」.\nReasoning: The last paragraph cites the common view 「〜と考えられがちである」, and after 「だが」 comes the author's. 「必要に応じて」 = as the times required; 「制度の一つにすぎない」 = merely an arrangement, matching 「人為的な取り決め」 in paragraph two.\nTrap: \"Time is absolute\" is the view rejected before 「だが」; the last line only says daily life may look different, not that we should live by the sun."
+        },
+        "wrong": [
+          {
+            "zh": "笔者只说换个角度看「時計に追われる毎日」会有所不同，并没有主张回到按太阳生活。",
+            "en": "The author only says the clock-driven day may look different; there is no call to go back to living by the sun."
+          },
+          {
+            "zh": "文章说的是标准时改变了人们按钟表划分一天的感觉，没有说人们因此「初めて」守时；这也不是主旨。",
+            "en": "The essay says standard time changed how people divide the day by the clock, not that people first learned punctuality — and that isn't the main point anyway."
+          },
+          {
+            "zh": "这是笔者要反驳的一般看法：「絶対的なものだと考えられがちである。だが…」。",
+            "en": "That is the common view the author argues against: 「絶対的なものだと考えられがちである。だが…」."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p7",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "近年、多くの競技でビデオ判定が導入されている。審判の目では捉えきれない微妙なプレーも、映像を繰り返し確かめれば、正しい判定を下すことができる。誤審によって勝敗が左右される不公平を思えば、歓迎すべき流れだろう。\nところが、ビデオ判定を取り入れたある競技では、観客から思いがけない不満の声が上がったという。判定のたびに試合が数分間止まり、会場の熱気が冷めてしまうというのだ。また、かつては際どい判定をめぐって、観客同士が試合の後まで議論を交わしたものだが、映像という「正解」が示されるようになってからは、そうした光景が見られなくなった、と嘆く古くからのファンもいる。\nもちろん、誤審を放置してよいわけではない。選手が何年もかけて積み重ねてきた努力が、たった一つの見落としによって無にされることがあってはならない。しかし、正確さを追い求めるあまり、スポーツを観る楽しみの一部が失われているとしたら、それもまた見過ごせない問題である。どこまでを機械に委ね、どこからを人の判断に残すのか。正確さと楽しさをどう両立させるかは、それぞれの競技が、自らの魅力とは何かを問い直すことでしか答えの出ない問いなのかもしれない。",
+    "tr": {
+      "zh": "近年来，许多体育项目引入了视频裁判。裁判用肉眼捕捉不到的微妙动作，只要反复查看录像，就能作出正确的判罚。想到误判左右胜负的不公平，这应该是值得欢迎的趋势吧。\n然而据说，在某个引入视频裁判的项目中，观众发出了意想不到的不满：每次判罚比赛都要中断几分钟，赛场的热烈气氛就冷了下来。另外，也有老球迷感叹：过去观众们会围绕一个微妙的判罚一直争论到赛后，而自从录像给出“正确答案”以来，这样的情景就再也看不到了。\n当然，误判不能放任不管。选手们多年积累的努力，绝不能因为一次疏漏而化为乌有。但是，如果因为过于追求准确，观看体育的乐趣有一部分正在丧失，那也是不能忽视的问题。哪些交给机器，哪些留给人的判断？如何兼顾准确与乐趣，或许是一个只有各个项目重新追问自身魅力何在才能找到答案的问题。",
+      "en": "In recent years video review has been introduced in many sports. Even subtle plays the referee's eye can't catch can be judged correctly by checking the footage again and again. Given the unfairness of a result decided by a bad call, this is surely a trend to welcome.\nIn one sport that adopted it, though, an unexpected complaint came from spectators: every review stops the game for several minutes, and the excitement in the stadium cools. And some long-time fans lament that where spectators used to argue over a close call until long after the match, such scenes have vanished now that the footage supplies the \"right answer\".\nOf course, bad calls can't simply be left alone. Years of effort by athletes must never be wiped out by a single oversight. But if the pursuit of accuracy is costing us part of the pleasure of watching sport, that too is a problem we can't ignore. How much should be left to machines, and where should human judgement remain? How to reconcile accuracy and enjoyment may be a question each sport can answer only by asking itself again what makes it appealing."
+    },
+    "questions": [
+      {
+        "q": "「思いがけない不満の声」とは、どのようなものか。",
+        "tr": {
+          "zh": "「思いがけない不満の声」指的是什么样的声音？",
+          "en": "What is meant by 「思いがけない不満の声」?"
+        },
+        "options": [
+          "映像で何度確かめても、際どいプレーの判定は結局ほとんど変わらないというもの",
+          "判定のたびに試合が中断され、観客の高まっていた興奮がそがれてしまうというもの",
+          "判定に用いられた映像が、会場にいる観客には少しも示されないままだというもの",
+          "審判が映像に頼りすぎて、自分の目で判断を下そうとしなくなったというもの"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「判定のたびに試合が数分間止まり、会場の熱気が冷めてしまうというのだ」。\n推理：「ところが」转到意外的不满，下一句「〜というのだ」说明不满的内容。「数分間止まり」＝“比赛被中断”，「熱気が冷めて」＝“兴奋被浇灭”。\n容易错：录像没给观众看、裁判依赖录像，文中都没有；反而录像被当作「正解」展示了出来。",
+          "en": "Evidence: 「判定のたびに試合が数分間止まり、会場の熱気が冷めてしまうというのだ」.\nReasoning: 「ところが」 turns to an unexpected complaint, and the next sentence, ending 「〜というのだ」, spells it out. 「数分間止まり」 = the match is interrupted; 「熱気が冷めて」 = the excitement drains away.\nTrap: Nothing says the footage is hidden or that referees over-rely on it; the footage is in fact shown as the 「正解」."
+        },
+        "wrong": [
+          {
+            "zh": "文章开头说用录像能做出正确判罚，观众不满的不是判罚没变。",
+            "en": "The essay says replay makes correct calls possible; the spectators' complaint isn't that calls stay the same."
+          },
+          null,
+          {
+            "zh": "文中没有说录像不给观众看；反而说录像被当作「正解」展示出来。",
+            "en": "Nothing says the footage is hidden; on the contrary it is shown as the 「正解」."
+          },
+          {
+            "zh": "文中没有说裁判过度依赖录像、不再自己判断。",
+            "en": "The text never says referees stop judging for themselves."
+          }
+        ]
+      },
+      {
+        "q": "筆者の考えに合うものはどれか。",
+        "tr": {
+          "zh": "符合作者想法的是哪一项？",
+          "en": "Which matches the writer's view?"
+        },
+        "options": [
+          "観る楽しみが損なわれる以上、ビデオ判定の使用は必要最小限にとどめるべきだ。",
+          "選手の努力を無にしないためには、何よりも判定の正確さを優先させるべきだ。",
+          "正確さと楽しさの両立は、各競技が自らの魅力を問い直す中で探っていくべきだ。",
+          "際どい判定をめぐる議論も観戦の醍醐味なので、多少の誤審は受け入れるべきだ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「正確さと楽しさをどう両立させるかは、それぞれの競技が、自らの魅力とは何かを問い直すことでしか答えの出ない問いなのかもしれない」。\n推理：末段「もちろん」承认不能放任误判，「しかし」又说失去观赛乐趣也是问题；两边都要，最后交给各项目「自らの魅力」去回答。\n容易错：其他选项各站一边：限制录像、正确压倒一切、容忍误判，都违背“兼顾”。",
+          "en": "Evidence: 「正確さと楽しさをどう両立させるかは、それぞれの競技が、自らの魅力とは何かを問い直すことでしか答えの出ない問いなのかもしれない」.\nReasoning: In the last paragraph 「もちろん」 grants that bad calls can't be left alone, and 「しかし」 says lost enjoyment is also a problem; both count, and each sport must answer by asking 「自らの魅力」.\nTrap: The other options each take one side (limit video, accuracy above all, accept errors), against \"both\"."
+        },
+        "wrong": [
+          {
+            "zh": "笔者认为乐趣受损是问题，但也说「誤審を放置してよいわけではない」，没有主张把录像限制到最少。",
+            "en": "The author sees lost enjoyment as a problem but also says 「誤審を放置してよいわけではない」 — there's no call to keep replay to a minimum."
+          },
+          {
+            "zh": "笔者同意不能让选手的努力因漏判白费，但说「正確さを追い求めるあまり」失去乐趣「も見過ごせない」，并不主张正确性压倒一切。",
+            "en": "The author agrees effort mustn't be wasted by a missed call, but warns that chasing accuracy at the cost of enjoyment is also a problem — accuracy is not put first."
+          },
+          null,
+          {
+            "zh": "围绕判罚的争论是老球迷的感受；笔者明确说「誤審を放置してよいわけではない」。",
+            "en": "Arguing over calls is what old fans miss; the author plainly says 「誤審を放置してよいわけではない」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p8",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "駅裏の路地に、傘の修理を請け負う小さな店がある。ガラス戸の内側には、柄の取れた傘や布の破れた日傘が何本も吊るされていた。骨の折れたビニール傘を持ち込んだ私を見て、店主の老人は少し困ったような顔をした。\n「これなら、新しいのを買ったほうが安くつきますよ」\n私にもそれは分かっていた。コンビニに行けば、数百円で同じような傘が手に入る。骨が一本曲がっただけの傘が、駅のごみ箱に何本も突っ込まれているのを見かけたこともある。それでも直してほしいと頼んだのは、それが、亡くなった友人と最後に会った日、雨に降られた私に「返さなくていいから」と押しつけていった傘だったからだ。そう説明しかけて、やめた。言葉にしたとたん、何か大切なものが安っぽくなってしまう気がしたのだ。\n老人はしばらく傘を手に取って眺めていたが、やがて黙ってうなずき、作業台の下から古い骨を一本取り出した。そして、「三日ほどいただけますか」とだけ言った。\n三日後に受け取りに行くと、傘は以前と寸分違わぬ姿で戻ってきた。何度か開いたり閉じたりしてみたが、どこにも引っかかりはない。代金を尋ねると、老人は新品のビニール傘とほぼ同じ金額を口にした。安くはない。だが、高すぎもしない。その値段に、私は老人の気遣いを感じた。高く取れば私の思いにつけ込むことになり、ただにすれば私の思いを哀れむことになる。老人は、そのどちらも選ばなかったのだ。\n店を出ると、ちょうど小雨が降り始めていた。私はその傘を開き、駅までの道をゆっくりと歩いた。",
+    "tr": {
+      "zh": "车站后面的小巷里，有一家承接修伞的小店。玻璃门里面挂着好几把掉了伞柄的伞、伞面破了的阳伞。看到我拿来一把伞骨折断的塑料伞，店主老人露出有点为难的表情：\n“这种的话，买把新的更便宜哦。”\n这一点我也明白。去便利店，几百日元就能买到差不多的伞。我也见过只是弯了一根伞骨的伞，好几把被塞在车站的垃圾桶里。尽管如此我还是请他修，是因为这把伞是我最后一次见到已故的朋友那天，他对淋了雨的我说“不用还了”，硬塞给我的。我刚想解释，又打住了。总觉得一说出口，某种重要的东西就会变得廉价。\n老人拿着伞端详了一会儿，终于默默点了点头，从工作台下取出一根旧伞骨。然后只说了一句：“能给我三天左右吗？”\n三天后我去取，伞回到了和以前分毫不差的样子。我开合了几次，哪里都不卡。我问多少钱，老人说出的金额和一把新塑料伞差不多。不便宜，但也不算太贵。从这个价钱里，我感受到了老人的体贴：要得高，就是趁机利用我的心意；不收钱，就是在可怜我的心意。老人两样都没有选。\n走出店门，正好下起了小雨。我撑开那把伞，慢慢走向车站。",
+      "en": "In an alley behind the station there's a small shop that repairs umbrellas. Inside the glass door hung umbrellas with their handles missing and parasols with torn cloth. When I brought in a plastic umbrella with a broken rib, the old owner looked a little troubled.\n\"With one like this, you'd be better off buying a new one.\"\nI knew that. At a convenience store a similar umbrella costs a few hundred yen. I had even seen umbrellas with just one bent rib stuffed by the handful into the bins at the station. I asked him to mend it anyway because it was the umbrella my late friend had pressed on me, saying \"No need to give it back,\" when I got caught in the rain the last day I saw him. I started to explain, then stopped. I felt that the moment I put it into words, something precious would turn cheap.\nThe old man held the umbrella and looked at it for a while, then nodded without a word and took an old rib from under his workbench. All he said was, \"Could you give me about three days?\"\nWhen I went to collect it three days later, the umbrella came back looking exactly as before. I opened and closed it a few times; it didn't catch anywhere. When I asked the price, he named about what a new plastic umbrella costs. Not cheap, but not too expensive either. In that price I felt his consideration. Charging a lot would have exploited my feelings; charging nothing would have pitied them. He chose neither.\nWhen I left the shop, a light rain was just beginning. I opened the umbrella and walked slowly back to the station."
+    },
+    "questions": [
+      {
+        "q": "「私」が、傘を直してほしい理由を説明するのをやめたのはなぜか。",
+        "tr": {
+          "zh": "「私」为什么不再解释希望修伞的理由了？",
+          "en": "Why did 「私」 stop explaining why 「私」 wanted the umbrella repaired?"
+        },
+        "options": [
+          "事情を話したところで、老人に自分の気持ちまでは伝わらないだろうと思ったから",
+          "言葉にしたとたん、友人への思いが安っぽいものになってしまう気がしたから",
+          "新しく買うほうが安いと分かっていながら修理を頼むのが、気恥ずかしかったから",
+          "友人を亡くした悲しみを、見知らぬ人の前で口にするのはつらいと感じたから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「そう説明しかけて、やめた。言葉にしたとたん、何か大切なものが安っぽくなってしまう気がしたのだ」。\n推理：「〜のだ」解释为什么话说到一半停住。「何か大切なもの」就是这把伞承载的、对亡友的思念；「安っぽくなってしまう」＝“变得廉价”。\n容易错：买新的更便宜是「我」早就知道的事，不是停下不说的原因；文中也没写怕老人不理解或说出来会难过。",
+          "en": "Evidence: 「そう説明しかけて、やめた。言葉にしたとたん、何か大切なものが安っぽくなってしまう気がしたのだ」.\nReasoning: 「〜のだ」 explains why the narrator stopped mid-explanation. 「何か大切なもの」 is the feeling for the late friend the umbrella carries; 「安っぽくなってしまう」 = would be cheapened.\nTrap: That a new one is cheaper is something the narrator already knew, not why he stopped; nothing says he feared not being understood or that saying it would hurt."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说「我」担心老人不理解；理由是怕说出口会使其变得廉价。",
+            "en": "The narrator doesn't worry the old man won't understand; the fear is of cheapening it by putting it into words."
+          },
+          null,
+          {
+            "zh": "「我」确实知道买新的更便宜，但这不是不说明理由的原因，文中也没写难为情。",
+            "en": "The narrator does know a new one is cheaper, but that isn't why they stopped explaining, and embarrassment isn't mentioned."
+          },
+          {
+            "zh": "文中没有说「我」说出口会难过，原因写的是怕把重要的东西说得廉价。",
+            "en": "The text doesn't say talking about it would be painful; the stated reason is that words would cheapen it."
+          }
+        ]
+      },
+      {
+        "q": "「私」は、修理代の金額をどのように受け止めたか。",
+        "tr": {
+          "zh": "「私」是怎样看待修理费的金额的？",
+          "en": "How did 「私」 take the amount of the repair charge?"
+        },
+        "options": [
+          "新品とほとんど変わらない金額なら、修理せずに買い替えればよかったと思った。",
+          "古い骨を一本取り替えただけにしては、少し高すぎる値段だと感じた。",
+          "「私」の思いにつけ込みも哀れみもしない、心配りのある値段だと感じた。",
+          "老人が「私」の事情を察して、わざと安くしてくれたのだと感じた。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「その値段に、私は老人の気遣いを感じた」；「高く取れば私の思いにつけ込むことになり、ただにすれば私の思いを哀れむことになる」。\n推理：前面「安くはない。だが、高すぎもしない」定出中间的价钱；「気遣い」＝选项的「心配り」，下一句解释：收高是乘人之危，不收是怜悯，老人两者都没选。\n容易错：「安くはない」排除“故意便宜”，「高すぎもしない」排除“太贵”。",
+          "en": "Evidence: 「その値段に、私は老人の気遣いを感じた」; 「高く取れば私の思いにつけ込むことになり、ただにすれば私の思いを哀れむことになる」.\nReasoning: 「安くはない。だが、高すぎもしない」 sets a middle price; 「気遣い」 = thoughtfulness, and the next sentence explains it: a high price would exploit the feeling, a free repair would pity it, and he chose neither.\nTrap: 「安くはない」 rules out \"deliberately cheap\", and 「高すぎもしない」 rules out \"too expensive\"."
+        },
+        "wrong": [
+          {
+            "zh": "「我」没有后悔，而是从价钱中感受到了老人的体贴。",
+            "en": "The narrator feels no regret; the price is read as a sign of care."
+          },
+          {
+            "zh": "文中说「高すぎもしない」。",
+            "en": "The text says 「高すぎもしない」."
+          },
+          null,
+          {
+            "zh": "价钱和新伞差不多，「安くはない」；老人也没听到事情原委。",
+            "en": "It cost about the same as a new one — 「安くはない」 — and the old man never heard the story."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p13",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "「明日の降水確率は三十パーセントです」。天気予報でおなじみのこの言い回しを、正確に説明できる人は意外に少ない。予報地域の三割で雨が降るという意味でも、一日のうち三割の時間に降るという意味でもない。同じ予報が出た日が百回あれば、そのうち三十回ほどは一ミリ以上の雨が降る、というのが本来の意味である。\nそれでも、三十パーセントの日にずぶぬれになると、私たちはつい「また予報が外れた」とこぼしてしまう。だが、確率の予報は、一回ごとに当たり外れを論じられる性質のものではない。七割の日には降らないと言っている以上、三割の側の日に降ったからといって、予報が誤っていたことにはならないのである。その良し悪しは、多くの日を通して、予報の数字と実際に降った割合がどれだけ一致しているかによってしか測れない。\nでは、確率で示されることに何の意味があるのか。それは、判断を受け手に委ねるところにある。傘を持ち歩くのがさほど苦にならない人なら、三十パーセントでも持って出ればよい。大切な書類を抱えて歩く人や、屋外での行事を控えている人なら、二十パーセントでも備えておくに越したことはない。同じ数字でも、濡れたときに失うものの大きさによって、取るべき行動は人それぞれ異なるのだ。\n「降るのか降らないのか、はっきりしてほしい」という気持ちも分からなくはない。しかし、予報が白か黒かで答えてくれたとしたら、私たちは自分の事情に照らして考える余地を失うことになる。確率という形の情報は、答えとしてではなく、判断の材料として受け取るべきものなのである。",
+    "tr": {
+      "zh": "“明天的降水概率是百分之三十。”能准确解释天气预报里这句熟悉说法的人，出乎意料地少。它既不是指预报区域里有三成地方下雨，也不是指一天里有三成时间在下雨。它本来的意思是：如果有一百天发布了同样的预报，其中大约三十天会下一毫米以上的雨。\n尽管如此，在降水概率百分之三十的日子被淋成落汤鸡时，我们总忍不住抱怨“预报又不准了”。但是，概率预报本来就不是可以一次一次论准与不准的东西。既然它说的是七成的日子不会下雨，那么在属于那三成的日子里下了雨，并不意味着预报错了。它的好坏，只能通过很多天来衡量：预报的数字与实际下雨的比例吻合到什么程度。\n那么，用概率来表示有什么意义呢？意义就在于把判断交给接收信息的人。对带伞走路不怎么嫌麻烦的人来说，百分之三十也带着出门就好。抱着重要文件走路的人，或是即将有户外活动的人，即使是百分之二十，最好也做好准备。即使是同一个数字，根据淋湿时会失去的东西有多大，应该采取的行动也因人而异。\n“到底下不下，希望说清楚”，这种心情也不是不能理解。但是，假如预报用非黑即白的方式回答我们，我们就会失去对照自身情况来思考的余地。概率这种形式的信息，不应当作答案，而应当作判断的材料来接受。",
+      "en": "“Tomorrow's chance of rain is thirty per cent.” Surprisingly few people can explain exactly what this familiar weather-forecast phrase means. It doesn't mean rain will fall on thirty per cent of the forecast area, nor that it will rain for thirty per cent of the day. What it really means is that out of a hundred days with the same forecast, about thirty will see at least one millimetre of rain.\nEven so, when we get soaked on a thirty-per-cent day, we can't help grumbling, “The forecast got it wrong again.” But a probability forecast isn't the kind of thing whose hits and misses can be argued one day at a time. Since it says that on seven days in ten it won't rain, rain on a day that falls among the other three doesn't make the forecast wrong. How good it is can only be measured over many days, by how closely the forecast figures match the share of days on which it actually rained.\nThen what is the point of putting it as a probability? The point is that it leaves the decision to the person receiving it. Someone who doesn't much mind carrying an umbrella can take one even at thirty per cent. Someone walking around with important papers, or with an outdoor event coming up, would do well to be prepared even at twenty. The same figure calls for different action from different people, depending on how much they stand to lose if they get wet.\nI do understand the feeling of “Just tell me clearly whether it will rain or not.” But if forecasts answered us in black and white, we would lose the room to think it over in light of our own circumstances. Information in the form of a probability should be taken not as an answer but as material for a decision."
+    },
+    "questions": [
+      {
+        "q": "筆者が「予報が誤っていたことにはならない」と述べているのはなぜか。",
+        "tr": {
+          "zh": "作者为什么说「予報が誤っていたことにはならない」？",
+          "en": "Why does the writer say 「予報が誤っていたことにはならない」?"
+        },
+        "options": [
+          "降水確率とは、予報地域の三割ほどで雨が降るという意味だから",
+          "確率の予報の良し悪しは、多くの日の結果を通してしか測れないから",
+          "一ミリに満たない雨は、予報では降ったうちに数えられないから",
+          "傘を持って出るかどうかは、予報を聞いた人が決めることだから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「確率の予報は、一回ごとに当たり外れを論じられる性質のものではない」；「その良し悪しは、多くの日を通して…によってしか測れない」。\n推理：三成的日子本来就会下雨，所以某一天下了雨不能说明预报错；要看很多天里数字和实际比例是否吻合。\n容易错：“把判断交给接收者”是第三段讲概率预报的意义，不是“预报没错”的理由。",
+          "en": "Evidence: 「確率の予報は、一回ごとに当たり外れを論じられる性質のものではない」; 「その良し悪しは、多くの日を通して…によってしか測れない」.\nReasoning: Rain is expected on three days in ten, so one rainy day proves nothing; only many days can show whether the figures match reality.\nTrap: Leaving the decision to the receiver is paragraph 3's point about why probabilities are useful, not the reason the forecast wasn't wrong."
+        },
+        "wrong": [
+          {
+            "zh": "第一段明确否定了这种理解：「予報地域の三割で雨が降るという意味でも…ない」。",
+            "en": "Paragraph 1 rules this reading out: 「予報地域の三割で雨が降るという意味でも…ない」."
+          },
+          null,
+          {
+            "zh": "文中只说以一毫米以上的雨为准，淋成落汤鸡的雨显然不止一毫米，这也不是作者的理由。",
+            "en": "The text only says rain of 1 mm or more counts; a soaking is clearly more than that, and it isn't the writer's reason."
+          },
+          {
+            "zh": "这是第三段说的概率预报的用处，与预报对不对无关。",
+            "en": "That is paragraph 3's point about what probabilities are for, not about whether the forecast was right."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "这篇文章中作者最想说的是什么？",
+          "en": "What is the writer's main point in this passage?"
+        },
+        "options": [
+          "天気予報は、降るか降らないかをはっきり示す形に改めるべきだ。",
+          "確率の予報は、自分の事情に照らして行動を決めるための材料だ。",
+          "降水確率が低い日でも、念のため傘を持って出かけたほうがよい。",
+          "予報の数字の正しい意味を知れば、予報が外れることは少なくなる。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「確率という形の情報は、答えとしてではなく、判断の材料として受け取るべきものなのである」。\n推理：作者认为概率把判断交给每个人，各人根据淋湿时的损失大小来决定怎么做。选项用「自分の事情に照らして」概括了这一点。\n容易错：带文件的人百分之二十也该准备，只是一个例子，不是“任何人都该带伞”。",
+          "en": "Evidence: 「確率という形の情報は、答えとしてではなく、判断の材料として受け取るべきものなのである」.\nReasoning: A probability leaves the decision to each person, who weighs what getting wet would cost them — 「自分の事情に照らして」 in the option.\nTrap: The person carrying papers is one example; the writer doesn't tell everyone to take an umbrella."
+        },
+        "wrong": [
+          {
+            "zh": "作者恰恰反对这样做：非黑即白的预报会让人失去「自分の事情に照らして考える余地」。",
+            "en": "The writer argues the opposite: a black-and-white forecast takes away 「自分の事情に照らして考える余地」."
+          },
+          null,
+          {
+            "zh": "作者说要不要带伞因人而异，不爱带伞的人和带重要文件的人判断不同，并没有劝所有人都带。",
+            "en": "The writer says the choice differs from person to person; there is no advice that everyone should carry one."
+          },
+          {
+            "zh": "理解数字的意思不会改变预报本身的准确度；作者说的是不要用一次结果论准不准。",
+            "en": "Understanding the figure doesn't make forecasts more accurate; the point is not to judge them by a single day."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p9",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "平成の市町村合併や大規模な宅地開発に伴い、全国で数多くの地名が姿を消した。新しく生まれた町には、「希望が丘」「さくら台」といった、明るく聞こえのよい名前が付けられることが多い。住民の側にも、古めかしい地名より、そうした名前を好む傾向があるようだ。土地のイメージがよくなれば、地価にもよい影響があるというのだから、無理もない。\nしかし、古い地名の中には、その土地の成り立ちや過去の出来事を伝えるものが少なくない。例えば、「蛇」「崩」「窪」といった字を含む地名は、かつて土砂崩れや浸水が起きた場所であることを示している場合があると言われる。もちろん、すべての地名がそうだというわけではなく、由来がはっきりしないものも多い。それでも、地名が、文字による記録の乏しかった時代の人々が残した一種の警告であった可能性は否定できない。\n実際、近年の豪雨災害で大きな被害を受けた地域を調べてみると、新しい地名の下に、水にまつわる古い地名が隠れていたという例が報告されている。中には、かつて「沼」や「池」の字を名に持っていた土地が、埋め立てを経て住宅地となり、今では水辺の面影すら残っていないという場所もある。そこに暮らす住民の多くは、自分たちの土地がかつてどう呼ばれていたかを知らなかった。名前が変わったとき、その名前に込められていた記憶もまた、静かに失われていたのである。\nここで問われているのは、地名を単なる住所の表示と見るか、土地の歴史を伝える文化的な財産と見るかということだろう。地名を変えること自体が悪いわけではない。住む人が自分の町に誇りを持てる名前を選ぶのは、当然の権利でもある。問題は、変える際に、それまでの名前が何を意味していたのかを確かめ、記録に残すという手続きが、ほとんど顧みられてこなかったことにある。\n一部の自治体では、旧地名とその由来を地図や案内板で示す取り組みが始まっている。防災の観点から、住んでいる土地の古い地名を調べるよう住民に呼びかけているところもある。新しい町名の中に旧地名の一字を残すといった工夫をする地域も出てきた。こうした試みは、過去を懐かしむためのものではない。先人が名前という形で残した知恵を、今の暮らしに生かそうとするものなのである。新しい名前の明るさと、古い名前の重さ。その両方を抱えて暮らすことは、決して不可能ではないはずだ。",
+    "tr": {
+      "zh": "随着平成年间的市町村合并和大规模住宅开发，全国有许多地名消失了。新诞生的城镇，常被取上“希望之丘”“樱花台”这类明快好听的名字。居民一方似乎也倾向于喜欢这样的名字，而不是老气的地名。据说土地形象变好了，对地价也有好的影响，这也难怪。\n但是，旧地名中有不少传达着那片土地的形成过程和过去发生的事件。例如，据说含有“蛇”“崩”“洼”等字的地名，有时表明那里过去发生过泥石流或浸水。当然，并不是所有地名都如此，来历不明的也很多。尽管如此，不能否认地名有可能是文字记录匮乏时代的人们留下的一种警告。\n实际上，调查近年来在暴雨灾害中受灾严重的地区，就有报告说新地名下面隐藏着与水有关的旧地名。其中还有些地方，名字里曾带有“沼”“池”字样，经过填埋变成了住宅区，如今连水边的痕迹都不剩。住在那里的居民大多不知道自己的土地过去叫什么。名字改变的时候，名字中蕴含的记忆也悄然消失了。\n这里所追问的，大概是把地名看作单纯的地址标识，还是看作传承土地历史的文化财产。改地名本身并不是坏事。居民选择一个能为自己的城镇感到自豪的名字，也是理所当然的权利。问题在于，改名时确认原来的名字意味着什么并记录下来的程序，几乎一直被忽视。\n一些地方政府已经开始用地图和指示牌标出旧地名及其来历。也有地方从防灾角度呼吁居民查一查所住土地的旧地名。还出现了在新町名中保留旧地名一个字之类的做法。这些尝试并不是为了怀旧，而是要把先人以名字的形式留下的智慧运用到现在的生活中。新名字的明快，旧名字的分量——同时怀抱两者生活，应该绝非不可能。",
+      "en": "With the Heisei-era municipal mergers and large-scale housing development, a great many place names have vanished across Japan. New towns are often given bright, pleasant-sounding names like \"Hope Hill\" or \"Cherry Heights\", and residents too seem to prefer such names to old-fashioned ones. Since a better image for the area is said to help land prices as well, that's understandable.\nYet not a few old place names tell of how the land was formed or what happened there. Names containing characters such as \"snake\", \"collapse\" or \"hollow\", for example, are said sometimes to mark places that once had landslides or flooding. Of course, not every name is like that, and many are of uncertain origin. Even so, it can't be ruled out that place names were a kind of warning left by people in times when written records were scarce.\nIn fact, studies of areas badly hit by recent torrential rain have reported cases where old, water-related names lay hidden beneath the new ones. Some places that once had 'marsh' or 'pond' in their names have been reclaimed and turned into housing, with not a trace of water left. Most residents had no idea what their land used to be called. When the names changed, the memories they carried were quietly lost too.\nWhat's at stake is whether we see place names as mere address labels or as cultural assets that pass on the land's history. Changing a name isn't wrong in itself; residents choosing a name they can be proud of is their natural right. The problem is that the step of finding out what the old name meant and recording it, when changing it, has been almost entirely neglected.\nSome municipalities have begun showing old names and their origins on maps and signboards, and some, with disaster prevention in mind, urge residents to look up the old names of where they live. Some areas have even begun keeping one character of the old name in the new one. These efforts aren't about nostalgia. They aim to put to use in today's lives the wisdom our predecessors left in the form of names. The brightness of new names and the weight of old ones: living with both should by no means be impossible."
+    },
+    "questions": [
+      {
+        "q": "筆者は、新しい地名が好まれることについて、どのように考えているか。",
+        "tr": {
+          "zh": "对于新地名受欢迎这件事，作者是怎么想的？",
+          "en": "What does the writer think about new place names being preferred?"
+        },
+        "options": [
+          "住民が古い地名の由来を知らないまま、聞こえのよさだけで安易に選んでいる。",
+          "古い地名には災害を連想させる字が多いので、避けられるのも当然のことだ。",
+          "土地の印象が良くなり資産価値も上がりうるので、好まれるのも理解できる。",
+          "明るい名前は土地の過去を覆い隠すので、新たに付けることは控えるべきだ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「土地のイメージがよくなれば、地価にもよい影響があるというのだから、無理もない」。\n推理：「無理もない」＝“可以理解”；「地価にもよい影響」＝“资产价值也可能上升”。第二段「しかし」补充了担忧，但没有收回这份理解。\n容易错：第四段「地名を変えること自体が悪いわけではない」，所以“不该取新名”不对；居民不知道旧名是第三段的事，不是对喜好的评价。",
+          "en": "Evidence: 「土地のイメージがよくなれば、地価にもよい影響があるというのだから、無理もない」.\nReasoning: 「無理もない」 = understandable; 「地価にもよい影響」 = asset value may rise. The 「しかし」 of paragraph two adds a concern but doesn't take this back.\nTrap: Paragraph four says 「地名を変えること自体が悪いわけではない」, so \"don't give new names\" is wrong; residents not knowing the old names is paragraph three, not a verdict on the preference."
+        },
+        "wrong": [
+          {
+            "zh": "居民不知道旧地名是第三段讲的「记忆丢失」，不是笔者对人们喜欢新地名的评价；笔者也没有说这是轻率的选择。",
+            "en": "Residents not knowing the old names is paragraph 3's point about lost memory, not the author's view of why new names are liked; nothing calls the choice careless."
+          },
+          {
+            "zh": "文中没有说旧地名因字眼不吉利而被避开；笔者给出的理由是土地形象和地价。",
+            "en": "The text never says old names are avoided for ominous characters; the reason given is image and land prices."
+          },
+          null,
+          {
+            "zh": "第四段明说「地名を変えること自体が悪いわけではない」，并没有主张不该取明快的新名字。",
+            "en": "Paragraph 4 says 「地名を変えること自体が悪いわけではない」; the author doesn't oppose bright new names."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、古い地名についてどのように述べているか。",
+        "tr": {
+          "zh": "关于旧地名，作者是怎么说的？",
+          "en": "What does the writer say about old place names?"
+        },
+        "options": [
+          "由来の不明なものも少なくないが、かつての災害を伝えている場合もある。",
+          "由来のはっきりしない地名は、災害とは無関係なので変えても差し支えない。",
+          "記録の乏しい時代に付けられたので、土地の歴史を知る資料としては当てにならない。",
+          "「蛇」や「崩」の字を含むものは、土砂崩れの跡地であることが確かめられている。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「もちろん、すべての地名がそうだというわけではなく、由来がはっきりしないものも多い」；「地名が、文字による記録の乏しかった時代の人々が残した一種の警告であった可能性は否定できない」。\n推理：「もちろん」「わけではなく」先限定，「それでも」再保留可能性：由来不明的不少，但有的可能在提示过去的灾害。\n容易错：「示している場合があると言われる」只是传闻，“已被证实”说过头了；“记录少所以不可信”正好与原文推理相反。",
+          "en": "Evidence: 「もちろん、すべての地名がそうだというわけではなく、由来がはっきりしないものも多い」; 「地名が、文字による記録の乏しかった時代の人々が残した一種の警告であった可能性は否定できない」.\nReasoning: 「もちろん」 with 「わけではなく」 limits the claim, and 「それでも」 keeps the possibility: many origins are unclear, yet some names may record past disasters.\nTrap: 「示している場合があると言われる」 is hearsay, so \"confirmed\" goes too far; \"few records, so unreliable\" reverses the text's reasoning."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中只说由来不明的很多，并没有说它们与灾害无关、可以随便改。",
+            "en": "The text only says many origins are unclear — not that such names are unrelated to disasters or fine to change."
+          },
+          {
+            "zh": "正相反：正因为是「文字による記録の乏しかった時代」，地名才可能是先人留下的警告。",
+            "en": "The reverse: precisely because records were 「乏しかった」, a name may have been a warning left by people of that time."
+          },
+          {
+            "zh": "文中说的是「示している場合があると言われる」，只是传闻和可能性，并没有被证实。",
+            "en": "The text says only 「示している場合があると言われる」 — a possibility, not something confirmed."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "这篇文章中作者最想说的是什么？",
+          "en": "What is the writer's main point in this passage?"
+        },
+        "options": [
+          "災害の危険を伝えるため、新しい地名はできる限り元の地名に戻すべきだ。",
+          "地名を改めるなら、旧地名が持っていた意味を確かめ、記録しておくべきだ。",
+          "住民が誇りを持てる町にするには、古い地名を改めることもやむを得ない。",
+          "古い地名は先人の残した文化財であり、過去をしのぶよすがとして守るべきだ。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「問題は、変える際に、それまでの名前が何を意味していたのかを確かめ、記録に残すという手続きが、ほとんど顧みられてこなかったことにある」。\n推理：第四段先让步「地名を変えること自体が悪いわけではない」，再用「問題は〜ことにある」点出核心；末段各地的做法和「その両方を抱えて暮らす」都在支持：改名时要查明并记录旧名的意义。\n容易错：末段说这些尝试「過去を懐かしむためのものではない」，所以“作为怀旧的寄托来守护”不对；笔者也没主张恢复旧名。",
+          "en": "Evidence: 「問題は、変える際に、それまでの名前が何を意味していたのかを確かめ、記録に残すという手続きが、ほとんど顧みられてこなかったことにある」.\nReasoning: Paragraph four concedes 「地名を変えること自体が悪いわけではない」, then 「問題は〜ことにある」 names the core issue; the last paragraph's examples and 「その両方を抱えて暮らす」 back it: when renaming, check and record what the old name meant.\nTrap: The last paragraph says these efforts are 「過去を懐かしむためのものではない」, so nostalgia is wrong; the author doesn't call for restoring old names either."
+        },
+        "wrong": [
+          {
+            "zh": "笔者并不主张恢复旧地名；第四段说改名本身不坏，最后一段只举了保留一个字、立说明牌等做法。",
+            "en": "The author doesn't call for restoring old names; changing them isn't bad in itself, and the examples are signs or keeping one character."
+          },
+          null,
+          {
+            "zh": "住民有权选自己引以为豪的名字是笔者承认的一点，但不是全文的主旨；主旨在于改名时要查明并记录旧名的含义。",
+            "en": "The residents' right to a proud name is a point the author concedes, not the main claim, which is about checking and recording the old meaning."
+          },
+          {
+            "zh": "最后一段明说这些尝试「過去を懐かしむためのものではない」，而是把先人的智慧用到今天的生活中。",
+            "en": "The last paragraph says these efforts are 「過去を懐かしむためのものではない」 but about using past wisdom today."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p10",
+    "type": "tougou",
+    "difficulty": 2,
+    "intro": "次のAとBは、公共施設の命名権（ネーミングライツ）についての意見である。",
+    "passage": "A\n公共施設の命名権を企業に売却する自治体が増えている。市民ホールや競技場に企業名や商品名を冠する代わりに、年間数百万円から数千万円の契約料を得るという仕組みだ。厳しい財政の中で施設を維持していくには、こうした新たな財源の確保が欠かせない。税金に頼らずに老朽化した設備を更新できるのであれば、利用者にとっての利点も大きい。企業にとっても、地域に貢献する姿勢を示す機会となるだろう。もちろん、契約企業が不祥事を起こした場合の扱いなど、あらかじめ取り決めておくべきことはある。だが、それは制度をどう運用するかの問題であって、命名権の売却そのものを否定する理由にはならない。\nB\n財源確保の手段として命名権の売却が広がっているが、その影響は金額だけでは測れない。公共施設の名前は、長年にわたって市民に親しまれ、地域の記憶と結びついてきたものだ。契約が数年ごとに更新され、そのたびに名前が変わるようでは、住民はどの施設のことか分からなくなり、道案内や災害時の避難情報にも混乱が生じかねない。また、契約の終了後に新たな買い手が見つからず、見込んでいた収入が途絶える例も少なくない。命名権を売るなと言うつもりはない。ただ、施設の本来の名称を必ず併記することと、名前を決める過程に市民の声を反映させることは、最低限の条件とすべきである。",
+    "tr": {
+      "zh": "A：把公共设施的冠名权卖给企业的地方政府越来越多。这是一种在市民会馆、体育场上冠以企业名或商品名，换取每年几百万到几千万日元合同费的机制。要在财政紧张的情况下维持设施，确保这样的新财源必不可少。如果不靠税金就能更新老化的设备，对使用者也大有好处。对企业来说，这也是展示其贡献地方姿态的机会吧。当然，签约企业发生丑闻时如何处理等，有些事需要事先约定。但这是制度如何运用的问题，不能成为否定出售冠名权本身的理由。\nB：作为确保财源的手段，出售冠名权正在普及，但其影响不能只用金额衡量。公共设施的名称多年来为市民所熟悉，与地方的记忆联系在一起。如果合同每几年更新一次、每次都改名，居民就会搞不清指的是哪座设施，指路和灾害时的避难信息也可能出现混乱。此外，合同结束后找不到新买家、预期的收入中断的例子也不少。我并不是说不要卖冠名权。但是，一定要同时标注设施原本的名称，并在决定名称的过程中反映市民的意见，这应该作为最低限度的条件。",
+      "en": "A: More and more local governments are selling the naming rights to public facilities to companies. In return for putting a company or product name on a civic hall or stadium, they receive a fee of several million to tens of millions of yen a year. To keep facilities running under tight budgets, securing new revenue like this is essential. If ageing equipment can be renewed without relying on taxes, users benefit greatly too. For companies, it's a chance to show their commitment to the community. Of course, some things must be settled in advance, such as what happens if the sponsor is involved in a scandal. But that is a question of how the system is run, not a reason to reject selling naming rights as such.\nB: Selling naming rights is spreading as a way to raise revenue, but its impact can't be measured in money alone. The names of public facilities have been familiar to residents for many years and are bound up with local memory. If contracts are renewed every few years and the name changes each time, residents won't know which facility is meant, and directions and evacuation information in a disaster could become confused. There are also many cases where no new buyer is found after a contract ends and the expected income dries up. I'm not saying naming rights should never be sold. But always showing the facility's original name alongside, and reflecting residents' views in the process of choosing the name, should be minimum conditions."
+    },
+    "questions": [
+      {
+        "q": "AとBのどちらにも述べられていることは何か。",
+        "tr": {
+          "zh": "A和B都提到的是什么？",
+          "en": "What is mentioned in both A and B?"
+        },
+        "options": [
+          "施設の名前が頻繁に変わると、住民が混乱するおそれがある。",
+          "契約企業が不祥事を起こした場合の対応を、事前に決めておく必要がある。",
+          "契約が終わった後、新しい買い手が見つからないことがある。",
+          "命名権の売却は、自治体が財源を確保するための手段の一つである。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「厳しい財政の中で施設を維持していくには、こうした新たな財源の確保が欠かせない」；「財源確保の手段として命名権の売却が広がっているが」。\n推理：A说出售冠名权是「新たな財源」，B开头也说「財源確保の手段として」，两人对它的定位相同，只是评价不同。\n容易错：名称频繁变化、找不到新买家只在B里，企业丑闻的处理只在A里；共同点题要两篇都有。",
+          "en": "Evidence: 「厳しい財政の中で施設を維持していくには、こうした新たな財源の確保が欠かせない」; 「財源確保の手段として命名権の売却が広がっているが」.\nReasoning: A calls the sale 「新たな財源」 and B opens with 「財源確保の手段として」: both frame it as a way to raise revenue, though they judge it differently.\nTrap: Frequent name changes and no new buyer appear only in B, and scandal clauses only in A; a shared point must be in both."
+        },
+        "wrong": [
+          {
+            "zh": "名称频繁变化导致混乱只有B提到。",
+            "en": "Only B mentions confusion from frequent name changes."
+          },
+          {
+            "zh": "企业丑闻的处理只有A提到。",
+            "en": "Only A mentions sponsor scandals."
+          },
+          {
+            "zh": "找不到新买家只有B提到。",
+            "en": "Only B mentions failing to find a new buyer."
+          },
+          null
+        ]
+      },
+      {
+        "q": "Bの筆者は、命名権を売却する際に何が必要だと述べているか。",
+        "tr": {
+          "zh": "B的作者认为出售冠名权时需要什么？",
+          "en": "What does the writer of B say is needed when selling naming rights?"
+        },
+        "options": [
+          "契約期間を長めに設定し、施設の名称が頻繁に変わらないようにすること",
+          "得られた契約料を、施設の維持や老朽化した設備の更新に充てること",
+          "本来の名称を併せて示し、命名の過程に市民の声を反映させること",
+          "契約終了後に収入が途絶えないよう、次の買い手を早めに確保しておくこと"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「施設の本来の名称を必ず併記することと、名前を決める過程に市民の声を反映させることは、最低限の条件とすべきである」。\n推理：「ただ」引出B要求的东西，「〜とすべきである」是主张。「併記」＝“一并标出”，再加上命名时反映市民意见，两点都在答案里。\n容易错：B指出了名称多变、找不到买家等问题，但没提延长合同、提前找买家这类对策；把合同费用于维修是A的话。",
+          "en": "Evidence: 「施設の本来の名称を必ず併記することと、名前を決める過程に市民の声を反映させることは、最低限の条件とすべきである」.\nReasoning: 「ただ」 introduces B's demand and 「〜とすべきである」 states it. 「併記」 = showing the original name alongside, plus residents' voices in choosing the name: both are in the answer.\nTrap: B names the problems (changing names, no buyer) but proposes no longer contracts or early buyers; using fees for upkeep is A's point."
+        },
+        "wrong": [
+          {
+            "zh": "B指出名字每几年一变会造成混乱，但并没有提出延长合同期作为对策。",
+            "en": "B notes the confusion of names changing every few years but doesn't propose longer contracts as the remedy."
+          },
+          {
+            "zh": "把合同费用于设施维护和更新是A谈到的好处，不是B提出的条件。",
+            "en": "Using the fee for upkeep and renewal is a benefit A mentions, not a condition B sets."
+          },
+          null,
+          {
+            "zh": "找不到新买家、收入中断是B指出的问题，但B没有要求提前确保下一个买家。",
+            "en": "Losing income when no new buyer appears is a problem B raises, but B doesn't ask for the next buyer to be lined up early."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p11",
+    "type": "shuchou",
+    "difficulty": 3,
+    "passage": "近ごろ、映画や本の感想を目にする機会がかつてなく増えた。インターネット上には、作品を観た人、読んだ人の声があふれている。誰もが気軽に感想を発信できるようになったことは、喜ぶべきことに違いない。だが、その一方で、批評というものが痩せ細ってきているように私には思える。\n感想と批評は、似ているようでいて違う。感想は「私はこう感じた」という表明であり、そこに正しいも間違いもない。それに対して批評は、作品が何をしようとし、それがどこまで実現されているかを、根拠を示しながら論じる営みである。批評はときに作品の欠点を指摘し、作り手や愛好者の反感を買うこともある。しかし、だからこそ批評は、作品をめぐる議論を一段深いところへ導く力を持つ。優れた批評を読んでから作品に戻ると、それまで気づかなかった細部が急に見えてくることがあるのは、そのためだ。\nところが現在、作品について語る場で好まれるのは、共感を呼ぶ言葉である。「泣けた」「最高だった」といった言葉は多くの賛同を集めるが、作品の弱点に触れた文章は「わざわざ水を差すな」と疎まれがちだ。書き手の側も反発を恐れて、当たり障りのない言葉を選ぶようになる。人々が求めているのは、作品を理解する手がかりよりも、自分の感動を誰かと分かち合うことなのかもしれない。\n私は、そうした楽しみ方を否定するつもりはない。ただ、称賛ばかりが響き合う空間では、作品は本当の意味で読まれていないのではないかと危惧する。どこが優れていて、どこが足りないのかを言葉にしようとするとき、人は作品と真剣に向き合わざるを得ない。厳しい評価とは、作品を軽んじることではなく、むしろそれを真剣に受け止めた証なのである。\n作り手にとっても、批評は必要だ。称賛だけを浴びていては、自分の作品の何が伝わり、何が伝わらなかったのかを知ることができない。的を射た批判は、ときに千の賛辞よりも次の作品を育てる。もっとも、作り手の人格を攻撃するような言葉は、もはや批評とは呼べない。批評が向き合うべきは、あくまで作品なのである。\n批評を取り戻すのに必要なのは、特別な才能ではない。自分とは異なる評価に出会ったとき、それを「水を差すもの」として退けるのではなく、作品を別の角度から照らす光として受け止める度量である。異論が許される場があってこそ、作品をめぐる言葉は深まっていく。そしてそのことが、作品と、それを受け取る私たちの双方を豊かにするのだと私は考える。",
+    "tr": {
+      "zh": "最近，看到电影和书的感想的机会空前增多。网上充斥着看过、读过作品的人的声音。谁都能轻松发表感想，这无疑是值得高兴的事。但另一方面，在我看来，“批评”这种东西正在日渐贫弱。\n感想和批评看似相似，其实不同。感想是“我是这样感受的”的表白，无所谓对错。而批评是一边出示依据，一边论述作品想做什么、做到了什么程度的活动。批评有时会指出作品的缺点，招致创作者和爱好者的反感。但正因为如此，批评才有把围绕作品的讨论引向更深一层的力量。读了出色的批评再回到作品，有时会突然看到以前没注意到的细节，原因就在于此。\n然而现在，在谈论作品的场合受欢迎的是引起共鸣的话语。“看哭了”“太棒了”这样的话能获得很多赞同，而触及作品弱点的文章则往往被嫌弃为“何必特意泼冷水”。写的人也因为害怕招致反感，开始选择不痛不痒的措辞。人们追求的，也许与其说是理解作品的线索，不如说是和别人分享自己的感动。\n我并不打算否定这样的享受方式。只是我担心，在只有赞美相互回响的空间里，作品并没有被真正地读懂。当人想用语言说出哪里出色、哪里不足时，就不得不认真面对作品。严厉的评价不是轻视作品，反而是认真对待作品的证明。\n对创作者来说，批评也是必要的。如果只沐浴在赞美之中，就无法知道自己的作品哪些传达出去了，哪些没有。一针见血的批评，有时比一千句赞美更能培育下一部作品。不过，攻击创作者人格的话已经不能称为批评了。批评应当面对的，始终是作品。\n找回批评所需要的，不是特别的才能，而是一种度量：遇到和自己不同的评价时，不把它当作“泼冷水”而排斥，而是把它当作从别的角度照亮作品的光来接受。正因为有允许异议的场合，围绕作品的话语才会不断深化。我认为，这会让作品和接受作品的我们双方都变得丰富。",
+      "en": "These days we come across reactions to films and books more than ever before. The internet overflows with the voices of people who have watched or read things. That anyone can now easily share their impressions is surely something to welcome. On the other hand, it seems to me that criticism is wasting away.\nImpressions and criticism look alike but differ. An impression is a statement that \"this is how I felt\"; there's no right or wrong in it. Criticism, by contrast, is the work of arguing, with evidence, what a work set out to do and how far it achieved it. Criticism sometimes points out a work's flaws and can provoke the anger of creators and fans. But for that very reason it has the power to take discussion of a work a level deeper. That is why, after reading a fine piece of criticism, you sometimes go back to a work and suddenly see details you'd never noticed.\nYet nowadays, wherever works are discussed, what people like are words that win sympathy. Lines like \"I cried\" or \"It was the best\" gather wide agreement, while writing that touches on a work's weaknesses tends to be resented — \"Why rain on the parade?\" Writers, too, fearing a backlash, start choosing safe, inoffensive words. What people want may be less a key to understanding the work than a chance to share their own emotion with someone.\nI don't mean to reject that way of enjoying things. But I fear that in a space where only praise echoes, works are not truly being read. When you try to put into words what is excellent and what is lacking, you can't help facing the work seriously. A harsh assessment is not a slight on a work but proof that it was taken seriously.\nCreators need criticism too. Bathed only in praise, they can't learn what in their work got across and what didn't. A criticism that hits the mark can sometimes nurture the next work more than a thousand compliments. Words that attack the creator as a person, though, can no longer be called criticism; what criticism must face is always the work.\nWhat reviving criticism requires is not special talent but the generosity, on meeting a judgement different from your own, to take it not as \"raining on the parade\" but as a light cast on the work from another angle. Only where dissent is allowed does talk about a work deepen. And that, I believe, is what enriches both the works and those of us who receive them."
+    },
+    "questions": [
+      {
+        "q": "筆者は、感想と批評の違いをどのように説明しているか。",
+        "tr": {
+          "zh": "作者是怎样说明感想与评论的区别的？",
+          "en": "How does the writer explain the difference between an impression and criticism?"
+        },
+        "options": [
+          "感想は作品の長所を語るものであり、批評は作品の短所を指摘するものだ。",
+          "感想は個人の感じ方の表明で、批評は根拠を挙げて作品の狙いと達成度を論じる。",
+          "感想は誰でも気軽に発信できるが、批評は専門的な知識を持つ者にしか書けない。",
+          "感想には正誤の区別がないが、批評は作品の正しい評価を一つに定めるものだ。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「感想は「私はこう感じた」という表明であり、そこに正しいも間違いもない」；「批評は、作品が何をしようとし、それがどこまで実現されているかを、根拠を示しながら論じる営みである」。\n推理：「何をしようとし」＝“作品的意图”，「どこまで実現されているか」＝“完成度”，「根拠を示しながら」＝“举出根据”。\n容易错：“感想无对错”那半句对，但笔者没说批评要定出唯一正确的评价，末段反而重视「異論」；只半对。",
+          "en": "Evidence: 「感想は「私はこう感じた」という表明であり、そこに正しいも間違いもない」; 「批評は、作品が何をしようとし、それがどこまで実現されているかを、根拠を示しながら論じる営みである」.\nReasoning: 「何をしようとし」 = the work's aim, 「どこまで実現されているか」 = how far it succeeds, 「根拠を示しながら」 = giving grounds.\nTrap: The \"no right or wrong\" half is correct, but the author never says criticism fixes one correct verdict, and the end values 「異論」: only half right."
+        },
+        "wrong": [
+          {
+            "zh": "批评「ときに」会指出缺点，但其本质是有根据地论述作品的意图和完成度，不等于专挑短处；感想也不限于称赞。",
+            "en": "Criticism 「ときに」 points out flaws, but it is defined by reasoned argument about aims and achievement, not by fault-finding; impressions aren't only praise."
+          },
+          null,
+          {
+            "zh": "最后一段说找回批评「特別な才能ではない」，文中也没有说只有专家才写得出批评。",
+            "en": "The last paragraph says reviving criticism needs 「特別な才能ではない」; nothing limits criticism to experts."
+          },
+          {
+            "zh": "前半句对，但笔者没有说批评要定出唯一正确的评价；末段反而强调要容许「異論」。",
+            "en": "The first half is right, but criticism isn't said to fix one correct verdict; the end stresses room for 「異論」."
+          }
+        ]
+      },
+      {
+        "q": "作品の弱点に触れた文章が「わざわざ水を差すな」と疎まれるのはなぜだと、筆者は考えているか。",
+        "tr": {
+          "zh": "作者认为，提到作品缺点的文章为什么会被嫌弃为「わざわざ水を差すな」？",
+          "en": "Why does the writer think writing that points out a work's weaknesses is resented with 「わざわざ水を差すな」?"
+        },
+        "options": [
+          "人々が、作品の理解よりも感動を誰かと分かち合うことを望んでいるから",
+          "弱点を指摘する文章の多くが、根拠を示さずに作品をけなしているから",
+          "作り手やその愛好者が、批判的な意見に耳を傾けようとしないから",
+          "弱点を指摘することは、結局のところ作品を軽んじることにほかならないから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「人々が求めているのは、作品を理解する手がかりよりも、自分の感動を誰かと分かち合うことなのかもしれない」。\n推理：第三段先描述现象（共鸣的话受欢迎，谈缺点的文章被嫌弃），段末「〜のかもしれない」是笔者对原因的推测；「AよりもB」＝比起理解，更想分享感动。\n容易错：“指出缺点就是轻视作品”正是第四段「〜ではなく」否定的看法。",
+          "en": "Evidence: 「人々が求めているのは、作品を理解する手がかりよりも、自分の感動を誰かと分かち合うことなのかもしれない」.\nReasoning: Paragraph three first describes the trend (empathetic words welcomed, critical ones shunned); its last sentence, with 「〜のかもしれない」, is the author's guess at why: 「AよりもB」, sharing feelings over understanding.\nTrap: \"Pointing out flaws slights the work\" is exactly what paragraph four rejects with 「〜ではなく」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有说指出缺点的文章大多缺乏根据；笔者认为问题在读者追求的东西。",
+            "en": "Nothing says most critical pieces lack grounds; the author locates the cause in what readers want."
+          },
+          {
+            "zh": "第二段说批评会招致作者和爱好者的反感，但笔者把被嫌弃的原因归于人们想要分享感动，而不是作者不肯听。",
+            "en": "Paragraph 2 says criticism can annoy creators and fans, but the cause given is the wish to share feelings, not creators refusing to listen."
+          },
+          {
+            "zh": "笔者恰恰否定这一点：「厳しい評価とは、作品を軽んじることではなく」。",
+            "en": "The author denies exactly this: 「厳しい評価とは、作品を軽んじることではなく」."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "这篇文章中作者最想说的是什么？",
+          "en": "What is the writer's main point in this passage?"
+        },
+        "options": [
+          "共感を求めるだけの感想は作品の理解を妨げるので、なるべく控えるべきだ。",
+          "批評を取り戻すには、何よりもまず優れた才能を持つ批評家を育てる必要がある。",
+          "異論も作品を見直す手がかりとして受け止めれば、作品も受け手も豊かになる。",
+          "作り手は称賛の声よりも、的を射た批判にこそ耳を傾けて次作に生かすべきだ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「それを「水を差すもの」として退けるのではなく、作品を別の角度から照らす光として受け止める度量である」；「そしてそのことが、作品と、それを受け取る私たちの双方を豊かにするのだと私は考える」。\n推理：末段是结论，「〜と私は考える」标出笔者本人的观点。「別の角度から照らす光」＝“重新审视作品的线索”，「双方を豊かにする」＝“作品和受众都更丰富”。\n容易错：创作者要听批评是第五段的分论点；笔者也说「否定するつもりはない」，不主张克制感想。",
+          "en": "Evidence: 「それを「水を差すもの」として退けるのではなく、作品を別の角度から照らす光として受け止める度量である」; 「そしてそのことが、作品と、それを受け取る私たちの双方を豊かにするのだと私は考える」.\nReasoning: The last paragraph is the conclusion, and 「〜と私は考える」 marks the author's own view. 「別の角度から照らす光」 = a way to see the work afresh; 「双方を豊かにする」 = enriches both the work and its audience.\nTrap: Creators heeding criticism is a sub-point of paragraph five; the author also says 「否定するつもりはない」 about shared enthusiasm, so not \"hold back reactions\"."
+        },
+        "wrong": [
+          {
+            "zh": "笔者明说「そうした楽しみ方を否定するつもりはない」，并不主张克制感想。",
+            "en": "The author says 「そうした楽しみ方を否定するつもりはない」 and doesn't ask people to hold back impressions."
+          },
+          {
+            "zh": "最后一段说找回批评需要的「特別な才能ではない」，而是接受异见的度量。",
+            "en": "The last paragraph says what's needed is 「特別な才能ではない」 but the generosity to accept other views."
+          },
+          null,
+          {
+            "zh": "「的を射た批判は…次の作品を育てる」是第五段的一个论点，不是全文主旨；笔者也没有说称赞可以不听。",
+            "en": "「的を射た批判は…次の作品を育てる」 is one point in paragraph 5, not the main claim, and praise isn't to be ignored."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-m1-p12",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "次は、ある財団の研究助成の募集要項である。",
+    "passage": "公益財団法人みらい学術振興財団　2027年度研究助成　募集要項\n| 部門 | 対象分野 | 応募資格 | 助成額（1件あたり） | 助成期間 |\n| ① 若手研究 | 全分野 | 応募締切日の時点で満39歳以下の研究者（大学院博士課程在籍者を含む） | 100万円以内 | 1年 |\n| ② 共同研究 | 環境・防災 | 2つ以上の機関に所属する3名以上の研究グループ（代表者は国内の大学・研究機関の常勤研究者） | 500万円以内 | 2年 |\n| ③ 地域連携研究 | 全分野 | 自治体・NPOなどと連携して行う研究（代表者は国内の大学・研究機関の常勤研究者） | 300万円以内 | 2年 |\n| ④ 国際発表支援 | 全分野 | 海外で開催される国際学会で研究発表を行う大学院博士課程在籍者 | 30万円以内 | 単年度 |\n・応募締切：2026年12月15日（必着）。①〜③は財団ウェブサイトの応募フォームから、④は指導教員の推薦書を添えて郵送でご応募ください。\n・①〜③のうち、応募できるのは1部門のみです。④は、①〜③のいずれかと併せて応募することができます。\n・応募締切日の時点で、前回の本財団助成の助成期間終了から2年を経過していない方は、①〜③に応募できません（④を除く）。\n・③に応募する場合は、連携先団体の同意書を添付してください。\n・助成金は、研究代表者本人の人件費には使用できません。\n・審査結果は、2027年3月下旬に応募者全員に通知します。",
+    "tr": {
+      "zh": "公益财团法人未来学术振兴财团 2027年度研究资助 招募简章。\n表格：①青年研究——全领域；截止日时满39岁以下的研究者（含博士生）；每项100万日元以内；1年。\n②共同研究——环境・防灾；隶属两个以上机构的3人以上研究小组（负责人为国内大学・研究机构的专职研究者）；500万日元以内；2年。\n③地区合作研究——全领域；与地方政府・NPO等合作进行的研究（负责人为国内大学・研究机构的专职研究者）；300万日元以内；2年。\n④国际发表支援——全领域；在海外举办的国际学会上发表研究的博士生；30万日元以内；单年度。\n注意：申请截止2026年12月15日（必须寄达）；①〜③通过财团网站的申请表申请，④须附指导教师推荐信邮寄申请。\n①〜③中只能申请一个部门；④可以与①〜③中的任一部门同时申请。\n截止日时，距上次本财团资助期结束未满2年者，不能申请①〜③（④除外）。\n申请③须附合作单位的同意书。\n资助金不能用于研究负责人本人的人件费。\n审查结果将于2027年3月下旬通知全体申请者。",
+      "en": "Mirai Academic Promotion Foundation — FY2027 research grants, call for applications.\nTable: (1) Early-career research — all fields; researchers aged 39 or under at the deadline (doctoral students included); up to ¥1M; 1 year.\n(2) Joint research — environment and disaster prevention; groups of 3+ researchers from 2+ institutions (leader a full-time researcher at a Japanese university or institute); up to ¥5M; 2 years.\n(3) Regional partnership research — all fields; research done with a local government, NPO, etc. (leader a full-time researcher at a Japanese university or institute); up to ¥3M; 2 years.\n(4) International presentation support — all fields; doctoral students presenting at an international conference held abroad; up to ¥300,000; single year.\nNotes: deadline 15 December 2026 (must arrive). Apply for (1)–(3) via the online form on the Foundation's website, and for (4) by post with a letter of recommendation from your supervisor.\nYou may apply to only one of (1)–(3); (4) may be applied for together with any one of (1)–(3).\nAnyone for whom, at the deadline, two years have not passed since the end of a previous Foundation grant may not apply for (1)–(3) ((4) excepted).\nApplications for (3) need a letter of consent from the partner organisation.\nGrants may not be used for the lead researcher's own salary.\nAll applicants will be notified of the results in late March 2027."
+    },
+    "questions": [
+      {
+        "q": "大学院博士課程に在籍する佐々木さん（28歳）は、来年、海外で開かれる国際学会で研究を発表する予定がある。あわせて、自分の研究にかかる費用の助成も受けたいと考えている。本財団の助成を受けたことはない。佐々木さんの応募方法として正しいものはどれか。",
+        "tr": {
+          "zh": "在读博士生佐佐木（28岁）计划明年在海外举办的国际学会上发表研究，同时也希望为自己的研究费用申请资助。佐佐木从未获得过本财团的资助。关于佐佐木的申请方法，正确的是哪一项？",
+          "en": "Sasaki (28), a doctoral student, plans to present research at an international conference abroad next year. Sasaki would also like a grant for the costs of Sasaki's own research. Sasaki has never received a grant from the Foundation. Which is the correct way for Sasaki to apply?"
+        },
+        "options": [
+          "①と④の両方に、財団ウェブサイトの応募フォームからまとめて応募する。",
+          "①はウェブのフォームから、④は指導教員の推薦書を添えて郵送で応募する。",
+          "応募は1部門に限られるので、①か④のどちらかを選んでウェブから応募する。",
+          "③と④の両方に、指導教員の推薦書を添えてそれぞれ郵送で応募する。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「応募締切日の時点で満39歳以下の研究者（大学院博士課程在籍者を含む）」；「④は、①〜③のいずれかと併せて応募することができます」；「①〜③は財団ウェブサイトの応募フォームから、④は指導教員の推薦書を添えて郵送でご応募ください」。\n推理：（1）28岁的博士生符合①的资格，研究费用报①；（2）在海外学会发表对应④；（3）④可以与①〜③之一同时申请；（4）两者方式不同：①网上申请，④附指导教员推荐信邮寄。\n容易错：「1部門のみ」只限①〜③之间；④不能网上申请。",
+          "en": "Evidence: 「応募締切日の時点で満39歳以下の研究者（大学院博士課程在籍者を含む）」; 「④は、①〜③のいずれかと併せて応募することができます」; 「①〜③は財団ウェブサイトの応募フォームから、④は指導教員の推薦書を添えて郵送でご応募ください」.\nReasoning: (1) A 28-year-old doctoral student qualifies for ①, for research costs; (2) the overseas talk fits ④; (3) ④ may be combined with one of ①–③; (4) methods differ: ① online, ④ by post with the supervisor's letter.\nTrap: 「1部門のみ」 limits only ①–③; ④ cannot be sent online."
+        },
+        "wrong": [
+          {
+            "zh": "④要附指导教员的推荐信邮寄，不能用网站申请。",
+            "en": "(4) is by post with a supervisor's recommendation, not through the online form."
+          },
+          null,
+          {
+            "zh": "「1部門のみ」限的是①〜③之间；④可以和其中之一同时申请。",
+            "en": "「1部門のみ」 applies among (1)–(3); (4) can be added to one of them."
+          },
+          {
+            "zh": "③是与自治体、NPO合作的研究，佐々木的研究费不属于这类；③也是网站申请，不是邮寄。",
+            "en": "(3) is for research with a local authority or NPO, which this isn't, and it is applied for online, not by post."
+          }
+        ]
+      },
+      {
+        "q": "大学に常勤で勤める松田准教授（45歳）は、2024年4月から2026年3月までの2年間、本財団の共同研究の助成を受けた。今回は、市の防災担当部署と連携して行う研究で応募したいと考えている。松田准教授について正しいものはどれか。",
+        "tr": {
+          "zh": "在大学专职任教的松田副教授（45岁）在2024年4月至2026年3月的两年间获得了本财团的共同研究资助。这次松田想以与市政府防灾部门合作进行的研究来申请。关于松田副教授，正确的是哪一项？",
+          "en": "Associate Professor Matsuda (45), a full-time member of a university's staff, received a joint research grant from the Foundation for the two years from April 2024 to March 2026. This time Matsuda wants to apply with research carried out together with the city's disaster-prevention department. Which statement about Associate Professor Matsuda is correct?"
+        },
+        "options": [
+          "前回の助成終了から2年たっていないので、今回はどの部門にも応募できない。",
+          "市の防災担当部署の同意書を添付すれば、③の地域連携研究に応募することができる。",
+          "45歳なので①には応募できないが、環境・防災分野の②には応募できる。",
+          "①〜③には応募できないが、④の国際発表支援には単独で応募することができる。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「応募締切日の時点で、前回の本財団助成の助成期間終了から2年を経過していない方は、①〜③に応募できません（④を除く）」；「海外で開催される国際学会で研究発表を行う大学院博士課程在籍者」。\n推理：（1）上次资助2026年3月结束，到截止日2026年12月15日只过了约9个月，不满2年，①〜③都不能报；（2）④虽不受这条限制，但只限博士生，副教授不符合。所以哪个部门都不行。\n容易错：「（④を除く）」让人以为能报④，却漏看④自己的资格条件。",
+          "en": "Evidence: 「応募締切日の時点で、前回の本財団助成の助成期間終了から2年を経過していない方は、①〜③に応募できません（④を除く）」; 「海外で開催される国際学会で研究発表を行う大学院博士課程在籍者」.\nReasoning: (1) His last grant ended March 2026; by the deadline, Dec 15 2026, only about nine months have passed, under two years, so ①–③ are closed. (2) ④ is exempt from that rule but is for doctoral students only, and he is an associate professor. So no section is open.\nTrap: 「（④を除く）」 makes ④ look open, but its own eligibility rule excludes him."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "同意书是③的必要文件，但他上次资助结束不满2年，①〜③都不能申请。",
+            "en": "The consent letter is required for (3), but under two years have passed since his last grant, so (1)–(3) are closed."
+          },
+          {
+            "zh": "年龄上确实不能申请①，但②同样受「2年を経過していない」的限制。",
+            "en": "He is too old for (1), but (2) is also barred by the 「2年を経過していない」 rule."
+          },
+          {
+            "zh": "不能申请①〜③是对的，但④的对象是博士课程在读生，副教授不符合。",
+            "en": "(1)–(3) are indeed closed, but (4) is for doctoral students, which an associate professor is not."
+          }
+        ]
+      }
+    ]
+  }
+]

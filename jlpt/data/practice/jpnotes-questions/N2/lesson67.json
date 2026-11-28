@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "n2-l67-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#1"
+    ],
+    "difficulty": 1,
+    "stem": "旅行に行くにしても行かない（　）、早めに連絡してください。",
+    "options": [
+      "にしても",
+      "にしては",
+      "としては",
+      "からには"
+    ],
+    "answer": 0,
+    "full": "旅行に行くにしても行かないにしても、早めに連絡してください。",
+    "tr": {
+      "zh": "无论去不去旅行，都请早点联系我。",
+      "en": "Whether you go on the trip or not, please let me know early."
+    },
+    "why": {
+      "zh": "线索：前面已经有「行くにしても」，空格前又是相反的「行かない」，两种情况成对出现。\n规则：「AにしてもBにしても」把两种相反或不同的情况并列，表示“不管A还是B，后面的结论都一样”；两个「にしても」要成对用，这里前面是动词简体（「行く」「行かない」），名词也可以（「大人にしても子どもにしても」）。",
+      "en": "Clue: 「行くにしても」 is already there, and the blank follows its opposite, 「行かない」: two cases in a pair.\nRule: 「A にしても B にしても」 sets two opposite or different cases side by side: whichever it is, the conclusion stays the same. The two 「にしても」 come as a pair, here after the plain form of a verb (「行く」「行かない」); nouns work too (「大人にしても子どもにしても」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にしては」是“就……而言（出乎意料）”，不能和「行くにしても」成对使用。",
+        "en": "「にしては」 means \"for a… (surprisingly)\" and can't pair with 「行くにしても」."
+      },
+      {
+        "zh": "「としては」接名词，表示立场，不能接在动词「行かない」后面。",
+        "en": "「としては」 follows nouns to mark a standpoint, not the verb 「行かない」."
+      },
+      {
+        "zh": "「からには」是“既然……就……”，前半已用「行くにしても」，后面要用同一句型「〜にしても」并列。",
+        "en": "「からには」 means 'now that'; the 「行くにしても」 frame needs a matching 「〜にしても」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#1"
+    ],
+    "difficulty": 2,
+    "stem": "会議でこの案に賛成する（　）反対するにしても、理由をはっきり述べるべきだ。",
+    "options": [
+      "にしても",
+      "にしては",
+      "かわりに",
+      "一方で"
+    ],
+    "answer": 0,
+    "full": "会議でこの案に賛成するにしても反対するにしても、理由をはっきり述べるべきだ。",
+    "tr": {
+      "zh": "在会议上无论赞成还是反对这个方案，都应该明确说明理由。",
+      "en": "At the meeting, whether you support or oppose this proposal, you should state your reasons clearly."
+    },
+    "why": {
+      "zh": "线索：空格后面是「反対するにしても」，和空格前的「賛成する」正好是一对相反的选择。\n规则：「にしても〜にしても」前后两半用同一形式；后半已经是「反対するにしても」，前半也要补上「にしても」，后面接不变的结论「理由を述べるべきだ」。",
+      "en": "Clue: After the blank comes 「反対するにしても」, the exact opposite of 「賛成する」 before it.\nRule: Both halves of 「にしても〜にしても」 take the same form. The second half is already 「反対するにしても」, so the first needs 「にしても」 too, leading to one fixed conclusion: 「理由を述べるべきだ」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にしては」表示“与预期不符”，不能和「反対するにしても」成对。",
+        "en": "「にしては」 expresses surprise and can't pair with 「反対するにしても」."
+      },
+      {
+        "zh": "「かわりに」是“作为交换/代替”，“赞成的代替反对”说不通。",
+        "en": "「かわりに」 means \"instead of / in exchange\"; that doesn't fit with 「反対するにしても」."
+      },
+      {
+        "zh": "「一方で」表示对比，后面不能再接「反対するにしても」组成“无论……还是……”。",
+        "en": "「一方で」 contrasts two facts; it can't form \"whether… or…\" with 「反対するにしても」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-003",
+    "type": "narabe",
+    "refs": [
+      "lesson67#1"
+    ],
+    "difficulty": 2,
+    "stem": "転職するにしても [_] [_] [★] [_] 全力でやるべきだ。",
+    "options": [
+      "仕事は",
+      "今の",
+      "にしても",
+      "しない"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "転職するにしてもしないにしても今の仕事は全力でやるべきだ。",
+    "tr": {
+      "zh": "不论换不换工作，现在的工作都应该全力以赴。",
+      "en": "Whether you change jobs or not, you should give your current job everything you've got."
+    },
+    "why": {
+      "zh": "线索：开头是「転職するにしても」，选项里又有「しない」「にしても」，是成对的「〜するにしても、しないにしても」。\n怎么排：先拼出和「転職する」相对的「しない＋にしても」（「しない」前省略了重复的「転職」）；剩下的「今の」修饰「仕事は」，作「全力でやるべきだ」的话题。顺序：しない → にしても → 今の → 仕事は，★ 是「今の」。\n容易错：把「今の仕事は」插到两个「にしても」中间。成对的两半要连着说完，不变的结论放在后面。",
+      "en": "Clue: The sentence opens with 「転職するにしても」, and the pieces include 「しない」 and 「にしても」: the pair 「〜するにしても、しないにしても」.\nOrder: First build 「しない ＋ にしても」 as the opposite of 「転職する」 (the repeated 「転職」 is dropped). 「今の」 then modifies 「仕事は」, the topic of 「全力でやるべきだ」: しない → にしても → 今の → 仕事は. The ★ is 「今の」.\nTrap: Slipping 「今の仕事は」 in between the two 「にしても」. The pair is said in one go; the conclusion that stays the same comes after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l67-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#2"
+    ],
+    "difficulty": 1,
+    "stem": "見た目（　）、この店の料理は味がいい。",
+    "options": [
+      "はともかく",
+      "をめぐって",
+      "はおろか",
+      "にかけては"
+    ],
+    "answer": 0,
+    "full": "見た目はともかく、この店の料理は味がいい。",
+    "tr": {
+      "zh": "外观暂且不论，这家店的菜味道很好。",
+      "en": "Looks aside, the food at this restaurant tastes good."
+    },
+    "why": {
+      "zh": "线索：「見た目」和「味」是同一道菜的两个方面，后半句只夸「味がいい」，对外观不作评价。\n规则：「名词＋はともかく」＝前面的事暂且不论，把焦点放到后面更重要的事上。",
+      "en": "Clue: 「見た目」 and 「味」 are two sides of the same food; the second half praises only the taste (「味がいい」) and says nothing about the looks.\nRule: 「noun ＋ はともかく」 = leaving that aside for now, and putting the focus on the more important point that follows."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「をめぐって」是“围绕……（争论）”，后面要有讨论、争议，这里没有。",
+        "en": "「をめぐって」 needs a dispute or debate to follow; there isn't one."
+      },
+      {
+        "zh": "「はおろか」是“……就不用说了，连……也（不）”，后面一般接否定，这里是“味道好”。",
+        "en": "「はおろか」 ('let alone') is followed by a negative; the sentence says the taste is good."
+      },
+      {
+        "zh": "「にかけては」是“在……方面（最擅长）”，“在外观方面，味道好”前后矛盾。",
+        "en": "「にかけては」 means 'when it comes to'; 'when it comes to looks, the taste is good' contradicts itself."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#2"
+    ],
+    "difficulty": 2,
+    "stem": "成功するかどうか（　）、まずは挑戦してみることが大切だ。",
+    "options": [
+      "はともかく",
+      "をめぐって",
+      "はもとより",
+      "次第で"
+    ],
+    "answer": 0,
+    "full": "成功するかどうかはともかく、まずは挑戦してみることが大切だ。",
+    "tr": {
+      "zh": "能否成功暂且不论，首先尝试挑战才是重要的。",
+      "en": "Whether or not you succeed, the important thing is to give it a try first."
+    },
+    "why": {
+      "zh": "线索：「成功するかどうか」后面是「まずは挑戦してみることが大切だ」，成败的问题被放到一边，先强调行动。\n规则：「动词简体＋かどうかはともかく」＝能不能……暂且不论（「できるかどうかはともかく、やってみよう」）。",
+      "en": "Clue: 「成功するかどうか」 is followed by 「まずは挑戦してみることが大切だ」: the question of success is put aside and the action comes first.\nRule: 「plain verb ＋ かどうかはともかく」 = whether or not …, never mind that for now (「できるかどうかはともかく、やってみよう」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「をめぐって」后面要接讨论、争议，“围绕能否成功，挑战很重要”说不通。",
+        "en": "「をめぐって」 needs a debate to follow; \"over whether you succeed, trying is important\" doesn't work."
+      },
+      {
+        "zh": "「はもとより」是“……自不必说，……也”，后面要接同方向的追加，这里是把成败放在一边。",
+        "en": "「はもとより」 ('not to mention') needs a matching addition; here success is set aside."
+      },
+      {
+        "zh": "「次第で」是“取决于……”，“先尝试很重要”不取决于能否成功。",
+        "en": "「次第で」 means 'depending on'; trying first doesn't depend on whether you succeed."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-006",
+    "type": "narabe",
+    "refs": [
+      "lesson67#2"
+    ],
+    "difficulty": 2,
+    "stem": "この部屋は [_] [★] [_] [_] 便利だ。",
+    "options": [
+      "ともかく",
+      "広さは",
+      "近くて",
+      "駅から"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "full": "この部屋は広さはともかく駅から近くて便利だ。",
+    "tr": {
+      "zh": "这个房间面积暂且不论，离车站近，很方便。",
+      "en": "Leaving aside its size, this room is close to the station and convenient."
+    },
+    "why": {
+      "zh": "线索：「ともかく」前面要有「〜は」，组成「〜はともかく」，选项里带「は」的是「広さは」。\n怎么排：先拼「広さは＋ともかく」，把面积放一边；后面说优点：「駅から」接「近くて」，「近くて」用て形连到「便利だ」，说明方便的理由。顺序：広さは → ともかく → 駅から → 近くて，★ 是「ともかく」。\n容易错：把「駅から近くて」排在前面。「近くて」是「便利だ」的理由，要紧挨着「便利だ」，所以「広さはともかく」只能放在前面。",
+      "en": "Clue: 「ともかく」 needs 「〜は」 before it to make 「〜はともかく」, and the piece with 「は」 is 「広さは」.\nOrder: Build 「広さは ＋ ともかく」 first to set the size aside; then the selling point: 「駅から」 goes with 「近くて」, whose te-form links to 「便利だ」 as its reason: 広さは → ともかく → 駅から → 近くて. The ★ is 「ともかく」.\nTrap: Putting 「駅から近くて」 first. 「近くて」 gives the reason for 「便利だ」 and has to sit right before it, so 「広さはともかく」 goes in front."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l67-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#3"
+    ],
+    "difficulty": 1,
+    "stem": "父親が亡くなった後、遺産（　）、兄弟の間で争いが起きた。",
+    "options": [
+      "をめぐって",
+      "を中心に",
+      "をもとに",
+      "にわたって"
+    ],
+    "answer": 0,
+    "full": "父親が亡くなった後、遺産をめぐって、兄弟の間で争いが起きた。",
+    "tr": {
+      "zh": "父亲去世后，兄弟之间围绕遗产发生了争执。",
+      "en": "After their father died, a dispute broke out between the brothers over the inheritance."
+    },
+    "why": {
+      "zh": "线索：后半句是「争いが起きた」，「遺産」是兄弟争执的焦点。\n规则：「名词＋をめぐって」＝围绕某个焦点（多为争议、讨论），后面常接「争う」「議論する」「意見が分かれる」这类对立的内容。",
+      "en": "Clue: The second half is 「争いが起きた」, and 「遺産」 is what the brothers are fighting over.\nRule: 「noun ＋ をめぐって」 = over / surrounding an issue, usually a point of dispute or debate, so it is typically followed by words like 「争う」「議論する」「意見が分かれる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「を中心に」表示“以……为中心（展开）”，不表示争执的焦点。",
+        "en": "「を中心に」 means \"centred on\" and doesn't mark what a dispute is about."
+      },
+      {
+        "zh": "「をもとに」是“以……为基础（做出某物）”，争执不是以遗产为材料做出来的。",
+        "en": "「をもとに」 means 'based on (to make something)'; a dispute isn't made from the inheritance."
+      },
+      {
+        "zh": "「にわたって」接时间或范围（「三日にわたって」），不能接「遺産」这种争议对象。",
+        "en": "「にわたって」 follows a span of time or space, not the object of a dispute."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#3"
+    ],
+    "difficulty": 2,
+    "stem": "この土地の開発（　）問題は、何年たってもまだ解決していない。",
+    "options": [
+      "をめぐる",
+      "をめぐって",
+      "に関して",
+      "にわたって"
+    ],
+    "answer": 0,
+    "full": "この土地の開発をめぐる問題は、何年たってもまだ解決していない。",
+    "tr": {
+      "zh": "围绕这块土地开发的问题，过了好几年还没有解决。",
+      "en": "The problem surrounding the development of this land is still unresolved after many years."
+    },
+    "why": {
+      "zh": "线索：空格后面紧跟名词「問題」。\n规则：「をめぐって」后面接谓语（「開発をめぐって争う」）；要直接修饰名词，改成「をめぐる＋名词」（「開発をめぐる問題」）。",
+      "en": "Clue: The blank is followed directly by the noun 「問題」.\nRule: 「をめぐって」 leads into a predicate (「開発をめぐって争う」); to modify a noun directly it becomes 「をめぐる ＋ noun」 (「開発をめぐる問題」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「をめぐって」是连用形，后面接谓语，不能直接修饰名词「問題」。",
+        "en": "「をめぐって」 links to a predicate and can't modify the noun 「問題」 directly."
+      },
+      {
+        "zh": "「に関して」是连用形，修饰后面的名词「問題」时要用「に関する」。",
+        "en": "「に関して」 modifies a verb; before the noun 「問題」 it would have to be 「に関する」."
+      },
+      {
+        "zh": "「にわたって」接时间或范围，而且是连用形，不能修饰名词「問題」。",
+        "en": "「にわたって」 follows a span and modifies verbs, not the noun 「問題」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-009",
+    "type": "narabe",
+    "refs": [
+      "lesson67#3"
+    ],
+    "difficulty": 2,
+    "stem": "新しい法案を [_] [_] [_] [★] 分かれている。",
+    "options": [
+      "意見が",
+      "野党の",
+      "与党と",
+      "めぐって"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "新しい法案をめぐって与党と野党の意見が分かれている。",
+    "tr": {
+      "zh": "围绕新法案，执政党和在野党的意见存在分歧。",
+      "en": "The ruling and opposition parties are divided over the new bill."
+    },
+    "why": {
+      "zh": "线索：「法案を」后面只有「めぐって」能接，组成「〜をめぐって」；句尾「分かれている」正是它常带的“意见分歧”。\n怎么排：「を＋めぐって」先连上；后面是对立的双方：「与党と野党の」一起修饰「意見が」，「意見が」再作「分かれている」的主语。顺序：めぐって → 与党と → 野党の → 意見が，★ 是「意見が」。\n容易错：把「野党の」放到「与党と」前面。「AとBの意見」里「と」连接两个名词，「の」要放在后一个名词后面，再接「意見」。",
+      "en": "Clue: Only 「めぐって」 can follow 「法案を」, giving 「〜をめぐって」; the ending 「分かれている」 is the kind of disagreement it usually introduces.\nOrder: Join 「を ＋ めぐって」 first; then the two sides: 「与党と野党の」 together modify 「意見が」, the subject of 「分かれている」: めぐって → 与党と → 野党の → 意見が. The ★ is 「意見が」.\nTrap: Putting 「野党の」 before 「与党と」. In 「A と B の意見」, 「と」 joins the two nouns and 「の」 comes after the second one, right before 「意見」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l67-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#4"
+    ],
+    "difficulty": 1,
+    "stem": "この仕事は経験の有無（　）、どなたでも応募できます。",
+    "options": [
+      "を問わず",
+      "をめぐって",
+      "に応じて",
+      "によって"
+    ],
+    "answer": 0,
+    "full": "この仕事は経験の有無を問わず、どなたでも応募できます。",
+    "tr": {
+      "zh": "这份工作不论有无经验，任何人都可以应聘。",
+      "en": "Anyone can apply for this job, with or without experience."
+    },
+    "why": {
+      "zh": "线索：「有無」（有还是没有）把两种情况都包括了，后面又是「どなたでも」。\n规则：「名词＋を問わず」＝不论……，表示不受这个条件限制；前面常是「有無」「男女」「昼夜」这类包含正反两面的词，多见于招聘、公告。",
+      "en": "Clue: 「有無」 (having or not having) covers both cases, and 「どなたでも」 follows.\nRule: 「noun ＋ を問わず」 = regardless of; the condition sets no limit. It often follows words that contain both sides, like 「有無」「男女」「昼夜」, and is common in job ads and notices."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「をめぐって」是“围绕……（争论）”，招聘启事里说不通。",
+        "en": "「をめぐって」 means \"over (a dispute)\" — it makes no sense in a job ad."
+      },
+      {
+        "zh": "「に応じて」是“根据……而变化”，和后面「どなたでも」（谁都可以）矛盾。",
+        "en": "「に応じて」 means 'varying with', which clashes with 「どなたでも」 (anyone)."
+      },
+      {
+        "zh": "「によって」是“根据……而不同”，和「どなたでも」矛盾。",
+        "en": "「によって」 means 'depending on', which clashes with 「どなたでも」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#4"
+    ],
+    "difficulty": 1,
+    "stem": "駅前のこのコンビニは、昼夜（　）営業している。",
+    "options": [
+      "を問わず",
+      "に応じて",
+      "をもとに",
+      "に限って"
+    ],
+    "answer": 0,
+    "full": "駅前のこのコンビニは、昼夜を問わず営業している。",
+    "tr": {
+      "zh": "车站前的这家便利店不分昼夜都在营业。",
+      "en": "This convenience store in front of the station is open day and night."
+    },
+    "why": {
+      "zh": "线索：「昼夜」是白天和黑夜一对相反的词，说的是便利店整天营业。\n规则：「を問わず」前面常放成对的相反概念（「昼夜」「男女」），表示两边都一样、不受限制；「昼夜を問わず」是常见搭配。意思和「にかかわらず」相近，「を問わず」更正式。",
+      "en": "Clue: 「昼夜」 pairs two opposites, day and night: the shop is open around the clock.\nRule: 「を問わず」 often follows a pair of opposites (「昼夜」「男女」), meaning both sides are treated alike, with no limit; 「昼夜を問わず」 is a common set phrase. It is close to 「にかかわらず」 but more formal."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に応じて」是“根据……相应地”，“根据昼夜营业”说不通。",
+        "en": "「に応じて」 means \"according to\"; \"open according to day and night\" doesn't work."
+      },
+      {
+        "zh": "「をもとに」是“以……为依据”，“以昼夜为依据营业”说不通。",
+        "en": "「をもとに」 means 'based on'; 'open based on day and night' makes no sense."
+      },
+      {
+        "zh": "「に限って」是“偏偏/唯独……”，和全天营业的意思相反。",
+        "en": "「に限って」 means 'only / of all times', the opposite of being open around the clock."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-012",
+    "rev": 2,
+    "type": "narabe",
+    "refs": [
+      "lesson67#4"
+    ],
+    "difficulty": 2,
+    "stem": "このイベントには、 [_] [_] [★] [_] 誰でも参加できます。",
+    "options": [
+      "国籍",
+      "問わず",
+      "年齢や",
+      "などを"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "このイベントには、年齢や国籍などを問わず誰でも参加できます。",
+    "tr": {
+      "zh": "这个活动不论年龄、国籍等，谁都可以参加。",
+      "en": "Anyone can take part in this event, regardless of age, nationality and so on."
+    },
+    "why": {
+      "zh": "线索：「問わず」前面要有「を」，选项中只有「などを」带着「を」，所以「などを問わず」连在最后。\n怎么排：「AやBなど」是列举的格式：「年齢や」在前，接另一个名词「国籍」，再用「などを」收尾，最后接「問わず」。顺序：年齢や → 国籍 → などを → 問わず，★ 是「などを」。\n容易错：把「国籍」放在最前面。「や」要夹在两个名词之间，「年齢や」后面必须紧跟名词「国籍」，不能直接接「などを」。",
+      "en": "Clue: 「問わず」 needs 「を」 before it, and only 「などを」 has one, so 「などを問わず」 closes the group.\nOrder: 「A や B など」 is the listing frame: 「年齢や」 first, then the second noun 「国籍」, closed by 「などを」, then 「問わず」: 年齢や → 国籍 → などを → 問わず. The ★ is 「などを」.\nTrap: Putting 「国籍」 first. 「や」 sits between two nouns, so 「年齢や」 must be followed by the noun 「国籍」, not directly by 「などを」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l67-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#5"
+    ],
+    "difficulty": 1,
+    "stem": "関東地方（　）、大雨による被害が広がっている。",
+    "options": [
+      "を中心に",
+      "を問わず",
+      "に沿って",
+      "をもとに"
+    ],
+    "answer": 0,
+    "full": "関東地方を中心に、大雨による被害が広がっている。",
+    "tr": {
+      "zh": "以关东地区为中心，暴雨造成的灾害正在扩大。",
+      "en": "Damage from the heavy rain is spreading, centred on the Kanto region."
+    },
+    "why": {
+      "zh": "线索：后面是「被害が広がっている」，灾害从一个地区向周围扩散。\n规则：「名词＋を中心に」＝以……为核心（向外展开），常和「広がる」「増える」这类表示扩展的动词一起用。",
+      "en": "Clue: 「被害が広がっている」 follows: the damage is spreading outward from one region.\nRule: 「noun ＋ を中心に」 = with … at the centre (spreading out from it); it often goes with verbs of spreading or growing like 「広がる」「増える」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「を問わず」是“不论……”，“不论关东地区”说不通。",
+        "en": "「を問わず」 means \"regardless of\"; \"regardless of Kanto\" makes no sense."
+      },
+      {
+        "zh": "「に沿って」是“沿着/按照……”，要接河流、道路或方针，“沿着关东地区”说不通。",
+        "en": "「に沿って」 follows a line (river, road, plan); 'along the Kanto region' doesn't work."
+      },
+      {
+        "zh": "「をもとに」是“以……为依据”，灾害扩大不是以关东为依据。",
+        "en": "「をもとに」 means 'based on'; damage doesn't spread 'based on' a region."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#5"
+    ],
+    "difficulty": 2,
+    "stem": "この研究会は、大学院生（　）メンバーで運営されている。",
+    "options": [
+      "を中心とした",
+      "をめぐる",
+      "に対する",
+      "に沿った"
+    ],
+    "answer": 0,
+    "full": "この研究会は、大学院生を中心としたメンバーで運営されている。",
+    "tr": {
+      "zh": "这个研究会由以研究生为主的成员运营。",
+      "en": "This study group is run by members who are mainly graduate students."
+    },
+    "why": {
+      "zh": "线索：空格后面接名词「メンバー」，要说明成员主要是什么人。\n规则：「を中心とした（＝を中心にした）＋名词」＝以……为主的……。四个选项都能修饰名词，所以只能靠意思判断：成员以研究生为主。",
+      "en": "Clue: The blank is followed by the noun 「メンバー」; it has to say who the members mostly are.\nRule: 「を中心とした (＝を中心にした) ＋ noun」 = … made up mainly of. All four options can modify a noun, so meaning decides: the members are mostly grad students."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「をめぐる」是“围绕……（争议）的”，“围绕研究生的成员”说不通。",
+        "en": "「をめぐる」 means \"concerning (a dispute)\"; \"members concerning grad students\" makes no sense."
+      },
+      {
+        "zh": "「に対する」是“针对……的”，“针对研究生的成员”说不通，这里说成员的主体是谁。",
+        "en": "「に対する」 means 'directed at'; the point is who makes up the members."
+      },
+      {
+        "zh": "「に沿った」是“符合……的”，后接方针、计划等，不能说“符合研究生的成员”。",
+        "en": "「に沿った」 means 'in line with (a plan)'; it can't describe who the members are."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-015",
+    "type": "narabe",
+    "refs": [
+      "lesson67#5"
+    ],
+    "difficulty": 2,
+    "stem": "この研究は、 [_] [_] [★] [_] 進められている。",
+    "options": [
+      "して",
+      "中心に",
+      "問題を",
+      "環境"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "この研究は、環境問題を中心にして進められている。",
+    "tr": {
+      "zh": "这项研究以环境问题为中心展开。",
+      "en": "This research is being carried out with environmental issues at its core."
+    },
+    "why": {
+      "zh": "线索：有「中心に」「して」两块，加上「問題を」的「を」，组成「〜を中心にして」。\n怎么排：「環境」先和「問題を」合成「環境問題を」，「を」后接「中心に」，再接「して」，最后连到「進められている」。顺序：環境 → 問題を → 中心に → して，★ 是「中心に」。\n容易错：把「して」放到「中心に」前面。形式是「を中心にして」（也可只说「を中心に」），「して」接在「中心に」后面。",
+      "en": "Clue: 「中心に」 and 「して」, plus the 「を」 of 「問題を」, make 「〜を中心にして」.\nOrder: 「環境」 joins 「問題を」 to make 「環境問題を」; 「を」 is followed by 「中心に」, then 「して」, which leads into 「進められている」: 環境 → 問題を → 中心に → して. The ★ is 「中心に」.\nTrap: Putting 「して」 before 「中心に」. The form is 「を中心にして」 (or just 「を中心に」), with 「して」 after 「中心に」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l67-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#6"
+    ],
+    "difficulty": 1,
+    "stem": "お客様のご予算（　）、さまざまなプランをご用意しております。",
+    "options": [
+      "に応じて",
+      "にかけては",
+      "に先立って",
+      "に反して"
+    ],
+    "answer": 0,
+    "full": "お客様のご予算に応じて、さまざまなプランをご用意しております。",
+    "tr": {
+      "zh": "我们根据客人的预算准备了各种方案。",
+      "en": "We offer a range of plans to suit your budget."
+    },
+    "why": {
+      "zh": "线索：「ご予算」因人而异，后面的「さまざまなプラン」说明方案跟着预算不同而不同。\n规则：「名词＋に応じて」＝根据……相应地调整，条件变了，结果也跟着变；常和「さまざまな」「調整する」「変える」这类词一起出现。",
+      "en": "Clue: 「ご予算」 differs from customer to customer, and 「さまざまなプラン」 shows the plans vary to match.\nRule: 「noun ＋ に応じて」 = adjusted to fit; when the condition changes, the result changes with it. It often comes with words like 「さまざまな」「調整する」「変える」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にかけては」用来夸某方面能力，不能接“预算”。",
+        "en": "「にかけては」 praises a skill; it can't follow 'budget'."
+      },
+      {
+        "zh": "「に先立って」是“在……之前”，“在您的预算之前准备方案”说不通。",
+        "en": "「に先立って」 means 'prior to'; 'plans prior to your budget' makes no sense."
+      },
+      {
+        "zh": "「に反して」是“违背预算”，商家不会这样介绍方案。",
+        "en": "「に反して」 means \"against your budget\" — no business would advertise that."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#6"
+    ],
+    "difficulty": 2,
+    "stem": "この駐車場は、利用時間（　）料金になっています。",
+    "options": [
+      "に応じた",
+      "に応じて",
+      "にわたる",
+      "に先立つ"
+    ],
+    "answer": 0,
+    "full": "この駐車場は、利用時間に応じた料金になっています。",
+    "tr": {
+      "zh": "这个停车场的收费是按使用时间计算的。",
+      "en": "This car park charges according to how long you park."
+    },
+    "why": {
+      "zh": "线索：空格后直接是名词「料金」，所以要选能修饰名词的形式。\n规则：「に応じて」后面接谓语（「時間に応じて料金が変わる」）；直接接名词时说「に応じた＋名词」。",
+      "en": "Clue: The blank is followed directly by the noun 「料金」, so the form must be one that modifies a noun.\nRule: 「に応じて」 leads into a predicate (「時間に応じて料金が変わる」); right before a noun it becomes 「に応じた ＋ noun」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に応じて」是连用形，不能直接修饰名词「料金」。",
+        "en": "「に応じて」 links to a predicate and can't modify the noun 「料金」 directly."
+      },
+      {
+        "zh": "「にわたる」是“长达/遍及……的”，“长达使用时间的费用”说不通，这里是按时间计费。",
+        "en": "「にわたる」 means 'spanning'; the fee varies with the time, it doesn't span it."
+      },
+      {
+        "zh": "「に先立つ」是“在……之前的”，“使用时间之前的费用”与按时间收费的意思不符。",
+        "en": "「に先立つ」 means 'preceding'; the fee depends on the time used."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-018",
+    "type": "narabe",
+    "refs": [
+      "lesson67#6"
+    ],
+    "difficulty": 2,
+    "stem": "この工場では、 [★] [_] [_] [_]、生産量を調整している。",
+    "options": [
+      "ごとの",
+      "季節",
+      "応じて",
+      "需要に"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "full": "この工場では、季節ごとの需要に応じて、生産量を調整している。",
+    "tr": {
+      "zh": "这家工厂根据每个季节的需求调整产量。",
+      "en": "This factory adjusts its output according to seasonal demand."
+    },
+    "why": {
+      "zh": "线索：「需要に」和「応じて」组成「〜に応じて」，后面的「生産量を調整している」正是“随需求调整”。\n怎么排：「ごとの」要接在名词后面：「季節ごとの」＝每个季节的，修饰「需要」；「需要に」再接「応じて」，以「〜に応じて、」结束，连到「調整している」。顺序：季節 → ごとの → 需要に → 応じて，★ 是「季節」。\n容易错：「需要に応じて季節ごとの」看起来也通，但最后一格后面是逗号，「〜の」后面必须直接接名词，所以「ごとの」不能放在最后。",
+      "en": "Clue: 「需要に」 and 「応じて」 form 「〜に応じて」, and 「生産量を調整している」 is exactly \"adjusting to demand\".\nOrder: 「ごとの」 attaches to a noun: 「季節ごとの」 (each season's) modifies 「需要」; 「需要に」 then takes 「応じて」, which closes the phrase before the comma and leads into 「調整している」: 季節 → ごとの → 需要に → 応じて. The ★ is 「季節」.\nTrap: 「需要に応じて季節ごとの」 also looks possible, but the last slot is followed by a comma, and 「〜の」 must be followed directly by its noun, so 「ごとの」 can't go last."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 1
+  },
+  {
+    "id": "n2-l67-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#7"
+    ],
+    "difficulty": 1,
+    "stem": "彼の話し方（　）、どうやら関西の出身らしい。",
+    "options": [
+      "からすると",
+      "にとって",
+      "にしたら",
+      "として"
+    ],
+    "answer": 0,
+    "full": "彼の話し方からすると、どうやら関西の出身らしい。",
+    "tr": {
+      "zh": "从他说话的方式来看，他好像是关西出身。",
+      "en": "Judging from the way he talks, he seems to be from Kansai."
+    },
+    "why": {
+      "zh": "线索：「話し方」是看到的事实，句尾「どうやら〜らしい」是推测。\n规则：「からすると」的一种用法是判断依据：前面放观察到的事实（表情、样子、成绩），后面是据此作出的推测，常和「らしい」「ようだ」「だろう」呼应。",
+      "en": "Clue: 「話し方」 is something observed, and 「どうやら〜らしい」 at the end is a guess.\nRule: One use of 「からすると」 is the basis for a judgment: an observed fact (a face, a manner, grades) comes before it and a guess drawn from it follows, often ending in 「らしい」「ようだ」「だろう」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にとって」后接评价（大切・難しい），不能表示判断依据。",
+        "en": "「にとって」 is followed by an evaluation, not a basis for a guess."
+      },
+      {
+        "zh": "「にしたら」一般接人或团体，用来设想其心情，「話し方」不是人。",
+        "en": "「にしたら」 normally follows a person or group, to imagine how they feel; 「話し方」 is not a person."
+      },
+      {
+        "zh": "「として」表示身份、资格，“作为说话方式”说不通。",
+        "en": "「として」 marks a role; \"as a way of talking\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#7"
+    ],
+    "difficulty": 2,
+    "stem": "この成績（　）、第一志望の大学にも十分合格できるだろう。",
+    "options": [
+      "にしては",
+      "にとって",
+      "からすれば",
+      "を問わず"
+    ],
+    "answer": 2,
+    "full": "この成績からすれば、第一志望の大学にも十分合格できるだろう。",
+    "tr": {
+      "zh": "从这个成绩来看，第一志愿的大学也完全能考上吧。",
+      "en": "Judging from these grades, you should easily get into your first-choice university."
+    },
+    "why": {
+      "zh": "线索：「成績」是依据，句尾「合格できるだろう」是顺着成绩推出来的结论。\n规则：「名词＋からすれば（＝からすると）」＝从……来判断，前面是依据，后面是由此作出的推测。",
+      "en": "Clue: 「成績」 is the evidence, and 「合格できるだろう」 is the conclusion that follows naturally from it.\nRule: 「noun ＋ からすれば (＝からすると)」 = judging from; the evidence comes before it and the guess drawn from it after."
+    },
+    "wrong": [
+      {
+        "zh": "「にしては」是“按……来说（出乎意料）”，后面要接与预期相反的结果，这里是顺着成绩推断能考上。",
+        "en": "「にしては」 sets up a surprise; here the grades lead naturally to 'you'll pass'."
+      },
+      {
+        "zh": "「にとって」表示“对……来说”，后面接评价，不能表示推断的依据「成績」。",
+        "en": "「にとって」 means for…, followed by an evaluation; it does not mark 「成績」 as the basis for a guess."
+      },
+      null,
+      {
+        "zh": "「を問わず」是“不论……”，“不论这个成绩都能考上”与「十分」以成绩为依据的意思矛盾。",
+        "en": "「を問わず」 means \"regardless of\", which clashes with the grades being the reason for 「十分」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#7"
+    ],
+    "difficulty": 1,
+    "stem": "親（　）、子どもはいくつになっても心配なものだ。",
+    "options": [
+      "にしては",
+      "からすると",
+      "にかけては",
+      "を問わず"
+    ],
+    "answer": 1,
+    "full": "親からすると、子どもはいくつになっても心配なものだ。",
+    "tr": {
+      "zh": "从父母的角度来说，孩子无论多大都让人放心不下。",
+      "en": "From a parent's point of view, children are a worry however old they get."
+    },
+    "why": {
+      "zh": "线索：「親」是人，后面讲的是站在父母位置上的感受「心配なものだ」。\n规则：「からすると」的另一种用法是立场：前面是人或团体，表示“站在这个角度看”，后面说从那里看到的感受或看法。",
+      "en": "Clue: 「親」 is a person, and what follows, 「心配なものだ」, is how things feel from a parent's position.\nRule: Another use of 「からすると」 is a standpoint: a person or group comes before it, and the sentence says how things look or feel from there."
+    },
+    "wrong": [
+      {
+        "zh": "「にしては」是“作为……来说（出乎意料）”，这里说的是父母理所当然的心情。",
+        "en": "「にしては」 sets up a surprise; a parent worrying is the expected feeling."
+      },
+      null,
+      {
+        "zh": "「にかけては」用于夸某方面的能力，“在父母方面”说不通。",
+        "en": "「にかけては」 praises a skill; 'when it comes to parents' doesn't fit."
+      },
+      {
+        "zh": "「を問わず」是“不论……”，“不论父母”说不通。",
+        "en": "「を問わず」 means \"regardless of\"; \"regardless of parents\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-022",
+    "type": "narabe",
+    "refs": [
+      "lesson67#7"
+    ],
+    "difficulty": 2,
+    "stem": "あの [_] [★] [_] [_] 、彼はまだ何も知らないようだ。",
+    "options": [
+      "すると",
+      "落ち着いた",
+      "から",
+      "様子"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "あの落ち着いた様子からすると、彼はまだ何も知らないようだ。",
+    "tr": {
+      "zh": "从他那副镇定的样子来看，他好像还什么都不知道。",
+      "en": "Judging from how calm he looks, he doesn't seem to know anything yet."
+    },
+    "why": {
+      "zh": "线索：「から」「すると」连成「からすると」，句尾「ようだ」是推测，所以是判断依据的用法，前面要放看到的事实。\n怎么排：「から＋すると」先合起来；依据是名词「様子」，前面放修饰它的「落ち着いた」，句首的「あの」修饰整个「落ち着いた様子」。顺序：落ち着いた → 様子 → から → すると，★ 是「様子」。\n容易错：把「から」当成表示原因的「から」，和「すると」拆开排。这里两块是一个整体，意思是“从……来判断”。",
+      "en": "Clue: 「から」 and 「すると」 make 「からすると」, and 「ようだ」 at the end is a guess, so this is the \"judging from\" use: an observed fact goes before it.\nOrder: Join 「から ＋ すると」 first; the evidence is the noun 「様子」, with 「落ち着いた」 before it, and 「あの」 at the start covers 「落ち着いた様子」: 落ち着いた → 様子 → から → すると. The ★ is 「様子」.\nTrap: Reading 「から」 as \"because\" and separating it from 「すると」. The two pieces form one unit meaning \"judging from\"."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l67-023",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#8",
+      "lesson67#7"
+    ],
+    "difficulty": 2,
+    "stem": "この地域の経済（　）、観光業は欠かせない産業だ。",
+    "options": [
+      "にしたら",
+      "に対して",
+      "として",
+      "にとって"
+    ],
+    "answer": 3,
+    "full": "この地域の経済にとって、観光業は欠かせない産業だ。",
+    "tr": {
+      "zh": "对这个地区的经济来说，旅游业是不可或缺的产业。",
+      "en": "For this region's economy, tourism is an indispensable industry."
+    },
+    "why": {
+      "zh": "线索：前面的「経済」不是人，后面是评价「欠かせない」。\n规则：「にとって」＝对……来说，前面人和事物都可以，后面接评价（「大切」「必要」「欠かせない」）。",
+      "en": "Clue: 「経済」 isn't a person, and an evaluation, 「欠かせない」, follows.\nRule: 「にとって」 = for…; it can follow people or things and is followed by an evaluation (「大切」「必要」「欠かせない」)."
+    },
+    "wrong": [
+      {
+        "zh": "「にしたら」一般接人或团体，用来推测某人的心情；「経済」不是人。",
+        "en": "「にしたら」 normally follows a person or group, to imagine how they feel; 「経済」 is not a person."
+      },
+      {
+        "zh": "「に対して」表示对象或对比，“观光业对地区经济不可缺”应说「にとって」。",
+        "en": "「に対して」 marks a target or contrast; 'indispensable for the economy' needs 「にとって」."
+      },
+      {
+        "zh": "「として」是“作为……”，“作为地区经济，观光业不可缺”主语对不上。",
+        "en": "「として」 means 'as (a role)'; 'as the local economy, tourism…' doesn't match."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l67-024",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#8",
+      "lesson67#7"
+    ],
+    "difficulty": 2,
+    "stem": "彼（　）親切のつもりで言ったのだろうが、私には迷惑だった。",
+    "options": [
+      "にとって",
+      "にしたら",
+      "にしては",
+      "にかけては"
+    ],
+    "answer": 1,
+    "full": "彼にしたら親切のつもりで言ったのだろうが、私には迷惑だった。",
+    "tr": {
+      "zh": "站在他的立场，大概是出于好意才说的，但对我来说却是添麻烦。",
+      "en": "From his point of view he probably meant it kindly, but to me it was a nuisance."
+    },
+    "why": {
+      "zh": "线索：「彼」是人，句子在设想他的意图「親切のつもりで言ったのだろう」，后半又转到说话人自己「私には」。\n规则：「人＋にしたら」＝站在那个人的立场，设想他的心情或想法，句末多是「だろう」「のだろう」等推测。",
+      "en": "Clue: 「彼」 is a person, the sentence imagines his intention (「親切のつもりで言ったのだろう」), and then turns to the speaker (「私には」).\nRule: 「person ＋ にしたら」 = putting yourself in that person's place to imagine what they feel or think; the sentence usually ends in a guess such as 「だろう」「のだろう」."
+    },
+    "wrong": [
+      {
+        "zh": "「にとって」后接评价（大切・難しい），不能接“他抱着什么想法说了”这种动作和意图。",
+        "en": "「にとって」 is followed by an evaluation, not by what someone meant or did."
+      },
+      null,
+      {
+        "zh": "「にしては」是“作为……来说（意外）”，这里是站在他的立场推测他的心情。",
+        "en": "「にしては」 sets up a surprise; here the speaker imagines his point of view."
+      },
+      {
+        "zh": "「にかけては」用于夸某方面能力，后面不能接“好意”。",
+        "en": "「にかけては」 praises a skill; it doesn't lead into 'meant it kindly'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-025",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#8"
+    ],
+    "difficulty": 1,
+    "stem": "店側（　）、閉店間際に大勢で来られるのは困るだろう。",
+    "options": [
+      "に比べて",
+      "にしては",
+      "にすれば",
+      "に対して"
+    ],
+    "answer": 2,
+    "full": "店側にすれば、閉店間際に大勢で来られるのは困るだろう。",
+    "tr": {
+      "zh": "站在店家的立场，快关门时来一大群人会很为难吧。",
+      "en": "From the shop's side, a big group turning up just before closing would be a nuisance."
+    },
+    "why": {
+      "zh": "线索：「店側」是团体，句尾「困るだろう」在替店家着想。\n规则：「にすれば」和「にしたら」同义：前面接人或团体，设身处地推测其感受，句末多为「だろう」「かもしれない」。",
+      "en": "Clue: 「店側」 is a group, and 「困るだろう」 at the end imagines how the shop feels.\nRule: 「にすれば」 is the same as 「にしたら」: after a person or group, it imagines their feelings, and the sentence usually ends in 「だろう」 or 「かもしれない」."
+    },
+    "wrong": [
+      {
+        "zh": "「に比べて」是“与……相比”，句中没有比较的对象。",
+        "en": "「に比べて」 means \"compared with\", but nothing is being compared."
+      },
+      {
+        "zh": "「にしては」是“作为……来说（意外）”，这里是站在店方立场推测“会很为难”。",
+        "en": "「にしては」 sets up a surprise; here the speaker imagines the shop's side."
+      },
+      null,
+      {
+        "zh": "「に対して」表示动作的对象或对比，“对店方……很为难”说不通，这里要表示立场。",
+        "en": "「に対して」 marks a target or contrast; the sentence needs a point of view."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-026",
+    "type": "narabe",
+    "refs": [
+      "lesson67#8"
+    ],
+    "difficulty": 2,
+    "stem": "[_] [_] [★] [_] 、毎日塾に通うのはつらいだろう。",
+    "options": [
+      "にしたら",
+      "盛りの",
+      "子ども",
+      "遊びたい"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "遊びたい盛りの子どもにしたら、毎日塾に通うのはつらいだろう。",
+    "tr": {
+      "zh": "对正值贪玩年纪的孩子来说，每天去补习班一定很辛苦吧。",
+      "en": "For a child at the age when all they want is to play, going to cram school every day must be hard."
+    },
+    "why": {
+      "zh": "线索：句尾「つらいだろう」在推测别人的感受，选项里有「にしたら」，前面要放人。\n怎么排：「にしたら」接人，所以「子ども＋にしたら」放在最后；「盛りの」修饰「子ども」；「遊びたい盛り」是一个说法（正贪玩的年纪），「遊びたい」放在「盛り」前面。顺序：遊びたい → 盛りの → 子ども → にしたら，★ 是「子ども」。\n容易错：不认识「盛り」，就把「遊びたい」直接接「子ども」，「盛りの」没处放。「〜たい盛り」＝正想……的年纪，要连在一起。",
+      "en": "Clue: 「つらいだろう」 at the end guesses at someone else's feelings, and with 「にしたら」 among the pieces, a person must come before it.\nOrder: 「にしたら」 follows a person, so 「子ども ＋ にしたら」 goes last; 「盛りの」 modifies 「子ども」; 「遊びたい盛り」 (the age when all they want is to play) is one expression, with 「遊びたい」 before 「盛り」: 遊びたい → 盛りの → 子ども → にしたら. The ★ is 「子ども」.\nTrap: Not knowing 「盛り」 and joining 「遊びたい」 straight to 「子ども」, leaving 「盛りの」 nowhere to go. 「〜たい盛り」 (the age of wanting to …) stays together."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l67-027",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#9"
+    ],
+    "difficulty": 1,
+    "stem": "留学中は、有名な教授の（　）経済学を学んだ。",
+    "options": [
+      "もとで",
+      "かわりに",
+      "あいだに",
+      "わりに"
+    ],
+    "answer": 0,
+    "full": "留学中は、有名な教授のもとで経済学を学んだ。",
+    "tr": {
+      "zh": "留学期间，我在一位著名教授门下学习了经济学。",
+      "en": "While studying abroad, I studied economics under a famous professor."
+    },
+    "why": {
+      "zh": "线索：「有名な教授の」后面是「経済学を学んだ」，说的是在某人门下学习。\n规则：「人／指導・管理＋のもとで」＝在某人的指导、影响或某种环境下（做某事）。",
+      "en": "Clue: 「有名な教授の」 is followed by 「経済学を学んだ」: studying under someone.\nRule: 「person / 指導・管理 ＋ のもとで」 = under someone's guidance or influence, or in a given environment."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「の かわりに」是“代替……”，“代替教授学经济学”说不通。",
+        "en": "「のかわりに」 means 'instead of'; studying economics instead of the professor makes no sense."
+      },
+      {
+        "zh": "「のあいだに」是“在……期间”，接人时表示“在……之间（之中）”，表达不了“在教授门下”学习的意思。",
+        "en": "「のあいだに」 means \"during\" or, after people, \"among\" (「教授たちのあいだに」); it can't express studying under a professor."
+      },
+      {
+        "zh": "「のわりに」是“与……相比（出乎意料）”，后面要接和预期不符的评价；这里说的是在谁门下学习。",
+        "en": "「のわりに」 means \"considering…\" and leads to something unexpected; here the sentence says whose guidance he studied under."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-028",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#9"
+    ],
+    "difficulty": 2,
+    "stem": "患者本人の同意の（　）、新しい治療が行われた。",
+    "options": [
+      "うえに",
+      "かぎり",
+      "かわりに",
+      "もとに"
+    ],
+    "answer": 3,
+    "full": "患者本人の同意のもとに、新しい治療が行われた。",
+    "tr": {
+      "zh": "在患者本人同意的前提下，进行了新的治疗。",
+      "en": "The new treatment was given with the patient's own consent."
+    },
+    "why": {
+      "zh": "线索：「同意」是进行新治疗的前提。\n规则：「のもとに」多接「同意」「合意」「名目」等，表示以……为前提、名义，比「のもとで」书面。\n容易错：「同意のうえで」（征得同意之后）是常见说法，容易让人误选「うえに」。",
+      "en": "Clue: 「同意」 is the premise for giving the new treatment.\nRule: 「のもとに」 usually follows words like 「同意」「合意」「名目」, meaning \"on that premise / in that name\"; it is more formal than 「のもとで」.\nTrap: 「同意のうえで」 (after getting consent) is a common phrase, which makes 「うえに」 tempting."
+    },
+    "wrong": [
+      {
+        "zh": "「のうえに」是“不仅……而且”（累加），“同意之上再进行治疗”说不通。",
+        "en": "「のうえに」 means \"on top of / besides\"; it doesn't fit consent as a premise."
+      },
+      {
+        "zh": "「のかぎり」是“尽……之所能”（力のかぎり），不能接「同意」。",
+        "en": "「のかぎり」 means \"to the limit of\" (力のかぎり); it can't follow 「同意」."
+      },
+      {
+        "zh": "「の かわりに」是“代替……”，“代替同意进行治疗”和征得同意的意思相反。",
+        "en": "「のかわりに」 means 'instead of'; treatment 'instead of consent' is the opposite."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l67-029",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#9"
+    ],
+    "difficulty": 1,
+    "stem": "新しい監督の（　）、チームは見違えるほど強くなった。",
+    "options": [
+      "せいで",
+      "かわりに",
+      "もとで",
+      "とおりに"
+    ],
+    "answer": 2,
+    "full": "新しい監督のもとで、チームは見違えるほど強くなった。",
+    "tr": {
+      "zh": "在新教练的带领下，球队强得判若两队。",
+      "en": "Under the new coach, the team became unrecognisably strong."
+    },
+    "why": {
+      "zh": "线索：「新しい監督」是人，后面是球队在他带领下发生的变化「強くなった」。\n规则：「人＋のもとで」＝在某人的领导、指导下，后面是在这种影响下发生或进行的事。",
+      "en": "Clue: 「新しい監督」 is a person, and what follows is the change in the team under him: 「強くなった」.\nRule: 「person ＋ のもとで」 = under someone's leadership or guidance; what follows happens under that influence."
+    },
+    "wrong": [
+      {
+        "zh": "「せいで」用于坏结果的原因，“球队变强了”是好结果。",
+        "en": "「せいで」 blames a bad result; getting much stronger is good."
+      },
+      {
+        "zh": "「の かわりに」是“代替……”，“代替新教练，球队变强”说不通。",
+        "en": "「のかわりに」 means 'instead of'; 'instead of the new coach' makes no sense."
+      },
+      null,
+      {
+        "zh": "「のとおりに」是“按照……那样”，要接「指示」「計画」等，不能直接接人。",
+        "en": "「のとおりに」 means \"just as\" and needs 「指示」「計画」 etc., not a person."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-030",
+    "type": "narabe",
+    "refs": [
+      "lesson67#9"
+    ],
+    "difficulty": 2,
+    "stem": "大学院では、田中教授の [_] [_] [★] [_] 。",
+    "options": [
+      "続けた",
+      "もとで",
+      "指導の",
+      "研究を"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "大学院では、田中教授の指導のもとで研究を続けた。",
+    "tr": {
+      "zh": "在研究生院，我在田中教授的指导下继续做研究。",
+      "en": "In graduate school, I carried on my research under Professor Tanaka's guidance."
+    },
+    "why": {
+      "zh": "线索：「もとで」前面要「名词＋の」，选项中「指導の」正好接上，组成「〜の指導のもとで」。\n怎么排：「田中教授の」修饰「指導」，「指導の＋もとで」先连好；后面是在这种指导下做的事：「研究を＋続けた」，动词「続けた」放在句尾。顺序：指導の → もとで → 研究を → 続けた，★ 是「研究を」。\n容易错：把「研究を」放在「もとで」前面。「指導の」的「の」后面要接「もとで」，中间不能插别的词。",
+      "en": "Clue: 「もとで」 needs 「noun ＋ の」 before it, and 「指導の」 fits, giving 「〜の指導のもとで」.\nOrder: 「田中教授の」 modifies 「指導」, so join 「指導の ＋ もとで」 first; then what was done under that guidance: 「研究を ＋ 続けた」, with the verb last: 指導の → もとで → 研究を → 続けた. The ★ is 「研究を」.\nTrap: Putting 「研究を」 before 「もとで」. The 「の」 of 「指導の」 must be followed by 「もとで」, with nothing in between."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l67-031",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#6"
+    ],
+    "difficulty": 2,
+    "stem": "この店のランチは、客の希望（　）ご飯の量を無料で増やしたり減らしたりできるので、幅広い年齢層に人気がある。",
+    "options": [
+      "を中心に",
+      "に応じて",
+      "をめぐって",
+      "のもとで"
+    ],
+    "answer": 1,
+    "full": "この店のランチは、客の希望に応じてご飯の量を無料で増やしたり減らしたりできるので、幅広い年齢層に人気がある。",
+    "tr": {
+      "zh": "这家店的午餐可以根据客人的要求免费增减米饭的量，所以受到各个年龄层的欢迎。",
+      "en": "At this restaurant the amount of rice at lunch can be increased or reduced free of charge according to the customer's wishes, so it is popular with a wide range of ages."
+    },
+    "why": {
+      "zh": "线索：后面是「増やしたり減らしたりできる」，做法随「客の希望」而变。\n规则：「名词＋に応じて」＝根据……（的不同而相应地改变做法），前面常是「希望」「予算」「能力」等会有差别的词。\n容易错：别被后面的「人気がある」带过去，空格连着的是「増やしたり減らしたり」。",
+      "en": "Clue: What follows is 「増やしたり減らしたりできる」: what is done changes with 「客の希望」.\nRule: noun ＋ 「に応じて」 = in accordance with, adjusting to…; it follows words that vary, such as 「希望」「予算」「能力」.\nTrap: Don't be drawn by 「人気がある」 later on; the blank leads into 「増やしたり減らしたり」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜を中心に」是“以……为中心”，表示重点所在，接不上「増やしたり減らしたり」。",
+        "en": "「〜を中心に」 (centred on) marks a focus and can't lead into 「増やしたり減らしたり」."
+      },
+      null,
+      {
+        "zh": "「〜をめぐって」是“围绕……（争论）”，后面接议论、对立；这里后面是增减饭量，不是争论。",
+        "en": "「〜をめぐって」 (over) is followed by debate or conflict; what follows here is adjusting the rice, not a dispute."
+      },
+      {
+        "zh": "「〜のもとで」是“在……（的指导、条件）之下”，前面接「先生」「指導」「法律」等，不接「客の希望」。",
+        "en": "「〜のもとで」 (under) follows words like 「先生」「指導」「法律」, not 「客の希望」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l67-032",
+    "type": "bunpou",
+    "refs": [
+      "lesson67#7"
+    ],
+    "difficulty": 2,
+    "stem": "A「この報告書、誰が書いたんでしょうか。」\nB「この丁寧な字や表の作り方（　）、たぶん経理の鈴木さんでしょう。」",
+    "options": [
+      "からすると",
+      "にしたら",
+      "としては",
+      "を問わず"
+    ],
+    "answer": 0,
+    "full": "A「この報告書、誰が書いたんでしょうか。」\nB「この丁寧な字や表の作り方からすると、たぶん経理の鈴木さんでしょう。」",
+    "tr": {
+      "zh": "A：“这份报告是谁写的呢？”\nB：“从这工整的字和表格的做法来看，大概是会计部的铃木吧。”",
+      "en": "A: \"Who could have written this report?\"\nB: \"Judging from the neat handwriting and the way the tables are laid out, it's probably Suzuki in accounting.\""
+    },
+    "why": {
+      "zh": "线索：空格前是看得到的线索（丁寧な字・表の作り方），后面是推测「たぶん…でしょう」。\n规则：「名词＋からすると」＝从……来判断，前面是判断的依据，后面接推测。",
+      "en": "Clue: Before the blank are visible signs (「丁寧な字」「表の作り方」), and after it a guess, 「たぶん…でしょう」.\nRule: noun ＋ 「からすると」 = judging from…; the ground for the judgement comes before, the guess after."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「〜にしたら」是“站在……的立场”，前面只接人，「字」「作り方」不是人。",
+        "en": "「〜にしたら」 (from …'s point of view) takes a person; 「字」 and 「作り方」 aren't people."
+      },
+      {
+        "zh": "「〜としては」是“作为……（的身份、立场）”，不表示判断的依据。",
+        "en": "「〜としては」 (as, in the capacity of) gives a role or standpoint, not grounds for a judgement."
+      },
+      {
+        "zh": "「〜を問わず」是“不论……”，前面接「年齢」「男女」等有多种情况的词，后面也不接推测。",
+        "en": "「〜を問わず」 (regardless of) follows words like 「年齢」「男女」 and isn't followed by a guess."
+      }
+    ]
+  }
+]

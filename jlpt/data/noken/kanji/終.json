@@ -1,0 +1,49 @@
+{
+  "character": "終",
+  "level": "n5",
+  "meanings": {
+    "es": ["terminar"],
+    "en": ["to finish"]
+  },
+  "onyomi": ["シュウ"],
+  "kunyomi": ["お.わる"],
+  "strokes": 11,
+  "examples": [
+    {
+      "word": "終[お]わる",
+      "meaning": {
+        "es": "terminar",
+        "en": "to finish"
+      }
+    },
+    {
+      "word": "始終[しじゅう]",
+      "meaning": {
+        "es": "de principio a fin",
+        "en": "from start to finish"
+      }
+    },
+    {
+      "word": "終了[しゅうりょう]",
+      "meaning": {
+        "es": "finalización",
+        "en": "completion"
+      }
+    },
+    {
+      "word": "終点[しゅうてん]",
+      "meaning": {
+        "es": "final de trayecto",
+        "en": "last stop, terminus"
+      }
+    },
+    {
+      "word": "終結[しゅうけつ]",
+      "meaning": {
+        "es": "conclusión",
+        "en": "conclusion"
+      }
+    }
+  ],
+  "similar": ["冬"]
+}

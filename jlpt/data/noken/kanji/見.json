@@ -1,0 +1,64 @@
+{
+  "character": "見",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["ver", "mirar"],
+    "en": ["to see", "to look at"]
+  },
+  "onyomi": ["ケン"],
+  "kunyomi": ["み.る"],
+  "strokes": 7,
+  "examples": [
+    {
+      "word": "見[み]ます",
+      "meaning": {
+        "es": "ver",
+        "en": "to see"
+      }
+    },
+    {
+      "word": "見学[けんがく]",
+      "meaning": {
+        "es": "visita de estudio",
+        "en": "study visit"
+      }
+    },
+    {
+      "word": "花見[はなみ]",
+      "meaning": {
+        "es": "ver los cerezos",
+        "en": "to view the cherry blossom"
+      }
+    },
+    {
+      "word": "見[み]る",
+      "meaning": {
+        "es": "ver, mirar",
+        "en": "to see, to watch"
+      }
+    },
+    {
+      "word": "見本[みほん]",
+      "meaning": {
+        "es": "muestra",
+        "en": "sample"
+      }
+    },
+    {
+      "word": "意見[いけん]",
+      "meaning": {
+        "es": "opinión",
+        "en": "opinion"
+      }
+    },
+    {
+      "word": "発見[はっけん]",
+      "meaning": {
+        "es": "descubrimiento",
+        "en": "discovery"
+      }
+    }
+  ],
+  "similar": ["目", "買"]
+}

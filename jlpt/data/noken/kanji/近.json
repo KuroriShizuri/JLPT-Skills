@@ -1,0 +1,48 @@
+{
+  "character": "近",
+  "level": "n5",
+  "meanings": {
+    "es": ["cerca", "reciente"],
+    "en": ["near", "recent"]
+  },
+  "onyomi": ["キン"],
+  "kunyomi": ["ちか.い"],
+  "strokes": 7,
+  "examples": [
+    {
+      "word": "近[ちか]い",
+      "meaning": {
+        "es": "cerca",
+        "en": "near"
+      }
+    },
+    {
+      "word": "近頃[ちかごろ]",
+      "meaning": {
+        "es": "últimamente",
+        "en": "lately"
+      }
+    },
+    {
+      "word": "近道[ちかみち]",
+      "meaning": {
+        "es": "atajo",
+        "en": "shortcut"
+      }
+    },
+    {
+      "word": "近所[きんじょ]",
+      "meaning": {
+        "es": "vecindario",
+        "en": "neighbourhood"
+      }
+    },
+    {
+      "word": "近眼[きんがん]",
+      "meaning": {
+        "es": "miopía",
+        "en": "short-sightedness"
+      }
+    }
+  ]
+}

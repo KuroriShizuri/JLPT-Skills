@@ -1,0 +1,942 @@
+[
+  {
+    "id": "n3-l54-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#1"
+    ],
+    "difficulty": 1,
+    "stem": "A「この漢字の読み方が分からないんだけど。」\nB「辞書で調べ（　）よ。すぐ分かるから。」",
+    "options": [
+      "たらいい",
+      "たばかりだ",
+      "たことがある",
+      "たところだ"
+    ],
+    "answer": 0,
+    "full": "A「この漢字の読み方が分からないんだけど。」  B「辞書で調べたらいいよ。すぐ分かるから。」",
+    "tr": {
+      "zh": "A：这个汉字我不知道怎么读。 B：查一下字典就好了，马上就知道。",
+      "en": "A: I don't know how to read this kanji. B: Just look it up in a dictionary — you'll find out right away."
+    },
+    "why": {
+      "zh": "线索：A说不知道读法，是在求助；B后面接「すぐ分かるから」说理由，空格里应该是给对方的建议。\n规则：动词た形（「調べた」「休んだ」）＋「らいい」＝“做……就好了”，用来给对方具体、温和的建议，句尾常加「よ」。\n容易错：四个选项都以「た」开头，接法一样，只能靠意思区分。",
+      "en": "Clue: A says they can't read the kanji — a request for help — and B adds a reason, 「すぐ分かるから」: the blank is advice.\nRule: た-form (「調べた」, 「休んだ」) ＋ 「らいい」 = \"you could just…\", gentle, concrete advice, often with 「よ」 at the end.\nTrap: All four options start with 「た」 and attach the same way, so only meaning decides."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「調べたばかりだ」是“刚查过”，和对方“不知道读法”、后面“马上就知道”都接不上。",
+        "en": "「調べたばかりだ」 (\"just looked it up\") doesn't answer A or lead to \"you'll find out right away\"."
+      },
+      {
+        "zh": "「調べたことがある」是“查过（经验）”，不是建议，和「すぐ分かるから」接不上。",
+        "en": "「調べたことがある」 states past experience, not advice."
+      },
+      {
+        "zh": "「調べたところだ」是“刚刚查完”，说的是自己的动作，不是给对方的建议。",
+        "en": "「調べたところだ」 reports B's own action; it isn't advice."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#1"
+    ],
+    "difficulty": 1,
+    "stem": "明日はいよいよ大事な試合だね。いい天気になる（　）ね。",
+    "options": [
+      "といい",
+      "ばよかった",
+      "たらよかった",
+      "てごらん"
+    ],
+    "answer": 0,
+    "full": "明日はいよいよ大事な試合だね。いい天気になるといいね。",
+    "tr": {
+      "zh": "明天终于是重要的比赛了。要是天气好就好了。",
+      "en": "Tomorrow's the big game at last. Let's hope the weather's good."
+    },
+    "why": {
+      "zh": "线索：「明日は」说的是将来，句尾「ね」是在和对方一起期待；空格前是辞书形「なる」。\n规则：辞书形（「なる」「受かる」）＋「といい」＝“要是……就好了”，表示对将来的愿望或祝福，常说「〜といいね」。",
+      "en": "Clue: 「明日は」 points to the future, and 「ね」 shares a hope with the listener; before the blank is the dictionary form 「なる」.\nRule: dictionary form (「なる」, 「受かる」) ＋ 「といい」 = \"I hope…\", a wish for the future, often as 「〜といいね」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ばよかった」是对过去的后悔，而且要接ば形（なれば），不能接「なる」。",
+        "en": "「ばよかった」 is regret about the past and needs the ば-form, not 「なる」."
+      },
+      {
+        "zh": "「たらよかった」也是后悔过去的事，要接た形（なったら），不能接「なる」。",
+        "en": "「たらよかった」 also expresses past regret and needs 「なったら」."
+      },
+      {
+        "zh": "「てごらん」要接て形，而且是“试试看”的命令，天气不是能让人去做的动作。",
+        "en": "「てごらん」 needs the て-form, and weather isn't something you tell someone to try."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-003",
+    "type": "narabe",
+    "refs": [
+      "lesson54#1"
+    ],
+    "difficulty": 1,
+    "stem": "A「最近、夜よく眠れないんです。」\nB「寝る前に [_] [_] [★] [_] よ。」",
+    "options": [
+      "いい",
+      "飲んだら",
+      "温かい",
+      "牛乳を"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "A「最近、夜よく眠れないんです。」  B「寝る前に温かい牛乳を飲んだらいいよ。」",
+    "tr": {
+      "zh": "A：最近晚上睡不好。 B：睡前喝点热牛奶就好了。",
+      "en": "A: I haven't been sleeping well lately. B: Try having some warm milk before bed."
+    },
+    "why": {
+      "zh": "线索：A说睡不好，B在给建议；「飲んだら」「いい」合起来是「〜たらいい」，正好接句尾「よ」。\n怎么排：「飲んだら＋いい」放在最后；「温かい」修饰名词「牛乳」，「牛乳を」是「飲む」的宾语，放在动词前。顺序：温かい → 牛乳を → 飲んだら → いい，★ 是「飲んだら」。\n容易错：把「温かい」放在「いい」前面。修饰名词的い形容词要放在名词前：「温かい牛乳」。",
+      "en": "Clue: A can't sleep and B is giving advice; 「飲んだら」 ＋ 「いい」 make 「〜たらいい」, which leads into the final 「よ」.\nOrder: 飲んだら ＋ いい go last; 「温かい」 describes the noun 「牛乳」, and 「牛乳を」 is the object of 「飲む」, so it comes before the verb: 温かい → 牛乳を → 飲んだら → いい. The ★ is 「飲んだら」.\nTrap: Putting 「温かい」 before 「いい」. An i-adjective describing a noun goes in front of it: 「温かい牛乳」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l54-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#2"
+    ],
+    "difficulty": 1,
+    "stem": "A「すみません、駅までどうやって行け（　）ですか。」\nB「この道をまっすぐ行けば、すぐですよ。」",
+    "options": [
+      "ばいい",
+      "ばよかった",
+      "てごらん",
+      "たらよかった"
+    ],
+    "answer": 0,
+    "full": "A「すみません、駅までどうやって行けばいいですか。」  B「この道をまっすぐ行けば、すぐですよ。」",
+    "tr": {
+      "zh": "A：不好意思，去车站该怎么走？ B：沿着这条路一直走就到了。",
+      "en": "A: Excuse me, how do I get to the station? B: Go straight along this road and you're there."
+    },
+    "why": {
+      "zh": "线索：A在问路，疑问词「どうやって」问的是接下来该怎么做；空格前的「行け」是ば形「行けば」的一部分。\n规则：疑问词＋ば形（「行けば」「すれば」）＋「いいですか」＝“该怎么……才好？”，用来请教方法。",
+      "en": "Clue: A is asking the way; the question word 「どうやって」 asks what to do next, and 「行け」 is part of the ば-form 「行けば」.\nRule: question word ＋ ば-form (「行けば」, 「すれば」) ＋ 「いいですか」 = \"how should I…?\", asking for a method."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ばよかった」是对过去的后悔，问路是关于现在要做的事。",
+        "en": "「ばよかった」 is past regret; asking the way is about what to do now."
+      },
+      {
+        "zh": "「てごらん」要接て形（行ってごらん），而且是对晚辈的命令，不能用来问路。",
+        "en": "「てごらん」 needs the て-form and is a command to a junior, not a question."
+      },
+      {
+        "zh": "「たらよかった」要接た形（行ったら），而且也是后悔，不是问路。",
+        "en": "「たらよかった」 needs 「行ったら」 and is also regret."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#2"
+    ],
+    "difficulty": 2,
+    "stem": "宿題が多すぎるなら、今日はできるところまでやれ（　）よ。残りは明日でいいから。",
+    "options": [
+      "ばいい",
+      "ばよかった",
+      "ないことはない",
+      "そうもない"
+    ],
+    "answer": 0,
+    "full": "宿題が多すぎるなら、今日はできるところまでやればいいよ。残りは明日でいいから。",
+    "tr": {
+      "zh": "如果作业太多，今天做到能做的地方就行了。剩下的明天做也可以。",
+      "en": "If there's too much homework, just do what you can today. The rest can wait till tomorrow."
+    },
+    "why": {
+      "zh": "线索：「今日は」「残りは明日でいいから」都在安排接下来的事，句尾「よ」是对别人的建议；空格前的「やれ」是ば形「やれば」的一部分。\n规则：ば形＋「いい」＝“只要做到……就行”，表示满足这个条件就够了，常带“不用做更多”的语气。",
+      "en": "Clue: 「今日は」 and 「残りは明日でいいから」 are both about what to do next, and 「よ」 marks advice; 「やれ」 is part of the ば-form 「やれば」.\nRule: ば-form ＋ 「いい」 = \"it's enough to…\": meeting this condition is all that's needed, often with a \"no need to do more\" feel."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ばよかった」是后悔过去，可这里说的是“今天”和“明天”的安排。",
+        "en": "「ばよかった」 is past regret, but this is about today and tomorrow."
+      },
+      {
+        "zh": "「やれないことはない」是“也不是做不到”的有保留的肯定，不是建议，和后面的“剩下的明天做就行”接不上。",
+        "en": "「やれないことはない」 (\"it's not that you can't\") is a hedged yes, not advice, and doesn't lead into 「残りは明日でいい」."
+      },
+      {
+        "zh": "「やれそうもない」是“看起来做不了”，和“剩下的明天做就行”的建议接不上，也不能加「よ」作建议。",
+        "en": "「やれそうもない」 (\"I can't see managing it\") isn't advice and doesn't fit 「残りは明日でいい」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-006",
+    "type": "narabe",
+    "refs": [
+      "lesson54#2"
+    ],
+    "difficulty": 1,
+    "stem": "A「この書類の書き方がよく分からないんですが…。」\nB「分からないことがあったら、[_] [★] [_] [_] んですよ。」",
+    "options": [
+      "くれれば",
+      "聞いて",
+      "いい",
+      "私に"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "A「この書類の書き方がよく分からないんですが…。」  B「分からないことがあったら、私に聞いてくれればいいんですよ。」",
+    "tr": {
+      "zh": "A：这份文件我不太会填……。 B：有不懂的地方问我就好了。",
+      "en": "A: I'm not sure how to fill in this form… B: If there's anything you don't understand, just ask me."
+    },
+    "why": {
+      "zh": "线索：「くれれば」「いい」合起来是「〜ばいい」（只要……就行）；句尾「んですよ」是在安慰对方、给建议。\n怎么排：「聞いて＋くれれば」是「聞いてくれる」的ば形（你来问的话），后面接「いい」；问的对象「私に」放在「聞いて」前。顺序：私に → 聞いて → くれれば → いい，★ 是「聞いて」。\n容易错：把「私に」插到「聞いて」和「くれれば」中间。「私に」是「聞く」的对象，要放在「聞いて」前；「聞いてくれる」中间不能隔开。",
+      "en": "Clue: 「くれれば」 ＋ 「いい」 make 「〜ばいい」 (all you need to do is…); 「んですよ」 at the end reassures and advises.\nOrder: 聞いて ＋ くれれば is the ば-form of 「聞いてくれる」 (if you ask), followed by 「いい」; the person asked, 「私に」, goes before 「聞いて」: 私に → 聞いて → くれれば → いい. The ★ is 「聞いて」.\nTrap: Slipping 「私に」 between 「聞いて」 and 「くれれば」. 「私に」 is who you ask and goes before 「聞いて」; 「聞いてくれる」 can't be split."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l54-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#3"
+    ],
+    "difficulty": 1,
+    "stem": "試験に落ちてしまった。もっと早くから勉強を始めれ（　）。",
+    "options": [
+      "ばよかった",
+      "ばいい",
+      "たらいい",
+      "といい"
+    ],
+    "answer": 0,
+    "full": "試験に落ちてしまった。もっと早くから勉強を始めればよかった。",
+    "tr": {
+      "zh": "考试没考过。要是早点开始学习就好了。",
+      "en": "I failed the exam. I should have started studying earlier."
+    },
+    "why": {
+      "zh": "线索：「試験に落ちてしまった」是已经发生的坏结果，「もっと早くから」是在回头想当初；空格前的「始めれ」是ば形「始めれば」的一部分。\n规则：ば形（「始めれば」「すれば」）＋「よかった」＝“要是当初……就好了”，表示对过去的后悔。",
+      "en": "Clue: 「試験に落ちてしまった」 is a bad result that has already happened, and 「もっと早くから」 looks back; 「始めれ」 is part of the ば-form 「始めれば」.\nRule: ば-form (「始めれば」, 「すれば」) ＋ 「よかった」 = \"I should have…\", regret about the past."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ばいい」是对现在或将来的建议，考试已经结束，「もっと早くから」也说的是过去。",
+        "en": "「ばいい」 is advice for now or later; the exam is over and 「もっと早くから」 points to the past."
+      },
+      {
+        "zh": "「たらいい」要接た形（始めたら），不能接「始めれ」，而且是建议不是后悔。",
+        "en": "「たらいい」 needs 「始めたら」, not 「始めれ」, and is advice, not regret."
+      },
+      {
+        "zh": "「といい」要接辞书形（始めるといい），不能接「始めれ」，而且是期望不是后悔。",
+        "en": "「といい」 needs 「始めるといい」 and expresses a hope, not regret."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#3"
+    ],
+    "difficulty": 2,
+    "stem": "昨日、彼女にあんなことを言わなけれ（　）。今もまだ怒っている。",
+    "options": [
+      "ばよかった",
+      "ばいい",
+      "ばならない",
+      "ばいけない"
+    ],
+    "answer": 0,
+    "full": "昨日、彼女にあんなことを言わなければよかった。今もまだ怒っている。",
+    "tr": {
+      "zh": "昨天要是没对她说那种话就好了。她到现在还在生气。",
+      "en": "I wish I hadn't said that to her yesterday. She's still angry."
+    },
+    "why": {
+      "zh": "线索：「昨日」说的是过去，「今もまだ怒っている」是说了那句话的后果，说话人在后悔。\n规则：「〜なければよかった」＝“要是没……就好了”，是「ばよかった」的否定说法，后悔做了某事。\n容易错：一看到「なけれ」就选「ばならない」。先看时间和语气：过去的事加后悔，用「よかった」。",
+      "en": "Clue: 「昨日」 is the past, and 「今もまだ怒っている」 is the result of what was said: the speaker regrets it.\nRule: 「〜なければよかった」 = \"I wish I hadn't…\", the negative of 「ばよかった」, regret at having done something.\nTrap: Picking 「ばならない」 on reflex after 「なけれ」. Check time and tone first: a past event plus regret takes 「よかった」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ばいい」是对现在或将来的建议，和「昨日」接不上。",
+        "en": "「ばいい」 is advice for now or later; it clashes with 「昨日」."
+      },
+      {
+        "zh": "「なければならない」是“必须说”，和后悔的语气、和「昨日」都接不上。",
+        "en": "「なければならない」 (\"must say\") clashes with 「昨日」 and with the regret."
+      },
+      {
+        "zh": "「なければいけない」也是“必须说”，和「昨日」以及她还在生气的结果对不上。",
+        "en": "「なければいけない」 (\"must say\") doesn't fit 「昨日」 or her still being angry."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-009",
+    "type": "narabe",
+    "refs": [
+      "lesson54#3"
+    ],
+    "difficulty": 1,
+    "stem": "雨が降ってきた。出かけるときに [_] [_] [_] [★]。",
+    "options": [
+      "持って",
+      "よかった",
+      "傘を",
+      "くれば"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "雨が降ってきた。出かけるときに傘を持ってくればよかった。",
+    "tr": {
+      "zh": "下起雨来了。出门的时候要是带了伞就好了。",
+      "en": "It's started raining. I should have brought an umbrella when I left."
+    },
+    "why": {
+      "zh": "线索：「雨が降ってきた」是已经出现的状况，句子在后悔；「くれば」「よかった」合起来是「〜ばよかった」。\n怎么排：「持って＋くれば」是「持ってくる」（带来）的ば形，后面接「よかった」放句尾；宾语「傘を」放在「持って」前。顺序：傘を → 持って → くれば → よかった，★ 是「よかった」。\n容易错：把「くれば」放在「持って」前面。「持ってくる」是て形在前、「くる」在后，顺序固定。",
+      "en": "Clue: 「雨が降ってきた」 has already happened and the sentence is a regret; 「くれば」 ＋ 「よかった」 make 「〜ばよかった」.\nOrder: 持って ＋ くれば is the ば-form of 「持ってくる」 (to bring), followed by 「よかった」 at the end; the object 「傘を」 goes before 「持って」: 傘を → 持って → くれば → よかった. The ★ is 「よかった」.\nTrap: Putting 「くれば」 before 「持って」. In 「持ってくる」 the て-form comes first and 「くる」 second — the order is fixed."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l54-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#4"
+    ],
+    "difficulty": 1,
+    "stem": "（母親が子どもに）「この問題はそんなに難しくないから、もう一度自分で考えて（　）。」",
+    "options": [
+      "ごらん",
+      "あげる",
+      "しまう",
+      "おく"
+    ],
+    "answer": 0,
+    "full": "（母親が子どもに）「この問題はそんなに難しくないから、もう一度自分で考えてごらん。」",
+    "tr": {
+      "zh": "（妈妈对孩子）这道题没那么难，自己再想想看。",
+      "en": "(A mother to her child) \"This problem isn't that hard. Have another think about it yourself.\""
+    },
+    "why": {
+      "zh": "线索：「（母親が子どもに）」是大人对孩子说话，「もう一度自分で考えて」是在鼓励孩子自己试一试。\n规则：て形（「考えて」「食べて」）＋「ごらん」＝“……试试看”，是温和的命令或劝说，多用于长辈对晚辈、大人对孩子。",
+      "en": "Clue: 「（母親が子どもに）」 — an adult talking to a child — and 「もう一度自分で考えて」 encourages the child to have a go.\nRule: て-form (「考えて」, 「食べて」) ＋ 「ごらん」 = \"try doing…\", a gentle command or nudge, mostly from an older person to a younger one or adult to child."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「考えてあげる」是“我帮你想”，和「自分で」（自己）矛盾。",
+        "en": "「考えてあげる」 (\"I'll think for you\") contradicts 「自分で」."
+      },
+      {
+        "zh": "「考えてしまう」是“不小心想了／想完”，不是对孩子的建议。",
+        "en": "「考えてしまう」 (\"end up thinking\") isn't a suggestion to the child."
+      },
+      {
+        "zh": "「考えておく」是“事先想好”，是说话人自己的打算，不是让孩子做。",
+        "en": "「考えておく」 (\"think in advance\") is the speaker's own plan, not a prompt to the child."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#4"
+    ],
+    "difficulty": 2,
+    "stem": "（部下が部長に）「部長、新しい企画の資料ができましたので、（　）。」",
+    "options": [
+      "ご覧ください",
+      "見てごらん",
+      "見てごらんなさい",
+      "見てみな"
+    ],
+    "answer": 0,
+    "full": "（部下が部長に）「部長、新しい企画の資料ができましたので、ご覧ください。」",
+    "tr": {
+      "zh": "（下属对部长）部长，新企划的资料做好了，请您过目。",
+      "en": "(To a department head) \"The documents for the new project are ready — please have a look.\""
+    },
+    "why": {
+      "zh": "线索：「（部下が部長に）」，下属对上级说话，要用敬语。\n规则：「ご覧ください」是「見てください」的尊敬说法（请您过目），对上级、客人用。「〜てごらん」虽然也有「ごらん」，却是上对下的说法。",
+      "en": "Clue: 「（部下が部長に）」 — a subordinate addressing a manager — so honorific language is needed.\nRule: 「ご覧ください」 is the honorific form of 「見てください」 (please take a look), used to superiors and customers. 「〜てごらん」 contains 「ごらん」 too, but it's said downward."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「見てごらん」是长辈对晚辈的轻松命令，对部长说很失礼。",
+        "en": "「見てごらん」 is a casual command to a junior — rude to a manager."
+      },
+      {
+        "zh": "「ごらんなさい」虽然稍正式，仍是上对下的命令，不能对上级用。",
+        "en": "「ごらんなさい」 is a bit more formal but still a command to a junior."
+      },
+      {
+        "zh": "「見てみな」是非常随便的口语命令，对上级不能用。",
+        "en": "「見てみな」 is very casual and can't be used to a superior."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-012",
+    "type": "narabe",
+    "refs": [
+      "lesson54#4"
+    ],
+    "difficulty": 1,
+    "stem": "（先生が学生に）「この文を [_] [_] [★] [_]。意味が分かるはずだよ。」",
+    "options": [
+      "ごらん",
+      "出して",
+      "読んで",
+      "声に"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "（先生が学生に）「この文を声に出して読んでごらん。意味が分かるはずだよ。」",
+    "tr": {
+      "zh": "（老师对学生）把这句话念出声来试试。应该能明白意思。",
+      "en": "(Teacher to student) \"Try reading this sentence out loud. You should get the meaning.\""
+    },
+    "why": {
+      "zh": "线索：「（先生が学生に）」是上对下；「読んで」「ごらん」合起来是「てごらん」（试试看），放在句尾。\n怎么排：「読んで＋ごらん」连在最后；「声に出して」是固定说法（念出声），用て形说明「読む」的方式，放在它前面。顺序：声に → 出して → 読んで → ごらん，★ 是「読んで」。\n容易错：把「声に出して」放到「読んで」后面。说明方式的「声に出して」要放在动词「読んで」前。",
+      "en": "Clue: 「（先生が学生に）」 is teacher to student; 「読んで」 ＋ 「ごらん」 make 「てごらん」 (try…), which ends the sentence.\nOrder: 読んで ＋ ごらん go last; 「声に出して」 (out loud) is a set phrase in て-form describing how to read, so it comes before 「読む」: 声に → 出して → 読んで → ごらん. The ★ is 「読んで」.\nTrap: Putting 「声に出して」 after 「読んで」. The phrase saying how you read goes before the verb 「読んで」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l54-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#5"
+    ],
+    "difficulty": 1,
+    "stem": "来月のセミナーにインターネットで申し（　）。",
+    "options": [
+      "込んだ",
+      "合った",
+      "出した",
+      "終わった"
+    ],
+    "answer": 0,
+    "full": "来月のセミナーにインターネットで申し込んだ。",
+    "tr": {
+      "zh": "我在网上报名了下个月的研讨会。",
+      "en": "I signed up online for next month's seminar."
+    },
+    "why": {
+      "zh": "线索：「セミナーに」「インターネットで」，说的是在网上参加活动的手续。\n规则：「申し込む」（报名、申请）是一个固定的复合动词，对象用「に」：「セミナーに申し込む」「講座に申し込む」。",
+      "en": "Clue: 「セミナーに」 and 「インターネットで」: the sentence is about signing up for an event online.\nRule: 「申し込む」 (to apply, sign up) is a fixed compound verb, with the event marked by 「に」: 「セミナーに申し込む」, 「講座に申し込む」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「申し合う」是“（大家）商定”，不能说“在网上向研讨会商定”。",
+        "en": "「申し合う」 means to agree among a group; it doesn't take 「セミナーに」."
+      },
+      {
+        "zh": "“提出”是「申し出る」，没有「申し出す」这个词。",
+        "en": "\"To offer\" is 「申し出る」; 「申し出す」 isn't a word."
+      },
+      {
+        "zh": "没有「申し終わる」这种说法，「申す」是谦让语“说”。",
+        "en": "「申し終わる」 isn't used; 「申す」 is humble \"say\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#5"
+    ],
+    "difficulty": 1,
+    "stem": "暑かったので、子どもたちは服を着たままプールの中に飛び（　）。",
+    "options": [
+      "込んだ",
+      "合った",
+      "出した",
+      "続けた"
+    ],
+    "answer": 0,
+    "full": "暑かったので、子どもたちは服を着たままプールの中に飛び込んだ。",
+    "tr": {
+      "zh": "因为太热了，孩子们穿着衣服就跳进了游泳池里。",
+      "en": "It was so hot that the kids jumped into the pool with their clothes on."
+    },
+    "why": {
+      "zh": "线索：「プールの中に」，「中に」表示从外面进到里面。\n规则：ます形去掉「ます」（「飛び」「乗り」）＋「込む」表示进入里面：「飛び込む」（跳进）、「乗り込む」（坐进去）。",
+      "en": "Clue: 「プールの中に」 — 「中に」 marks going from outside to inside.\nRule: ます-form minus 「ます」 (「飛び」, 「乗り」) ＋ 「込む」 means going into something: 「飛び込む」 (jump in), 「乗り込む」 (get in)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「飛び合う」不是常用词，“互相跳”和跳进游泳池的意思不符。",
+        "en": "「飛び合う」 isn't a normal word, and \"jump at each other\" doesn't fit."
+      },
+      {
+        "zh": "「飛び出す」是“跳出去、冲出去”，方向是从里往外，和「プールの中に」相反。",
+        "en": "「飛び出す」 is jumping *out*, the opposite of 「プールの中に」."
+      },
+      {
+        "zh": "「飛び続ける」是“一直飞／跳”，不能和「プールの中に」搭配表示进入。",
+        "en": "「飛び続ける」 (\"keep flying/jumping\") can't express going into the pool."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-015",
+    "type": "narabe",
+    "refs": [
+      "lesson54#5"
+    ],
+    "difficulty": 2,
+    "stem": "引っ越したばかりのころは、新しい町の [_] [_] [_] [★] かかった。",
+    "options": [
+      "時間が",
+      "溶け",
+      "込むまで",
+      "生活に"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "引っ越したばかりのころは、新しい町の生活に溶け込むまで時間がかかった。",
+    "tr": {
+      "zh": "刚搬家的时候，融入新城市的生活花了不少时间。",
+      "en": "When I'd just moved, it took a while to settle into life in the new town."
+    },
+    "why": {
+      "zh": "线索：「溶け」「込むまで」合起来是「溶け込む」（融入）；句尾「かかった」前要「時間が」：「時間がかかる」。\n怎么排：「溶け＋込むまで」先连；融入的对象「生活に」放在前面，「新しい町の」修饰「生活」；「時間が」紧挨「かかった」。顺序：生活に → 溶け → 込むまで → 時間が，★ 是「時間が」。\n容易错：把「時間が」放在「生活に」前面。「新しい町の」后面要直接接名词「生活」。",
+      "en": "Clue: 「溶け」 ＋ 「込むまで」 make 「溶け込む」 (to blend in); 「かかった」 at the end needs 「時間が」: 「時間がかかる」.\nOrder: Join 溶け ＋ 込むまで; what you blend into, 「生活に」, goes before it, with 「新しい町の」 describing 「生活」; 「時間が」 sits right before 「かかった」: 生活に → 溶け → 込むまで → 時間が. The ★ is 「時間が」.\nTrap: Putting 「時間が」 before 「生活に」. 「新しい町の」 must be followed directly by the noun 「生活」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l54-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#6"
+    ],
+    "difficulty": 1,
+    "stem": "夏休みの旅行の行き先は、家族みんなで話し（　）決めた。",
+    "options": [
+      "合って",
+      "出して",
+      "かけて",
+      "始めて"
+    ],
+    "answer": 0,
+    "full": "夏休みの旅行の行き先は、家族みんなで話し合って決めた。",
+    "tr": {
+      "zh": "暑假旅行的目的地是全家人一起商量着决定的。",
+      "en": "We decided where to go for the summer trip by talking it over as a family."
+    },
+    "why": {
+      "zh": "线索：「家族みんなで」是多人一起，后面「決めた」，说的是商量后做决定。\n规则：ます形去掉「ます」＋「合う」＝互相做……：「話し合う」（商量、讨论）、「助け合う」（互相帮助）。「みんなで話し合って決める」是常用说法。",
+      "en": "Clue: 「家族みんなで」 is several people together, and 「決めた」 follows: they talked it over and decided.\nRule: ます-form minus 「ます」 ＋ 「合う」 = do something to each other: 「話し合う」 (discuss), 「助け合う」 (help each other). 「みんなで話し合って決める」 is a common phrase."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「話し出す」是“开始说话”，“开始说就决定了”意思不通。",
+        "en": "「話し出す」 means to start talking; it doesn't explain how they decided."
+      },
+      {
+        "zh": "「話しかける」是“向某人搭话”，要有对象（〜に），和「みんなで決めた」接不上。",
+        "en": "「話しかける」 is speaking *to* someone (〜に); it doesn't fit deciding together."
+      },
+      {
+        "zh": "「話し始める」是“开始说”，开始说话本身不能决定目的地。",
+        "en": "「話し始める」 just means to start talking; that doesn't settle anything."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#6"
+    ],
+    "difficulty": 1,
+    "stem": "地震のような災害のときは、近所の人とお互いに助け（　）ことが大切だ。",
+    "options": [
+      "合う",
+      "込む",
+      "出す",
+      "始める"
+    ],
+    "answer": 0,
+    "full": "地震のような災害のときは、近所の人とお互いに助け合うことが大切だ。",
+    "tr": {
+      "zh": "发生地震之类的灾害时，和邻居互相帮助很重要。",
+      "en": "In a disaster such as an earthquake, it's important for neighbours to help each other."
+    },
+    "why": {
+      "zh": "线索：「お互いに」（互相）和「近所の人と」，说的是双方之间的动作。\n规则：ます形去掉「ます」＋「合う」表示两人或多人互相做，常和「お互いに」一起用：「助け合う」「話し合う」。",
+      "en": "Clue: 「お互いに」 (each other) and 「近所の人と」: an action between both sides.\nRule: ます-form minus 「ます」 ＋ 「合う」 = two or more people doing something to each other, often with 「お互いに」: 「助け合う」, 「話し合う」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "没有「助け込む」这个词。",
+        "en": "「助け込む」 isn't a word."
+      },
+      {
+        "zh": "「助け出す」是“救出（某人）”，要有宾语，和「お互いに」不搭。",
+        "en": "「助け出す」 is rescuing someone (needs an object); it doesn't fit 「お互いに」."
+      },
+      {
+        "zh": "「助け始める」是“开始帮忙”，表达不出「お互いに」要求的“互相”。",
+        "en": "「助け始める」 (\"start helping\") doesn't express the mutual help 「お互いに」 calls for."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-018",
+    "type": "narabe",
+    "refs": [
+      "lesson54#6"
+    ],
+    "difficulty": 2,
+    "stem": "チームのメンバーで [★] [_] [_] [_] 作った。",
+    "options": [
+      "合って",
+      "新しい企画を",
+      "意見を",
+      "出し"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "チームのメンバーで意見を出し合って新しい企画を作った。",
+    "tr": {
+      "zh": "团队成员互相出主意，做出了一个新企划。",
+      "en": "The team members pooled their ideas and came up with a new project."
+    },
+    "why": {
+      "zh": "线索：「出し」「合って」合起来是「出し合う」（互相提出）；句尾「作った」需要宾语，「新しい企画を」正好接它。\n怎么排：「意見を＋出し＋合って」是一块（互相出主意），用て形接下一个动作；「新しい企画を＋作った」放在最后。顺序：意見を → 出し → 合って → 新しい企画を，★ 是「意見を」。\n容易错：把「新しい企画を」放在最前面，变成「新しい企画を出し合って」。大家互相提出的是「意見」，最后做出来的才是「企画」。",
+      "en": "Clue: 「出し」 ＋ 「合って」 make 「出し合う」 (put forward to each other); 「作った」 at the end needs an object, which 「新しい企画を」 supplies.\nOrder: 意見を ＋ 出し ＋ 合って is one block (sharing ideas), linked in て-form to the next action; 新しい企画を ＋ 作った comes last: 意見を → 出し → 合って → 新しい企画を. The ★ is 「意見を」.\nTrap: Starting with 「新しい企画を」, giving 「新しい企画を出し合って」. What the members share is 「意見」; what they end up making is the 「企画」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l54-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#3"
+    ],
+    "difficulty": 2,
+    "stem": "駅に着いたら急に強い雨が降ってきた。朝、母に言われたとおりに、かさを（　）。",
+    "options": [
+      "持ってくればよかった",
+      "持ってきてはいけない",
+      "持ってくることがある",
+      "持ってきたばかりだった"
+    ],
+    "answer": 0,
+    "full": "駅に着いたら急に強い雨が降ってきた。朝、母に言われたとおりに、かさを持ってくればよかった。",
+    "tr": {
+      "zh": "到了车站突然下起大雨来。早上要是照妈妈说的带伞来就好了。",
+      "en": "It suddenly started raining hard when I got to the station. I should have brought an umbrella, as my mother told me to this morning."
+    },
+    "why": {
+      "zh": "线索：现在下雨了，而早上妈妈说过要带伞：自己没带，现在后悔。\n规则：「动词ば形＋よかった」＝要是……就好了，表示对实际上没做的事感到后悔。",
+      "en": "Clue: It is raining now, and the speaker's mother said to take an umbrella this morning: the speaker didn't, and regrets it.\nRule: Verb ば-form + 「よかった」 = \"I should have …\": regret about something one didn't actually do."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「てはいけない」是禁止，“照妈妈说的不许带伞”和下雨的情况不合。",
+        "en": "「てはいけない」 is a prohibition; \"mustn't bring an umbrella, as my mother said\" doesn't fit the rain."
+      },
+      {
+        "zh": "「ことがある」是“有时会……”，说的是平时的情况，不是今天早上这一次的事。",
+        "en": "「ことがある」 means \"sometimes …\", a general habit, not what happened this one morning."
+      },
+      {
+        "zh": "「たばかりだった」是“刚刚……”，表示伞已经带来了，和突然下雨而后悔的情况不合。",
+        "en": "「たばかりだった」 means \"had only just …\", so the umbrella would be there, which doesn't fit being caught in the rain."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「来月京都へ行くんですが、いい所を知りませんか。」\nB「京都なら山田さんが詳しいから、（　）。」",
+    "options": [
+      "聞いてみたものですよ",
+      "聞いてみたばかりですよ",
+      "聞いてみたらいいですよ",
+      "聞いてみればよかったです"
+    ],
+    "answer": 2,
+    "full": "A「来月京都へ行くんですが、いい所を知りませんか。」\nB「京都なら山田さんが詳しいから、聞いてみたらいいですよ。」",
+    "tr": {
+      "zh": "A：“我下个月去京都，你知道什么好地方吗？” B：“京都的话山田很熟悉，问问他就好了。”",
+      "en": "A: \"I'm going to Kyoto next month. Do you know any good places?\" B: \"Yamada knows Kyoto well, so you should ask him.\""
+    },
+    "why": {
+      "zh": "线索：A在征求意见，B说了理由「山田さんが詳しいから」，接下来是给A的建议。\n规则：「动词た形＋らいい」＝……就好了、建议你……，用来向对方提出轻松的建议。",
+      "en": "Clue: A is asking for advice; B gives a reason, 「山田さんが詳しいから」, and then a suggestion for A.\nRule: Verb た-form + 「らいい」 = \"you should … / why not …\": a light suggestion to the listener."
+    },
+    "wrong": [
+      {
+        "zh": "「たものだ」是回忆过去常做的事（“以前常常……”），不是给对方的建议。",
+        "en": "「たものだ」 recalls what one often did in the past (\"used to\"); it isn't advice."
+      },
+      {
+        "zh": "「たばかりだ」是“刚刚……”，说的是已经做过的事，和「詳しいから」后面要接的建议不合。",
+        "en": "「たばかりだ」 means \"have only just …\", something already done; after 「詳しいから」 a suggestion is needed."
+      },
+      null,
+      {
+        "zh": "「ばよかった」是对过去的后悔，旅行是下个月，现在问还来得及。",
+        "en": "「ばよかった」 is regret about the past; the trip is next month, so there is still time to ask."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#7"
+    ],
+    "difficulty": 1,
+    "stem": "難しそうな本だと思ったが、実際に読ん（　）、意外に分かりやすかった。",
+    "options": [
+      "でごらん",
+      "でみたら",
+      "でしまえば",
+      "でみよう"
+    ],
+    "answer": 1,
+    "full": "難しそうな本だと思ったが、実際に読んでみたら、意外に分かりやすかった。",
+    "tr": {
+      "zh": "本以为是本很难的书，实际读了一下，没想到挺好懂的。",
+      "en": "I thought it looked like a difficult book, but when I actually read it, it was surprisingly easy to follow."
+    },
+    "why": {
+      "zh": "线索：前面「〜と思ったが」是预想，后面「意外に分かりやすかった」是实际的发现，过去形。\n规则：动词て形＋「みたら／みると」＋过去形＝试着做了之后才发现……。\n辨析：「〜てごらん」是叫别人“试试看”的命令，不能用来说自己读了以后的发现。",
+      "en": "Clue: 「〜と思ったが」 is what was expected; 「意外に分かりやすかった」 is what was found, in the past.\nRule: Verb te-form + 「みたら／みると」 + past = on actually trying, one found….\nContrast: 「〜てごらん」 tells someone else to try; it can't report what the speaker found."
+    },
+    "wrong": [
+      {
+        "zh": "「てごらん」（本课第4点）是让对方试试的命令，后面不能接自己的发现。",
+        "en": "「てごらん」 (point 4) tells someone to try; it can't be followed by the speaker's own discovery."
+      },
+      null,
+      {
+        "zh": "「てしまえば」是假定“只要……完了的话”，后面不接过去形的发现。",
+        "en": "「てしまえば」 is hypothetical, \"once you've…\", and isn't followed by a past discovery."
+      },
+      {
+        "zh": "「てみよう」是“试试吧”的意志，句子在这里断不开，也接不上过去形。",
+        "en": "「てみよう」 is an intention, \"let's try\"; it can't run on into a past result."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#7"
+    ],
+    "difficulty": 2,
+    "stem": "駅前に新しくできたラーメン屋に行っ（　）、店の前に長い列ができていた。",
+    "options": [
+      "てみると",
+      "てみよう",
+      "てごらん",
+      "てみたい"
+    ],
+    "answer": 0,
+    "full": "駅前に新しくできたラーメン屋に行ってみると、店の前に長い列ができていた。",
+    "tr": {
+      "zh": "去了车站前新开的拉面店一看，店门口排着长队。",
+      "en": "When I went to the new ramen shop by the station, there was a long queue outside."
+    },
+    "why": {
+      "zh": "线索：后句「長い列ができていた」是到了以后看到的情况，过去形。\n规则：动词て形＋「みると」＝去做了一下，发现……；后句是发现的事实，不是自己的意志。\n辨析：「〜てみたい」是愿望，后面应接自己的打算，不接看到的情况。",
+      "en": "Clue: The second half, 「長い列ができていた」, is what the speaker found on arrival, in the past.\nRule: Verb te-form + 「みると」 = on doing it, one found…; the second half is a fact found, not an intention.\nContrast: 「〜てみたい」 is a wish and would lead into a plan, not something seen."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「てみよう」是意志“去试试吧”，后面不能直接接看到的情况。",
+        "en": "「てみよう」 is an intention, \"let's go and see\", and can't run straight into what was seen."
+      },
+      {
+        "zh": "「てごらん」是叫别人去试试，和后面自己看到的情况接不上。",
+        "en": "「てごらん」 tells someone else to try; it doesn't connect to what the speaker saw."
+      },
+      {
+        "zh": "「てみたい」是愿望，不能直接接过去的发现。",
+        "en": "「てみたい」 is a wish and can't lead straight into a past discovery."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-023",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#8"
+    ],
+    "difficulty": 1,
+    "stem": "作文に間違いが多かったので、先生に言われて、最初から書き（　）。",
+    "options": [
+      "込んだ",
+      "合った",
+      "直した",
+      "かけた"
+    ],
+    "answer": 2,
+    "full": "作文に間違いが多かったので、先生に言われて、最初から書き直した。",
+    "tr": {
+      "zh": "作文错误太多，被老师说了以后，从头重写了一遍。",
+      "en": "My essay had a lot of mistakes, so after the teacher told me to, I rewrote it from the beginning."
+    },
+    "why": {
+      "zh": "线索：「間違いが多かったので」「最初から」：因为有错，从头再做。\n规则：动词ます形＋「直す」＝为了改正而重新做一遍：書き直す＝重写。\n辨析：「〜込む」是“写进去、填进去”（書き込む），不表示重写。",
+      "en": "Clue: 「間違いが多かったので」 and 「最初から」: there were mistakes, so start again.\nRule: Verb ます-stem + 「直す」 = do it again to put it right: 書き直す = rewrite.\nContrast: 「〜込む」 means writing something in (書き込む), not rewriting."
+    },
+    "wrong": [
+      {
+        "zh": "「書き込む」（本课第5点）是“写进、填入”，和“错多所以从头”的原因不合。",
+        "en": "「書き込む」 (point 5) means \"write in, fill in\", which doesn't follow from \"lots of mistakes, start over\"."
+      },
+      {
+        "zh": "「〜合う」（本课第6点）是“互相”，一个人写作文不是相互动作。",
+        "en": "「〜合う」 (point 6) means \"mutually\"; writing one's own essay isn't mutual."
+      },
+      null,
+      {
+        "zh": "「書きかけた」（第42课）是“写了一半”，和「最初から」以及老师的要求不合。",
+        "en": "「書きかけた」 (lesson 42) means \"half-wrote\", which doesn't fit 「最初から」 or the teacher's request."
+      }
+    ]
+  },
+  {
+    "id": "n3-l54-024",
+    "type": "bunpou",
+    "refs": [
+      "lesson54#8"
+    ],
+    "difficulty": 2,
+    "stem": "田中はただいま席を外しております。戻りましたら、こちらからお電話をかけ（　）。",
+    "options": [
+      "込みます",
+      "合います",
+      "きります",
+      "直します"
+    ],
+    "answer": 3,
+    "full": "田中はただいま席を外しております。戻りましたら、こちらからお電話をかけ直します。",
+    "tr": {
+      "zh": "田中现在不在座位上。等他回来，我们这边再给您回电话。",
+      "en": "Tanaka is away from his desk at the moment. When he's back, we'll call you back."
+    },
+    "why": {
+      "zh": "线索：对方打来电话，本人不在，「戻りましたら、こちらから」：之后由这边再打一次。\n规则：「かけ直す」＝重新打（电话）、回电话；「〜直す」表示再做一次。\n辨析：「かけきる」不是这个意思，「〜きる」（第45课）表示做到底、做完。",
+      "en": "Clue: The caller can't reach Tanaka, and 「戻りましたら、こちらから」: the office will call again later.\nRule: 「かけ直す」 = call again, call back; 「〜直す」 means doing it once more.\nContrast: 「〜きる」 (lesson 45) means doing something completely; 「かけきる」 isn't \"call back\"."
+    },
+    "wrong": [
+      {
+        "zh": "「〜込む」（本课第5点）是“进入、深入”，「かけ込む」不是回电话。",
+        "en": "「〜込む」 (point 5) means \"into\"; 「かけ込む」 isn't calling back."
+      },
+      {
+        "zh": "「〜合う」（本课第6点）是“互相”，「かけ合う」是交涉的意思，不是回电话。",
+        "en": "「〜合う」 (point 6) means \"mutually\"; 「かけ合う」 means to negotiate, not to call back."
+      },
+      {
+        "zh": "「〜きる」（第45课）是“彻底做完”，不表示再打一次。",
+        "en": "「〜きる」 (lesson 45) means \"do completely\", not \"do again\"."
+      },
+      null
+    ]
+  }
+]

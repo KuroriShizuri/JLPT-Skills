@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "n2-mg-201",
+    "type": "hyouki",
+    "difficulty": 3,
+    "stem": "国は、すべての国民に最低限の生活を<<ほしょう>>しなければならない。",
+    "options": [
+      "保障",
+      "保証",
+      "補償",
+      "保章"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "国家必须保障全体国民的最低生活。",
+      "en": "The state must guarantee every citizen a minimum standard of living."
+    },
+    "why": {
+      "zh": "保护权利、生活不受侵害是「保障」（「社会保障」「生活を保障する」）。",
+      "en": "Safeguarding rights or livelihoods is 「保障」 (「社会保障」, 「生活を保障する」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「保証」是担保品质、身份（「品質を保証する」「保証人」），不用于国家保障生活。",
+        "en": "「保証」 vouches for quality or a person (「品質を保証する」, 「保証人」); not the state securing livelihoods."
+      },
+      {
+        "zh": "「補償」是赔偿损失（「損害を補償する」），这里没有损失。",
+        "en": "「補償」 is compensation for a loss (「損害を補償する」); there's no loss here."
+      },
+      {
+        "zh": "「章」是文章的「章」，「保章」不是词。",
+        "en": "「章」 is 'chapter'; 「保章」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-202",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "提出する前に、レポートの間違いを<<しゅうせい>>した。",
+    "options": [
+      "修正",
+      "習正",
+      "終正",
+      "修生"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "提交之前，我修改了报告里的错误。",
+      "en": "Before handing it in, I corrected the mistakes in my report."
+    },
+    "why": {
+      "zh": "改正错误是「修正」：「修」（修理的修）+「正」（正确的正）。",
+      "en": "Correcting mistakes is 「修正」: 「修」 (repair) + 「正」 (right)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「習」是学习的「習」，「習正」不是词。",
+        "en": "「習」 is 'learn'; 「習正」 isn't a word."
+      },
+      {
+        "zh": "「終」是结束的「終」，「終正」不是词。",
+        "en": "「終」 is 'end'; 「終正」 isn't a word."
+      },
+      {
+        "zh": "「生」是生活、出生的“生”，「修生」不是词。",
+        "en": "「生」 means life or birth; 「修生」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-279",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "「国際連合」は、<<りゃくして>>「国連」と呼ばれる。",
+    "options": [
+      "略して",
+      "絡して",
+      "格して",
+      "路して"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "「国際連合」简称「国連」。",
+      "en": "「国際連合」 (the United Nations) is called 「国連」 for short."
+    },
+    "why": {
+      "zh": "省略、简称是「略す」：「略」是「省略」「略語」的「略」。",
+      "en": "To abbreviate is 「略す」: 「略」 as in 「省略」, 「略語」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「絡」是「連絡」的「絡」，没有「絡す」这个词。",
+        "en": "「絡」 is 'connect' (「連絡」); 「絡す」 isn't a word."
+      },
+      {
+        "zh": "「格」是「資格」的「格」，没有「格す」这个词。",
+        "en": "「格」 is 'status' (「資格」); 「格す」 isn't a word."
+      },
+      {
+        "zh": "「路」是「道路」的「路」，没有「路す」这个词。",
+        "en": "「路」 is 'road' (「道路」); 「路す」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-280",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "昨日の雨で、洗濯物がまだ<<しめって>>いる。",
+    "options": [
+      "湿って",
+      "温って",
+      "混って",
+      "渇って"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "因为昨天下雨，洗的衣服还是潮的。",
+      "en": "Because of yesterday's rain, the laundry is still damp."
+    },
+    "why": {
+      "zh": "潮湿是「湿る」：「湿」是「湿度」的「湿」。",
+      "en": "Being damp is 「湿る」: 「湿」 as in 「湿度」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「温」是「温かい」的「温」，没有「温る」这个词。",
+        "en": "「温」 is 'warm' (「温かい」); 「温る」 isn't a word."
+      },
+      {
+        "zh": "「混」读「まざる」「こむ」（「混ざる」「混む」），不读「しめる」。",
+        "en": "「混」 is まざる or こむ (「混ざる」, 「混む」), not しめる."
+      },
+      {
+        "zh": "「渇」是「渇く（かわく）」的「渇」，意思正好相反。",
+        "en": "「渇」 is the 「渇」 of 「渇く」 (かわく, to be thirsty) — the opposite idea."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-281",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "お気に入りの靴下が<<やぶれて>>、穴が開いてしまった。",
+    "options": [
+      "破れて",
+      "敗れて",
+      "被れて",
+      "波れて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我喜欢的袜子破了，开了个洞。",
+      "en": "My favourite socks have torn and got a hole in them."
+    },
+    "why": {
+      "zh": "布、纸等破掉是「破れる」（「紙が破れる」「服が破れる」）。",
+      "en": "Cloth or paper tearing is 「破れる」 (「紙が破れる」, 「服が破れる」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「敗れる」也读「やぶれる」，但意思是比赛输掉（「決勝で敗れる」），不能用于袜子。",
+        "en": "「敗れる」 is also やぶれる, but it means losing a match (「決勝で敗れる」) — not socks."
+      },
+      {
+        "zh": "「被」读「かぶる」「こうむる」（「被る」），不读「やぶれる」。",
+        "en": "「被」 is かぶる or こうむる (「被る」), not やぶれる."
+      },
+      {
+        "zh": "「波」是波浪的「波」（なみ），没有「波れる」这个词。",
+        "en": "「波」 is 'wave' (なみ); 「波れる」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-282",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "遅くまで遊んでいたら、父に一時間も<<せっきょう>>された。",
+    "options": [
+      "説教",
+      "説孝",
+      "節教",
+      "設教"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "玩到很晚，被爸爸训了足足一个小时。",
+      "en": "I stayed out late and got an hour-long lecture from my father."
+    },
+    "why": {
+      "zh": "训诫、数落是「説教」：「説」（说明的说）+「教」（教育的教）。",
+      "en": "A telling-off is 「説教」: 「説」 (explain) + 「教」 (teach)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「孝」是孝顺的「孝」，和「教」字形相近，「説孝」不是词。",
+        "en": "「孝」 (filial piety) looks like 「教」; 「説孝」 isn't a word."
+      },
+      {
+        "zh": "「節」也读「せつ」（「季節」），但「説教」用的是「説」。",
+        "en": "「節」 is せつ too (「季節」), but 「説教」 uses 「説」."
+      },
+      {
+        "zh": "「設」也读「せつ」（「設備」），「設教」不是词。",
+        "en": "「設」 is せつ too (「設備」); 「設教」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-207",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "最近、環境問題に<<かんしん>>を持つ若者が増えている。",
+    "options": [
+      "関心",
+      "感心",
+      "歓心",
+      "官心"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "最近，关心环境问题的年轻人越来越多。",
+      "en": "More and more young people are taking an interest in environmental issues."
+    },
+    "why": {
+      "zh": "「に関心を持つ」：对……感兴趣、关心。",
+      "en": "「〜に関心を持つ」 is 'take an interest in'."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「感心」是佩服（「感心する」），不和「を持つ」搭配。",
+        "en": "「感心」 is admiration (「感心する」); it doesn't go with 「を持つ」."
+      },
+      {
+        "zh": "「歓心」是欢心（「歓心を買う」讨好），意思不符。",
+        "en": "「歓心」 is favour (「歓心を買う」, curry favour) — wrong meaning."
+      },
+      {
+        "zh": "「官心」不是词。",
+        "en": "「官心」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-283",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "暑かったので、木の下でしばらく<<すずんで>>から帰った。",
+    "options": [
+      "涼んで",
+      "冷んで",
+      "凍んで",
+      "液んで"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "因为太热，在树下乘了会儿凉才回家。",
+      "en": "It was hot, so I cooled off under a tree for a while before going home."
+    },
+    "why": {
+      "zh": "乘凉是「涼む」：「涼」是「涼しい」的「涼」。",
+      "en": "Cooling off in the shade is 「涼む」: 「涼」 as in 「涼しい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「冷」读「ひえる」「さめる」（「冷える」「冷める」），没有「冷む」这个词。",
+        "en": "「冷」 is ひえる or さめる (「冷える」, 「冷める」); 「冷む」 isn't a word."
+      },
+      {
+        "zh": "「凍」读「こおる」（「凍る」），不读「すずむ」。",
+        "en": "「凍」 is こおる (「凍る」), not すずむ."
+      },
+      {
+        "zh": "「液」是液体的「液」，偏旁相同但字不同。",
+        "en": "「液」 is 'liquid' — same water radical, different character."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-209",
+    "type": "hyouki",
+    "difficulty": 3,
+    "stem": "企業は利益を<<ついきゅう>>するだけでなく、社会への責任も果たすべきだ。",
+    "options": [
+      "追求",
+      "追及",
+      "追究",
+      "追救"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "企业不应只追求利益，也应承担社会责任。",
+      "en": "Companies should not just pursue profit but also meet their responsibilities to society."
+    },
+    "why": {
+      "zh": "追求利益、幸福等目标是「追求」。",
+      "en": "Pursuing a goal such as profit or happiness is 「追求」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「追及」是追究责任（「責任を追及する」）。",
+        "en": "「追及」 is pressing someone on responsibility (「責任を追及する」)."
+      },
+      {
+        "zh": "「追究」是探究真理、原因（「原因を追究する」）。",
+        "en": "「追究」 is investigating truth or causes (「原因を追究する」)."
+      },
+      {
+        "zh": "「追救」不是词。",
+        "en": "「追救」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-284",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "大臣が被災地を<<しさつ>>し、住民から話を聞いた。",
+    "options": [
+      "視察",
+      "視祭",
+      "示察",
+      "視擦"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "大臣视察了受灾地区，听取了居民的意见。",
+      "en": "The minister inspected the disaster area and heard from residents."
+    },
+    "why": {
+      "zh": "实地考察是「視察」：「視」（视线的视）+「察」（观察的察）。",
+      "en": "An on-site inspection is 「視察」: 「視」 (look) + 「察」 (observe)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「祭」是祭祀的「祭」，与「察」形近，「視祭」不是词。",
+        "en": "「祭」 (festival) looks like 「察」; 「視祭」 isn't a word."
+      },
+      {
+        "zh": "「示」也读「し」（「指示」），但「視察」用的是「視」。",
+        "en": "「示」 is し too (「指示」), but 「視察」 uses 「視」."
+      },
+      {
+        "zh": "「擦」是摩擦的「擦」，「視擦」不是词。",
+        "en": "「擦」 is 'rub' (「摩擦」); 「視擦」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-285",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "この作家は、長い小説より<<たんぺん>>のほうが評価が高い。",
+    "options": [
+      "短編",
+      "短遍",
+      "短偏",
+      "単編"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这位作家的短篇比长篇小说评价更高。",
+      "en": "This author's short stories are rated more highly than his novels."
+    },
+    "why": {
+      "zh": "篇幅短的作品是「短編」：「編」是「編集」的「編」，反义词是「長編」。",
+      "en": "A short piece is 「短編」: 「編」 as in 「編集」; the opposite is 「長編」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「遍」是「普遍」的「遍」，与「編」形近，「短遍」不是词。",
+        "en": "「遍」 (as in 「普遍」) looks like 「編」; 「短遍」 isn't a word."
+      },
+      {
+        "zh": "「偏」是「偏る」的「偏」，「短偏」不是词。",
+        "en": "「偏」 is 'lean' (「偏る」); 「短偏」 isn't a word."
+      },
+      {
+        "zh": "「単」也读「たん」（「簡単」），但这里的「たん」是短的「短」。",
+        "en": "「単」 is たん too (「簡単」), but this たん is 「短」 (short)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-212",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "スマートフォンは、この十年で急速に<<ふきゅう>>した。",
+    "options": [
+      "普及",
+      "不朽",
+      "普急",
+      "普吸"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "智能手机在这十年里迅速普及。",
+      "en": "Smartphones spread rapidly over the past decade."
+    },
+    "why": {
+      "zh": "广泛推广、普及是「普及」。",
+      "en": "Becoming widespread is 「普及」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「不朽」是不朽（「不朽の名作」），意思不符。",
+        "en": "「不朽」 is immortal (「不朽の名作」) — wrong meaning."
+      },
+      {
+        "zh": "「急」是急忙的“急”，「普急」不是词。",
+        "en": "「急」 means hurry; 「普急」 isn't a word."
+      },
+      {
+        "zh": "「吸」是呼吸的「吸」，「普吸」不是词。",
+        "en": "「吸」 is 'inhale'; 「普吸」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-213",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "大学に入ってからは、親に<<たよらず>>生活している。",
+    "options": [
+      "頼らず",
+      "依らず",
+      "託らず",
+      "任らず"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "上大学以后，我不依靠父母生活。",
+      "en": "Since starting university, I've lived without relying on my parents."
+    },
+    "why": {
+      "zh": "「頼る（たよる）」：依靠。",
+      "en": "「頼る」 (たよる) is 'rely on'."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「依る」读「よる」（依据），不读「たよる」。",
+        "en": "「依る」 is よる (be based on), not たよる."
+      },
+      {
+        "zh": "「託」是「託す（たくす）」（委托）的字，没有「託る」这个写法。",
+        "en": "託 is from 「託す」 (entrust); 「託る」 isn't a spelling."
+      },
+      {
+        "zh": "「任」是「任せる（まかせる）」的字，没有「任る」这个写法。",
+        "en": "任 is from 「任せる」 (leave to); 「任る」 isn't a spelling."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-214",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "来年度は、交通費の予算を<<けずる>>ことになった。",
+    "options": [
+      "削る",
+      "減る",
+      "省る",
+      "欠る"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "明年度决定削减交通费预算。",
+      "en": "We've been told to cut the transport budget next year."
+    },
+    "why": {
+      "zh": "「削る（けずる）」：削、削减。",
+      "en": "「削る」 (けずる) is 'shave, cut back'."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「減る」读「へる」（减少），是自动词，不读「けずる」。",
+        "en": "「減る」 is へる (decrease), not けずる."
+      },
+      {
+        "zh": "「省」的训读是「はぶく」（省く），没有「省る」这个写法。",
+        "en": "省's verb is 「省く」 (はぶく); 「省る」 isn't a spelling."
+      },
+      {
+        "zh": "「欠」的训读是「かける」（欠ける），没有「欠る」这个写法。",
+        "en": "欠's verb is 「欠ける」; 「欠る」 isn't a spelling."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-215",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "患者は、医者に胸の痛みを<<うったえた>>。",
+    "options": [
+      "訴えた",
+      "伝えた",
+      "告えた",
+      "述えた"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "患者向医生诉说胸痛。",
+      "en": "The patient complained to the doctor of chest pain."
+    },
+    "why": {
+      "zh": "「訴える（うったえる）」：诉说、控诉。",
+      "en": "「訴える」 (うったえる) is 'complain of, appeal'."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「伝える」读「つたえる」（传达），不读「うったえる」。",
+        "en": "「伝える」 is つたえる (convey), not うったえる."
+      },
+      {
+        "zh": "「告」的训读是「告げる（つげる）」，没有「告える」。",
+        "en": "告's verb is 「告げる」; 「告える」 isn't a spelling."
+      },
+      {
+        "zh": "「述」的训读是「述べる（のべる）」，没有「述える」。",
+        "en": "述's verb is 「述べる」; 「述える」 isn't a spelling."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-216",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "会議の日程を<<ちょうせい>>して、来週連絡します。",
+    "options": [
+      "調整",
+      "調製",
+      "調正",
+      "朝整"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我调整一下会议日程，下周联系您。",
+      "en": "I'll sort out the meeting schedule and get back to you next week."
+    },
+    "why": {
+      "zh": "协调日程、意见是「調整」。",
+      "en": "Coordinating a schedule or views is 「調整」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「調製」是调制（药、食品等），不用于日程。",
+        "en": "「調製」 is preparing (medicine, food); not for schedules."
+      },
+      {
+        "zh": "「調正」不是词。",
+        "en": "「調正」 isn't a word."
+      },
+      {
+        "zh": "「朝」也读「ちょう」，「朝整」不是词。",
+        "en": "朝 is also read ちょう (morning), but 「朝整」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-286",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "このパンは焼きたてで、とても<<やわらかい>>。",
+    "options": [
+      "柔らかい",
+      "条らかい",
+      "矛らかい",
+      "案らかい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这面包刚烤好，非常松软。",
+      "en": "This bread is fresh from the oven and very soft."
+    },
+    "why": {
+      "zh": "柔软是「柔らかい」：「柔」是「柔道」的「柔」。（「軟らかい」也读やわらかい，多用于土、米饭等。）",
+      "en": "Soft is 「柔らかい」: 「柔」 as in 「柔道」. (「軟らかい」 is also やわらかい, used mostly for soil, rice and the like.)"
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「条」是「条件」的「条」，与「柔」形近，不读「やわら」。",
+        "en": "「条」 (as in 「条件」) looks like 「柔」 but isn't read やわら."
+      },
+      {
+        "zh": "「矛」是「矛盾」的「矛」，只是「柔」的上半部分。",
+        "en": "「矛」 (as in 「矛盾」) is only the top half of 「柔」."
+      },
+      {
+        "zh": "「案」是「案内」的「案」，下面同样是「木」，但不是这个字。",
+        "en": "「案」 (as in 「案内」) also has 木 at the bottom, but it's a different character."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-218",
+    "type": "hyouki",
+    "refs": [
+      "lesson65#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "会社は職場の環境を<<かいぜん>>するため、意見を集めている。",
+    "options": [
+      "改善",
+      "改繕",
+      "改全",
+      "解善"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "公司为了改善职场环境，正在收集意见。",
+      "en": "The company is gathering opinions to improve the workplace."
+    },
+    "why": {
+      "zh": "改善是「改善」：「改」+「善」（善良的善）。",
+      "en": "Improvement is 「改善」: 「改」 + 「善」 (good)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「繕」是修缮（「修繕」）的字，多了糸字旁。",
+        "en": "「繕」 is from 「修繕」 (repair) — it has the thread radical."
+      },
+      {
+        "zh": "「全」也读「ぜん」，但没有「改全」这个词。",
+        "en": "全 is also ぜん, but 「改全」 isn't a word."
+      },
+      {
+        "zh": "「解」是解决的「解」，「解善」不是词。",
+        "en": "「解」 is 'solve'; 「解善」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-219",
+    "type": "hyouki",
+    "refs": [
+      "lesson66#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "この業界は<<きょうそう>>が激しい。",
+    "options": [
+      "競争",
+      "競走",
+      "協争",
+      "共争"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这个行业竞争激烈。",
+      "en": "Competition in this industry is fierce."
+    },
+    "why": {
+      "zh": "企业、人之间的竞争是「競争」。",
+      "en": "Rivalry between companies or people is 「競争」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「競走」是赛跑（「100メートル競走」）。",
+        "en": "「競走」 is a race (「100メートル競走」)."
+      },
+      {
+        "zh": "「協」也读「きょう」（協力），但没有「協争」这个词。",
+        "en": "協 is also きょう (協力), but 「協争」 isn't a word."
+      },
+      {
+        "zh": "「共」也读「きょう」（共通），但没有「共争」这个词。",
+        "en": "共 is also きょう (共通), but 「共争」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-220",
+    "type": "hyouki",
+    "refs": [
+      "lesson67#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "その案については、次の会議で<<けんとう>>します。",
+    "options": [
+      "検討",
+      "健闘",
+      "見当",
+      "検当"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "关于那个方案，下次会议再研究。",
+      "en": "We'll consider that proposal at the next meeting."
+    },
+    "why": {
+      "zh": "仔细研究、讨论是「検討」。",
+      "en": "Considering something carefully is 「検討」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「健闘」是奋战（「健闘を祈る」），意思不符。",
+        "en": "「健闘」 is putting up a good fight (「健闘を祈る」) — wrong meaning."
+      },
+      {
+        "zh": "「見当」是估计、头绪（「見当がつく」），不用「〜について見当する」。",
+        "en": "「見当」 is a rough guess (「見当がつく」); not 「〜について見当する」."
+      },
+      {
+        "zh": "「当」也读「とう」，但没有「検当」这个词；\"估计\"是「見当」。",
+        "en": "当 is also とう, but 「検当」 isn't a word (a guess is 「見当」)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-221",
+    "type": "hyouki",
+    "refs": [
+      "lesson67#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "わが社は、新しい方法を<<さいよう>>することにした。",
+    "options": [
+      "採用",
+      "再用",
+      "採要",
+      "菜用"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我们公司决定采用新方法。",
+      "en": "Our company decided to adopt the new method."
+    },
+    "why": {
+      "zh": "采用是「採用」：提手旁的「採」+「用」。",
+      "en": "Adopting is 「採用」: 「採」 with the hand radical + 「用」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「再」也读「さい」，但没有「再用」这个词（重复使用是「再利用」）。",
+        "en": "再 is also さい, but 「再用」 isn't a word (reuse is 「再利用」)."
+      },
+      {
+        "zh": "「要」也读「よう」，但没有「採要」这个词。",
+        "en": "要 is also よう, but 「採要」 isn't a word."
+      },
+      {
+        "zh": "「菜」也读「さい」（野菜），但没有「菜用」这个词。",
+        "en": "菜 is also さい (野菜), but 「菜用」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-222",
+    "type": "hyouki",
+    "refs": [
+      "lesson69#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "部屋を借りるときは、<<けいやく>>書をよく読んだほうがいい。",
+    "options": [
+      "契約",
+      "経約",
+      "計約",
+      "契役"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "租房时最好仔细阅读合同。",
+      "en": "When you rent a room, read the contract carefully."
+    },
+    "why": {
+      "zh": "合同是「契約」：「契」+ 糸字旁的「約」。",
+      "en": "A contract is 「契約」: 「契」 + 「約」 with the thread radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「経」也读「けい」（経験），但没有「経約」这个词。",
+        "en": "経 is also けい (経験), but 「経約」 isn't a word."
+      },
+      {
+        "zh": "「計」也读「けい」（計画），但没有「計約」这个词。",
+        "en": "計 is also けい (計画), but 「計約」 isn't a word."
+      },
+      {
+        "zh": "「役」也读「やく」（役所），但没有「契役」这个词。",
+        "en": "役 is also やく (役所), but 「契役」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-223",
+    "type": "hyouki",
+    "refs": [
+      "lesson69#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "社員は会社の<<ほうしん>>に従って行動する。",
+    "options": [
+      "方針",
+      "方心",
+      "放針",
+      "方信"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "员工按照公司的方针行动。",
+      "en": "Employees act in line with company policy."
+    },
+    "why": {
+      "zh": "方针是「方針」：「方」+「針」（针）。",
+      "en": "A policy is 「方針」: 「方」 + 「針」 (needle)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「心」也读「しん」，但没有「方心」这个词。",
+        "en": "心 is also しん, but 「方心」 isn't a word."
+      },
+      {
+        "zh": "「放」也读「ほう」（放送），但方针的「ほう」是「方」（方向）。",
+        "en": "放 is also ほう (放送), but the ほう of a policy is 方 (方向)."
+      },
+      {
+        "zh": "「信」也读「しん」（信用），但没有「方信」这个词。",
+        "en": "信 is also しん (信用), but 「方信」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-224",
+    "type": "hyouki",
+    "refs": [
+      "lesson70#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "手を洗って、かぜを<<よぼう>>しましょう。",
+    "options": [
+      "予防",
+      "予妨",
+      "余防",
+      "予坊"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "洗手预防感冒吧。",
+      "en": "Wash your hands to prevent colds."
+    },
+    "why": {
+      "zh": "预防是「予防」：「予」+ 阝旁的「防」。",
+      "en": "Prevention is 「予防」: 「予」 + 「防」 with the 阝 radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「妨」是妨碍的「妨」，女字旁。",
+        "en": "「妨」 is 'hinder', with the woman radical."
+      },
+      {
+        "zh": "「余」是剩余的「余」，「余防」不是词。",
+        "en": "「余」 is 'surplus'; 「余防」 isn't a word."
+      },
+      {
+        "zh": "「坊」是土字旁的「坊」（「坊や」）。",
+        "en": "「坊」 has the earth radical (as in 「坊や」)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-225",
+    "type": "hyouki",
+    "refs": [
+      "lesson70#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "今日は歯医者で虫歯の<<ちりょう>>を受けた。",
+    "options": [
+      "治療",
+      "治料",
+      "知療",
+      "治量"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "今天在牙科治疗了蛀牙。",
+      "en": "Today I had a cavity treated at the dentist."
+    },
+    "why": {
+      "zh": "治疗是「治療」：病字旁的「療」。",
+      "en": "Treatment is 「治療」; 「療」 has the sickness radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「料」也读「りょう」（料金），但没有「治料」这个词。",
+        "en": "料 is also りょう (料金), but 「治料」 isn't a word."
+      },
+      {
+        "zh": "「知」也读「ち」（知識），但治疗的「ち」是「治」。",
+        "en": "知 is also ち (知識), but the ち of treatment is 治."
+      },
+      {
+        "zh": "「量」也读「りょう」（分量），但没有「治量」这个词。",
+        "en": "量 is also りょう (分量), but 「治量」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-226",
+    "type": "hyouki",
+    "refs": [
+      "lesson70#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "地震に<<そなえて>>、水と食料を買っておいた。",
+    "options": [
+      "備えて",
+      "供えて",
+      "揃えて",
+      "構えて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "为防备地震，我事先买好了水和食物。",
+      "en": "I've stocked up on water and food in case of an earthquake."
+    },
+    "why": {
+      "zh": "「〜に備える」：为……做准备、防备。",
+      "en": "「〜に備える」 is 'prepare for'."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「供える」也读「そなえる」，但意思是供奉（「お墓に花を供える」）。",
+        "en": "「供える」 is also そなえる, but means 'offer' (「お墓に花を供える」)."
+      },
+      {
+        "zh": "「揃える」读「そろえる」（备齐、使一致），不读「そなえる」。",
+        "en": "「揃える」 is そろえる (gather, match), not そなえる."
+      },
+      {
+        "zh": "「構える」读「かまえる」（摆好架势），不读「そなえる」。",
+        "en": "「構える」 is かまえる (take a stance), not そなえる."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-227",
+    "type": "hyouki",
+    "refs": [
+      "lesson69#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "姉は将来の進路について<<なやんで>>いる。",
+    "options": [
+      "悩んで",
+      "苦んで",
+      "悔んで",
+      "憎んで"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "姐姐在为将来的出路烦恼。",
+      "en": "My sister is agonising over what to do in the future."
+    },
+    "why": {
+      "zh": "「悩む（なやむ）」：烦恼，竖心旁。",
+      "en": "「悩む」 (なやむ) is 'worry', with the heart radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「苦」的训读是「苦しむ（くるしむ）」，没有「苦む」这个写法。",
+        "en": "苦's verb is 「苦しむ」; 「苦んで」 isn't a spelling."
+      },
+      {
+        "zh": "「悔」是「悔やむ」（后悔）的字，送假名不同。",
+        "en": "「悔」 is from 「悔やむ」 (regret); the okurigana differs."
+      },
+      {
+        "zh": "「憎」是「憎む（にくむ）」（憎恨），读音不同。",
+        "en": "「憎」 is 「憎む」 (にくむ, hate) — a different reading."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-228",
+    "type": "hyouki",
+    "refs": [
+      "lesson71#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "彼の無責任な発言は、多くの人から<<ひなん>>された。",
+    "options": [
+      "非難",
+      "避難",
+      "悲難",
+      "比難"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他不负责任的发言遭到了很多人的指责。",
+      "en": "His irresponsible remarks were criticised by many people."
+    },
+    "why": {
+      "zh": "「人から〜される」和「無責任な発言」提示是指责：「非難」。",
+      "en": "「人から〜された」 and 'irresponsible remarks' point to criticism: 「非難」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「避難」是避难（「小学校に避難する」），不能「被人避难」。",
+        "en": "「避難」 is taking refuge (「小学校に避難する」); people can't 'take refuge' at you."
+      },
+      {
+        "zh": "「悲」是悲伤的「悲」，「悲難」不是词。",
+        "en": "「悲」 is 'sad'; 「悲難」 isn't a word."
+      },
+      {
+        "zh": "「比」也读「ひ」（比較），但没有「比難」这个词。",
+        "en": "比 is also ひ (比較), but 「比難」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-229",
+    "type": "hyouki",
+    "refs": [
+      "lesson64#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "税金を納めるのは国民の<<ぎむ>>だ。",
+    "options": [
+      "義務",
+      "議務",
+      "儀務",
+      "犠務"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "纳税是国民的义务。",
+      "en": "Paying taxes is a citizen's duty."
+    },
+    "why": {
+      "zh": "义务是「義務」：「義」+「務」。",
+      "en": "Duty is 「義務」: 「義」 + 「務」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「議」是会议的「議」，多了言字旁。",
+        "en": "「議」 is 'debate' — it has the speech radical."
+      },
+      {
+        "zh": "「儀」是礼仪的「儀」，多了单人旁。",
+        "en": "「儀」 is 'ceremony' — it has the person radical."
+      },
+      {
+        "zh": "「犠」是牺牲的「犠」，多了牛字旁。",
+        "en": "「犠」 is 'sacrifice' — it has the cow radical."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-230",
+    "type": "hyouki",
+    "refs": [
+      "lesson65#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "毎週金曜日に、仕事の<<じょうきょう>>を部長に報告している。",
+    "options": [
+      "状況",
+      "条況",
+      "常況",
+      "上況"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "每周五我向部长汇报工作情况。",
+      "en": "Every Friday I report on how work is going to the department head."
+    },
+    "why": {
+      "zh": "情况是「状況」：「状」+ 三点水的「況」。",
+      "en": "Situation is 「状況」: 「状」 + 「況」 with the water radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「条」也读「じょう」（条件），但没有「条況」这个词。",
+        "en": "条 is also じょう (条件), but 「条況」 isn't a word."
+      },
+      {
+        "zh": "「常」也读「じょう」（日常），但没有「常況」这个词。",
+        "en": "常 is also じょう (日常), but 「常況」 isn't a word."
+      },
+      {
+        "zh": "「上」也读「じょう」（上下），但没有「上況」这个词。",
+        "en": "上 is also じょう, but 「上況」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-231",
+    "type": "hyouki",
+    "difficulty": 3,
+    "stem": "新しい社長のもとで、会社の経営<<たいせい>>が大きく変わった。",
+    "options": [
+      "体制",
+      "体勢",
+      "大勢",
+      "態制"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "在新社长的领导下，公司的经营体制发生了很大变化。",
+      "en": "Under the new president, the company's management structure changed a great deal."
+    },
+    "why": {
+      "zh": "组织、制度的结构是「体制」（「経営体制」「政治体制」）。",
+      "en": "The structure of an organisation or system is 「体制」 (「経営体制」, 「政治体制」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「体勢」是身体的姿势（「体勢を崩す」），不用于经营。",
+        "en": "「体勢」 is body position (「体勢を崩す」), not a management structure."
+      },
+      {
+        "zh": "「大勢（たいせい）」是大局、大势，不能说「経営大勢」。",
+        "en": "「大勢」 (たいせい) is the general trend; 「経営大勢」 isn't said."
+      },
+      {
+        "zh": "「態制」不是词；「態勢」（准备状态）才是。",
+        "en": "「態制」 isn't a word; 「態勢」 (readiness) is."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-232",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "お正月は毎年、家族で実家に<<きせい>>している。",
+    "options": [
+      "規制",
+      "帰省",
+      "寄生",
+      "帰性"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "每年新年我们全家都回老家。",
+      "en": "Every New Year we go back to my parents' home as a family."
+    },
+    "why": {
+      "zh": "回老家探亲是「帰省」（「お盆に帰省する」）。",
+      "en": "Going back to one's home town to see family is 「帰省」 (「お盆に帰省する」)."
+    },
+    "wrong": [
+      {
+        "zh": "「規制」是限制、管制（「交通規制」）。",
+        "en": "「規制」 is regulation (「交通規制」)."
+      },
+      null,
+      {
+        "zh": "「寄生」是寄生（「寄生虫」）。",
+        "en": "「寄生」 is being a parasite (「寄生虫」)."
+      },
+      {
+        "zh": "「帰性」不是词。",
+        "en": "「帰性」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-233",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "今年の夏は<<いじょう>>な暑さが続いている。",
+    "options": [
+      "以上",
+      "異情",
+      "異常",
+      "移常"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "今年夏天持续异常炎热。",
+      "en": "This summer the heat has been abnormal."
+    },
+    "why": {
+      "zh": "不同寻常是「異常」（「異常気象」）。",
+      "en": "Out of the ordinary is 「異常」 (「異常気象」)."
+    },
+    "wrong": [
+      {
+        "zh": "「以上」是“以上、超过”，不能接「な」修饰名词。",
+        "en": "「以上」 means 'or more, above'; it can't take な before a noun."
+      },
+      {
+        "zh": "「異情」不是词。",
+        "en": "「異情」 isn't a word."
+      },
+      null,
+      {
+        "zh": "「移」是移动的「移」，「移常」不是词。",
+        "en": "「移」 is 'move'; 「移常」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-234",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "他人を傷つけるような<<こうい>>は許されない。",
+    "options": [
+      "好意",
+      "厚意",
+      "行意",
+      "行為"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "伤害他人的行为是不被允许的。",
+      "en": "Acts that hurt other people are not allowed."
+    },
+    "why": {
+      "zh": "“行为、举动”是「行為」。",
+      "en": "An act or deed is 「行為」."
+    },
+    "wrong": [
+      {
+        "zh": "「好意」是好感、善意，不会“伤害他人”。",
+        "en": "「好意」 is goodwill or liking; it doesn't hurt people."
+      },
+      {
+        "zh": "「厚意」是深厚的情意（「ご厚意」），与伤害无关。",
+        "en": "「厚意」 is kindness (「ご厚意」), nothing to do with hurting."
+      },
+      {
+        "zh": "「行意」不是词。",
+        "en": "「行意」 isn't a word."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-235",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "多くの国民が、その政策を<<しじ>>している。",
+    "options": [
+      "指示",
+      "支持",
+      "師事",
+      "支時"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "很多国民支持那项政策。",
+      "en": "Many citizens support that policy."
+    },
+    "why": {
+      "zh": "赞成、拥护是「支持」（「支持率」）。",
+      "en": "Backing or supporting is 「支持」 (「支持率」)."
+    },
+    "wrong": [
+      {
+        "zh": "「指示」是指示、命令，国民不会“指示政策”。",
+        "en": "「指示」 is giving instructions; citizens don't 'instruct' a policy."
+      },
+      null,
+      {
+        "zh": "「師事」是拜某人为师，对象是人，不是政策。",
+        "en": "「師事」 is studying under a teacher — its object is a person."
+      },
+      {
+        "zh": "「支時」不是词。",
+        "en": "「支時」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-236",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "車を買ったので、自動車<<ほけん>>に入った。",
+    "options": [
+      "保健",
+      "保険",
+      "保検",
+      "補険"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "买了车，所以上了汽车保险。",
+      "en": "I bought a car, so I took out car insurance."
+    },
+    "why": {
+      "zh": "“保险”是「保険」（「保険に入る」）。",
+      "en": "Insurance is 「保険」 (「保険に入る」)."
+    },
+    "wrong": [
+      {
+        "zh": "「保健」是保健、卫生（「保健室」），不是保险。",
+        "en": "「保健」 is health care (「保健室」), not insurance."
+      },
+      null,
+      {
+        "zh": "「検」是检查的「検」，「保検」不是词。",
+        "en": "「検」 is 'inspect'; 「保検」 isn't a word."
+      },
+      {
+        "zh": "「補」是补充的「補」，「補険」不是词。",
+        "en": "「補」 is 'supplement'; 「補険」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-237",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "この工場では、一日に千台の車を<<せいさん>>している。",
+    "options": [
+      "精算",
+      "清算",
+      "製算",
+      "生産"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "这家工厂一天生产一千辆汽车。",
+      "en": "This factory makes a thousand cars a day."
+    },
+    "why": {
+      "zh": "制造产品是「生産」（「大量生産」）。",
+      "en": "Making goods is 「生産」 (「大量生産」)."
+    },
+    "wrong": [
+      {
+        "zh": "「精算」是结算费用（「運賃を精算する」）。",
+        "en": "「精算」 is settling a fare or bill (「運賃を精算する」)."
+      },
+      {
+        "zh": "「清算」是清偿债务、了结关系，不是造车。",
+        "en": "「清算」 is clearing debts or ending a relationship, not making cars."
+      },
+      {
+        "zh": "「製算」不是词。",
+        "en": "「製算」 isn't a word."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-238",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "来年、本社を東京から大阪に<<うつす>>予定だ。",
+    "options": [
+      "映す",
+      "移す",
+      "写す",
+      "運す"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "明年计划把总公司从东京迁到大阪。",
+      "en": "Next year the head office is due to move from Tokyo to Osaka."
+    },
+    "why": {
+      "zh": "改变位置是「移す」（「場所を移す」）。",
+      "en": "Moving something to another place is 「移す」 (「場所を移す」)."
+    },
+    "wrong": [
+      {
+        "zh": "「映す」是映照、放映（「鏡に映す」）。",
+        "en": "「映す」 is to reflect or project (「鏡に映す」)."
+      },
+      null,
+      {
+        "zh": "「写す」是抄写、拍照（「ノートを写す」）。",
+        "en": "「写す」 is to copy or photograph (「ノートを写す」)."
+      },
+      {
+        "zh": "「運」读「はこぶ」，没有「運す」这个写法。",
+        "en": "「運」 is はこぶ; 「運す」 isn't a spelling."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-239",
+    "type": "hyouki",
+    "difficulty": 3,
+    "stem": "両国は、話し合いによって問題の解決を<<はかる>>ことにした。",
+    "options": [
+      "諮る",
+      "測る",
+      "図る",
+      "量る"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "两国决定通过对话谋求解决问题。",
+      "en": "The two countries decided to seek a solution through talks."
+    },
+    "why": {
+      "zh": "“谋求、设法实现”是「図る」（「解決を図る」「便宜を図る」）。",
+      "en": "Trying to bring something about is 「図る」 (「解決を図る」, 「便宜を図る」)."
+    },
+    "wrong": [
+      {
+        "zh": "「諮る」是咨询、提交讨论（「会議に諮る」），对象不是“解决”。",
+        "en": "「諮る」 is to refer a matter for discussion (「会議に諮る」), not to seek a solution."
+      },
+      {
+        "zh": "「測る」是测量长度、深度、温度（「体温を測る」）。",
+        "en": "「測る」 is measuring length, depth or temperature (「体温を測る」)."
+      },
+      null,
+      {
+        "zh": "「量る」是称重量、量容积（「重さを量る」）。",
+        "en": "「量る」 is weighing or measuring volume (「重さを量る」)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-240",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "税金は、期限までに<<おさめる>>必要がある。",
+    "options": [
+      "納める",
+      "収める",
+      "治める",
+      "修める"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "税款需要在期限前缴纳。",
+      "en": "Taxes have to be paid by the deadline."
+    },
+    "why": {
+      "zh": "缴纳税金、会费是「納める」（「税金を納める」）。",
+      "en": "Paying taxes or fees is 「納める」 (「税金を納める」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「収める」是收进、取得（「成功を収める」）。",
+        "en": "「収める」 is to obtain or put away (「成功を収める」)."
+      },
+      {
+        "zh": "「治める」是治理（「国を治める」）。",
+        "en": "「治める」 is to govern (「国を治める」)."
+      },
+      {
+        "zh": "「修める」是修习（「学問を修める」）。",
+        "en": "「修める」 is to master a study (「学問を修める」)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-241",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "卒業式で、兄が司会を<<つとめた>>。",
+    "options": [
+      "努めた",
+      "勤めた",
+      "務めた",
+      "勉めた"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "在毕业典礼上，哥哥担任了主持人。",
+      "en": "My brother served as MC at the graduation ceremony."
+    },
+    "why": {
+      "zh": "担任某个角色是「務める」（「司会を務める」「議長を務める」）。",
+      "en": "Filling a role is 「務める」 (「司会を務める」, 「議長を務める」)."
+    },
+    "wrong": [
+      {
+        "zh": "「努める」是努力（「解決に努める」）。",
+        "en": "「努める」 is to strive (「解決に努める」)."
+      },
+      {
+        "zh": "「勤める」是在单位工作（「会社に勤める」）。",
+        "en": "「勤める」 is to work for an employer (「会社に勤める」)."
+      },
+      null,
+      {
+        "zh": "「勉」读「べん」，没有「勉める」这个写法。",
+        "en": "「勉」 is べん; 「勉める」 isn't a standard spelling."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-242",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "混雑を<<さけて>>、朝早く出発した。",
+    "options": [
+      "避けて",
+      "裂けて",
+      "割けて",
+      "壁けて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "为了避开拥挤，一大早就出发了。",
+      "en": "We set off early in the morning to avoid the crowds."
+    },
+    "why": {
+      "zh": "躲开、避免是「避ける」（「混雑を避ける」）。",
+      "en": "Avoiding something is 「避ける」 (「混雑を避ける」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「裂ける」是裂开（「布が裂ける」）。",
+        "en": "「裂ける」 is to tear (「布が裂ける」)."
+      },
+      {
+        "zh": "「割ける」是「割く」（腾出时间）的可能形，不是避开。",
+        "en": "「割ける」 is the potential of 「割く」 (to spare time), not 'avoid'."
+      },
+      {
+        "zh": "「壁」是墙壁的「壁」，「壁ける」不是词。",
+        "en": "「壁」 is 'wall'; 「壁ける」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-243",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "祖父は駅前で、小さな喫茶店を<<いとなんで>>いる。",
+    "options": [
+      "栄んで",
+      "労んで",
+      "営んで",
+      "蛍んで"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "祖父在车站前经营一家小咖啡店。",
+      "en": "My grandfather runs a small café by the station."
+    },
+    "why": {
+      "zh": "经营店铺、生意是「営む」（「店を営む」）。",
+      "en": "Running a shop or business is 「営む」 (「店を営む」)."
+    },
+    "wrong": [
+      {
+        "zh": "「栄」读「さかえる」，没有「栄む」这个写法。",
+        "en": "「栄」 is さかえる; 「栄む」 isn't a spelling."
+      },
+      {
+        "zh": "「労」是劳动的「労」，没有「労む」这个写法。",
+        "en": "「労」 is 'labour'; 「労む」 isn't a spelling."
+      },
+      null,
+      {
+        "zh": "「蛍」是萤火虫的「蛍」，只是字形相似。",
+        "en": "「蛍」 is 'firefly' — it only looks similar."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-244",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "時間がないので、細かい説明は<<はぶいて>>ください。",
+    "options": [
+      "略いて",
+      "除いて",
+      "削いて",
+      "省いて"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "没有时间了，细节的说明请省略。",
+      "en": "We're short of time, so please skip the detailed explanation."
+    },
+    "why": {
+      "zh": "省掉、略去是「省く」（「説明を省く」）。",
+      "en": "Leaving something out is 「省く」 (「説明を省く」)."
+    },
+    "wrong": [
+      {
+        "zh": "「略」读「りゃく」，没有「略く」这个写法（「省略」）。",
+        "en": "「略」 is りゃく; 「略く」 isn't a spelling (「省略」)."
+      },
+      {
+        "zh": "「除く」读「のぞく」（除去），不读「はぶく」。",
+        "en": "「除く」 is のぞく (to remove), not はぶく."
+      },
+      {
+        "zh": "「削」读「けずる」「そぐ」，不读「はぶく」。",
+        "en": "「削」 is けずる or そぐ, not はぶく."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-245",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "洗濯したら、セーターが<<ちぢんで>>しまった。",
+    "options": [
+      "締んで",
+      "宿んで",
+      "編んで",
+      "縮んで"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "一洗，毛衣就缩水了。",
+      "en": "My sweater shrank in the wash."
+    },
+    "why": {
+      "zh": "变小、收缩是「縮む」（「服が縮む」）。",
+      "en": "Shrinking is 「縮む」 (「服が縮む」)."
+    },
+    "wrong": [
+      {
+        "zh": "「締」读「しめる」，不读「ちぢむ」。",
+        "en": "「締」 is しめる; it's never ちぢむ."
+      },
+      {
+        "zh": "「宿」读「やど」，只是右边字形相似。",
+        "en": "「宿」 is やど; it only looks similar."
+      },
+      {
+        "zh": "「編む」读「あむ」（编织），不读「ちぢむ」。",
+        "en": "「編む」 is あむ (to knit), not ちぢむ."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-246",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "この会社では、女性社員が全体の半分以上を<<しめて>>いる。",
+    "options": [
+      "締めて",
+      "閉めて",
+      "絞めて",
+      "占めて"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "这家公司女员工占了一半以上。",
+      "en": "Women make up more than half of this company's staff."
+    },
+    "why": {
+      "zh": "占比例、占位置是「占める」（「半数を占める」）。",
+      "en": "Making up a share is 「占める」 (「半数を占める」)."
+    },
+    "wrong": [
+      {
+        "zh": "「締める」是系紧（「ネクタイを締める」）。",
+        "en": "「締める」 is to tighten (「ネクタイを締める」)."
+      },
+      {
+        "zh": "「閉める」是关（「ドアを閉める」）。",
+        "en": "「閉める」 is to close (「ドアを閉める」)."
+      },
+      {
+        "zh": "「絞める」是勒紧（「首を絞める」）。",
+        "en": "「絞める」 is to strangle (「首を絞める」)."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-247",
+    "rev": 2,
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "納税は国民の<<ぎむ>>の一つだ。",
+    "options": [
+      "義務",
+      "議務",
+      "儀務",
+      "犠務"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "纳税是国民的义务之一。",
+      "en": "Paying taxes is one of a citizen's duties."
+    },
+    "why": {
+      "zh": "「ぎむ」（义务）写作「義務」，对义词是「権利」。「議・儀・犠」都含「義」，要靠意思分。",
+      "en": "ぎむ (duty) is 「義務」, the opposite of 「権利」. 議・儀・犠 all contain 義, so tell them apart by meaning."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「議」是「会議」「議論」的「議」（商议），不写「ぎむ」。",
+        "en": "「議」 is the 議 of 「会議」 (deliberation); it doesn't write ぎむ."
+      },
+      {
+        "zh": "「儀」是「礼儀」「儀式」的「儀」（礼仪），不写「ぎむ」。",
+        "en": "「儀」 is the 儀 of 「礼儀」 (ceremony); it doesn't write ぎむ."
+      },
+      {
+        "zh": "「犠」是「犠牲」的「犠」，不写「ぎむ」。",
+        "en": "「犠」 is the 犠 of 「犠牲」 (sacrifice); it doesn't write ぎむ."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-248",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "その映画は、来月から全国で<<こうかい>>される。",
+    "options": [
+      "後悔",
+      "公開",
+      "航海",
+      "更改"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "那部电影下个月起在全国上映。",
+      "en": "The film opens nationwide next month."
+    },
+    "why": {
+      "zh": "公开、上映是「公開」（「映画が公開される」）。",
+      "en": "Making public or releasing a film is 「公開」 (「映画が公開される」)."
+    },
+    "wrong": [
+      {
+        "zh": "「後悔」是后悔，电影不会“被后悔”。",
+        "en": "「後悔」 is regret; a film isn't 'regretted' into cinemas."
+      },
+      null,
+      {
+        "zh": "「航海」是航海。",
+        "en": "「航海」 is a sea voyage."
+      },
+      {
+        "zh": "「更改」是更改合同等（「契約更改」）。",
+        "en": "「更改」 is renewing a contract (「契約更改」)."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-249",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "この研究には、社会的に大きな<<いぎ>>がある。",
+    "options": [
+      "意義",
+      "異議",
+      "威儀",
+      "意議"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这项研究具有重大的社会意义。",
+      "en": "This research has great social significance."
+    },
+    "why": {
+      "zh": "价值、意义是「意義」（「意義がある」）。",
+      "en": "Significance or value is 「意義」 (「意義がある」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「異議」是不同意见、异议（「異議あり」），不说“社会上很大的异议”。",
+        "en": "「異議」 is an objection (「異議あり」); 'great social objection' isn't meant here."
+      },
+      {
+        "zh": "「威儀」是威严的仪态，与研究价值无关。",
+        "en": "「威儀」 is dignified bearing, unrelated to research value."
+      },
+      {
+        "zh": "「意議」不是词。",
+        "en": "「意議」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-250",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "この問題を解決するのは<<ようい>>ではない。",
+    "options": [
+      "容易",
+      "用意",
+      "要易",
+      "容意"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "解决这个问题并不容易。",
+      "en": "Solving this problem is not easy."
+    },
+    "why": {
+      "zh": "简单、不费力是「容易」。",
+      "en": "Easy is 「容易」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「用意」是准备，「解決するのは用意ではない」说不通。",
+        "en": "「用意」 is preparation; it makes no sense here."
+      },
+      {
+        "zh": "「要易」不是词。",
+        "en": "「要易」 isn't a word."
+      },
+      {
+        "zh": "「容意」不是词。",
+        "en": "「容意」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-251",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "二人は、結婚を<<ぜんてい>>に付き合っている。",
+    "options": [
+      "全提",
+      "前程",
+      "前提",
+      "前定"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "两人以结婚为前提在交往。",
+      "en": "The two of them are going out with marriage in mind."
+    },
+    "why": {
+      "zh": "先决条件是「前提」（「〜を前提に」）。",
+      "en": "A premise or precondition is 「前提」 (「〜を前提に」)."
+    },
+    "wrong": [
+      {
+        "zh": "「全」是“全部”，「全提」不是词。",
+        "en": "「全」 is 'all'; 「全提」 isn't a word."
+      },
+      {
+        "zh": "「程」是过程的「程」；「前程」是少用的“前方路程”，不是“前提”。",
+        "en": "「前程」 is a rare word for \"the road ahead\", not a premise."
+      },
+      null,
+      {
+        "zh": "「前定」不是词。",
+        "en": "「前定」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-252",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "その計画は、資金不足で実現が<<こんなん>>になった。",
+    "options": [
+      "因難",
+      "困難",
+      "困南",
+      "困灘"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "那个计划因资金不足难以实现了。",
+      "en": "Lack of funds made the plan hard to carry out."
+    },
+    "why": {
+      "zh": "困难是「困難」。",
+      "en": "Difficult is 「困難」."
+    },
+    "wrong": [
+      {
+        "zh": "「因」是原因的「因」，和「困」字形相似。",
+        "en": "「因」 is 'cause' — it only looks like 「困」."
+      },
+      null,
+      {
+        "zh": "「南」是南方的「南」，不是「難」。",
+        "en": "「南」 is 'south', not 「難」."
+      },
+      {
+        "zh": "「灘」是海滩的「灘」，不是「難」。",
+        "en": "「灘」 is 'open sea, rapids', not 「難」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-253",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "<<けいき>>が回復して、会社の売り上げも伸びてきた。",
+    "options": [
+      "契機",
+      "計器",
+      "景気",
+      "景期"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "经济景气恢复，公司的销售额也增长了。",
+      "en": "The economy has picked up, and the company's sales are growing too."
+    },
+    "why": {
+      "zh": "经济状况是「景気」（「景気が回復する」）。",
+      "en": "The state of the economy is 「景気」 (「景気が回復する」)."
+    },
+    "wrong": [
+      {
+        "zh": "「契機」是契机，「契機が回復する」说不通。",
+        "en": "「契機」 is a trigger or turning point; it doesn't 'recover'."
+      },
+      {
+        "zh": "「計器」是仪表。",
+        "en": "「計器」 is a meter or gauge."
+      },
+      null,
+      {
+        "zh": "「景期」不是词。",
+        "en": "「景期」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-254",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "トラブルが起きたら、すぐに<<たいしょ>>しなければならない。",
+    "options": [
+      "対所",
+      "対処",
+      "対書",
+      "待処"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "一旦出现问题，必须马上处理。",
+      "en": "If trouble occurs, you have to deal with it right away."
+    },
+    "why": {
+      "zh": "应对、处理是「対処」（「問題に対処する」）。",
+      "en": "Dealing with something is 「対処」 (「問題に対処する」)."
+    },
+    "wrong": [
+      {
+        "zh": "「所」是场所的「所」，「対所」不是词。",
+        "en": "「所」 is 'place'; 「対所」 isn't a word."
+      },
+      null,
+      {
+        "zh": "「書」是书写的「書」，「対書」不是词。",
+        "en": "「書」 is 'write'; 「対書」 isn't a word."
+      },
+      {
+        "zh": "「待」是等待的「待」，「待処」不是词。",
+        "en": "「待」 is 'wait'; 「待処」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-255",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "授業で学んだことを、仕事で<<じっせん>>している。",
+    "options": [
+      "実践",
+      "実戦",
+      "実銭",
+      "実浅"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我在工作中实践课上学到的东西。",
+      "en": "I put what I learned in class into practice at work."
+    },
+    "why": {
+      "zh": "把理论付诸行动是「実践」。",
+      "en": "Putting ideas into practice is 「実践」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「実戦」是实战（真正的战斗、比赛），不是把知识用到工作中。",
+        "en": "「実戦」 is real combat or a real match, not putting knowledge into practice."
+      },
+      {
+        "zh": "「銭」是钱的「銭」，「実銭」不是词。",
+        "en": "「銭」 is 'coin'; 「実銭」 isn't a word."
+      },
+      {
+        "zh": "「浅」是浅的「浅」，「実浅」不是词。",
+        "en": "「浅」 is 'shallow'; 「実浅」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-256",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "この道は、去年<<ほそう>>されたばかりだ。",
+    "options": [
+      "補装",
+      "捕装",
+      "舗装",
+      "舗相"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "这条路去年刚铺好。",
+      "en": "This road was only paved last year."
+    },
+    "why": {
+      "zh": "给路面铺沥青等是「舗装」（「舗装道路」）。",
+      "en": "Paving a road is 「舗装」 (「舗装道路」)."
+    },
+    "wrong": [
+      {
+        "zh": "「補」是补充的「補」，「補装」不是词。",
+        "en": "「補」 is 'supplement'; 「補装」 isn't a word."
+      },
+      {
+        "zh": "「捕」是捕捉的「捕」，「捕装」不是词。",
+        "en": "「捕」 is 'catch'; 「捕装」 isn't a word."
+      },
+      null,
+      {
+        "zh": "「相」是相互的「相」，「舗相」不是词。",
+        "en": "「相」 is 'mutual'; 「舗相」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-257",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "新入社員の<<かんげい>>会が開かれた。",
+    "options": [
+      "観迎",
+      "勧迎",
+      "歓仰",
+      "歓迎"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "举行了新员工欢迎会。",
+      "en": "A welcome party was held for the new employees."
+    },
+    "why": {
+      "zh": "欢迎是「歓迎」（「歓迎会」）。",
+      "en": "Welcome is 「歓迎」 (「歓迎会」)."
+    },
+    "wrong": [
+      {
+        "zh": "「観」是观看的「観」，「観迎」不是词。",
+        "en": "「観」 is 'view'; 「観迎」 isn't a word."
+      },
+      {
+        "zh": "「勧」是劝的「勧」，「勧迎」不是词。",
+        "en": "「勧」 is 'urge'; 「勧迎」 isn't a word."
+      },
+      {
+        "zh": "「仰」是仰望的「仰」，和「迎」字形相似。",
+        "en": "「仰」 is 'look up to' — it only looks like 「迎」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-258",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "寒さで手が<<ふるえて>>、字がうまく書けなかった。",
+    "options": [
+      "振えて",
+      "揺えて",
+      "震えて",
+      "霜えて"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "冷得手发抖，字写不好。",
+      "en": "My hands were shaking with cold, so I couldn't write properly."
+    },
+    "why": {
+      "zh": "发抖是「震える」（「手が震える」）。",
+      "en": "Trembling is 「震える」 (「手が震える」)."
+    },
+    "wrong": [
+      {
+        "zh": "「振」读「ふる」（「振る」挥），但没有「振える」这个写法。",
+        "en": "「振」 is ふる in 「振る」 (to wave), but 「振える」 isn't a spelling."
+      },
+      {
+        "zh": "「揺」读「ゆれる」，没有「揺える」这个写法。",
+        "en": "「揺」 is ゆれる; 「揺える」 isn't a spelling."
+      },
+      null,
+      {
+        "zh": "「霜」是霜，和「震」字形相似，不是动词。",
+        "en": "「霜」 is 'frost' — it only looks like 「震」."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-259",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "学費を<<かせぐ>>ために、アルバイトをしている。",
+    "options": [
+      "嫁ぐ",
+      "稼ぐ",
+      "稲ぐ",
+      "穫ぐ"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "为了挣学费在打工。",
+      "en": "I work part-time to earn my tuition."
+    },
+    "why": {
+      "zh": "挣钱是「稼ぐ」（「お金を稼ぐ」）。",
+      "en": "Earning money is 「稼ぐ」 (「お金を稼ぐ」)."
+    },
+    "wrong": [
+      {
+        "zh": "「嫁ぐ」读「とつぐ」（出嫁），字形相似。",
+        "en": "「嫁ぐ」 is とつぐ (to marry into a family) — it only looks similar."
+      },
+      null,
+      {
+        "zh": "「稲」是稻子，「稲ぐ」不是词。",
+        "en": "「稲」 is 'rice plant'; 「稲ぐ」 isn't a word."
+      },
+      {
+        "zh": "「穫」是收获的「穫」，「穫ぐ」不是词。",
+        "en": "「穫」 is 'harvest'; 「穫ぐ」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-260",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "電車で、お年寄りに席を<<ゆずった>>。",
+    "options": [
+      "護った",
+      "謙った",
+      "譲った",
+      "醸った"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "在电车上给老人让了座。",
+      "en": "I gave up my seat to an elderly person on the train."
+    },
+    "why": {
+      "zh": "让给别人是「譲る」（「席を譲る」）。",
+      "en": "Giving something up to someone is 「譲る」 (「席を譲る」)."
+    },
+    "wrong": [
+      {
+        "zh": "「護る」读「まもる」（保护），不读「ゆずる」。",
+        "en": "「護る」 is まもる (to protect), not ゆずる."
+      },
+      {
+        "zh": "「謙る」读「へりくだる」（谦逊），不读「ゆずる」。",
+        "en": "「謙る」 is へりくだる (to be humble), not ゆずる."
+      },
+      null,
+      {
+        "zh": "「醸」读「かもす」（酿造），没有「醸る」这个写法。",
+        "en": "「醸」 is かもす (to brew); 「醸る」 isn't a spelling."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-261",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "桜の花びらが青空に<<あざやか>>に映えていた。",
+    "options": [
+      "鮮やか",
+      "解やか",
+      "蘇やか",
+      "鮭やか"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "樱花的花瓣在蓝天的衬托下格外鲜明。",
+      "en": "The cherry petals stood out vividly against the blue sky."
+    },
+    "why": {
+      "zh": "颜色、印象鲜明是「鮮やか」：「鮮」（新鲜的鲜）。",
+      "en": "Vivid colours or impressions are 「鮮やか」: 「鮮」 (fresh)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「解」是解决的「解」，「解やか」不是词。",
+        "en": "「解」 is 'solve'; 「解やか」 isn't a word."
+      },
+      {
+        "zh": "「蘇」是复苏的「蘇」，「蘇やか」不是词。",
+        "en": "「蘇」 is 'revive'; 「蘇やか」 isn't a word."
+      },
+      {
+        "zh": "「鮭」是三文鱼，「鮭やか」不是词。",
+        "en": "「鮭」 is 'salmon'; 「鮭やか」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-262",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "工事は予定どおり<<じゅんちょう>>に進んでいる。",
+    "options": [
+      "順調",
+      "準調",
+      "巡調",
+      "順長"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "工程按计划顺利进行。",
+      "en": "The construction is going smoothly as planned."
+    },
+    "why": {
+      "zh": "进展没有阻碍是「順調」：「順」（顺序的顺）+「調」（调查的调）。",
+      "en": "Progress without trouble is 「順調」: 「順」 (order) + 「調」 (tune)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「準」是准备的「準」，「準調」不是词。",
+        "en": "「準」 is 'prepare'; 「準調」 isn't a word."
+      },
+      {
+        "zh": "「巡」是巡逻的「巡」，「巡調」不是词。",
+        "en": "「巡」 is 'patrol'; 「巡調」 isn't a word."
+      },
+      {
+        "zh": "「長」是长短的「長」，「順長」不是词。",
+        "en": "「長」 is 'long'; 「順長」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-263",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "大会の会場では、百人以上の係員が<<けいび>>にあたった。",
+    "options": [
+      "警備",
+      "敬備",
+      "警費",
+      "驚備"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "会场有一百多名工作人员负责警卫。",
+      "en": "More than a hundred staff members were on guard at the venue."
+    },
+    "why": {
+      "zh": "防范危险、守卫是「警備」：「警」（警察的警）+「備」（准备的备）。",
+      "en": "Guarding against danger is 「警備」: 「警」 (police) + 「備」 (prepare)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「敬」是尊敬的「敬」，「敬備」不是词。",
+        "en": "「敬」 is 'respect'; 「敬備」 isn't a word."
+      },
+      {
+        "zh": "「費」是费用的「費」，「警費」不是词。",
+        "en": "「費」 is 'cost'; 「警費」 isn't a word."
+      },
+      {
+        "zh": "「驚」是惊讶的「驚」，「驚備」不是词。",
+        "en": "「驚」 is 'surprise'; 「驚備」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-264",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "医師の迅速な処置が、多くの命を<<すくった>>。",
+    "options": [
+      "救った",
+      "求った",
+      "教った",
+      "数った"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "医生迅速的处置挽救了许多生命。",
+      "en": "The doctor's swift treatment saved many lives."
+    },
+    "why": {
+      "zh": "把人从危险中拯救出来是「救う」：「救」（救助的救）。",
+      "en": "Rescuing someone from danger is 「救う」: 「救」 (rescue)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「求」是要求的「求」，「求った」不是词。",
+        "en": "「求」 is 'request'; 「求った」 isn't a word."
+      },
+      {
+        "zh": "「教」是教育的「教」，「教った」不是词（「教わる」才是词）。",
+        "en": "「教」 is 'teach'; 「教った」 isn't a word (the word is 「教わる」)."
+      },
+      {
+        "zh": "「数」是数字的「数」，「数った」不是词。",
+        "en": "「数」 is 'number'; 「数った」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-266",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "会議では、要点を<<かんけつ>>に説明してください。",
+    "options": [
+      "簡潔",
+      "間潔",
+      "簡結",
+      "管潔"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "开会时请简洁地说明要点。",
+      "en": "In the meeting, please explain the main points concisely."
+    },
+    "why": {
+      "zh": "简明扼要是「簡潔」：「簡」（简单的简）+「潔」（清洁的洁）。",
+      "en": "Brief and to the point is 「簡潔」: 「簡」 (simple) + 「潔」 (clean)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「間」是时间的「間」，「間潔」不是词。",
+        "en": "「間」 is 'interval'; 「間潔」 isn't a word."
+      },
+      {
+        "zh": "「結」是结果的「結」，「簡結」不是词（「完結」「簡潔」要区分）。",
+        "en": "「結」 is 'result'; 「簡結」 isn't a word (don't mix with 「完結」)."
+      },
+      {
+        "zh": "「管」是管理的「管」，「管潔」不是词。",
+        "en": "「管」 is 'manage'; 「管潔」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-270",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "あの人は<<よく>>が深くて、人の分まで欲しがる。",
+    "options": [
+      "欲",
+      "浴",
+      "俗",
+      "裕"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "那个人欲望很强，连别人的那份也想要。",
+      "en": "He is greedy and wants even other people's share."
+    },
+    "why": {
+      "zh": "想要得到更多的心情是「欲」：「欲」（欲望的欲），常见「欲が深い」。",
+      "en": "The wish to have more is 「欲」, as in 「欲が深い」 (greedy)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「浴」是入浴的「浴」，虽然也读「よく」，但不表示欲望。",
+        "en": "「浴」 is 'bathe'; also read よく, but it doesn't mean desire."
+      },
+      {
+        "zh": "「俗」是通俗的「俗」，不是“欲望”。",
+        "en": "「俗」 is 'common'; it doesn't mean desire."
+      },
+      {
+        "zh": "「裕」是富裕的「裕」，不是“欲望”。",
+        "en": "「裕」 is 'ample'; it doesn't mean desire."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-271",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "市は高齢者の<<ふくし>>を充実させる方針だ。",
+    "options": [
+      "福祉",
+      "福社",
+      "副祉",
+      "福祖"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "市政府的方针是充实老年人福利。",
+      "en": "The city's policy is to improve welfare for the elderly."
+    },
+    "why": {
+      "zh": "公共福利是「福祉」：「福」（幸福的福）+「祉」（与「福」同义的字）。",
+      "en": "Public welfare is 「福祉」: 「福」 (fortune) + 「祉」 (blessing)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「社」是公司的「社」，「福社」不是词。",
+        "en": "「社」 is 'company'; 「福社」 isn't a word."
+      },
+      {
+        "zh": "「副」是副业的「副」，「副祉」不是词。",
+        "en": "「副」 is 'deputy'; 「副祉」 isn't a word."
+      },
+      {
+        "zh": "「祖」是祖先的「祖」，「福祖」不是词。",
+        "en": "「祖」 is 'ancestor'; 「福祖」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-274",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "新製品の売れ行きが<<こうちょう>>で、工場は忙しい。",
+    "options": [
+      "好調",
+      "好朝",
+      "子調",
+      "好週"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "新产品销路很好，工厂很忙。",
+      "en": "The new product is selling well, so the factory is busy."
+    },
+    "why": {
+      "zh": "情况顺利、状态好是「好調」：「好」（喜好的好）+「調」（调整的调）。",
+      "en": "Things going well is 「好調」: 「好」 (good) + 「調」 (condition)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「朝」是早晨的「朝」，「好朝」不是词。",
+        "en": "「朝」 is 'morning'; 「好朝」 isn't a word."
+      },
+      {
+        "zh": "「子」是孩子的「子」，「子調」不是词。",
+        "en": "「子」 is 'child'; 「子調」 isn't a word."
+      },
+      {
+        "zh": "「週」是星期的「週」，「好週」不是词。",
+        "en": "「週」 is 'week'; 「好週」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-276",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "日本では昔から、お年寄りを<<うやまう>>ことが大切だとされてきた。",
+    "options": [
+      "敬う",
+      "警う",
+      "驚う",
+      "恭う"
+    ],
+    "tr": {
+      "zh": "在日本，自古以来就认为尊敬老人很重要。",
+      "en": "In Japan, respecting the elderly has long been considered important."
+    },
+    "why": {
+      "zh": "尊敬是「敬う」：「敬」（尊敬的敬）。「目上の人を敬う」，名词「敬意」。",
+      "en": "To respect is 「敬う」: 「敬」 as in 尊敬. 「目上の人を敬う」; noun 「敬意」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「警」是警察、警告的「警」，下面多了「言」，「警う」不是词。",
+        "en": "「警」 (warn, police) has 言 underneath; 「警う」 isn't a word."
+      },
+      {
+        "zh": "「驚」是「驚く」（吃惊）的「驚」，下面多了「馬」。",
+        "en": "「驚」 is from 「驚く」 (be surprised), with 馬 underneath."
+      },
+      {
+        "zh": "「恭」读「うやうやしい」（恭しい），意思相近但「恭う」不是词。",
+        "en": "「恭」 is in 「恭しい」 (うやうやしい); close in meaning, but 「恭う」 isn't a word."
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "id": "n2-mg-278",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "この店のスープは味が<<のうこう>>で、ラーメンによく合う。",
+    "options": [
+      "濃厚",
+      "農厚",
+      "濃原",
+      "濃享"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这家店的汤味道浓厚，很适合拉面。",
+      "en": "The soup at this shop has a rich flavour that suits ramen well."
+    },
+    "why": {
+      "zh": "味道、色彩、可能性浓厚是「濃厚」：「濃」（浓淡的浓）+「厚」（厚薄的厚）。",
+      "en": "Rich flavour, colour or likelihood is 「濃厚」: 「濃」 (dense) + 「厚」 (thick)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「農」是农业的「農」，「農厚」不是词。",
+        "en": "「農」 is 'farming'; 「農厚」 isn't a word."
+      },
+      {
+        "zh": "「原」是原因的「原」，「濃原」不是词。",
+        "en": "「原」 is 'origin'; 「濃原」 isn't a word."
+      },
+      {
+        "zh": "「享」是享受的「享」，「濃享」不是词。",
+        "en": "「享」 is 'enjoy'; 「濃享」 isn't a word."
+      }
+    ]
+  }
+]

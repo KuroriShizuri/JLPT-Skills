@@ -1,0 +1,738 @@
+[
+  {
+    "id": "n1-l83-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#1"
+    ],
+    "difficulty": 1,
+    "stem": "今回の交渉の結果（　）、工場を閉鎖するかどうかが決まる。",
+    "options": [
+      "いかんにかかわらず",
+      "をよそに",
+      "いかんで",
+      "に即して"
+    ],
+    "answer": 2,
+    "full": "今回の交渉の結果いかんで、工場を閉鎖するかどうかが決まる。",
+    "tr": {
+      "zh": "这次谈判的结果将决定是否关闭工厂。",
+      "en": "Whether the factory closes will be decided by the outcome of these negotiations."
+    },
+    "why": {
+      "zh": "线索：后半句「工場を閉鎖するかどうかが決まる」是“由此决定”，前面的「交渉の結果」是会有好有坏的东西。\n规则：「名词＋いかんで」＝取决于……，后项多为「決まる」「変わる」「左右される」，是「次第で」的书面说法。",
+      "en": "Clue: The second half, 「工場を閉鎖するかどうかが決まる」, says something gets decided, and 「交渉の結果」 before the blank can turn out well or badly.\nRule: 「noun ＋ いかんで」 = depending on; the main clause is usually 「決まる」, 「変わる」 or 「左右される」. A written version of 「次第で」."
+    },
+    "wrong": [
+      {
+        "zh": "「いかんにかかわらず」是“不管……如何”，与后项“由此决定”矛盾。",
+        "en": "「いかんにかかわらず」 (regardless of) contradicts \"will be decided by it\"."
+      },
+      {
+        "zh": "「をよそに」是“不顾……”，前面应是别人的担心、反对等，不是谈判结果。",
+        "en": "「をよそに」 (paying no heed to) takes others' worries or objections, not an outcome."
+      },
+      null,
+      {
+        "zh": "「に即して」是“按照（事实、规定）”，和「決まる」搭不上，也不表示取决于。",
+        "en": "「に即して」 (in line with facts/rules) doesn't mean \"depending on\" and doesn't fit 「決まる」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#1"
+    ],
+    "difficulty": 2,
+    "stem": "再調査の結果（　）、受賞が取り消される可能性もある。",
+    "options": [
+      "いかんを問わず",
+      "いかんによっては",
+      "にかかわる",
+      "によらず"
+    ],
+    "answer": 1,
+    "full": "再調査の結果いかんによっては、受賞が取り消される可能性もある。",
+    "tr": {
+      "zh": "根据重新调查的结果，也有可能被取消获奖资格。",
+      "en": "Depending on the results of the re-investigation, the award may even be withdrawn."
+    },
+    "why": {
+      "zh": "线索：后半句「受賞が取り消される可能性もある」带「も」，只举出一种严重的可能。\n规则：「名词＋いかんによっては」＝根据……的情况，有时（甚至）……；后项是一个具体的、多为不希望发生的可能，如「〜こともある」「〜可能性もある」。",
+      "en": "Clue: The second half, 「受賞が取り消される可能性もある」, has 「も」 and names just one serious possibility.\nRule: 「noun ＋ いかんによっては」 = depending on …, in some cases (even) …. The main clause is one specific outcome, usually an unwelcome one, like 「〜こともある」 or 「〜可能性もある」."
+    },
+    "wrong": [
+      {
+        "zh": "「いかんを問わず」是“不管……如何”，与“视结果可能被取消”矛盾。",
+        "en": "「いかんを問わず」 (whatever it is) contradicts an outcome that depends on the results."
+      },
+      null,
+      {
+        "zh": "「にかかわる」是“事关……”，要接名词或作谓语，不能用逗号接后句。",
+        "en": "「にかかわる」 (affecting) modifies a noun or ends the clause; it can't link to the next clause like this."
+      },
+      {
+        "zh": "「によらず」是“不论……”，与“视结果而定”的意思相反。",
+        "en": "「によらず」 (regardless of) is the opposite of \"depending on the results\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-003",
+    "type": "narabe",
+    "refs": [
+      "lesson83#1"
+    ],
+    "difficulty": 2,
+    "stem": "この計画が [_] [_] [★] [_] にかかっている。",
+    "options": [
+      "住民の理解",
+      "成功するか",
+      "いかん",
+      "どうかは"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "この計画が成功するかどうかは住民の理解いかんにかかっている。",
+    "tr": {
+      "zh": "这个计划能否成功，取决于居民的理解。",
+      "en": "Whether this plan succeeds depends on how far residents understand it."
+    },
+    "why": {
+      "zh": "线索：句尾「にかかっている」和选项「いかん」组成「〜いかんにかかっている」（取决于……）。\n怎么排：先拼「成功するか＋どうかは」作主题；「いかん」前面接决定结果的名词「住民の理解」，再接「にかかっている」。顺序：成功するか → どうかは → 住民の理解 → いかん，★ 是「住民の理解」。\n容易错：把「住民の理解」放到前面当主题。主题是“能不能成功”，「いかん」前面才是决定它的因素。",
+      "en": "Clue: The ending 「にかかっている」 and the piece 「いかん」 make 「〜いかんにかかっている」 (depends on …).\nOrder: First build 「成功するか ＋ どうかは」 as the topic. 「いかん」 takes the deciding noun 「住民の理解」 before it, and then 「にかかっている」: 成功するか → どうかは → 住民の理解 → いかん. The ★ is 「住民の理解」.\nTrap: Putting 「住民の理解」 first as the topic. The topic is whether it succeeds; the factor that decides it goes before 「いかん」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l83-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#2"
+    ],
+    "difficulty": 2,
+    "stem": "理由の（　）、一度納入された受験料は一切返還いたしません。",
+    "options": [
+      "いかんで",
+      "いかんによっては",
+      "いかんを問わず",
+      "いかんだ"
+    ],
+    "answer": 2,
+    "full": "理由のいかんを問わず、一度納入された受験料は一切返還いたしません。",
+    "tr": {
+      "zh": "无论理由如何，已缴纳的考试费一律不予退还。",
+      "en": "Once paid, the exam fee will not be refunded under any circumstances, whatever the reason."
+    },
+    "why": {
+      "zh": "线索：空格前是「理由の」，后面「一切返還いたしません」是不随理由改变的规定，「一切」说明没有例外。\n规则：「名词の＋いかんを問わず」＝不管……如何，后项是不变的规定或断定，常见于规章、通知；「理由のいかんを問わず」是固定说法。",
+      "en": "Clue: Before the blank is 「理由の」, and 「一切返還いたしません」 is a rule that doesn't change with the reason; 「一切」 says there are no exceptions.\nRule: 「noun ＋ の ＋ いかんを問わず」 = whatever … may be; the main clause is a fixed rule or firm statement, typical of regulations and notices. 「理由のいかんを問わず」 is a set phrase."
+    },
+    "wrong": [
+      {
+        "zh": "「いかんで」是“取决于……”，与「一切」（一律）矛盾。",
+        "en": "「いかんで」 (depending on) contradicts 「一切」 (in no case)."
+      },
+      {
+        "zh": "「いかんによっては」是“视情况有时……”，与「一切」矛盾。",
+        "en": "「いかんによっては」 (in some cases, depending on) contradicts 「一切」."
+      },
+      null,
+      {
+        "zh": "「いかんだ」用来结句（要看……），不能接逗号后再接句子。",
+        "en": "「いかんだ」 ends a sentence (it depends on …); it can't be followed by another clause."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#2"
+    ],
+    "difficulty": 2,
+    "stem": "監督は、試合の結果の（　）今季限りで退任する意向をすでに固めている。",
+    "options": [
+      "いかんで",
+      "いかんにかかわらず",
+      "いかんによっては",
+      "いかんにかかっている"
+    ],
+    "answer": 1,
+    "full": "監督は、試合の結果のいかんにかかわらず今季限りで退任する意向をすでに固めている。",
+    "tr": {
+      "zh": "教练已经下定决心，不管比赛结果如何，都将在本赛季结束后卸任。",
+      "en": "The coach has already made up his mind to step down at the end of this season, whatever the result of the match."
+    },
+    "why": {
+      "zh": "线索：「すでに固めている」说明退任的决定已经定下，和比赛结果怎样没有关系。\n规则：「名词の＋いかんにかかわらず」＝不管……如何，B照样成立；后项是不会改变的决定或规定。",
+      "en": "Clue: 「すでに固めている」 says the decision to step down is already made, whatever the match result.\nRule: 「noun ＋ の ＋ いかんにかかわらず」 = whatever … may be, B stands; the main clause is a decision or rule that won't change."
+    },
+    "wrong": [
+      {
+        "zh": "「いかんで」是“取决于结果”，和“已经下定决心”矛盾。",
+        "en": "「いかんで」 (depending on the result) contradicts a decision already made."
+      },
+      null,
+      {
+        "zh": "「いかんによっては」是“视结果有时……”，同样和「すでに固めている」矛盾。",
+        "en": "「いかんによっては」 (depending on the result, possibly) also contradicts 「すでに固めている」."
+      },
+      {
+        "zh": "「いかんにかかっている」是谓语形式（取决于……），不能修饰后面的「今季限りで退任する」。",
+        "en": "「いかんにかかっている」 is a predicate (it depends on …) and can't lead into 「今季限りで退任する」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-006",
+    "type": "narabe",
+    "refs": [
+      "lesson83#2"
+    ],
+    "difficulty": 2,
+    "stem": "社内規定では、 [_] [_] [_] [★] 、無断欠勤は処分の対象となる。",
+    "options": [
+      "いかん",
+      "よらず",
+      "事情の",
+      "に"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "社内規定では、事情のいかんによらず、無断欠勤は処分の対象となる。",
+    "tr": {
+      "zh": "按照公司规定，不管有什么情况，无故旷工都将受到处分。",
+      "en": "Under company rules, unauthorised absence is subject to disciplinary action whatever the circumstances."
+    },
+    "why": {
+      "zh": "线索：选项有「いかん」「に」「よらず」，拼成「いかんによらず」（不管……如何）；后面「処分の対象となる」是不变的规定。\n怎么排：「いかん」前面可以接「名词の」，所以「事情の」放最前；「いかん」后接「に＋よらず」。顺序：事情の → いかん → に → よらず，★ 是「よらず」。\n容易错：把「に」接在「事情の」后面（「事情のに」）。「の」后面直接接「いかん」，「に」属于后面的「によらず」。",
+      "en": "Clue: 「いかん」, 「に」 and 「よらず」 make 「いかんによらず」 (whatever … may be), and 「処分の対象となる」 is a rule that doesn't change.\nOrder: 「いかん」 can take 「noun ＋ の」 before it, so 「事情の」 goes first; then 「いかん」 and 「に ＋ よらず」: 事情の → いかん → に → よらず. The ★ is 「よらず」.\nTrap: Attaching 「に」 to 「事情の」 (「事情のに」). 「の」 is followed directly by 「いかん」; 「に」 belongs to 「によらず」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l83-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#3"
+    ],
+    "difficulty": 1,
+    "stem": "親の心配（　）、息子は大学を辞めて世界一周の旅に出てしまった。",
+    "options": [
+      "をものともせず",
+      "をよそに",
+      "を禁じ得ず",
+      "にかこつけて"
+    ],
+    "answer": 1,
+    "full": "親の心配をよそに、息子は大学を辞めて世界一周の旅に出てしまった。",
+    "tr": {
+      "zh": "儿子不顾父母的担心，退了学去环游世界了。",
+      "en": "Paying no heed to his parents' worries, the son quit university and set off on a trip around the world."
+    },
+    "why": {
+      "zh": "线索：空格前是别人的感情「親の心配」，后面行动的是另一个人「息子」，「〜てしまった」带无奈的语气。\n规则：「名词＋をよそに」＝不顾……、把……当作与己无关；前面是别人的担心、反对、期待，后项是主语照自己的意思做的事，多带批评。",
+      "en": "Clue: Before the blank is someone else's feeling, 「親の心配」, while the one acting is another person, 「息子」; 「〜てしまった」 adds a note of dismay.\nRule: 「noun ＋ をよそに」 = paying no heed to, treating … as none of one's business. It takes others' worries, objections or hopes, and the main clause is what the subject does anyway; often critical."
+    },
+    "wrong": [
+      {
+        "zh": "「をものともせず」用于不畏困难、伤痛等，前面不是别人的担心，也不带批评语气。",
+        "en": "「をものともせず」 is for braving hardships or injuries, not for ignoring others' worries."
+      },
+      null,
+      {
+        "zh": "「を禁じ得ず」前面是说话人自己的感情（不禁……），和“儿子退学”接不上。",
+        "en": "「を禁じ得ず」 is about one's own feeling welling up, not about ignoring the parents."
+      },
+      {
+        "zh": "「にかこつけて」是“以……为借口”，“以父母的担心为借口去旅行”意思不通。",
+        "en": "「にかこつけて」 (on the pretext of) — using his parents' worry as an excuse to travel makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#3"
+    ],
+    "difficulty": 2,
+    "stem": "都会の喧騒（　）、この山里では今も昔ながらの暮らしが営まれている。",
+    "options": [
+      "をものともせず",
+      "にかこつけて",
+      "をよそに",
+      "いかんによらず"
+    ],
+    "answer": 2,
+    "full": "都会の喧騒をよそに、この山里では今も昔ながらの暮らしが営まれている。",
+    "tr": {
+      "zh": "这个山村远离都市的喧嚣，至今仍过着传统的生活。",
+      "en": "Untouched by the bustle of the city, this mountain village still lives in the old ways."
+    },
+    "why": {
+      "zh": "线索：空格前是周围的状况「都会の喧騒」，后面说山村「今も昔ながらの暮らし」，完全不受影响。\n规则：「をよそに」的第二种用法：某事物丝毫不受周围状况影响，照样如故（「不況をよそに」「喧騒をよそに」）。",
+      "en": "Clue: Before the blank is the surroundings, 「都会の喧騒」, and the village still keeps 「今も昔ながらの暮らし」, quite untouched.\nRule: The second use of 「をよそに」: something carries on as before, unaffected by what is going on around it (「不況をよそに」, 「喧騒をよそに」)."
+    },
+    "wrong": [
+      {
+        "zh": "「をものともせず」是“不畏（困难）”，都市的喧嚣不是山村要克服的困难。",
+        "en": "「をものともせず」 means braving a hardship; city bustle isn't an obstacle the village overcomes."
+      },
+      {
+        "zh": "「にかこつけて」是“以……为借口”，山村并没有拿都市的喧嚣当借口做什么。",
+        "en": "「にかこつけて」 (on the pretext of) — the village isn't using the city's bustle as an excuse for anything."
+      },
+      null,
+      {
+        "zh": "「いかんによらず」前面是理由、结果等“内容怎么样”的名词，不接「喧騒」。",
+        "en": "「いかんによらず」 follows a noun whose content can vary, like a reason or result, not 「喧騒」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-009",
+    "type": "narabe",
+    "refs": [
+      "lesson83#3"
+    ],
+    "difficulty": 2,
+    "stem": "市は [★] [_] [_] [_] 、高層マンションの建設を強行した。",
+    "options": [
+      "よそに",
+      "反対",
+      "住民の",
+      "を"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "市は住民の反対をよそに、高層マンションの建設を強行した。",
+    "tr": {
+      "zh": "市政府不顾居民的反对，强行建设高层公寓。",
+      "en": "Ignoring residents' opposition, the city pushed ahead with building the high-rise apartments."
+    },
+    "why": {
+      "zh": "线索：选项有「を」「よそに」，拼成「をよそに」；后面「建設を強行した」是不顾别人意见的行动。\n怎么排：「をよそに」接名词，前面放别人的态度「反対」；「住民の」修饰「反対」，放最前。顺序：住民の → 反対 → を → よそに，★ 是「住民の」。\n容易错：把「を」接在「住民の」后面（「住民のを」）。「の」后面要先接名词「反対」，再接「を＋よそに」。",
+      "en": "Clue: 「を」 and 「よそに」 make 「をよそに」, and 「建設を強行した」 is an action taken regardless of what others think.\nOrder: 「をよそに」 follows a noun, here the others' stance, 「反対」; 「住民の」 modifies 「反対」 and goes first: 住民の → 反対 → を → よそに. The ★ is 「住民の」.\nTrap: Attaching 「を」 to 「住民の」 (「住民のを」). 「の」 needs the noun 「反対」 after it; then 「を ＋ よそに」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l83-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#4"
+    ],
+    "difficulty": 2,
+    "stem": "この問題は多数決（　）、全員が納得するまで話し合って決めたい。",
+    "options": [
+      "を問わず",
+      "にかかわらず",
+      "によらず",
+      "をよそに"
+    ],
+    "answer": 2,
+    "full": "この問題は多数決によらず、全員が納得するまで話し合って決めたい。",
+    "tr": {
+      "zh": "这个问题我不想靠多数表决，而想讨论到大家都认同为止再决定。",
+      "en": "I'd like to settle this not by majority vote but by talking it over until everyone is satisfied."
+    },
+    "why": {
+      "zh": "线索：后半句「全員が納得するまで話し合って決めたい」是另一种决定方法，前面的「多数決」是不想采用的手段。\n规则：「名词＋によらず」除了“不论……”，还有“不靠……、不通过……”的意思（「武力によらず」「多数決によらず」）。",
+      "en": "Clue: The second half, 「全員が納得するまで話し合って決めたい」, is another way of deciding, so 「多数決」 is a method the speaker doesn't want to use.\nRule: Besides \"regardless of\", 「noun ＋ によらず」 also means \"not by means of, without relying on\" (「武力によらず」, 「多数決によらず」)."
+    },
+    "wrong": [
+      {
+        "zh": "「を問わず」是“不论……”，前面是范围、对立概念，没有“不靠某种手段”的意思。",
+        "en": "「を問わず」 (regardless of) takes ranges or pairs and can't mean \"not by means of\"."
+      },
+      {
+        "zh": "「にかかわらず」是“不论……”，“不论多数表决”意思不通。",
+        "en": "「にかかわらず」 (regardless of) — \"regardless of majority vote\" makes no sense."
+      },
+      null,
+      {
+        "zh": "「をよそに」是“不顾（别人的担心、反对）”，多数表决不是这类东西。",
+        "en": "「をよそに」 ignores others' worries or objections; a majority vote isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#4"
+    ],
+    "difficulty": 1,
+    "stem": "彼は（　）、とても涙もろい人だ。",
+    "options": [
+      "見かけを問わず",
+      "見かけによらず",
+      "見かけにかかわらず",
+      "見かけのいかんで"
+    ],
+    "answer": 1,
+    "full": "彼は見かけによらず、とても涙もろい人だ。",
+    "tr": {
+      "zh": "他看起来不像，其实是个很容易感动落泪的人。",
+      "en": "You wouldn't think it to look at him, but he's easily moved to tears."
+    },
+    "why": {
+      "zh": "线索：空格前是「見かけ」，后面「とても涙もろい人だ」和他的外表给人的印象相反。\n规则：「見かけによらず」是固定说法：和外表不一样，看不出来；谚语「人は見かけによらない」＝人不可貌相。",
+      "en": "Clue: Before the blank is 「見かけ」, and 「とても涙もろい人だ」 is the opposite of the impression his looks give.\nRule: 「見かけによらず」 is a set phrase: unlike what his looks suggest. The saying 「人は見かけによらない」 = don't judge people by appearances."
+    },
+    "wrong": [
+      {
+        "zh": "「を問わず」没有“与外表不同”的意思，「見かけを問わず」不是固定说法。",
+        "en": "「見かけを問わず」 isn't a set phrase and doesn't mean \"contrary to looks\"."
+      },
+      null,
+      {
+        "zh": "「見かけにかかわらず」是“不论外表如何”，不表示“看不出来其实……”。",
+        "en": "「見かけにかかわらず」 means \"whatever his looks\", not \"contrary to appearances\"."
+      },
+      {
+        "zh": "「いかんで」是“取决于……”，“取决于外表，是爱哭的人”意思不通。",
+        "en": "「いかんで」 (depending on) — \"depending on looks, he cries easily\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-012",
+    "type": "narabe",
+    "refs": [
+      "lesson83#4"
+    ],
+    "difficulty": 2,
+    "stem": "当社では [_] [★] [_] [_] 、意欲のある人材を積極的に採用している。",
+    "options": [
+      "に",
+      "よらず",
+      "年齢や",
+      "国籍"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "当社では年齢や国籍によらず、意欲のある人材を積極的に採用している。",
+    "tr": {
+      "zh": "本公司不论年龄、国籍，积极录用有干劲的人才。",
+      "en": "Regardless of age or nationality, we actively hire people who are keen to work."
+    },
+    "why": {
+      "zh": "线索：选项有「に」「よらず」，拼成「によらず」；后面「意欲のある人材を積極的に採用している」是招聘方针，前面要放不受影响的类别。\n怎么排：「や」把两个类别名词连起来：「年齢や＋国籍」；整个名词短语后接「に＋よらず」。顺序：年齢や → 国籍 → に → よらず，★ 是「国籍」。\n容易错：把「国籍」放到「年齢や」前面。「や」夹在两个名词中间：「年齢や国籍」，「国籍年齢や」不成立。",
+      "en": "Clue: 「に」 and 「よらず」 make 「によらず」, and 「意欲のある人材を積極的に採用している」 is a hiring policy, so the categories that make no difference go before it.\nOrder: 「や」 joins two category nouns, 「年齢や ＋ 国籍」, and the whole noun phrase takes 「に ＋ よらず」: 年齢や → 国籍 → に → よらず. The ★ is 「国籍」.\nTrap: Putting 「国籍」 before 「年齢や」. 「や」 sits between the two nouns: 「年齢や国籍」; 「国籍年齢や」 doesn't work."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l83-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#5"
+    ],
+    "difficulty": 2,
+    "stem": "この教材は学習者の実態（　）作られているので、現場の教師からの評価が高い。",
+    "options": [
+      "をよそに",
+      "に即して",
+      "にかこつけて",
+      "いかんで"
+    ],
+    "answer": 1,
+    "full": "この教材は学習者の実態に即して作られているので、現場の教師からの評価が高い。",
+    "tr": {
+      "zh": "这套教材是结合学习者的实际情况编写的，所以深受一线教师好评。",
+      "en": "This textbook is built around how learners actually are, so teachers on the ground rate it highly."
+    },
+    "why": {
+      "zh": "线索：空格前是「学習者の実態」（实际情况），后面是动词「作られている」，结果是「評価が高い」。\n规则：「名词＋に即して」＝紧贴（事实、实际情况、规定）来做，后面接动词；前面常是「事実」「実態」「実情」「事例」等。",
+      "en": "Clue: Before the blank is 「学習者の実態」 (the actual state of learners), followed by the verb 「作られている」, with the result 「評価が高い」.\nRule: 「noun ＋ に即して」 = closely in line with (facts, actual conditions, rules), followed by a verb. Typical nouns: 「事実」, 「実態」, 「実情」, 「事例」."
+    },
+    "wrong": [
+      {
+        "zh": "「をよそに」是“不顾……”，不顾实际情况编写不会受好评，和后句矛盾。",
+        "en": "「をよそに」 (ignoring) — ignoring learners' reality wouldn't earn praise."
+      },
+      null,
+      {
+        "zh": "「にかこつけて」是“以……为借口”，“以实际情况为借口编写”意思不通。",
+        "en": "「にかこつけて」 (on the pretext of) makes no sense with how a textbook is written."
+      },
+      {
+        "zh": "「いかんで」是“取决于……”，后项多是「決まる」「変わる」，和「作られている」搭不上。",
+        "en": "「いかんで」 (depending on) leads to 「決まる」 or 「変わる」, not 「作られている」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#5"
+    ],
+    "difficulty": 2,
+    "stem": "被災地で今必要なのは、現場の実情（　）きめ細かな支援だ。",
+    "options": [
+      "に即して",
+      "に即した",
+      "にかかわらず",
+      "いかんで"
+    ],
+    "answer": 1,
+    "full": "被災地で今必要なのは、現場の実情に即したきめ細かな支援だ。",
+    "tr": {
+      "zh": "灾区现在需要的，是符合现场实际情况的细致援助。",
+      "en": "What the disaster area needs now is careful support grounded in the actual conditions on the ground."
+    },
+    "why": {
+      "zh": "线索：空格前是「現場の実情」，后面紧跟名词「支援」，要用修饰名词的形式。\n规则：「名词＋に即した＋名词」＝符合……的；修饰名词用「に即した」，修饰动词用「に即して」（「実情に即して支援する」）。",
+      "en": "Clue: Before the blank is 「現場の実情」, and the noun 「支援」 follows right after, so we need the noun-modifying form.\nRule: 「noun ＋ に即した ＋ noun」 = … that fits …. Before a noun, use 「に即した」; before a verb, 「に即して」 (「実情に即して支援する」)."
+    },
+    "wrong": [
+      {
+        "zh": "「に即して」是副词性的，修饰动词，不能直接修饰名词「支援」。",
+        "en": "「に即して」 is adverbial and modifies verbs, not the noun 「支援」."
+      },
+      null,
+      {
+        "zh": "「にかかわらず」是“不论……”，不能直接修饰名词，而且“不论实际情况的援助”意思相反。",
+        "en": "「にかかわらず」 (regardless of) can't modify a noun, and the meaning is the opposite."
+      },
+      {
+        "zh": "「いかんで」是“取决于……”，不能修饰名词，也不是灾区“需要”的内容。",
+        "en": "「いかんで」 (depending on) can't modify a noun and doesn't fit the sentence."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-015",
+    "type": "narabe",
+    "refs": [
+      "lesson83#5"
+    ],
+    "difficulty": 2,
+    "stem": "理論だけでなく、 [_] [_] [★] [_] みることが大切だ。",
+    "options": [
+      "考えて",
+      "事例に",
+      "具体的な",
+      "即して"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "理論だけでなく、具体的な事例に即して考えてみることが大切だ。",
+    "tr": {
+      "zh": "不只是讲理论，结合具体案例来思考也很重要。",
+      "en": "It's important not just to theorise but to think things through in terms of concrete cases."
+    },
+    "why": {
+      "zh": "线索：选项有「事例に」「即して」，拼成「事例に即して」（结合案例）；空格后的「みる」前面要放て形动词。\n怎么排：「具体的な」修饰名词「事例」，放最前；「事例に＋即して」后接动词「考えて」，「考えて」再接后面的「みる」。顺序：具体的な → 事例に → 即して → 考えて，★ 是「即して」。\n容易错：把「考えて」放到「即して」前面。「に即して」修饰后面的动词，说的是“按照什么去思考”，所以动词在它后面。",
+      "en": "Clue: 「事例に」 and 「即して」 make 「事例に即して」 (in terms of cases), and 「みる」 after the blank needs a て-form verb before it.\nOrder: 「具体的な」 modifies the noun 「事例」 and goes first; 「事例に ＋ 即して」 then leads into the verb 「考えて」, which joins 「みる」: 具体的な → 事例に → 即して → 考えて. The ★ is 「即して」.\nTrap: Putting 「考えて」 before 「即して」. 「に即して」 modifies the verb that follows (think in line with what), so the verb comes after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l83-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#6"
+    ],
+    "difficulty": 1,
+    "stem": "頭を強く打った場合は、命（　）こともあるので、すぐに病院へ行ってください。",
+    "options": [
+      "に関する",
+      "にかかわらず",
+      "にかかわる",
+      "いかんだ"
+    ],
+    "answer": 2,
+    "full": "頭を強く打った場合は、命にかかわることもあるので、すぐに病院へ行ってください。",
+    "tr": {
+      "zh": "头部受到重击时有可能危及生命，请马上去医院。",
+      "en": "A hard blow to the head can be life-threatening, so please go to hospital at once."
+    },
+    "why": {
+      "zh": "线索：空格前是「命」，后面「こともある」「すぐに病院へ」说明情况严重，可能危及生命。\n规则：「名词＋にかかわる」＝关系到（生命、名誉、存亡等重要的东西）；「命にかかわる」是固定说法（危及生命），可以修饰名词，也可以作谓语。",
+      "en": "Clue: Before the blank is 「命」, and 「こともある」 and 「すぐに病院へ」 show the situation is serious: it could threaten life.\nRule: 「noun ＋ にかかわる」 = affecting (something vital: life, honour, survival). 「命にかかわる」 is a set phrase (life-threatening); it can modify a noun or serve as the predicate."
+    },
+    "wrong": [
+      {
+        "zh": "「に関する」只表示话题“关于……”：「命に関する本」是关于生命的书；「命に関すること」没有“危及生命”的意思。",
+        "en": "「に関する」 only marks a topic (about …): 「命に関する本」 is a book about life; 「命に関すること」 has no sense of endangering life."
+      },
+      {
+        "zh": "「にかかわらず」是“不论……”，和「にかかわる」外形相近但意思无关。",
+        "en": "「にかかわらず」 (regardless of) looks similar but means something unrelated."
+      },
+      null,
+      {
+        "zh": "「いかんだ」用于结句（要看……如何），后面不能接「こともある」。",
+        "en": "「いかんだ」 ends a sentence (depends on …) and can't take 「こともある」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#6"
+    ],
+    "difficulty": 2,
+    "stem": "そんな安い報酬で仕事を引き受けたら、プロとしての沽券（　）。",
+    "options": [
+      "にかかわらず",
+      "に即する",
+      "にかかわる",
+      "いかんだ"
+    ],
+    "answer": 2,
+    "full": "そんな安い報酬で仕事を引き受けたら、プロとしての沽券にかかわる。",
+    "tr": {
+      "zh": "要是用那么低的报酬接活，有失专业人士的身份。",
+      "en": "Taking a job for such a low fee would be beneath my dignity as a professional."
+    },
+    "why": {
+      "zh": "线索：空格前是「プロとしての沽券」（身份、体面），句子在这里结束，说接便宜的活会损害它。\n规则：「沽券にかかわる」是固定说法：有损身份、体面；「名词＋にかかわる」可以直接作谓语结句。",
+      "en": "Clue: Before the blank is 「プロとしての沽券」 (one's standing as a professional), and the sentence ends there: taking a cheap job would hurt it.\nRule: 「沽券にかかわる」 is a set phrase: it would be beneath one's dignity. 「noun ＋ にかかわる」 can end the sentence as its predicate."
+    },
+    "wrong": [
+      {
+        "zh": "「にかかわらず」是“不论……”，不能结句，也和「沽券」不搭配。",
+        "en": "「にかかわらず」 (regardless of) can't end the sentence and doesn't go with 「沽券」."
+      },
+      {
+        "zh": "「に即する」是“符合（事实、规定）”，“符合身份”不是这个说法。",
+        "en": "「に即する」 (conform to facts or rules) doesn't go with 「沽券」."
+      },
+      null,
+      {
+        "zh": "「いかんだ」是“要看……如何”，身份体面不是“结果、内容”类名词，意思不通。",
+        "en": "「いかんだ」 (it depends on) makes no sense with 「沽券」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l83-018",
+    "type": "narabe",
+    "refs": [
+      "lesson83#6"
+    ],
+    "difficulty": 2,
+    "stem": "これは [_] [_] [_] [★] 、慎重に判断してほしい。",
+    "options": [
+      "かかわる",
+      "問題なので",
+      "会社の",
+      "将来に"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "これは会社の将来にかかわる問題なので、慎重に判断してほしい。",
+    "tr": {
+      "zh": "这是关系到公司将来的问题，希望你慎重判断。",
+      "en": "This is a matter that affects the company's future, so I want you to decide carefully."
+    },
+    "why": {
+      "zh": "线索：选项「将来に」「かかわる」拼成「将来にかかわる」（关系到将来），另有「問題なので」，后面是请求。\n怎么排：「会社の」修饰「将来」；「会社の将来にかかわる」整体修饰名词「問題」，「問題なので」放最后，引出后面的请求。顺序：会社の → 将来に → かかわる → 問題なので，★ 是「問題なので」。\n容易错：把「問題なので」放到「かかわる」前面。修饰语在名词前面：「将来にかかわる問題」，不是「問題なので将来にかかわる」。",
+      "en": "Clue: 「将来に」 and 「かかわる」 make 「将来にかかわる」 (affecting the future); there is also 「問題なので」, and a request follows.\nOrder: 「会社の」 modifies 「将来」; the whole 「会社の将来にかかわる」 modifies the noun 「問題」, so 「問題なので」 comes last and leads into the request: 会社の → 将来に → かかわる → 問題なので. The ★ is 「問題なので」.\nTrap: Putting 「問題なので」 before 「かかわる」. A modifier comes before its noun: 「将来にかかわる問題」, not 「問題なので将来にかかわる」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l83-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson83#3"
+    ],
+    "difficulty": 2,
+    "stem": "地元住民の根強い反対（　）、大規模な再開発計画は着々と進められ、来春には着工の運びとなった。",
+    "options": [
+      "をもって",
+      "をよそに",
+      "を皮切りに",
+      "をおいて"
+    ],
+    "answer": 1,
+    "full": "地元住民の根強い反対をよそに、大規模な再開発計画は着々と進められ、来春には着工の運びとなった。",
+    "tr": {
+      "zh": "不顾当地居民的强烈反对，大规模的再开发计划仍在稳步推进，明年春天就要动工了。",
+      "en": "In disregard of persistent opposition from local residents, the large-scale redevelopment plan has moved steadily ahead and construction is set to begin next spring."
+    },
+    "why": {
+      "zh": "线索：空格前是「反対」，后面却是「着々と進められ」，完全没受反对的影响。\n规则：「（心配・反対・批判・期待）＋をよそに」＝不顾……、把……当作与己无关，后面是照样进行的事。",
+      "en": "Clue: 「反対」 comes before the blank, yet what follows is 「着々と進められ」 — the opposition made no difference.\nRule: (worry / opposition / criticism / hopes) + 「をよそに」 = paying no heed to …, followed by something that goes ahead regardless."
+    },
+    "wrong": [
+      {
+        "zh": "「〜をもって」表示手段或期限，“以反对为手段推进计划”说不通。",
+        "en": "「〜をもって」 marks a means or a deadline; \"advancing the plan by means of opposition\" makes no sense."
+      },
+      null,
+      {
+        "zh": "「〜を皮切りに」是“以……为开端”，后面要接陆续展开的同类活动，反对不是计划的开端。",
+        "en": "「〜を皮切りに」 means \"starting with …\" and needs a series of similar events after it; the opposition is not the start of the plan."
+      },
+      {
+        "zh": "「〜をおいて」要和「ほかにない」呼应，表示“除了……没有别的”，这里没有否定。",
+        "en": "「〜をおいて」 pairs with 「ほかにない」 (\"none but …\"); there is no negative here."
+      }
+    ]
+  }
+]

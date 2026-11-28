@@ -1,0 +1,2435 @@
+[
+  {
+    "id": "n2-mg-473",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "会議の途中で、部長が<<いきなり>>席を立った。",
+    "options": [
+      "突然に",
+      "静かに",
+      "黙って",
+      "そっと"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "开会途中，部长突然站了起来。",
+      "en": "Halfway through the meeting, the manager suddenly got up from his seat."
+    },
+    "why": {
+      "zh": "线索：划线的「いきなり」说部长没有任何预兆就站起来，对应「突然に」。\n词义：「いきなり」＝突然、冷不防，常说「いきなり怒り出す」「いきなり質問される」。\n辨析：「いきなり」还可指省掉前面的步骤直接做，如「いきなり本番」。",
+      "en": "Clue: the underlined 「いきなり」 says he stood up without any warning, which is 「突然に」.\nMeaning: 「いきなり」 is suddenly, out of the blue: 「いきなり怒り出す」, 「いきなり質問される」.\nContrast: it can also mean skipping the usual steps, as in 「いきなり本番」 (straight into the real thing)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「静かに」是安静地，没有突然的意思。",
+        "en": "「静かに」 is quietly, not suddenly."
+      },
+      {
+        "zh": "「黙って」是不说话，不表示突然。",
+        "en": "「黙って」 is without a word; it says nothing about suddenness."
+      },
+      {
+        "zh": "「そっと」是轻轻地、悄悄地，和突然正相反。",
+        "en": "「そっと」 is gently, softly — nearly the opposite."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-474",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "旅行先の駅前の店で、自転車を<<レンタルした>>。",
+    "options": [
+      "借りた",
+      "貸した",
+      "買った",
+      "予約した"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "在旅游地车站前的店里租了辆自行车。",
+      "en": "I rented a bicycle from a shop by the station where I was travelling."
+    },
+    "why": {
+      "zh": "线索：划线的「レンタルした」——在店里付钱使用自行车，自己是用的一方，对应「借りた」。\n词义：「レンタル」＝（付费）租用，常说「レンタカー」「DVDをレンタルする」。\n辨析：「貸す」是借出，方向相反；客人租用是「借りる」。",
+      "en": "Clue: the underlined 「レンタルした」 — paying a shop to use a bike, you're the one using it — matches 「借りた」.\nMeaning: 「レンタル」 is renting (for a fee): 「レンタカー」, 「DVDをレンタルする」.\nContrast: 「貸す」 is lending out — the other direction; a customer renting is 「借りる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「貸した」是借给别人，方向反了；在店里租车的人是借入的一方。",
+        "en": "「貸した」 is lending it out — the wrong direction; the customer is the one borrowing."
+      },
+      {
+        "zh": "「買った」是买下归自己，不是租。",
+        "en": "「買った」 is buying it outright, not renting."
+      },
+      {
+        "zh": "「予約した」只是预订，还没用上车。",
+        "en": "「予約した」 is only booking it."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-403",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "部長の話は<<くどい>>。",
+    "options": [
+      "しつこい",
+      "難しい",
+      "冷たい",
+      "堅苦しい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "部长说话很啰嗦。",
+      "en": "The manager's talks go on and on."
+    },
+    "why": {
+      "zh": "线索：划线的「くどい」说的是部长讲话，同样的话翻来覆去，对应「しつこい」。\n词义：「くどい」＝啰嗦、重复冗长，常说「話がくどい」「説明がくどい」。\n辨析：「しつこい」多指纠缠不休，如「しつこく聞く」；说话没完没了时与「くどい」相当。",
+      "en": "Clue: the underlined 「くどい」 is about the manager's talks saying the same thing over and over, which matches 「しつこい」.\nMeaning: 「くどい」 is long-winded and repetitive: 「話がくどい」, 「説明がくどい」.\nContrast: 「しつこい」 is mostly about pestering, as in 「しつこく聞く」; for talk that won't stop, the two match."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「難しい」是难懂，不是反复啰嗦。",
+        "en": "「難しい」 is hard to follow, not repetitive."
+      },
+      {
+        "zh": "「冷たい」是冷淡，和啰嗦无关。",
+        "en": "「冷たい」 is cold, unrelated."
+      },
+      {
+        "zh": "「堅苦しい」是拘谨死板，不是啰嗦。",
+        "en": "「堅苦しい」 is stiff and formal, not repetitive."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-404",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "準備は<<あらかじめ>>しておいたほうがいい。",
+    "options": [
+      "前もって",
+      "ていねいに",
+      "きちんと",
+      "少しずつ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "最好事先做好准备。",
+      "en": "It's best to get things ready in advance."
+    },
+    "why": {
+      "zh": "线索：划线的「あらかじめ」修饰「準備しておく」，即在事情发生之前，对应「前もって」。\n词义：「あらかじめ」（予め）＝事先，常说「あらかじめ連絡する」「あらかじめご了承ください」。",
+      "en": "Clue: the underlined 「あらかじめ」 goes with 「準備しておく」 — before the event — which is 「前もって」.\nMeaning: 「あらかじめ」 (予め) is beforehand: 「あらかじめ連絡する」, 「あらかじめご了承ください」 (please note in advance)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ていねいに」是仔细，不是事先。",
+        "en": "「ていねいに」 is carefully, not beforehand."
+      },
+      {
+        "zh": "「きちんと」是好好地、整齐地，不表示时间。",
+        "en": "「きちんと」 is properly; it says nothing about timing."
+      },
+      {
+        "zh": "「少しずつ」是一点一点，不是事先。",
+        "en": "「少しずつ」 is bit by bit, not in advance."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-475",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<このパソコンのメーカー>>に修理を頼んだ。",
+    "options": [
+      "このパソコンを作った会社",
+      "このパソコンを売った店",
+      "このパソコンを買った人",
+      "このパソコンを使う会社"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我请这台电脑的生产厂家修理了。",
+      "en": "I asked the manufacturer of this computer to repair it."
+    },
+    "why": {
+      "zh": "线索：划线的「メーカー」是制造这台电脑的公司，对应「作った会社」。\n词义：「メーカー」＝制造商、厂家，常说「自動車メーカー」「メーカーに問い合わせる」。\n辨析：卖东西的是「販売店」，不是「メーカー」。",
+      "en": "Clue: the underlined 「メーカー」 is the company that made the computer — 「作った会社」.\nMeaning: 「メーカー」 is a manufacturer: 「自動車メーカー」, 「メーカーに問い合わせる」.\nContrast: the shop that sells it is a 「販売店」, not the 「メーカー」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「売った店」是零售商，不是制造商。",
+        "en": "「売った店」 is the retailer, not the maker."
+      },
+      {
+        "zh": "「買った人」是用户，不是厂家。",
+        "en": "「買った人」 is the buyer, not the maker."
+      },
+      {
+        "zh": "「使う会社」是使用方，不是生产方。",
+        "en": "「使う会社」 is a company using it, not the one that made it."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-476",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "今、学校でかぜが<<はやっている>>。",
+    "options": [
+      "かぜをひく人が増えている",
+      "かぜが治りにくくなっている",
+      "かぜの薬が足りなくなっている",
+      "かぜの症状が軽くなっている"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "现在学校里正流行感冒。",
+      "en": "There's a cold going around the school at the moment."
+    },
+    "why": {
+      "zh": "线索：划线的「はやっている」说感冒在学校里传开，也就是得感冒的人越来越多，对应「かぜをひく人が増えている」。\n词义：「はやる」（流行る）＝流行；用于疾病时指传染开，常说「インフルエンザがはやる」「若者の間ではやる」。",
+      "en": "Clue: the underlined 「はやっている」 says a cold is spreading through the school — more and more people are catching it.\nMeaning: 「はやる」 (流行る) is to be popular; of an illness, to go around: 「インフルエンザがはやる」, 「若者の間ではやる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はやる」说的是传开，不是难治好。",
+        "en": "「はやる」 is about spreading, not being hard to cure."
+      },
+      {
+        "zh": "「はやる」和药够不够无关。",
+        "en": "「はやる」 has nothing to do with running out of medicine."
+      },
+      {
+        "zh": "「症状が軽くなる」说的是病情轻重，不是传播。",
+        "en": "「症状が軽くなる」 is about how bad it is, not how widely it's spread."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-477",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "古い自転車のペンキが<<はげて>>きた。",
+    "options": [
+      "取れて",
+      "汚れて",
+      "乾いて",
+      "割れて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "旧自行车的漆开始剥落了。",
+      "en": "The paint on my old bicycle has started to peel off."
+    },
+    "why": {
+      "zh": "线索：划线的「はげて」说的是油漆一点点脱落，对应「取れて」。\n词义：「はげる」（剥げる）＝（涂层、颜色）剥落，常说「ペンキがはげる」「メッキがはげる」；写作「禿げる」时指头发秃。",
+      "en": "Clue: the underlined 「はげて」 is the paint coming off bit by bit — 「取れて」.\nMeaning: 「はげる」 (剥げる) is a coating peeling off: 「ペンキがはげる」, 「メッキがはげる」; written 「禿げる」 it means going bald."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「汚れて」是变脏，漆并没有掉。",
+        "en": "「汚れて」 is getting dirty; the paint isn't coming off."
+      },
+      {
+        "zh": "「乾いて」是变干，不是剥落。",
+        "en": "「乾いて」 is drying, not peeling."
+      },
+      {
+        "zh": "「割れて」是裂开、碎掉，不是一层层剥落。",
+        "en": "「割れて」 is cracking or breaking, not peeling."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-478",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "その子のちょっとした<<しぐさ>>が、父親にそっくりだ。",
+    "options": [
+      "動作",
+      "口調",
+      "性格",
+      "服装"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "那孩子的一些小动作和他父亲一模一样。",
+      "en": "The child's little mannerisms are just like his father's."
+    },
+    "why": {
+      "zh": "线索：划线的「しぐさ」前有「ちょっとした」，指孩子做事时的小动作，对应「動作」。\n词义：「しぐさ」（仕草）＝举止、动作，常说「かわいいしぐさ」「何気ないしぐさ」。",
+      "en": "Clue: the underlined 「しぐさ」, with 「ちょっとした」 before it, is the little movements the child makes — 「動作」.\nMeaning: 「しぐさ」 (仕草) is a gesture or mannerism: 「かわいいしぐさ」, 「何気ないしぐさ」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「口調」是说话的语气，不是动作。",
+        "en": "「口調」 is tone of voice, not movement."
+      },
+      {
+        "zh": "「性格」是内在的性情，看不见动作。",
+        "en": "「性格」 is personality, not something you do with your body."
+      },
+      {
+        "zh": "「服装」是穿着，和动作无关。",
+        "en": "「服装」 is clothing, not movement."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-409",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "猫が飛び出してきて、彼は<<とっさに>>ブレーキを踏んだ。",
+    "options": [
+      "瞬間的に",
+      "思い切り",
+      "何度も",
+      "静かに"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "一只猫突然窜出来，他一下子踩了刹车。",
+      "en": "A cat darted out, and he hit the brakes on the spot."
+    },
+    "why": {
+      "zh": "线索：猫突然窜出来，来不及想就踩了刹车，划线的「とっさに」对应「瞬間的に」。\n词义：「とっさに」＝在一瞬间、下意识地，常说「とっさに隠れる」「とっさの判断」。",
+      "en": "Clue: a cat darts out and he brakes with no time to think — the underlined 「とっさに」 is 「瞬間的に」.\nMeaning: 「とっさに」 is on the spur of the moment, reflexively: 「とっさに隠れる」, 「とっさの判断」 (a split-second decision)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「思い切り」是用力，说的是力度不是时间。",
+        "en": "「思い切り」 is with full force, not in an instant."
+      },
+      {
+        "zh": "「何度も」是多次，与瞬间反应无关。",
+        "en": "「何度も」 is many times, not a split-second reaction."
+      },
+      {
+        "zh": "「静かに」是轻轻地，和瞬间无关。",
+        "en": "「静かに」 is gently, unrelated to timing."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-410",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "<<ひとまず>>休憩しましょう。",
+    "options": [
+      "とりあえず",
+      "もう一度",
+      "交代で",
+      "ゆっくり"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "先休息一下吧。",
+      "en": "Let's take a break for now."
+    },
+    "why": {
+      "zh": "线索：划线的「ひとまず」＝先这样做、之后再说，对应「とりあえず」。\n词义：「ひとまず」＝暂且、先告一段落，常说「ひとまず安心する」「ひとまず休憩する」；「とりあえず」常说「とりあえずビール」。",
+      "en": "Clue: the underlined 「ひとまず」 — do this for now and see later — is 「とりあえず」.\nMeaning: 「ひとまず」 is for now, for the time being: 「ひとまず安心する」 (be relieved for now), 「ひとまず休憩する」. 「とりあえず」 is the everyday word, as in 「とりあえずビール」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「もう一度」是再一次，不是暂且。",
+        "en": "「もう一度」 is once more, not for now."
+      },
+      {
+        "zh": "「交代で」是轮流，不是暂且。",
+        "en": "「交代で」 is taking turns."
+      },
+      {
+        "zh": "「ゆっくり」是慢慢地、好好地，不是暂且。",
+        "en": "「ゆっくり」 is at leisure, not for the time being."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-411",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "店員の態度は<<そっけなかった>>。",
+    "options": [
+      "冷たかった",
+      "落ち着いていた",
+      "大げさだった",
+      "慎重だった"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "店员的态度很冷淡。",
+      "en": "The shop assistant was curt."
+    },
+    "why": {
+      "zh": "线索：划线的「そっけなかった」说的是店员的态度不热情，对应「冷たかった」。\n词义：「そっけない」（素っ気ない）＝冷淡、爱理不理，常说「そっけない返事」「そっけない態度」。",
+      "en": "Clue: the underlined 「そっけなかった」 says the shop assistant's manner was unfriendly, which is 「冷たかった」.\nMeaning: 「そっけない」 (素っ気ない) is curt, offhand: 「そっけない返事」, 「そっけない態度」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「落ち着いていた」是沉着，没有冷淡的意思。",
+        "en": "「落ち着いていた」 is calm, not curt."
+      },
+      {
+        "zh": "「大げさだった」是夸张，与冷淡无关。",
+        "en": "「大げさだった」 is exaggerated, unrelated."
+      },
+      {
+        "zh": "「慎重だった」是小心谨慎，不是冷淡。",
+        "en": "「慎重だった」 is careful, not curt."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-412",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "この道は車の<<往来>>が激しい。",
+    "options": [
+      "行き来",
+      "騒音",
+      "渋滞",
+      "事故"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这条路车来车往非常频繁。",
+      "en": "There's heavy traffic on this road."
+    },
+    "why": {
+      "zh": "线索：划线的「往来」说的是车辆来来往往，对应「行き来」。\n词义：「往来」（おうらい）＝来往、通行，多用于书面，常说「人の往来が多い」；口语的「行き来」（いきき）常说「自由に行き来する」。",
+      "en": "Clue: the underlined 「往来」 is cars coming and going, which is 「行き来」.\nMeaning: 「往来」 (おうらい) is coming and going, traffic, mostly in writing: 「人の往来が多い」. The everyday 「行き来」 (いきき) is used as in 「自由に行き来する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「騒音」是噪音，不是车辆来往。",
+        "en": "「騒音」 is noise, not traffic flow."
+      },
+      {
+        "zh": "「渋滞」是堵车，车并不来往通行。",
+        "en": "「渋滞」 is a jam — the cars aren't moving."
+      },
+      {
+        "zh": "「事故」是交通事故，不是来往。",
+        "en": "「事故」 is accidents, not traffic."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-413",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "兄は<<無口な>>人だ。",
+    "options": [
+      "口数が少ない",
+      "正直な",
+      "穏やかな",
+      "頑固な"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "哥哥是个话很少的人。",
+      "en": "My older brother doesn't say much."
+    },
+    "why": {
+      "zh": "线索：划线的「無口な」形容哥哥这个人话很少，对应「口数が少ない」。\n词义：「無口」（むくち）＝不爱说话、寡言，常说「無口な人」；「口数」（くちかず）是话的多少，「口数が多い／少ない」。",
+      "en": "Clue: the underlined 「無口な」 describes the brother as a man of few words, which is 「口数が少ない」.\nMeaning: 「無口」 (むくち) is quiet, taciturn: 「無口な人」. 「口数」 (くちかず) is how much someone talks: 「口数が多い／少ない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「正直な」是诚实，与话多少无关。",
+        "en": "「正直な」 is honest, unrelated to talking."
+      },
+      {
+        "zh": "「穏やかな」是温和，话少不一定温和。",
+        "en": "「穏やかな」 is gentle; quiet people aren't necessarily gentle."
+      },
+      {
+        "zh": "「頑固な」是固执，不是话少。",
+        "en": "「頑固な」 is stubborn, not quiet."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-414",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "失敗したことを<<くよくよしても>>仕方がない。",
+    "options": [
+      "いつまでも気にしても",
+      "人に話しても",
+      "隠しても",
+      "謝っても"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "对失败的事耿耿于怀也没用。",
+      "en": "There's no point fretting over a failure."
+    },
+    "why": {
+      "zh": "线索：划线的「くよくよしても」＝对失败老是放不下，对应「いつまでも気にしても」。\n词义：「くよくよ」＝为小事或过去的事耿耿于怀，常说「くよくよ悩む」「くよくよするな」。",
+      "en": "Clue: the underlined 「くよくよしても」 — not letting go of a failure — is 「いつまでも気にしても」.\nMeaning: 「くよくよ」 is brooding over small or past things: 「くよくよ悩む」, 「くよくよするな」 (don't dwell on it)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「人に話す」是告诉别人，不是耿耿于怀。",
+        "en": "「人に話す」 is telling people, not brooding."
+      },
+      {
+        "zh": "「隠す」是隐瞒，不是耿耿于怀。",
+        "en": "「隠す」 is hiding it."
+      },
+      {
+        "zh": "「謝る」是道歉，不是耿耿于怀。",
+        "en": "「謝る」 is apologising."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-415",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "姉は<<几帳面な>>性格だ。",
+    "options": [
+      "きちんとした",
+      "怒りっぽい",
+      "おしゃべりな",
+      "気の強い"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "姐姐性格一丝不苟。",
+      "en": "My older sister is very meticulous."
+    },
+    "why": {
+      "zh": "线索：划线的「几帳面な」形容姐姐的性格做事规规矩矩，对应「きちんとした」。\n词义：「几帳面」（きちょうめん）＝一丝不苟、规规矩矩，常说「几帳面な人」「几帳面に日記をつける」。",
+      "en": "Clue: the underlined 「几帳面な」 describes the sister as orderly and precise, which is 「きちんとした」.\nMeaning: 「几帳面」 (きちょうめん) is meticulous, methodical: 「几帳面な人」, 「几帳面に日記をつける」 (keep a diary faithfully)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「怒りっぽい」是爱生气，与认真无关。",
+        "en": "「怒りっぽい」 is short-tempered, unrelated."
+      },
+      {
+        "zh": "「おしゃべりな」是话多，与认真无关。",
+        "en": "「おしゃべりな」 is talkative."
+      },
+      {
+        "zh": "「気の強い」是要强、好胜，不是一丝不苟。",
+        "en": "「気の強い」 is strong-willed, not meticulous."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-416",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "実際の数字は予想と<<かけ離れていた>>。",
+    "options": [
+      "大きく違っていた",
+      "少しずれていた",
+      "比べられていた",
+      "結びついていた"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "实际的数字和预想相差甚远。",
+      "en": "The actual figures were far from what was expected."
+    },
+    "why": {
+      "zh": "线索：划线的「かけ離れていた」＝实际数字和预想差得很远，对应「大きく違っていた」。\n词义：「かけ離れる」（かけはなれる）＝相差悬殊，常说「〜とかけ離れている」「現実とかけ離れた話」。",
+      "en": "Clue: the underlined 「かけ離れていた」 — the real figures were far from the forecast — is 「大きく違っていた」.\nMeaning: 「かけ離れる」 (かけはなれる) is to be worlds apart: 「〜とかけ離れている」, 「現実とかけ離れた話」 (a story far removed from reality)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「少しずれていた」只是差一点，程度不够；「かけ離れる」是差得很远。",
+        "en": "「少しずれていた」 is only slightly off; 「かけ離れる」 is a big gap."
+      },
+      {
+        "zh": "「比べられていた」是被拿来比较，没说差多少。",
+        "en": "「比べられていた」 is being compared, not differing."
+      },
+      {
+        "zh": "「結びついていた」是有联系，不是相差很远。",
+        "en": "「結びついていた」 is being linked, not far apart."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-417",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "彼の意見は<<もっともだ>>。",
+    "options": [
+      "筋が通っている",
+      "珍しい",
+      "遠回しだ",
+      "大胆だ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他的意见很有道理。",
+      "en": "His opinion makes perfect sense."
+    },
+    "why": {
+      "zh": "线索：划线的「もっともだ」评价他的意见合情合理，对应「筋が通っている」。\n词义：「もっとも」＝有道理、理所当然，常说「もっともな意見」「おっしゃることはもっともです」；副词「最も」（もっとも，最）是另一个词。",
+      "en": "Clue: the underlined 「もっともだ」 judges his opinion reasonable, which is 「筋が通っている」 (it holds together).\nMeaning: 「もっとも」 is reasonable, quite understandable: 「もっともな意見」, 「おっしゃることはもっともです」. The adverb 「最も」 (もっとも, most) is a different word."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「珍しい」是少见，不是合理。",
+        "en": "「珍しい」 is unusual, not reasonable."
+      },
+      {
+        "zh": "「遠回しだ」是说法委婉，不是合理。",
+        "en": "「遠回しだ」 is indirect, not reasonable."
+      },
+      {
+        "zh": "「大胆だ」是大胆，不是合理。",
+        "en": "「大胆だ」 is bold, not reasonable."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-418",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "工事は<<着々と>>進んでいる。",
+    "options": [
+      "順調に",
+      "急速に",
+      "静かに",
+      "交代で"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "工程正在稳步推进。",
+      "en": "The construction work is moving steadily ahead."
+    },
+    "why": {
+      "zh": "线索：划线的「着々と」说工程一步步稳定推进，对应「順調に」。\n词义：「着々と」（ちゃくちゃくと）＝稳步地、一步一个脚印，常说「準備が着々と進む」「着々と準備を進める」。",
+      "en": "Clue: the underlined 「着々と」 says the work is moving forward step by step, which is 「順調に」.\nMeaning: 「着々と」 (ちゃくちゃくと) is steadily, step by step: 「準備が着々と進む」, 「着々と準備を進める」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「急速に」是飞快地，「着々」强调稳步而不是速度快。",
+        "en": "「急速に」 is rapidly; 「着々」 stresses steadiness, not speed."
+      },
+      {
+        "zh": "「静かに」是安静地，与进展方式无关。",
+        "en": "「静かに」 is quietly, unrelated to progress."
+      },
+      {
+        "zh": "「交代で」是轮班，不是稳步。",
+        "en": "「交代で」 is in shifts, not steadily."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-419",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "彼は先に<<勘定>>を済ませた。",
+    "options": [
+      "支払い",
+      "予約",
+      "注文",
+      "準備"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他先结了账。",
+      "en": "He settled the bill first."
+    },
+    "why": {
+      "zh": "线索：「先に〜を済ませた」四个选项都能接，关键在「勘定」本身：在店里指结账，对应「支払い」。\n词义：「勘定」（かんじょう）＝结账、账单，也指计算，常说「お勘定をお願いします」「勘定に入れる」（算在内）。",
+      "en": "Clue: 「先に〜を済ませた」 fits every option; the key is 「勘定」 itself, which here is the bill — 「支払い」.\nMeaning: 「勘定」 (かんじょう) is the bill, or counting: 「お勘定をお願いします」 (the bill, please), 「勘定に入れる」 (take into account)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「予約」是预订，不是结账。",
+        "en": "「予約」 is a reservation."
+      },
+      {
+        "zh": "「注文」是点菜，不是结账。",
+        "en": "「注文」 is ordering."
+      },
+      {
+        "zh": "「準備」是准备，不是结账。",
+        "en": "「準備」 is preparation."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-420",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<案の定>>、チームは試合に負けた。",
+    "options": [
+      "思ったとおり",
+      "あっという間に",
+      "久しぶりに",
+      "残念ながら"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "果然不出所料，队伍输了比赛。",
+      "en": "Just as I'd feared, the team lost the match."
+    },
+    "why": {
+      "zh": "线索：划线的「案の定」＝结果和事先想的一样，对应「思ったとおり」。\n词义：「案の定」（あんのじょう）＝果然、不出所料，多用于担心的坏事真的发生，如「案の定、雨が降ってきた」。",
+      "en": "Clue: the underlined 「案の定」 — it turned out as I'd thought — is 「思ったとおり」.\nMeaning: 「案の定」 (あんのじょう) is just as expected, mostly when a feared outcome comes true: 「案の定、雨が降ってきた」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「あっという間に」是转眼间，不是果然。",
+        "en": "「あっという間に」 is in no time."
+      },
+      {
+        "zh": "「久しぶりに」是隔了很久，不是果然。",
+        "en": "「久しぶりに」 is for the first time in a while."
+      },
+      {
+        "zh": "「残念ながら」只表示遗憾，没有“如所料”的意思。",
+        "en": "「残念ながら」 only expresses regret, not 'as expected'."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-421",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "新しい仕事のやり方に<<とまどっている>>。",
+    "options": [
+      "困っている",
+      "反対している",
+      "感心している",
+      "期待している"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "对新的工作方法感到不知所措。",
+      "en": "I'm at a loss with the new way of working."
+    },
+    "why": {
+      "zh": "线索：划线的「とまどっている」＝面对新的工作方法不知怎么办才好，对应「困っている」。\n词义：「とまどう」（戸惑う）＝因突然或不熟悉而不知所措，常说「突然の質問にとまどう」「とまどいを感じる」。",
+      "en": "Clue: the underlined 「とまどっている」 — not knowing what to do with the new way of working — is 「困っている」.\nMeaning: 「とまどう」 (戸惑う) is being thrown by something sudden or unfamiliar: 「突然の質問にとまどう」, 「とまどいを感じる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「反対している」是反对，不是不知所措。",
+        "en": "「反対している」 is opposing it."
+      },
+      {
+        "zh": "「感心している」是佩服，不是困惑。",
+        "en": "「感心している」 is being impressed."
+      },
+      {
+        "zh": "「期待している」是期待，不是困惑。",
+        "en": "「期待している」 is looking forward to it."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-422",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "彼はその件について<<一切>>話さなかった。",
+    "options": [
+      "全く",
+      "正直に",
+      "詳しく",
+      "二度と"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "关于那件事，他只字未提。",
+      "en": "He said absolutely nothing about the matter."
+    },
+    "why": {
+      "zh": "线索：划线的「一切」和否定「話さなかった」搭配，表示完全不说，对应「全く」。\n词义：「一切」（いっさい）＝后接否定表示“完全不”，常说「一切関係ない」；不接否定时是名词“全部”，如「一切を任せる」。",
+      "en": "Clue: the underlined 「一切」 pairs with the negative 「話さなかった」 — not a word — which is 「全く」.\nMeaning: 「一切」 (いっさい) with a negative is not at all: 「一切関係ない」. Without one it's a noun, everything: 「一切を任せる」 (leave it all to someone)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「正直に話さなかった」是没说实话，而不是什么都没说。",
+        "en": "「正直に話さなかった」 means he wasn't honest, not that he said nothing."
+      },
+      {
+        "zh": "「詳しく話さなかった」是没细说，可能说了一点。",
+        "en": "「詳しく話さなかった」 means not in detail — he may have said a little."
+      },
+      {
+        "zh": "「二度と話さなかった」是之后再也没说，暗示说过一次。",
+        "en": "「二度と話さなかった」 means never again, implying once."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-423",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 3,
+    "stem": "この町の発展は<<著しい>>。",
+    "options": [
+      "目覚ましい",
+      "意外だ",
+      "一時的だ",
+      "計画的だ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这个城镇的发展十分显著。",
+      "en": "This town's growth has been remarkable."
+    },
+    "why": {
+      "zh": "线索：划线的「著しい」说城镇发展的程度非常明显，对应「目覚ましい」。\n词义：「著しい」（いちじるしい）＝显著，常说「著しい進歩」「著しく変化する」。\n辨析：「目覚ましい」（めざましい）多用于值得称赞的好事，如「目覚ましい活躍」；「著しい」也可说坏事，如「著しく低下する」。",
+      "en": "Clue: the underlined 「著しい」 says the town's growth is striking, which is 「目覚ましい」.\nMeaning: 「著しい」 (いちじるしい) is marked, remarkable: 「著しい進歩」, 「著しく変化する」.\nContrast: 「目覚ましい」 (めざましい) is for admirable things, as in 「目覚ましい活躍」; 「著しい」 also works for bad ones: 「著しく低下する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「意外だ」是出乎意料，不是程度显著。",
+        "en": "「意外だ」 is surprising, not remarkable in degree."
+      },
+      {
+        "zh": "「一時的だ」是暂时的，与显著无关。",
+        "en": "「一時的だ」 is temporary."
+      },
+      {
+        "zh": "「計画的だ」是有计划的，与显著无关。",
+        "en": "「計画的だ」 is planned."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-424",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "売り上げが<<徐々に>>回復してきた。",
+    "options": [
+      "少しずつ",
+      "やっと",
+      "再び",
+      "予想どおり"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "销售额逐渐恢复了。",
+      "en": "Sales have gradually picked up."
+    },
+    "why": {
+      "zh": "线索：划线的「徐々に」修饰「回復してきた」，一点一点地恢复，对应「少しずつ」。\n词义：「徐々に」（じょじょに）＝逐渐、慢慢地，常说「徐々に慣れる」「徐々に増える」。",
+      "en": "Clue: the underlined 「徐々に」 goes with 「回復してきた」 — recovering bit by bit — which is 「少しずつ」.\nMeaning: 「徐々に」 (じょじょに) is gradually: 「徐々に慣れる」, 「徐々に増える」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「やっと」是终于，强调等了很久，不是渐渐。",
+        "en": "「やっと」 is at last, not gradually."
+      },
+      {
+        "zh": "「再び」是再次，不是渐渐。",
+        "en": "「再び」 is again."
+      },
+      {
+        "zh": "「予想どおり」是如预期，不是渐渐。",
+        "en": "「予想どおり」 is as expected."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-425",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "彼は<<ささいな>>ことですぐ怒る。",
+    "options": [
+      "小さな",
+      "個人的な",
+      "昔の",
+      "他人の"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他为一点小事就生气。",
+      "en": "He gets angry over the smallest things."
+    },
+    "why": {
+      "zh": "线索：划线的「ささいな」修饰「こと」，即一点小事，对应「小さな」。\n词义：「ささい」（些細）＝微不足道，常说「ささいなミス」「ささいなことでけんかする」。",
+      "en": "Clue: the underlined 「ささいな」 goes with 「こと」 — a trifle — which is 「小さな」.\nMeaning: 「ささい」 (些細) is trivial: 「ささいなミス」, 「ささいなことでけんかする」 (quarrel over nothing)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「個人的な」是私人的，与大小无关。",
+        "en": "「個人的な」 is personal, not trivial."
+      },
+      {
+        "zh": "「昔の」是以前的事，不是小事。",
+        "en": "「昔の」 is from the past."
+      },
+      {
+        "zh": "「他人の」是别人的事，不是小事。",
+        "en": "「他人の」 is other people's business."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-426",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "この地方で十二月に雪が降るのは<<まれだ>>。",
+    "options": [
+      "毎年のことだ",
+      "めったにない",
+      "危険だ",
+      "予想どおりだ"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "这个地区十二月下雪是很少见的。",
+      "en": "Snow in December is rare in this region."
+    },
+    "why": {
+      "zh": "线索：划线的「まれだ」说这个地区十二月下雪很少见，对应「めったにない」。\n词义：「まれ」（稀）＝罕见、很少发生，常说「まれなケース」「まれに見る大雪」；副词「まれに」＝偶尔、很少。",
+      "en": "Clue: the underlined 「まれだ」 says December snow is unusual here, which is 「めったにない」.\nMeaning: 「まれ」 (稀) is rare: 「まれなケース」, 「まれに見る大雪」 (an unusually heavy snowfall). The adverb 「まれに」 is rarely, once in a while."
+    },
+    "wrong": [
+      {
+        "zh": "「毎年のことだ」是每年都有，意思相反。",
+        "en": "「毎年のことだ」 is 'happens every year' — the opposite."
+      },
+      null,
+      {
+        "zh": "「危険だ」是危险，与少见无关。",
+        "en": "「危険だ」 is dangerous, not rare."
+      },
+      {
+        "zh": "「予想どおりだ」是和预料一样，不是少见。",
+        "en": "「予想どおりだ」 is 'as expected', not rare."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-427",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "知らない男が、さっきから家の前を<<うろうろして>>いる。",
+    "options": [
+      "行ったり来たりして",
+      "急ぎ足で歩いて",
+      "長い時間座り込んで",
+      "あちこち写真を撮って"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "一个陌生男人从刚才起就在家门口转来转去。",
+      "en": "A man I don't know has been hanging around outside the house for a while."
+    },
+    "why": {
+      "zh": "线索：划线的「うろうろして」＝陌生男人在家门口来回走动，对应「行ったり来たりして」。\n词义：「うろうろ」＝没有目的地来回转悠，常带可疑或不知所措的语感，常说「うろうろする」「駅の周りをうろうろする」。",
+      "en": "Clue: the underlined 「うろうろして」 — a stranger moving to and fro outside the house — is 「行ったり来たりして」.\nMeaning: 「うろうろ」 is wandering about aimlessly, often suspicious or lost: 「うろうろする」, 「駅の周りをうろうろする」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「急ぎ足で歩く」是快步走，不是来回转。",
+        "en": "「急ぎ足で歩く」 is walking quickly, not loitering."
+      },
+      {
+        "zh": "「座り込む」是坐着不动。",
+        "en": "「座り込む」 is sitting down and staying put."
+      },
+      {
+        "zh": "「写真を撮る」是拍照，与来回走动无关。",
+        "en": "「写真を撮る」 is taking photos, unrelated to wandering."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-428",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "弟は<<ぶつぶつ言いながら>>、部屋を片付けた。",
+    "options": [
+      "歌を歌いながら",
+      "にこにこ笑いながら",
+      "文句を言いながら",
+      "ずっと黙ったまま"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "弟弟一边嘟囔着一边收拾房间。",
+      "en": "My little brother tidied his room, grumbling the whole time."
+    },
+    "why": {
+      "zh": "线索：划线的「ぶつぶつ言いながら」＝弟弟一边收拾一边小声抱怨，对应「文句を言いながら」。\n词义：「ぶつぶつ」＝小声嘟囔，多指发牢骚，常说「ぶつぶつ言う」「ぶつぶつ文句を言う」。",
+      "en": "Clue: the underlined 「ぶつぶつ言いながら」 — muttering complaints while tidying — is 「文句を言いながら」.\nMeaning: 「ぶつぶつ」 is muttering, usually grumbling: 「ぶつぶつ言う」, 「ぶつぶつ文句を言う」."
+    },
+    "wrong": [
+      {
+        "zh": "「歌を歌う」是唱歌，不是发牢骚。",
+        "en": "「歌を歌う」 is singing, not grumbling."
+      },
+      {
+        "zh": "「笑う」是笑，和不满相反。",
+        "en": "「笑う」 is laughing, the opposite of grumbling."
+      },
+      null,
+      {
+        "zh": "「黙ったまま」是一言不发，与「言いながら」相反。",
+        "en": "「黙ったまま」 is saying nothing — the opposite."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-429",
+    "type": "iikae",
+    "difficulty": 3,
+    "stem": "今日は、教室が<<いやに>>静かだ。",
+    "options": [
+      "妙に",
+      "少し",
+      "再び",
+      "まだ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "今天教室里静得出奇。",
+      "en": "The classroom is oddly quiet today."
+    },
+    "why": {
+      "zh": "线索：划线的「いやに」修饰「静かだ」，静得反常、让人觉得不对劲，对应「妙に」。\n词义：「いやに」＝异常地、出奇地，带说话人觉得奇怪或不舒服的语感，常说「いやに親切だ」「今日はいやに暑い」。",
+      "en": "Clue: the underlined 「いやに」 goes with 「静かだ」 — quiet in a way that feels off — which is 「妙に」.\nMeaning: 「いやに」 is oddly, unusually, with a sense that something isn't right: 「いやに親切だ」, 「今日はいやに暑い」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「少し」是稍微，程度和“出奇”正好相反。",
+        "en": "「少し」 is 'a little' — not 'unusually'."
+      },
+      {
+        "zh": "「再び」是再次。",
+        "en": "「再び」 is 'again'."
+      },
+      {
+        "zh": "「まだ」是还，不表示异常。",
+        "en": "「まだ」 is 'still', not 'unusually'."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-430",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "珍しい切手を<<入手した>>。",
+    "options": [
+      "人に売った",
+      "手に入れた",
+      "交換した",
+      "人に預けた"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "我弄到了珍贵的邮票。",
+      "en": "I got hold of a rare stamp."
+    },
+    "why": {
+      "zh": "线索：划线的「入手した」的对象是珍贵的邮票，即弄到了手，对应「手に入れた」。\n词义：「入手」（にゅうしゅ）＝得到、弄到手，多用于书面，常说「情報を入手する」「入手が難しい」。",
+      "en": "Clue: the underlined 「入手した」 takes the rare stamp as its object — got hold of it — which is 「手に入れた」.\nMeaning: 「入手」 (にゅうしゅ) is obtaining, mostly in writing: 「情報を入手する」, 「入手が難しい」 (hard to come by)."
+    },
+    "wrong": [
+      {
+        "zh": "「売った」是卖掉，方向相反。",
+        "en": "「売った」 is sold — the opposite direction."
+      },
+      null,
+      {
+        "zh": "「交換した」是交换，不一定是得到。",
+        "en": "「交換した」 is exchanged, not simply obtained."
+      },
+      {
+        "zh": "「預けた」是寄存给别人。",
+        "en": "「預けた」 is left it with someone."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-431",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "暑い中、一日中歩き回って、すっかり<<ばててしまった>>。",
+    "options": [
+      "おなかがすいてしまった",
+      "とても疲れてしまった",
+      "足をけがしてしまった",
+      "眠れなくなってしまった"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "大热天里走了一整天，彻底累垮了。",
+      "en": "Walking around all day in the heat, I was completely worn out."
+    },
+    "why": {
+      "zh": "线索：「暑い中」「一日中歩き回って」之后的「ばてる」＝累垮了，对应「とても疲れてしまった」。\n词义：「ばてる」（口语）＝累得精疲力竭，常说「夏ばて」「暑さでばてる」。",
+      "en": "Clue: after 「暑い中」 and 「一日中歩き回って」, 「ばてる」 means worn out — 「とても疲れてしまった」.\nMeaning: 「ばてる」 (casual) is to be exhausted: 「夏ばて」 (summer fatigue), 「暑さでばてる」."
+    },
+    "wrong": [
+      {
+        "zh": "「おなかがすいてしまった」是饿了，不是累。",
+        "en": "「おなかがすいてしまった」 is hungry, not worn out."
+      },
+      null,
+      {
+        "zh": "「足をけがしてしまった」是脚受伤，不等于全身疲惫。",
+        "en": "「足をけがしてしまった」 is an injured foot, not exhaustion."
+      },
+      {
+        "zh": "「眠れなくなってしまった」是睡不着，不是累。",
+        "en": "「眠れなくなってしまった」 is not being able to sleep."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-432",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "手術のあと、父の体調は順調に<<回復した>>。",
+    "options": [
+      "悪くなった",
+      "変わらなかった",
+      "よくなった",
+      "落ち着かなかった"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "手术后，父亲的身体顺利恢复了。",
+      "en": "After the operation, my father's health recovered well."
+    },
+    "why": {
+      "zh": "线索：划线的「回復した」的主语是手术后父亲的身体状况，对应「よくなった」。\n词义：「回復」（かいふく）＝恢复到原来的好状态，常说「体力が回復する」「景気が回復する」。",
+      "en": "Clue: the subject of the underlined 「回復した」 is the father's health after the operation, so it's 「よくなった」.\nMeaning: 「回復」 (かいふく) is getting back to a good state: 「体力が回復する」, 「景気が回復する」 (the economy recovers)."
+    },
+    "wrong": [
+      {
+        "zh": "「悪くなった」是变坏，意思相反。",
+        "en": "「悪くなった」 is got worse — the opposite."
+      },
+      {
+        "zh": "「変わらなかった」是没变化。",
+        "en": "「変わらなかった」 is didn't change."
+      },
+      null,
+      {
+        "zh": "「落ち着かなかった」是不稳定，不是恢复。",
+        "en": "「落ち着かなかった」 is didn't settle, not recovered."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-433",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "彼はだれにも言わずに、<<ひそかに>>転職の準備を進めていた。",
+    "options": [
+      "こっそりと",
+      "急いで",
+      "何度も",
+      "わざと"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他没告诉任何人，悄悄地做着跳槽的准备。",
+      "en": "Without telling anyone, he was quietly preparing to change jobs."
+    },
+    "why": {
+      "zh": "线索：「だれにも言わずに」，不让别人知道地进行，「ひそかに」＝「こっそりと」。\n词义：「ひそかに」（密かに）＝暗中、悄悄地，常说「ひそかに計画する」「ひそかな楽しみ」。",
+      "en": "Clue: 「だれにも言わずに」 — done without others knowing, so 「ひそかに」 = 「こっそりと」.\nMeaning: 「ひそかに」 (密かに) is secretly, quietly: 「ひそかに計画する」, 「ひそかな楽しみ」 (a secret pleasure)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「急いで」是匆忙地，没有“不让人知道”的意思。",
+        "en": "「急いで」 is in a hurry, not in secret."
+      },
+      {
+        "zh": "「何度も」是多次，表示次数，不是“悄悄地”。",
+        "en": "「何度も」 is many times — frequency, not secrecy."
+      },
+      {
+        "zh": "「わざと」是故意地，和“暗中”不同。",
+        "en": "「わざと」 is on purpose, not in secret."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-434",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "徹夜して、レポートを<<仕上げた>>。",
+    "options": [
+      "提出した",
+      "書き始めた",
+      "完成させた",
+      "書き直した"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "熬夜把报告写完了。",
+      "en": "I stayed up all night and finished the report."
+    },
+    "why": {
+      "zh": "线索：划线的「仕上げた」的对象是报告，熬夜把它做完，对应「完成させた」。\n词义：「仕上げる」（しあげる）＝把工作做完、做好最后收尾，常说「作品を仕上げる」；名词「最後の仕上げ」＝最后的收尾。",
+      "en": "Clue: the underlined 「仕上げた」 takes the report as its object — finished it overnight — which is 「完成させた」.\nMeaning: 「仕上げる」 (しあげる) is to finish off a piece of work: 「作品を仕上げる」; the noun is in 「最後の仕上げ」 (the finishing touches)."
+    },
+    "wrong": [
+      {
+        "zh": "「提出した」是交上去，完成后才提交，意思不同。",
+        "en": "「提出した」 is handed in — a different step."
+      },
+      {
+        "zh": "「書き始めた」是开始写，意思相反。",
+        "en": "「書き始めた」 is started writing — the opposite."
+      },
+      null,
+      {
+        "zh": "「書き直した」是重写，不是完成。",
+        "en": "「書き直した」 is rewrote, not finished."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-435",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "明日の面接のことを考えると、<<憂鬱だ>>。",
+    "options": [
+      "気が楽だ",
+      "わくわくする",
+      "自信がある",
+      "気が重い"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "一想到明天的面试就心情沉重。",
+      "en": "Thinking about tomorrow's interview gets me down."
+    },
+    "why": {
+      "zh": "线索：想到明天的面试心情沉重，划线的「憂鬱だ」对应「気が重い」。\n词义：「憂鬱」（ゆううつ）＝忧郁、心情沉闷，常说「憂鬱な気分」「月曜日は憂鬱だ」；「気が重い」＝心里有负担、提不起劲。",
+      "en": "Clue: thinking of tomorrow's interview weighs on me — the underlined 「憂鬱だ」 is 「気が重い」.\nMeaning: 「憂鬱」 (ゆううつ) is gloom, low spirits: 「憂鬱な気分」, 「月曜日は憂鬱だ」. 「気が重い」 is dreading something, feeling weighed down."
+    },
+    "wrong": [
+      {
+        "zh": "「気が楽だ」是轻松，意思相反。",
+        "en": "「気が楽だ」 is relaxed — the opposite."
+      },
+      {
+        "zh": "「わくわくする」是兴奋期待，意思相反。",
+        "en": "「わくわくする」 is excited — the opposite."
+      },
+      {
+        "zh": "「自信がある」是有信心，与忧郁不同。",
+        "en": "「自信がある」 is confident, not gloomy."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-436",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "笛が鳴ると、選手たちは<<一斉に>>走り出した。",
+    "options": [
+      "一人ずつ順番に",
+      "思いきり速く",
+      "みんな同時に",
+      "大きな声を出して"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "哨声一响，选手们一齐跑了出去。",
+      "en": "When the whistle blew, the runners all set off together."
+    },
+    "why": {
+      "zh": "线索：哨声一响选手们同时起跑，划线的「一斉に」对应「みんな同時に」。\n词义：「一斉に」（いっせいに）＝大家同时、一齐，常说「一斉に立ち上がる」「一斉に拍手する」。",
+      "en": "Clue: at the whistle the runners all start at once — the underlined 「一斉に」 is 「みんな同時に」.\nMeaning: 「一斉に」 (いっせいに) is all together, at the same moment: 「一斉に立ち上がる」, 「一斉に拍手する」."
+    },
+    "wrong": [
+      {
+        "zh": "「一人ずつ順番に」是一个一个，意思相反。",
+        "en": "「一人ずつ順番に」 is one at a time — the opposite."
+      },
+      {
+        "zh": "「思いきり速く」是全力快跑，不表示大家一起。",
+        "en": "「思いきり速く」 is as fast as possible, not all together."
+      },
+      null,
+      {
+        "zh": "「大きな声を出して」是大声喊，与一齐无关。",
+        "en": "「大きな声を出して」 is shouting, unrelated to all together."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-437",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "水は、人間の生活に<<欠かせない>>。",
+    "options": [
+      "少しあればいい",
+      "多すぎてはいけない",
+      "なくてはならない",
+      "害がある"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "水对人的生活来说不可或缺。",
+      "en": "Water is indispensable to human life."
+    },
+    "why": {
+      "zh": "线索：水对人类生活来说缺少不了，划线的「欠かせない」对应「なくてはならない」。\n词义：「欠かせない」（かかせない）＝不可缺少，常说「〜に欠かせない」「生活に欠かせない存在」。",
+      "en": "Clue: water is something human life can't do without — the underlined 「欠かせない」 is 「なくてはならない」.\nMeaning: 「欠かせない」 (かかせない) is indispensable: 「〜に欠かせない」, 「生活に欠かせない存在」."
+    },
+    "wrong": [
+      {
+        "zh": "「少しあればいい」是有一点就行，不是不可缺。",
+        "en": "「少しあればいい」 is 'a little will do', not indispensable."
+      },
+      {
+        "zh": "「多すぎてはいけない」是不能太多。",
+        "en": "「多すぎてはいけない」 is 'mustn't be too much'."
+      },
+      null,
+      {
+        "zh": "「害がある」是有害，意思相反。",
+        "en": "「害がある」 is harmful — the opposite."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-438",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "旅行先で財布をなくして、<<途方に暮れた>>。",
+    "options": [
+      "自分の不注意にとても腹が立った",
+      "どうしたらいいか分からなくなった",
+      "あちこち急いで探し回った",
+      "すぐに近くの警察に届けた"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "在旅行地丢了钱包，不知所措。",
+      "en": "I lost my wallet on a trip and was at a complete loss."
+    },
+    "why": {
+      "zh": "线索：在旅行地丢了钱包，不知该怎么办，划线的「途方に暮れた」对应「どうしたらいいか分からなくなった」。\n词义：「途方に暮れる」（とほうにくれる）＝想不出办法、不知所措，是固定说法；「途方」也见于「途方もない計画」（离谱的计划）。",
+      "en": "Clue: wallet lost on a trip, no idea what to do — the underlined 「途方に暮れた」 is 「どうしたらいいか分からなくなった」.\nMeaning: 「途方に暮れる」 (とほうにくれる) is a set phrase: to be at a complete loss. 「途方」 also appears in 「途方もない計画」 (an outrageous plan)."
+    },
+    "wrong": [
+      {
+        "zh": "「腹が立った」是生气，不是不知所措。",
+        "en": "「腹が立った」 is got angry, not at a loss."
+      },
+      null,
+      {
+        "zh": "「探し回った」是到处找，是具体行动，不是不知所措。",
+        "en": "「探し回った」 is searched everywhere — an action, not being at a loss."
+      },
+      {
+        "zh": "「警察に届けた」是报警，说明知道该怎么做。",
+        "en": "「警察に届けた」 is reported it — knowing exactly what to do."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-439",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "初めての一人旅は、<<心細かった>>。",
+    "options": [
+      "楽しかった",
+      "疲れた",
+      "不安だった",
+      "退屈だった"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "第一次一个人旅行，心里很没底。",
+      "en": "My first trip alone made me feel uneasy."
+    },
+    "why": {
+      "zh": "线索：第一次一个人旅行，没人可依靠，划线的「心細かった」对应「不安だった」。\n词义：「心細い」（こころぼそい）＝没有依靠而不安，常说「一人では心細い」「心細い思いをする」。",
+      "en": "Clue: a first trip alone, with no one to lean on — the underlined 「心細かった」 is 「不安だった」.\nMeaning: 「心細い」 (こころぼそい) is feeling uneasy for lack of support: 「一人では心細い」, 「心細い思いをする」."
+    },
+    "wrong": [
+      {
+        "zh": "「楽しかった」是开心，与不安相反。",
+        "en": "「楽しかった」 is fun — the opposite."
+      },
+      {
+        "zh": "「疲れた」是累了，不是不安。",
+        "en": "「疲れた」 is tired, not uneasy."
+      },
+      null,
+      {
+        "zh": "「退屈だった」是无聊，不是不安。",
+        "en": "「退屈だった」 is boring, not uneasy."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-440",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "その番組は人気がなくて、三か月で<<打ち切られた>>。",
+    "options": [
+      "終わりにされた",
+      "延長された",
+      "内容を変えられた",
+      "再開された"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "那个节目因为没人气，三个月就被停播了。",
+      "en": "The show wasn't popular and was axed after three months."
+    },
+    "why": {
+      "zh": "线索：节目没人气，三个月就停了，划线的「打ち切られた」对应「終わりにされた」。\n词义：「打ち切る」（うちきる）＝中途停止、不再继续，常说「交渉を打ち切る」「番組が打ち切りになる」。",
+      "en": "Clue: the show wasn't popular and stopped after three months — the underlined 「打ち切られた」 is 「終わりにされた」.\nMeaning: 「打ち切る」 (うちきる) is to cut something off partway: 「交渉を打ち切る」, 「番組が打ち切りになる」 (a show gets cancelled)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「延長された」是延长，意思相反。",
+        "en": "「延長された」 is extended — the opposite."
+      },
+      {
+        "zh": "「内容を変えられた」是改内容，节目还在继续。",
+        "en": "「内容を変えられた」 is changed — the show goes on."
+      },
+      {
+        "zh": "「再開された」是重新开始。",
+        "en": "「再開された」 is resumed."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-441",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "この町には、<<かつて>>大きな工場があった。",
+    "options": [
+      "今も",
+      "いくつも",
+      "町の中心に",
+      "以前"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "这个镇上曾经有一家大工厂。",
+      "en": "This town once had a large factory."
+    },
+    "why": {
+      "zh": "线索：划线的「かつて」配合过去式「あった」，说以前有，对应「以前」。\n词义：「かつて」＝从前、曾经，常说「かつての〜」「かつて住んでいた町」；「かつてない」＝前所未有。",
+      "en": "Clue: the underlined 「かつて」 goes with the past 「あった」 — there used to be — which is 「以前」.\nMeaning: 「かつて」 is once, formerly: 「かつての〜」, 「かつて住んでいた町」. 「かつてない」 is unprecedented."
+    },
+    "wrong": [
+      {
+        "zh": "「今も」是现在也有，与过去相反。",
+        "en": "「今も」 is 'still now' — the opposite."
+      },
+      {
+        "zh": "「いくつも」是好几个，说的是数量。",
+        "en": "「いくつも」 is 'several' — about number."
+      },
+      {
+        "zh": "「町の中心に」是地点，不是时间。",
+        "en": "「町の中心に」 is a place, not a time."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-442",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "みんなの前でほめられて、彼は<<照れていた>>。",
+    "options": [
+      "得意そうな顔をしていた",
+      "不満そうにしていた",
+      "とても驚いていた",
+      "恥ずかしそうにしていた"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "在大家面前被表扬，他很不好意思。",
+      "en": "Praised in front of everyone, he looked embarrassed."
+    },
+    "why": {
+      "zh": "线索：在大家面前被表扬后的反应，划线的「照れていた」对应「恥ずかしそうにしていた」。\n词义：「照れる」（てれる）＝被夸奖或受注目时难为情，常说「ほめられて照れる」「照れ笑い」（不好意思地笑）。",
+      "en": "Clue: his reaction to being praised in public — the underlined 「照れていた」 is 「恥ずかしそうにしていた」.\nMeaning: 「照れる」 (てれる) is feeling bashful at praise or attention: 「ほめられて照れる」, 「照れ笑い」 (a sheepish smile)."
+    },
+    "wrong": [
+      {
+        "zh": "「得意そう」是得意洋洋，与害羞相反。",
+        "en": "「得意そう」 is looking proud — the opposite."
+      },
+      {
+        "zh": "「不満そう」是不满。",
+        "en": "「不満そう」 is looking dissatisfied."
+      },
+      {
+        "zh": "「驚いていた」是吃惊，不是害羞。",
+        "en": "「驚いていた」 is surprised, not bashful."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-mg-443",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "彼女はとても<<有能な>>社員だ。",
+    "options": [
+      "仕事ができる",
+      "人気がある",
+      "真面目に働く",
+      "経験が長い"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "她是非常能干的员工。",
+      "en": "She's a very capable employee."
+    },
+    "why": {
+      "zh": "线索：划线的「有能な」形容员工能干，对应「仕事ができる」。\n词义：「有能」（ゆうのう）＝有才干、能力强，常说「有能な人材」「有能な部下」；反义是「無能」（むのう）。",
+      "en": "Clue: the underlined 「有能な」 describes her as a capable employee, which is 「仕事ができる」.\nMeaning: 「有能」 (ゆうのう) is able, competent: 「有能な人材」, 「有能な部下」. The opposite is 「無能」 (むのう)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「人気がある」是受欢迎，不等于能干。",
+        "en": "「人気がある」 is popular, not capable."
+      },
+      {
+        "zh": "「真面目に働く」是认真工作，不一定能干。",
+        "en": "「真面目に働く」 is working diligently, not necessarily capable."
+      },
+      {
+        "zh": "「経験が長い」是资历长，不一定能干。",
+        "en": "「経験が長い」 is experienced, not necessarily capable."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-444",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "工事は<<おおむね>>予定どおりに進んでいる。",
+    "options": [
+      "すべて",
+      "ようやく",
+      "だいたい",
+      "意外にも"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "工程大体按计划在推进。",
+      "en": "The construction is going more or less to schedule."
+    },
+    "why": {
+      "zh": "线索：划线的「おおむね」修饰「予定どおりに進んでいる」，大体上按计划，对应「だいたい」。\n词义：「おおむね」（概ね）＝大致、大体上，多用于书面，常说「おおむね良好」「おおむね賛成だ」。",
+      "en": "Clue: the underlined 「おおむね」 goes with 「予定どおりに進んでいる」 — on schedule on the whole — which is 「だいたい」.\nMeaning: 「おおむね」 (概ね) is broadly, for the most part, mostly in writing: 「おおむね良好」, 「おおむね賛成だ」."
+    },
+    "wrong": [
+      {
+        "zh": "「すべて」是全部，比“大体”强。",
+        "en": "「すべて」 is 'entirely' — stronger than 'mostly'."
+      },
+      {
+        "zh": "「ようやく」是好不容易才。",
+        "en": "「ようやく」 is 'finally, at last'."
+      },
+      null,
+      {
+        "zh": "「意外にも」是出乎意料。",
+        "en": "「意外にも」 is 'surprisingly'."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-445",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "一人暮らしの母の健康が<<気がかりだ>>。",
+    "options": [
+      "心配だ",
+      "自慢だ",
+      "うらやましい",
+      "意外だ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我很挂念独居的母亲的健康。",
+      "en": "I'm worried about the health of my mother, who lives alone."
+    },
+    "why": {
+      "zh": "线索：划线的「気がかりだ」说放心不下独居母亲的健康，对应「心配だ」。\n词义：「気がかり」（きがかり）＝挂念、放心不下，常说「〜が気がかりだ」「気がかりなこと」。",
+      "en": "Clue: the underlined 「気がかりだ」 — the mother's health stays on my mind — is 「心配だ」.\nMeaning: 「気がかり」 (きがかり) is a worry you can't shake: 「〜が気がかりだ」, 「気がかりなこと」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「自慢だ」是引以为傲。",
+        "en": "「自慢だ」 is something to be proud of."
+      },
+      {
+        "zh": "「うらやましい」是羡慕。",
+        "en": "「うらやましい」 is envious."
+      },
+      {
+        "zh": "「意外だ」是出乎意料。",
+        "en": "「意外だ」 is surprising."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-446",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "市は、ごみの出し方の規則を<<改めた>>。",
+    "options": [
+      "守った",
+      "説明した",
+      "変えた",
+      "なくした"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "市里修改了倒垃圾的规定。",
+      "en": "The city revised its rules on putting out rubbish."
+    },
+    "why": {
+      "zh": "线索：划线的「改めた」的对象是规则，即修改，对应「変えた」。\n词义：「改める」（あらためる）＝修改、改正，常说「規則を改める」「態度を改める」；「日を改める」＝改天再来。",
+      "en": "Clue: the underlined 「改めた」 takes the rules as its object — revised them — which is 「変えた」.\nMeaning: 「改める」 (あらためる) is to revise or correct: 「規則を改める」, 「態度を改める」. 「日を改める」 is to come back another day."
+    },
+    "wrong": [
+      {
+        "zh": "「守った」是遵守，没有修改。",
+        "en": "「守った」 is kept to them, not changed."
+      },
+      {
+        "zh": "「説明した」是说明，规则没变。",
+        "en": "「説明した」 is explained; the rules stay the same."
+      },
+      null,
+      {
+        "zh": "「なくした」是废除，不是修改。",
+        "en": "「なくした」 is abolished, not revised."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-447",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "イベントの参加者は、予想を<<上回った>>。",
+    "options": [
+      "予想より少なかった",
+      "予想と同じだった",
+      "予想より多かった",
+      "予想できなかった"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "活动的参加者超出了预期。",
+      "en": "More people came to the event than expected."
+    },
+    "why": {
+      "zh": "线索：划线的「予想を上回った」＝参加人数超过了预想，对应「予想より多かった」。\n词义：「上回る」（うわまわる）＝数量、程度超过某个标准，常说「予想を上回る」「平均を上回る」；反义是「下回る」（したまわる）。",
+      "en": "Clue: the underlined 「予想を上回った」 — turnout beat the forecast — is 「予想より多かった」.\nMeaning: 「上回る」 (うわまわる) is to exceed a figure or level: 「予想を上回る」, 「平均を上回る」. The opposite is 「下回る」 (したまわる)."
+    },
+    "wrong": [
+      {
+        "zh": "「少なかった」是低于预期，意思相反（「下回る」）。",
+        "en": "「少なかった」 is fewer — the opposite (「下回る」)."
+      },
+      {
+        "zh": "「同じだった」是和预期一样。",
+        "en": "「同じだった」 is the same as expected."
+      },
+      null,
+      {
+        "zh": "「予想できなかった」是无法预料，不是超过。",
+        "en": "「予想できなかった」 is couldn't predict, not exceeded."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-448",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "この犬はとても<<賢い>>。",
+    "options": [
+      "元気だ",
+      "頭がいい",
+      "おとなしい",
+      "体が大きい"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "这只狗非常聪明。",
+      "en": "This dog is very clever."
+    },
+    "why": {
+      "zh": "线索：划线的「賢い」形容狗聪明，对应「頭がいい」。\n词义：「賢い」（かしこい）＝聪明、伶俐，可说人和动物，也可说做法，如「賢い犬」「賢い選択」「お金を賢く使う」。",
+      "en": "Clue: the underlined 「賢い」 says the dog is clever, which is 「頭がいい」.\nMeaning: 「賢い」 (かしこい) is clever, wise — of people, animals or choices: 「賢い犬」, 「賢い選択」, 「お金を賢く使う」."
+    },
+    "wrong": [
+      {
+        "zh": "「元気だ」是有精神。",
+        "en": "「元気だ」 is lively."
+      },
+      null,
+      {
+        "zh": "「おとなしい」是老实、温顺，不是聪明。",
+        "en": "「おとなしい」 is quiet and gentle, not clever."
+      },
+      {
+        "zh": "「体が大きい」是个子大。",
+        "en": "「体が大きい」 is big."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-449",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "駅の近くで、<<不審な>>人物が目撃された。",
+    "options": [
+      "有名な",
+      "怪しい",
+      "親切な",
+      "若い"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "在车站附近有人目击到可疑人物。",
+      "en": "A suspicious person was seen near the station."
+    },
+    "why": {
+      "zh": "线索：划线的「不審な」修饰被目击的「人物」，即可疑的人，对应「怪しい」。\n词义：「不審」（ふしん）＝可疑、不对劲，常说「不審な人物」「不審に思う」；「挙動不審」＝举止可疑。",
+      "en": "Clue: the underlined 「不審な」 describes the 「人物」 who was seen — someone suspicious — which is 「怪しい」.\nMeaning: 「不審」 (ふしん) is suspicious, questionable: 「不審な人物」, 「不審に思う」 (find it strange). 「挙動不審」 is acting suspiciously."
+    },
+    "wrong": [
+      {
+        "zh": "「有名な」是有名。",
+        "en": "「有名な」 is famous."
+      },
+      null,
+      {
+        "zh": "「親切な」是亲切。",
+        "en": "「親切な」 is kind."
+      },
+      {
+        "zh": "「若い」是年轻，与可疑无关。",
+        "en": "「若い」 is young, unrelated to suspicious."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-450",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "いろいろ話したのに、<<肝心な>>ことを言い忘れてしまった。",
+    "options": [
+      "一番大切な",
+      "細かい",
+      "面白い",
+      "どうでもいい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "说了那么多，却忘了说最关键的事。",
+      "en": "I talked about all sorts of things but forgot to mention the key point."
+    },
+    "why": {
+      "zh": "线索：说了很多却偏偏忘了说的「肝心な」事，就是最关键的事，对应「一番大切な」。\n词义：「肝心」（かんじん）＝最要紧、关键，常说「肝心なこと」「肝心な時に」「肝心の〜」。",
+      "en": "Clue: after all that talk, the 「肝心な」 thing I forgot is the most important one — 「一番大切な」.\nMeaning: 「肝心」 (かんじん) is crucial, essential: 「肝心なこと」, 「肝心な時に」 (just when it matters), 「肝心の〜」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「細かい」是细节性的，和最重要相反。",
+        "en": "「細かい」 is minor detail — the opposite."
+      },
+      {
+        "zh": "「面白い」是有趣。",
+        "en": "「面白い」 is interesting."
+      },
+      {
+        "zh": "「どうでもいい」是无关紧要，意思相反。",
+        "en": "「どうでもいい」 is trivial — the opposite."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-451",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "試験の前だからといって<<油断して>>はいけない。",
+    "options": [
+      "気を緩めて",
+      "無理をして",
+      "遠慮して",
+      "心配して"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "不能因为临近考试就大意松懈。",
+      "en": "You must not let your guard down just because the exam is coming up."
+    },
+    "why": {
+      "zh": "线索：划线的「油断して」是放松警惕、掉以轻心，对应「気を緩めて」。\n词义：「油断」（ゆだん）＝疏忽大意、不加防备，常说「油断する」「油断は禁物」。",
+      "en": "Clue: the underlined 「油断して」 is relaxing one's attention, which matches 「気を緩めて」.\nMeaning: 「油断」 (ゆだん) is carelessness, lowering one's guard: 「油断する」, 「油断は禁物」 (never let your guard down)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「無理をして」是勉强自己，方向相反。",
+        "en": "「無理をして」 is pushing oneself too hard, the opposite direction."
+      },
+      {
+        "zh": "「遠慮して」是客气、有所保留，与大意无关。",
+        "en": "「遠慮して」 is holding back politely, unrelated to carelessness."
+      },
+      {
+        "zh": "「心配して」是担心，而「油断」是不担心、不戒备。",
+        "en": "「心配して」 is worrying, whereas 「油断」 is not being on guard."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-452",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "この地方で雪が降るのは<<稀だ>>。",
+    "options": [
+      "めったにない",
+      "毎年のことだ",
+      "予想どおりだ",
+      "避けられない"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这个地方很少下雪。",
+      "en": "It is rare for snow to fall in this region."
+    },
+    "why": {
+      "zh": "线索：划线的「稀だ」说的是下雪这件事难得发生，对应「めったにない」。\n词义：「稀」（まれ）＝很少有、罕见，常说「稀な例」「稀に見る」。",
+      "en": "Clue: the underlined 「稀だ」 says snow hardly ever falls, matching 「めったにない」.\nMeaning: 「稀」 (まれ) is rare, seldom happening: 「稀な例」, 「稀に見る」 (rarely seen)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「毎年のことだ」是每年都发生，意思相反。",
+        "en": "「毎年のことだ」 means it happens every year, the opposite."
+      },
+      {
+        "zh": "「予想どおりだ」说的是和预想一致，与频率无关。",
+        "en": "「予想どおりだ」 is about matching expectations, not frequency."
+      },
+      {
+        "zh": "「避けられない」是无法避免，不是少见。",
+        "en": "「避けられない」 is unavoidable, not rare."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-454",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "正月に<<帰省する>>人で、新幹線が混む。",
+    "options": [
+      "故郷に帰る",
+      "旅行に出かける",
+      "家で過ごす",
+      "都会へ引っ越す"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "过年回老家的人多，新干线很拥挤。",
+      "en": "The Shinkansen gets crowded with people who go back to their hometowns for New Year."
+    },
+    "why": {
+      "zh": "线索：划线的「帰省する」是新年时回去，对应「故郷に帰る」。\n词义：「帰省」（きせい）＝回老家探亲，常说「帰省ラッシュ」「年末に帰省する」。",
+      "en": "Clue: the underlined 「帰省する」 is going home at New Year, matching 「故郷に帰る」.\nMeaning: 「帰省」 (きせい) is returning to one's home town or family: 「帰省ラッシュ」 (the holiday rush), 「年末に帰省する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「旅行に出かける」是去旅游，不是回老家。",
+        "en": "「旅行に出かける」 is going on a trip, not going home."
+      },
+      {
+        "zh": "「家で過ごす」是待在家里，不涉及回乡。",
+        "en": "「家で過ごす」 is staying at home, with no trip back."
+      },
+      {
+        "zh": "「都会へ引っ越す」是搬去城市，方向相反。",
+        "en": "「都会へ引っ越す」 is moving to a city, the other direction."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-455",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "薬の<<過剰な>>摂取は、体に悪い影響を与える。",
+    "options": [
+      "必要以上の",
+      "ごく少量の",
+      "定期的な",
+      "自己流の"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "过量服药会对身体产生不良影响。",
+      "en": "Taking too much medicine has a bad effect on the body."
+    },
+    "why": {
+      "zh": "线索：划线的「過剰な」修饰「摂取」，表示超出需要的量，对应「必要以上の」。\n词义：「過剰」（かじょう）＝超过需要、过多，常说「過剰な反応」「在庫が過剰だ」。",
+      "en": "Clue: the underlined 「過剰な」 modifies intake: more than is needed, matching 「必要以上の」.\nMeaning: 「過剰」 (かじょう) is excess, more than needed: 「過剰な反応」 (overreaction), 「在庫が過剰だ」 (surplus stock)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ごく少量の」是极少，意思相反。",
+        "en": "「ごく少量の」 is a very small amount, the opposite."
+      },
+      {
+        "zh": "「定期的な」说的是有规律，不是量多。",
+        "en": "「定期的な」 is regular, not excessive."
+      },
+      {
+        "zh": "「自己流の」是按自己的方式，与量无关。",
+        "en": "「自己流の」 is in one's own way, unrelated to quantity."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-456",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "彼女の苦労話を聞いて、思わず<<同情した>>。",
+    "options": [
+      "気の毒に思った",
+      "感心した",
+      "腹が立った",
+      "うらやましく思った"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "听了她吃苦的经历，不由得产生了同情。",
+      "en": "Hearing her story of hardship, I couldn't help feeling sympathy."
+    },
+    "why": {
+      "zh": "线索：划线的「同情した」是听到苦楚后的心情，对应「気の毒に思った」。\n词义：「同情」（どうじょう）＝同情、觉得对方可怜，常说「同情を集める」「同情の余地がある」。",
+      "en": "Clue: the underlined 「同情した」 is the feeling on hearing of someone's hardship, matching 「気の毒に思った」.\nMeaning: 「同情」 (どうじょう) is sympathy, feeling sorry for someone: 「同情を集める」, 「同情の余地がある」 (there is room for sympathy)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「感心した」是佩服，侧重赞赏而非怜悯。",
+        "en": "「感心した」 is admiration, not pity."
+      },
+      {
+        "zh": "「腹が立った」是生气，不是怜悯。",
+        "en": "「腹が立った」 is anger, not pity."
+      },
+      {
+        "zh": "「うらやましく思った」是羡慕，对象过得好才会这样。",
+        "en": "「うらやましく思った」 is envy, felt toward someone better off."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-457",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "隣の部屋のテレビが<<やかましくて>>眠れない。",
+    "options": [
+      "うるさくて",
+      "まぶしくて",
+      "暑くて",
+      "臭くて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "隔壁房间的电视太吵，睡不着。",
+      "en": "The TV in the next room is so noisy that I can't sleep."
+    },
+    "why": {
+      "zh": "线索：划线的「やかましくて」说的是电视的声音让人睡不着，对应「うるさくて」。\n词义：「やかましい」＝吵闹、嘈杂（也可指爱挑剔、要求严），常说「やかましい音」「やかましく言う」。",
+      "en": "Clue: the underlined 「やかましくて」 is about the TV's sound keeping someone awake, matching 「うるさくて」.\nMeaning: 「やかましい」 is noisy, loud (also strict or fussy): 「やかましい音」, 「やかましく言う」 (to nag)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まぶしくて」是光太强，不是声音。",
+        "en": "「まぶしくて」 is too bright, about light, not sound."
+      },
+      {
+        "zh": "「暑くて」是热，和声音无关。",
+        "en": "「暑くて」 is hot, unrelated to sound."
+      },
+      {
+        "zh": "「臭くて」是有臭味，不是声音。",
+        "en": "「臭くて」 is smelly, not about sound."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-458",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "彼は質問に<<曖昧な>>返事をした。",
+    "options": [
+      "はっきりしない",
+      "丁寧な",
+      "冷たい",
+      "素早い"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他对问题给了含糊的回答。",
+      "en": "He gave a vague answer to the question."
+    },
+    "why": {
+      "zh": "线索：划线的「曖昧な」形容返事，意思是不明确，对应「はっきりしない」。\n词义：「曖昧」（あいまい）＝含糊、不明确，常说「曖昧な態度」「曖昧にする」。",
+      "en": "Clue: the underlined 「曖昧な」 describes the reply as unclear, matching 「はっきりしない」.\nMeaning: 「曖昧」 (あいまい) is vague, unclear: 「曖昧な態度」, 「曖昧にする」 (to leave vague)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「丁寧な」是有礼貌，与是否清楚无关。",
+        "en": "「丁寧な」 is polite, not about clarity."
+      },
+      {
+        "zh": "「冷たい」是冷淡，说的是态度而非含糊。",
+        "en": "「冷たい」 is cold in attitude, not vague."
+      },
+      {
+        "zh": "「素早い」是迅速，说的是速度。",
+        "en": "「素早い」 is quick, about speed."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-459",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "彼の言うことは全部<<でたらめだ>>。",
+    "options": [
+      "根拠がない",
+      "もっともだ",
+      "難しすぎる",
+      "古くさい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他说的话全是胡说八道。",
+      "en": "Everything he says is nonsense."
+    },
+    "why": {
+      "zh": "线索：划线的「でたらめだ」说的是话没有根据、不可信，对应「根拠がない」。\n词义：「でたらめ」＝胡说、不负责任没根据，常说「でたらめを言う」「でたらめな答え」。",
+      "en": "Clue: the underlined 「でたらめだ」 says his words are baseless and unreliable, matching 「根拠がない」.\nMeaning: 「でたらめ」 is nonsense, groundless and irresponsible: 「でたらめを言う」, 「でたらめな答え」 (a random answer)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「もっともだ」是很有道理，意思相反。",
+        "en": "「もっともだ」 is reasonable, the opposite."
+      },
+      {
+        "zh": "「難しすぎる」是太难，不是没有根据。",
+        "en": "「難しすぎる」 is too difficult, not baseless."
+      },
+      {
+        "zh": "「古くさい」是陈旧，和真假无关。",
+        "en": "「古くさい」 is old-fashioned, not about truth."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-460",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "駅で<<たまたま>>昔の友人に会った。",
+    "options": [
+      "偶然",
+      "久しぶりに",
+      "約束どおり",
+      "急に"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "在车站碰巧遇到了老朋友。",
+      "en": "I happened to run into an old friend at the station."
+    },
+    "why": {
+      "zh": "线索：划线的「たまたま」表示事先没有安排而遇上，对应「偶然」。\n词义：「たまたま」＝碰巧、偶然，常说「たまたま通りかかる」「たまたま知っていた」。",
+      "en": "Clue: the underlined 「たまたま」 means it happened without any plan, matching 「偶然」.\nMeaning: 「たまたま」 is by chance: 「たまたま通りかかる」 (happen to pass by), 「たまたま知っていた」 (happened to know)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「久しぶりに」说的是隔了很久，不是碰巧。",
+        "en": "「久しぶりに」 is after a long gap, not by chance."
+      },
+      {
+        "zh": "「約束どおり」是按约定，意思相反。",
+        "en": "「約束どおり」 is as arranged, the opposite."
+      },
+      {
+        "zh": "「急に」是突然，说的是变化的快，不是碰巧。",
+        "en": "「急に」 is suddenly, about speed of change, not chance."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-461",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "その仕事なら、彼はもう<<とっくに>>終わらせたよ。",
+    "options": [
+      "ずっと前に",
+      "たった今",
+      "まもなく",
+      "ようやく"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "那件工作的话，他早就做完了。",
+      "en": "As for that job, he finished it long ago."
+    },
+    "why": {
+      "zh": "线索：划线的「とっくに」配合「もう……終わらせた」，表示早就完成，对应「ずっと前に」。\n词义：「とっくに」＝早就、很久以前，常说「とっくに知っている」「とっくに終わった」。",
+      "en": "Clue: the underlined 「とっくに」 with 「もう……終わらせた」 means done long ago, matching 「ずっと前に」.\nMeaning: 「とっくに」 is long ago, long since: 「とっくに知っている」, 「とっくに終わった」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たった今」是刚刚，时间点相反。",
+        "en": "「たった今」 is just now, the opposite timing."
+      },
+      {
+        "zh": "「まもなく」是马上就要，指将来。",
+        "en": "「まもなく」 is soon, about the future."
+      },
+      {
+        "zh": "「ようやく」是好不容易才，强调费时，不是早就。",
+        "en": "「ようやく」 is finally, after effort, not long since."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-463",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "工事のため、教室の中が<<騒々しい>>。",
+    "options": [
+      "うるさくて落ち着かない",
+      "静かで寂しい",
+      "暑くて息苦しい",
+      "混んで歩きにくい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "因为施工，教室里吵吵闹闹。",
+      "en": "Because of the construction work, the classroom is noisy."
+    },
+    "why": {
+      "zh": "线索：划线的「騒々しい」说的是因施工噪音而吵闹，对应「うるさくて落ち着かない」。\n词义：「騒々しい」（そうぞうしい）＝吵闹、不安静，常说「騒々しい街」「騒々しい音」。",
+      "en": "Clue: the underlined 「騒々しい」 is a noisy, unsettled place because of construction, matching 「うるさくて落ち着かない」.\nMeaning: 「騒々しい」 (そうぞうしい) is noisy, clamorous: 「騒々しい街」, 「騒々しい音」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「静かで寂しい」是安静，意思相反。",
+        "en": "「静かで寂しい」 is quiet, the opposite."
+      },
+      {
+        "zh": "「暑くて息苦しい」说的是闷热，不是声音。",
+        "en": "「暑くて息苦しい」 is stuffy heat, not sound."
+      },
+      {
+        "zh": "「混んで歩きにくい」说的是拥挤，不是吵。",
+        "en": "「混んで歩きにくい」 is crowding, not noise."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-464",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "最近、世間が<<騒がしい>>。",
+    "options": [
+      "事件で落ち着かない",
+      "話題が乏しい",
+      "景気が回復している",
+      "争いが少ない"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "最近社会上不太平静。",
+      "en": "Things have been unsettled in society lately."
+    },
+    "why": {
+      "zh": "线索：划线的「騒がしい」说的是社会上出了事、人心浮动，对应「事件で落ち着かない」。\n词义：「騒がしい」（さわがしい）＝吵闹，也指社会上因事件而动荡不安，常说「世間を騒がせる」「騒がしい世の中」。\n辨析：「騒々しい」多指声音吵；「騒がしい」还能指社会动荡不安。",
+      "en": "Clue: the underlined 「騒がしい」 says society is stirred up by events, matching 「事件で落ち着かない」.\nMeaning: 「騒がしい」 (さわがしい) is noisy, and also stirred up by events: 「世間を騒がせる」 (to cause a stir), 「騒がしい世の中」.\nContrast: 「騒々しい」 is mostly about noise; 「騒がしい」 can also mean a society in turmoil."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「話題が乏しい」是没什么话题，和骚动相反。",
+        "en": "「話題が乏しい」 is little to talk about, the opposite of a stir."
+      },
+      {
+        "zh": "「景気が回復している」是经济好转，与不平静无关。",
+        "en": "「景気が回復している」 is an economic recovery, unrelated."
+      },
+      {
+        "zh": "「争いが少ない」是纷争少，意思相反。",
+        "en": "「争いが少ない」 is few conflicts, the opposite."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-465",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "彼女は料理の<<テクニック>>がすばらしい。",
+    "options": [
+      "技術",
+      "知識",
+      "道具",
+      "材料"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "她的烹饪技巧非常出色。",
+      "en": "Her cooking technique is superb."
+    },
+    "why": {
+      "zh": "线索：划线的「テクニック」说的是做菜的手法、本事，对应「技術」。\n词义：「テクニック」（technique）＝技巧、技术，常说「高度なテクニック」「テクニックを磨く」。",
+      "en": "Clue: the underlined 「テクニック」 is skill in how she cooks, matching 「技術」.\nMeaning: 「テクニック」 (technique) is skill or technique: 「高度なテクニック」, 「テクニックを磨く」 (hone one's technique)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「知識」是知道的内容，不是操作的手法。",
+        "en": "「知識」 is what one knows, not how one does it."
+      },
+      {
+        "zh": "「道具」是工具，不是技巧。",
+        "en": "「道具」 is a tool, not a skill."
+      },
+      {
+        "zh": "「材料」是原料，不是技巧。",
+        "en": "「材料」 is ingredients, not skill."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-467",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "この曲は<<テンポ>>が速くて、踊りやすい。",
+    "options": [
+      "進む速さ",
+      "音の大きさ",
+      "音の高さ",
+      "曲の長さ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这首曲子节奏快，很好跳舞。",
+      "en": "This piece has a fast tempo and is easy to dance to."
+    },
+    "why": {
+      "zh": "线索：划线的「テンポ」后面接「が速い」，指曲子进行的速度，对应「進む速さ」。\n词义：「テンポ」（tempo）＝音乐的速度，也可指事情进行的节奏，常说「テンポがいい」「テンポよく進む」。",
+      "en": "Clue: the underlined 「テンポ」 followed by 「が速い」 is the speed at which the music proceeds, matching 「進む速さ」.\nMeaning: 「テンポ」 (tempo) is the speed of music, also the pace of things: 「テンポがいい」, 「テンポよく進む」 (to move along briskly)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「音の大きさ」是音量，不是速度。",
+        "en": "「音の大きさ」 is volume, not speed."
+      },
+      {
+        "zh": "「音の高さ」是音高，不是速度。",
+        "en": "「音の高さ」 is pitch, not speed."
+      },
+      {
+        "zh": "「曲の長さ」是曲子的时长，不是速度。",
+        "en": "「曲の長さ」 is length, not speed."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-469",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "彼女は恥ずかしそうに<<俯いた>>。",
+    "options": [
+      "下を向いた",
+      "横を向いた",
+      "目を閉じた",
+      "立ち止まった"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "她害羞地低下了头。",
+      "en": "She lowered her head shyly."
+    },
+    "why": {
+      "zh": "线索：划线的「俯いた」是害羞时头朝下，对应「下を向いた」。\n词义：「俯く」（うつむく）＝低头，常说「俯いて歩く」「恥ずかしくて俯く」。",
+      "en": "Clue: the underlined 「俯いた」 is dropping the face downward out of shyness, matching 「下を向いた」.\nMeaning: 「俯く」 (うつむく) is to hang one's head: 「俯いて歩く」, 「恥ずかしくて俯く」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「横を向いた」是把脸转向旁边，方向不同。",
+        "en": "「横を向いた」 is turning to the side, a different direction."
+      },
+      {
+        "zh": "「目を閉じた」是闭眼，不一定低头。",
+        "en": "「目を閉じた」 is closing the eyes, not lowering the head."
+      },
+      {
+        "zh": "「立ち止まった」是停下脚步，与头的动作无关。",
+        "en": "「立ち止まった」 is stopping in one's tracks, not a head movement."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-471",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "押し入れに冬の布団を<<収納した>>。",
+    "options": [
+      "しまった",
+      "干した",
+      "並べた",
+      "捨てた"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "把冬天的被子收进了壁橱。",
+      "en": "I stored the winter futon in the closet."
+    },
+    "why": {
+      "zh": "线索：划线的「収納した」＋「押し入れに」，是把东西放进去收好，对应「しまった」。\n词义：「収納」（しゅうのう）＝收纳、收进去，常说「収納スペース」「収納棚」。",
+      "en": "Clue: the underlined 「収納した」 with 「押し入れに」 is putting things away, matching 「しまった」.\nMeaning: 「収納」 (しゅうのう) is storage, putting away: 「収納スペース」 (storage space), 「収納棚」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「干した」是晒，不是收起来。",
+        "en": "「干した」 is airing out, not putting away."
+      },
+      {
+        "zh": "「並べた」是摆开，不是收起。",
+        "en": "「並べた」 is laying out, not putting away."
+      },
+      {
+        "zh": "「捨てた」是扔掉，不是收纳。",
+        "en": "「捨てた」 is throwing away, not storing."
+      }
+    ]
+  },
+  {
+    "id": "n2-mg-472",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "その噂は<<忽ち>>町中に広まった。",
+    "options": [
+      "あっという間に",
+      "ゆっくりと",
+      "密かに",
+      "何度も"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "那个传闻转眼间传遍了全城。",
+      "en": "The rumor spread across the whole town in no time."
+    },
+    "why": {
+      "zh": "线索：划线的「忽ち」修饰「広まった」，表示极短时间内，对应「あっという間に」。\n词义：「忽ち」（たちまち）＝转眼之间、立刻，常说「たちまち売り切れる」「たちまち有名になる」。",
+      "en": "Clue: the underlined 「忽ち」 modifies 「広まった」 and means in a very short time, matching 「あっという間に」.\nMeaning: 「忽ち」 (たちまち) is in an instant: 「たちまち売り切れる」 (sells out at once), 「たちまち有名になる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ゆっくりと」是慢慢地，意思相反。",
+        "en": "「ゆっくりと」 is slowly, the opposite."
+      },
+      {
+        "zh": "「密かに」是悄悄地，不是速度。",
+        "en": "「密かに」 is secretly, not about speed."
+      },
+      {
+        "zh": "「何度も」是多次，说的是次数。",
+        "en": "「何度も」 is many times, about frequency."
+      }
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "character": "休",
+  "level": "n5",
+  "lesson": 4,
+  "meanings": {
+    "es": ["descansar"],
+    "en": ["to rest"]
+  },
+  "onyomi": ["キュウ"],
+  "kunyomi": ["やす.む"],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "休[やす]みます",
+      "meaning": {
+        "es": "descansar",
+        "en": "to rest"
+      }
+    },
+    {
+      "word": "休[やす]み",
+      "meaning": {
+        "es": "descanso",
+        "en": "rest, break"
+      }
+    },
+    {
+      "word": "昼休[ひるやす]み",
+      "meaning": {
+        "es": "descanso del mediodía",
+        "en": "midday break"
+      }
+    },
+    {
+      "word": "休[やす]む",
+      "meaning": {
+        "es": "descansar, faltar",
+        "en": "to rest, to be absent"
+      }
+    },
+    {
+      "word": "夏休[なつやす]み",
+      "meaning": {
+        "es": "vacaciones de verano",
+        "en": "summer holidays"
+      }
+    },
+    {
+      "word": "休憩[きゅうけい]",
+      "meaning": {
+        "es": "pausa",
+        "en": "break"
+      }
+    },
+    {
+      "word": "休講[きゅうこう]",
+      "meaning": {
+        "es": "clase anulada",
+        "en": "cancelled class"
+      }
+    },
+    {
+      "word": "休日[きゅうじつ]",
+      "meaning": {
+        "es": "día festivo",
+        "en": "public holiday"
+      }
+    }
+  ],
+  "similar": ["体", "木"]
+}

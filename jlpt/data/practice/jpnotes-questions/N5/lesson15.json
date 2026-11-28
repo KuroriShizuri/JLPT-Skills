@@ -1,0 +1,1121 @@
+[
+  {
+    "id": "n5-l15-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#1"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは 日本語を 話（　）ことが できます。",
+    "options": [
+      "す",
+      "して",
+      "した",
+      "せる"
+    ],
+    "answer": 0,
+    "full": "わたしは 日本語を 話す ことが できます。",
+    "kj": "私は日本語を話すことができます。",
+    "tr": {
+      "zh": "我会说日语。",
+      "en": "I can speak Japanese."
+    },
+    "why": {
+      "zh": "线索：空格后是「ことが できます」，前面是「話」。\n规则：「ことが できる」前面要用动词辞书形（原形，如「話す」「食べる」）：「話す ことが できます」。「話せる」本身已经是“会说”，不能再接「ことが できる」。",
+      "en": "Clue: After the blank comes 「ことが できます」, and before it is 「話」.\nRule: 「ことが できる」 takes the dictionary form (「話す」「食べる」): 「話す ことが できます」. 「話せる」 already means \"can speak\", so it can't take 「ことが できる」 on top."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "て形「話して」不能接「こと」。",
+        "en": "The て-form 「話して」 can't come before 「こと」."
+      },
+      {
+        "zh": "「話したことが」后面接「ある」是经验（说过），接「できる」不成立。",
+        "en": "「話したこと」 goes with 「ある」 (have spoken); it doesn't go with 「できる」."
+      },
+      {
+        "zh": "「話せる」已经是可能形，再加「ことができる」就重复了。",
+        "en": "「話せる」 is already the potential form; adding 「ことができる」 doubles it."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#1",
+      "lesson15#2"
+    ],
+    "difficulty": 2,
+    "stem": "【としょかんの おしらせ】\n本は 一人 さんさつまで かりる（　）。",
+    "options": [
+      "ことが できます",
+      "ことが あります",
+      "ことは ありません",
+      "ことを できます"
+    ],
+    "answer": 0,
+    "full": "【としょかんの おしらせ】 本は 一人 さんさつまで かりる ことが できます。",
+    "kj": "【図書館のお知らせ】本は一人三冊まで借りることができます。",
+    "tr": {
+      "zh": "【图书馆通知】每人最多可以借三本书。",
+      "en": "[Library notice] Each person may borrow up to three books."
+    },
+    "why": {
+      "zh": "线索：开头是【としょかんの おしらせ】，通知讲的是规定；「さんさつまで」（最多三本）是允许的范围。\n规则：说明规定“可以……”用「辞书形＋ことが できます」。",
+      "en": "Clue: The heading 【としょかんの おしらせ】 marks a library notice, which states rules; 「さんさつまで」 (up to three) sets what's allowed.\nRule: \"May / can\" in a rule is dictionary form ＋ 「ことが できます」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「借りることがあります」是“有时会借”，是说个人习惯，不是图书馆的规定。",
+        "en": "「借りることがあります」 means \"sometimes borrow\" — a habit, not a library rule."
+      },
+      {
+        "zh": "「借りることはありません」是“没必要借”，和“最多三本”的规定接不上。",
+        "en": "「借りることはありません」 means \"no need to borrow\", which doesn't fit a three-book limit."
+      },
+      {
+        "zh": "「ことができる」前面用「が」（否定时也说「は」），不用「を」。",
+        "en": "The particle in 「ことができる」 is 「が」, not 「を」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-003",
+    "type": "narabe",
+    "refs": [
+      "lesson15#1"
+    ],
+    "difficulty": 1,
+    "stem": "この 駅では インターネットで [_] [_] [★] [_]。",
+    "options": [
+      "できます",
+      "ことが",
+      "買う",
+      "きっぷを"
+    ],
+    "okj": [
+      null,
+      null,
+      null,
+      "切符を"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "この 駅では インターネットで きっぷを 買う ことが できます。",
+    "kj": "この駅ではインターネットで切符を買うことができます。",
+    "tr": {
+      "zh": "在这个车站可以在网上买票。",
+      "en": "At this station you can buy tickets online."
+    },
+    "why": {
+      "zh": "线索：四块里有「ことが」「できます」，是“可以……”的「〜ことが できます」。\n怎么排：「ことが できます」放最后；「こと」前面是辞书形「買う」，「きっぷを」是「買う」的宾语，放在它前面。顺序：きっぷを → 買う → ことが → できます，★ 是「ことが」。\n容易错：把「きっぷを」放到「ことが」后面。宾语要跟着它的动词「買う」。",
+      "en": "Clue: The pieces 「ことが」 and 「できます」 make \"can …\": 「〜ことが できます」.\nOrder: 「ことが できます」 goes last; before こと comes the dictionary form 「買う」, and its object 「きっぷを」 before that: きっぷを → 買う → ことが → できます. The ★ is 「ことが」.\nTrap: Putting 「きっぷを」 after 「ことが」. The object stays with its verb 「買う」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-l15-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#2"
+    ],
+    "difficulty": 1,
+    "stem": "いつもは あさごはんを 食べますが、時々 食べない（　）。",
+    "options": [
+      "ことが あります",
+      "ことは ありません",
+      "ことが できます",
+      "ことを します"
+    ],
+    "answer": 0,
+    "full": "いつもは あさごはんを 食べますが、時々 食べない ことが あります。",
+    "kj": "いつもは朝ご飯を食べますが、時々食べないことがあります。",
+    "tr": {
+      "zh": "平时都吃早饭，但有时不吃。",
+      "en": "I usually eat breakfast, but sometimes I don't."
+    },
+    "why": {
+      "zh": "线索：「いつもは 食べますが、時々」，平时吃，有时候不吃。\n规则：“有时会……”用动词原形或ない形（「食べる」「食べない」）＋「ことが ある」。",
+      "en": "Clue: 「いつもは 食べますが、時々」 — usually yes, sometimes no.\nRule: \"Sometimes …\" is the dictionary or ない form (「食べる」「食べない」) ＋ 「ことが ある」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことはありません」是“没必要/不会”，和「時々」矛盾。",
+        "en": "「ことはありません」 means \"no need / never\", which contradicts 「時々」."
+      },
+      {
+        "zh": "「食べないことができます」是“能够不吃”，不是在说习惯。",
+        "en": "「食べないことができます」 would mean \"am able not to eat\" — not a habit."
+      },
+      {
+        "zh": "“有时……”的句型是「ことがある」，「ことをします」不是这个用法。",
+        "en": "\"Sometimes…\" is 「ことがある」; 「ことをします」 isn't a pattern with that meaning."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#2"
+    ],
+    "difficulty": 2,
+    "stem": "A「あしたの テスト、だいじょうぶかな。」\nB「たくさん べんきょうしたでしょう。そんなに しんぱいする（　）よ。」",
+    "options": [
+      "ことは ない",
+      "ことが ある",
+      "ことが できる",
+      "ことが あった"
+    ],
+    "answer": 0,
+    "full": "A「あしたの テスト、だいじょうぶかな。」 B「たくさん べんきょうしたでしょう。そんなに しんぱいする ことは ないよ。」",
+    "kj": "A「明日のテスト、大丈夫かな。」\nB「たくさん勉強したでしょう。そんなに心配することはないよ。」",
+    "tr": {
+      "zh": "A：明天的考试，没问题吧…… B：你学了那么多嘛。没必要那么担心。",
+      "en": "A: I wonder if tomorrow's test will be OK. B: You studied a lot, right? No need to worry that much."
+    },
+    "why": {
+      "zh": "线索：B 先说「たくさん べんきょうしたでしょう」，是在让 A 放心。\n规则：劝人“没必要……”，用「辞书形＋ことは ない」：「しんぱいする ことは ない」。",
+      "en": "Clue: B starts with 「たくさん べんきょうしたでしょう」 — reassuring A.\nRule: \"There's no need to …\" is the dictionary form ＋ 「ことは ない」: 「しんぱいする ことは ない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「心配することがある」是“有时会担心”，不是安慰的话。",
+        "en": "「心配することがある」 means \"sometimes worry\" — not reassurance."
+      },
+      {
+        "zh": "「心配することができる」是“能够担心”，意思不通。",
+        "en": "「心配することができる」 would mean \"are able to worry\", which makes no sense here."
+      },
+      {
+        "zh": "「心配することがあった」是“有过担心的时候”，和安慰对方接不上。",
+        "en": "「心配することがあった」 means \"there were times I worried\", which doesn't reassure anyone."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-006",
+    "type": "narabe",
+    "refs": [
+      "lesson15#2"
+    ],
+    "difficulty": 2,
+    "stem": "駅は ちかいですから、[★] [_] [_] [_]。あるいて 行きましょう。",
+    "options": [
+      "ことは",
+      "タクシーで",
+      "ありません",
+      "行く"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "駅は ちかいですから、タクシーで 行く ことは ありません。あるいて 行きましょう。",
+    "kj": "駅は近いですから、タクシーで行くことはありません。歩いて行きましょう。",
+    "tr": {
+      "zh": "车站很近，没必要坐出租车去。走着去吧。",
+      "en": "The station is close, so there's no need to take a taxi. Let's walk."
+    },
+    "why": {
+      "zh": "线索：前面「駅は ちかいですから」，后面「あるいて 行きましょう」，中间要说“没必要坐出租车”。\n怎么排：「ことは ありません」（没必要）放最后；「こと」前接辞书形「行く」；「タクシーで」说怎么去，放最前。顺序：タクシーで → 行く → ことは → ありません，★ 是「タクシーで」。\n容易错：把「タクシーで」放到「ことは」后面。它说的是怎么去，要在「行く」前面。",
+      "en": "Clue: 「駅は ちかいですから」 before and 「あるいて 行きましょう」 after — in between: no need for a taxi.\nOrder: 「ことは ありません」 (no need) goes last; before こと comes the dictionary form 「行く」, and 「タクシーで」, how you'd go, comes first: タクシーで → 行く → ことは → ありません. The ★ is 「タクシーで」.\nTrap: Putting 「タクシーで」 after 「ことは」. It says how you go, so it stays in front of 「行く」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-l15-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#3"
+    ],
+    "difficulty": 1,
+    "stem": "A「どうして きのう 学校を 休んだんですか。」\nB「すみません。あたまが いたかった（　）。」",
+    "options": [
+      "んです",
+      "んですか",
+      "ことです",
+      "ようです"
+    ],
+    "answer": 0,
+    "full": "A「どうして きのう 学校を 休んだんですか。」 B「すみません。あたまが いたかった んです。」",
+    "kj": "A「どうして昨日学校を休んだんですか。」\nB「すみません。頭が痛かったんです。」",
+    "tr": {
+      "zh": "A：昨天为什么没来学校？ B：对不起，因为我头疼。",
+      "en": "A: Why were you absent from school yesterday? B: Sorry — I had a headache."
+    },
+    "why": {
+      "zh": "线索：A 用「どうして〜んですか」问原因，B 先道歉，接着说头疼。\n规则：解释原因、背景时，句尾用「简体＋んです」：「いたかった んです」。「んですか」是向别人提问，回答时不加「か」。",
+      "en": "Clue: A asks why with 「どうして〜んですか」, and B apologises, then mentions a headache.\nRule: Explaining a reason or background ends in plain form ＋ 「んです」: 「いたかった んです」. 「んですか」 asks; an answer drops the か."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「んですか」是提问，B 是在回答，不是在问。",
+        "en": "「んですか」 asks a question, but B is answering."
+      },
+      {
+        "zh": "「痛かったことです」不是解释理由的说法，意思不通。",
+        "en": "「痛かったことです」 isn't a way to give a reason; it doesn't make sense."
+      },
+      {
+        "zh": "「ようです」是推测，自己头疼不需要推测。",
+        "en": "「ようです」 is an inference; you don't guess about your own headache."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「今日は はやく かえりますね。」\nB「ええ、あしたは テスト（　）。」",
+    "options": [
+      "なんです",
+      "でした",
+      "だったんです",
+      "ですか"
+    ],
+    "answer": 0,
+    "full": "A「今日は はやく かえりますね。」 B「ええ、あしたは テストなんです。」",
+    "kj": "A「今日は早く帰りますね。」\nB「ええ、明日はテストなんです。」",
+    "tr": {
+      "zh": "A：今天早点回去啊。 B：嗯，因为明天有考试。",
+      "en": "A: You're going home early today. B: Yes — I have a test tomorrow."
+    },
+    "why": {
+      "zh": "线索：A 说 B 今天早回去，B 用「あしたは テスト」说明理由；说的是明天，不能用过去时。\n规则：解释理由用「んです」；名词后面要先加「な」：「テストなんです」。",
+      "en": "Clue: A remarks that B is leaving early, and B gives the reason, 「あしたは テスト」 — tomorrow, so not past tense.\nRule: Giving a reason uses 「んです」, and a noun needs 「な」 before it: 「テストなんです」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「でした」是过去式，说「あした」不能用过去。",
+        "en": "「でした」 is past — wrong for 「あした」."
+      },
+      {
+        "zh": "「だったんです」是过去，说「あした」的考试不能用过去。",
+        "en": "「だったんです」 is past; tomorrow's test can't be past."
+      },
+      {
+        "zh": "「ですか」是提问，B 是在回答、说明理由，不是在问。",
+        "en": "「ですか」 asks a question, but B is giving a reason."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-009",
+    "type": "narabe",
+    "refs": [
+      "lesson15#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「今日は はやく ねますね。」\nB「ええ、あしたは [_] [_] [_] [★] です。」",
+    "options": [
+      "な",
+      "テスト",
+      "ん",
+      "たいせつな"
+    ],
+    "okj": [
+      null,
+      null,
+      null,
+      "大切な"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "A「今日は はやく ねますね。」 B「ええ、あしたは たいせつな テストなんです。」",
+    "kj": "A「今日は早く寝ますね。」\nB「ええ、明日は大切なテストなんです。」",
+    "tr": {
+      "zh": "A：今天早点睡啊。 B：嗯，明天有很重要的考试。",
+      "en": "A: You're going to bed early tonight. B: Yes — I have an important test tomorrow."
+    },
+    "why": {
+      "zh": "线索：A 说 B 今天早睡，B 在解释理由，句尾是「〜なんです」。\n怎么排：「たいせつな」修饰名词「テスト」，放在它前面；名词接「んです」中间要加「な」：テスト → な → ん → です。顺序：たいせつな → テスト → な → ん，★ 是「ん」。\n容易错：两个「な」容易放反。「たいせつな」的「な」连着形容词，单独的「な」夹在「テスト」和「ん」之间。",
+      "en": "Clue: A notes B is going to bed early, and B explains why — the sentence ends 「〜なんです」.\nOrder: 「たいせつな」 modifies the noun 「テスト」, so it comes first; a noun before 「んです」 needs 「な」: テスト → な → ん → です. So たいせつな → テスト → な → ん, and the ★ is 「ん」.\nTrap: Mixing up the two な. The one in 「たいせつな」 belongs to the adjective; the lone 「な」 goes between テスト and ん."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n5-l15-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#4"
+    ],
+    "difficulty": 1,
+    "stem": "たくさん べんきょうした（　）、テストは よく なかった。",
+    "options": [
+      "のに",
+      "ので",
+      "から",
+      "し"
+    ],
+    "answer": 0,
+    "full": "たくさん べんきょうしたのに、テストは よく なかった。",
+    "kj": "たくさん勉強したのに、テストはよくなかった。",
+    "tr": {
+      "zh": "明明学了很多，考试却没考好。",
+      "en": "Even though I studied a lot, the test didn't go well."
+    },
+    "why": {
+      "zh": "线索：前面「たくさん べんきょうした」，后面却「テストは よく なかった」，结果和预期相反。\n规则：“明明……却……”、带遗憾或不满时用「のに」；「ので」「から」「し」都是顺着说理由。",
+      "en": "Clue: 「たくさん べんきょうした」, yet 「テストは よく なかった」 — the result goes against what you'd expect.\nRule: \"Even though … (and I'm disappointed)\" is 「のに」; ので, から and し all give reasons that lead the same way."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ので」表示原因，“因为学了很多所以没考好”说不通。",
+        "en": "「ので」 gives a reason; \"because I studied a lot, it went badly\" makes no sense."
+      },
+      {
+        "zh": "「から」也表示原因，和前后句的转折关系不符。",
+        "en": "「から」 also gives a reason, but the two halves contrast."
+      },
+      {
+        "zh": "「し」是列举理由，前后句是转折，不是并列。",
+        "en": "「し」 lists reasons; these two halves contrast rather than add up."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#4"
+    ],
+    "difficulty": 2,
+    "stem": "今日は 日曜日（　）、会社に 行かなければ なりません。",
+    "options": [
+      "なのに",
+      "だから",
+      "なので",
+      "だし"
+    ],
+    "answer": 0,
+    "full": "今日は 日曜日なのに、会社に 行かなければ なりません。",
+    "kj": "今日は日曜日なのに、会社に行かなければなりません。",
+    "tr": {
+      "zh": "今天明明是星期天，却必须去公司。",
+      "en": "Today is Sunday, and yet I have to go to work."
+    },
+    "why": {
+      "zh": "线索：「日曜日」本该休息，后面却是「会社に 行かなければ なりません」。\n规则：反着说、带不满用「のに」；名词接「のに」要加「な」：「日曜日なのに」。",
+      "en": "Clue: 「日曜日」 should be a day off, yet 「会社に 行かなければ なりません」.\nRule: An unwelcome contrast takes 「のに」, and a noun needs 「な」 before it: 「日曜日なのに」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「だから」表示原因：“因为是星期天所以得上班”说不通。",
+        "en": "「だから」 gives a cause — \"because it's Sunday I have to work\" makes no sense."
+      },
+      {
+        "zh": "「なので」表示原因：“因为是星期天所以得上班”说不通。",
+        "en": "「なので」 gives a cause — \"since it's Sunday I have to work\" makes no sense."
+      },
+      {
+        "zh": "「だし」是列举理由，后面应该接同方向的理由，和“得去上班”不搭。",
+        "en": "「だし」 lists reasons pointing the same way; it doesn't lead to \"I have to go to work\"."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-012",
+    "type": "narabe",
+    "refs": [
+      "lesson15#4"
+    ],
+    "difficulty": 2,
+    "stem": "あさ [_] [_] [★] [_] あたまが いたい。",
+    "options": [
+      "のに",
+      "まだ",
+      "くすりを",
+      "飲んだ"
+    ],
+    "okj": [
+      null,
+      null,
+      "薬を",
+      null
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "あさ くすりを 飲んだのに まだ あたまが いたい。",
+    "kj": "朝薬を飲んだのにまだ頭が痛い。",
+    "tr": {
+      "zh": "早上明明吃了药，头还是疼。",
+      "en": "I took medicine this morning, but my head still hurts."
+    },
+    "why": {
+      "zh": "线索：句尾是「あたまが いたい」（头疼），四块是「くすりを」「飲んだ」「のに」「まだ」：吃了药，头还是疼。\n怎么排：「くすりを 飲んだ」在前，「のに」接在た形「飲んだ」后面；「まだ」修饰后面的「あたまが いたい」，放在它前面。顺序：くすりを → 飲んだ → のに → まだ，★ 是「のに」。\n容易错：把「まだ」放进前半句。「まだ」（还）说的是现在头还疼，要放在「あたまが いたい」前面。",
+      "en": "Clue: The sentence ends 「あたまが いたい」 (my head hurts), and the pieces are 「くすりを」「飲んだ」「のに」「まだ」: took medicine, head still hurts.\nOrder: 「くすりを 飲んだ」 comes first with 「のに」 after the た-form 「飲んだ」; 「まだ」 modifies 「あたまが いたい」 and sits right before it: くすりを → 飲んだ → のに → まだ. The ★ is 「のに」.\nTrap: Putting 「まだ」 in the first half. It means \"still\" and belongs with 「あたまが いたい」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-l15-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#5"
+    ],
+    "difficulty": 2,
+    "stem": "あしたは 休み（　）、友だちと 出かける つもりです。",
+    "options": [
+      "なので",
+      "なのに",
+      "でも",
+      "だと"
+    ],
+    "answer": 0,
+    "full": "あしたは 休みなので、友だちと 出かける つもりです。",
+    "kj": "明日は休みなので、友達と出かけるつもりです。",
+    "tr": {
+      "zh": "因为明天休息，打算和朋友出去。",
+      "en": "Tomorrow's a day off, so I'm planning to go out with friends."
+    },
+    "why": {
+      "zh": "线索：「休み」（休息）是出去玩的理由，前后顺着说；空格前是名词。\n规则：表示原因用「ので」；名词接「ので」要加「な」：「休みなので」。",
+      "en": "Clue: 「休み」 (a day off) is the reason for going out — the halves run the same way; before the blank is a noun.\nRule: A reason takes 「ので」, and a noun needs 「な」 before it: 「休みなので」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なのに」是“明明是休息日却……”，和“打算出去玩”没有转折关系。",
+        "en": "「なのに」 (even though it's a day off) — there's no contrast with going out."
+      },
+      {
+        "zh": "「でも」是“即使是休息日也……”，和“打算出去玩”意思不连贯。",
+        "en": "「でも」 (even on a day off) doesn't lead into going out with friends."
+      },
+      {
+        "zh": "「だと」表示条件“一……就……”，不能接「つもりです」这样的打算。",
+        "en": "「だと」 is a conditional and can't lead into a plan with 「つもりです」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#5"
+    ],
+    "difficulty": 2,
+    "stem": "A「どうして まどを あけたんですか。」\nB「あつかった（　）。」",
+    "options": [
+      "からです",
+      "ことです",
+      "ばかりです",
+      "ようです"
+    ],
+    "answer": 0,
+    "full": "A「どうして まどを あけたんですか。」 B「あつかったからです。」",
+    "kj": "A「どうして窓を開けたんですか。」\nB「暑かったからです。」",
+    "tr": {
+      "zh": "A：为什么开窗了？ B：因为热。",
+      "en": "A: Why did you open the window? B: Because it was hot."
+    },
+    "why": {
+      "zh": "线索：A 用「どうして」（为什么）问开窗的原因。\n规则：回答「どうして」时，用“理由＋「からです」”，意思是“是因为……”：「あつかったからです」。",
+      "en": "Clue: A asks 「どうして」 (why) the window was opened.\nRule: An answer to 「どうして」 gives the reason ＋ 「からです」 (\"it's because …\"): 「あつかったからです」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「暑かったことです」是“是热这件事”，不能回答「どうして」。",
+        "en": "「暑かったことです」 (\"it's the fact that it was hot\") doesn't answer 「どうして」."
+      },
+      {
+        "zh": "「〜たばかり」接动词，表示“刚……”，不能接形容词「暑かった」，也不回答为什么。",
+        "en": "「〜たばかり」 follows verbs (\"just did\"), not 「暑かった」, and doesn't give a reason."
+      },
+      {
+        "zh": "「暑かったようです」是推测“好像很热”，自己开窗的理由不用推测。",
+        "en": "「暑かったようです」 is a guess; you don't guess about why you yourself opened the window."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-015",
+    "type": "narabe",
+    "refs": [
+      "lesson15#5"
+    ],
+    "difficulty": 1,
+    "stem": "すみません、[★] [_] [_] [_]、少し おくれます。",
+    "options": [
+      "いる",
+      "ので",
+      "電車が",
+      "おくれて"
+    ],
+    "okj": [
+      null,
+      null,
+      null,
+      "遅れて"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "すみません、電車が おくれて いるので、少し おくれます。",
+    "kj": "すみません、電車が遅れているので、少し遅れます。",
+    "tr": {
+      "zh": "不好意思，因为电车晚点，我会晚到一会儿。",
+      "en": "Sorry, the train is running late, so I'll be a little late."
+    },
+    "why": {
+      "zh": "线索：开头「すみません」，句尾「少し おくれます」：先说原因再道歉，四块里有「ので」。\n怎么排：原因是简体句「電車が おくれて いる」，「おくれて いる」不拆开；「ので」接在「いる」后面。顺序：電車が → おくれて → いる → ので，★ 是「電車が」。\n容易错：把「ので」插到「いる」前面。「ので」要放在整个原因的最后。",
+      "en": "Clue: It opens with 「すみません」 and ends 「少し おくれます」 — a reason, then the apology; one piece is 「ので」.\nOrder: The reason is the plain sentence 「電車が おくれて いる」, with おくれて いる together, and 「ので」 follows 「いる」: 電車が → おくれて → いる → ので. The ★ is 「電車が」.\nTrap: Slipping 「ので」 in before 「いる」. It comes at the very end of the reason."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n5-l15-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#6"
+    ],
+    "difficulty": 1,
+    "stem": "この みせは 安いし、おいしい（　）、よく 来ます。",
+    "options": [
+      "し",
+      "のに",
+      "ても",
+      "たり"
+    ],
+    "answer": 0,
+    "full": "この みせは 安いし、おいしいし、よく 来ます。",
+    "kj": "この店は安いし、おいしいし、よく来ます。",
+    "tr": {
+      "zh": "这家店又便宜又好吃，所以常来。",
+      "en": "This place is cheap and tasty, so I come here often."
+    },
+    "why": {
+      "zh": "线索：前面已经有「安いし、」，后面结论是「よく 来ます」。\n规则：「し」用来一条一条列理由：「〜し、〜し、（结论）」。第二个理由也用「し」：「おいしいし」。",
+      "en": "Clue: 「安いし、」 is already there, and the conclusion is 「よく 来ます」.\nRule: 「し」 lists reasons one after another: 「〜し、〜し、(conclusion)」. The second reason takes 「し」 too: 「おいしいし」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「のに」是转折（明明好吃却……），和“常来”不矛盾，接不上。",
+        "en": "「のに」 contrasts (even though it's tasty…), but \"I come often\" is no contradiction."
+      },
+      {
+        "zh": "「ても」要接て形（おいしくても），「おいしいても」不成立。",
+        "en": "「ても」 needs the て-form (おいしくても); 「おいしいても」 isn't a form."
+      },
+      {
+        "zh": "「たり」要接在た形后面（「食べたり」「おいしかったり」），「おいしいたり」不成立；而且这里是在列理由，不是列举动作。",
+        "en": "「たり」 attaches to a た-form (「食べたり」「おいしかったり」), so 「おいしいたり」 is wrong; and this sentence lists reasons, not actions."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#6"
+    ],
+    "difficulty": 2,
+    "stem": "今日は 雨（　）、さむいし、出かけたく ない。",
+    "options": [
+      "だし",
+      "なのに",
+      "でも",
+      "だと"
+    ],
+    "answer": 0,
+    "full": "今日は 雨だし、さむいし、出かけたく ない。",
+    "kj": "今日は雨だし、寒いし、出かけたくない。",
+    "tr": {
+      "zh": "今天又下雨又冷，不想出门。",
+      "en": "It's raining and cold today — I don't want to go out."
+    },
+    "why": {
+      "zh": "线索：后面是「さむいし、出かけたく ない」，下雨和冷都是不想出门的理由。\n规则：列理由用「し」，前面用简体；名词的简体是「雨だ」，所以是「雨だし」。",
+      "en": "Clue: Next comes 「さむいし、出かけたく ない」 — rain and cold are both reasons to stay in.\nRule: Reasons in a list take 「し」 after the plain form; for a noun that's 「雨だ」, so 「雨だし」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なのに」表示转折，可“下雨”和“冷”都是不想出门的理由，同一方向。",
+        "en": "「なのに」 is concessive, but rain and cold both point the same way — reasons to stay in."
+      },
+      {
+        "zh": "「雨でも」是“即使下雨也……”，后面却是“不想出门”，意思不通。",
+        "en": "「雨でも」 (even if it rains) doesn't lead to \"I don't want to go out\"."
+      },
+      {
+        "zh": "「だと」是条件“一……就……”，和后面的「寒いし」并列不起来。",
+        "en": "「だと」 is a conditional; it can't pair with 「寒いし」 as a list of reasons."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-018",
+    "type": "narabe",
+    "refs": [
+      "lesson15#6"
+    ],
+    "difficulty": 2,
+    "stem": "時間も [_] [★] [_] [_] りょこうは むりだ。",
+    "options": [
+      "ない",
+      "ないし",
+      "から",
+      "お金も"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "時間も ないし お金も ないから りょこうは むりだ。",
+    "kj": "時間もないしお金もないから旅行は無理だ。",
+    "tr": {
+      "zh": "又没时间又没钱，所以旅行是不可能的。",
+      "en": "I have neither time nor money, so a trip is out of the question."
+    },
+    "why": {
+      "zh": "线索：开头是「時間も」，四块「ないし」「お金も」「ない」「から」是列两个理由，引出结论「りょこうは むりだ」。\n怎么排：「時間も」直接接「ないし」；第二个理由「お金も ない」，后面接「から」引出结论。顺序：ないし → お金も → ない → から，★ 是「お金も」。",
+      "en": "Clue: The sentence opens 「時間も」, and the pieces 「ないし」「お金も」「ない」「から」 list two reasons leading to 「りょこうは むりだ」.\nOrder: 「時間も」 goes straight into 「ないし」; the second reason is 「お金も ない」, followed by 「から」 to lead to the conclusion: ないし → お金も → ない → から. The ★ is 「お金も」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n5-l15-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#7"
+    ],
+    "difficulty": 1,
+    "stem": "ねる（　）、はを みがきます。",
+    "options": [
+      "前に",
+      "後で",
+      "てから",
+      "ながら"
+    ],
+    "answer": 0,
+    "full": "ねる 前に、はを みがきます。",
+    "kj": "寝る前に、歯を磨きます。",
+    "tr": {
+      "zh": "睡觉之前刷牙。",
+      "en": "I brush my teeth before going to bed."
+    },
+    "why": {
+      "zh": "线索：空格前是没变形的辞书形「ねる」；刷牙是在睡觉之前。\n规则：「前に」接辞书形：「ねる 前に」。「後で」要接た形（「ねた」），「てから」接て形（「ねて」）。",
+      "en": "Clue: Before the blank is the unchanged dictionary form 「ねる」; you brush your teeth before sleeping.\nRule: 「前に」 takes the dictionary form (「ねる 前に」); 「後で」 needs the た-form (「ねた」) and 「てから」 the て-form (「ねて」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「後で」前面要用た形（寝た後で），不接辞书形。",
+        "en": "「後で」 needs the た-form (寝た後で), not the dictionary form."
+      },
+      {
+        "zh": "「てから」前面要用て形（寝てから），而且“睡完再刷牙”也不对。",
+        "en": "「てから」 needs the て-form (寝てから), and \"after sleeping\" isn't the meaning."
+      },
+      {
+        "zh": "「ながら」接ます形（寝ながら），不接辞书形。",
+        "en": "「ながら」 attaches to the ます-stem (寝ながら), not the dictionary form."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#7"
+    ],
+    "difficulty": 1,
+    "stem": "ごはんを 食べ（　）後で、さんぽします。",
+    "options": [
+      "た",
+      "る",
+      "て",
+      "ない"
+    ],
+    "answer": 0,
+    "full": "ごはんを 食べた 後で、さんぽします。",
+    "kj": "ご飯を食べた後で、散歩します。",
+    "tr": {
+      "zh": "吃完饭之后散步。",
+      "en": "I take a walk after eating."
+    },
+    "why": {
+      "zh": "线索：空格后面是「後で」（……之后）。\n规则：「後で」前面用た形：「食べる」→「食べた 後で」。辞书形是配「前に」的，说还没做的事。",
+      "en": "Clue: The blank is followed by 「後で」 (after).\nRule: 「後で」 takes the た-form: 「食べる」 → 「食べた 後で」. The dictionary form goes with 「前に」, for what hasn't happened yet."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "辞书形「食べる」接的是「前に」，不接「後で」。",
+        "en": "The dictionary form 「食べる」 goes with 「前に」, not 「後で」."
+      },
+      {
+        "zh": "て形接「から」（食べてから），不接「後で」。",
+        "en": "The て-form goes with 「から」 (食べてから), not 「後で」."
+      },
+      {
+        "zh": "「食べない後で」不成立，「後で」前面必须是た形。",
+        "en": "「食べない後で」 isn't a form; 「後で」 needs the た-form."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-021",
+    "type": "narabe",
+    "refs": [
+      "lesson15#7"
+    ],
+    "difficulty": 1,
+    "stem": "じゅぎょうの [★] [_] [_] [_]。",
+    "options": [
+      "しました",
+      "しつもん",
+      "後で",
+      "先生に"
+    ],
+    "okj": [
+      null,
+      "質問",
+      null,
+      null
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "じゅぎょうの 後で 先生に しつもん しました。",
+    "kj": "授業の後で先生に質問しました。",
+    "tr": {
+      "zh": "下课后向老师提了问题。",
+      "en": "After class, I asked the teacher a question."
+    },
+    "why": {
+      "zh": "线索：句首是「じゅぎょうの」，「の」后面要接名词，四块里接得上的是「後で」。\n怎么排：“名词＋の＋後で”：「じゅぎょうの 後で」；然后是问的对象「先生に」，最后「しつもん しました」。顺序：後で → 先生に → しつもん → しました，★ 是「後で」。",
+      "en": "Clue: The sentence opens 「じゅぎょうの」, and 「の」 needs a noun after it; 「後で」 is the piece that fits.\nOrder: Noun ＋ の ＋ 後で gives 「じゅぎょうの 後で」; then the person asked, 「先生に」, and last 「しつもん しました」: 後で → 先生に → しつもん → しました. The ★ is 「後で」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n5-l15-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#8"
+    ],
+    "difficulty": 1,
+    "stem": "けんこう（　）、毎日 うんどうして います。",
+    "options": [
+      "の ために",
+      "の あとで",
+      "の まえに",
+      "の ように"
+    ],
+    "answer": 0,
+    "full": "けんこうの ために、毎日 うんどうして います。",
+    "kj": "健康のために、毎日運動しています。",
+    "tr": {
+      "zh": "为了健康，每天都在运动。",
+      "en": "I exercise every day for my health."
+    },
+    "why": {
+      "zh": "线索：「毎日 うんどうして います」是为了某个目的做的事；空格前是名词「けんこう」。\n规则：表示目的“为了……”用「ために」；名词接「ために」要加「の」：「けんこうの ために」。",
+      "en": "Clue: 「毎日 うんどうして います」 is something done for a goal, and the word before the blank is the noun 「けんこう」.\nRule: Purpose (\"for the sake of …\") is 「ために」, with 「の」 after a noun: 「けんこうの ために」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「健康の あとで」是“健康之后”，说不通，这里表示目的。",
+        "en": "「健康の あとで」 (\"after health\") makes no sense; this is a purpose."
+      },
+      {
+        "zh": "「健康の まえに」是“健康之前”，说不通，这里表示目的。",
+        "en": "「健康の まえに」 (\"before health\") makes no sense; this is a purpose."
+      },
+      {
+        "zh": "「健康のように」是“像健康一样”，意思不通。",
+        "en": "「健康のように」 would mean \"like health\", which makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-023",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#8"
+    ],
+    "difficulty": 2,
+    "stem": "いえを 買う（　）、お金を ためて います。",
+    "options": [
+      "ために",
+      "ても",
+      "ながら",
+      "後で"
+    ],
+    "answer": 0,
+    "full": "いえを 買う ために、お金を ためて います。",
+    "kj": "家を買うために、お金をためています。",
+    "tr": {
+      "zh": "为了买房子，正在攒钱。",
+      "en": "I'm saving money to buy a house."
+    },
+    "why": {
+      "zh": "线索：「お金を ためて います」（在攒钱）是为了「いえを 買う」；空格前是辞书形「買う」。\n规则：为了一个自己能去做的目标，用「辞书形＋ために」：「買う ために」。「ても」「ながら」「後で」都接不上辞书形。",
+      "en": "Clue: 「お金を ためて います」 (saving up) is for 「いえを 買う」, and before the blank is the dictionary form 「買う」.\nRule: For a goal you act toward yourself, use dictionary form ＋ 「ために」: 「買う ために」. ても, ながら and 後で can't follow the dictionary form."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ても」要接て形（買っても），不接辞书形；意思“即使买”也不对。",
+        "en": "「ても」 follows the て-form (買っても), not the dictionary form — and \"even if I buy\" doesn't fit anyway."
+      },
+      {
+        "zh": "「ながら」接ます形（買いながら），不接辞书形。",
+        "en": "「ながら」 attaches to the ます-stem (買いながら), not the dictionary form."
+      },
+      {
+        "zh": "「後で」前面要用た形（買った後で），不接辞书形。",
+        "en": "「後で」 needs the た-form (買った後で), not the dictionary form."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-024",
+    "type": "narabe",
+    "refs": [
+      "lesson15#8"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは 日本語を [★] [_] [_] [_] 来ました。",
+    "options": [
+      "ために",
+      "日本へ",
+      "べんきょう",
+      "する"
+    ],
+    "okj": [
+      null,
+      null,
+      "勉強",
+      null
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "わたしは 日本語を べんきょうする ために 日本へ 来ました。",
+    "kj": "私は日本語を勉強するために日本へ来ました。",
+    "tr": {
+      "zh": "我为了学日语来了日本。",
+      "en": "I came to Japan to study Japanese."
+    },
+    "why": {
+      "zh": "线索：句尾「来ました」，四块里有「ために」：为了学日语而来日本。\n怎么排：「日本語を」后接「べんきょう する」（两块连成一个动词）；「ために」接在辞书形「する」后面；「日本へ」是来的方向，紧挨「来ました」。顺序：べんきょう → する → ために → 日本へ，★ 是「べんきょう」。\n容易错：把「日本へ」放到「ために」前面。先把目的「〜する ために」说完整，再说去哪儿。",
+      "en": "Clue: The sentence ends 「来ました」, and one piece is 「ために」 — came to Japan in order to study Japanese.\nOrder: 「日本語を」 is followed by 「べんきょう する」 (one verb, kept together); 「ために」 follows the dictionary form 「する」; 「日本へ」, the destination, sits right before 「来ました」: べんきょう → する → ために → 日本へ. The ★ is 「べんきょう」.\nTrap: Putting 「日本へ」 before 「ために」. Finish the purpose 「〜する ために」 first, then say where you came."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n5-l15-025",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#9"
+    ],
+    "difficulty": 1,
+    "stem": "ひま（　）とき、よく えいがを 見ます。",
+    "options": [
+      "な",
+      "の",
+      "だ",
+      "に"
+    ],
+    "answer": 0,
+    "full": "ひまな とき、よく えいがを 見ます。",
+    "kj": "暇なとき、よく映画を見ます。",
+    "tr": {
+      "zh": "有空的时候常看电影。",
+      "en": "When I'm free, I often watch movies."
+    },
+    "why": {
+      "zh": "线索：「ひま」后面是名词「とき」。\n规则：「ひま」是な形容词，放在名词前面要加「な」：「ひまな とき」。「の」是名词用的（「こどもの とき」）。",
+      "en": "Clue: 「ひま」 is followed by the noun 「とき」.\nRule: 「ひま」 is a な-adjective, so before a noun it takes 「な」: 「ひまな とき」. 「の」 is for nouns (「こどもの とき」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「の」是名词接「とき」时用的（子供のとき），な形容词用「な」。",
+        "en": "「の」 is for a noun before 「とき」 (子供のとき); a な-adjective takes 「な」."
+      },
+      {
+        "zh": "「だ」是句尾形式，不能修饰「とき」。",
+        "en": "「だ」 ends a sentence; it can't modify 「とき」."
+      },
+      {
+        "zh": "「に」是副词用法（ひまに），不能接名词「とき」。",
+        "en": "「に」 makes an adverb; it can't modify 「とき」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-026",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#9"
+    ],
+    "difficulty": 3,
+    "stem": "A「その かばん、どこで 買ったんですか。」\nB「きょねん フランスへ（　）とき、パリで 買いました。」",
+    "options": [
+      "行った",
+      "行く",
+      "行って",
+      "行き"
+    ],
+    "answer": 0,
+    "full": "A「その かばん、どこで 買ったんですか。」 B「きょねん フランスへ 行った とき、パリで 買いました。」",
+    "kj": "A「そのかばん、どこで買ったんですか。」\nB「去年フランスへ行ったとき、パリで買いました。」",
+    "tr": {
+      "zh": "A：那个包是在哪儿买的？ B：去年去法国的时候在巴黎买的。",
+      "en": "A: Where did you buy that bag? B: In Paris, when I went to France last year."
+    },
+    "why": {
+      "zh": "线索：B 是在「パリ」买的包，说明那时已经到了法国。\n规则：「とき」前面用た形（「行った とき」），表示动作已经完成之后；用辞书形「行く とき」是还没到，出发前或在路上。",
+      "en": "Clue: B bought the bag in Paris, so B had already arrived in France.\nRule: The た-form before 「とき」 (「行った とき」) means after the action is done; the dictionary form 「行く とき」 means before getting there — before leaving or on the way."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「行くとき」是“去之前/去的路上”，那时还没到法国，不可能在巴黎买。",
+        "en": "「行くとき」 means before arriving; B couldn't have bought it in Paris yet."
+      },
+      {
+        "zh": "て形「行って」不能直接接「とき」。",
+        "en": "The て-form 「行って」 can't come before 「とき」."
+      },
+      {
+        "zh": "ます形「行き」不能直接接「とき」。",
+        "en": "The ます-stem 「行き」 can't come before 「とき」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l15-027",
+    "type": "narabe",
+    "refs": [
+      "lesson15#9"
+    ],
+    "difficulty": 2,
+    "stem": "[_] [_] [★] [_]、いつでも 電話して ください。",
+    "options": [
+      "ある",
+      "とき",
+      "こまった",
+      "ことが"
+    ],
+    "okj": [
+      null,
+      null,
+      "困った",
+      null
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "こまった ことが ある とき、いつでも 電話して ください。",
+    "kj": "困ったことがあるとき、いつでも電話してください。",
+    "tr": {
+      "zh": "有困难的时候，随时给我打电话。",
+      "en": "Whenever you have a problem, call me anytime."
+    },
+    "why": {
+      "zh": "线索：后半是「いつでも 電話して ください」，前半要说“在……的时候”，四块里有「とき」。\n怎么排：「とき」放最后；前面是“有困难的事”：「こまった」修饰「こと」，「ことが ある」连在一起。顺序：こまった → ことが → ある → とき，★ 是「ある」。\n容易错：把「こまった」和「こと」分开。修饰语要紧挨在它修饰的名词「こと」前面。",
+      "en": "Clue: The second half is 「いつでも 電話して ください」, so the first half says \"when …\" — one piece is 「とき」.\nOrder: 「とき」 goes last; before it, \"there is a problem\": 「こまった」 modifies 「こと」, and 「ことが ある」 stays together: こまった → ことが → ある → とき. The ★ is 「ある」.\nTrap: Separating 「こまった」 from 「こと」. A modifier sits right before the noun it describes."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

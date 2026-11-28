@@ -1,0 +1,48 @@
+{
+  "character": "教",
+  "level": "n5",
+  "meanings": {
+    "es": ["enseñar", "religión"],
+    "en": ["to teach", "religion"]
+  },
+  "onyomi": ["キョウ"],
+  "kunyomi": ["おし.える"],
+  "strokes": 11,
+  "examples": [
+    {
+      "word": "教[おし]える",
+      "meaning": {
+        "es": "enseñar",
+        "en": "to teach"
+      }
+    },
+    {
+      "word": "教育[きょういく]",
+      "meaning": {
+        "es": "educación",
+        "en": "education"
+      }
+    },
+    {
+      "word": "教室[きょうしつ]",
+      "meaning": {
+        "es": "aula",
+        "en": "classroom"
+      }
+    },
+    {
+      "word": "宗教[しゅうきょう]",
+      "meaning": {
+        "es": "religión",
+        "en": "religion"
+      }
+    },
+    {
+      "word": "仏教[ぶっきょう]",
+      "meaning": {
+        "es": "budismo",
+        "en": "Buddhism"
+      }
+    }
+  ]
+}

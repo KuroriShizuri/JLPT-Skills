@@ -1,0 +1,49 @@
+{
+  "character": "一",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["uno"],
+    "en": ["one"]
+  },
+  "onyomi": ["イチ", "イツ"],
+  "kunyomi": ["ひと.つ"],
+  "strokes": 1,
+  "examples": [
+    {
+      "word": "一[いち]",
+      "meaning": {
+        "es": "uno",
+        "en": "one"
+      }
+    },
+    {
+      "word": "一[ひと]つ",
+      "meaning": {
+        "es": "una cosa",
+        "en": "one thing"
+      }
+    },
+    {
+      "word": "一人[ひとり]",
+      "meaning": {
+        "es": "una persona",
+        "en": "one person"
+      }
+    },
+    {
+      "word": "一月[いちがつ]",
+      "meaning": {
+        "es": "enero",
+        "en": "January"
+      }
+    },
+    {
+      "word": "一日[ついたち]",
+      "meaning": {
+        "es": "día 1",
+        "en": "1st day"
+      }
+    }
+  ]
+}

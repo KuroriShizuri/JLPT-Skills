@@ -1,0 +1,50 @@
+{
+  "character": "小",
+  "level": "n5",
+  "lesson": 8,
+  "meanings": {
+    "es": ["pequeño"],
+    "en": ["small"]
+  },
+  "onyomi": ["ショウ"],
+  "kunyomi": ["ちい.さい", "こ"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "小[ちい]さい",
+      "meaning": {
+        "es": "pequeño",
+        "en": "small"
+      }
+    },
+    {
+      "word": "小学校[しょうがっこう]",
+      "meaning": {
+        "es": "escuela primaria",
+        "en": "primary school"
+      }
+    },
+    {
+      "word": "小鳥[ことり]",
+      "meaning": {
+        "es": "pajarito",
+        "en": "little bird"
+      }
+    },
+    {
+      "word": "最小[さいしょう]",
+      "meaning": {
+        "es": "mínimo",
+        "en": "minimum"
+      }
+    },
+    {
+      "word": "小説[しょうせつ]",
+      "meaning": {
+        "es": "novela",
+        "en": "novel"
+      }
+    }
+  ],
+  "similar": ["少", "水"]
+}

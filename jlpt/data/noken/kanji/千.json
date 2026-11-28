@@ -1,0 +1,50 @@
+{
+  "character": "千",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["mil"],
+    "en": ["thousand"]
+  },
+  "onyomi": ["セン"],
+  "kunyomi": ["ち"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "千[せん]",
+      "meaning": {
+        "es": "mil",
+        "en": "thousand"
+      }
+    },
+    {
+      "word": "三千[さんぜん]",
+      "meaning": {
+        "es": "tres mil",
+        "en": "three thousand"
+      }
+    },
+    {
+      "word": "五千[ごせん]",
+      "meaning": {
+        "es": "cinco mil",
+        "en": "five thousand"
+      }
+    },
+    {
+      "word": "千円[せんえん]",
+      "meaning": {
+        "es": "mil yenes",
+        "en": "one thousand yen"
+      }
+    },
+    {
+      "word": "千葉[ちば]",
+      "meaning": {
+        "es": "Chiba (ciudad)",
+        "en": "Chiba (city)"
+      }
+    }
+  ],
+  "similar": ["手"]
+}

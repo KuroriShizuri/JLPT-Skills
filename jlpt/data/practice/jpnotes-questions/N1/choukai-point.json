@@ -1,0 +1,3607 @@
+[
+ {
+  "id": "n1-ck-201",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが生物学者の男の人にインタビューしています。",
+  "question": "男の人が研究の拠点を海辺の町に移した一番の理由は何ですか。",
+  "lines": [
+   [
+    "F",
+    "今日は、十年前に大学の研究所を離れて、海辺の小さな町に研究の拠点を移された、生物学者の石井さんにお話を伺います。思い切ったご決断だったのでは？"
+   ],
+   [
+    "M",
+    "周りからはずいぶん止められましたね。研究費にしても設備にしても、大学にいたほうがはるかに恵まれていますから。"
+   ],
+   [
+    "F",
+    "それでも移られたのは、やはり海のそばで研究なさりたかったから？"
+   ],
+   [
+    "M",
+    "もちろん、それもあります。毎日、生きたままの魚を観察できるのは大きいです。ただ、それだけなら、大学の臨海実験所を使えば済む話で。"
+   ],
+   [
+    "F",
+    "なるほど。"
+   ],
+   [
+    "M",
+    "当時、論文を書くたびに頭に浮かんでいたのが、漁師さんたちの話でした。何十年も同じ海で漁をしてきた人たちは、魚の群れの動きについて、論文には書かれていないことを体で知っているんです。ただ、そういう知恵は、年に何度か聞き取りに行くぐらいでは、とても教えてもらえないんですよ。"
+   ],
+   [
+    "F",
+    "町の皆さんとは、すぐに打ち解けられたんですか。"
+   ],
+   [
+    "M",
+    "いえいえ、最初の二、三年はよそ者扱いでしたよ。今では、新しい漁のやり方を一緒に考えるような間柄になりましたが。"
+   ]
+  ],
+  "options": [
+   "生きた魚を日々観察できるから",
+   "漁師の経験的な知識を学べるから",
+   "大学の研究費に不満があったから",
+   "地元と新たな漁法を作りたいから"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访一位男生物学家。",
+    "question": "男人把研究据点迁到海边小镇的最主要原因是什么？",
+    "lines": [
+     "今天请到的是十年前离开大学研究所、把研究据点迁到海边小镇的生物学家石井先生。那是个很大胆的决定吧？",
+     "周围的人都极力劝阻。不论是研究经费还是设备，留在大学里条件都要好得多。",
+     "即便如此还是搬了过去，果然是因为想在海边做研究？",
+     "当然也有这个原因。每天能观察活鱼，这一点很重要。不过如果只是这样，用大学的临海实验站就够了。",
+     "原来如此。",
+     "那时候，我每写一篇论文，脑子里都会浮现渔民们说的话。几十年在同一片海里打鱼的人，对鱼群的动向，身体里就知道论文里没写的东西。不过，这种智慧，一年去访谈几次是根本学不到的。",
+     "和镇上的人很快就打成一片了吗？",
+     "哪里哪里，头两三年一直被当外人。现在倒是成了一起琢磨新捕鱼方法的关系。"
+    ],
+    "options": [
+     "因为每天都能观察活鱼",
+     "因为能学到渔民的经验知识",
+     "因为对大学的研究经费不满",
+     "因为想和当地一起开发新渔法"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing a male biologist.",
+    "question": "What was the main reason the man moved his research base to a seaside town?",
+    "lines": [
+     "Today we're talking to biologist Ishii-san, who left his university institute ten years ago and moved his research base to a small seaside town. That must have been a bold decision?",
+     "A lot of people tried to talk me out of it. Whether it's funding or equipment, you're far better off staying at a university.",
+     "And yet you moved — was it because you wanted to do research right by the sea?",
+     "That was part of it, of course. Being able to observe live fish every day matters a lot. But if that were all, I could simply have used the university's marine station.",
+     "I see.",
+     "Back then, every time I wrote a paper, what came to mind was what the fishermen had told me. People who've fished the same sea for decades know things about how schools of fish move that aren't in any paper — they know it in their bones. But that kind of wisdom is never going to be shared with you if you only come to interview them a few times a year.",
+     "Did you get on with the townspeople right away?",
+     "Not at all — for the first two or three years I was treated as an outsider. These days, though, we even work out new fishing methods together."
+    ],
+    "options": [
+     "He could observe live fish every day",
+     "He could learn the fishermen's hands-on knowledge",
+     "He was unhappy with university funding",
+     "He wanted to develop new fishing methods with locals"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「ただ、それだけなら、大学の臨海実験所を使えば済む話で。」又说：「そういう知恵は、年に何度か聞き取りに行くぐらいでは、とても教えてもらえないんですよ。」\n推理：观察活鱼「それもあります」，但「ただ」一转：只为这个，用大学的临海实验站就够了。真正的理由是渔民身体里知道、论文里没写的知识，偶尔去访谈学不到，只能住过去学。经费和设备是大学更好；一起想新渔法是现在的结果。",
+   "en": "Evidence: The man says: 「ただ、それだけなら、大学の臨海実験所を使えば済む話で。」 and 「そういう知恵は、年に何度か聞き取りに行くぐらいでは、とても教えてもらえないんですよ。」\nReasoning: Watching live fish — 「それもあります」 — but 「ただ」 turns it: for that alone a university marine station would do. The real reason is the fishermen's bodily knowledge that papers lack, which occasional interviews can't teach, so he had to live there. Funding and equipment are better at the university; working on new fishing methods is how things turned out."
+  },
+  "wrong": [
+   {
+    "zh": "他说这也是原因，但「それだけなら」用大学的临海实验站就够了，不是决定性的。",
+    "en": "Part of it, but a marine station would have covered that — not the deciding factor."
+   },
+   null,
+   {
+    "zh": "恰恰相反，他说经费和设备都是大学更好。",
+    "en": "The opposite: he says the university is better funded and equipped."
+   },
+   {
+    "zh": "一起想新渔法是现在的结果，不是搬家的理由。",
+    "en": "Working on new methods together is how things turned out, not why he moved."
+   }
+  ],
+  "traps": [
+   "half-right",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-202",
+  "type": "point",
+  "scene": "家電メーカーで男の人と女の人が話しています。",
+  "question": "女の人は、新しい掃除ロボットが売れない一番の原因は何だと考えていますか。",
+  "lines": [
+   [
+    "M",
+    "例の小型の掃除ロボット、発売から三か月で、目標の半分にも届いてないらしいね。"
+   ],
+   [
+    "F",
+    "この前、家電量販店の売り場を見てきたんです。一人暮らしらしい若い男の人が、うちのパンフレットを手に取って、しばらく眺めてから、「うちには大きすぎるな」って言って、棚に戻しちゃったんですよ。"
+   ],
+   [
+    "M",
+    "大きすぎる？　あれ、うちで一番小さいモデルだよね。"
+   ],
+   [
+    "F",
+    "ええ。狭い部屋でも、家具の下まで入り込めるのが売りなんですけどね。パンフレットもテレビのコマーシャルも、広いリビングを走ってる写真ばかりなので、小さい部屋向けだってことが、全然伝わってないんですよ。"
+   ],
+   [
+    "M",
+    "なるほどね……。でも、値段も関係あるんじゃない？"
+   ],
+   [
+    "F",
+    "価格は他社とほぼ同じですから、どうでしょう。吸い込む力が弱いっていう口コミも、一部の床に限った話ですし。"
+   ],
+   [
+    "M",
+    "営業は、店頭の展示が小さすぎるって言ってたけど。"
+   ],
+   [
+    "F",
+    "でも、あのお客さん、ちゃんと手に取って見てくれてたんですよね。"
+   ]
+  ],
+  "options": [
+   "他社製品より値段が高いこと",
+   "吸引力が弱いと評判なこと",
+   "広告が長所を伝えていないこと",
+   "店頭での展示が目立たないこと"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "家电公司里，一个男人和一个女人在说话。",
+    "question": "女人认为新扫地机器人卖不好的最主要原因是什么？",
+    "lines": [
+     "那款小型扫地机器人，上市三个月了，听说连目标的一半都没达到。",
+     "前几天我去家电卖场看了看。一个像是独居的年轻男人拿起我们的宣传册，看了一会儿，说了句「对我家来说太大了」，就放回架子上了。",
+     "太大？那可是我们最小的型号啊。",
+     "是啊。卖点明明是小房间里也能钻到家具底下。可宣传册也好电视广告也好，全是在宽敞客厅里跑的画面，适合小房间这一点完全没传达出去。",
+     "原来如此……不过价格也有关系吧？",
+     "价格和别家差不多，不好说。说吸力弱的评价，也只限于某些地板。",
+     "销售说店里的展示太小了。",
+     "可是那位客人，确实是拿在手里看过的。"
+    ],
+    "options": [
+     "比别家产品价格高",
+     "被评价吸力弱",
+     "广告没有传达出优点",
+     "店里的展示不显眼"
+    ]
+   },
+   "en": {
+    "scene": "At an electronics maker, a man and a woman are talking.",
+    "question": "What does the woman think is the main reason the new robot vacuum isn't selling?",
+    "lines": [
+     "That compact robot vacuum — three months on sale and apparently not even half its target.",
+     "The other day I went to look at an electronics store. A young man who looked like he lived alone picked up our brochure, studied it for a while, said 'That's too big for my place,' and put it back.",
+     "Too big? That's our smallest model.",
+     "Yes. Its selling point is that it gets under furniture even in a small room. But the brochure and the TV ads only ever show it running around a big living room, so nobody can tell it's made for small rooms.",
+     "I see… But doesn't the price have something to do with it too?",
+     "It's priced about the same as competitors', so I'm not sure. And the reviews about weak suction only apply to certain floors.",
+     "Sales were saying the in-store display is too small.",
+     "But that customer did pick it up and look at it, you know."
+    ],
+    "options": [
+     "It costs more than rivals' products",
+     "It has a reputation for weak suction",
+     "The ads don't get its strengths across",
+     "The in-store display doesn't stand out"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「パンフレットもテレビのコマーシャルも、広いリビングを走ってる写真ばかりなので、小さい部屋向けだってことが、全然伝わってないんですよ。」\n推理：卖点是「狭い部屋でも、家具の下まで入り込める」，可宣传全是宽敞客厅，所以客人看了宣传册说「うちには大きすぎるな」就放回去了——广告没传达出长处。其他可能的原因她一一否定：价格「ほぼ同じ」，吸力弱只限部分地板，展示问题则用「ちゃんと手に取って見てくれてた」驳回。",
+   "en": "Evidence: The woman says: 「パンフレットもテレビのコマーシャルも、広いリビングを走ってる写真ばかりなので、小さい部屋向けだってことが、全然伝わってないんですよ。」\nReasoning: The selling point is 「狭い部屋でも、家具の下まで入り込める」, yet the ads show only big living rooms, so the shopper read the brochure, said 「うちには大きすぎるな」 and put it back: the ads hide its strength. She dismisses the other possible causes one by one: the price is 「ほぼ同じ」, weak suction is limited to some floors, and the display point is answered with 「ちゃんと手に取って見てくれてた」."
+  },
+  "wrong": [
+   {
+    "zh": "价格和别家「ほぼ同じ」，不是原因。",
+    "en": "It's priced about the same as competitors', so that isn't the cause."
+   },
+   {
+    "zh": "吸力弱的评价只限于部分地板，不是主要原因。",
+    "en": "Weak suction is limited to some floors, so it isn't the main cause."
+   },
+   null,
+   {
+    "zh": "那位客人「ちゃんと手に取って見てくれてた」，展示不是问题所在。",
+    "en": "The customer did find and pick it up, so the display isn't the issue."
+   }
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-ck-203",
+  "type": "point",
+  "scene": "物流会社で、女の上司と男の人が新しい倉庫について話しています。",
+  "question": "上司は、倉庫の配置の案の何が問題だと言っていますか。",
+  "lines": [
+   [
+    "F",
+    "新しい倉庫の配置の案、見ました。棚の数は、最初は少ないかなと思ったんだけど、在庫の量で計算し直したら、足りてましたね。照明も、まあ問題ないでしょう。"
+   ],
+   [
+    "M",
+    "ありがとうございます。"
+   ],
+   [
+    "F",
+    "ただね、去年、今の倉庫で、出荷場の前で、フォークリフトと作業員がぶつかりそうになったこと、覚えてる？"
+   ],
+   [
+    "M",
+    "はい。荷物の陰から、急に人が出てきて……。"
+   ],
+   [
+    "F",
+    "この案だと、出荷場の手前で、フォークリフトが通る道を、作業する人が毎回横切ることになるでしょう。"
+   ],
+   [
+    "M",
+    "あ……。では、出荷場の位置ごと変えましょうか。"
+   ],
+   [
+    "F",
+    "出荷場は、トラックの出入りがあるから、あそこしかないのよ。"
+   ]
+  ],
+  "options": [
+   "棚の数が足りていないこと",
+   "人と車両の動線が交差すること",
+   "照明の位置が適切でないこと",
+   "出荷場の場所がよくないこと"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "物流公司里，女上司和一个男人在谈新仓库。",
+    "question": "上司说仓库布局方案的问题是什么？",
+    "lines": [
+     "新仓库的布局方案我看了。货架数量我起初觉得少了点，按库存量重新算了一下，是够的。照明也基本没问题吧。",
+     "谢谢。",
+     "不过，你还记得去年在现在的仓库里，出货区前面叉车和作业员差点撞上的事吗？",
+     "记得。有人突然从货物后面走了出来……",
+     "按这个方案，作业人员每次都要在出货区前面横穿叉车走的通道吧。",
+     "啊……那要不要连出货区的位置一起改？",
+     "出货区因为卡车要进出，只能在那里。"
+    ],
+    "options": [
+     "货架数量不够",
+     "人和车辆的动线交叉",
+     "照明的位置不合适",
+     "出货区的位置不好"
+    ]
+   },
+   "en": {
+    "scene": "At a logistics company, a female manager and a man are talking about a new warehouse.",
+    "question": "What does the manager say is the problem with the warehouse layout plan?",
+    "lines": [
+     "I've looked at the layout plan for the new warehouse. I thought at first there weren't enough shelves, but when I worked it out from the stock levels, there are. The lighting should be fine too.",
+     "Thank you.",
+     "But do you remember last year, in the current warehouse, when a forklift and a worker nearly collided in front of the shipping area?",
+     "Yes. Someone suddenly stepped out from behind the stock…",
+     "With this plan, the workers would have to cross the forklift route every time, right in front of the shipping area.",
+     "Oh… Then shall I move the shipping area itself?",
+     "The shipping area has to be there, because of the trucks coming and going."
+    ],
+    "options": [
+     "There aren't enough shelves",
+     "The paths of people and vehicles cross",
+     "The lights are badly positioned",
+     "The shipping area is in the wrong place"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：上司说：「この案だと、出荷場の手前で、フォークリフトが通る道を、作業する人が毎回横切ることになるでしょう。」\n推理：货架重算后「足りてました」，照明「問題ないでしょう」；「ただね」之后才是问题：她提起去年叉车和人差点相撞，指出新方案里人每次都要横穿叉车通道，也就是人车动线交叉。出货区「あそこしかない」，不是要改的地方。",
+   "en": "Evidence: The manager says: 「この案だと、出荷場の手前で、フォークリフトが通る道を、作業する人が毎回横切ることになるでしょう。」\nReasoning: Recalculated, the shelving was 「足りてました」 and the lighting is 「問題ないでしょう」; the problem comes after 「ただね」: recalling last year's near-collision, she points out workers would cross the forklift route every time, so people and vehicles cross paths. The shipping area 「あそこしかない」, so it isn't what needs changing."
+  },
+  "wrong": [
+   {
+    "zh": "货架重新算过，「足りてました」，没有问题。",
+    "en": "Recalculated, the shelving is enough, so it isn't a problem."
+   },
+   null,
+   {
+    "zh": "照明她说「問題ないでしょう」。",
+    "en": "She says the lighting is 「問題ないでしょう」."
+   },
+   {
+    "zh": "出货区「あそこしかない」，不是问题所在。",
+    "en": "The shipping area has to stay where it is."
+   }
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-ck-204",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが家具職人の男の人にインタビューしています。",
+  "question": "職人が地元の木だけを使うことにしたのはどうしてですか。",
+  "lines": [
+   [
+    "F",
+    "こちらの工房では、五年前から、地元の山の木しか使わないことにされたそうですね。何かきっかけがあったんですか。"
+   ],
+   [
+    "M",
+    "二十年前に納めたテーブルの修理を頼まれたんです。天板の一部を取り替えようとしたら、同じ木がもう手に入らなかった。輸入していた国で、切ることが禁止されてしまって。"
+   ],
+   [
+    "F",
+    "それはお困りになったでしょう。"
+   ],
+   [
+    "M",
+    "結局、色の違う木で継ぐしかありませんでした。お客さんは気にしないとおっしゃってくださいましたが、私は悔しくて。うちの家具は、お孫さんの代まで使っていただくつもりで作っていますから。"
+   ],
+   [
+    "F",
+    "地元の木は、質の面ではいかがですか。"
+   ],
+   [
+    "M",
+    "質だけで言えば、輸入の木にもいいものはたくさんあります。値段も、地元の木のほうがむしろ高いくらいで。ただ、裏の山の木なら、何十年たっても同じものが手に入りますから。"
+   ],
+   [
+    "F",
+    "地元の林業の方々も、喜んでいらっしゃるでしょうね。"
+   ],
+   [
+    "M",
+    "ええ、結果として、そうなりましたね。"
+   ]
+  ],
+  "options": [
+   "地元の林業を支えたいから",
+   "輸入の木より質がいいから",
+   "値段を安く抑えられるから",
+   "後々まで修理ができるから"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访一位男家具工匠。",
+    "question": "工匠为什么决定只用本地的木材？",
+    "lines": [
+     "听说贵工坊从五年前开始只用本地山上的木材。有什么契机吗？",
+     "有人请我修二十年前交货的一张桌子。我想换掉一部分桌面，可同样的木材已经买不到了。进口来源国禁止砍伐了。",
+     "那一定很为难吧。",
+     "最后只能用颜色不同的木头接上。客人说不在意，可我很不甘心。因为我们的家具是打算让客人用到孙子那一代的。",
+     "本地木材在质量方面怎么样？",
+     "单论质量，进口木材里好的也很多。价格也是本地木材反而更贵。不过，后山的木头，几十年后也能买到一样的。",
+     "本地的林业人士也很高兴吧。",
+     "是啊，结果上算是这样吧。"
+    ],
+    "options": [
+     "因为想支持本地林业",
+     "因为比进口木材质量好",
+     "因为能把价格压低",
+     "因为日后也能修理"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing a male furniture maker.",
+    "question": "Why did the furniture maker decide to use only local wood?",
+    "lines": [
+     "I understand that five years ago your workshop decided to use only wood from the local mountains. Was there something that prompted it?",
+     "I was asked to repair a table I'd delivered twenty years earlier. I went to replace part of the top, but the same wood couldn't be had any more — the country we imported it from had banned felling it.",
+     "That must have been a problem.",
+     "In the end I had to patch it with wood of a different colour. The customer kindly said they didn't mind, but it galled me. We make our furniture meant to last into our customers' grandchildren's time.",
+     "How does local wood compare in quality?",
+     "On quality alone, there's plenty of good imported wood. And local wood is actually more expensive. But wood from the hills behind us — I'll still be able to get the same thing decades from now.",
+     "The local forestry people must be delighted.",
+     "Yes, that's how it turned out, as it happens."
+    ],
+    "options": [
+     "To support local forestry",
+     "It's better than imported wood",
+     "It keeps costs down",
+     "The furniture can be repaired for years to come"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：工匠说：「ただ、裏の山の木なら、何十年たっても同じものが手に入りますから。」\n推理：契机是修二十年前的桌子时，同样的进口木材已经买不到，只能用颜色不同的木头接；他的家具要用到「お孫さんの代まで」。质量上进口木材也有好的，价格本地「むしろ高い」，「ただ」之后才是理由：几十年后还能买到同样的木头，以后也能修。支持林业只是「結果として」。",
+   "en": "Evidence: The craftsman says: 「ただ、裏の山の木なら、何十年たっても同じものが手に入りますから。」\nReasoning: It began when the imported wood for a twenty-year-old table could no longer be bought and he had to patch it with wood of another colour; his furniture is meant to last 「お孫さんの代まで」. Imported wood can be good and local wood is 「むしろ高い」; after 「ただ」 comes the reason: the same wood will be available decades later, so it can still be repaired. Helping local forestry is only 「結果として」."
+  },
+  "wrong": [
+   {
+    "zh": "支持本地林业只是「結果として、そうなりました」，不是理由。",
+    "en": "Supporting local forestry is only how it turned out, not the reason."
+   },
+   {
+    "zh": "他说进口木材里好的也很多，质量不是理由。",
+    "en": "He says plenty of imported wood is good, so quality isn't the reason."
+   },
+   {
+    "zh": "本地木材「むしろ高い」，并不便宜。",
+    "en": "Local wood is actually more expensive, not cheaper."
+   },
+   null
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "contradiction"
+  ]
+ },
+ {
+  "id": "n1-ck-205",
+  "type": "point",
+  "scene": "市役所で、男の職員と女の職員が話しています。",
+  "question": "コミュニティバスの路線の見直しが延期されたのはどうしてですか。",
+  "lines": [
+   [
+    "M",
+    "コミュニティバスの路線の見直し、来年度に先送りになったんだって？　予算がつかなかったの？"
+   ],
+   [
+    "F",
+    "予算は一応認められたんです。新しい路線の案も、運行会社との調整はほぼ済んでいて。"
+   ],
+   [
+    "M",
+    "じゃあ、何が引っかかってるの？"
+   ],
+   [
+    "F",
+    "この春に、市の北側に大きな病院が移ってくることになったでしょう。"
+   ],
+   [
+    "M",
+    "ああ、駅の裏の。"
+   ],
+   [
+    "F",
+    "ええ。あれで人の流れががらっと変わるはずなんです。今の案は去年の利用調査をもとに作ったので、移転したあとの実態を見てからでないと、また一から作り直すことになりかねない、と。"
+   ],
+   [
+    "M",
+    "なるほどね。住民説明会で反対意見が多かったって話も聞いたけど。"
+   ],
+   [
+    "F",
+    "それは一部の地区だけで、説明を重ねれば理解は得られると見ています。"
+   ]
+  ],
+  "options": [
+   "見直しの予算がつかなかったから",
+   "運行会社との調整が残っているから",
+   "利用者の流れが変わる見込みだから",
+   "住民の反対意見が多かったから"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "市政府里，一个男职员和一个女职员在说话。",
+    "question": "社区巴士线路的调整为什么延期了？",
+    "lines": [
+     "社区巴士的线路调整，听说推到明年度了？是预算没批下来吗？",
+     "预算算是批了。新线路的方案和运营公司的协调也基本完成了。",
+     "那卡在哪儿了？",
+     "今年春天，有家大医院要搬到市北边来吧。",
+     "啊，车站后面那个。",
+     "对。那样一来人流肯定会大变。现在的方案是根据去年的乘客调查做的，不等搬迁后看看实际情况的话，可能又得从头重做。",
+     "原来如此。我还听说居民说明会上反对意见很多。",
+     "那只是部分地区，我们认为多解释几次就能得到理解。"
+    ],
+    "options": [
+     "因为调整的预算没批下来",
+     "因为和运营公司的协调还没完",
+     "因为预计乘客的流向会改变",
+     "因为居民的反对意见很多"
+    ]
+   },
+   "en": {
+    "scene": "At city hall, a male and a female official are talking.",
+    "question": "Why has the review of the community bus routes been postponed?",
+    "lines": [
+     "I hear the community bus route review has been put off to next year? Didn't the budget get approved?",
+     "The budget was approved, more or less. And the new route plan has mostly been worked out with the operator.",
+     "Then what's the hold-up?",
+     "A big hospital is moving to the north side of the city this spring, right?",
+     "Ah, the one behind the station.",
+     "Yes. That's bound to change how people move around completely. The current plan is based on last year's ridership survey, so unless we see what actually happens after the move, we might have to redo it from scratch.",
+     "I see. I also heard there was a lot of opposition at the residents' briefing.",
+     "That was only some districts, and we think we'll win them over with more explanation."
+    ],
+    "options": [
+     "The budget for the review wasn't approved",
+     "Talks with the operator aren't finished",
+     "The way people travel is expected to change",
+     "There was a lot of opposition from residents"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「あれで人の流れががらっと変わるはずなんです。」又说：「移転したあとの実態を見てからでないと、また一から作り直すことになりかねない」\n推理：男的猜「予算がつかなかったの？」，她说预算「一応認められた」，和运营公司的协调也「ほぼ済んで」。真正卡住的是：大医院搬来会改变人流，现方案基于去年的调查，要等看了搬迁后的实际情况再定。居民反对只是「一部の地区だけ」。",
+   "en": "Evidence: The woman says: 「あれで人の流れががらっと変わるはずなんです。」 and 「移転したあとの実態を見てからでないと、また一から作り直すことになりかねない」\nReasoning: He guesses 「予算がつかなかったの？」; she says the budget was 「一応認められた」 and talks with the operator are 「ほぼ済んで」. The real snag: the hospital's move will change travel patterns, and the plan is based on last year's survey, so they must see the situation after the move. Opposition is 「一部の地区だけ」."
+  },
+  "wrong": [
+   {
+    "zh": "预算「一応認められた」，不是原因。",
+    "en": "The budget was approved, so that isn't the cause."
+   },
+   {
+    "zh": "和运营公司的协调已经基本完成（「ほぼ済んで」）。",
+    "en": "Talks with the operator are mostly done (「ほぼ済んで」)."
+   },
+   null,
+   {
+    "zh": "反对只在部分地区，多解释就能得到理解。",
+    "en": "Opposition is limited to some districts and can be overcome."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-206",
+  "type": "point",
+  "scene": "銭湯で、銭湯の主人の女の人と経営コンサルタントの男の人が話しています。",
+  "question": "女の人が改装について一番心配していることは何ですか。",
+  "lines": [
+   [
+    "M",
+    "若いお客様向けに、サウナと休憩の場所を作る改装のご提案、ご検討いただけましたか。"
+   ],
+   [
+    "F",
+    "ええ。正直なところ、最初はお金のことばかり気になっていたんです。でも、区の補助金が使えると伺って、そこはなんとかなりそうだと。"
+   ],
+   [
+    "M",
+    "工事も、定休日を中心に組めば、ひと月ほどのお休みで済みます。"
+   ],
+   [
+    "F",
+    "ひと月でしたら、毎年、設備の点検で閉めている時期に合わせられますから、構いません。ただ……うちには、毎日来てくださる近所のお年寄りがいらっしゃるでしょう。"
+   ],
+   [
+    "M",
+    "ええ、夕方はいつもにぎやかですね。"
+   ],
+   [
+    "F",
+    "皆さん、湯船につかりながら世間話をするのを楽しみに通っていらっしゃるんです。若い人でいっぱいになって、あの雰囲気がなくなってしまったら、足が遠のくんじゃないかと。"
+   ],
+   [
+    "M",
+    "なるほど。では、サウナは二階に分けて、一階はこれまでどおりにする、という手もございます。"
+   ],
+   [
+    "F",
+    "ええ、それなら……。若い人が、昔ながらの銭湯のよさを分かってくれるかどうかも、気にはなりますけどね。"
+   ]
+  ],
+  "options": [
+   "なじみの客が来なくなりかねないこと",
+   "改装の費用が高くついてしまうこと",
+   "工事のために長く店を閉めること",
+   "若い客が銭湯のよさを感じないこと"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "澡堂里，女澡堂主和一位男经营顾问在说话。",
+    "question": "女人对改装最担心的是什么？",
+    "lines": [
+     "为了年轻客人加建桑拿和休息区的改装提案，您考虑过了吗？",
+     "嗯。说实话，一开始我只担心钱。不过听说可以用区里的补贴，那方面应该有办法。",
+     "施工如果以固定休息日为中心安排，停业一个月左右就够了。",
+     "一个月的话，可以安排在每年为设备检修而关门的时候，没关系。只是……我们这儿有每天都来的附近的老人们吧。",
+     "是啊，傍晚总是很热闹。",
+     "大家是为了一边泡澡一边聊家常才来的。要是挤满了年轻人，那种氛围没了，他们会不会就不来了。",
+     "原来如此。那也可以把桑拿单独放在二楼，一楼保持原样。",
+     "嗯，那样的话……年轻人能不能理解老式澡堂的好，我也有点在意就是了。"
+    ],
+    "options": [
+     "老客人可能会不来了",
+     "改装费用很高",
+     "因为施工要长期停业",
+     "年轻客人感受不到澡堂的好"
+    ]
+   },
+   "en": {
+    "scene": "At a public bathhouse, the female owner and a male business consultant are talking.",
+    "question": "What is the woman most worried about regarding the renovation?",
+    "lines": [
+     "Have you had a chance to consider our proposal to add a sauna and a rest area to attract younger customers?",
+     "Yes. To be honest, at first all I could think about was the money. But since you told me the ward subsidy can be used, I think that can be managed.",
+     "And if the work is scheduled around your regular closing days, you'd only need to close for about a month.",
+     "A month can be fitted into when we close every year for equipment checks, so that's fine. Only… we have elderly neighbours who come every single day, you know.",
+     "Yes, it's always lively in the late afternoon.",
+     "They come for the pleasure of chatting while they soak. If the place fills up with young people and that atmosphere is lost, I'm afraid they'll stop coming.",
+     "I see. Then one option would be to put the sauna upstairs and keep the ground floor as it is.",
+     "Yes, that might… Though I do also wonder whether young people will appreciate what's good about an old-style bathhouse."
+    ],
+    "options": [
+     "Her regulars might stop coming",
+     "The renovation will be expensive",
+     "She'll have to close for a long time",
+     "Young customers won't appreciate the bathhouse"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「若い人でいっぱいになって、あの雰囲気がなくなってしまったら、足が遠のくんじゃないかと。」\n推理：钱是「最初は」的担心，有补贴「なんとかなりそう」；停业一个月和每年检修合并就「構いません」。「ただ……」之后她提起每天来的老人，怕氛围没了他们就不来——这才是最担心的，顾问提出分楼层后她才松口。年轻人能否懂澡堂的好，只是最后「気にはなります」的附带一提。",
+   "en": "Evidence: The woman says: 「若い人でいっぱいになって、あの雰囲気がなくなってしまったら、足が遠のくんじゃないかと。」\nReasoning: Money was her 「最初は」 worry, and with the subsidy it seems 「なんとかなりそう」; a month's closure fits the annual maintenance, so 「構いません」. After 「ただ……」 she brings up the elderly daily regulars and fears they'll stop coming if the atmosphere goes — her main worry, and she only warms up once the floors are split. Whether young people will appreciate the bathhouse is a passing 「気にはなります」 at the end."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "起初担心钱，但有补贴「なんとかなりそう」。",
+    "en": "Her first worry, but the subsidy should handle it."
+   },
+   {
+    "zh": "一个月的停业可以安排在每年检修的时候，「構いません」。",
+    "en": "A month's closure fits the annual maintenance period."
+   },
+   {
+    "zh": "最后说「気にはなります」，只是附带一提，不是最担心的。",
+    "en": "She mentions it in passing at the end; it isn't her main worry."
+   }
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-ck-207",
+  "type": "point",
+  "scene": "文房具の会社で、男の人と女の人が来年の手帳の試作品について話しています。",
+  "question": "女の人は、試作品をどう直したほうがいいと言っていますか。",
+  "lines": [
+   [
+    "M",
+    "来年の手帳の試作品、一週間使ってみてどうだった？"
+   ],
+   [
+    "F",
+    "最初は、ちょっと分厚いなと思ったんです。でも、メモのページがたっぷりあるので、一冊で済むのがありがたくて。ここは、このままのほうがいいと思います。"
+   ],
+   [
+    "M",
+    "表紙の色は？　営業からは、もっと落ち着いた色のほうが売れるって言われてるんだけど。"
+   ],
+   [
+    "F",
+    "それは好みが分かれるところなので、何とも。それより気になったのは、開いたときに真ん中が盛り上がって、平らにならないことなんです。左のページの端のほうに書こうとすると、手が浮いちゃって。"
+   ],
+   [
+    "M",
+    "ああ、とじ方の問題か。"
+   ],
+   [
+    "F",
+    "ええ。毎日書き込むものですから、そこはぜひ直していただきたいです。お値段は、この作りなら妥当だと思いますし。"
+   ]
+  ],
+  "options": [
+   "全体を薄く軽いものにする",
+   "表紙の色を地味なものにする",
+   "値段をもう少し安くする",
+   "とじ方を変えて書きやすくする"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "文具公司里，一个男人和一个女人在谈明年手账的样品。",
+    "question": "女人说样品应该怎么改？",
+    "lines": [
+     "明年手账的样品，用了一周觉得怎么样？",
+     "一开始觉得有点厚。可是笔记页很多，一本就够用，这一点很难得。这个我觉得保持原样比较好。",
+     "封面颜色呢？销售说颜色再沉稳一点会更好卖。",
+     "那个见仁见智，不好说。比起那个，我在意的是打开的时候中间鼓起来，摊不平。想在左页靠边的地方写字，手就悬空了。",
+     "啊，是装订方式的问题。",
+     "是的。这是每天都要写的东西，那里请一定要改。价格的话，这种做工我觉得合理。"
+    ],
+    "options": [
+     "整体做得更薄更轻",
+     "把封面颜色改得朴素些",
+     "价格再便宜一点",
+     "改变装订让它更好写"
+    ]
+   },
+   "en": {
+    "scene": "At a stationery company, a man and a woman are talking about a prototype of next year's planner.",
+    "question": "How does the woman say the prototype should be changed?",
+    "lines": [
+     "So, how was next year's planner prototype after a week of using it?",
+     "At first I thought it was a bit thick. But there are plenty of note pages, so it's nice that one book is enough. I think that should stay as it is.",
+     "What about the cover colour? Sales say a more subdued colour would sell better.",
+     "That's a matter of taste, so I can't really say. What bothered me more is that when it's open the middle bulges up and it won't lie flat. When I try to write near the edge of the left page, my hand ends up in the air.",
+     "Ah, it's the binding, then.",
+     "Yes. It's something you write in every day, so I'd really like that fixed. And the price seems fair for how it's made."
+    ],
+    "options": [
+     "Make it thinner and lighter",
+     "Use a more subdued cover colour",
+     "Make it a little cheaper",
+     "Change the binding so it's easier to write in"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「それより気になったのは、開いたときに真ん中が盛り上がって、平らにならないことなんです。」又说：「毎日書き込むものですから、そこはぜひ直していただきたいです。」\n推理：厚度她「最初は」觉得是缺点，后来说「このままのほうがいい」；颜色「何とも」；「それより」引出真正在意的：摊不平，左页边上写不了。男的说是装订问题，她要求一定要改。价格她觉得「妥当」。",
+   "en": "Evidence: The woman says: 「それより気になったのは、開いたときに真ん中が盛り上がって、平らにならないことなんです。」 and 「毎日書き込むものですから、そこはぜひ直していただきたいです。」\nReasoning: The thickness bothered her 「最初は」, but she says 「このままのほうがいい」; on colour, 「何とも」; 「それより」 introduces her real concern: it won't lie flat, so the left page edge is hard to write on. He calls it a binding problem and she wants it fixed. The price is 「妥当」."
+  },
+  "wrong": [
+   {
+    "zh": "厚她起初觉得是缺点，后来说笔记页多「このままのほうがいい」。",
+    "en": "She changed her mind: the thickness should stay."
+   },
+   {
+    "zh": "颜色她说因人而异，「何とも」说不好，没要求改。",
+    "en": "She says colour is a matter of taste and doesn't ask for a change."
+   },
+   {
+    "zh": "价格她说「妥当」。",
+    "en": "She thinks the price is fair."
+   },
+   null
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-ck-208",
+  "type": "point",
+  "scene": "講演会で、航空機の整備会社の男の人が話しています。",
+  "question": "男の人は、ミスが減った一番の理由は何だと言っていますか。",
+  "lines": [
+   [
+    "M",
+    "整備の現場では、どんなに小さなミスも許されません。以前の私たちは、ミスが起きるたびに手順書を厚くし、確認の欄を増やしてきました。ところが、書類が増えれば増えるほど、一つ一つの確認は、かえって形だけのものになっていったんです。もちろん、点検に使う機器を新しくしたことで、防げるようになったミスもあります。ただ、件数がはっきり減り始めたのは、四年前に、ある決まりを作ってからでした。自分のミスや、ミスになりかけたことを報告した人を、決して責めない。報告が集まるようになって、初めて、どこに落とし穴があるのかが見えるようになり、ミスは今では当時の半分以下です。"
+   ]
+  ],
+  "options": [
+   "手順書の確認欄を増やしたこと",
+   "点検の機器を新しくしたこと",
+   "報告した人を責めなくしたこと",
+   "一人一人の確認を厳しくしたこと"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "讲座上，一位飞机维修公司的男人在讲话。",
+    "question": "男人说失误减少的最主要原因是什么？",
+    "lines": [
+     "在维修现场，再小的失误也不允许。以前，我们每出一次失误，就把操作手册加厚一些，增加确认栏。可是，文件越多，每一项确认反而越流于形式。当然，更新检查用的仪器以后，也有一些失误能防住了。不过，失误件数明显开始下降，是在四年前定下一条规矩以后：对报告了自己的失误或差点出错的人，绝不责备。报告多起来以后，我们才第一次看清了陷阱在哪里，现在的失误还不到当时的一半。"
+    ],
+    "options": [
+     "增加了操作手册的确认栏",
+     "更新了检查仪器",
+     "不再责备报告的人",
+     "让每个人的确认更严格"
+    ]
+   },
+   "en": {
+    "scene": "At a lecture, a man from an aircraft maintenance company is speaking.",
+    "question": "What does the man say is the main reason mistakes decreased?",
+    "lines": [
+     "In maintenance work, not even the smallest mistake is acceptable. In the past, every time a mistake happened, we made the manuals thicker and added more check boxes. But the more paperwork there was, the more each check became a mere formality. Of course, there are mistakes we became able to prevent by updating our inspection equipment. But the number only began to fall clearly four years ago, after we made one rule: never blame anyone who reports their own mistake, or a near miss. Only once reports started coming in could we see where the pitfalls were, and mistakes are now less than half what they were."
+    ],
+    "options": [
+     "Adding check boxes to the manuals",
+     "Updating the inspection equipment",
+     "No longer blaming those who report",
+     "Making each person's checks stricter"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「件数がはっきり減り始めたのは、四年前に、ある決まりを作ってからでした。」「自分のミスや、ミスになりかけたことを報告した人を、決して責めない。」\n推理：加厚手册、增加确认栏是以前的做法，结果确认「かえって形だけのもの」了；新仪器「もちろん」也防住了一些失误，但「ただ」之后才是「はっきり」减少的原因：不责备报告的人，报告多了才看清陷阱在哪里。",
+   "en": "Evidence: The man says: 「件数がはっきり減り始めたのは、四年前に、ある決まりを作ってからでした。」 and 「自分のミスや、ミスになりかけたことを報告した人を、決して責めない。」\nReasoning: Thicker manuals and more check boxes were the old way, and checks became 「かえって形だけのもの」; new equipment 「もちろん」 prevented some errors, but after 「ただ」 comes what made them fall 「はっきり」: never blaming those who report, so reports came in and the pitfalls became visible."
+  },
+  "wrong": [
+   {
+    "zh": "这是以前的做法，结果确认反而流于形式。",
+    "en": "That was the old approach, and it made checks a formality."
+   },
+   {
+    "zh": "更新仪器只防住了一部分失误，明显减少是在定规矩以后。",
+    "en": "New equipment prevented some mistakes, but the clear drop came after the rule."
+   },
+   null,
+   {
+    "zh": "他说的是确认流于形式，没有说靠严格确认减少了失误。",
+    "en": "He says checks became a formality; stricter checking isn't what worked."
+   }
+  ],
+  "traps": [
+   "half-right",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-209",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが酒蔵の社長にインタビューしています。",
+  "question": "社長はどうして生産量を減らしたのですか。",
+  "lines": [
+   [
+    "F",
+    "こちらの酒蔵では、三年前に生産量を半分に減らされたそうですね。やはり、日本酒を飲む人が減っているからでしょうか。"
+   ],
+   [
+    "M",
+    "いえ、うちの場合は、むしろ逆でして。注文は増えていたくらいなんです。"
+   ],
+   [
+    "F",
+    "では、人手が足りなくなったとか。"
+   ],
+   [
+    "M",
+    "職人の数は、昔とほとんど変わっておりません。実は、量を追いかけていた時期に、どうしても、仕込みの一つ一つにまで目が届かなくなっていたんです。出来上がった酒は、売り物としては十分なんですが、父の代の味とは、どこか違う。このまま続けたら、うちの酒がうちの酒でなくなってしまう、そう思いまして。"
+   ],
+   [
+    "F",
+    "売り上げへの影響はいかがでしたか。"
+   ],
+   [
+    "M",
+    "一時はかなり落ちました。ただ、値段を少し上げさせていただいたこともあって、今はほぼ元に戻っています。"
+   ]
+  ],
+  "options": [
+   "目が行き届かなくなっていたから",
+   "日本酒の需要が落ちていたから",
+   "職人の数が足りなくなったから",
+   "値段を上げることにしたから"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访一家酒坊的老板。",
+    "question": "老板为什么减少了产量？",
+    "lines": [
+     "听说贵酒坊三年前把产量减到了一半。果然是因为喝日本酒的人少了吗？",
+     "不，我们的情况正好相反。订单反而还在增加。",
+     "那是人手不够了？",
+     "酿酒师的人数和以前几乎没变。其实是在追求产量的那段时间，怎么也顾不到每一批酿造的细节了。酿出来的酒作为商品是够格的，但和父亲那一代的味道总有些不一样。我想，再这样下去，我们的酒就不是我们的酒了。",
+     "对销售额有影响吗？",
+     "一度降了不少。不过因为价格稍微上调了一些，现在基本恢复了。"
+    ],
+    "options": [
+     "因为已经照顾不过来了",
+     "因为日本酒的需求下降了",
+     "因为酿酒师不够了",
+     "因为决定涨价"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing the head of a sake brewery.",
+    "question": "Why did the brewery head cut production?",
+    "lines": [
+     "I understand your brewery halved its output three years ago. Is that because fewer people drink sake these days?",
+     "No, in our case it was the opposite. Orders were actually increasing.",
+     "Then perhaps you ran short of workers?",
+     "We have almost as many brewers as ever. Actually, while we were chasing volume, we just couldn't keep an eye on every single batch. The finished sake was good enough to sell, but somehow it wasn't my father's generation's flavour. I thought, if this goes on, our sake will stop being our sake.",
+     "How did it affect sales?",
+     "For a while they fell a lot. But partly because we raised our prices a little, they're nearly back to where they were."
+    ],
+    "options": [
+     "He could no longer oversee every batch",
+     "Demand for sake was falling",
+     "There weren't enough brewers",
+     "He decided to raise prices"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：社长说：「実は、量を追いかけていた時期に、どうしても、仕込みの一つ一つにまで目が届かなくなっていたんです。」\n推理：播音员的两个猜测都被否定：订单「むしろ逆」，在增加；酿酒师人数「ほとんど変わっておりません」。「実は」引出真正的理由：追产量时顾不到每一批酿造，味道和父亲那一代不同了。涨价是减产之后帮销售恢复的事。",
+   "en": "Evidence: The owner says: 「実は、量を追いかけていた時期に、どうしても、仕込みの一つ一つにまで目が届かなくなっていたんです。」\nReasoning: Both of the presenter's guesses are denied: orders were 「むしろ逆」, rising; the number of brewers has 「ほとんど変わっておりません」. 「実は」 introduces the real reason: chasing volume, he couldn't watch every batch and the taste drifted from his father's. The price rise came after the cut and helped sales recover."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "社长说「むしろ逆」，订单「増えていたくらい」。",
+    "en": "Their orders were actually rising."
+   },
+   {
+    "zh": "酿酒师人数「ほとんど変わっておりません」。",
+    "en": "The number of brewers hasn't changed."
+   },
+   {
+    "zh": "涨价是减产以后的事，帮销售额恢复，不是减产的原因。",
+    "en": "Raising prices came afterwards and helped sales recover."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-210",
+  "type": "point",
+  "scene": "会社で女の人と男の人が話しています。",
+  "question": "男の人が大学院に通い始めた理由は何ですか。",
+  "lines": [
+   [
+    "F",
+    "中村さん、夜間の大学院に通い始めたそうですね。仕事と両立させるの、大変じゃないですか。"
+   ],
+   [
+    "M",
+    "大変ですよ。でも、去年のあの件があってからは、どうしてもやらなきゃと思って。"
+   ],
+   [
+    "F",
+    "あの件？"
+   ],
+   [
+    "M",
+    "ほら、地方の工場を統合する計画。僕が試算を担当したでしょう。数字の上ではきれいにまとまったのに、役員会で、地域の雇用への影響をどう評価したのかって聞かれて、何も答えられなかったんです。"
+   ],
+   [
+    "F",
+    "ああ……。"
+   ],
+   [
+    "M",
+    "経理の知識だけで判断できる話じゃなかったんですよね。地域の経済とか、もっと広い目で物事を見られないと、この先も同じことを繰り返すなと。それで、地域経済が専門の先生のゼミに入ったんです。"
+   ],
+   [
+    "F",
+    "てっきり、資格を取るためかと思ってました。"
+   ],
+   [
+    "M",
+    "よく言われます。修了しても、特に資格がもらえるわけじゃないんですけどね。会社の補助も出ないし。"
+   ]
+  ],
+  "options": [
+   "仕事に役立つ資格を取得するため",
+   "物事を広い視野で判断するため",
+   "会社の補助制度を活用するため",
+   "経理の知識をさらに深めるため"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "公司里，一个女人和一个男人在说话。",
+    "question": "男人开始上研究生院的理由是什么？",
+    "lines": [
+     "中村，听说你开始上夜间研究生院了。工作和学习兼顾，很辛苦吧？",
+     "辛苦啊。不过自从去年那件事以后，我觉得无论如何都得学。",
+     "那件事？",
+     "就是合并地方工厂的那个计划。是我负责做的测算吧。数字上算得漂漂亮亮，可是董事会上被问到对当地就业的影响是怎么评估的，我一句也答不上来。",
+     "啊……",
+     "那不是光靠会计知识就能判断的事。我想，如果不能从地区经济之类更宽广的角度看问题，今后还会重蹈覆辙。所以就进了一位专攻地区经济的老师的研讨班。",
+     "我还以为是为了考资格证呢。",
+     "常有人这么说。其实毕业了也不会拿到什么资格证。公司也不给补贴。"
+    ],
+    "options": [
+     "为了取得对工作有用的资格",
+     "为了从宽广的视野判断事物",
+     "为了利用公司的补贴制度",
+     "为了进一步加深会计知识"
+    ]
+   },
+   "en": {
+    "scene": "At a company, a woman and a man are talking.",
+    "question": "Why did the man start graduate school?",
+    "lines": [
+     "Nakamura-san, I hear you've started evening graduate school. Isn't it hard to balance with work?",
+     "It is. But ever since that business last year, I felt I just had to.",
+     "That business?",
+     "You know, the plan to merge the regional factories. I did the projections, remember? On paper the numbers came out neatly, but at the board meeting I was asked how I'd assessed the impact on local jobs, and I couldn't answer at all.",
+     "Ah…",
+     "It wasn't something you could judge with accounting knowledge alone. I felt that unless I could look at things more broadly — the regional economy and so on — I'd keep making the same mistake. So I joined the seminar of a professor who specializes in regional economics.",
+     "I was sure it was to get some qualification.",
+     "People often say that. But finishing it doesn't get me any particular qualification. And the company doesn't subsidize it either."
+    ],
+    "options": [
+     "To get a qualification useful for work",
+     "To be able to judge things from a broader view",
+     "To make use of a company subsidy",
+     "To deepen his accounting knowledge"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「地域の経済とか、もっと広い目で物事を見られないと、この先も同じことを繰り返すなと。」\n推理：契机是董事会上被问对当地就业的影响，他答不上来；他意识到「経理の知識だけで判断できる話じゃなかった」，需要更宽的视野，所以进了地区经济的研讨班。女的以为是考证，他说毕业也拿不到资格，公司也「補助も出ない」。",
+   "en": "Evidence: The man says: 「地域の経済とか、もっと広い目で物事を見られないと、この先も同じことを繰り返すなと。」\nReasoning: It started when the board asked about the effect on local jobs and he had no answer; he realised it was 「経理の知識だけで判断できる話じゃなかった」 and he needed a wider view, so he joined a regional-economics seminar. She assumed it was for a qualification; he says there's none, and there's 「補助も出ない」 from the company either."
+  },
+  "wrong": [
+   {
+    "zh": "他说毕业了「特に資格がもらえるわけじゃない」。",
+    "en": "He says the course doesn't lead to any qualification."
+   },
+   null,
+   {
+    "zh": "他说「会社の補助も出ない」，不是为了用补贴。",
+    "en": "He says 「会社の補助も出ない」, so it isn't about the subsidy."
+   },
+   {
+    "zh": "他说光靠会计知识判断不了，要学的是更广的视角，不是更深的会计。",
+    "en": "He realized accounting alone wasn't enough; he wants breadth, not more accounting."
+   }
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-ck-211",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが絵本作家の男の人にインタビューしています。",
+  "question": "男の人は、絵本を作るうえで何が一番難しかったと言っていますか。",
+  "lines": [
+   [
+    "F",
+    "初めての絵本が評判の山田さんですが、作るうえで一番ご苦労されたことは何でしょう。"
+   ],
+   [
+    "M",
+    "うーん、絵は、もともと絵描きですから、三か月かかりましたけど、楽しい時間でした。出版社の方とページ数のことで何度もやり合ったのは、まあ、疲れましたね。"
+   ],
+   [
+    "F",
+    "文章のほうはいかがでしたか。"
+   ],
+   [
+    "M",
+    "文章は、書き直しが二十回を超えました。最初の原稿では、一つの場面に三行も四行も説明を書いていたんです。でも、子どもは絵をじっくり見ますから、絵で伝わることを文で書くと、かえって邪魔になる。削るたびに、これで本当に伝わるのかと不安で、正直、何度も投げ出しかけました。"
+   ],
+   [
+    "F",
+    "お子さんたちの反応はいかがでしたか。"
+   ],
+   [
+    "M",
+    "読み聞かせの会で読んだら、みんな、身を乗り出して聞いてくれて。あれでほっとしましたね。"
+   ]
+  ],
+  "options": [
+   "文章を短く切り詰めること",
+   "時間をかけて絵を描くこと",
+   "ページ数を出版社と決めること",
+   "子どもの反応を確かめること"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访一位男绘本作家。",
+    "question": "男人说做绘本时最难的是什么？",
+    "lines": [
+     "山田先生的第一本绘本大受好评，创作时您最辛苦的是什么？",
+     "嗯……画嘛，我本来就是画画的，虽然花了三个月，但那是很愉快的时光。和出版社的人为了页数争了好几次，这个嘛，挺累的。",
+     "文字部分怎么样呢？",
+     "文字改了二十多遍。最初的稿子，一个场景我写了三四行说明。可是孩子会仔细看画，画里能传达的东西再用文字写出来，反而碍事。每删一次我都担心这样到底能不能传达出来，说实话，好几次差点放弃。",
+     "孩子们的反应怎么样？",
+     "在读书会上读给他们听，大家都探着身子听。那时我才松了一口气。"
+    ],
+    "options": [
+     "把文字压缩得很短",
+     "花时间画画",
+     "和出版社商定页数",
+     "确认孩子们的反应"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing a male picture-book author.",
+    "question": "What does the man say was hardest about making the picture book?",
+    "lines": [
+     "Yamada-san, your first picture book has been very well received. What was the hardest part of making it?",
+     "Hmm… the pictures — I'm a painter to begin with, so although they took three months, it was an enjoyable time. Going back and forth with the publisher over the page count was, well, tiring.",
+     "And the text?",
+     "I rewrote the text more than twenty times. In my first draft I'd written three or four lines of explanation for each scene. But children look closely at the pictures, so writing out what the pictures already convey just gets in the way. Every time I cut something I worried whether it would still come across, and honestly, I nearly gave up more than once.",
+     "How did children react?",
+     "When I read it at a story time, they all leaned forward to listen. That was a relief."
+    ],
+    "options": [
+     "Cutting the text down",
+     "Spending time on the drawings",
+     "Settling the page count with the publisher",
+     "Checking how children react"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「文章は、書き直しが二十回を超えました。」又说：「正直、何度も投げ出しかけました。」\n推理：要比较几件事辛苦的程度：画画虽然花了三个月，却是「楽しい時間でした」；页数之争只是「疲れましたね」；只有删减文字改了二十多遍、几次差点放弃，这才是最难的。孩子们的反应让他「ほっとしました」。",
+   "en": "Evidence: The man says: 「文章は、書き直しが二十回を超えました。」 and 「正直、何度も投げ出しかけました。」\nReasoning: Compare how hard each part was: the pictures took three months but were 「楽しい時間でした」; the page-count arguments were only 「疲れましたね」; only cutting the text took twenty-plus rewrites and nearly made him quit, so that was hardest. The children's reaction let him feel 「ほっとしました」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "画画虽然花了三个月，但是「楽しい時間でした」。",
+    "en": "The pictures took time but were enjoyable."
+   },
+   {
+    "zh": "页数之争只是「疲れました」，没有到想放弃的程度。",
+    "en": "The page count was tiring, not something that nearly made him quit."
+   },
+   {
+    "zh": "孩子们的反应让他松了口气，不是难处。",
+    "en": "The children's reaction was a relief, not a difficulty."
+   }
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-ck-212",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが絵画の修復家の女の人にインタビューしています。",
+  "question": "女の人は、修復の仕事で何を一番大事にしていると言っていますか。",
+  "lines": [
+   [
+    "M",
+    "古い絵画の修復に三十年携わってこられた大西さんに伺います。修復のお仕事で、何を一番大事にしていらっしゃいますか。"
+   ],
+   [
+    "F",
+    "そうですね……。描かれた当時の姿に近づけることは、もちろん目指します。作業に何年もかかることもありますから、急がないことも大切です。ただ、駆け出しのころに、百年ほど前に修復された絵を担当したことがありまして。当時の人がよかれと思って塗った絵の具が、どうやっても取れなかったんです。"
+   ],
+   [
+    "M",
+    "取れなかった……。"
+   ],
+   [
+    "F",
+    "ええ。修復の技術は日々進歩しています。今の私が最善だと思ってしたことも、五十年後には間違いだったと分かるかもしれない。ですから、私は、絵の具も接着剤も、後から取り除けるものしか使いません。"
+   ],
+   [
+    "M",
+    "見た目を美しくすることよりも、ですか。"
+   ],
+   [
+    "F",
+    "美しく見せたいという気持ちは、もちろんあります。でも、それで作品そのものを変えてしまっては、意味がありませんから。"
+   ]
+  ],
+  "options": [
+   "描かれた当時の姿に近づけること",
+   "時間をかけて丁寧に作業すること",
+   "見た目を美しく仕上げておくこと",
+   "後の人がやり直せるようにすること"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访一位女绘画修复师。",
+    "question": "女人说修复工作中她最重视什么？",
+    "lines": [
+     "请教从事古画修复三十年的大西女士。在修复工作中，您最重视什么？",
+     "这个嘛……当然会以接近画作当初的样子为目标。工作有时要花好几年，所以不着急也很重要。不过，我刚入行的时候，负责过一幅大约一百年前修复过的画。当时的人好心涂上的颜料，怎么也去不掉。",
+     "去不掉……",
+     "是的。修复技术每天都在进步。现在的我认为最好的做法，五十年后也许会被发现是错的。所以，颜料也好，粘合剂也好，我只用以后能去除的。",
+     "比让外观好看更重要吗？",
+     "想让它看起来美，这种心情当然有。不过，如果因此改变了作品本身，那就没有意义了。"
+    ],
+    "options": [
+     "接近画作当初的样子",
+     "花时间细心作业",
+     "把外观修得漂亮",
+     "让后人能够重新来过"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing a female painting restorer.",
+    "question": "What does the woman say she values most in restoration work?",
+    "lines": [
+     "I'd like to ask Onishi-san, who has restored old paintings for thirty years: what do you value most in your work?",
+     "Let me see… Of course I aim to bring a work closer to how it looked when it was painted. And since the work can take years, not rushing matters too. But when I was starting out, I was given a painting that had been restored about a hundred years earlier. The paint someone had applied back then with the best intentions simply wouldn't come off, whatever I tried.",
+     "Wouldn't come off…",
+     "Yes. Restoration techniques advance every day. Something I do now believing it's best may turn out, fifty years on, to have been a mistake. So I only use paints and adhesives that can be removed later.",
+     "More than making it look beautiful?",
+     "Of course I want it to look beautiful. But if that means changing the work itself, there's no point."
+    ],
+    "options": [
+     "Bringing it close to how it first looked",
+     "Working slowly and carefully",
+     "Making it look beautiful",
+     "Letting later generations redo the work"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：修复师说：「ですから、私は、絵の具も接着剤も、後から取り除けるものしか使いません。」\n推理：接近原貌「もちろん目指します」、不着急「も大切」，都是一般性的；「ただ」之后讲刚入行时百年前好心涂上的颜料怎么也去不掉，又说今天的最佳做法五十年后可能是错的。「ですから」只用以后能去除的材料，就是为了让后人能重来。为了好看而改变作品，她说「意味がありません」。",
+   "en": "Evidence: The restorer says: 「ですから、私は、絵の具も接着剤も、後から取り除けるものしか使いません。」\nReasoning: Getting close to the original 「もちろん目指します」 and not rushing is 「も大切」 — general points. After 「ただ」 she tells of century-old, well-meant paint she could never remove, and says today's best may prove wrong in fifty years. 「ですから」 she uses only removable materials, so later restorers can redo the work. Changing the work to look beautiful, she says, has 「意味がありません」."
+  },
+  "wrong": [
+   {
+    "zh": "这是「もちろん目指します」的目标，后面讲的经历说的是另一件事。",
+    "en": "It's an aim she takes for granted, not what she singles out."
+   },
+   {
+    "zh": "不着急「も大切」，是附带的。",
+    "en": "Not rushing matters too, but it's secondary."
+   },
+   {
+    "zh": "她说为了好看而改变作品「意味がありません」。",
+    "en": "She says changing the work to look beautiful defeats the purpose."
+   },
+   null
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-ck-213",
+  "type": "point",
+  "scene": "会社で男の人と女の人が話しています。",
+  "question": "投資会社が出資を見送ったのはどうしてですか。",
+  "lines": [
+   [
+    "M",
+    "例の投資会社との面談、どうだった？"
+   ],
+   [
+    "F",
+    "今回は見送りだそうです。製品の技術は、すごく評価してくださったんですけど。"
+   ],
+   [
+    "M",
+    "そうか。やっぱり、売り上げがまだ小さいのがネックだったのかな。"
+   ],
+   [
+    "F",
+    "それは、この段階なら気にしないって、はっきりおっしゃってました。ただ、何度も聞かれたのが、今の五人のうち、一人でも抜けたらどうなるのか、ということで。"
+   ],
+   [
+    "M",
+    "ああ。開発は、ほとんど木下さん一人で回してるからな。"
+   ],
+   [
+    "F",
+    "ええ。それに、競合が出てきたらどうするのかとも聞かれましたけど、そこは特許の話をしたら納得してくださったみたいで。最後に、開発の体制を厚くしてから、またいらしてくださいって。"
+   ]
+  ],
+  "options": [
+   "売り上げの規模がまだ小さいから",
+   "開発を一人に依存しているから",
+   "製品の技術に不安があったから",
+   "競合への備えが足りないから"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "公司里，一个男人和一个女人在说话。",
+    "question": "投资公司为什么放弃了投资？",
+    "lines": [
+     "和那家投资公司的面谈怎么样了？",
+     "说这次先不投了。产品的技术他们倒是评价很高。",
+     "是吗。果然还是销售额太小是个障碍吧。",
+     "那个他们明确说过，在这个阶段不在意。不过被反复问到的是，现在五个人里哪怕走了一个，会怎么样。",
+     "啊。开发几乎是木下一个人在撑着啊。",
+     "是啊。另外也被问到出现竞争对手怎么办，不过讲了专利的事以后，他们好像就接受了。最后说，等把开发团队充实了再来吧。"
+    ],
+    "options": [
+     "因为销售规模还小",
+     "因为开发依赖一个人",
+     "因为对产品技术不放心",
+     "因为对竞争对手准备不足"
+    ]
+   },
+   "en": {
+    "scene": "At a company, a man and a woman are talking.",
+    "question": "Why did the investment firm decide not to invest?",
+    "lines": [
+     "How did the meeting with that investment firm go?",
+     "They're passing this time. Though they thought very highly of the product's technology.",
+     "I see. So our sales still being small was the sticking point, I suppose.",
+     "They said clearly they don't mind that at this stage. But what they asked again and again was what would happen if even one of the five of us left.",
+     "Ah. Development is pretty much all Kinoshita on his own.",
+     "Right. They also asked what we'd do if competitors appeared, but once I explained our patents they seemed satisfied. At the end they said, come back once you've built up the development team."
+    ],
+    "options": [
+     "Sales are still small",
+     "Development depends on one person",
+     "They had doubts about the technology",
+     "They aren't prepared for competitors"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「ただ、何度も聞かれたのが、今の五人のうち、一人でも抜けたらどうなるのか、ということで。」又说：「最後に、開発の体制を厚くしてから、またいらしてくださいって。」\n推理：原因没有直接说，要推断：对方「何度も」问走一个人会怎样，男的说开发几乎靠木下一个人，最后对方要他们充实开发团队再来。销售额对方说「この段階なら気にしない」，技术评价很高，竞争问题讲了专利后「納得してくださった」。",
+   "en": "Evidence: The woman says: 「ただ、何度も聞かれたのが、今の五人のうち、一人でも抜けたらどうなるのか、ということで。」 and 「最後に、開発の体制を厚くしてから、またいらしてくださいって。」\nReasoning: The reason isn't stated outright and must be inferred: they asked 「何度も」 what happens if one person leaves, the man notes development rests almost entirely on Kinoshita, and they ended by saying to come back with a stronger development team. On sales they said 「この段階なら気にしない」, they rated the technology highly, and on rivals they were 「納得してくださった」 after hearing about the patents."
+  },
+  "wrong": [
+   {
+    "zh": "销售额小他们明确说「この段階なら気にしない」。",
+    "en": "They said small sales don't matter at this stage."
+   },
+   null,
+   {
+    "zh": "技术方面对方评价很高（「すごく評価して」），不是原因。",
+    "en": "They rated the technology very highly, so that isn't the reason."
+   },
+   {
+    "zh": "竞争的问题讲了专利以后对方「納得してくださった」。",
+    "en": "The patents satisfied them on competition."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-214",
+  "type": "point",
+  "scene": "環境調査の会社で女の人と男の人が話しています。",
+  "question": "女の人は、測定の値が上がった原因は何だと言っていますか。",
+  "lines": [
+   [
+    "F",
+    "川の水温の測定データ、見ました？　上流の地点だけ、夏の昼過ぎになると、毎日、急に二度ぐらい上がってるんです。"
+   ],
+   [
+    "M",
+    "ああ、気になってた。センサーの故障じゃない？"
+   ],
+   [
+    "F",
+    "私もそう思って、別のセンサーを並べて比べてみたんですけど、どちらも同じ値で。機械は正常なんです。"
+   ],
+   [
+    "M",
+    "じゃあ、本当に水温が上がってるってこと？　近くに工場とか、あったっけ。"
+   ],
+   [
+    "F",
+    "いえ、排水が流れ込むような施設はありません。それで、現地の写真を見返してたら、センサーを沈めた場所が、岸近くの浅いところだったんですよ。午後になると、ちょうど日が当たる。"
+   ],
+   [
+    "M",
+    "そういうことか。じゃあ、そこだけ川全体の水温を表してないんだな。"
+   ],
+   [
+    "F",
+    "ええ。来月、流れの真ん中に付け替えます。それまでのデータは、参考扱いにするしかないですね。"
+   ]
+  ],
+  "options": [
+   "センサーが故障していたこと",
+   "工場の排水が流れ込んだこと",
+   "機器の設置場所が不適切だったこと",
+   "二つのセンサーの値が違うこと"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "环境调查公司里，一个女人和一个男人在说话。",
+    "question": "女人说测量值升高的原因是什么？",
+    "lines": [
+     "河水水温的测量数据你看了吗？只有上游那个点，夏天一过中午，每天都会突然升高两度左右。",
+     "啊，我也在意这个。是传感器坏了吧？",
+     "我也这么想，就放了另一个传感器并排比较，结果两个数值一样。仪器是正常的。",
+     "那就是水温真的升高了？附近有工厂什么的吗？",
+     "没有，没有会排水进来的设施。所以我翻看了现场的照片，发现传感器沉放的位置是靠岸的浅水处。一到下午，正好被太阳晒到。",
+     "原来是这样。那就是只有那里代表不了整条河的水温。",
+     "是的。下个月换到河流中央去。在那之前的数据只能作为参考了。"
+    ],
+    "options": [
+     "传感器坏了",
+     "工厂的废水流了进来",
+     "仪器的安装位置不合适",
+     "两个传感器的数值不同"
+    ]
+   },
+   "en": {
+    "scene": "At an environmental survey company, a woman and a man are talking.",
+    "question": "What does the woman say caused the readings to rise?",
+    "lines": [
+     "Have you seen the river temperature data? At the upstream point only, every summer afternoon it suddenly jumps by about two degrees.",
+     "Yes, I'd noticed. Isn't the sensor faulty?",
+     "I thought so too, so I put another sensor beside it to compare, but both read the same. The equipment is working fine.",
+     "So the water really is getting warmer? Is there a factory or something nearby?",
+     "No, there's nothing that discharges into it. So I went back over the site photos, and the sensor was sunk in the shallows near the bank. In the afternoon the sun hits exactly there.",
+     "So that's it. Then that point alone doesn't represent the river's temperature as a whole.",
+     "Right. Next month I'll move it to the middle of the stream. The data up to then can only be treated as reference."
+    ],
+    "options": [
+     "The sensor was faulty",
+     "Factory waste water was flowing in",
+     "The device was placed in the wrong spot",
+     "The two sensors gave different readings"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「センサーを沈めた場所が、岸近くの浅いところだったんですよ。」「午後になると、ちょうど日が当たる。」\n推理：男的的两个猜测依次被排除：并排放了另一个传感器，「どちらも同じ値」，仪器正常；附近也没有会排水进来的设施。剩下的是位置：靠岸的浅水处下午被太阳晒，所以下个月要换到河中央——是安装位置不当。",
+   "en": "Evidence: The woman says: 「センサーを沈めた場所が、岸近くの浅いところだったんですよ。」 and 「午後になると、ちょうど日が当たる。」\nReasoning: The man's two guesses are ruled out in turn: a second sensor placed alongside gave 「どちらも同じ値」, so the equipment works, and nothing nearby discharges into the river. What's left is the location: shallow water near the bank gets the afternoon sun, so it will be moved mid-stream next month — the sensor was badly placed."
+  },
+  "wrong": [
+   {
+    "zh": "和另一个传感器比较后数值一样，「機械は正常」。",
+    "en": "Compared with a second sensor, it reads the same — it works."
+   },
+   {
+    "zh": "附近没有会排水进来的设施。",
+    "en": "There's no facility discharging into the river."
+   },
+   null,
+   {
+    "zh": "恰恰相反，两个传感器「同じ値」。",
+    "en": "The opposite: both sensors read the same."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "contradiction"
+  ]
+ },
+ {
+  "id": "n1-ck-215",
+  "type": "point",
+  "scene": "ゲーム会社で女の人と男の人が話しています。",
+  "question": "男の人は、十年前のゲームが再び売れている一番の理由は何だと考えていますか。",
+  "lines": [
+   [
+    "F",
+    "十年前に出したパズルゲーム、今月になって急にダウンロードが伸びてるんだって？"
+   ],
+   [
+    "M",
+    "そうなんです。最初は、先月値下げしたからだと思ってたんですけど、値下げの前の週から、もう伸び始めてたんですよ。"
+   ],
+   [
+    "F",
+    "へえ。じゃあ、何だろう。"
+   ],
+   [
+    "M",
+    "調べてみたら、ある小学校の先生が、授業で使ってみたら子どもたちが夢中になったって、ネットに書いてたんです。それが、教育関係の人たちの間で広まったみたいで。実際、買っている人の年齢を見ると、三十代と四十代が急に増えてるんです。"
+   ],
+   [
+    "F",
+    "親が子どものために買ってるってことか。"
+   ],
+   [
+    "M",
+    "ええ、たぶん。続編を望む声も出てきてますけど、そっちはまだ様子見ですね。"
+   ],
+   [
+    "F",
+    "昔遊んでた人が、懐かしくなって買ってるのかと思ってた。"
+   ],
+   [
+    "M",
+    "それなら、二十代の後半が増えるはずなんですけどね。"
+   ]
+  ],
+  "options": [
+   "先月、価格を引き下げたから",
+   "続編の発売が決まったから",
+   "昔の利用者が懐かしんだから",
+   "教育の場で評判になったから"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "游戏公司里，一个女人和一个男人在说话。",
+    "question": "男人认为十年前的游戏又卖起来的最主要原因是什么？",
+    "lines": [
+     "十年前出的那款解谜游戏，听说这个月下载量突然涨起来了？",
+     "是啊。我一开始以为是因为上个月降价了，结果降价的前一周就已经开始涨了。",
+     "哦？那是什么呢？",
+     "查了一下，有位小学老师在网上写，说在课堂上用了一下，孩子们都入迷了。好像在教育界的人之间传开了。实际上一看购买者的年龄，三四十岁的人突然多了起来。",
+     "就是说是家长给孩子买的。",
+     "是的，大概是。也有人希望出续作，不过那个还在观望。",
+     "我还以为是以前玩过的人怀旧才买的。",
+     "那样的话，应该是二十来岁后半的人增加才对。"
+    ],
+    "options": [
+     "因为上个月降了价",
+     "因为决定推出续作",
+     "因为以前的玩家怀旧",
+     "因为在教育界有了好评"
+    ]
+   },
+   "en": {
+    "scene": "At a game company, a woman and a man are talking.",
+    "question": "What does the man think is the main reason a ten-year-old game is selling again?",
+    "lines": [
+     "I hear downloads of that puzzle game we released ten years ago have suddenly shot up this month?",
+     "That's right. At first I assumed it was because we cut the price last month, but it had already started rising the week before the price cut.",
+     "Huh. Then what is it?",
+     "When I looked into it, a primary school teacher had written online that the kids got hooked when they used it in class. It seems to have spread among people in education. And looking at buyers' ages, people in their thirties and forties have suddenly increased.",
+     "So parents are buying it for their kids.",
+     "Yes, probably. There are calls for a sequel too, but we're still waiting to see on that.",
+     "I thought it was people who played it back then buying it out of nostalgia.",
+     "If that were it, you'd expect people in their late twenties to go up."
+    ],
+    "options": [
+     "The price was cut last month",
+     "A sequel has been announced",
+     "Former players got nostalgic",
+     "It became popular in education"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「ある小学校の先生が、授業で使ってみたら子どもたちが夢中になったって、ネットに書いてたんです。」「それが、教育関係の人たちの間で広まったみたいで。」\n推理：降价不是原因：「値下げの前の週から、もう伸び始めてた」。老师的帖子在教育界传开，买家多是三四十岁的家长。女的猜是怀旧，他用「それなら、二十代の後半が増えるはずなんですけどね」否定。续作还在「様子見」。",
+   "en": "Evidence: The man says: 「ある小学校の先生が、授業で使ってみたら子どもたちが夢中になったって、ネットに書いてたんです。」 and 「それが、教育関係の人たちの間で広まったみたいで。」\nReasoning: The price cut isn't it: 「値下げの前の週から、もう伸び始めてた」. The teacher's post spread among educators, and buyers are mostly parents in their thirties and forties. She guesses nostalgia, and he rules it out with 「それなら、二十代の後半が増えるはずなんですけどね」. A sequel is still 「様子見」."
+  },
+  "wrong": [
+   {
+    "zh": "降价「前の週から、もう伸び始めてた」，不是原因。",
+    "en": "Downloads rose before the price cut."
+   },
+   {
+    "zh": "只是有人希望出续作，公司「まだ様子見」，并没有决定。",
+    "en": "There are only calls for a sequel; nothing is decided."
+   },
+   {
+    "zh": "怀旧的话应该是二十多岁的人增加，实际增加的是三四十岁。",
+    "en": "Nostalgia would mean buyers in their late 20s; it's 30s and 40s."
+   },
+   null
+  ],
+  "traps": [
+   "denied-guess",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-216",
+  "type": "point",
+  "scene": "町役場で、町の職員の男の人と観光コンサルタントの女の人が話しています。",
+  "question": "女の人は、この町の観光の一番の課題は何だと考えていますか。",
+  "lines": [
+   [
+    "M",
+    "調査、お疲れさまでした。結果はいかがでしたか。"
+   ],
+   [
+    "F",
+    "昼間のお客様は、十分来ていらっしゃいます。ただ、皆さん、温泉と滝を見たら、夕方には隣の市のホテルに移ってしまうんです。"
+   ],
+   [
+    "M",
+    "やはり、宿が少ないからでしょうか。"
+   ],
+   [
+    "F",
+    "それが、町の旅館は、平日でも半分以上空いているんです。旅館に泊まった方に聞いたら、「夕食のあとは、何もすることがなかった」と。町の飲食店も、ほとんどが六時には閉まってしまいますし。"
+   ],
+   [
+    "M",
+    "交通の便が悪いという声も、アンケートには多かったんですが。"
+   ],
+   [
+    "F",
+    "確かに駅からのバスは少ないですが、いらっしゃる方の八割は車ですから。宣伝が足りないというご意見もありましたけど、昼間の人出を見る限り、町の名前は十分知られていると思います。"
+   ]
+  ],
+  "options": [
+   "夜に過ごせる場所や催しがないこと",
+   "町内の宿泊施設が少ないこと",
+   "駅からのバスの便が少ないこと",
+   "町の魅力の宣伝が足りないこと"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "镇政府里，镇上的男职员和一位女旅游顾问在说话。",
+    "question": "女人认为这个镇的旅游最大的课题是什么？",
+    "lines": [
+     "调查辛苦了。结果怎么样？",
+     "白天的游客来得很多。不过，大家看完温泉和瀑布，傍晚就转到邻市的酒店去了。",
+     "果然是因为住宿设施少吧。",
+     "问题是，镇上的旅馆平日也有一半以上空着。问了住过旅馆的客人，说「吃完晚饭就没什么事可做了」。镇上的餐饮店也几乎六点就关门了。",
+     "问卷里也有很多人说交通不方便。",
+     "确实从车站来的巴士很少，不过来的人八成是开车的。也有意见说宣传不够，可是从白天的人流看，镇子的名字已经足够有名了。"
+    ],
+    "options": [
+     "晚上没有可以消遣的地方或活动",
+     "镇内住宿设施少",
+     "从车站出发的巴士班次少",
+     "镇子魅力的宣传不够"
+    ]
+   },
+   "en": {
+    "scene": "At a town hall, a male town official and a female tourism consultant are talking.",
+    "question": "What does the woman think is the town's biggest tourism problem?",
+    "lines": [
+     "Thank you for the survey. How did it turn out?",
+     "Plenty of people come during the day. But once they've seen the hot springs and the waterfall, they move on to hotels in the next city by evening.",
+     "Is it because there are too few places to stay?",
+     "Actually, the town's inns are more than half empty even on weekdays. When I asked guests who stayed there, they said, 'After dinner there was nothing to do.' And most of the town's restaurants close by six.",
+     "Many survey answers also said transport is poor.",
+     "It's true there are few buses from the station, but eighty percent of visitors come by car. Some also said there isn't enough publicity, but judging by the daytime crowds, the town is well enough known."
+    ],
+    "options": [
+     "There's nowhere to go and nothing on at night",
+     "There are few places to stay in town",
+     "There are few buses from the station",
+     "The town isn't publicized enough"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的转述住客的话：「夕食のあとは、何もすることがなかった」，又说：「町の飲食店も、ほとんどが六時には閉まってしまいますし。」\n推理：白天游客够多，问题是傍晚都去邻市住。男的猜住宿少，她说旅馆平日也「半分以上空いている」；住客说晚饭后没事做，饭店六点关门——晚上没有可消遣的地方。交通和宣传她也一一否定：八成开车来，白天的人流说明镇子已经够有名。",
+   "en": "Evidence: The woman reports a guest saying 「夕食のあとは、何もすることがなかった」, and adds 「町の飲食店も、ほとんどが六時には閉まってしまいますし。」\nReasoning: Daytime visitors are plentiful; the problem is they leave for the next city's hotels by evening. He guesses too few inns, but she says they are 「半分以上空いている」 even on weekdays; guests have nothing to do after dinner and restaurants close at six — there's nothing for the evening. She also dismisses transport and publicity: 80% come by car, and the daytime crowds show the town is well known."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "旅馆平日也有一半以上空着，不是数量的问题。",
+    "en": "The inns are more than half empty, so numbers aren't the issue."
+   },
+   {
+    "zh": "八成游客开车来，巴士少影响不大。",
+    "en": "Most visitors drive, so the buses matter little."
+   },
+   {
+    "zh": "从白天的人流看，镇子已经足够有名。",
+    "en": "Daytime crowds show the town is well enough known."
+   }
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-ck-217",
+  "type": "point",
+  "scene": "会社で、男の人と女の人が、社内の表彰制度について話しています。",
+  "question": "会社が表彰制度をやめたのはどうしてですか。",
+  "lines": [
+   [
+    "M",
+    "毎年の社長賞、今年からなくなったんだって？"
+   ],
+   [
+    "F",
+    "うん。人事の人に聞いたら、毎年発表の前になると、チームの中で手柄の取り合いみたいになってたらしいの。新しいお客さんを取ってきた人ばかり目立って、その裏で資料を作った人や、トラブルの後始末をした人の名前が、報告から消えちゃうんだって。"
+   ],
+   [
+    "M",
+    "ああ、それはありそうだな。でも、予算を削りたかったっていうのもあるんじゃない？"
+   ],
+   [
+    "F",
+    "賞金なんて大した額じゃなかったし、お金の話は出なかったみたい。ただ、聞いてびっくりしたんだけど、賞を取った人のチームほど、次の年に人が辞めてたんだって。それも本人じゃなくて、周りの人がね。"
+   ],
+   [
+    "M",
+    "選ばれるのが営業の人ばかりだって声もあったよね。"
+   ],
+   [
+    "F",
+    "それなら選び方を変えれば済む話でしょう。会社としては、個人を褒めること自体をやめて、チーム全体の成果を見る仕組みに切り替えるんだって。"
+   ]
+  ],
+  "options": [
+   "賞金の予算を減らすことになったから",
+   "選ばれる人が営業部に偏っていたから",
+   "賞のせいでチーム内の協力が崩れていたから",
+   "賞を取った本人が次々に会社を辞めたから"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "公司里，男人和女人在谈公司内部的表彰制度。",
+    "question": "公司为什么取消了表彰制度？",
+    "lines": [
+     "每年的社长奖，听说从今年起取消了？",
+     "嗯。我问了人事的人，说每年到了公布之前，团队里就像在抢功劳一样。只有拉来新客户的人显眼，背后做资料的人、收拾麻烦的人的名字，就从报告里消失了。",
+     "啊，那倒很有可能。不过，是不是也想削减预算？",
+     "奖金本来就没多少，好像没谈到钱的事。不过听了吓我一跳：越是有人得奖的团队，第二年辞职的人越多。而且不是得奖的本人，是周围的人。",
+     "也有人说被选上的总是销售的人吧。",
+     "那样的话改改评选方法就行了。公司是要连表扬个人这件事本身都取消，改成看整个团队成果的机制。"
+    ],
+    "options": [
+     "因为要削减奖金预算",
+     "因为被选上的人偏向销售部",
+     "因为奖项破坏了团队内部的合作",
+     "因为得奖的本人接连辞职"
+    ]
+   },
+   "en": {
+    "scene": "At a company, a man and a woman are talking about the in-house award scheme.",
+    "question": "Why did the company scrap the award scheme?",
+    "lines": [
+     "I hear the annual president's award has been dropped from this year?",
+     "Yes. HR told me that every year before the announcement, teams practically fought over the credit. Only whoever landed the new client stood out, and the names of people who made the materials or cleaned up the problems behind the scenes vanished from the reports.",
+     "Ah, I can see that. But didn't they also want to cut the budget?",
+     "The prize money was never much, and money apparently never came up. But this shocked me: the teams with winners were the ones losing people the next year. And not the winners themselves — the people around them.",
+     "People also said it always went to sales, didn't they?",
+     "Then you'd just change how winners are chosen. The company is dropping individual praise altogether and switching to a system that looks at team results."
+    ],
+    "options": [
+     "Because the prize budget was being cut",
+     "Because winners were skewed toward sales",
+     "Because the award was undermining teamwork",
+     "Because the winners themselves kept quitting"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的一开始就说：「毎年発表の前になると、チームの中で手柄の取り合いみたいになってたらしいの。」最后说公司改成看「チーム全体の成果」。\n推理：钱的事「出なかった」；偏向销售「選び方を変えれば済む」。真正的原因是奖项让大家抢功劳，幕后的人被埋没——团队合作被破坏了，得奖者团队里的人辞职也是这个结果。",
+   "en": "Evidence: She says at the start 「毎年発表の前になると、チームの中で手柄の取り合いみたいになってたらしいの。」 and ends with the switch to 「チーム全体の成果」.\nReasoning: Money 「出なかった」, and the sales bias 「選び方を変えれば済む」. The real reason is that the award made people grab credit and buried the behind-the-scenes staff — teamwork broke down; people quitting from winners' teams is a result of that."
+  },
+  "wrong": [
+   {
+    "zh": "她说「お金の話は出なかったみたい」，奖金本来也不多。",
+    "en": "She says 「お金の話は出なかったみたい」; the prize money was small anyway."
+   },
+   {
+    "zh": "这一点「選び方を変えれば済む話」，不是取消的理由。",
+    "en": "That is 「選び方を変えれば済む話」 — it isn't why the award was scrapped."
+   },
+   null,
+   {
+    "zh": "辞职的是「賞を取った人のチーム」里的人，不是得奖者本人。",
+    "en": "It was people in 「賞を取った人のチーム」 who quit, not the winners themselves."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-ck-218",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが、プラネタリウムの解説員の女の人に話を聞いています。",
+  "question": "プラネタリウムが解説のない上映を始めたのはどうしてですか。",
+  "lines": [
+   [
+    "M",
+    "最近、解説なしで、ただ星空を映すだけの回を始められたそうですね。解説員の方が足りなくなったとか？"
+   ],
+   [
+    "F",
+    "いえいえ、人手は足りているんです。むしろ解説の回のほうが増えているくらいで。"
+   ],
+   [
+    "M",
+    "では、どうして？"
+   ],
+   [
+    "F",
+    "ある常連の方に、こう言われたんです。「解説を聞いていると、つい名前を覚えようとしてしまって、星を見ている気がしない」って。確かに私たちは、星座の形や神話を伝えるのに一生懸命で、お客様が黙って空を眺める時間を、知らないうちに奪っていたのかもしれません。"
+   ],
+   [
+    "M",
+    "なるほど。"
+   ],
+   [
+    "F",
+    "もちろん、解説を楽しみにしてくださる方も大勢いらっしゃいますから、両方用意することにしたんです。そうしたら意外にも、仕事帰りの方が多くいらっしゃるようになって。お疲れのところ、四十分、ただぼんやり星を見上げて帰られるんですね。"
+   ]
+  ],
+  "options": [
+   "説明なしで星を眺めたいという声があったから",
+   "解説を担当する職員の数が足りなくなったから",
+   "仕事帰りの客を新しく呼び込みたかったから",
+   "星座の名前を覚えたいという客が減ったから"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访天文馆的女解说员。",
+    "question": "天文馆为什么开始了没有解说的放映？",
+    "lines": [
+     "听说最近开始了没有解说、只放星空的场次。是解说员不够了吗？",
+     "不不，人手是够的。说起来解说的场次反而还增加了。",
+     "那是为什么呢？",
+     "一位常客对我们说：“听着解说，就不由得想去记名字，感觉不是在看星星”。的确，我们一心想讲星座的形状和神话，也许在不知不觉中夺走了客人静静仰望天空的时间。",
+     "原来如此。",
+     "当然，期待听解说的客人也很多，所以决定两种都准备。结果没想到，下班后来的人多了起来。他们拖着疲惫的身体，四十分钟就那么呆呆地仰望星星，然后回家。"
+    ],
+    "options": [
+     "因为有人表示想不听解说看星星",
+     "因为负责解说的职员不够了",
+     "因为想吸引下班后的新客人",
+     "因为想记星座名字的客人少了"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing a female planetarium presenter.",
+    "question": "Why did the planetarium start showings without commentary?",
+    "lines": [
+     "I hear you've started showings with no commentary, just the starry sky. Are you short of presenters?",
+     "Oh no, we have enough staff. If anything, the commentated shows have increased.",
+     "Then why?",
+     "A regular once said to us: 'When I listen to the commentary, I end up trying to memorise names, and it doesn't feel like I'm looking at the stars.' It's true we've been so intent on explaining constellations and myths that we may have been taking away our visitors' time to simply gaze at the sky.",
+     "I see.",
+     "Of course, many people look forward to the commentary, so we decided to offer both. And unexpectedly, lots of people started coming after work. Tired as they are, they spend forty minutes just gazing up at the stars and then go home."
+    ],
+    "options": [
+     "Because people said they wanted to watch the stars without commentary",
+     "Because there weren't enough staff to give commentary",
+     "Because they wanted to draw in people after work",
+     "Because fewer visitors wanted to learn constellation names"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「ある常連の方に、こう言われたんです。『解説を聞いていると、つい名前を覚えようとしてしまって、星を見ている気がしない』って。」\n推理：主持人猜人手不够，她否定了。常客觉得听解说就想记名字，没在看星星；她也反省夺走了客人静静看天的时间。下班族来得多是开始以后「意外にも」出现的结果，不是理由。",
+   "en": "Evidence: She says 「ある常連の方に、こう言われたんです。『解説を聞いていると、つい名前を覚えようとしてしまって、星を見ている気がしない』って。」\nReasoning: She denies the announcer's guess about staff. A regular felt the commentary made him memorise names instead of looking at the stars, and she reflects that they'd been taking away quiet gazing time. The after-work crowd came 「意外にも」 afterwards — a result, not the reason."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "她说「人手は足りているんです」。",
+    "en": "She says 「人手は足りているんです」."
+   },
+   {
+    "zh": "下班的客人是开始以后「意外にも」多起来的，是结果。",
+    "en": "The after-work visitors came 「意外にも」 — a result, not the aim."
+   },
+   {
+    "zh": "常客说的是听解说就会想记名字，不是想记名字的人少了。",
+    "en": "The regular said the commentary made him try to memorise names, not that fewer people want to."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-219",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが、海外で公演をしている落語家の男の人に話を聞いています。",
+  "question": "落語家は、海外の公演で一番苦労したのは何だと言っていますか。",
+  "lines": [
+   [
+    "F",
+    "海外での落語の公演、やはり言葉の壁が一番大変だったんじゃありませんか。"
+   ],
+   [
+    "M",
+    "それがね、噺は日本語のままで、舞台の横に字幕を出すんです。翻訳は向こうの専門の方がしっかりやってくださるので、そこはほとんど心配いりませんでした。"
+   ],
+   [
+    "F",
+    "では、文化の違いでしょうか。"
+   ],
+   [
+    "M",
+    "着物や長屋の暮らしなんかは、案外すっと受け入れてもらえるんですよ。ただ、笑いのほうは、そうはいかなくてね。字幕は一文ずつまとめて出るでしょう。お客さんは、私が言い終わる前にオチを先に読んで笑っちゃう。こっちが一番いいところで間を取っているのに、その前に客席がどっと沸いて、肝心の一言のときにはシーンとしてる。"
+   ],
+   [
+    "F",
+    "それは、つらいですね。"
+   ],
+   [
+    "M",
+    "ええ。結局、字幕の係の方にお願いして、オチの部分だけは、私の声に合わせて手で出してもらうことにしました。それで、やっと噺になった。"
+   ]
+  ],
+  "options": [
+   "日本語の噺を外国語に訳すこと",
+   "着物や昔の暮らしをわかってもらうこと",
+   "字幕を担当する人を見つけること",
+   "字幕のせいで笑いの間がずれること"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访一位在海外演出的男落语家。",
+    "question": "落语家说，在海外演出中最辛苦的是什么？",
+    "lines": [
+     "在海外演落语，最难的果然还是语言障碍吧？",
+     "其实呢，段子还是用日语讲，在舞台旁边打字幕。翻译有那边的专业人士认真做，那方面几乎不用担心。",
+     "那么是文化差异吗？",
+     "和服啦、大杂院的生活之类，意外地很容易就被接受了。可笑点那边就没那么顺利了。字幕是一句一句整句打出来的吧。观众在我说完之前，就先读到包袱笑了。我这边在最精彩的地方留着停顿呢，在那之前观众席就哄堂大笑，到了关键那句反倒鸦雀无声。",
+     "那可真难受。",
+     "是啊。最后拜托负责字幕的人，只有包袱那部分配合我的声音手动打出来。这样才总算像个段子了。"
+    ],
+    "options": [
+     "把日语段子翻译成外语",
+     "让观众理解和服和过去的生活",
+     "找负责字幕的人",
+     "因为字幕，笑点的时机错开"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing a male rakugo storyteller who performs abroad.",
+    "question": "What does the storyteller say was hardest about performing abroad?",
+    "lines": [
+     "Performing rakugo abroad, surely the language barrier was the hardest part?",
+     "Well, I tell the stories in Japanese and subtitles are shown beside the stage. Specialists there do the translation carefully, so I hardly had to worry about that.",
+     "Then the cultural differences?",
+     "Kimonos and life in the old tenements were accepted surprisingly readily. The laughs were another story, though. Subtitles appear a whole sentence at a time, you see. The audience read the punchline before I'd finished saying it and laughed. I'd be holding a pause at the best moment, but the house would roar before it, and when the key line came, there was dead silence.",
+     "That must have been painful.",
+     "Yes. In the end I asked the subtitle operator to put up just the punchlines by hand, in time with my voice. Only then did the stories work."
+    ],
+    "options": [
+     "Translating the Japanese stories",
+     "Getting kimonos and old ways of life across",
+     "Finding someone to run the subtitles",
+     "The subtitles throwing off the timing of the laughs"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「ただ、笑いのほうは、そうはいかなくてね。」「お客さんは、私が言い終わる前にオチを先に読んで笑っちゃう。」\n推理：翻译「ほとんど心配いりませんでした」，和服和长屋「すっと受け入れてもらえる」。问题是字幕整句先出，观众提前读到包袱，笑声和他留的停顿错开。最后靠手动打包袱的字幕解决。",
+   "en": "Evidence: He says 「ただ、笑いのほうは、そうはいかなくてね。」 and 「お客さんは、私が言い終わる前にオチを先に読んで笑っちゃう。」\nReasoning: Translation was 「ほとんど心配いりませんでした」 and kimonos and tenements were 「すっと受け入れてもらえる」. The trouble was whole-sentence subtitles letting people read the punchline early, so the laughs missed his pause. Hand-timed punchline subtitles fixed it."
+  },
+  "wrong": [
+   {
+    "zh": "翻译有专业人士做，「ほとんど心配いりませんでした」。",
+    "en": "Translation was in expert hands — 「ほとんど心配いりませんでした」."
+   },
+   {
+    "zh": "和服和长屋的生活「案外すっと受け入れてもらえる」。",
+    "en": "Kimonos and tenement life were 「案外すっと受け入れてもらえる」."
+   },
+   {
+    "zh": "字幕负责人是解决办法里请来帮忙的，没说难找。",
+    "en": "The operator was asked to help in the fix; finding one wasn't said to be hard."
+   },
+   null
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-220",
+  "type": "point",
+  "scene": "スーパーで、店長の女の人と男の店員が、カット野菜の売り上げについて話しています。",
+  "question": "店長は、カット野菜の売り上げが伸びた一番の理由は何だと考えていますか。",
+  "lines": [
+   [
+    "M",
+    "店長、カット野菜、先月から急に売れるようになりましたね。一人暮らしのお客さんが増えたからでしょうか。"
+   ],
+   [
+    "F",
+    "このあたりは前から一人暮らしが多いから、それだけじゃ急に伸びた説明にはならないと思うよ。"
+   ],
+   [
+    "M",
+    "値段を少し下げたのも効いたんですかね。"
+   ],
+   [
+    "F",
+    "下げたのは十円だけだし、隣の店のほうがまだ安いのよ。それより、売れ始めたのって、置き場所を野菜のコーナーから精肉の棚の隣に移してからじゃない？"
+   ],
+   [
+    "M",
+    "あ、そういえば、移したのは先月の頭です。"
+   ],
+   [
+    "F",
+    "お肉を手に取ったついでに、炒め物用の野菜も一緒にかごに入れていく人が多いのよ。夕方のレジを見てると、豚肉とセットで買う人がすごく多いもの。"
+   ],
+   [
+    "M",
+    "なるほど。じゃあ、魚の棚の隣にも、鍋用のものを置いてみましょうか。"
+   ],
+   [
+    "F",
+    "いいわね。"
+   ]
+  ],
+  "options": [
+   "一人暮らしの客が増えてきたから",
+   "肉と一緒に選べる場所に移したから",
+   "前より値段を安くしたから",
+   "鍋用の野菜も並べるようにしたから"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "超市里，女店长和男店员在谈切好的蔬菜的销售额。",
+    "question": "店长认为切好的蔬菜销售额增长的最大原因是什么？",
+    "lines": [
+     "店长，切好的蔬菜从上个月起突然好卖了。是因为独居的客人增加了吗？",
+     "这一带以前就有很多独居的人，光凭这个解释不了为什么突然增长。",
+     "稍微降了点价也起作用了吧？",
+     "只降了十日元，隔壁店还是比我们便宜。比起这个，开始好卖，不是从把摆放位置从蔬菜区移到鲜肉货架旁边以后吗？",
+     "啊，这么说来，挪过去是上个月初。",
+     "拿了肉顺手把炒菜用的蔬菜也放进篮子的人很多。看看傍晚的收银台，和猪肉一起买的人特别多。",
+     "原来如此。那在鱼的货架旁边也放些火锅用的试试吧。",
+     "好啊。"
+    ],
+    "options": [
+     "因为独居的客人增加了",
+     "因为移到了能和肉一起挑选的地方",
+     "因为比以前便宜了",
+     "因为也开始摆火锅用的蔬菜"
+    ]
+   },
+   "en": {
+    "scene": "At a supermarket, the female manager and a male clerk are talking about sales of pre-cut vegetables.",
+    "question": "What does the manager think is the main reason pre-cut vegetable sales rose?",
+    "lines": [
+     "Manager, pre-cut vegetables have suddenly been selling since last month. Is it because more customers live alone?",
+     "Lots of people around here have always lived alone, so that alone doesn't explain a sudden jump.",
+     "Maybe the small price cut helped?",
+     "It was only ten yen, and the shop next door is still cheaper. Rather, didn't they start selling after we moved them from the vegetable section to next to the meat shelves?",
+     "Oh, come to think of it, we moved them at the start of last month.",
+     "Lots of people pick up the meat and pop the stir-fry vegetables in the basket along with it. Watching the tills in the evening, a huge number buy them together with pork.",
+     "I see. Then shall we try putting hotpot vegetables next to the fish too?",
+     "Good idea."
+    ],
+    "options": [
+     "Because more customers live alone",
+     "Because they were moved to where people can pick them with the meat",
+     "Because they were made cheaper",
+     "Because hotpot vegetables were added"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：店长说：「売れ始めたのって、置き場所を野菜のコーナーから精肉の棚の隣に移してからじゃない？」又说买肉的人顺手把炒菜用的蔬菜放进篮子。\n推理：独居的人「前から」就多，解释不了突然增长；降价只有十日元，隔壁更便宜。销量开始涨的时间和挪到鲜肉旁边的时间一致，客人和猪肉一起买。",
+   "en": "Evidence: The manager says 「売れ始めたのって、置き場所を野菜のコーナーから精肉の棚の隣に移してからじゃない？」 and that people pick up stir-fry vegetables with the meat.\nReasoning: Single households were common 「前から」, so they can't explain a sudden rise; the cut was only ten yen and the shop next door is cheaper. The rise lines up with the move next to the meat, and people buy them with pork."
+  },
+  "wrong": [
+   {
+    "zh": "这一带「前から一人暮らしが多い」，解释不了突然增长。",
+    "en": "Singles have lived here 「前から」, so it can't explain the jump."
+   },
+   null,
+   {
+    "zh": "只降了十日元，「隣の店のほうがまだ安い」。",
+    "en": "Only ten yen, and 「隣の店のほうがまだ安い」."
+   },
+   {
+    "zh": "火锅用的是男店员接下来的提议，还没做。",
+    "en": "Hotpot vegetables are the clerk's new idea, not done yet."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-221",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが、市立図書館を設計した建築家の女の人に話を聞いています。",
+  "question": "建築家が、図書館の中に壁や仕切りを作らなかった一番の理由は何ですか。",
+  "lines": [
+   [
+    "M",
+    "新しい図書館、中に壁がほとんどなくて、とても開放的ですね。広く見せるためですか。"
+   ],
+   [
+    "F",
+    "広々と感じていただけるのはうれしいんですが、狙いはそこではないんです。図書館って、たいていの方は、目当ての本の棚にまっすぐ行って、借りたらすぐ帰りますよね。"
+   ],
+   [
+    "M",
+    "ええ、私もそうです。"
+   ],
+   [
+    "F",
+    "壁で区切ってしまうと、料理の本を借りに来た人は、料理の棚の前しか通らない。でも、仕切りがなければ、途中で歴史の棚や詩の棚が自然と目に入ります。予定していなかった本につい手が伸びる、そういう寄り道を、建物で起こしたかったんです。"
+   ],
+   [
+    "M",
+    "職員の方からは、見渡しやすくて管理が楽になったという声もあるそうですね。"
+   ],
+   [
+    "F",
+    "ええ、それはありがたいおまけでした。子どもの声が響くんじゃないかというご心配もいただきましたが、天井の素材で、音はかなり吸収しています。"
+   ]
+  ],
+  "options": [
+   "館内を実際より広く感じさせたかったから",
+   "目当て以外の本とも出会ってほしかったから",
+   "職員が館内を見渡しやすくしたかったから",
+   "子どもの声が響かないようにしたかったから"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访设计市立图书馆的女建筑师。",
+    "question": "建筑师在图书馆里不设墙壁和隔断的最大理由是什么？",
+    "lines": [
+     "新图书馆里面几乎没有墙，非常开阔。是为了显得宽敞吗？",
+     "大家觉得宽敞我很高兴，不过目的不在那里。图书馆嘛，大多数人都是直奔要找的书的书架，借完马上就走吧。",
+     "是的，我也是。",
+     "用墙隔开的话，来借烹饪书的人就只经过烹饪书架前。可是没有隔断的话，途中自然会看到历史的书架、诗歌的书架。不由得把手伸向原本没打算借的书——我想用建筑引发这样的绕道。",
+     "听说职员也说视野好、管理变轻松了。",
+     "是的，那是令人感激的附带好处。也有人担心孩子的声音会有回响，不过天花板的材料把声音吸收了不少。"
+    ],
+    "options": [
+     "想让馆内感觉比实际宽敞",
+     "希望读者也能遇到要找的书以外的书",
+     "想让职员容易看到整个馆内",
+     "想让孩子的声音不产生回响"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing the female architect who designed the city library.",
+    "question": "What was the architect's main reason for leaving out walls and partitions inside the library?",
+    "lines": [
+     "The new library has almost no interior walls and feels very open. Is that to make it look spacious?",
+     "I'm glad it feels roomy, but that's not the aim. In a library, most people head straight to the shelf with the book they want and leave as soon as they've borrowed it, don't they?",
+     "Yes, I do that too.",
+     "If you divide it with walls, someone who's come for a cookbook passes only the cookery shelves. But without partitions, the history and poetry shelves naturally catch the eye along the way. I wanted the building itself to cause those detours, where your hand reaches for a book you never planned on.",
+     "I hear staff say it's easy to see across and simpler to manage.",
+     "Yes, that was a welcome bonus. Some worried children's voices would echo, but the ceiling material absorbs a lot of the sound."
+    ],
+    "options": [
+     "To make the interior feel larger than it is",
+     "So people would come across books besides the ones they came for",
+     "So staff could see across the building easily",
+     "To stop children's voices from echoing"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：建筑师说：「予定していなかった本につい手が伸びる、そういう寄り道を、建物で起こしたかったんです。」\n推理：显得宽敞她明确说「狙いはそこではない」；职员容易管理是「ありがたいおまけ」；回响靠天花板材料解决，跟不设墙无关。真正的目的是让人路过别的书架，遇到原本没打算借的书。",
+   "en": "Evidence: The architect says 「予定していなかった本につい手が伸びる、そういう寄り道を、建物で起こしたかったんです。」\nReasoning: She says plainly that spaciousness is 「狙いはそこではない」; easier supervision was 「ありがたいおまけ」; echo is handled by the ceiling, not by the open plan. The aim was for people to pass other shelves and find books they hadn't planned on."
+  },
+  "wrong": [
+   {
+    "zh": "显得宽敞她很高兴，但说「狙いはそこではないんです」。",
+    "en": "She is glad it feels spacious but says 「狙いはそこではないんです」."
+   },
+   null,
+   {
+    "zh": "管理轻松只是「ありがたいおまけ」。",
+    "en": "Easier supervision was only 「ありがたいおまけ」."
+   },
+   {
+    "zh": "回响是别人的担心，用天花板材料解决，不是不设墙的理由。",
+    "en": "Echo was others' worry, solved by the ceiling — not why there are no walls."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-222",
+  "type": "point",
+  "scene": "テレビで、インタビュアーが、市民オーケストラの指揮者の男の人に話を聞いています。",
+  "question": "指揮者が、練習で団員に一番求めていることは何ですか。",
+  "lines": [
+   [
+    "F",
+    "市民オーケストラですと、団員の方の腕前もさまざまですよね。まずは楽譜どおりに正確に弾けることを求めていらっしゃるんですか。"
+   ],
+   [
+    "M",
+    "もちろん正確さは大事です。でも、それは各自が家で練習してくることで、合奏の時間に私がうるさく言うことじゃありません。"
+   ],
+   [
+    "F",
+    "では、音量のバランスでしょうか。"
+   ],
+   [
+    "M",
+    "バランスは、結果なんですよ。うまくいかないオーケストラというのは、たいてい全員が自分の楽譜だけを見て、自分の音だけを聞いている。それで、ずれたら私の棒を見ろ、と。でも本当は、隣の人の息づかいや、向こうのチェロの弓の動きを感じていれば、棒なんかなくても合うんです。"
+   ],
+   [
+    "F",
+    "指揮者がいらないみたいに聞こえますが。"
+   ],
+   [
+    "M",
+    "理想を言えばね。だから練習中、私はよく、途中で棒を下ろしてしまうんです。そうすると、みんな慌てて、ほかのパートに耳を澄ませ始める。あれを、いつもやってほしいんです。"
+   ]
+  ],
+  "options": [
+   "楽譜に書かれたとおり正確に弾くこと",
+   "楽器どうしの音量の釣り合いを取ること",
+   "指揮の棒の動きをよく見て合わせること",
+   "周りの奏者を感じ取りながら演奏すること"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "电视上，采访者在采访市民管弦乐团的男指挥。",
+    "question": "指挥在排练时对团员最大的要求是什么？",
+    "lines": [
+     "市民管弦乐团的话，团员的水平参差不齐吧。您首先要求的是能照乐谱准确地演奏吗？",
+     "准确当然重要。不过那是各自在家练好的事，不是我在合奏时间里要啰嗦的。",
+     "那是音量的平衡吗？",
+     "平衡是结果。不顺利的乐团，通常是所有人都只看自己的乐谱、只听自己的声音。然后一错开就说看我的指挥棒。可其实，只要感觉到旁边人的呼吸、对面大提琴运弓的动作，没有指挥棒也能合上。",
+     "听起来好像不需要指挥了。",
+     "说理想的话是这样。所以排练时，我经常中途把指挥棒放下来。这样大家就慌了，开始竖起耳朵听其他声部。我希望他们一直那样做。"
+    ],
+    "options": [
+     "照乐谱写的准确演奏",
+     "让各乐器之间的音量平衡",
+     "仔细看指挥棒的动作来配合",
+     "一边感受周围的演奏者一边演奏"
+    ]
+   },
+   "en": {
+    "scene": "On TV, an interviewer is talking with the male conductor of a community orchestra.",
+    "question": "What does the conductor most ask of his players in rehearsal?",
+    "lines": [
+     "In a community orchestra, the players' skill must vary. Do you first ask them to play exactly as written?",
+     "Accuracy matters, of course. But that's for each of them to practise at home; it's not what I harp on in ensemble time.",
+     "Then the balance of volume?",
+     "Balance is a result. An orchestra that isn't working is usually one where everyone looks only at their own part and listens only to their own sound. Then, when they drift apart, it's 'watch my baton.' But really, if they sense the breathing of the person next to them or the bowing of the cellos across the way, they'll be together without any baton.",
+     "That makes it sound as if you're not needed.",
+     "Ideally, yes. So in rehearsal I often lower the baton midway. Then everyone panics and starts listening hard to the other sections. That's what I want them to do all the time."
+    ],
+    "options": [
+     "Playing exactly what's written",
+     "Balancing the volume between instruments",
+     "Watching the baton closely to stay together",
+     "Playing while sensing the players around them"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：指挥说：「隣の人の息づかいや、向こうのチェロの弓の動きを感じていれば、棒なんかなくても合うんです。」最后说放下指挥棒后大家「ほかのパートに耳を澄ませ始める。あれを、いつもやってほしいんです」。\n推理：准确是各自在家练的事；平衡「は、結果なんですよ」；「私の棒を見ろ」是不顺利的乐团的做法。他要的是一边感受、倾听周围的人一边演奏。",
+   "en": "Evidence: He says 「隣の人の息づかいや、向こうのチェロの弓の動きを感じていれば、棒なんかなくても合うんです。」 and, after lowering the baton, that players 「ほかのパートに耳を澄ませ始める。あれを、いつもやってほしいんです」.\nReasoning: Accuracy is home practice; balance 「は、結果なんですよ」; 'watch my baton' is what failing orchestras do. He wants them to play while sensing and listening to those around them."
+  },
+  "wrong": [
+   {
+    "zh": "准确是「各自が家で練習してくること」，不是合奏时的要求。",
+    "en": "Accuracy is 「各自が家で練習してくること」, not his rehearsal demand."
+   },
+   {
+    "zh": "他说平衡「は、結果なんですよ」。",
+    "en": "He says balance 「は、結果なんですよ」."
+   },
+   {
+    "zh": "看指挥棒是不顺利的乐团的做法，他反而会放下指挥棒。",
+    "en": "Watching the baton is what failing orchestras do; he even lowers it."
+   },
+   null
+  ],
+  "traps": [
+   "denied-guess",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-223",
+  "type": "point",
+  "scene": "会社で、男の人と女の人が、女の人の引っ越しについて話しています。",
+  "question": "女の人が古い一軒家を借りることにしたのはどうしてですか。",
+  "lines": [
+   [
+    "M",
+    "引っ越したんだって？駅の近くのマンションから、わざわざ古い一軒家に。"
+   ],
+   [
+    "F",
+    "うん。学生のころにやめたチェロ、去年からまた弾いてるの。マンションだと、夜に弾くと下の階から苦情が来るし、昼間は仕事でしょう。今の家は両隣が畑で、一番近い家まで五十メートルくらいあるから。大家さんにも、楽器を弾いていいってちゃんと確認したし。"
+   ],
+   [
+    "M",
+    "へえ。家賃は安くなったの？"
+   ],
+   [
+    "F",
+    "それが、前とほとんど変わらないの。冬はすきま風で寒いし。でもね、住んでみてびっくりしたのは、夜の静けさ。虫の声しか聞こえなくて、最初の晩は、かえって眠れなかったくらい。"
+   ],
+   [
+    "M",
+    "庭もあるんでしょう？通勤はきつくならない？"
+   ],
+   [
+    "F",
+    "庭は草取りが大変なだけ。通勤は三十分延びたけど、電車で楽譜を読めるからいいの。"
+   ]
+  ],
+  "options": [
+   "夜でも気兼ねなく楽器を練習できるから",
+   "前の住まいより家賃が安くなるから",
+   "庭のある家に住んでみたかったから",
+   "駅から離れた静かな所に住みたかったから"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "公司里，男人和女人在谈女人搬家的事。",
+    "question": "女人为什么决定租一栋老房子？",
+    "lines": [
+     "听说你搬家了？特意从车站附近的公寓搬到老的独栋房子。",
+     "嗯。我学生时代放下的大提琴，去年起又开始拉了。住公寓的话，晚上一拉楼下就来投诉，白天又要上班。现在的房子两边都是田，离最近的人家有五十米左右。也跟房东确认过可以拉琴了。",
+     "哦。房租便宜了吗？",
+     "其实和以前差不多。冬天还漏风，冷。不过，住进去才吓了一跳的是晚上的安静。只听得见虫叫，头一晚反而没睡着。",
+     "也有院子吧？通勤不会变辛苦吗？",
+     "院子只是拔草累人。通勤多了三十分钟，不过可以在电车上看乐谱，挺好。"
+    ],
+    "options": [
+     "因为晚上也可以无所顾忌地练琴",
+     "因为房租比以前的住处便宜",
+     "因为想住带院子的房子",
+     "因为想住在离车站远的安静地方"
+    ]
+   },
+   "en": {
+    "scene": "At work, a man and a woman are talking about the woman's move.",
+    "question": "Why did the woman decide to rent an old house?",
+    "lines": [
+     "I hear you moved — from a flat near the station to an old house, of all things.",
+     "Yes. I took up the cello again last year, after giving it up as a student. In the flat, if I played at night the people downstairs complained, and in the day I'm at work. The house has fields on both sides; the nearest neighbour is about fifty metres away. And I checked properly with the landlord that I can play.",
+     "Oh. Is the rent cheaper?",
+     "Actually, it's about the same as before. And it's draughty and cold in winter. But what surprised me once I moved in was how quiet the nights are. All you hear is insects — the first night I actually couldn't sleep.",
+     "There's a garden too, isn't there? And isn't the commute harder?",
+     "The garden is just a lot of weeding. The commute is thirty minutes longer, but I can read scores on the train, so it's fine."
+    ],
+    "options": [
+     "Because she can practise her instrument at night without worrying",
+     "Because the rent is lower than before",
+     "Because she wanted to live in a house with a garden",
+     "Because she wanted a quiet place away from the station"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的一开始就说住公寓「夜に弾くと下の階から苦情が来るし、昼間は仕事でしょう」，现在的房子「一番近い家まで五十メートルくらいある」。\n推理：她重新开始拉大提琴，白天上班只能晚上练，公寓会被投诉，所以选了离邻居远的房子，还跟房东确认过能拉琴。房租「ほとんど変わらない」；院子「草取りが大変なだけ」。",
+   "en": "Evidence: She says right away that in the flat 「夜に弾くと下の階から苦情が来るし、昼間は仕事でしょう」, while the house is 「一番近い家まで五十メートルくらいある」.\nReasoning: She has taken up the cello again, can only practise at night, and got complaints in the flat — hence a house far from neighbours, with the landlord's OK to play. The rent is 「ほとんど変わらない」; the garden is 「草取りが大変なだけ」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "房租「前とほとんど変わらない」。",
+    "en": "The rent is 「前とほとんど変わらない」."
+   },
+   {
+    "zh": "院子「草取りが大変なだけ」，不是理由。",
+    "en": "The garden is 「草取りが大変なだけ」 — not the reason."
+   },
+   {
+    "zh": "夜里的安静是她住进去以后才发现的，“吓了一跳”说明她不是冲着安静搬的。",
+    "en": "The quiet nights are something she found after moving in — her surprise shows it wasn't why she moved."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-224",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが、ビルの屋上でミツバチを飼っている男の人に話を聞いています。",
+  "question": "男の人が、今一番気にかけていることは何ですか。",
+  "lines": [
+   [
+    "F",
+    "都会の真ん中でミツバチを飼うというのは、珍しいですね。ご苦労も多いんじゃありませんか。"
+   ],
+   [
+    "M",
+    "そうですね。始めたときからずっと神経を使っているのは、ハチそのものより、むしろ周りの方々のほうなんです。ハチがいると聞くだけで、身構える方は少なくありませんから。"
+   ],
+   [
+    "F",
+    "蜜は十分とれるんですか。病気になったりは？"
+   ],
+   [
+    "M",
+    "街路樹や公園の花が意外と多くて、去年は思っていた以上にとれました。病気も、定期的に巣箱を見ていれば、まず大丈夫です。"
+   ],
+   [
+    "F",
+    "刺されることはないんですか。"
+   ],
+   [
+    "M",
+    "ミツバチは、こちらが何もしなければ、まず刺しません。先月、近くの歩道で人が刺されたと大騒ぎになったんですが、調べてみたらスズメバチで、うちのハチとは関係ありませんでした。それでも、ふだんから近所の方を屋上にお招きして巣箱を見ていただいたり、蜜をお配りしたりしていたおかげで、すぐに信じていただけたんです。一度でも嫌だと思われたら、ここでは続けられませんから。"
+   ]
+  ],
+  "options": [
+   "十分な量の蜜がとれないこと",
+   "ハチが病気にかかってしまうこと",
+   "近所の人に不安を与えてしまうこと",
+   "ハチが道を通る人を刺すこと"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访在大楼屋顶养蜜蜂的男人。",
+    "question": "男人现在最在意的是什么？",
+    "lines": [
+     "在城市中心养蜜蜂，真少见。辛苦的地方也不少吧？",
+     "是啊。从开始起我一直费心的，与其说是蜜蜂本身，不如说是周围的人。只要听说有蜜蜂就紧张起来的人不少。",
+     "蜜能采到足够多吗？会不会生病？",
+     "行道树和公园的花意外地多，去年比预想的采得还多。生病也是，定期查看蜂箱基本就没问题。",
+     "不会蜇人吗？",
+     "只要我们什么都不做，蜜蜂基本不会蜇人。上个月，附近人行道上有人被蜇，闹得沸沸扬扬，一查是胡蜂，和我的蜜蜂没关系。即便如此，多亏平时就请邻居到屋顶来看蜂箱、把蜜分给大家，大家马上就相信了。只要被人讨厌一次，在这里就做不下去了。"
+    ],
+    "options": [
+     "采不到足够的蜜",
+     "蜜蜂会生病",
+     "让邻居感到不安",
+     "蜜蜂蜇到路过的人"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing a man who keeps honeybees on a building roof.",
+    "question": "What is the man most concerned about now?",
+    "lines": [
+     "Keeping bees in the middle of the city is unusual. It must take a lot of work?",
+     "It does. What I've taken care over from the start is less the bees themselves than the people around me. Plenty of people tense up at the mere mention of bees.",
+     "Can you get enough honey? Do the bees get sick?",
+     "There are surprisingly many street trees and park flowers; last year I got more than I expected. As for illness, if you check the hives regularly, it's almost always fine.",
+     "Don't people get stung?",
+     "Honeybees almost never sting if you leave them alone. Last month there was a big fuss when someone was stung on a nearby pavement, but it turned out to be a hornet, nothing to do with my bees. Even so, because I'd been inviting neighbours up to the roof to see the hives and handing out honey, they believed me straight away. If people turn against it even once, I can't carry on here."
+    ],
+    "options": [
+     "Not getting enough honey",
+     "The bees falling ill",
+     "Making the neighbours uneasy",
+     "The bees stinging passers-by"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的一开始就说：「始めたときからずっと神経を使っているのは、ハチそのものより、むしろ周りの方々のほうなんです。」最后说「一度でも嫌だと思われたら、ここでは続けられませんから」。\n推理：蜜去年比预想的还多；生病「まず大丈夫」。他一直在意的是邻居一听有蜂就紧张，所以平时请邻居来参观、分蜜。被蜇的骚动其实是胡蜂，这件事反而说明让邻居安心的努力起了作用。",
+   "en": "Evidence: He says at the outset 「始めたときからずっと神経を使っているのは、ハチそのものより、むしろ周りの方々のほうなんです。」 and ends with 「一度でも嫌だと思われたら、ここでは続けられませんから」.\nReasoning: Honey beat expectations last year; illness is 「まず大丈夫」. What he has always minded is neighbours tensing up at the thought of bees, so he invites them up and hands out honey. The stinging fuss was a hornet, and it shows his efforts to reassure neighbours paid off."
+  },
+  "wrong": [
+   {
+    "zh": "去年「思っていた以上にとれました」。",
+    "en": "Last year he got 「思っていた以上に」."
+   },
+   {
+    "zh": "生病「定期的に巣箱を見ていれば、まず大丈夫」。",
+    "en": "Illness is 「まず大丈夫」 with regular hive checks."
+   },
+   null,
+   {
+    "zh": "被蜇的骚动是胡蜂造成的；他说蜜蜂「まず刺しません」，在意的是邻居的不安。",
+    "en": "The stinging fuss was a hornet; he says honeybees 「まず刺しません」 — it's the neighbours' unease he minds."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-225",
+  "type": "point",
+  "scene": "会社で、女の人と男の人が、新しく入れた社内チャットについて話しています。",
+  "question": "男の人は、社内チャットが使われない一番の原因は何だと考えていますか。",
+  "lines": [
+   [
+    "F",
+    "新しいチャット、入れて三か月なのに、全然使われてないね。操作が難しいのかな。"
+   ],
+   [
+    "M",
+    "説明会のあと、使い方はみんなすぐ覚えたよ。若い人なんて、プライベートで似たようなの使ってるし。"
+   ],
+   [
+    "F",
+    "じゃあ、通知が多すぎてうるさいとか？"
+   ],
+   [
+    "M",
+    "通知は自分で切れるからね。……うちの部の場合だけど、部長が相変わらず、大事な指示は全部メールで送ってくるでしょう。"
+   ],
+   [
+    "F",
+    "ああ、確かに。"
+   ],
+   [
+    "M",
+    "そうすると結局、みんなメールを一日中開いてなきゃいけない。チャットもメールも両方見るのは面倒だから、慣れてるほうに戻っちゃうんだよ。上の人が使い始めない限り、変わらないと思うな。"
+   ],
+   [
+    "F",
+    "部長に言ってみる？"
+   ],
+   [
+    "M",
+    "言いにくいけどね。"
+   ]
+  ],
+  "options": [
+   "操作の方法が覚えにくいこと",
+   "通知が多くて仕事の邪魔になること",
+   "使い慣れているのが若い社員だけであること",
+   "管理職が従来の連絡手段を変えないこと"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "公司里，女人和男人在谈新引进的公司内部聊天工具。",
+    "question": "男人认为公司内部聊天工具没人用的最大原因是什么？",
+    "lines": [
+     "新的聊天工具引进三个月了，完全没人用啊。是操作太难吗？",
+     "说明会之后，大家很快就学会用法了。年轻人私下也在用类似的东西。",
+     "那是通知太多太烦？",
+     "通知可以自己关掉嘛。……我们部门的情况是，部长还是老样子，重要的指示全都用邮件发吧。",
+     "啊，确实。",
+     "那样一来，大家结果都得一整天开着邮件。聊天和邮件两边都看太麻烦，就退回到用惯的那边了。只要上面的人不开始用，就不会变吧。",
+     "跟部长说说？",
+     "不好开口啊。"
+    ],
+    "options": [
+     "操作方法难记",
+     "通知太多妨碍工作",
+     "只有年轻员工用得惯",
+     "管理层不改变以往的联络方式"
+    ]
+   },
+   "en": {
+    "scene": "At a company, a woman and a man are talking about the new in-house chat tool.",
+    "question": "What does the man think is the main reason the chat tool isn't used?",
+    "lines": [
+     "The new chat tool has been in for three months, and nobody uses it. Is it hard to operate?",
+     "After the briefing, everyone picked it up right away. The younger staff use similar things privately anyway.",
+     "Then are there too many notifications?",
+     "You can turn notifications off yourself. …In our department, at least, the manager still sends every important instruction by email, right?",
+     "Ah, true.",
+     "So in the end everyone has to keep their email open all day. Checking both chat and email is a hassle, so people slip back to what they're used to. Unless the people at the top start using it, nothing will change.",
+     "Shall we tell the manager?",
+     "It's awkward to bring up, though."
+    ],
+    "options": [
+     "It's hard to learn how to use it",
+     "Its notifications get in the way of work",
+     "Only the younger staff are used to it",
+     "Managers haven't changed how they communicate"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「部長が相変わらず、大事な指示は全部メールで送ってくるでしょう。」「上の人が使い始めない限り、変わらないと思うな。」\n推理：用法大家「すぐ覚えた」；通知「自分で切れる」。部长还用邮件发重要指示，大家只好一整天开着邮件，两边看太麻烦就退回邮件。根源是上面的人不换联络方式。",
+   "en": "Evidence: He says 「部長が相変わらず、大事な指示は全部メールで送ってくるでしょう。」 and 「上の人が使い始めない限り、変わらないと思うな。」\nReasoning: Everyone 「すぐ覚えた」 how to use it, and notifications 「自分で切れる」. Because the manager still sends key instructions by email, people keep email open all day and drift back to it. The root is that those at the top haven't switched."
+  },
+  "wrong": [
+   {
+    "zh": "用法「みんなすぐ覚えた」。",
+    "en": "Everyone 「すぐ覚えた」 how to use it."
+   },
+   {
+    "zh": "通知「自分で切れる」。",
+    "en": "Notifications 「自分で切れる」."
+   },
+   {
+    "zh": "提到年轻人是为了说明大家都会用，不是原因。",
+    "en": "Young staff are mentioned to show it's easy, not as the cause."
+   },
+   null
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-226",
+  "type": "point",
+  "scene": "大学で、女の先生と男の学生が、学生のレポートについて話しています。",
+  "question": "先生は、レポートの何が一番問題だと言っていますか。",
+  "lines": [
+   [
+    "M",
+    "先生、先日のレポート、再提出と言われたんですが、引用が多すぎたんでしょうか。"
+   ],
+   [
+    "F",
+    "引用の量は、あのテーマならあのくらいは必要ですよ。出典もきちんと書いてあったし。"
+   ],
+   [
+    "M",
+    "では、アンケートの人数が少なかったとか……。"
+   ],
+   [
+    "F",
+    "三十人というのは確かに多くはないけど、学部のレポートとしては十分です。ただ、その三十人、全員あなたのサークルの仲間でしょう。それなのに、結論で「今の大学生は」と書いている。"
+   ],
+   [
+    "M",
+    "あ……。"
+   ],
+   [
+    "F",
+    "調べた範囲から言えることと、あなたが言いたいことが、ずれているの。三十人の結果としてなら、とても面白い内容なんですよ。表のまとめ方も見やすかったし。"
+   ],
+   [
+    "M",
+    "では、結論を書き直せば……。"
+   ],
+   [
+    "F",
+    "そう。言える範囲で、言い切ってください。"
+   ]
+  ],
+  "options": [
+   "調べた対象に比べて結論を広げすぎたこと",
+   "ほかの人の文章を引用しすぎたこと",
+   "アンケートに答えた人が少なすぎたこと",
+   "結果をまとめた表がわかりにくかったこと"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "大学里，女老师和男学生在谈学生的报告。",
+    "question": "老师说报告最大的问题是什么？",
+    "lines": [
+     "老师，前几天的报告您让我重交，是引用太多了吗？",
+     "引用的量，那个题目的话需要那么多。出处也写得很规范。",
+     "那是问卷的人数太少……",
+     "三十个人确实不算多，不过作为本科的报告足够了。不过，那三十个人全都是你社团的伙伴吧。可你在结论里写的是“现在的大学生”。",
+     "啊……",
+     "从调查范围能得出的东西，和你想说的东西，对不上。作为三十个人的结果的话，内容很有意思。表格也整理得很清楚。",
+     "那把结论改写一下的话……",
+     "对。在能说的范围内，把话说透。"
+    ],
+    "options": [
+     "相对于调查对象，结论扩大得太过",
+     "引用别人的文章太多",
+     "回答问卷的人太少",
+     "整理结果的表格不好懂"
+    ]
+   },
+   "en": {
+    "scene": "At a university, a female teacher and a male student are talking about the student's report.",
+    "question": "What does the teacher say is the main problem with the report?",
+    "lines": [
+     "Professor, you asked me to resubmit my report. Was it too many quotations?",
+     "For that topic, that many quotations are needed. And you cited your sources properly.",
+     "Then was the survey too small…?",
+     "Thirty isn't many, admittedly, but it's enough for an undergraduate report. But all thirty are friends from your club, aren't they? And yet your conclusion says 'university students today.'",
+     "Oh…",
+     "What your data can support and what you want to say don't match. As results for thirty people, it's really interesting. And the tables were clearly laid out.",
+     "So if I rewrite the conclusion…",
+     "Yes. Say it firmly, within what you can claim."
+    ],
+    "options": [
+     "The conclusion goes far beyond the people surveyed",
+     "Quoting other people's writing too much",
+     "Too few people answered the survey",
+     "The tables of results were hard to follow"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：老师说：「その三十人、全員あなたのサークルの仲間でしょう。それなのに、結論で『今の大学生は』と書いている。」「調べた範囲から言えることと、あなたが言いたいことが、ずれているの。」\n推理：引用量「必要ですよ」；三十人「十分です」；表格「見やすかった」。问题是只调查了社团伙伴，却把结论推到所有大学生。",
+   "en": "Evidence: She says 「その三十人、全員あなたのサークルの仲間でしょう。それなのに、結論で『今の大学生は』と書いている。」 and 「調べた範囲から言えることと、あなたが言いたいことが、ずれているの。」\nReasoning: The quotations are 「必要ですよ」, thirty is 「十分です」, and the tables were 「見やすかった」. The problem is surveying only club friends but concluding about all students."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "引用量「あのくらいは必要ですよ」，出处也规范。",
+    "en": "That many quotations 「必要ですよ」, and sources were cited."
+   },
+   {
+    "zh": "老师虽说三十人「多くはないけど」，接着就说「学部のレポートとしては十分です」。",
+    "en": "She grants thirty is 「多くはないけど」, then says it is 「学部のレポートとしては十分です」."
+   },
+   {
+    "zh": "表格「見やすかった」，正好相反。",
+    "en": "The tables were 「見やすかった」 — the opposite."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "contradiction"
+  ]
+ },
+ {
+  "id": "n1-ck-227",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが、写真家の女の人に話を聞いています。",
+  "question": "写真家が、フィルムのカメラを使うようになった一番の理由は何ですか。",
+  "lines": [
+   [
+    "M",
+    "最近、人物の写真はすべてフィルムで撮っていらっしゃるそうですね。やはり、あの独特の色合いがお好きで？"
+   ],
+   [
+    "F",
+    "色は、正直に言うと、今はデジタルでもかなり近いものが出せるんです。"
+   ],
+   [
+    "M",
+    "では、懐かしさのようなものでしょうか。"
+   ],
+   [
+    "F",
+    "私はデジタルから始めた世代なので、懐かしいという感覚はないんですよ。デジタルですと、何百枚でも撮れますよね。それで、撮られる方と話をするより先に、とりあえずシャッターを切ってしまう。あとで選べばいい、と。"
+   ],
+   [
+    "M",
+    "ええ。"
+   ],
+   [
+    "F",
+    "フィルムは一本で三十六枚しかないし、お金もかかる。だから一枚一枚が惜しくて、撮る前にその方とじっくり話すようになったんです。相手の表情がほどけてくるのを待てるようになった。写真が変わったのは、そこからですね。現像に時間がかかるのは、不便ですけど。"
+   ]
+  ],
+  "options": [
+   "フィルムならではの色合いを出したいから",
+   "昔の写真の懐かしさを大切にしたいから",
+   "撮る前に相手と向き合うようになるから",
+   "デジタルより費用を抑えられるから"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访一位女摄影师。",
+    "question": "摄影师开始用胶片相机的最大理由是什么？",
+    "lines": [
+     "听说您最近人物照片全都用胶片拍。果然是喜欢那种独特的色调？",
+     "色调嘛，说实话，现在用数码也能做出很接近的效果。",
+     "那是一种怀旧感吗？",
+     "我是从数码开始的一代，没有怀旧的感觉。用数码的话，几百张都能拍吧。所以还没和被拍的人说上话，就先按快门了。想着之后再挑就行。",
+     "是的。",
+     "胶片一卷只有三十六张，还花钱。所以每一张都舍不得，开始在拍之前和对方好好聊。能等到对方表情放松下来了。照片就是从那时开始变的。冲洗要花时间，倒是不方便。"
+    ],
+    "options": [
+     "想拍出胶片特有的色调",
+     "想珍惜老照片的怀旧感",
+     "因为拍之前会和对方好好交流",
+     "因为比数码省钱"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is interviewing a female photographer.",
+    "question": "What is the photographer's main reason for switching to film cameras?",
+    "lines": [
+     "I hear you now shoot all your portraits on film. Is it that distinctive colour you love?",
+     "To be honest, digital can get very close to that colour these days.",
+     "Then is it a kind of nostalgia?",
+     "I'm from the generation that started on digital, so there's no nostalgia. With digital you can take hundreds of shots, can't you? So you end up pressing the shutter before you've even talked to the person — thinking you can choose later.",
+     "Yes.",
+     "A roll of film has only thirty-six frames, and it costs money. So every frame feels precious, and I started talking properly with people before shooting. I learned to wait until their expression relaxed. That's when my pictures changed. Developing takes time, which is inconvenient, though."
+    ],
+    "options": [
+     "To get the colour only film gives",
+     "To keep the nostalgia of old photographs",
+     "Because it makes her engage with people before shooting",
+     "Because it costs less than digital"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「だから一枚一枚が惜しくて、撮る前にその方とじっくり話すようになったんです。」「写真が変わったのは、そこからですね。」\n推理：色调数码「かなり近いものが出せる」；她是数码一代，「懐かしいという感覚はない」。胶片张数少，舍不得浪费，所以拍前和对方好好聊、等对方表情放松，这才是她用胶片的原因。",
+   "en": "Evidence: She says 「だから一枚一枚が惜しくて、撮る前にその方とじっくり話すようになったんです。」 and 「写真が変わったのは、そこからですね。」\nReasoning: Digital 「かなり近いものが出せる」 colour-wise, and as a digital-native she has 「懐かしいという感覚はない」. With few frames, she won't waste them, so she talks with her subjects and waits for them to relax — that's why she uses film."
+  },
+  "wrong": [
+   {
+    "zh": "她说色调数码「かなり近いものが出せる」。",
+    "en": "She says digital 「かなり近いものが出せる」."
+   },
+   {
+    "zh": "她是数码一代，「懐かしいという感覚はない」。",
+    "en": "As a digital-native she has 「懐かしいという感覚はない」."
+   },
+   null,
+   {
+    "zh": "胶片「お金もかかる」，正好相反。",
+    "en": "Film 「お金もかかる」 — the opposite."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "contradiction"
+  ]
+ },
+ {
+  "id": "n1-ck-228",
+  "type": "point",
+  "scene": "公民館で、館長の男の人と女の職員が、高齢者向けのスマートフォン講座について話しています。",
+  "question": "館長は、講座の参加者が増えたのはどうしてだと考えていますか。",
+  "lines": [
+   [
+    "F",
+    "スマホ講座、今期は申し込みが去年の倍なんです。チラシを新しくしたのがよかったんでしょうか。"
+   ],
+   [
+    "M",
+    "チラシは確かに見やすくなったけど、申し込んだ人に聞くと、チラシを見て来た人は案外少ないんだよ。"
+   ],
+   [
+    "F",
+    "そうなんですか。じゃあ、回数を月二回に増やしたから……。"
+   ],
+   [
+    "M",
+    "それもあるかもしれないけど、名簿を見るとね、去年来た人がまた来てるんだよ。去年までは、二十人を講師一人で教えていたでしょう。機種がばらばらだから、一人がつまずくと、全員がそこで待たされてた。"
+   ],
+   [
+    "F",
+    "ええ、途中で帰ってしまう方もいました。"
+   ],
+   [
+    "M",
+    "今年は、同じ機種の人どうしで五人ずつの班にして、それぞれに学生のボランティアについてもらってる。置いていかれる人がいなくなったから、「今度は友達を連れてくる」って人が多いんだよ。"
+   ]
+  ],
+  "options": [
+   "講座のチラシをわかりやすく作り直したから",
+   "少人数の班に分けて誰も遅れないようにしたから",
+   "講座を開く回数を月二回に増やしたから",
+   "参加者に友達を誘うように頼んだから"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "公民馆里，男馆长和女职员在谈面向老年人的智能手机讲座。",
+    "question": "馆长认为讲座参加者增加的原因是什么？",
+    "lines": [
+     "智能手机讲座，这一期报名是去年的两倍。是换了新传单的功劳吗？",
+     "传单确实更好看了，不过问了报名的人，看了传单来的人意外地少。",
+     "是吗。那是因为把次数增加到一个月两次……",
+     "可能也有那个原因，不过看名单的话，去年来过的人又来了。到去年为止，是一个讲师教二十个人吧。机型五花八门，一个人卡住，所有人就得在那儿等。",
+     "是的，还有中途就回去的人。",
+     "今年按同样机型的人五个一组，每组配一名学生志愿者。没有掉队的人了，所以很多人说“下次带朋友来”。"
+    ],
+    "options": [
+     "因为把讲座传单改得更易懂了",
+     "因为分成小组，让谁都不掉队",
+     "因为把开课次数增加到每月两次",
+     "因为请参加者邀请朋友"
+    ]
+   },
+   "en": {
+    "scene": "At a community centre, the male director and a female staff member are talking about the smartphone course for older people.",
+    "question": "Why does the director think more people are joining the course?",
+    "lines": [
+     "Sign-ups for the smartphone course are double last year's this term. Was it the new flyer?",
+     "The flyer is certainly clearer, but when I ask people who signed up, surprisingly few came because of it.",
+     "Really? Then because we increased it to twice a month…",
+     "Maybe that too, but if you look at the list, last year's people are coming back. Until last year, one instructor taught twenty people. Their phones were all different, so when one person got stuck, everyone had to wait.",
+     "Yes, some people even left partway through.",
+     "This year we put people with the same model into groups of five, each with a student volunteer. No one gets left behind now, so lots of them say, 'Next time I'll bring a friend.'"
+    ],
+    "options": [
+     "Because the course flyer was made clearer",
+     "Because small groups meant no one fell behind",
+     "Because the course now runs twice a month",
+     "Because participants were asked to invite friends"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：馆长说：「名簿を見るとね、去年来た人がまた来てるんだよ。」又说今年按机型分五人小组、配志愿者，「置いていかれる人がいなくなったから」很多人要带朋友来。\n推理：看了传单来的人「案外少ない」；增加次数「それもあるかもしれない」，但他接着讲的是老学员回来了。以前一个人卡住全班等，有人中途回去；现在分成小组，没人掉队，老学员回头还带朋友。",
+   "en": "Evidence: The director says 「名簿を見るとね、去年来た人がまた来てるんだよ。」 and that with same-model groups of five and a volunteer each, 「置いていかれる人がいなくなったから」 many plan to bring friends.\nReasoning: Few came via the flyer (「案外少ない」); more sessions 「それもあるかもしれない」, but he goes on to returning participants. Before, one person stuck meant the whole class waited and some left; now, in small groups, no one falls behind, so people return and bring friends."
+  },
+  "wrong": [
+   {
+    "zh": "看了传单来的人「案外少ない」。",
+    "en": "Few came because of the flyer — 「案外少ない」."
+   },
+   null,
+   {
+    "zh": "馆长只说「それもあるかもしれない」，关键是老学员回来了。",
+    "en": "He grants only 「それもあるかもしれない」; the key is returning participants."
+   },
+   {
+    "zh": "「友達を連れてくる」是学员自己说的，不是馆方拜托的。",
+    "en": "「友達を連れてくる」 is what participants say themselves, not a request."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-229",
+  "type": "point",
+  "scene": "商店街の事務所で、女の人と理事の男の人が、毎月の朝市について話しています。",
+  "question": "今年度から、朝市の何が変わりましたか。",
+  "lines": [
+   [
+    "F",
+    "今月の朝市、ずいぶんにぎわってましたね。場所を駅前の広場に移したんでしたっけ。"
+   ],
+   [
+    "M",
+    "いや、その話は出たけど、広場の使用料が高くて見送ったんだ。今までどおり、通りを歩行者天国にしてやってるよ。"
+   ],
+   [
+    "F",
+    "じゃあ、開く回数を増やしたとか。"
+   ],
+   [
+    "M",
+    "月に一度なのも変わらない。今年度から変えたのは店の決め方でね。これまでは商店街の加盟店しか出られなかったのを、近隣の農家や学生の団体にも開放したんだ。"
+   ],
+   [
+    "F",
+    "へえ。それで見慣れない店が多かったんですね。始まる時間も早くなった気がしましたけど。"
+   ],
+   [
+    "M",
+    "農家の人たちが自主的に早く来て品物を並べてるだけで、公式には九時のまま。来年は時間も見直そうかって声はあるけどね。"
+   ]
+  ],
+  "options": [
+   "朝市を開く場所",
+   "朝市を開く回数",
+   "店を出せる人の範囲",
+   "朝市が始まる時刻"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "商店街的办公室里，女人和男理事在谈每月的早市。",
+    "question": "从今年度起，早市的什么变了？",
+    "lines": [
+     "这个月的早市相当热闹啊。是把地点搬到车站前的广场了吗？",
+     "没有，倒是提过，但广场的使用费太高，就搁下了。还是和以前一样，把街道设成步行街来办。",
+     "那是增加了举办的次数？",
+     "一个月一次也没变。今年度起变的是摊位的决定方式。以前只有商店街的加盟店才能出摊，现在也向附近的农户和学生团体开放了。",
+     "哦，怪不得有很多没见过的摊位。我还觉得开始的时间也提早了。",
+     "那只是农户们自己早来摆货，正式的还是九点。倒是有人说明年把时间也重新考虑一下。"
+    ],
+    "options": [
+     "办早市的地点",
+     "办早市的次数",
+     "可以出摊的人的范围",
+     "早市开始的时间"
+    ]
+   },
+   "en": {
+    "scene": "In a shopping street's office, a woman and a male board member are talking about the monthly morning market.",
+    "question": "What about the morning market has changed since this fiscal year?",
+    "lines": [
+     "This month's morning market was really lively. Did you move it to the square in front of the station?",
+     "No — that came up, but the fee for the square was too high, so we shelved it. We still close the street to traffic and hold it there, as before.",
+     "Then did you increase how often it's held?",
+     "It's still once a month. What we changed this fiscal year is how stalls are decided. Until now only member shops of the street could take part; we've opened it to nearby farmers and student groups.",
+     "Ah, so that's why there were so many unfamiliar stalls. I also had the feeling it started earlier.",
+     "That's just the farmers coming early of their own accord to lay out their goods; officially it's still nine o'clock. Some people do say we should rethink the hours next year."
+    ],
+    "options": [
+     "Where the market is held",
+     "How often the market is held",
+     "Who is allowed to set up a stall",
+     "What time the market starts"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：理事说：「今年度から変えたのは店の決め方でね。これまでは商店街の加盟店しか出られなかったのを、近隣の農家や学生の団体にも開放したんだ。」\n推理：女的猜了三样：地点（「見送った」）、次数（「変わらない」）、开始时间（「公式には九時のまま」），都被否定。真正变的是谁可以出摊，选项把「加盟店しか→農家や学生にも開放」概括成“可以出摊的人的范围”。",
+   "en": "Evidence: The board member says 「今年度から変えたのは店の決め方でね。これまでは商店街の加盟店しか出られなかったのを、近隣の農家や学生の団体にも開放したんだ。」\nReasoning: She guesses three things — place (「見送った」), frequency (「変わらない」), starting time (「公式には九時のまま」) — and each is denied. What changed is who may run a stall; the option sums up 'members only → opened to farmers and students' as the range of people allowed."
+  },
+  "wrong": [
+   {
+    "zh": "搬到广场的事因使用费高「見送った」，地点没变。",
+    "en": "The move to the square was shelved (「見送った」); the place is unchanged."
+   },
+   {
+    "zh": "理事说「月に一度なのも変わらない」。",
+    "en": "He says 「月に一度なのも変わらない」."
+   },
+   null,
+   {
+    "zh": "只是农户自己早来，「公式には九時のまま」；调整时间只是明年的设想。",
+    "en": "The farmers just come early; 「公式には九時のまま」, and changing the hours is only an idea for next year."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-230",
+  "type": "point",
+  "scene": "ラジオで、山岳ガイドの女の人がインタビューに答えています。",
+  "question": "女の人は、ガイドにとって何が最も重要だと言っていますか。",
+  "lines": [
+   [
+    "F",
+    "ガイドに必要なものと言うと、皆さん、まず体力や登る技術を思い浮かべるようです。もちろん、それがなければ話になりません。天気を読む知識も、身につけていて当たり前のものです。"
+   ],
+   [
+    "F",
+    "ただ、二十年やってきて痛感するのは、事故は、技術の足りない人ではなく、引き返す決断ができなかった人が起こすということです。"
+   ],
+   [
+    "F",
+    "頂上まであと三十分という所で、雲の動きがおかしい。お客さんは、この日のために何か月も準備してきている。そこで「今日はここまでです」と言えるかどうか。"
+   ],
+   [
+    "F",
+    "恨まれることもありますし、結局、天気が崩れなかったこともあります。それでも、迷ったら下りる。その判断を、人の期待に流されずにくだせることが、何より問われる仕事だと思っています。お客さんとの信頼関係は、そういう積み重ねのあとから付いてくるものでしょうね。"
+   ]
+  ],
+  "options": [
+   "登るための体力と技術を磨き続けること",
+   "天気の変化を正確に読み取ること",
+   "客との信頼関係を早いうちに築くこと",
+   "期待に流されず引き返す判断をすること"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "广播里，一位女登山向导在回答采访。",
+    "question": "女人说对向导来说什么最重要？",
+    "lines": [
+     "说到向导需要什么，大家好像首先会想到体力和登山技术。当然，没有这些就无从谈起。看天气的知识也是理所当然要具备的。",
+     "不过，干了二十年，我痛切感到的是：出事故的不是技术不够的人，而是下不了决心折返的人。",
+     "离山顶只剩三十分钟的地方，云的动向不对劲。客人为了这一天准备了好几个月。这时候能不能说出“今天就到这里”。",
+     "有时会被客人埋怨，也有时结果天气并没有变坏。即便如此，犹豫了就下山。能不被别人的期待左右、做出这个判断，我认为是这份工作最看重的。和客人的信任关系，大概是这样一次次积累之后才跟着来的吧。"
+    ],
+    "options": [
+     "不断磨炼登山的体力和技术",
+     "准确地看出天气的变化",
+     "尽早和客人建立信任关系",
+     "不被期待左右，做出折返的判断"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, a female mountain guide is answering an interviewer.",
+    "question": "What does the woman say matters most for a guide?",
+    "lines": [
+     "When people think of what a guide needs, they seem to picture stamina and climbing technique first. Of course, without those you can't even begin. Knowing how to read the weather, too, is something you're simply expected to have.",
+     "But what twenty years have driven home to me is that accidents are caused not by people short on technique but by people who couldn't make the decision to turn back.",
+     "You're thirty minutes from the summit and the clouds are moving strangely. The client has spent months preparing for this day. Can you say, 'This is as far as we go today'?",
+     "Sometimes they resent you, and sometimes the weather never did break. Even so, when in doubt, go down. Being able to make that call without being swayed by people's expectations is, I think, what this job demands above all. Trust with clients is something that follows later, from doing that again and again."
+    ],
+    "options": [
+     "Keeping up the stamina and technique to climb",
+     "Reading changes in the weather accurately",
+     "Building trust with clients early on",
+     "Deciding to turn back without being swayed by expectations"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「その判断を、人の期待に流されずにくだせることが、何より問われる仕事だと思っています。」\n推理：「何より問われる」＝最重要。「その判断」指前面的「迷ったら下りる」，也就是折返的决断。体力、技术、看天气用「もちろん」「当たり前」带过，是前提而不是重点；「ただ」之后才是她的主张。",
+   "en": "Evidence: 「その判断を、人の期待に流されずにくだせることが、何より問われる仕事だと思っています。」\nReasoning: 「何より問われる」 means 'matters above all'. 「その判断」 points back to 「迷ったら下りる」 — the decision to turn back. Stamina, technique and weather knowledge are waved through with 「もちろん」 and 「当たり前」: prerequisites, not the point; her claim comes after 「ただ」."
+  },
+  "wrong": [
+   {
+    "zh": "她说这是「なければ話になりません」的前提，但事故并非出在技术不足的人身上。",
+    "en": "She calls it a prerequisite, but says accidents aren't caused by those lacking technique."
+   },
+   {
+    "zh": "看天气的知识是「身につけていて当たり前」，不是她最强调的。",
+    "en": "Reading the weather is 「身につけていて当たり前」, not what she stresses most."
+   },
+   {
+    "zh": "信任关系是「あとから付いてくるもの」，不是先去建立的。",
+    "en": "Trust 「あとから付いてくる」; it isn't something to build first."
+   },
+   null
+  ],
+  "traps": [
+   "half-right",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-ck-231",
+  "type": "point",
+  "scene": "会社で、女の人と男の人が、空き家になっている男の人の実家について話しています。",
+  "question": "男の人は、実家をどうすることにしましたか。",
+  "lines": [
+   [
+    "F",
+    "ご実家、空き家のままだって言ってたけど、どうなった？"
+   ],
+   [
+    "M",
+    "やっと方向が決まったよ。最初は売るつもりで不動産屋に見てもらったんだけど、道が狭くて車が入れないから、買い手はまずつかないって言われて。"
+   ],
+   [
+    "F",
+    "じゃあ、貸すとか。"
+   ],
+   [
+    "M",
+    "それも考えた。でも、人に貸せる状態にするには水回りを全部直さなきゃならなくて、家賃で元を取るのに十年以上かかる計算でね。取り壊すにしても、更地にすると税金が跳ね上がるし。"
+   ],
+   [
+    "F",
+    "八方ふさがりじゃない。"
+   ],
+   [
+    "M",
+    "それがね、町が、移住を考えている人に空き家で短い間暮らしてみてもらう事業をやってるんだ。家は今の状態のままでよくて、管理も町がしてくれる。入ってくるお金はわずかだけど、人が出入りすれば家も傷まないし、それに申し込んだよ。"
+   ],
+   [
+    "F",
+    "弟さんは、定年後に住むかもしれないから手をつけるなって言ってたんでしょう。"
+   ],
+   [
+    "M",
+    "これならいつでも元に戻せるからって言ったら、納得してくれた。"
+   ]
+  ],
+  "options": [
+   "移住を考える人に試しに住んでもらう",
+   "水回りを直したうえで人に貸し出す",
+   "建物を取り壊して土地だけにしておく",
+   "弟が住むときまで手をつけずにおく"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "公司里，女人和男人在谈男人那栋空着的老家房子。",
+    "question": "男人决定怎么处理老家的房子？",
+    "lines": [
+     "你说过老家一直空着，后来怎么样了？",
+     "总算定下方向了。一开始打算卖掉，请房产中介看过，可人家说路太窄车进不去，基本不会有人买。",
+     "那就租出去？",
+     "那也考虑过。可是要弄到能租给人的状态，得把厨卫水路全部修一遍，算下来靠房租回本要十年以上。就算拆掉，变成空地税金又会猛涨。",
+     "这不是走投无路了吗。",
+     "可是呢，镇上在搞一个项目，让考虑移居的人在空房子里短期住住看。房子保持现状就行，管理也由镇上负责。进来的钱很少，不过有人进出房子也不容易坏，我就申请了那个。",
+     "你弟弟不是说退休后可能回去住，叫你别动它吗。",
+     "我说这样的话随时都能恢复原样，他就同意了。"
+    ],
+    "options": [
+     "让考虑移居的人试着住住看",
+     "修好厨卫水路后租给别人",
+     "拆掉房子只留下土地",
+     "在弟弟回去住之前原样放着"
+    ]
+   },
+   "en": {
+    "scene": "At the office, a woman and a man are talking about the man's family home, which is standing empty.",
+    "question": "What has the man decided to do with his family home?",
+    "lines": [
+     "You said your family home was still standing empty. What happened with it?",
+     "We've finally settled on a direction. At first I meant to sell and had an estate agent look at it, but the road is too narrow for cars, and he told me there'd be practically no buyers.",
+     "So you'll rent it out, then?",
+     "I thought about that too. But to get it fit to let, all the plumbing would have to be redone, and by my sums it would take over ten years to earn that back in rent. And if we knocked it down, the tax on a vacant lot shoots up.",
+     "You're boxed in on every side.",
+     "Well, it turns out the town runs a scheme where people thinking of moving there try living in an empty house for a short while. The house can stay exactly as it is, and the town manages it. Very little money comes in, but a house with people coming and going doesn't decay, so I've signed up for that.",
+     "Didn't your brother say not to touch it, because he might live there after he retires?",
+     "When I told him this way we can undo it any time, he came round."
+    ],
+    "options": [
+     "Let people considering a move try living in it",
+     "Fix the plumbing and then rent it out",
+     "Demolish the building and keep just the land",
+     "Leave it untouched until his brother lives there"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说镇上有让考虑移居的人「空き家で短い間暮らしてみてもらう事業」，然后说：「それに申し込んだよ。」\n推理：卖——「買い手はまずつかない」；租——修水路要十年以上才回本；拆——税金「跳ね上がる」。最后申请了镇上的试住项目，选项把「短い間暮らしてみてもらう」换成了「試しに住んでもらう」。",
+   "en": "Evidence: He describes the town's scheme for would-be newcomers 「空き家で短い間暮らしてみてもらう事業」 and says 「それに申し込んだよ。」\nReasoning: Selling — 「買い手はまずつかない」; letting — over ten years to recoup the plumbing; demolishing — the tax 「跳ね上がる」. He signed up for the town's trial-stay scheme; the option rephrases 「短い間暮らしてみてもらう」 as 「試しに住んでもらう」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "修水路后靠房租回本要十年以上，他放弃了这个方案。",
+    "en": "Recouping the plumbing through rent would take over ten years, so he dropped that."
+   },
+   {
+    "zh": "变成空地税金会猛涨，所以没有拆。",
+    "en": "The tax jumps on a vacant lot, so he isn't demolishing."
+   },
+   {
+    "zh": "那是弟弟原来的意见，后来弟弟同意了试住项目。",
+    "en": "That was his brother's earlier wish; the brother has agreed to the scheme."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-232",
+  "type": "point",
+  "scene": "ラジオの番組で、文芸評論家の男の人が、新人作家の小説について話しています。",
+  "question": "評論家は、この小説をどう評価していますか。",
+  "lines": [
+   [
+    "M",
+    "今月取り上げるのは、新人作家の長編小説です。発売前から結末の意外さが話題になっていまして、帯にも「最後の一ぎょうで世界が反転する」とあります。"
+   ],
+   [
+    "M",
+    "ただ、正直に申しますと、その仕掛け自体は、推理小説を読み慣れた人なら、半分ほど読んだところで見当がついてしまうでしょう。筋の運びも、中盤はやや間延びしています。"
+   ],
+   [
+    "M",
+    "それでもこの作品を推したいのは、文章の力ゆえです。舞台は漁港の町なんですが、朝のいちばの湿った空気、網を繕う老人の手つき、そういうものが、長い説明ではなく、ごく短い描写で目の前に立ち上がってくる。登場人物も、交わす言葉だけで人柄が伝わります。"
+   ],
+   [
+    "M",
+    "宣伝の文句に引かれて読むと、肩透かしを食うかもしれません。しかし、この書き手が次に何を書くのか、私は楽しみでなりません。"
+   ]
+  ],
+  "options": [
+   "結末は見事だが、文章にはまだ粗さがある",
+   "仕掛けは平凡だが、描写の力は優れている",
+   "筋も文章も、新人とは思えない完成度だ",
+   "宣伝ばかりが目立ち、読む価値に乏しい"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "广播节目里，一位男文艺评论家在谈一位新人作家的小说。",
+    "question": "评论家怎么评价这部小说？",
+    "lines": [
+     "这个月要介绍的是一位新人作家的长篇小说。出版前，结局的出人意料就成了话题，腰封上也写着“最后一行让世界反转”。",
+     "不过，老实说，那个机关本身，读惯推理小说的人大概读到一半左右就能猜到。情节的推进，中段也略显拖沓。",
+     "即便如此我还是想推荐这部作品，是因为它文字的力量。故事发生在一个渔港小镇，早晨市场潮湿的空气、老人补渔网的手势，这些东西不是靠长长的说明，而是用极短的描写就浮现在眼前。登场人物也是，光凭交谈的话语就能传达出为人。",
+     "被宣传语吸引来读的话，也许会觉得扑了个空。但是，这位作者下一部会写什么，我期待得不得了。"
+    ],
+    "options": [
+     "结局很精彩，但文字还比较粗糙",
+     "机关很平常，但描写的功力很出色",
+     "情节和文字都有不像新人的完成度",
+     "只有宣传显眼，没什么阅读价值"
+    ]
+   },
+   "en": {
+    "scene": "On a radio programme, a male literary critic is talking about a novel by a new writer.",
+    "question": "How does the critic rate this novel?",
+    "lines": [
+     "This month's book is a full-length novel by a new writer. The surprise of its ending was being talked about even before publication, and the wrapper says, 'In the last line, the world turns upside down.'",
+     "To be frank, though, anyone used to reading mysteries will probably see that device coming about halfway through. The plot also drags somewhat in the middle.",
+     "The reason I still want to recommend the book is the power of its prose. It is set in a fishing-port town, and the damp air of the morning market, the hands of an old man mending a net — such things rise before your eyes not through long explanation but in the briefest description. The characters, too, reveal who they are through nothing but the words they exchange.",
+     "If you pick it up because of the advertising, you may feel let down. But I can hardly wait to see what this writer does next."
+    ],
+    "options": [
+     "The ending is superb, but the prose is still rough",
+     "The device is ordinary, but the descriptive power is outstanding",
+     "Both plot and prose are remarkably polished for a newcomer",
+     "It is all advertising and hardly worth reading"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「その仕掛け自体は……半分ほど読んだところで見当がついてしまうでしょう。」「それでもこの作品を推したいのは、文章の力ゆえです。」\n推理：对结局的机关和情节是负面评价（猜得到、中段拖沓），对文字和描写是正面评价（短短的描写就让景象浮现）。所以是“机关平常，描写出色”。",
+   "en": "Evidence: 「その仕掛け自体は……半分ほど読んだところで見当がついてしまうでしょう。」 and 「それでもこの作品を推したいのは、文章の力ゆえです。」\nReasoning: He is negative about the twist and the plot (guessable, slow in the middle) and positive about the prose and description (a scene conjured in a few words). So: ordinary device, outstanding description."
+  },
+  "wrong": [
+   {
+    "zh": "正好说反了：他批评的是结局的机关，称赞的是文字。",
+    "en": "The reverse: he criticises the twist and praises the prose."
+   },
+   null,
+   {
+    "zh": "他说情节中段「やや間延びしています」，并非都好。",
+    "en": "He says the plot 「やや間延びしています」 in the middle, so not everything is polished."
+   },
+   {
+    "zh": "他说「この作品を推したい」，还期待作者的下一部；「肩透かしを食うかもしれません」只是对冲着宣传语来读的人说的。",
+    "en": "He says 「この作品を推したい」 and looks forward to the next book; 「肩透かしを食うかもしれません」 is only for readers drawn by the advertising."
+   }
+  ],
+  "traps": [
+   "attitude-combo",
+   "half-right",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-233",
+  "type": "point",
+  "scene": "銀行で、融資の担当の女の人と、旅館を経営している男の人が話しています。",
+  "question": "女の人は、融資の審査に進むには何が必要だと言っていますか。",
+  "lines": [
+   [
+    "M",
+    "先日お願いした、客室の改装の融資の件ですが。"
+   ],
+   [
+    "F",
+    "はい。審査の部署とも話しまして、前向きに検討できそうです。売り上げがここ二年落ち込んでいる点は気にしておりましたが、周辺の旅館も同様ですので、それ自体は問題にしないということになりました。"
+   ],
+   [
+    "M",
+    "ありがたい。担保は、前にも申し上げたとおり、土地と建物で。"
+   ],
+   [
+    "F",
+    "担保の評価額も十分です。ただ、一点だけ。改装のあと、どのくらいのお客様が見込めるのかという部分が、今の資料ですと「増加が期待できる」とあるだけでして。"
+   ],
+   [
+    "M",
+    "根拠を示せ、ということですか。"
+   ],
+   [
+    "F",
+    "ええ。月ごとの客数と単価の見通しを、裏づけと一緒に出していただければ、審査に回します。"
+   ],
+   [
+    "M",
+    "保証人は、息子を立てるつもりでいましたが。"
+   ],
+   [
+    "F",
+    "今回の額でしたら、保証人は立てていただかなくて結構です。"
+   ]
+  ],
+  "options": [
+   "改装後の客数の見通しを数字で示すこと",
+   "売り上げを二年前の水準まで戻すこと",
+   "担保にする土地や建物を追加すること",
+   "経営者の息子を保証人に立てること"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "银行里，负责贷款的女人和经营旅馆的男人在谈话。",
+    "question": "女人说要进入贷款审查，需要什么？",
+    "lines": [
+     "前几天拜托的客房装修贷款的事……",
+     "是的。我和审查部门也谈过了，看来可以积极考虑。营业额这两年下滑这一点我们原来有些在意，不过周边的旅馆也一样，所以决定这一点本身不算问题。",
+     "太感谢了。担保就像之前说的，用土地和建筑物。",
+     "担保的评估额也够了。只是有一点。装修以后预计能有多少客人，这部分在现在的资料里只写着“可望增加”。",
+     "意思是要拿出依据吗？",
+     "是的。如果您能把每个月的客人数和客单价的预测连同依据一起提交，我就送去审查。",
+     "保证人我本来打算让儿子来当。",
+     "这次的金额，不需要保证人。"
+    ],
+    "options": [
+     "用数字说明装修后客人数的预测",
+     "把营业额恢复到两年前的水平",
+     "追加用作担保的土地或建筑物",
+     "让经营者的儿子当保证人"
+    ]
+   },
+   "en": {
+    "scene": "At a bank, a female loan officer and a man who runs an inn are talking.",
+    "question": "What does the woman say is needed for the loan to go forward to screening?",
+    "lines": [
+     "About the loan I asked for the other day, to renovate the guest rooms.",
+     "Yes. I've spoken with the screening department, and it looks as if we can consider it favourably. We were concerned that your sales have been down these two years, but the same is true of the inns around you, so we've agreed not to treat that in itself as a problem.",
+     "I'm grateful. For collateral, as I said before, the land and the building.",
+     "The valuation of the collateral is sufficient as well. Just one thing. On how many guests you can expect after the renovation, your present papers say only that 'an increase can be expected'.",
+     "You mean I should show the grounds for it?",
+     "Yes. If you could give us month-by-month projections of guest numbers and spending per guest, with supporting evidence, I'll pass it on for screening.",
+     "I was planning to put my son forward as guarantor.",
+     "For this amount, we don't need a guarantor."
+    ],
+    "options": [
+     "Showing in figures the expected guest numbers after the renovation",
+     "Bringing sales back to the level of two years ago",
+     "Adding more land or buildings as collateral",
+     "Naming the owner's son as guarantor"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「月ごとの客数と単価の見通しを、裏づけと一緒に出していただければ、審査に回します。」\n推理：「〜ていただければ、審査に回します」就是条件。现在的资料只写「増加が期待できる」，缺的是带依据的具体数字。营业额下滑「問題にしない」，担保「十分です」，保证人「立てていただかなくて結構です」。",
+   "en": "Evidence: She says 「月ごとの客数と単価の見通しを、裏づけと一緒に出していただければ、審査に回します。」\nReasoning: 「〜ていただければ、審査に回します」 states the condition. The papers say only 「増加が期待できる」; what's missing is concrete, supported figures. The fall in sales will not be treated as a problem, the collateral is 「十分です」, and a guarantor is not needed."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "营业额下滑和周边旅馆一样，「それ自体は問題にしない」。",
+    "en": "The drop in sales matches nearby inns, so 「それ自体は問題にしない」."
+   },
+   {
+    "zh": "女的说「担保の評価額も十分です」。",
+    "en": "She says 「担保の評価額も十分です」."
+   },
+   {
+    "zh": "这次的金额「保証人は立てていただかなくて結構です」。",
+    "en": "For this amount, 「保証人は立てていただかなくて結構です」."
+   }
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n1-ck-234",
+  "type": "point",
+  "scene": "農業の賞の授賞式で、賞を受けた男の人が話しています。",
+  "question": "男の人が、農薬に頼らない米作りを始めたのはどうしてですか。",
+  "lines": [
+   [
+    "M",
+    "このたびは、このような賞をいただき、ありがとうございます。農薬に頼らない米作りを始めて、十五年になります。"
+   ],
+   [
+    "M",
+    "よく、環境のためですかとか、高く売れるからですかと聞かれます。結果としてそうなった面はありますが、始めた頃は、そんな立派な考えはありませんでした。"
+   ],
+   [
+    "M",
+    "きっかけは、田んぼの脇の水路です。私が子どもの頃は、メダカやドジョウがいくらでもいて、日が暮れるまで遊んだものです。それが、自分の子どもを連れていったら、何もいない。この子は、私の知っている田んぼを知らずに育つのかと思うと、たまらなくなりましてね。"
+   ],
+   [
+    "M",
+    "最初の数年は収穫が三割も減り、父には、道楽でやるなと叱られました。今、孫が同じ水路で網を振り回しているのを見ると、あのとき踏み切ってよかったと、つくづく思います。"
+   ]
+  ],
+  "options": [
+   "環境を守る農業を世の中に広めたかったから",
+   "米をより高い値段で売りたかったから",
+   "父に栽培の方法を改めるように言われたから",
+   "生き物のいる田んぼを子に残したかったから"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "农业奖的颁奖典礼上，获奖的男人在讲话。",
+    "question": "男人为什么开始了不依赖农药的水稻种植？",
+    "lines": [
+     "这次能获得这样的奖，非常感谢。我开始不依赖农药种稻，已经十五年了。",
+     "常有人问我，是为了环境吗，是因为能卖高价吗。从结果上看确实有这样的一面，但刚开始的时候，我并没有那么了不起的想法。",
+     "起因是稻田边的水渠。我小时候，那里青鳉、泥鳅多得是，常常玩到天黑。可是带自己的孩子去一看，什么都没有。一想到这孩子要在不知道我所熟悉的稻田的情况下长大，我就受不了了。",
+     "最初几年，收成减了足足三成，父亲骂我别拿种田当消遣。现在看到孙子在同一条水渠里挥着网兜，我深深觉得，那时候下决心真是太好了。"
+    ],
+    "options": [
+     "因为想推广保护环境的农业",
+     "因为想把米卖得更贵",
+     "因为父亲叫他改变种植方法",
+     "因为想给孩子留下有生物的稻田"
+    ]
+   },
+   "en": {
+    "scene": "At the award ceremony for a farming prize, the man who won it is speaking.",
+    "question": "Why did the man start growing rice without relying on pesticides?",
+    "lines": [
+     "Thank you very much for this award. It is fifteen years since I began growing rice without relying on pesticides.",
+     "People often ask whether it was for the environment, or because the rice sells for more. In the end there has been something of that, but when I started I had no such fine ideas.",
+     "What set me off was the ditch beside the paddy. When I was a boy it was full of killifish and loaches, and I would play there till dark. Then I took my own child there, and there was nothing. The thought that this child would grow up never knowing the paddy I had known was more than I could bear.",
+     "For the first few years the harvest fell by as much as thirty per cent, and my father scolded me for farming as a hobby. Now, when I see my grandchild swinging a net in that same ditch, I feel deeply glad I took the plunge."
+    ],
+    "options": [
+     "He wanted to spread environmentally friendly farming",
+     "He wanted to sell his rice at a higher price",
+     "His father told him to change how he farmed",
+     "He wanted to leave his child a paddy with living things in it"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：「きっかけは、田んぼの脇の水路です。」「この子は、私の知っている田んぼを知らずに育つのかと思うと、たまらなくなりましてね。」\n推理：小时候水渠里有很多鱼，带孩子去时却什么都没有。他不忍心孩子不知道那样的稻田，才开始不用农药——选项把这份心情概括成“想给孩子留下有生物的稻田”。环境、高价是别人的猜测，他说开始时「そんな立派な考えはありませんでした」。",
+   "en": "Evidence: 「きっかけは、田んぼの脇の水路です。」 and 「この子は、私の知っている田んぼを知らずに育つのかと思うと、たまらなくなりましてね。」\nReasoning: The ditch teemed with fish in his boyhood, but was empty when he took his child. He couldn't bear his child not knowing such a paddy — which the option sums up as wanting to leave the child a paddy with living things. The environment and higher prices are other people's guesses; at the start, he says, 「そんな立派な考えはありませんでした」."
+  },
+  "wrong": [
+   {
+    "zh": "这是别人的猜测，他说开始时「そんな立派な考えはありませんでした」。",
+    "en": "That is what others guess; at the start he had 「そんな立派な考え」 not at all."
+   },
+   {
+    "zh": "卖高价只是「結果としてそうなった面」，不是开始的理由。",
+    "en": "Higher prices are only 「結果としてそうなった面」, not why he began."
+   },
+   {
+    "zh": "父亲反而骂他「道楽でやるな」，是反对的。",
+    "en": "His father scolded him — 「道楽でやるな」 — and was against it."
+   },
+   null
+  ],
+  "traps": [
+   "denied-guess",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-ck-235",
+  "type": "point",
+  "scene": "鉄道会社で、男の人と上司の女の人が、駅に試しに設置した乗り換えの案内表示について話しています。",
+  "question": "女の人は、案内表示の何が最も問題だと言っていますか。",
+  "lines": [
+   [
+    "M",
+    "乗り換え案内の新しい表示、一週間試してみましたが、いかがでしたか。"
+   ],
+   [
+    "F",
+    "色づかいは良くなったと思う。路線ごとの色がはっきりして、遠くからでも見分けられるし。"
+   ],
+   [
+    "M",
+    "文字はどうでしょう。以前より小さくなったという声もありましたが。"
+   ],
+   [
+    "F",
+    "確かに少し小さいけど、外国語を三つ併記するんだから、ある程度はやむを得ないわね。それより、現場に立ってみて気になったのは、表示の付いている位置。階段を上がり切った真正面にあるでしょう。"
+   ],
+   [
+    "M",
+    "はい、いちばん目につく所に、と考えまして。"
+   ],
+   [
+    "F",
+    "だから、みんなそこで立ち止まって見上げるのよ。後ろから人が次々に上がってくるのに。朝の混雑のときは、ぶつかりそうになっている人を何人も見たわ。"
+   ],
+   [
+    "M",
+    "なるほど……。載せている情報が多すぎるという指摘もありましたが。"
+   ],
+   [
+    "F",
+    "それは立ち止まる時間を長くしている一因ではあるけど、根っこは場所よ。数歩先の、流れを妨げない所に移せない？"
+   ]
+  ],
+  "options": [
+   "文字が以前より小さくなったこと",
+   "人の流れが滞る場所に付いていること",
+   "載せている情報の量が多すぎること",
+   "路線ごとの色が見分けにくいこと"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "铁路公司里，男人和女上司在谈车站里试装的换乘指示牌。",
+    "question": "女人说指示牌最大的问题是什么？",
+    "lines": [
+     "新的换乘指示牌试用了一个星期，您觉得怎么样？",
+     "我觉得配色变好了。每条线路的颜色很分明，从远处也能分辨。",
+     "文字怎么样？也有人说比以前小了。",
+     "确实小了一点，不过要并排写三种外语，某种程度上也是不得已。比起那个，我到现场站了站，在意的是指示牌装的位置。就在上完楼梯的正对面吧。",
+     "是的，我们考虑的是装在最显眼的地方。",
+     "所以大家都在那儿停下来抬头看啊。后面明明不断有人上来。早上拥挤的时候，我看到好几个人差点撞上。",
+     "原来如此……。也有人指出登载的信息太多了。",
+     "那的确是让人停留时间变长的一个原因，但根子在位置。不能移到往前几步、不妨碍人流的地方吗？"
+    ],
+    "options": [
+     "文字比以前小了",
+     "装在会让人流停滞的地方",
+     "登载的信息量太多",
+     "各线路的颜色不容易分辨"
+    ]
+   },
+   "en": {
+    "scene": "At a railway company, a man and his female boss are talking about transfer signs installed in a station on a trial basis.",
+    "question": "What does the woman say is the biggest problem with the signs?",
+    "lines": [
+     "We've tried the new transfer signs for a week. What did you think?",
+     "I think the colours are better. Each line's colour is distinct, and you can tell them apart even from a distance.",
+     "How about the lettering? Some people said it's smaller than before.",
+     "It is a little small, but with three foreign languages alongside, that can't be helped up to a point. What struck me more when I stood there is where the sign is fixed. It's straight ahead at the very top of the stairs, isn't it?",
+     "Yes — we wanted it where people would see it first.",
+     "Which is why everyone stops right there and looks up, with people coming up behind them one after another. In the morning rush I saw several people nearly collide.",
+     "I see… There was also the comment that it carries too much information.",
+     "That's one reason people stand there longer, but the root of it is the place. Can't it be moved a few steps on, where it won't block the flow?"
+    ],
+    "options": [
+     "The lettering is smaller than before",
+     "They are fixed where the flow of people gets blocked",
+     "They carry too much information",
+     "The colours of the lines are hard to tell apart"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「それより、現場に立ってみて気になったのは、表示の付いている位置。」最后说：「根っこは場所よ。」\n推理：指示牌在楼梯尽头的正对面，大家停下来抬头看，后面的人不断上来，差点相撞——也就是装在了会堵住人流的地方。字小「やむを得ない」；信息多只是「一因」；配色是她称赞的地方。",
+   "en": "Evidence: She says 「それより、現場に立ってみて気になったのは、表示の付いている位置。」 and finally 「根っこは場所よ。」\nReasoning: The sign faces the top of the stairs, so people stop and look up while others keep coming up behind and nearly collide — it sits where it blocks the flow. Small lettering 「やむを得ない」; too much information is only 「一因」; the colours are what she praises."
+  },
+  "wrong": [
+   {
+    "zh": "她说并排三种外语，字小「ある程度はやむを得ない」。",
+    "en": "With three languages, small lettering is 「ある程度はやむを得ない」."
+   },
+   null,
+   {
+    "zh": "信息多只是「一因」，她说「根っこは場所よ」。",
+    "en": "Too much information is only 「一因」; she says 「根っこは場所よ」."
+   },
+   {
+    "zh": "正相反，她说颜色分明，从远处也能分辨。",
+    "en": "The opposite: she says the colours are distinct even from afar."
+   }
+  ],
+  "traps": [
+   "half-right",
+   "mentioned-not-asked",
+   "contradiction"
+  ]
+ }
+]

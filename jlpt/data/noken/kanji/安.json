@@ -1,0 +1,50 @@
+{
+  "character": "安",
+  "level": "n5",
+  "lesson": 8,
+  "meanings": {
+    "es": ["barato", "tranquilo", "seguro"],
+    "en": ["cheap", "quiet, calm", "safe"]
+  },
+  "onyomi": ["アン"],
+  "kunyomi": ["やす.い"],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "安[やす]い",
+      "meaning": {
+        "es": "barato",
+        "en": "cheap"
+      }
+    },
+    {
+      "word": "安心[あんしん]",
+      "meaning": {
+        "es": "tranquilidad",
+        "en": "peace of mind"
+      }
+    },
+    {
+      "word": "安全[あんぜん]",
+      "meaning": {
+        "es": "seguridad",
+        "en": "safety"
+      }
+    },
+    {
+      "word": "安定[あんてい]",
+      "meaning": {
+        "es": "estabilidad",
+        "en": "stability"
+      }
+    },
+    {
+      "word": "安易[あんい]",
+      "meaning": {
+        "es": "fácil, sencillo",
+        "en": "easy, simple"
+      }
+    }
+  ],
+  "similar": ["女"]
+}

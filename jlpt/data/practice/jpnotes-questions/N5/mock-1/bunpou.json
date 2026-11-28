@@ -1,0 +1,548 @@
+[
+  {
+    "id": "n5-m1-101",
+    "type": "bunpou",
+    "refs": [
+      "lesson02#3"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは 毎日 電車（　） 会社へ 行きます。",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "が"
+    ],
+    "answer": 0,
+    "full": "わたしは 毎日 電車で 会社へ 行きます。",
+    "kj": "私は毎日電車で会社へ行きます。",
+    "tr": {
+      "zh": "我每天坐电车去公司。",
+      "en": "I go to work by train every day."
+    },
+    "why": {
+      "zh": "线索：空格前是交通工具「電車」，后面是「会社へ 行きます」，说的是怎么去公司。\n规则：表示手段、方式（坐什么、用什么）用「で」：「電車で 行く」「バスで 行く」。",
+      "en": "Clue: Before the blank is a vehicle, 「電車」, and after it 「会社へ 行きます」 — how you get to work.\nRule: The means or method (by what, with what) takes 「で」: 「電車で 行く」, 「バスで 行く」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「電車に」要和「乗ります」搭配（坐上电车），不能直接接「行きます」表示手段。",
+        "en": "「電車に」 goes with 「乗ります」 (get on the train); it can't mark the means of 「行きます」."
+      },
+      {
+        "zh": "「を」表示宾语或经过的地方，「電車を 行きます」不成立。",
+        "en": "「を」 marks an object or a route; 「電車を 行きます」 doesn't work."
+      },
+      {
+        "zh": "「が」会让电车变成主语（电车去公司），和句首的「わたしは」冲突。",
+        "en": "「が」 would make the train the subject (the train goes to work), clashing with 「わたしは」."
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-102",
+    "rev": 3,
+    "type": "bunpou",
+    "refs": [
+      "lesson16#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「さっき、へやに だれか いましたか。」\nB「いいえ、だれ（　） いませんでした。わたしは ずっと にわに いました。」",
+    "options": [
+      "も",
+      "に",
+      "でも",
+      "が"
+    ],
+    "answer": 0,
+    "full": "A「さっき、へやに だれか いましたか。」 B「いいえ、だれも いませんでした。わたしは ずっと にわに いました。」",
+    "kj": "A「さっき、部屋にだれかいましたか。」\nB「いいえ、だれもいませんでした。私はずっと庭にいました。」",
+    "tr": {
+      "zh": "A：刚才房间里有人吗？ B：没有，谁也不在。我一直在院子里。",
+      "en": "A: Was anyone in the room just now? B: No, nobody was there. I was in the garden the whole time."
+    },
+    "why": {
+      "zh": "线索：A 问「だれか いましたか」，B 回答「いいえ」，动词是否定的「いませんでした」。\n规则：疑问词＋「も」＋否定＝全部否定：「だれも いない」（谁也不在）。问“有没有人”用「だれか」，回答“没有人”换成「だれも」。",
+      "en": "Clue: A asks 「だれか いましたか」, and B answers 「いいえ」 with the negative verb 「いませんでした」.\nRule: Question word ＋ 「も」 ＋ negative = none at all: 「だれも いない」 (nobody is there). \"Did anyone …?\" uses 「だれか」; the answer \"nobody\" switches to 「だれも」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「だれに いませんでした」不成立：在那里的人是主语，不用「に」标。",
+        "en": "「だれに いませんでした」 isn't Japanese: the person who is there is the subject, not marked with 「に」."
+      },
+      {
+        "zh": "「だれでも」是“谁都（可以）”，和后面的否定「いませんでした」矛盾。",
+        "en": "「だれでも」 means \"anyone at all\" — it contradicts the negative 「いませんでした」."
+      },
+      {
+        "zh": "「だれが」是在问“谁”，句末要用「か」提问；B 是在回答，不是提问。",
+        "en": "「だれが」 asks \"who\" and needs 「か」 at the end; B is answering, not asking."
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-103",
+    "type": "bunpou",
+    "refs": [
+      "lesson07#2"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは 子どもの とき、一回 馬に（　）。少し こわかったですが、たのしかったです。",
+    "options": [
+      "乗った ことが あります",
+      "乗る ことが できます",
+      "乗った ほうが いいです",
+      "乗る つもりです"
+    ],
+    "answer": 0,
+    "full": "わたしは 子どもの とき、一回 馬に 乗った ことが あります。少し こわかったですが、たのしかったです。",
+    "kj": "私は子どものとき、一回馬に乗ったことがあります。少し怖かったですが、楽しかったです。",
+    "tr": {
+      "zh": "我小时候骑过一次马。虽然有点害怕，但是很开心。",
+      "en": "I rode a horse once when I was a child. It was a little scary, but fun."
+    },
+    "why": {
+      "zh": "线索：「子どもの とき」「一回」，后面用过去式「こわかったです」「たのしかったです」回忆当时的感受。\n规则：说以前做过某事的经历，用「た形＋ことが あります」：「乗った ことが あります」（骑过）。",
+      "en": "Clue: 「子どもの とき」 and 「一回」 (once), then past-tense feelings, 「こわかったです」「たのしかったです」, recalling that time.\nRule: A past experience is た-form ＋ 「ことが あります」: 「乗った ことが あります」 (have ridden)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「乗る ことが できます」是“会骑”，讲现在的能力，和「子どもの とき」「一回」以及后面回忆当时的感受接不上。",
+        "en": "「乗る ことが できます」 is present ability; it doesn't fit 「子どもの とき」, 「一回」 or the memory that follows."
+      },
+      {
+        "zh": "「乗った ほうが いいです」是建议，后面讲的是自己小时候的经历，对不上。",
+        "en": "「乗った ほうが いいです」 is advice, but what follows is the writer's own childhood experience."
+      },
+      {
+        "zh": "「つもりです」是打算，还没做；后句「こわかったです」「たのしかったです」说明已经骑过了。",
+        "en": "「つもりです」 is a plan not yet carried out, but 「こわかったです」「たのしかったです」 show it already happened."
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-104",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson08#3"
+    ],
+    "difficulty": 1,
+    "stem": "A「コーヒーと こうちゃと、（　）が いいですか。」\nB「こうちゃを おねがいします。」",
+    "options": [
+      "どちら",
+      "どれ",
+      "だれ",
+      "どこ"
+    ],
+    "answer": 0,
+    "full": "A「コーヒーと こうちゃと、どちらが いいですか。」 B「こうちゃを おねがいします。」",
+    "kj": "A「コーヒーと紅茶と、どちらがいいですか。」\nB「紅茶をお願いします。」",
+    "tr": {
+      "zh": "A：咖啡和红茶，你要哪个？ B：请给我红茶。",
+      "en": "A: Coffee or tea — which would you like? B: Tea, please."
+    },
+    "why": {
+      "zh": "线索：A 列出两样东西「コーヒーと こうちゃと」，问要哪一个。\n规则：两样东西里选一样，用「AとBと、どちらが〜ですか」；三样以上才用「どれ」。",
+      "en": "Clue: A names two things, 「コーヒーと こうちゃと」, and asks which one.\nRule: Choosing one of two is 「A と B と、どちらが〜ですか」; 「どれ」 is for three or more."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「どれ」用于三个以上的东西里选，这里只有咖啡和红茶两样。",
+        "en": "「どれ」 is for choosing among three or more; here there are only two."
+      },
+      {
+        "zh": "「だれ」问的是人，咖啡和红茶不是人。",
+        "en": "「だれ」 asks about a person; coffee and tea aren't people."
+      },
+      {
+        "zh": "「どこ」问的是地点，这里是在两种饮料里选。",
+        "en": "「どこ」 asks about a place; this is a choice between two drinks."
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-105",
+    "type": "bunpou",
+    "refs": [
+      "lesson10#1"
+    ],
+    "difficulty": 2,
+    "stem": "あした 雨が（　）、サッカーは しないで、うちで ゲームを しましょう。",
+    "options": [
+      "ふったら",
+      "ふっても",
+      "ふったり",
+      "ふるのに"
+    ],
+    "okj": [
+      "降ったら",
+      "降っても",
+      "降ったり",
+      "降るのに"
+    ],
+    "answer": 0,
+    "full": "あした 雨が ふったら、サッカーは しないで、うちで ゲームを しましょう。",
+    "kj": "明日雨が降ったら、サッカーはしないで、うちでゲームをしましょう。",
+    "tr": {
+      "zh": "明天要是下雨，就不踢足球了，在家玩游戏吧。",
+      "en": "If it rains tomorrow, let's not play soccer and play games at home instead."
+    },
+    "why": {
+      "zh": "线索：「あした」的雨还没下，句尾是提议「しましょう」。\n规则：“如果……就……”用「た形＋ら」：「ふったら」。「たら」后面可以接提议、请求（「〜ましょう」「〜て ください」）。",
+      "en": "Clue: Tomorrow's rain hasn't happened yet, and the sentence ends with a suggestion, 「しましょう」.\nRule: \"If ~, then ~\" is た-form ＋ 「ら」: 「ふったら」. A suggestion or request (「〜ましょう」, 「〜て ください」) can follow 「たら」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ふっても」是“即使下雨也……”，后面应该是照样做，而这里是因为下雨才不踢球。",
+        "en": "「ふっても」 (even if it rains) should be followed by doing something anyway; here the rain is the reason to cancel."
+      },
+      {
+        "zh": "「ふったり」是列举动作的说法，要用「する」收尾（「〜たり する」），本身不表示“如果”。",
+        "en": "「〜たり」 lists actions and ends in 「する」; it can't set up a condition."
+      },
+      {
+        "zh": "「のに」表示“明明……却……”，用于已经发生的事实，不能用于明天的假设。",
+        "en": "「のに」 (even though) is for facts and complaints, not for a hypothetical tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-106",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson16#4"
+    ],
+    "difficulty": 1,
+    "stem": "兄は いつも 歌を（　） おふろに 入ります。だから おふろから 大きな 声が 聞こえます。",
+    "options": [
+      "歌いながら",
+      "歌ってから",
+      "歌う まえに",
+      "歌ったり"
+    ],
+    "answer": 0,
+    "full": "兄は いつも 歌を 歌いながら おふろに 入ります。だから おふろから 大きな 声が 聞こえます。",
+    "kj": "兄はいつも歌を歌いながらお風呂に入ります。だからお風呂から大きな声が聞こえます。",
+    "tr": {
+      "zh": "哥哥总是一边唱歌一边泡澡，所以浴室里会传出很大的声音。",
+      "en": "My older brother always sings while he takes a bath, so you can hear a loud voice from the bathroom."
+    },
+    "why": {
+      "zh": "线索：后一句说浴室里传出很大的声音，可见唱歌和洗澡是同时做的。\n规则：“一边……一边……”用「ます形去掉ます＋ながら」：「歌います」→「歌いながら」。主要的动作放在后面（「おふろに 入ります」）。",
+      "en": "Clue: The next sentence says a loud voice comes from the bathroom, so the singing and the bath happen at the same time.\nRule: \"While ~\" is the ます-stem ＋ 「ながら」: 「歌います」 → 「歌いながら」. The main action comes after it (「おふろに 入ります」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「歌ってから」是“唱完歌以后再洗澡”，那浴室里就不会传出歌声。",
+        "en": "「歌ってから」 (after singing) — then no voice would come from the bath."
+      },
+      {
+        "zh": "「歌う まえに」是“唱歌之前洗澡”，那浴室里也不会传出歌声。",
+        "en": "「歌う まえに」 (before singing) — then no voice would come from the bath either."
+      },
+      {
+        "zh": "「〜たり」要以「する」结尾（〜たり する），后面不能直接接「おふろに 入ります」。",
+        "en": "「〜たり」 needs 「する」 to close it; it can't run straight into 「おふろに 入ります」."
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-107",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#7"
+    ],
+    "difficulty": 1,
+    "stem": "ごはんを（　）、手を 洗って ください。",
+    "options": [
+      "食べる まえに",
+      "食べた まえに",
+      "食べる あとで",
+      "食べながら"
+    ],
+    "okj": [
+      "食べる 前に",
+      "食べた 前に",
+      "食べる 後で",
+      null
+    ],
+    "answer": 0,
+    "full": "ごはんを 食べる まえに、手を 洗って ください。",
+    "kj": "ご飯を食べる前に、手を洗ってください。",
+    "tr": {
+      "zh": "吃饭之前请洗手。",
+      "en": "Please wash your hands before you eat."
+    },
+    "why": {
+      "zh": "线索：洗手是在吃饭以前做的事，空格后是「手を 洗って ください」。\n规则：“做……之前”是「辞书形（「食べる」「寝る」）＋まえに」；「あとで」前面用た形（「食べた あとで」）。",
+      "en": "Clue: Washing your hands comes before the meal, and 「手を 洗って ください」 follows the blank.\nRule: \"Before doing ~\" is dictionary form (「食べる」, 「寝る」) ＋ 「まえに」; 「あとで」 takes the た-form (「食べた あとで」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まえに」前面用辞书形，不用た形。",
+        "en": "「まえに」 takes the dictionary form, not the た-form."
+      },
+      {
+        "zh": "「あとで」前面要用た形（「食べた あとで」），「食べる あとで」不成立。",
+        "en": "「あとで」 takes the た-form (「食べた あとで」); 「食べる あとで」 is wrong."
+      },
+      {
+        "zh": "「食べながら」是“边吃边洗手”，意思说不通。",
+        "en": "「食べながら」 would mean washing your hands while eating — it makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-108",
+    "type": "bunpou",
+    "refs": [
+      "lesson12#6"
+    ],
+    "difficulty": 2,
+    "stem": "A「たんじょうびに 何が（　）か。」\nB「新しい くつが ほしいです。」",
+    "options": [
+      "ほしいです",
+      "したいです",
+      "あります",
+      "ほしがります"
+    ],
+    "okj": [
+      "欲しいです",
+      null,
+      null,
+      "欲しがります"
+    ],
+    "answer": 0,
+    "full": "A「たんじょうびに 何が ほしいですか。」 B「新しい くつが ほしいです。」",
+    "kj": "A「誕生日に何が欲しいですか。」\nB「新しい靴が欲しいです。」",
+    "tr": {
+      "zh": "A：生日想要什么？ B：想要一双新鞋。",
+      "en": "A: What do you want for your birthday? B: I want new shoes."
+    },
+    "why": {
+      "zh": "线索：B 回答「新しい くつが ほしいです」，说的是想要的东西；A 的问句里是「何が」。\n规则：想要某样东西是「名词＋が ほしい」，问对方就说「何が ほしいですか」。说第三人称想要才用「ほしがる」。",
+      "en": "Clue: B answers 「新しい くつが ほしいです」, a thing B wants, and A's question has 「何が」.\nRule: Wanting a thing is noun ＋ 「が ほしい」; asking the listener is 「何が ほしいですか」. 「ほしがる」 is for saying a third person wants something."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「したいです」问的是“想做什么”，B 回答的是想要的东西，对不上。",
+        "en": "「したいです」 asks what B wants to do, but B names a thing."
+      },
+      {
+        "zh": "「何が ありますか」是问“有什么”，B 回答的是想要什么，对不上。",
+        "en": "「何が ありますか」 asks what there is; B answers what he wants."
+      },
+      {
+        "zh": "「ほしがります」用于第三人称（“他想要”），而且要用「を」，不能当面问对方。",
+        "en": "「ほしがります」 is for a third person and takes 「を」; you don't ask the listener with it."
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-109",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson05#2"
+    ],
+    "difficulty": 1,
+    "stem": "この 本は としょかんの 本です。本に 字を（　）。",
+    "options": [
+      "書かないで ください",
+      "書いて ください",
+      "書いても いいです",
+      "書きましょう"
+    ],
+    "answer": 0,
+    "full": "この 本は としょかんの 本です。本に 字を 書かないで ください。",
+    "kj": "この本は図書館の本です。本に字を書かないでください。",
+    "tr": {
+      "zh": "这本书是图书馆的书。请不要在书上写字。",
+      "en": "This book belongs to the library. Please don't write in it."
+    },
+    "why": {
+      "zh": "线索：前一句「としょかんの 本です」：图书馆的书是大家用的，不该在上面写字。\n规则：请对方不要做某事，用「ない形＋で ください」：「書かない」→「書かないで ください」。",
+      "en": "Clue: The first sentence, 「としょかんの 本です」: a library book is shared, so you shouldn't write in it.\nRule: Asking someone not to do something is ない-form ＋ 「で ください」: 「書かない」 → 「書かないで ください」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「書いて ください」是请对方写，图书馆的书不能写字。",
+        "en": "「書いて ください」 asks them to write — not in a library book."
+      },
+      {
+        "zh": "「書いても いいです」是允许写，和“这是图书馆的书”矛盾。",
+        "en": "「書いても いいです」 allows writing, which a library book doesn't."
+      },
+      {
+        "zh": "「書きましょう」是“一起写吧”，图书馆的书不能写字。",
+        "en": "「書きましょう」 is \"let's write\" — not in a library book."
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-110",
+    "type": "narabe",
+    "refs": [
+      "lesson05#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「田中さんは どの 人ですか。」\nB「あそこで [_] [_] [★] [_] よ。」",
+    "options": [
+      "いる",
+      "コーヒーを",
+      "人です",
+      "飲んで"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "A「田中さんは どの 人ですか。」 B「あそこで コーヒーを 飲んで いる 人ですよ。」",
+    "kj": "A「田中さんはどの人ですか。」\nB「あそこでコーヒーを飲んでいる人ですよ。」",
+    "tr": {
+      "zh": "A：田中先生是哪一位？ B：就是在那边喝咖啡的那个人。",
+      "en": "A: Which one is Mr. Tanaka? B: The person drinking coffee over there."
+    },
+    "why": {
+      "zh": "线索：A 问「どの 人ですか」，B 用修饰「人」的「〜て いる 人です」（正在……的人）来回答。\n怎么排：「飲んで＋いる」先连成「飲んで いる」（正在喝）；宾语「コーヒーを」放在「飲んで」前面；这一整段修饰「人です」，放在最后。顺序：コーヒーを → 飲んで → いる → 人です，★ 是「いる」。\n容易错：把「人です」放在「いる」前面。修饰的话在名词前面：「飲んで いる 人」。",
+      "en": "Clue: A asks 「どの 人ですか」, and B answers with 「〜て いる 人です」 (the person who is ~ing), describing 「人」.\nOrder: 「飲んで」 ＋ 「いる」 join first as 「飲んで いる」 (is drinking); the object 「コーヒーを」 goes before 「飲んで」; the whole phrase describes 「人です」, which comes last: コーヒーを → 飲んで → いる → 人です. The ★ is 「いる」.\nTrap: Putting 「人です」 before 「いる」. The description comes before the noun: 「飲んで いる 人」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-m1-111",
+    "type": "narabe",
+    "refs": [
+      "lesson15#8"
+    ],
+    "difficulty": 2,
+    "stem": "わたしは 車を [_] [_] [★] [_] います。",
+    "options": [
+      "して",
+      "買う",
+      "アルバイトを",
+      "ために"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "わたしは 車を 買う ために アルバイトを して います。",
+    "kj": "私は車を買うためにアルバイトをしています。",
+    "tr": {
+      "zh": "我为了买车在打工。",
+      "en": "I'm working a part-time job to buy a car."
+    },
+    "why": {
+      "zh": "线索：「買う」「ために」能连成「買う ために」（为了买），句尾「います」前面要一个て形「して」。\n怎么排：「車を」后面接「買う ために」，说目的；然后是为此做的事「アルバイトを して」，再接句尾「います」。顺序：買う → ために → アルバイトを → して，★ 是「アルバイトを」。\n容易错：把「アルバイトを」放在「買う」前面。「車を」后面直接接它自己的动词「買う」。",
+      "en": "Clue: 「買う」「ために」 make 「買う ために」 (in order to buy), and the final 「います」 needs the て-form 「して」 before it.\nOrder: 「車を」 is followed by 「買う ために」, the purpose; then what you do for it, 「アルバイトを して」, before 「います」: 買う → ために → アルバイトを → して. The ★ is 「アルバイトを」.\nTrap: Putting 「アルバイトを」 before 「買う」. 「車を」 goes straight into its own verb, 「買う」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-m1-112",
+    "type": "narabe",
+    "refs": [
+      "lesson17#3"
+    ],
+    "difficulty": 2,
+    "stem": "わたしは 朝 早く [_] [★] [_] [_]。",
+    "options": [
+      "が",
+      "苦手です",
+      "起きる",
+      "の"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "わたしは 朝 早く 起きるのが 苦手です。",
+    "kj": "私は朝早く起きるのが苦手です。",
+    "tr": {
+      "zh": "我不擅长早起。",
+      "en": "I'm bad at getting up early."
+    },
+    "why": {
+      "zh": "线索：「の」「が」「苦手です」能连成「〜のが 苦手です」（不擅长做……）。\n怎么排：「の」前面要一个辞书形动词，就是「起きる」，前面的「朝 早く」修饰它；「の」后面接「が」，最后是「苦手です」。顺序：起きる → の → が → 苦手です，★ 是「の」。\n容易错：把「が」直接接在「起きる」后面。动词要先加「の」变成名词，才能接「が」：「起きるのが」。",
+      "en": "Clue: 「の」「が」「苦手です」 make 「〜のが 苦手です」 (bad at doing ~).\nOrder: 「の」 needs a verb in the dictionary form before it — 「起きる」, which 「朝 早く」 describes; 「が」 follows 「の」, and 「苦手です」 ends it: 起きる → の → が → 苦手です. The ★ is 「の」.\nTrap: Attaching 「が」 straight to 「起きる」. The verb first takes 「の」 to become a noun: 「起きるのが」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-m1-113",
+    "rev": 2,
+    "type": "narabe",
+    "refs": [
+      "lesson15#1"
+    ],
+    "difficulty": 2,
+    "stem": "この こうえんでは [_] [_] [★] [_] が できます。",
+    "options": [
+      "のる",
+      "いけの",
+      "こと",
+      "ボートに"
+    ],
+    "okj": [
+      "乗る",
+      "池の",
+      null,
+      null
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "この こうえんでは いけの ボートに のる ことが できます。",
+    "kj": "この公園では池のボートに乗ることができます。",
+    "tr": {
+      "zh": "在这个公园里可以在池塘上划船。",
+      "en": "In this park you can go out on the pond in a boat."
+    },
+    "why": {
+      "zh": "线索：「こと」和句尾「が できます」能连成「辞书形＋ことが できます」（可以……）。\n怎么排：「こと」前面放辞书形「のる」；「のる」前面要「ボートに」（坐的东西用「に」）；「いけの」修饰「ボート」，放在最前。顺序：いけの → ボートに → のる → こと，★ 是「のる」。\n容易错：把「いけの」放在「のる」前面。「名词＋の」后面要接名词：「いけの ボート」。",
+      "en": "Clue: 「こと」 plus the final 「が できます」 make dictionary form ＋ 「ことが できます」 (can ~).\nOrder: 「こと」 takes the dictionary form 「のる」 before it; 「のる」 needs 「ボートに」 before it (what you ride takes 「に」); 「いけの」 describes 「ボート」 and goes first: いけの → ボートに → のる → こと. The ★ is 「のる」.\nTrap: Putting 「いけの」 right before 「のる」. Noun ＋ 「の」 needs a noun after it: 「いけの ボート」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

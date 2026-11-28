@@ -1,0 +1,623 @@
+[
+  {
+    "id": "n3-l49-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#1"
+    ],
+    "difficulty": 1,
+    "stem": "昨日はとても疲れていて、電気を（　）まま寝てしまった。",
+    "options": [
+      "つけた",
+      "つける",
+      "つけて",
+      "つけ"
+    ],
+    "answer": 0,
+    "full": "昨日はとても疲れていて、電気をつけたまま寝てしまった。",
+    "tr": {
+      "zh": "昨天太累了，开着灯就睡着了。",
+      "en": "I was so tired yesterday that I fell asleep with the light on."
+    },
+    "why": {
+      "zh": "线索：空格后是「まま」，句子说灯开着的状态没变，人就睡着了。\n规则：动作做完、结果一直保留着，用た形（「つけた」「開けた」）＋「まま」：「電気をつけたまま」＝灯开着没关。",
+      "en": "Clue: The blank is followed by 「まま」: the light stayed in the same state while the speaker fell asleep.\nRule: When an action is finished and its result stays, use the た-form (「つけた」, 「開けた」) ＋ 「まま」: 「電気をつけたまま」 = with the light left on."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "辞书形接「まま」不能表示“保持开着的状态”。",
+        "en": "The dictionary form before 「まま」 can't express \"left on\"."
+      },
+      {
+        "zh": "て形不能接「まま」。",
+        "en": "The て-form can't come before 「まま」."
+      },
+      {
+        "zh": "ます形词干接的是「っぱなし」，不是「まま」。",
+        "en": "The ます-stem goes with 「っぱなし」, not 「まま」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l49-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#1",
+      "lesson49#3"
+    ],
+    "difficulty": 2,
+    "stem": "日本では、靴を履いた（　）家に上がってはいけない。",
+    "options": [
+      "まま",
+      "とたん",
+      "ついでに",
+      "っぱなしで"
+    ],
+    "answer": 0,
+    "full": "日本では、靴を履いたまま家に上がってはいけない。",
+    "tr": {
+      "zh": "在日本，不能穿着鞋进屋。",
+      "en": "In Japan, you mustn't go into a house with your shoes on."
+    },
+    "why": {
+      "zh": "线索：空格前是た形「履いた」，说的是鞋还穿在脚上就进屋。\n规则：「た形＋まま」表示前一个动作的结果保持着，同时做后面的事：「履いたまま」＝穿着鞋（没脱）。",
+      "en": "Clue: Before the blank is the た-form 「履いた」: going in with the shoes still on.\nRule: た-form ＋ 「まま」 means the result of an action is kept while you do the next thing: 「履いたまま」 = with your shoes still on."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「履いたとたん」是“刚一穿上就（发生了意外）”，后面不能接禁止「てはいけない」。",
+        "en": "「履いたとたん」 means \"the moment you put them on (something happened)\" and can't be followed by a prohibition."
+      },
+      {
+        "zh": "「ついでに」是“顺便”，“顺便穿着鞋进屋”意思不通。",
+        "en": "「ついでに」 means \"while you're at it\"; \"entering the house while you're at it\" makes no sense."
+      },
+      {
+        "zh": "「っぱなし」接ます形词干（履きっぱなし），不接た形。",
+        "en": "「っぱなし」 follows the ます-stem (履きっぱなし), not the た-form."
+      }
+    ]
+  },
+  {
+    "id": "n3-l49-003",
+    "type": "narabe",
+    "refs": [
+      "lesson49#1"
+    ],
+    "difficulty": 2,
+    "stem": "窓を [_] [★] [_] [_] 、部屋に虫がたくさん入っていた。",
+    "options": [
+      "いたら",
+      "開けた",
+      "出かけて",
+      "まま"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "窓を開けたまま出かけていたら、部屋に虫がたくさん入っていた。",
+    "tr": {
+      "zh": "开着窗户出门，结果房间里进了很多虫子。",
+      "en": "I'd gone out leaving the window open, and lots of bugs had got into the room."
+    },
+    "why": {
+      "zh": "线索：前面是「窓を」，选项有「開けた」和「まま」，能组成「開けたまま」（开着窗）。\n怎么排：「窓を開けた」接「まま」，表示窗开着的状态；「出かけて」接「いたら」，组成「出かけていたら」（出门期间），引出“进了虫子”的结果。顺序：開けた → まま → 出かけて → いたら，★ 是「まま」。\n容易错：把「出かけて」放在「まま」前面。「まま」前要的是留下状态的动作「開けた」，出门是在这个状态下做的事。",
+      "en": "Clue: The stem starts 「窓を」, and the pieces include 「開けた」 and 「まま」 — together 「開けたまま」 (with the window open).\nOrder: 「窓を開けた」 joins 「まま」 for the state left behind; 「出かけて」 joins 「いたら」 (while I was out), leading to the bugs getting in: 開けた → まま → 出かけて → いたら. The ★ is 「まま」.\nTrap: Putting 「出かけて」 before 「まま」. 「まま」 needs the action whose result remains, 「開けた」; going out is what happened in that state."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l49-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#2"
+    ],
+    "difficulty": 1,
+    "stem": "子どもは公園で遊んで、服が泥（　）になって帰ってきた。",
+    "options": [
+      "だらけ",
+      "まま",
+      "ずくめ",
+      "気味"
+    ],
+    "answer": 0,
+    "full": "子どもは公園で遊んで、服が泥だらけになって帰ってきた。",
+    "tr": {
+      "zh": "孩子在公园玩，弄得满身是泥回来了。",
+      "en": "The kids played in the park and came home with their clothes covered in mud."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「泥」，后面是「になって」，说衣服玩完后变成到处是泥的样子。\n规则：「名词＋だらけ」表示到处都是某种东西，多为不好的：「泥だらけ」「ほこりだらけ」「傷だらけ」。",
+      "en": "Clue: Before the blank is the noun 「泥」, and after it 「になって」: the clothes ended up covered in mud.\nRule: Noun ＋ 「だらけ」 means something is everywhere, usually something unwanted: 「泥だらけ」, 「ほこりだらけ」, 「傷だらけ」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まま」接名词要加「の」（泥のまま），而且意思是“保持原状”，不合。",
+        "en": "「まま」 needs 「の」 after a noun, and \"remaining as is\" doesn't fit."
+      },
+      {
+        "zh": "「ずくめ」说从头到脚全是同一类东西（「黒ずくめ」「いいことずくめ」），不用来说沾满了泥。",
+        "en": "「ずくめ」 means everything is one kind of thing (「黒ずくめ」 all in black, 「いいことずくめ」 nothing but good things); it isn't used for being covered in mud."
+      },
+      {
+        "zh": "「気味」是“有点……”（「風邪気味」），「泥気味」不说。",
+        "en": "「気味」 means \"a bit…\" (「風邪気味」); 「泥気味」 isn't said."
+      }
+    ]
+  },
+  {
+    "id": "n3-l49-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#2"
+    ],
+    "difficulty": 2,
+    "stem": "この報告書は間違い（　）なので、もう一度書き直してください。",
+    "options": [
+      "だらけ",
+      "まみれ",
+      "ずくめ",
+      "っぱなし"
+    ],
+    "answer": 0,
+    "full": "この報告書は間違いだらけなので、もう一度書き直してください。",
+    "tr": {
+      "zh": "这份报告全是错误，请再重写一遍。",
+      "en": "This report is full of mistakes, so please rewrite it."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「間違い」，后面要求重写，可见报告里错误很多，是负面评价。\n规则：「名词＋だらけ」表示到处都是不好的东西，看得见的（「ほこり」「泥」）和抽象的（「間違い」）都能用。",
+      "en": "Clue: Before the blank is the noun 「間違い」, and the request to rewrite shows the report is full of errors — a negative judgement.\nRule: Noun ＋ 「だらけ」 means full of something unwanted, both visible things (「ほこり」, 「泥」) and abstract ones (「間違い」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まみれ」多指泥、汗、血等沾满表面的东西，一般不说「間違いまみれ」。",
+        "en": "「まみれ」 mostly describes being smeared with mud, sweat or blood; 「間違いまみれ」 isn't the usual phrase."
+      },
+      {
+        "zh": "「ずくめ」多用于固定搭配（黒ずくめ、いいことずくめ），不说「間違いずくめ」。",
+        "en": "「ずくめ」 lives in set phrases (黒ずくめ, いいことずくめ); 「間違いずくめ」 isn't said."
+      },
+      {
+        "zh": "「っぱなし」接动词ます形词干，不接名词。",
+        "en": "「っぱなし」 follows a verb's ます-stem, not a noun."
+      }
+    ]
+  },
+  {
+    "id": "n3-l49-006",
+    "type": "narabe",
+    "refs": [
+      "lesson49#2"
+    ],
+    "difficulty": 1,
+    "stem": "引っ越した [_] [_] [_] [★] 。",
+    "options": [
+      "段ボール",
+      "だらけだ",
+      "ばかりで",
+      "部屋の中が"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "引っ越したばかりで部屋の中が段ボールだらけだ。",
+    "tr": {
+      "zh": "刚搬家，房间里全是纸箱。",
+      "en": "I've just moved, so the room is full of cardboard boxes."
+    },
+    "why": {
+      "zh": "线索：「引っ越した」后面能接「ばかりで」组成「た形＋ばかり」（刚……）；选项里有带「だ」的「だらけだ」。\n怎么排：先连「引っ越したばかりで」，表示理由；名词「段ボール」接「だらけだ」作谓语，主语「部屋の中が」放在它前面。顺序：ばかりで → 部屋の 中が → 段ボール → だらけだ，★ 是「だらけだ」。\n容易错：把「部屋の中が」放在最后。「だらけだ」带「だ」，是结句的谓语，要放在句尾；「〜が」主语在它前面。",
+      "en": "Clue: 「引っ越した」 can take 「ばかりで」 (た-form ＋ ばかり, \"have just…\"), and one piece, 「だらけだ」, carries the sentence-ending 「だ」.\nOrder: Join 「引っ越したばかりで」 first as the reason; the noun 「段ボール」 joins 「だらけだ」 as the predicate, with the subject 「部屋の中が」 before it: ばかりで → 部屋の 中が → 段ボール → だらけだ. The ★ is 「だらけだ」.\nTrap: Putting 「部屋の中が」 last. 「だらけだ」 ends in 「だ」, so it is the predicate and closes the sentence; the 「〜が」 subject comes before it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l49-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#3"
+    ],
+    "difficulty": 1,
+    "stem": "歯をみがく間、水を出し（　）にしないでください。",
+    "options": [
+      "っぱなし",
+      "まま",
+      "かけ",
+      "がち"
+    ],
+    "answer": 0,
+    "full": "歯をみがく間、水を出しっぱなしにしないでください。",
+    "tr": {
+      "zh": "刷牙的时候，请不要一直开着水龙头。",
+      "en": "Please don't leave the water running while you brush your teeth."
+    },
+    "why": {
+      "zh": "线索：空格前是ます形词干「出し」（「出します」去掉「ます」），后面是「にしないで」，在提醒别让水一直流。\n规则：「ます形词干＋っぱなし」表示做了以后就那样放着不管，多带“不应该这样”的语气，常说「〜っぱなしにする」。",
+      "en": "Clue: Before the blank is the ます-stem 「出し」 (「出します」 minus 「ます」), and after it 「にしないで」: a warning not to leave the water running.\nRule: ます-stem ＋ 「っぱなし」 means you did something and then just left it, usually with a \"you shouldn't\" tone; it often appears as 「〜っぱなしにする」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まま」要接た形（出したまま），不接ます形词干。",
+        "en": "「まま」 needs the た-form (出したまま), not the ます-stem."
+      },
+      {
+        "zh": "「出しかけ」是“开到一半”，「出しかけにしない」意思不通。",
+        "en": "「出しかけ」 means \"half turned on\"; 「出しかけにしない」 makes no sense."
+      },
+      {
+        "zh": "「がち」是“容易……”的倾向，后面不接「にする」，“不要容易放水”也说不通。",
+        "en": "「がち」 is a tendency (\"tends to…\"); it doesn't take 「にする」, and \"don't tend to run the water\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l49-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#3"
+    ],
+    "difficulty": 2,
+    "stem": "今日は満員電車で二時間立ち（　）だったので、足がとても痛い。",
+    "options": [
+      "っぱなし",
+      "まま",
+      "がち",
+      "ながら"
+    ],
+    "answer": 0,
+    "full": "今日は満員電車で二時間立ちっぱなしだったので、足がとても痛い。",
+    "tr": {
+      "zh": "今天在满员电车上一直站了两个小时，脚特别疼。",
+      "en": "I had to stand the whole two hours on a packed train today, so my feet really hurt."
+    },
+    "why": {
+      "zh": "线索：空格前是ます形词干「立ち」，前面有「二時間」，后面说脚很疼。\n规则：「ます形词干＋っぱなし」除了“放着不管”，还表示同一个状态一直持续：「立ちっぱなし」＝一直站着，「しゃべりっぱなし」＝说个不停。",
+      "en": "Clue: Before the blank is the ます-stem 「立ち」, with 「二時間」 earlier and sore feet after.\nRule: Besides \"left as is\", ます-stem ＋ 「っぱなし」 also means a state that keeps going without a break: 「立ちっぱなし」 = standing the whole time, 「しゃべりっぱなし」 = talking nonstop."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まま」要接た形（立ったまま），不接ます形词干。",
+        "en": "「まま」 needs the た-form (立ったまま), not the ます-stem."
+      },
+      {
+        "zh": "「がち」是反复的倾向，“两小时容易站着”说不通。",
+        "en": "「がち」 is a repeated tendency; \"tended to stand for two hours\" makes no sense for one ride."
+      },
+      {
+        "zh": "「ながら」表示同时做两件事，后面不能直接接「だった」结句。",
+        "en": "「ながら」 links two simultaneous actions; it can't end with 「だった」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l49-009",
+    "type": "narabe",
+    "refs": [
+      "lesson49#3"
+    ],
+    "difficulty": 1,
+    "stem": "昨夜は [★] [_] [_] [_] 寝てしまった。",
+    "options": [
+      "で",
+      "テレビを",
+      "っぱなし",
+      "つけ"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "昨夜はテレビをつけっぱなしで寝てしまった。",
+    "tr": {
+      "zh": "昨晚开着电视就睡着了。",
+      "en": "Last night I fell asleep with the TV left on."
+    },
+    "why": {
+      "zh": "线索：选项有ます形词干「つけ」和「っぱなし」，能组成「つけっぱなし」（开着不关）。\n怎么排：「つけ＋っぱなし」紧连；宾语「テレビを」放在动词「つけ」前；「で」接在「っぱなし」后，表示在这种状态下「寝てしまった」。顺序：テレビを → つけ → っぱなし → で，★ 是「テレビを」。\n容易错：把「で」放在「テレビを」后面。「で」连接的是「つけっぱなし」这个状态和后面的「寝て」。",
+      "en": "Clue: The pieces include the ます-stem 「つけ」 and 「っぱなし」, which make 「つけっぱなし」 (left on).\nOrder: 「つけ」 ＋ 「っぱなし」 stay together; the object 「テレビを」 goes before the verb 「つけ」; 「で」 follows 「っぱなし」 to say in what state 「寝てしまった」 happened: テレビを → つけ → っぱなし → で. The ★ is 「テレビを」.\nTrap: Putting 「で」 right after 「テレビを」. 「で」 links the state 「つけっぱなし」 to the following 「寝て」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l49-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#4"
+    ],
+    "difficulty": 1,
+    "stem": "彼は予習を（　）授業に出て、先生の質問に答えられなかった。",
+    "options": [
+      "せずに",
+      "したまま",
+      "しながら",
+      "したついでに"
+    ],
+    "answer": 0,
+    "full": "彼は予習をせずに授業に出て、先生の質問に答えられなかった。",
+    "tr": {
+      "zh": "他没预习就去上课，回答不了老师的问题。",
+      "en": "He went to class without preparing and couldn't answer the teacher's question."
+    },
+    "why": {
+      "zh": "线索：后面说「先生の質問に答えられなかった」，答不上来的原因应该是没有预习。\n规则：「ない形词干＋ずに」＝不做……就……，是「ないで」的书面说法；「する」要变成「せずに」，不是「しずに」。",
+      "en": "Clue: The sentence goes on to say he couldn't answer the teacher's question — the reason must be that he didn't prepare.\nRule: ない-stem ＋ 「ずに」 = \"without doing\", the written-style version of 「ないで」; 「する」 becomes 「せずに」, not 「しずに」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「したまま」是“预习了就那样……”，预习了却答不上来，和前后的因果不符。",
+        "en": "「したまま」 would mean he had prepared, which doesn't explain why he couldn't answer."
+      },
+      {
+        "zh": "「しながら」是“一边预习一边上课”，也说明不了答不上来的原因。",
+        "en": "「しながら」 is \"while preparing\", which doesn't explain why he couldn't answer."
+      },
+      {
+        "zh": "「したついでに」是“预习时顺便……”，意思上也是预习了，和答不上来接不上。",
+        "en": "「したついでに」 is \"while he was at it\", again implying he prepared, which doesn't fit."
+      }
+    ]
+  },
+  {
+    "id": "n3-l49-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#4"
+    ],
+    "difficulty": 2,
+    "stem": "傘を（　）出かけたら、途中で雨に降られてしまった。",
+    "options": [
+      "持たずに",
+      "持たなくて",
+      "持つために",
+      "持ちっぱなしで"
+    ],
+    "answer": 0,
+    "full": "傘を持たずに出かけたら、途中で雨に降られてしまった。",
+    "tr": {
+      "zh": "没带伞就出门，结果半路被雨淋了。",
+      "en": "I went out without an umbrella and got caught in the rain on the way."
+    },
+    "why": {
+      "zh": "线索：后面说「雨に降られてしまった」，可见是没带伞；空格连接的是后面的动作「出かけたら」。\n规则：「ない形词干＋ずに」表示在没做A的状态下做B：「持たずに出かける」＝不带伞就出门。",
+      "en": "Clue: The speaker got caught in the rain (「雨に降られてしまった」), so there was no umbrella; the blank connects to the next action, 「出かけたら」.\nRule: ない-stem ＋ 「ずに」 means doing B without having done A: 「持たずに出かける」 = to go out without an umbrella."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なくて」表示原因（因为没带），不表示“在没做A的状态下做B”。",
+        "en": "「なくて」 gives a cause, not \"doing B without doing A\"."
+      },
+      {
+        "zh": "「持つために」是“为了拿伞”，出门的目的不是这个，也说明不了被雨淋。",
+        "en": "「持つために」 is \"in order to carry an umbrella\"; that wasn't why he went out, and it doesn't explain getting wet."
+      },
+      {
+        "zh": "「持ちっぱなしで」是“一直拿着不放”，和被雨淋的前因不符。",
+        "en": "「持ちっぱなしで」 means \"holding it the whole time\", which doesn't explain getting wet."
+      }
+    ]
+  },
+  {
+    "id": "n3-l49-012",
+    "type": "narabe",
+    "refs": [
+      "lesson49#4"
+    ],
+    "difficulty": 2,
+    "stem": "日本語の新聞を [_] [_] [★] [_] ようになりたい。",
+    "options": [
+      "ずに",
+      "辞書を",
+      "読める",
+      "使わ"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "日本語の新聞を辞書を使わずに読めるようになりたい。",
+    "tr": {
+      "zh": "我希望能不用词典读懂日语报纸。",
+      "en": "I want to be able to read Japanese newspapers without a dictionary."
+    },
+    "why": {
+      "zh": "线索：选项有ない形词干「使わ」和「ずに」，能组成「使わずに」（不用……）；句尾「ようになりたい」前要一个动词，这里是可能形「読める」。\n怎么排：「辞書を使わずに」是一块，修饰后面的「読める」；「読める」直接接「ようになりたい」。顺序：辞書を → 使わ → ずに → 読める，★ 是「ずに」。\n容易错：看到「新聞を」就先接「読める」。「ように」前面要的是动词，「ずに」不能直接接「ように」，所以「読める」只能放在最后。",
+      "en": "Clue: The ない-stem 「使わ」 and 「ずに」 make 「使わずに」 (without using); 「ようになりたい」 at the end needs a verb before it — the potential 「読める」.\nOrder: 「辞書を使わずに」 is one block modifying 「読める」, and 「読める」 joins 「ようになりたい」: 辞書を → 使わ → ずに → 読める. The ★ is 「ずに」.\nTrap: Putting 「読める」 straight after 「新聞を」. 「ように」 needs a verb before it, and 「ずに」 can't join 「ように」 directly, so 「読める」 has to come last."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l49-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#5"
+    ],
+    "difficulty": 2,
+    "stem": "あの人は若い（　）けど、実はもう五十歳だそうだ。",
+    "options": [
+      "ように見える",
+      "そうに見える",
+      "ようにする",
+      "ようになる"
+    ],
+    "answer": 0,
+    "full": "あの人は若いように見えるけど、実はもう五十歳だそうだ。",
+    "tr": {
+      "zh": "那个人看起来很年轻，听说其实已经五十岁了。",
+      "en": "That person looks young, but apparently they're already fifty."
+    },
+    "why": {
+      "zh": "线索：后面是「けど、実は もう 五十歳だ」，前半是外表给人的印象，后半是事实。\n规则：「普通形＋ように見える」表示根据外表判断“看上去像……”；い形容词直接接：「若いように見える」。",
+      "en": "Clue: The sentence goes on 「けど、実は もう 五十歳だ」: the first half is the impression from outside, the second the fact.\nRule: Plain form ＋ 「ように見える」 = \"looks (like)…\", a judgement from appearance; an い-adjective attaches directly: 「若いように見える」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "样态「そう」要接词干（若そうに見える），「若いそうに」不对；「若いそう」是传闻“听说年轻”，后面不接「に見える」。",
+        "en": "The appearance 「そう」 takes the stem (若そう), so 「若いそうに」 is wrong; 「若いそう」 is hearsay (\"I hear they're young\") and doesn't take 「に見える」."
+      },
+      {
+        "zh": "「ようにする」是“努力做到”，不接形容词表示外观。",
+        "en": "「ようにする」 means \"make an effort to\", not \"look\"."
+      },
+      {
+        "zh": "「ようになる」表示变化，“变得年轻但其实五十岁”意思不通。",
+        "en": "「ようになる」 describes a change; it doesn't fit \"but actually fifty\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l49-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#5"
+    ],
+    "difficulty": 1,
+    "stem": "この絵は本物の写真（　）見えるほど、細かく描かれている。",
+    "options": [
+      "のように",
+      "として",
+      "のまま",
+      "のために"
+    ],
+    "answer": 0,
+    "full": "この絵は本物の写真のように見えるほど、細かく描かれている。",
+    "tr": {
+      "zh": "这幅画画得非常细致，看起来就像真的照片一样。",
+      "en": "This painting is so detailed it looks like a real photograph."
+    },
+    "why": {
+      "zh": "线索：后面是「見える」，前面是「本物の写真」；画并不是照片，只是看起来像。\n规则：「名词＋のように見える」表示比喻、外观上像某物：「写真のように見える」。名词后要加「の」。",
+      "en": "Clue: 「見える」 follows the blank and 「本物の写真」 precedes it; the painting isn't a photo, it only looks like one.\nRule: Noun ＋ 「のように見える」 = looks like something (a comparison by appearance): 「写真のように見える」. The noun needs 「の」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「として」是“作为……”，表示身份或资格，不表示“像……一样”。",
+        "en": "「として」 is \"as (a role)\", not \"like\"."
+      },
+      {
+        "zh": "「のまま」是“保持……原样”，这幅画不是照片本身，而是画得像照片。",
+        "en": "「のまま」 is \"just as it is\"; the painting isn't a photo, it only looks like one."
+      },
+      {
+        "zh": "「のために」是目的或原因，“为了照片看起来”说不通。",
+        "en": "「のために」 gives a purpose or cause; \"looks for the sake of a photo\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l49-015",
+    "type": "narabe",
+    "refs": [
+      "lesson49#5"
+    ],
+    "difficulty": 2,
+    "stem": "彼は [_] [★] [_] [_] 、実は大きな悩みを抱えているらしい。",
+    "options": [
+      "見えるが",
+      "な",
+      "幸せ",
+      "ように"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "彼は幸せなように見えるが、実は大きな悩みを抱えているらしい。",
+    "tr": {
+      "zh": "他看起来很幸福，但好像其实有很大的烦恼。",
+      "en": "He looks happy, but apparently he's actually carrying a big worry."
+    },
+    "why": {
+      "zh": "线索：选项有「ように」「見えるが」，组成「〜ように見える」（看起来……）；「幸せ」是な形容词。\n怎么排：な形容词接「ように」时要加「な」：「幸せなように」；然后接「見えるが」，引出后半句的转折。顺序：幸せ → な → ように → 見えるが，★ 是「な」。\n容易错：漏掉「な」，或把「な」放到「ように」后面。「よう」前面的な形容词要用修饰名词的「〜な」形（「元気なように」）。",
+      "en": "Clue: 「ように」 and 「見えるが」 make 「〜ように見える」 (looks…), and 「幸せ」 is a な-adjective.\nOrder: A な-adjective takes 「な」 before 「ように」: 「幸せなように」; then 「見えるが」 leads into the \"but\" clause: 幸せ → な → ように → 見えるが. The ★ is 「な」.\nTrap: Dropping 「な」 or putting it after 「ように」. Before 「よう」, a な-adjective uses its noun-modifying 「〜な」 form (「元気なように」)."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l49-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson49#3"
+    ],
+    "difficulty": 2,
+    "stem": "夏は暑いからといって、一階の窓を（　）で出かけると、どろぼうに入られるおそれがある。",
+    "options": [
+      "開けるつもり",
+      "開けっぱなし",
+      "開けたとおり",
+      "開けるかわり"
+    ],
+    "answer": 1,
+    "full": "夏は暑いからといって、一階の窓を開けっぱなしで出かけると、どろぼうに入られるおそれがある。",
+    "tr": {
+      "zh": "夏天虽说热，但要是开着一楼的窗户就出门，有可能被小偷进来。",
+      "en": "Hot as summer is, if you go out with a ground-floor window left open, a burglar may get in."
+    },
+    "why": {
+      "zh": "线索：「窓を〜で出かける」，结果是「どろぼうに入られる」：窗户开着没关就出门了。\n规则：动词ます形词干＋「っぱなし」＝……了就那样放着不管，带有“本来应该收拾、关上”的责备语气（「つけっぱなし」「出しっぱなし」）。",
+      "en": "Clue: 「窓を〜で出かける」 leads to 「どろぼうに入られる」: the window was open and left that way.\nRule: Verb ます-stem + 「っぱなし」 = \"leave …ed\", with a note of blame: it should have been put away or closed (「つけっぱなし」, 「出しっぱなし」)."
+    },
+    "wrong": [
+      {
+        "zh": "「つもり」是打算，“打算开窗就出门”窗户并没有开，和小偷进来接不上。",
+        "en": "「つもり」 is an intention; \"going out intending to open the window\" leaves it closed, so no burglar follows."
+      },
+      null,
+      {
+        "zh": "「とおり」是“按照……那样”，前面要有指示或预想的内容，「開けたとおりで出かける」不成句。",
+        "en": "「とおり」 means \"just as\" and needs an instruction or expectation before it; 「開けたとおりで出かける」 doesn't work."
+      },
+      {
+        "zh": "「かわり」是“代替……”，「開けるかわりで」不成句，意思也不通。",
+        "en": "「かわり」 means \"instead of\"; 「開けるかわりで」 is not a possible form and makes no sense."
+      }
+    ]
+  }
+]

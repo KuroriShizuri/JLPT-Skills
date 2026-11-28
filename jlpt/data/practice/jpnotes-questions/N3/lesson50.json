@@ -1,0 +1,855 @@
+[
+  {
+    "id": "n3-l50-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#1"
+    ],
+    "difficulty": 1,
+    "stem": "今日は社長の（　）、部長が取引先との会議に出席した。",
+    "options": [
+      "代わりに",
+      "ついでに",
+      "たびに",
+      "際に"
+    ],
+    "answer": 0,
+    "full": "今日は社長の代わりに、部長が取引先との会議に出席した。",
+    "tr": {
+      "zh": "今天部长代替社长出席了和客户的会议。",
+      "en": "Today the department head attended the meeting with the client in place of the president."
+    },
+    "why": {
+      "zh": "线索：空格前是表示人的「社長の」，后面是「部長が」出席：本该社长去的会，换成了部长。\n规则：「名词＋の＋代わりに」表示由别的人或物来代替：「社長の代わりに部長が出席した」。",
+      "en": "Clue: Before the blank is a person, 「社長の」, and then 「部長が」 attends: a meeting the president should have gone to is handled by the department head.\nRule: Noun ＋ 「の」 ＋ 「代わりに」 means someone or something else takes its place: 「社長の代わりに部長が出席した」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ついでに」是“顺便”，前面要的是一件事（如「買い物のついでに」），不能是「社長」这样的人。",
+        "en": "「ついでに」 is \"while doing something anyway\" and needs an activity before it (as in 「買い物のついでに」), not a person like 「社長」."
+      },
+      {
+        "zh": "「たびに」是“每次……”，前面要接一件事，「社長のたびに」意思不通。",
+        "en": "「たびに」 means \"every time\" and needs an event; 「社長のたびに」 makes no sense."
+      },
+      {
+        "zh": "「社長の際に」意思不通，「際」接事件或场合，不接人。",
+        "en": "「社長の際に」 makes no sense; 「際」 needs an occasion, not a person."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#1"
+    ],
+    "difficulty": 2,
+    "stem": "このアパートは駅から遠い（　）、家賃が安くて部屋も広い。",
+    "options": [
+      "代わりに",
+      "上に",
+      "せいで",
+      "ばかりか"
+    ],
+    "answer": 0,
+    "full": "このアパートは駅から遠い代わりに、家賃が安くて部屋も広い。",
+    "tr": {
+      "zh": "这间公寓离车站远，但相应地房租便宜、房间也大。",
+      "en": "This apartment is far from the station, but in exchange the rent is low and the rooms are big."
+    },
+    "why": {
+      "zh": "线索：前面是缺点「駅から 遠い」，后面是优点「家賃が 安くて 部屋も 広い」，一坏一好相抵。\n规则：「代わりに」除了“代替”，还表示交换、补偿：有A这一面，相应地有B那一面。い形容词直接接：「遠い代わりに」。",
+      "en": "Clue: First a drawback, 「駅から 遠い」, then advantages, 「家賃が 安くて 部屋も 広い」: the bad is offset by the good.\nRule: Besides \"instead of\", 「代わりに」 marks a trade-off: there is A, and in return there is B. An い-adjective attaches directly: 「遠い代わりに」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「上に」叠加同方向的评价，前面是缺点，后面却是优点，方向相反。",
+        "en": "「上に」 piles up points in the same direction; here a drawback is followed by advantages."
+      },
+      {
+        "zh": "「せいで」用于坏结果的原因，“便宜又宽敞”是好事。",
+        "en": "「せいで」 gives the cause of a bad result; cheap and spacious is good."
+      },
+      {
+        "zh": "「ばかりか」是“不仅……而且”，也要求前后方向一致，这里一坏一好。",
+        "en": "「ばかりか」 (not only… but also) also needs both points in the same direction; here one is bad, one good."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-003",
+    "type": "narabe",
+    "refs": [
+      "lesson50#1"
+    ],
+    "difficulty": 2,
+    "stem": "[_] [_] [_] [★] 、晩ご飯をおごってね。",
+    "options": [
+      "代わりに",
+      "手伝って",
+      "引っ越しを",
+      "あげる"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "引っ越しを手伝ってあげる代わりに、晩ご飯をおごってね。",
+    "tr": {
+      "zh": "我帮你搬家，作为交换你请我吃晚饭哦。",
+      "en": "I'll help you move, and in return you buy me dinner, OK?"
+    },
+    "why": {
+      "zh": "线索：后半句「晩ご飯を おごって ね」是要的回报，选项「代わりに」可表示交换条件。\n怎么排：「手伝って」＋「あげる」组成「手伝ってあげる」（帮你），宾语「引っ越しを」放在它前面；整个动作后接「代わりに」，再接要求。顺序：引っ越しを → 手伝って → あげる → 代わりに，★ 是「代わりに」。\n容易错：把「代わりに」放在「あげる」前面。「代わりに」前要完整的动作「手伝ってあげる」，两者不能拆开。",
+      "en": "Clue: 「晩ご飯を おごって ね」 is what the speaker wants back, and one piece is 「代わりに」 — the trade-off pattern.\nOrder: 「手伝って」 ＋ 「あげる」 make 「手伝ってあげる」 (I'll help you), with the object 「引っ越しを」 before it; the whole action takes 「代わりに」, then the request: 引っ越しを → 手伝って → あげる → 代わりに. The ★ is 「代わりに」.\nTrap: Putting 「代わりに」 before 「あげる」. It needs a complete action before it (「手伝ってあげる」), and 「手伝って」 and 「あげる」 can't be split."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l50-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#2"
+    ],
+    "difficulty": 1,
+    "stem": "郵便局に行った（　）、近くの銀行にも寄ってきた。",
+    "options": [
+      "ついでに",
+      "代わりに",
+      "とたん",
+      "せいで"
+    ],
+    "answer": 0,
+    "full": "郵便局に行ったついでに、近くの銀行にも寄ってきた。",
+    "tr": {
+      "zh": "去邮局时，顺便也去了附近的银行。",
+      "en": "While I was at the post office, I also stopped by the bank nearby."
+    },
+    "why": {
+      "zh": "线索：空格前是「行った」，后半句是「銀行にも 寄って きた」：主要是去邮局，银行是顺路加上的。\n规则：「た形／辞书形＋ついでに」表示借做主要事情的机会，顺便做另一件事；主要的事在前，顺带的事在后。",
+      "en": "Clue: Before the blank is 「行った」, and the second half is 「銀行にも 寄って きた」: the post office was the main trip, the bank an add-on.\nRule: た-form / dictionary form ＋ 「ついでに」 = using the chance of the main errand to do something extra; the main thing comes first, the extra after."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「代わりに」是“代替”，但「銀行にも」说明两个地方都去了，不是替代。",
+        "en": "「代わりに」 means \"instead\", but 「銀行にも」 says both places were visited."
+      },
+      {
+        "zh": "「行ったとたん」后面接意外发生的事，不接自己有意去做的「寄ってきた」。",
+        "en": "「行ったとたん」 is followed by something unexpected, not a deliberate act like 「寄ってきた」."
+      },
+      {
+        "zh": "「せいで」用于坏结果的原因，去银行不是坏结果。",
+        "en": "「せいで」 gives the cause of a bad result; stopping at the bank isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#2"
+    ],
+    "difficulty": 2,
+    "stem": "買い物の（　）、クリーニングに出していた服も取ってきた。",
+    "options": [
+      "ついでに",
+      "代わりに",
+      "わりに",
+      "せいで"
+    ],
+    "answer": 0,
+    "full": "買い物のついでに、クリーニングに出していた服も取ってきた。",
+    "tr": {
+      "zh": "买东西时，顺便把送去干洗的衣服也取回来了。",
+      "en": "While I was out shopping, I also picked up the clothes I'd taken to the cleaner's."
+    },
+    "why": {
+      "zh": "线索：空格前是「名词＋の」（「買い物の」），后半句有「服も」，取衣服是额外加上的事。\n规则：「名词＋の＋ついでに」＝借着做这件事的机会顺便做别的：「買い物のついでに」「散歩のついでに」。",
+      "en": "Clue: Before the blank is noun ＋ 「の」 (「買い物の」), and the second half has 「服も」: picking up the clothes was the extra errand.\nRule: Noun ＋ 「の」 ＋ 「ついでに」 = taking the chance of that activity to do something else as well: 「買い物のついでに」, 「散歩のついでに」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「代わりに」是“代替买东西”，和「服も」（也取了）矛盾。",
+        "en": "「代わりに」 would mean \"instead of shopping\", clashing with 「服も」 (also)."
+      },
+      {
+        "zh": "「買い物のわりに」是“就买东西来说……”，要接和预期不符的评价，意思不通。",
+        "en": "「買い物のわりに」 means \"for shopping…\" and needs an unexpected evaluation; it makes no sense."
+      },
+      {
+        "zh": "「せいで」用于坏结果的原因，取衣服不是坏结果。",
+        "en": "「せいで」 gives the cause of a bad result; picking up the clothes isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-006",
+    "type": "narabe",
+    "refs": [
+      "lesson50#2"
+    ],
+    "difficulty": 2,
+    "stem": "[★] [_] [_] [_] コンビニで飲み物を買ってこよう。",
+    "options": [
+      "散歩に",
+      "ついでに",
+      "行く",
+      "犬の"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "犬の散歩に行くついでにコンビニで飲み物を買ってこよう。",
+    "tr": {
+      "zh": "去遛狗的时候，顺便去便利店买点饮料吧。",
+      "en": "While I'm out walking the dog, I'll pick up a drink at the convenience store."
+    },
+    "why": {
+      "zh": "线索：选项有「ついでに」，后面「コンビニで飲み物を買ってこよう」是顺带的事，主要的事应该是遛狗。\n怎么排：「犬の」修饰「散歩」；「散歩に行く」是“去做某事”；辞书形「行く」接「ついでに」。顺序：犬の → 散歩に → 行く → ついでに，★ 是「犬の」。\n容易错：把「ついでに」放到前面。「ついでに」接在主要动作后面（「行くついでに」），它后面才是顺便做的事。",
+      "en": "Clue: One piece is 「ついでに」, and 「コンビニで飲み物を買ってこよう」 is the side errand — so the main one must be walking the dog.\nOrder: 「犬の」 modifies 「散歩」; 「散歩に行く」 = go for a walk; the dictionary form 「行く」 takes 「ついでに」: 犬の → 散歩に → 行く → ついでに. The ★ is 「犬の」.\nTrap: Putting 「ついでに」 early. It follows the main action (「行くついでに」), and the side errand comes after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l50-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#3"
+    ],
+    "difficulty": 1,
+    "stem": "今年の夏は去年（　）、ずいぶん涼しい。",
+    "options": [
+      "に比べて",
+      "によると",
+      "に代わって",
+      "について"
+    ],
+    "answer": 0,
+    "full": "今年の夏は去年に比べて、ずいぶん涼しい。",
+    "tr": {
+      "zh": "今年夏天和去年相比，凉快多了。",
+      "en": "This summer is much cooler compared with last year."
+    },
+    "why": {
+      "zh": "线索：主题「今年の夏」和空格前的「去年」是同一类东西，后面「ずいぶん涼しい」说的是程度上的差别。\n规则：「名词＋に比べて」＝和……相比：前面的名词作比较的基准，后面说差别。",
+      "en": "Clue: The topic 「今年の夏」 and 「去年」 before the blank are the same kind of thing, and 「ずいぶん涼しい」 states a difference in degree.\nRule: Noun ＋ 「に比べて」 = compared with: the noun is the yardstick, and what follows is the difference."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「によると」表示信息来源，“据去年说”意思不通。",
+        "en": "「によると」 gives a source of information — \"according to last year\" makes no sense."
+      },
+      {
+        "zh": "「に代わって」是“代替”，“代替去年”意思不通。",
+        "en": "「に代わって」 means \"in place of\", which makes no sense with last year."
+      },
+      {
+        "zh": "「について」是“关于”，“关于去年，今年夏天凉快”接不上。",
+        "en": "「について」 means \"about\"; it doesn't connect to the comparison."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「新しいパソコンはどう？」\nB「前のもの（　）、ずっと速くなったよ。」",
+    "options": [
+      "に比べて",
+      "によると",
+      "のついでに",
+      "のたびに"
+    ],
+    "answer": 0,
+    "full": "A「新しいパソコンはどう？」 B「前のものに比べて、ずっと速くなったよ。」",
+    "tr": {
+      "zh": "A：新电脑怎么样？ B：和以前那台相比，快多了。",
+      "en": "A: How's the new computer? B: It's much faster compared with the old one."
+    },
+    "why": {
+      "zh": "线索：后面是「ずっと 速く なった」，「ずっと」在这里是“……得多”，是比较的说法；比较的对象是「前の もの」（旧电脑）。\n规则：「名词＋に比べて」引出比较的基准，后半句说差别，常带「ずっと」「〜くなった」这类词。",
+      "en": "Clue: After the blank comes 「ずっと 速く なった」 — 「ずっと」 here means \"much (more)\", a comparison word — and the thing compared is 「前の もの」 (the old computer).\nRule: Noun ＋ 「に比べて」 sets the yardstick; the rest states the difference, often with words like 「ずっと」 or 「〜くなった」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「によると」是引用信息来源，后面要接「そうだ」等传闻，和这里不符。",
+        "en": "「によると」 quotes a source and goes with hearsay like 「そうだ」; that's not what B is doing."
+      },
+      {
+        "zh": "「のついでに」是“顺便”，“旧电脑的顺便”意思不通。",
+        "en": "「のついでに」 (\"while at the old one\") makes no sense."
+      },
+      {
+        "zh": "「のたびに」是“每次”，接在“旧电脑”后意思不通。",
+        "en": "「のたびに」 (\"every time of the old one\") makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-009",
+    "type": "narabe",
+    "refs": [
+      "lesson50#3"
+    ],
+    "difficulty": 2,
+    "stem": "日本語は [_] [_] [_] [★] 種類が多いと言われる。",
+    "options": [
+      "比べて",
+      "英語",
+      "文字の",
+      "に"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "日本語は英語に比べて文字の種類が多いと言われる。",
+    "tr": {
+      "zh": "一般认为日语和英语相比，文字的种类多。",
+      "en": "Japanese is said to have more kinds of written characters than English."
+    },
+    "why": {
+      "zh": "线索：「英語」「に」「比べて」能组成「英語に比べて」（和英语相比）；「文字の」要接后面的「種類」。\n怎么排：先连「英語に比べて」作比较的基准；「文字の」修饰空格后的「種類」，所以紧挨着它放在最后。顺序：英語 → に → 比べて → 文字の，★ 是「文字の」。\n容易错：把「文字の」放在「英語」前面（「文字の英語」）。「〜の」后面接它修饰的名词，这里是「種類」。",
+      "en": "Clue: 「英語」, 「に」 and 「比べて」 make 「英語に比べて」 (compared with English); 「文字の」 has to attach to 「種類」 after the blanks.\nOrder: Build the yardstick 「英語に比べて」 first; 「文字の」 modifies 「種類」, so it goes last, right before it: 英語 → に → 比べて → 文字の. The ★ is 「文字の」.\nTrap: Putting 「文字の」 before 「英語」 (「文字の英語」). A 「〜の」 phrase goes right before the noun it describes — here 「種類」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l50-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#4"
+    ],
+    "difficulty": 1,
+    "stem": "天気予報（　）、明日は午後から雪が降るそうだ。",
+    "options": [
+      "によると",
+      "によって",
+      "に比べて",
+      "に代わって"
+    ],
+    "answer": 0,
+    "full": "天気予報によると、明日は午後から雪が降るそうだ。",
+    "tr": {
+      "zh": "据天气预报说，明天下午开始下雪。",
+      "en": "According to the weather forecast, it's going to snow from tomorrow afternoon."
+    },
+    "why": {
+      "zh": "线索：句尾是传闻「降る そうだ」，空格前是消息来源「天気予報」。\n规则：「名词＋によると」引出信息来源，句尾常用「〜そうだ」「〜らしい」「〜とのことだ」相呼应。",
+      "en": "Clue: The sentence ends in the hearsay 「降る そうだ」, and before the blank is the source, 「天気予報」.\nRule: Noun ＋ 「によると」 names the source of information, usually answered at the end by 「〜そうだ」, 「〜らしい」 or 「〜とのことだ」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「によって」表示手段、原因或行为者，不用于引出传闻的来源。",
+        "en": "「によって」 marks a means, cause or agent — not the source of hearsay."
+      },
+      {
+        "zh": "「に比べて」是比较，“和天气预报相比”意思不通。",
+        "en": "「に比べて」 compares; \"compared with the forecast\" makes no sense."
+      },
+      {
+        "zh": "「に代わって」是“代替”，和天气预报接不上。",
+        "en": "「に代わって」 means \"in place of\", which doesn't fit."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#4"
+    ],
+    "difficulty": 2,
+    "stem": "新聞によると、来月から電気代が（　）。",
+    "options": [
+      "上がるそうだ",
+      "上がりたい",
+      "上がろう",
+      "上がってほしい"
+    ],
+    "answer": 0,
+    "full": "新聞によると、来月から電気代が上がるそうだ。",
+    "tr": {
+      "zh": "据报纸说，下个月起电费要涨。",
+      "en": "According to the newspaper, electricity bills will go up from next month."
+    },
+    "why": {
+      "zh": "线索：句首「新聞に よると」说明后面是从报纸上看到的消息，主语是「電気代」。\n规则：「によると」引出消息来源，句尾一般用传闻说法呼应：「普通形＋そうだ」（「上がるそうだ」＝听说要涨）。\n容易错：和样态「上がりそうだ」（看样子要涨）混淆。传闻接普通形「上がるそうだ」，样态接ます形词干「上がり」。",
+      "en": "Clue: The sentence opens with 「新聞に よると」, so what follows is something read in the paper; the subject is 「電気代」.\nRule: 「によると」 names a source, and the sentence usually ends in a hearsay form: plain form ＋ 「そうだ」 (「上がるそうだ」 = I hear it will go up).\nTrap: Mixing it up with the appearance 「上がりそうだ」 (looks like it will go up). Hearsay takes the plain form 「上がるそうだ」; appearance takes the ます-stem 「上がり」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「上がりたい」是愿望，主语是电费，说不通。",
+        "en": "「上がりたい」 expresses a wish — electricity bills can't want anything."
+      },
+      {
+        "zh": "「上がろう」是意志形，电费不能有意志。",
+        "en": "「上がろう」 is volitional; electricity bills have no will."
+      },
+      {
+        "zh": "「上がってほしい」是愿望，和引用报纸的内容不符。",
+        "en": "「上がってほしい」 is a wish, not what a newspaper reports."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-012",
+    "type": "narabe",
+    "refs": [
+      "lesson50#4"
+    ],
+    "difficulty": 2,
+    "stem": "[_] [★] [_] [_] 、事故の原因はスピードの出しすぎだったそうだ。",
+    "options": [
+      "よると",
+      "警察の",
+      "に",
+      "発表"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "警察の発表によると、事故の原因はスピードの出しすぎだったそうだ。",
+    "tr": {
+      "zh": "据警方发布的消息，事故原因是超速。",
+      "en": "According to the police announcement, the accident was caused by speeding."
+    },
+    "why": {
+      "zh": "线索：「に」「よると」组成「によると」；句尾「出しすぎだった そうだ」是传闻，前面要说消息来源。\n怎么排：「警察の」修饰名词「発表」，「警察の発表」是来源，后接「に よると」。顺序：警察の → 発表 → に → よると，★ 是「発表」。\n容易错：把「警察の」放在「よると」后面。「によると」前面整块是来源名词「警察の発表」，「〜の」要紧挨它修饰的「発表」。",
+      "en": "Clue: 「に」 and 「よると」 make 「によると」, and the hearsay ending 「出しすぎだった そうだ」 needs a source up front.\nOrder: 「警察の」 modifies the noun 「発表」; 「警察の発表」 is the source and takes 「に よると」: 警察の → 発表 → に → よると. The ★ is 「発表」.\nTrap: Putting 「警察の」 after 「よると」. The whole source noun 「警察の発表」 comes before 「によると」, with 「〜の」 right before 「発表」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l50-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#5"
+    ],
+    "difficulty": 2,
+    "stem": "この曲を聞く（　）、学生時代のことを思い出す。",
+    "options": [
+      "たびに",
+      "ついでに",
+      "わりに",
+      "代わりに"
+    ],
+    "answer": 0,
+    "full": "この曲を聞くたびに、学生時代のことを思い出す。",
+    "tr": {
+      "zh": "每次听这首曲子，都会想起学生时代。",
+      "en": "Every time I hear this song, I remember my school days."
+    },
+    "why": {
+      "zh": "线索：空格前是辞书形「聞く」，句尾是现在形「思い出す」，说的是反复发生的事。\n规则：「辞书形／名词の＋たびに」＝每次……都……：前面的事一发生，后面的事就跟着发生。",
+      "en": "Clue: Before the blank is the dictionary form 「聞く」, and the sentence ends in the non-past 「思い出す」: something that happens again and again.\nRule: Dictionary form / noun ＋ 「の」 ＋ 「たびに」 = every time: whenever the first thing happens, the second follows."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ついでに」是“顺便做另一件事”，“想起来”不是顺便去做的事。",
+        "en": "「ついでに」 adds a second errand; remembering isn't something you do \"while at it\"."
+      },
+      {
+        "zh": "「聞くわりに」是“就听来说……”，要接和预期不符的评价，“想起学生时代”接不上。",
+        "en": "「聞くわりに」 means \"considering I listen…\" and needs an unexpected evaluation; remembering school days doesn't fit."
+      },
+      {
+        "zh": "「代わりに」是“代替”，“代替听曲子而想起”意思不通。",
+        "en": "「代わりに」 (\"instead of listening\") makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#5"
+    ],
+    "difficulty": 2,
+    "stem": "父は出張の（　）、家族にお土産を買ってくる。",
+    "options": [
+      "たびに",
+      "代わりに",
+      "わりに",
+      "せいで"
+    ],
+    "answer": 0,
+    "full": "父は出張のたびに、家族にお土産を買ってくる。",
+    "tr": {
+      "zh": "爸爸每次出差都会给家人买特产回来。",
+      "en": "Every time my father goes on a business trip, he brings back souvenirs for the family."
+    },
+    "why": {
+      "zh": "线索：空格前是「名词＋の」（「出張の」），句尾「買って くる」是现在形，说的是爸爸一贯的做法。\n规则：「名词＋の＋たびに」表示每逢这件事，都会做后面的事：「出張のたびに」＝每次出差。",
+      "en": "Clue: Before the blank is noun ＋ 「の」 (「出張の」), and the non-past 「買って くる」 describes what father always does.\nRule: Noun ＋ 「の」 ＋ 「たびに」 = on every occasion of that event, the next thing happens: 「出張のたびに」 = every business trip."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「出張の代わりに」是“代替出差”，和带特产回来接不上。",
+        "en": "「出張の代わりに」 (\"instead of the trip\") doesn't lead to bringing souvenirs back."
+      },
+      {
+        "zh": "「出張のわりに」是“就出差来说……”，要接和预期不符的评价，意思不通。",
+        "en": "「出張のわりに」 means \"for a business trip…\" and needs an unexpected evaluation; it makes no sense."
+      },
+      {
+        "zh": "「せいで」用于坏结果的原因，带特产回来不是坏事。",
+        "en": "「せいで」 gives the cause of a bad result; bringing back presents isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-015",
+    "type": "narabe",
+    "refs": [
+      "lesson50#5"
+    ],
+    "difficulty": 2,
+    "stem": "体が弱い私は、[_] [_] [_] [★] 風邪をひいてしまう。",
+    "options": [
+      "が",
+      "たびに",
+      "変わる",
+      "季節"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "体が弱い私は、季節が変わるたびに風邪をひいてしまう。",
+    "tr": {
+      "zh": "体质弱的我每次换季都会感冒。",
+      "en": "My health is weak, so I catch a cold every time the season changes."
+    },
+    "why": {
+      "zh": "线索：有「たびに」和辞书形「変わる」，后面「風邪を ひいて しまう」是每次都会发生的事。\n怎么排：「季節が変わる」是一个小句（主语＋が＋动词），辞书形「変わる」接「たびに」。顺序：季節 → が → 変わる → たびに，★ 是「たびに」。\n容易错：以为「たびに」前要加「の」。「の」只用在名词后（「旅行のたびに」），动词直接用辞书形：「変わるたびに」。",
+      "en": "Clue: The pieces include 「たびに」 and the dictionary form 「変わる」, and 「風邪を ひいて しまう」 is what happens each time.\nOrder: 「季節が変わる」 is a small clause (subject ＋ が ＋ verb), and the dictionary form 「変わる」 takes 「たびに」: 季節 → が → 変わる → たびに. The ★ is 「たびに」.\nTrap: Thinking 「たびに」 needs 「の」. 「の」 is only for nouns (「旅行のたびに」); a verb uses the dictionary form directly: 「変わるたびに」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l50-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#6"
+    ],
+    "difficulty": 2,
+    "stem": "一人暮らしを（　）、料理や洗濯の大変さが分かった。",
+    "options": [
+      "して初めて",
+      "するたびに",
+      "したついでに",
+      "する代わりに"
+    ],
+    "answer": 0,
+    "full": "一人暮らしをして初めて、料理や洗濯の大変さが分かった。",
+    "tr": {
+      "zh": "一个人生活之后，才第一次明白做饭洗衣服有多辛苦。",
+      "en": "It wasn't until I lived alone that I realized how hard cooking and laundry are."
+    },
+    "why": {
+      "zh": "线索：句尾是「大変さが 分かった」，说的是经历了一人生活之后才明白。\n规则：「て形＋初めて」＝做了A之后才第一次B，强调“没做之前不知道”，后面常接「分かった」「気づいた」「知った」。「する」的て形是「して」。",
+      "en": "Clue: The sentence ends 「大変さが 分かった」: the realisation came through the experience of living alone.\nRule: て-form ＋ 「初めて」 = only after doing A did B happen for the first time — you wouldn't have known otherwise; it often goes with 「分かった」, 「気づいた」 or 「知った」. The て-form of 「する」 is 「して」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「するたびに分かった」是“每次一个人住都明白了”，一个人生活是持续的经历，意思不对。",
+        "en": "「するたびに」 (\"every time I live alone\") doesn't fit a single, continuing experience."
+      },
+      {
+        "zh": "「したついでに」是“顺便”，明白辛苦不是顺便做的事。",
+        "en": "「したついでに」 (\"while at it\") doesn't fit coming to a realization."
+      },
+      {
+        "zh": "「する代わりに」是“代替/交换”，和“明白了辛苦”接不上。",
+        "en": "「する代わりに」 (\"instead of / in exchange\") doesn't lead to the realization."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#6"
+    ],
+    "difficulty": 1,
+    "stem": "病気になって（　）、健康の大切さに気づいた。",
+    "options": [
+      "初めて",
+      "たびに",
+      "次第",
+      "とたんに"
+    ],
+    "answer": 0,
+    "full": "病気になって初めて、健康の大切さに気づいた。",
+    "tr": {
+      "zh": "生了病，才第一次意识到健康的重要。",
+      "en": "It was only after I got sick that I realized how important health is."
+    },
+    "why": {
+      "zh": "线索：空格前是て形「なって」，后面是「気づいた」。\n规则：「て形＋初めて」表示经过某件事才第一次意识到：「病気になって初めて」＝生了病才……。",
+      "en": "Clue: Before the blank is the て-form 「なって」, and after it 「気づいた」.\nRule: て-form ＋ 「初めて」 means it took that experience to realise something for the first time: 「病気になって初めて」 = only after getting sick."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たびに」接辞书形或「名詞の」，不接て形。",
+        "en": "「たびに」 follows the dictionary form or 「名詞の」, not the て-form."
+      },
+      {
+        "zh": "「次第」接ます形词干，不接て形。",
+        "en": "「次第」 follows the ます-stem, not the て-form."
+      },
+      {
+        "zh": "「とたんに」是“刚一……就……”，要接た形（なったとたんに），不接て形。",
+        "en": "「とたんに」 means \"the moment…\" and follows the た-form (なったとたんに), not the て-form."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-018",
+    "type": "narabe",
+    "refs": [
+      "lesson50#6"
+    ],
+    "difficulty": 2,
+    "stem": "自分が [★] [_] [_] [_] 、親のありがたさが分かった。",
+    "options": [
+      "初めて",
+      "親",
+      "なって",
+      "に"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "自分が親になって初めて、親のありがたさが分かった。",
+    "tr": {
+      "zh": "自己当了父母，才第一次体会到父母的恩情。",
+      "en": "Only when I became a parent myself did I understand how much I owe my parents."
+    },
+    "why": {
+      "zh": "线索：有て形「なって」和「初めて」，组成「〜て初めて」；后面「分かった」是事后才明白。\n怎么排：「親に なる」（当父母）先连成「親になって」，て形再接「初めて」。顺序：親 → に → なって → 初めて，★ 是「親」。\n容易错：把「初めて」放在「なって」前面。在这个句型里「初めて」接在て形后面：「なって初めて」，不是「初めてなって」。",
+      "en": "Clue: The て-form 「なって」 and 「初めて」 make 「〜て初めて」, and 「分かった」 is the realisation that came after.\nOrder: 「親に なる」 (become a parent) becomes 「親になって」, and the て-form takes 「初めて」: 親 → に → なって → 初めて. The ★ is 「親」.\nTrap: Putting 「初めて」 before 「なって」. In this pattern 「初めて」 follows the て-form: 「なって初めて」, not 「初めてなって」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l50-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#7"
+    ],
+    "difficulty": 2,
+    "stem": "本日は社長（　）、副社長の私がごあいさつ申し上げます。",
+    "options": [
+      "に代わって",
+      "に比べて",
+      "によると",
+      "について"
+    ],
+    "answer": 0,
+    "full": "本日は社長に代わって、副社長の私がごあいさつ申し上げます。",
+    "tr": {
+      "zh": "今天由我这个副社长代替社长致辞。",
+      "en": "Today I, the vice president, will give the greeting in place of the president."
+    },
+    "why": {
+      "zh": "线索：空格前直接是名词「社長」（没有「の」），场合正式（「本日」「申し上げます」），讲的是由我替社长致辞。\n规则：「名词＋に代わって」＝代替某人做某事，比「の代わりに」正式，常用于致辞、通知。",
+      "en": "Clue: The noun 「社長」 comes right before the blank with no 「の」, the setting is formal (「本日」, 「申し上げます」), and the point is that I speak for the president.\nRule: Noun ＋ 「に代わって」 = doing something in someone's place; more formal than 「の代わりに」, common in speeches and announcements."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に比べて」是比较，“和社长相比由我致辞”意思不通。",
+        "en": "「に比べて」 compares, which makes no sense here."
+      },
+      {
+        "zh": "「によると」是信息来源，后面要接传闻，不能接自己的行动。",
+        "en": "「によると」 cites a source for hearsay, not one's own action."
+      },
+      {
+        "zh": "「について」是“关于社长”，致辞的内容不是这里要表达的。",
+        "en": "「について」 (\"about the president\") isn't what is meant; the point is who speaks."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#7"
+    ],
+    "difficulty": 2,
+    "stem": "最近は手紙（　）、メールやSNSで連絡する人がほとんどだ。",
+    "options": [
+      "に代わって",
+      "によると",
+      "のついでに",
+      "のたびに"
+    ],
+    "answer": 0,
+    "full": "最近は手紙に代わって、メールやSNSで連絡する人がほとんどだ。",
+    "tr": {
+      "zh": "最近取代书信，大多数人都用邮件或社交软件联系。",
+      "en": "These days, instead of letters, most people keep in touch by email or social media."
+    },
+    "why": {
+      "zh": "线索：「最近は」和「手紙」对照后面的「メールやSNS」：以前用的东西被新的东西换掉了。\n规则：「名词＋に代わって」除了“替某人做”，还表示新事物取代旧事物：「手紙に代わってメールが主流になった」。",
+      "en": "Clue: 「最近は」 and 「手紙」 are set against 「メールやSNS」: what people used before has been replaced by something new.\nRule: Besides \"on someone's behalf\", noun ＋ 「に代わって」 also means something new taking over from the old: 「手紙に代わってメールが主流になった」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「によると」是“据……说”，“据书信说”和这里的内容不符。",
+        "en": "「によると」 (\"according to letters\") doesn't fit."
+      },
+      {
+        "zh": "「のついでに」是“顺便”，“书信的顺便”意思不通。",
+        "en": "「のついでに」 (\"while doing letters\") makes no sense."
+      },
+      {
+        "zh": "「のたびに」是“每次”，“每次书信”意思不通。",
+        "en": "「のたびに」 (\"every time of letters\") makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l50-021",
+    "type": "narabe",
+    "refs": [
+      "lesson50#7"
+    ],
+    "difficulty": 3,
+    "stem": "本日は [_] [★] [_] [_] 、私がご説明いたします。",
+    "options": [
+      "代わり",
+      "田中",
+      "担当の",
+      "に"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "本日は担当の田中に代わり、私がご説明いたします。",
+    "tr": {
+      "zh": "今天由我代替负责人田中来说明。",
+      "en": "Today I'll give the explanation in place of Tanaka, who is in charge."
+    },
+    "why": {
+      "zh": "线索：有「に」和「代わり」，组成「に代わり」（＝「に代わって」，更书面）；「担当の」是修饰名词的形式。\n怎么排：「担当の」修饰「田中」，「担当の田中」是被代替的人；后接「に 代わり」，再接「私が」说明。顺序：担当の → 田中 → に → 代わり，★ 是「田中」。\n容易错：把「担当の」放在「代わり」前面（「田中に担当の代わり」）。「〜の」修饰紧跟其后的名词，被代替的是「田中」本人。",
+      "en": "Clue: 「に」 and 「代わり」 make 「に代わり」 (= 「に代わって」, more formal), and 「担当の」 is a noun modifier.\nOrder: 「担当の」 modifies 「田中」 — 「担当の田中」 is the person being replaced — then 「に 代わり」, then 「私が」 explains: 担当の → 田中 → に → 代わり. The ★ is 「田中」.\nTrap: Putting 「担当の」 before 「代わり」 (「田中に担当の代わり」). A 「〜の」 phrase modifies the noun right after it, and the one being replaced is Tanaka himself."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l50-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson50#1"
+    ],
+    "difficulty": 2,
+    "stem": "同僚に頼まれて今度の日曜日に出勤する（　）、来週の水曜日に休みをもらうことになった。",
+    "options": [
+      "ついでに",
+      "たびに",
+      "とおりに",
+      "代わりに"
+    ],
+    "answer": 3,
+    "full": "同僚に頼まれて今度の日曜日に出勤する代わりに、来週の水曜日に休みをもらうことになった。",
+    "tr": {
+      "zh": "受同事之托这个星期天去上班，作为交换，下周三休息一天。",
+      "en": "A colleague asked me to work this Sunday, and in return I get next Wednesday off."
+    },
+    "why": {
+      "zh": "线索：前面是「日曜日に出勤する」，后面是「水曜日に休みをもらう」：用一件事换另一件事。\n规则：「动词普通形＋代わりに」＝作为……的交换、补偿，做了前面的事，就得到（或付出）后面的事。",
+      "en": "Clue: 「日曜日に出勤する」 before the blank, 「水曜日に休みをもらう」 after it: one thing in return for the other.\nRule: Verb plain form + 「代わりに」 = \"in exchange for, to make up for\": doing the first brings (or costs) the second."
+    },
+    "wrong": [
+      {
+        "zh": "「ついでに」是“顺便”，要利用同一个机会做另一件事，星期天上班和星期三休息不是同一个机会。",
+        "en": "「ついでに」 means \"while I'm at it\", using the same occasion; working Sunday and taking Wednesday off aren't one occasion."
+      },
+      {
+        "zh": "「たびに」是“每次……都”，表示反复，而这里说的是「今度の日曜日」这一次。",
+        "en": "「たびに」 means \"every time\", something repeated; this is about one time, 「今度の日曜日」."
+      },
+      {
+        "zh": "「とおりに」是“按照……那样”，“按照上班那样休息”意思不通。",
+        "en": "「とおりに」 means \"exactly as\"; \"take a day off exactly as I work\" makes no sense."
+      },
+      null
+    ]
+  }
+]

@@ -1,0 +1,744 @@
+[
+  {
+    "id": "n3-l43-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#1"
+    ],
+    "difficulty": 1,
+    "stem": "部屋の電気がついている。田中さんはもう帰ってきている（　）。",
+    "options": [
+      "に違いない",
+      "はずがない",
+      "おそれがある",
+      "ものか"
+    ],
+    "answer": 0,
+    "full": "部屋の電気がついている。田中さんはもう帰ってきているに違いない。",
+    "tr": {
+      "zh": "房间的灯亮着。田中一定已经回来了。",
+      "en": "The light in the room is on. Tanaka must already be home."
+    },
+    "why": {
+      "zh": "线索：前一句「部屋の電気がついている」是看到的证据，后一句根据它做判断。\n规则：普通形（「いる」「あった」）＋「に違いない」＝根据证据做出很有把握的判断，“一定是……”。",
+      "en": "Clue: The first sentence, 「部屋の電気がついている」, is the evidence; the second sentence draws a conclusion from it.\nRule: Plain form (「いる」「あった」) ＋ 「に違いない」 = a confident judgment based on evidence: \"must be …\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はずがない」是“不可能已经回来”，和“灯亮着”这个证据相反。",
+        "en": "「はずがない」 would say he can't be home — the opposite of what the light suggests."
+      },
+      {
+        "zh": "「おそれがある」只用于担心坏事发生，“田中回来了”不是坏事。",
+        "en": "「おそれがある」 is only for feared bad outcomes; Tanaka being home isn't one."
+      },
+      {
+        "zh": "「ものか」是强烈否定（怎么可能回来！），和证据矛盾。",
+        "en": "「ものか」 is an emphatic denial (as if he's home!), which contradicts the evidence."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#1"
+    ],
+    "difficulty": 2,
+    "stem": "あの二人はいつも一緒にいるし、よく手をつないでいる。恋人（　）。",
+    "options": [
+      "に違いない",
+      "のはずがない",
+      "なわけがない",
+      "のおそれがある"
+    ],
+    "answer": 0,
+    "full": "あの二人はいつも一緒にいるし、よく手をつないでいる。恋人に違いない。",
+    "tr": {
+      "zh": "那两个人总是在一起，还经常牵着手。一定是恋人。",
+      "en": "Those two are always together and often hold hands. They must be a couple."
+    },
+    "why": {
+      "zh": "线索：用「し」列出两条根据（总在一起、常牵手），后面做判断；空格前是名词「恋人」，没有「の」「な」。\n规则：名词直接＋「に違いない」（不加「だ」「の」）＝根据这些证据，“一定是……”。",
+      "en": "Clue: 「し」 lists two pieces of evidence (always together, often holding hands) before a judgment; the noun 「恋人」 comes before the blank with no 「の」 or 「な」.\nRule: Noun directly ＋ 「に違いない」 (no 「だ」 or 「の」) = from this evidence, \"must be …\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はずがない」是“不可能是”，和前面的根据正好相反。",
+        "en": "「はずがない」 is \"can't be\", the opposite of what the evidence says."
+      },
+      {
+        "zh": "「わけがない」也是“不可能”，和前面的根据矛盾。",
+        "en": "「わけがない」 also means \"no way\", which contradicts the evidence."
+      },
+      {
+        "zh": "「おそれがある」用于担心坏事发生，“是恋人”不是要担心的坏事。",
+        "en": "「おそれがある」 is a worry that something bad may happen; being a couple isn't a danger."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-003",
+    "type": "narabe",
+    "refs": [
+      "lesson43#1"
+    ],
+    "difficulty": 2,
+    "stem": "こんなに渋滞しているのは、どこかで [_] [_] [★] [_]。",
+    "options": [
+      "に",
+      "事故が",
+      "違いない",
+      "あった"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "こんなに渋滞しているのは、どこかで事故があったに違いない。",
+    "tr": {
+      "zh": "堵成这样，一定是哪里出了事故。",
+      "en": "Traffic this bad — there must have been an accident somewhere."
+    },
+    "why": {
+      "zh": "线索：选项里有「に」和「違いない」，是固定说法「に違いない」；前面「こんなに渋滞している」是证据。\n怎么排：先连「に違いない」，它接在普通形后面；「事故があった」是推断的内容。顺序：事故が → あった → に → 違いない，★ 是「に」。\n容易错：把「に」放到「事故が」后面（事故にあった）。「に」要和「違いない」连在一起，接在た形「あった」后面。",
+      "en": "Clue: The pieces 「に」 and 「違いない」 make the set phrase 「に違いない」; 「こんなに渋滞している」 before them is the evidence.\nOrder: Join 「に違いない」 first; it follows a plain form, and 「事故があった」 is what is being inferred: 事故が → あった → に → 違いない. The ★ is 「に」.\nTrap: Putting 「に」 after 「事故が」 (事故にあった). 「に」 belongs with 「違いない」, after the た-form 「あった」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l43-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#2"
+    ],
+    "difficulty": 2,
+    "stem": "A「今度の日曜、焼き肉食べ放題に行くんだけど、一緒にどう？」\nB「食べ放題？ そんなの、行く（　）じゃない！」",
+    "options": [
+      "に決まってる",
+      "に違いない",
+      "ものか",
+      "おそれがある"
+    ],
+    "answer": 0,
+    "full": "A「今度の日曜、焼き肉食べ放題に行くんだけど、一緒にどう？」 B「食べ放題？ そんなの、行くに決まってるじゃない！」",
+    "tr": {
+      "zh": "A：这个星期天要去烤肉自助，一起去吗？ B：自助？那当然要去啊！",
+      "en": "A: We're going to an all-you-can-eat yakiniku place this Sunday — want to come? B: All-you-can-eat? Of course I'm going!"
+    },
+    "why": {
+      "zh": "线索：B听到「食べ放題？」很兴奋，用了口语的「そんなの」和句尾「じゃない！」。\n规则：普通形＋「に決まっている」（口语「に決まってる」）＝当然、不用说，说话人主观上非常确信，常和「じゃない」「でしょう」连用。",
+      "en": "Clue: B is excited by 「食べ放題？」 and speaks casually: 「そんなの」 and the ending 「じゃない！」.\nRule: Plain form ＋ 「に決まっている」 (spoken: 「に決まってる」) = of course, it goes without saying — strong personal certainty, often with 「じゃない」 or 「でしょう」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に違いない」是根据证据推断别人或事物，不用来说自己的意愿，也不接「じゃない」。",
+        "en": "「に違いない」 infers something from evidence; it isn't used for your own intention, and 「〜に違いないじゃない」 isn't said."
+      },
+      {
+        "zh": "「ものか」是“才不去呢”，和听到自助餐时兴奋的语气相反，后面也不能接「じゃない」。",
+        "en": "「ものか」 means \"no way I'm going\" — the opposite of B's excitement — and can't take 「じゃない」."
+      },
+      {
+        "zh": "「おそれがある」用于担心坏事，自己去吃自助不是坏事。",
+        "en": "「おそれがある」 is for feared bad outcomes; going to a buffet isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#2"
+    ],
+    "difficulty": 2,
+    "stem": "そんな甘い計画、失敗する（　）よ。やめたほうがいい。",
+    "options": [
+      "に決まってる",
+      "わけがない",
+      "はずがない",
+      "ことはない"
+    ],
+    "answer": 0,
+    "full": "そんな甘い計画、失敗するに決まってるよ。やめたほうがいい。",
+    "tr": {
+      "zh": "那么天真的计划，肯定会失败的。还是别做了。",
+      "en": "A plan that naive is bound to fail. You'd better drop it."
+    },
+    "why": {
+      "zh": "线索：「そんな甘い計画」带着否定的评价，空格后是「よ」，接着劝「やめたほうがいい」。\n规则：普通形＋「に決まってる」＝肯定会……，说话人主观上非常确信，口语。",
+      "en": "Clue: 「そんな甘い計画」 already judges the plan negatively, 「よ」 follows the blank, and then comes the advice 「やめたほうがいい」.\nRule: Plain form ＋ 「に決まってる」 = is bound to …, strong personal certainty; spoken."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「失敗するわけがない」是“不可能失败”，和“还是别做了”矛盾。",
+        "en": "「失敗するわけがない」 means \"it can't possibly fail\", which contradicts \"you'd better not\"."
+      },
+      {
+        "zh": "「失敗するはずがない」是“不会失败”，那就不必劝人放弃了。",
+        "en": "「失敗するはずがない」 means \"it shouldn't fail\", so there would be no reason to say \"don't do it\"."
+      },
+      {
+        "zh": "「失敗することはない」是“不会失败／不必担心失败”，和否定的评价及劝阻都不合。",
+        "en": "「失敗することはない」 means \"it won't fail\", which fits neither the scornful 「甘い計画」 nor the advice to drop it."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-006",
+    "type": "narabe",
+    "refs": [
+      "lesson43#2"
+    ],
+    "difficulty": 1,
+    "stem": "あんなに毎日練習しているんだから、あのチームが [_] [_] [★] [_]。",
+    "options": [
+      "いる",
+      "に",
+      "勝つ",
+      "決まって"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "あんなに毎日練習しているんだから、あのチームが勝つに決まっている。",
+    "tr": {
+      "zh": "每天那么努力练习，那支队肯定会赢。",
+      "en": "They practice that hard every day, so that team is definitely going to win."
+    },
+    "why": {
+      "zh": "线索：「に」「決まって」「いる」连成固定说法「に決まっている」；前面「毎日練習しているんだから」是理由。\n怎么排：先连「に決まっている」，前面接动词普通形「勝つ」。顺序：勝つ → に → 決まって → いる，★ 是「決まって」。\n容易错：把「勝つ」放到「に」和「決まって」中间。「に決まっている」三块连在一起不拆开，判断的内容整个放在它前面。",
+      "en": "Clue: 「に」, 「決まって」 and 「いる」 make the set phrase 「に決まっている」; 「毎日練習しているんだから」 before it is the reason.\nOrder: Join 「に決まっている」 first and put the plain-form verb 「勝つ」 before it: 勝つ → に → 決まって → いる. The ★ is 「決まって」.\nTrap: Putting 「勝つ」 between 「に」 and 「決まって」. 「に決まっている」 stays in one piece, and what is being judged goes entirely before it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l43-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#3"
+    ],
+    "difficulty": 2,
+    "stem": "台風の接近により、明日は各地で洪水の（　）。",
+    "options": [
+      "おそれがあります",
+      "に違いありません",
+      "はずがありません",
+      "ものです"
+    ],
+    "answer": 0,
+    "full": "台風の接近により、明日は各地で洪水のおそれがあります。",
+    "tr": {
+      "zh": "由于台风接近，明天各地有发生洪水的危险。",
+      "en": "With the typhoon approaching, there is a risk of flooding in many areas tomorrow."
+    },
+    "why": {
+      "zh": "线索：空格前是「名词＋の」（洪水の）；「台風の接近により」「各地で」是新闻、天气预报的说法。\n规则：名词＋「の」／动词辞书形＋「おそれがある」＝有发生不好事情的危险，多用于新闻、预报和正式提醒。",
+      "en": "Clue: Before the blank is noun ＋ 「の」 (洪水の); 「台風の接近により」 and 「各地で」 are news / weather-forecast language.\nRule: Noun ＋ 「の」 / dictionary form ＋ 「おそれがある」 = there is a risk of something bad; typical of news, forecasts and formal warnings."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に違いない」前面不能加「の」（应为「洪水に違いない」），而且天气预报不用这种主观断定。",
+        "en": "「に違いない」 can't follow 「の」 (it would be 「洪水に違いない」), and a forecast doesn't make that kind of personal call."
+      },
+      {
+        "zh": "「洪水のはずがありません」是“不可能发洪水”，和台风接近的前提矛盾。",
+        "en": "「洪水のはずがありません」 says a flood is impossible, contradicting the approaching typhoon."
+      },
+      {
+        "zh": "「〜のものです」是“是……的东西”，“明天各地是洪水的东西”说不通。",
+        "en": "「〜のものです」 means \"it is a thing of …\"; \"tomorrow it is a thing of floods\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#3"
+    ],
+    "difficulty": 2,
+    "stem": "このまま雨が降り続くと、山の道が崩れる（　）ので、近づかないでください。",
+    "options": [
+      "おそれがある",
+      "わけがない",
+      "ことはない",
+      "はずがない"
+    ],
+    "answer": 0,
+    "full": "このまま雨が降り続くと、山の道が崩れるおそれがあるので、近づかないでください。",
+    "tr": {
+      "zh": "雨再这样下下去，山路恐怕会塌方，请不要靠近。",
+      "en": "If the rain keeps up like this, the mountain road may collapse, so please stay away from it."
+    },
+    "why": {
+      "zh": "线索：「このまま…と」是条件，句末提醒「近づかないでください」；空格后还接着「ので」。\n规则：动词辞书形＋「おそれがある」＝恐怕会……（坏事），用于提醒、警告；「おそれがある」后面可以接「ので」。",
+      "en": "Clue: 「このまま…と」 sets a condition, the sentence ends with the warning 「近づかないでください」, and 「ので」 follows the blank.\nRule: Dictionary form ＋ 「おそれがある」 = there is a danger that … (something bad), used for warnings; 「ので」 can follow it."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「崩れるわけがない」是“不可能塌”，那就不需要提醒别靠近了。",
+        "en": "「崩れるわけがない」 says it can't collapse — then there'd be no reason to tell people to stay away."
+      },
+      {
+        "zh": "「崩れることはない」是“不会塌”，那就没必要提醒别靠近。",
+        "en": "「崩れることはない」 means \"it won't collapse\", so there would be no need for the warning."
+      },
+      {
+        "zh": "「崩れるはずがない」是“不可能塌”，和后面的警告矛盾。",
+        "en": "「崩れるはずがない」 means \"it can't collapse\", which contradicts the warning."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-009",
+    "type": "narabe",
+    "refs": [
+      "lesson43#3"
+    ],
+    "difficulty": 2,
+    "stem": "このまま景気が悪くなると、会社が [_] [★] [_] [_] と言われている。",
+    "options": [
+      "が",
+      "ある",
+      "倒産する",
+      "おそれ"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "このまま景気が悪くなると、会社が倒産するおそれがあると言われている。",
+    "tr": {
+      "zh": "据说经济再这样恶化下去，公司恐怕会倒闭。",
+      "en": "People say that if the economy keeps getting worse, the company may go bankrupt."
+    },
+    "why": {
+      "zh": "线索：「おそれ」「が」「ある」连成「おそれがある」；前面「景気が悪くなると」说的是一个坏结果。\n怎么排：先连「おそれがある」，前面用辞书形「倒産する」直接修饰「おそれ」。顺序：倒産する → おそれ → が → ある，★ 是「おそれ」。\n容易错：把「おそれ」放到「倒産する」前面。修饰语放在名词前：「倒産するおそれ」（会倒闭的危险），再接「がある」。",
+      "en": "Clue: 「おそれ」, 「が」 and 「ある」 make 「おそれがある」; 「景気が悪くなると」 before it points to a bad outcome.\nOrder: Join 「おそれがある」 first, with the dictionary form 「倒産する」 directly modifying 「おそれ」: 倒産する → おそれ → が → ある. The ★ is 「おそれ」.\nTrap: Putting 「おそれ」 before 「倒産する」. The modifier comes before the noun — 「倒産するおそれ」 (a risk of going bankrupt) — and then 「がある」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l43-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#4"
+    ],
+    "difficulty": 2,
+    "stem": "A「あれ、今日の会議って何時から（　）？」\nB「3時からですよ。」",
+    "options": [
+      "だったっけ",
+      "だったものか",
+      "に決まってる",
+      "だったことか"
+    ],
+    "answer": 0,
+    "full": "A「あれ、今日の会議って何時からだったっけ？」 B「3時からですよ。」",
+    "tr": {
+      "zh": "A：咦，今天的会是几点开始来着？ B：三点开始哦。",
+      "en": "A: Huh, what time does today's meeting start again? B: From three."
+    },
+    "why": {
+      "zh": "线索：A先说「あれ」（咦），一时想不起来，句尾是问号，B马上回答了时间。\n规则：名词＋「だった」＋「っけ」＝“……来着？”，确认以前知道、现在记不清的事，口语。\n容易错：看到「だった」就以为在说过去的事。「何時からだったっけ」问的是今天的会，这里的「だった」表示“我以前知道、现在忘了”。",
+      "en": "Clue: A starts with 「あれ」, unable to recall something, the line ends in a question mark, and B answers with the time.\nRule: Noun ＋ 「だった」 ＋ 「っけ」 = \"what was … again?\", checking something you once knew but can't recall; spoken.\nTrap: Taking 「だった」 as past time. 「何時からだったっけ」 asks about today's meeting; here 「だった」 signals \"I knew this once and forgot\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ものか」是强烈否定或反问（才不……呢），不是在问自己忘了的事。",
+        "en": "「ものか」 is a strong denial (\"as if…\"), not asking about something you've forgotten."
+      },
+      {
+        "zh": "「に決まってる」是“肯定是”，可A不知道几点，后面还在问对方。",
+        "en": "「に決まってる」 is \"it's bound to be\", but A doesn't know the time and is asking."
+      },
+      {
+        "zh": "「ことか」是感叹“多么……啊”（どんなに待ったことか），不用于询问时间。",
+        "en": "「ことか」 is an exclamation (\"how…!\", どんなに待ったことか), not a question about the time."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#4"
+    ],
+    "difficulty": 2,
+    "stem": "田中さんの家って、駅から（　）？ 前に一度行ったけど、忘れちゃった。",
+    "options": [
+      "遠かったっけ",
+      "遠いに違いない",
+      "遠いものか",
+      "遠かったことか"
+    ],
+    "answer": 0,
+    "full": "田中さんの家って、駅から遠かったっけ？ 前に一度行ったけど、忘れちゃった。",
+    "tr": {
+      "zh": "田中家离车站远来着？以前去过一次，但忘了。",
+      "en": "Was Tanaka's place far from the station? I went once before, but I've forgotten."
+    },
+    "why": {
+      "zh": "线索：后面说「前に一度行ったけど、忘れちゃった」——以前知道，现在想不起来；空格后是问号。\n规则：い形容词过去形（「遠い」→「遠かった」）＋「っけ」＝“……来着？”，想确认记不清的事。",
+      "en": "Clue: The speaker adds 「前に一度行ったけど、忘れちゃった」 — knew once, can't remember now; a question mark follows the blank.\nRule: Past form of an い-adjective (「遠い」 → 「遠かった」) ＋ 「っけ」 = \"was it … again?\", checking something you can't quite recall."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に違いない」是“一定是”，可说话人说自己忘了，不能这么确定。",
+        "en": "「に違いない」 is \"it must be\", but the speaker says they've forgotten, so they can't be sure."
+      },
+      {
+        "zh": "「遠いものか」是“哪里远了！”的强烈否定，和“忘了”不符。",
+        "en": "「遠いものか」 is a strong denial (\"far? hardly!\"), which doesn't fit \"I've forgotten\"."
+      },
+      {
+        "zh": "「遠かったことか」是感叹“多么远啊”，要和「どんなに」等一起用，也不是在问。",
+        "en": "「遠かったことか」 is an exclamation (\"how far it was!\") used with words like 「どんなに」; it isn't a question."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-012",
+    "type": "narabe",
+    "refs": [
+      "lesson43#4"
+    ],
+    "difficulty": 2,
+    "stem": "A「この漢字、[_] [_] [_] [★]。」\nB「わたしもわからないなあ。辞書で調べてみよう。」",
+    "options": [
+      "読む",
+      "っけ",
+      "何て",
+      "んだ"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "A「この漢字、何て読むんだっけ。」 B「わたしもわからないなあ。辞書で調べてみよう。」",
+    "tr": {
+      "zh": "A：这个汉字怎么读来着？ B：我也不知道啊。查查字典吧。",
+      "en": "A: How do you read this kanji again? B: I don't know either. Let's look it up in the dictionary."
+    },
+    "why": {
+      "zh": "线索：「んだ」「っけ」能连成「んだっけ」，B回答「わたしもわからない」，A在问一件想不起来的事。\n怎么排：「何て読む」（怎么读）是一个整体；动词现在形问“来着”时最常说「〜んだっけ」，所以「んだ」放在「っけ」前面。顺序：何て → 読む → んだ → っけ，★ 是「っけ」。\n容易错：把「っけ」直接接在「読む」后面（読むっけ）。「んだ」这一块只能夹在「読む」和「っけ」中间：「読むんだっけ」。",
+      "en": "Clue: 「んだ」 and 「っけ」 make 「んだっけ」, and B replies 「わたしもわからない」 — A is asking about something he can't recall.\nOrder: 「何て読む」 (how is it read) is one unit; with a present-tense verb the usual form is 「〜んだっけ」, so 「んだ」 goes before 「っけ」: 何て → 読む → んだ → っけ. The ★ is 「っけ」.\nTrap: Attaching 「っけ」 straight to 「読む」 (読むっけ). The 「んだ」 piece can only sit between 「読む」 and 「っけ」: 「読むんだっけ」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l43-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#5"
+    ],
+    "difficulty": 1,
+    "stem": "あんな失礼な店、二度と行く（　）。",
+    "options": [
+      "ものか",
+      "ことか",
+      "に違いない",
+      "ものだ"
+    ],
+    "answer": 0,
+    "full": "あんな失礼な店、二度と行くものか。",
+    "tr": {
+      "zh": "那么没礼貌的店，再也不去了！",
+      "en": "A shop that rude? I'm never going there again!"
+    },
+    "why": {
+      "zh": "线索：「二度と」后面要接否定意思，「あんな失礼な店」带着怒气。\n规则：动词辞书形＋「ものか」＝“才不……！”，形式上没有「ない」，意思却是强烈否定，带赌气、不服的语气。\n容易错：觉得句尾没有「ない」，「二度と」就接不上。「ものか」本身就是强烈否定，「二度と行くものか」＝再也不去了。",
+      "en": "Clue: 「二度と」 needs a negative meaning, and 「あんな失礼な店」 is said in anger.\nRule: Dictionary form ＋ 「ものか」 = \"as if I would …!\" — there's no 「ない」, yet it is a strong denial, defiant or sulky in tone.\nTrap: Thinking 「二度と」 can't work without a 「ない」 at the end. 「ものか」 is itself a strong negative: 「二度と行くものか」 = I'm never going again."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことか」是感叹“多么……啊”，前面要有「どんなに」「何度」之类，和「二度と」接不上。",
+        "en": "「ことか」 is an exclamation (\"how…!\") that needs a word like 「どんなに」 or 「何度」; it can't go with 「二度と」."
+      },
+      {
+        "zh": "「二度と」要求否定，「行くに違いない」是肯定判断，接不上。",
+        "en": "「二度と」 requires a negative; 「行くに違いない」 is an affirmative conclusion."
+      },
+      {
+        "zh": "「二度と」要求否定，「行くものだ」是“理应去”的肯定说法。",
+        "en": "「二度と」 needs a negative, and 「行くものだ」 is affirmative (\"one should go\")."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#5"
+    ],
+    "difficulty": 2,
+    "stem": "こんな仕事、簡単（　）。毎日夜中までかかっているんだよ。",
+    "options": [
+      "なものか",
+      "に違いない",
+      "に決まってる",
+      "なはずだ"
+    ],
+    "answer": 0,
+    "full": "こんな仕事、簡単なものか。毎日夜中までかかっているんだよ。",
+    "tr": {
+      "zh": "这种工作，哪里简单了！每天都要干到半夜呢。",
+      "en": "This job, easy? No way. It takes me till midnight every day."
+    },
+    "why": {
+      "zh": "线索：后一句「毎日夜中までかかっているんだよ」说明工作一点也不简单；空格前是な形容词「簡単」。\n规则：な形容词＋「な」＋「ものか」＝“哪里……了！”，强烈否定，用来反驳别人的看法。",
+      "en": "Clue: The next sentence, 「毎日夜中までかかっているんだよ」, shows the job is anything but simple; 「簡単」 before the blank is a な-adjective.\nRule: な-adjective ＋ 「な」 ＋ 「ものか」 = \"… my foot!\", a strong denial used to push back against someone's view."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に違いない」是“一定很简单”，和“每天干到半夜”矛盾。",
+        "en": "「に違いない」 would say \"it must be easy\", contradicting \"till midnight every day\"."
+      },
+      {
+        "zh": "「に決まってる」也是肯定“当然简单”，和后一句矛盾。",
+        "en": "「に決まってる」 also asserts \"of course it's easy\", which contradicts the next sentence."
+      },
+      {
+        "zh": "「はずだ」是“应该简单”，同样是肯定，和“每天干到半夜”不符。",
+        "en": "「はずだ」 is \"it should be easy\", again a positive claim that clashes with working till midnight every day."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-015",
+    "type": "narabe",
+    "refs": [
+      "lesson43#5"
+    ],
+    "difficulty": 1,
+    "stem": "あんな弱いチームに [★] [_] [_] [_]。",
+    "options": [
+      "もの",
+      "絶対に",
+      "か",
+      "負ける"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "あんな弱いチームに絶対に負けるものか。",
+    "tr": {
+      "zh": "才不会输给那么弱的队！",
+      "en": "There's no way we'll lose to a team that weak!"
+    },
+    "why": {
+      "zh": "线索：「もの」「か」连成「ものか」，放句尾表示“才不会……”；「あんな弱いチームに」带着不服气。\n怎么排：「負ける」用辞书形接「ものか」；副词「絶対に」修饰「負ける」，放在它前面。顺序：絶対に → 負ける → もの → か，★ 是「絶対に」。\n容易错：把「絶対に」放到「負ける」后面。副词要放在它修饰的动词前面，「ものか」留在句尾。",
+      "en": "Clue: 「もの」 and 「か」 make 「ものか」, which ends the sentence: \"no way I'll …\"; 「あんな弱いチームに」 sounds defiant.\nOrder: 「負ける」 in the dictionary form takes 「ものか」; the adverb 「絶対に」 modifies 「負ける」 and goes before it: 絶対に → 負ける → もの → か. The ★ is 「絶対に」.\nTrap: Putting 「絶対に」 after 「負ける」. The adverb goes before the verb it modifies, and 「ものか」 stays at the end."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l43-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#1"
+    ],
+    "difficulty": 2,
+    "stem": "田中さんは朝からずっとせきをしているし、顔も赤くて熱がありそうだ。きっとかぜを（　）。",
+    "options": [
+      "ひくわけにはいかない",
+      "ひいたことになっている",
+      "ひいているはずがない",
+      "ひいているに違いない"
+    ],
+    "answer": 3,
+    "full": "田中さんは朝からずっとせきをしているし、顔も赤くて熱がありそうだ。きっとかぜをひいているに違いない。",
+    "tr": {
+      "zh": "田中从早上起就一直咳嗽，脸也红红的，好像在发烧。一定是感冒了。",
+      "en": "Tanaka has been coughing all morning, and his face is red as if he had a fever. He must have a cold."
+    },
+    "why": {
+      "zh": "线索：前面有根据「せきをしている」「熱がありそうだ」，后面有「きっと」：说话人很有把握地推测。\n规则：「普通形＋に違いない」＝一定是……，根据看到的情况作出确信的推测，常和「きっと」一起用。",
+      "en": "Clue: Evidence first, 「せきをしている」 and 「熱がありそうだ」, then 「きっと」: the speaker is guessing with confidence.\nRule: Plain form + 「に違いない」 = \"must be / surely\", a confident guess from what one sees, often with 「きっと」."
+    },
+    "wrong": [
+      {
+        "zh": "「わけにはいかない」是“（情理上）不能……”，说的是自己不能做的事，不是对别人情况的推测。",
+        "en": "「わけにはいかない」 means \"can't (it wouldn't be right)\" about one's own action; it isn't a guess about someone else."
+      },
+      {
+        "zh": "「ことになっている」表示规定或约定，感冒不是规定出来的。",
+        "en": "「ことになっている」 states a rule or an arrangement; catching a cold isn't arranged."
+      },
+      {
+        "zh": "「はずがない」是“不可能……”，和前面咳嗽、脸红的根据矛盾。",
+        "en": "「はずがない」 means \"can't possibly\", which contradicts the coughing and red face."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n3-l43-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#3"
+    ],
+    "difficulty": 2,
+    "stem": "台風が近づいているため、今夜から明日の朝にかけて、この辺りの川の水が急に（　）。",
+    "options": [
+      "増えたことがあります",
+      "増えるおそれがあります",
+      "増えることになっています",
+      "増えるわけにはいきません"
+    ],
+    "answer": 1,
+    "full": "台風が近づいているため、今夜から明日の朝にかけて、この辺りの川の水が急に増えるおそれがあります。",
+    "tr": {
+      "zh": "由于台风正在接近，今晚到明天早上，这一带的河水有可能突然上涨。",
+      "en": "With the typhoon approaching, the rivers around here may rise suddenly between tonight and tomorrow morning."
+    },
+    "why": {
+      "zh": "线索：原因是「台風が近づいている」，时间是「今夜から明日の朝にかけて」：在说今后可能发生的坏事。\n规则：「动词辞书形＋おそれがある」＝有……的危险、恐怕会……，只用于不希望发生的事，多见于新闻、天气预报。",
+      "en": "Clue: The cause is 「台風が近づいている」 and the time is 「今夜から明日の朝にかけて」: something bad that may happen from now on.\nRule: Verb dictionary form + 「おそれがある」 = \"there is a risk that …\", only for unwelcome events; common in news and weather reports."
+    },
+    "wrong": [
+      {
+        "zh": "「たことがある」说的是过去的经历，和「今夜から明日の朝にかけて」这个将来的时间不合。",
+        "en": "「たことがある」 is about past experience; it clashes with the future time 「今夜から明日の朝にかけて」."
+      },
+      null,
+      {
+        "zh": "「ことになっている」表示规定或安排，河水上涨不是谁安排的。",
+        "en": "「ことになっている」 states a rule or schedule; nobody schedules a river to rise."
+      },
+      {
+        "zh": "「わけにはいかない」是人“（情理上）不能……”，主语不能是「川の水」。",
+        "en": "「わけにはいかない」 is a person's \"can't (it wouldn't be right)\"; 「川の水」 can't be its subject."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-018",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#6"
+    ],
+    "difficulty": 1,
+    "stem": "この橋は六十年も前に造られたもので、いつ（　）と専門家も心配している。",
+    "options": [
+      "壊れるものか",
+      "壊れてもおかしくない",
+      "壊れないことはない",
+      "壊れたに違いない"
+    ],
+    "answer": 1,
+    "full": "この橋は六十年も前に造られたもので、いつ壊れてもおかしくないと専門家も心配している。",
+    "tr": {
+      "zh": "这座桥是六十年前建的，专家也担心它随时坏掉都不奇怪。",
+      "en": "This bridge was built sixty years ago, and experts worry it could collapse at any moment."
+    },
+    "why": {
+      "zh": "线索：前面有「いつ」（什么时候），后面是「心配している」（担心）。\n规则：「いつ＋动词て形＋もおかしくない」＝随时都可能……，根据情况判断某事很可能发生。\n辨析：「〜に違いない」是断定，而且「いつ」和断定的过去形「壊れた」接不上。",
+      "en": "Clue: 「いつ」 (when) comes before, and 「心配している」 (worried) after.\nRule: 「いつ + verb te-form + もおかしくない」 = could happen at any moment: judging from the situation that it is quite likely.\nContrast: 「〜に違いない」 is a firm conclusion, and 「いつ」 can't go with the past 「壊れた」."
+    },
+    "wrong": [
+      {
+        "zh": "「ものか」是“怎么会……”的强烈否定，和“担心”矛盾。",
+        "en": "「ものか」 is a strong denial, \"as if it would…\", which contradicts \"worried\"."
+      },
+      null,
+      {
+        "zh": "「ないことはない」是“也不是不……”，和「いつ」连不成句，也表达不出担心。",
+        "en": "「ないことはない」 means \"it's not that it won't…\"; it doesn't work with 「いつ」 and doesn't express worry."
+      },
+      {
+        "zh": "「たに違いない」是对已发生的事的断定；桥还没坏，而且「いつ」不能和它搭配。",
+        "en": "「たに違いない」 is a firm guess about something that already happened; the bridge hasn't collapsed, and 「いつ」 can't pair with it."
+      }
+    ]
+  },
+  {
+    "id": "n3-l43-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson43#6"
+    ],
+    "difficulty": 2,
+    "stem": "山田さんはこの十年で会社の売り上げを大きく伸ばしてきた人だから、次の社長に（　）。",
+    "options": [
+      "選ばれるおそれがある",
+      "選ばれるはずがない",
+      "選ばれかねない",
+      "選ばれても不思議ではない"
+    ],
+    "answer": 3,
+    "full": "山田さんはこの十年で会社の売り上げを大きく伸ばしてきた人だから、次の社長に選ばれても不思議ではない。",
+    "tr": {
+      "zh": "山田这十年让公司的销售额大幅增长，就算被选为下一任社长也不奇怪。",
+      "en": "Yamada has grown the company's sales enormously over the past ten years, so it would be no surprise if he were chosen as the next president."
+    },
+    "why": {
+      "zh": "线索：前面是好成绩「売り上げを大きく伸ばしてきた」＋「から」，后面是一件好事（当社长）。\n规则：「动词て形＋も不思議ではない」＝……也不奇怪，表示在情理之中；好事坏事都能用。\n辨析：「〜おそれがある」「〜かねない」只用于不希望发生的坏事；当社长对他来说是好事。",
+      "en": "Clue: A strong record, 「売り上げを大きく伸ばしてきた」 + 「から」, leads to good news (becoming president).\nRule: 「verb te-form + も不思議ではない」 = it wouldn't be surprising if…: only to be expected; fine for good or bad things.\nContrast: 「〜おそれがある」 and 「〜かねない」 are only for unwanted outcomes; becoming president is good news for him."
+    },
+    "wrong": [
+      {
+        "zh": "「おそれがある」只用于坏事，不能说好事“恐怕会被选上”。",
+        "en": "「おそれがある」 is only for bad outcomes; being chosen is not something to fear here."
+      },
+      {
+        "zh": "「はずがない」是“不可能”，和前面的好成绩以及「から」矛盾。",
+        "en": "「はずがない」 means \"can't possibly\", which contradicts the strong record and 「から」."
+      },
+      {
+        "zh": "「かねない」（第44课）表示可能出现坏结果，当社长不是坏事。",
+        "en": "「かねない」 (lesson 44) warns of a bad result; becoming president isn't one."
+      },
+      null
+    ]
+  }
+]

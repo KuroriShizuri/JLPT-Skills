@@ -1,0 +1,784 @@
+[
+  {
+    "id": "n3-l57-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#1"
+    ],
+    "difficulty": 1,
+    "stem": "留学中は家族に会えなくて、（　）寂しかったことか。",
+    "options": [
+      "どんなに",
+      "決して",
+      "めったに",
+      "別に"
+    ],
+    "answer": 0,
+    "full": "留学中は家族に会えなくて、どんなに寂しかったことか。",
+    "tr": {
+      "zh": "留学期间见不到家人，那有多寂寞啊。",
+      "en": "While I was studying abroad I couldn't see my family — you can't imagine how lonely I was."
+    },
+    "why": {
+      "zh": "线索：句尾是感叹的「〜ことか」，句中没有任何否定。\n规则：「ことか」表示强烈感叹“多么……啊”，前面常配「どんなに」「どれほど」「何度」这类疑问词。",
+      "en": "Clue: The sentence ends in the exclamatory 「〜ことか」, and there's no negative anywhere.\nRule: 「ことか」 is a strong exclamation, \"how…!\", usually paired with a question word such as 「どんなに」「どれほど」「何度」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「決して」后面要接否定，句中没有否定。",
+        "en": "「決して」 needs a negative, and there isn't one."
+      },
+      {
+        "zh": "「めったに」后面要接否定，表示“很少”。",
+        "en": "「めったに」 needs a negative (rarely)."
+      },
+      {
+        "zh": "「別に」后面要接否定，表示“并不特别”，和感叹的「ことか」不搭。",
+        "en": "「別に」 takes a negative (not particularly) and doesn't go with the exclamatory 「ことか」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#1"
+    ],
+    "difficulty": 2,
+    "stem": "合格の通知が届いた。この日を何年（　）。",
+    "options": [
+      "待ったことか",
+      "待ったことがある",
+      "待つことにする",
+      "待ったものか"
+    ],
+    "answer": 0,
+    "full": "合格の通知が届いた。この日を何年待ったことか。",
+    "tr": {
+      "zh": "合格通知寄到了。这一天我等了多少年啊。",
+      "en": "The pass letter has arrived. I've waited so many years for this day!"
+    },
+    "why": {
+      "zh": "线索：句中有疑问词「何年」，句末却不是提问；前面「合格の通知が届いた」，是激动的心情。\n规则：「疑问词＋た形＋ことか」用疑问的形式表达感叹：「何年待ったことか」＝等了多少年啊。",
+      "en": "Clue: There's a question word, 「何年」, but the sentence isn't a question; 「合格の通知が届いた」 before it sets an emotional moment.\nRule: Question word ＋ た-form ＋ 「ことか」 makes an exclamation out of a question shape: 「何年待ったことか」 = all those years I waited!"
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たことがある」是经验，不能和「何年」这样的疑问词直接构成句子。",
+        "en": "「たことがある」 is about experience and can't close a sentence with 「何年」 like this."
+      },
+      {
+        "zh": "「ことにする」是决定，“决定等多少年”意思不通，而且已经收到通知了。",
+        "en": "「ことにする」 is a decision — \"decide to wait how many years\" makes no sense, and the letter has already come."
+      },
+      {
+        "zh": "「ものか」是强烈否定“怎么会……”，和高兴的语境相反。",
+        "en": "「ものか」 is an emphatic denial, the opposite of this happy moment."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-003",
+    "type": "narabe",
+    "refs": [
+      "lesson57#1"
+    ],
+    "difficulty": 1,
+    "stem": "子供のころ、この映画を [_] [_] [★] [_] 。",
+    "options": [
+      "か",
+      "見た",
+      "何度",
+      "こと"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "子供のころ、この映画を何度見たことか。",
+    "tr": {
+      "zh": "小时候这部电影我看了多少遍啊。",
+      "en": "As a kid, I watched this film more times than I can count!"
+    },
+    "why": {
+      "zh": "线索：选项里有疑问词「何度」和「こと」「か」，凑成感叹句型「何度〜たことか」。\n怎么排：「こと → か」连在一起放句尾；它前面是た形「見た」；「何度」修饰「見た」，放最前面。顺序：何度 → 見た → こと → か，★ 是「こと」。\n容易错：把「何度」和「か」连成「何度か」（几次）。那样意思变成“看过几次”，没有感叹，剩下的「見たこと」也放不进去。",
+      "en": "Clue: The pieces include the question word 「何度」 plus 「こと」 and 「か」 — together the exclamation pattern 「何度〜たことか」.\nOrder: 「こと → か」 go together at the end; before them comes the た-form 「見た」, and 「何度」 modifies 「見た」, so it goes first: 何度 → 見た → こと → か. The ★ is 「こと」.\nTrap: Joining 「何度」 and 「か」 into 「何度か」 (a few times). That gives \"watched it a few times\" with no exclamation, and 「見たこと」 has nowhere to go."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l57-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#2"
+    ],
+    "difficulty": 1,
+    "stem": "朝から何も食べていないので、お腹がすいて（　）。",
+    "options": [
+      "たまらない",
+      "もかまわない",
+      "ほしい",
+      "はいけない"
+    ],
+    "answer": 0,
+    "full": "朝から何も食べていないので、お腹がすいてたまらない。",
+    "tr": {
+      "zh": "从早上起什么都没吃，饿得受不了。",
+      "en": "I haven't eaten anything since this morning, so I'm absolutely starving."
+    },
+    "why": {
+      "zh": "线索：「朝から何も食べていないので」，空格前是て形「すいて」，说的是自己强烈的饥饿感。\n规则：「て形（「すいて」「渇いて」）＋たまらない」＝……得受不了，感觉或感情强到忍不住，多用于说话人自己。",
+      "en": "Clue: 「朝から何も食べていないので」, and before the blank is the て-form 「すいて」: it's about my own intense hunger.\nRule: て-form (「すいて」「渇いて」) ＋ 「たまらない」 = unbearably…, a feeling too strong to hold back; mostly about the speaker's own feelings."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「てもかまわない」是“……也没关系”，“饿也没关系”和“从早上什么都没吃”接不上。",
+        "en": "「てもかまわない」 means \"it's fine if…\"; \"it's fine to be hungry\" doesn't follow from not having eaten all day."
+      },
+      {
+        "zh": "「てほしい」是希望别人做某事，“希望肚子饿”说不通。",
+        "en": "「てほしい」 wants someone else to do something; it makes no sense with being hungry."
+      },
+      {
+        "zh": "「てはいけない」是禁止“不许……”，饿不是能被禁止的事。",
+        "en": "「てはいけない」 forbids something; being hungry isn't something you can be forbidden to do."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-005",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson57#2"
+    ],
+    "difficulty": 1,
+    "stem": "来週の試験のことが心配で（　）。夜もよく眠れない。",
+    "options": [
+      "たまらない",
+      "はいけない",
+      "もいい",
+      "はない"
+    ],
+    "answer": 0,
+    "full": "来週の試験のことが心配でたまらない。夜もよく眠れない。",
+    "tr": {
+      "zh": "担心下周的考试，担心得受不了，晚上都睡不好。",
+      "en": "I'm terribly worried about next week's exam. I can't sleep properly at night."
+    },
+    "why": {
+      "zh": "线索：后一句「夜もよく眠れない」（晚上都睡不好），说明担心已经到了很严重的程度。\n规则：な形容词或名词用「で」接「たまらない」：「心配でたまらない」，表示感情强到受不了。",
+      "en": "Clue: The next sentence, 「夜もよく眠れない」 (I can't even sleep properly), shows how serious the worry is.\nRule: A na-adjective or noun joins 「たまらない」 with 「で」: 「心配でたまらない」, a feeling too strong to bear."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「心配ではいけない」是“不许担心”，和后面“晚上都睡不好”接不上。",
+        "en": "「心配ではいけない」 would mean \"you mustn't worry\", which doesn't lead into not being able to sleep."
+      },
+      {
+        "zh": "「心配でもいい」是“担心也没关系”，说不出担心到睡不着的程度。",
+        "en": "「心配でもいい」 means \"it's all right to be worried\"; it says nothing about worry so bad you can't sleep."
+      },
+      {
+        "zh": "「心配ではない」是“不担心”，和后面“晚上都睡不好”矛盾。",
+        "en": "「心配ではない」 means \"I'm not worried\", which contradicts not sleeping at night."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-006",
+    "type": "narabe",
+    "refs": [
+      "lesson57#2"
+    ],
+    "difficulty": 1,
+    "stem": "最近 [_] [_] [_] [★] 。",
+    "options": [
+      "食べたくて",
+      "料理が",
+      "たまらない",
+      "国の母の"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "最近国の母の料理が食べたくてたまらない。",
+    "tr": {
+      "zh": "最近特别想吃老家妈妈做的菜，想得受不了。",
+      "en": "Lately I've been dying to eat my mum's cooking back home."
+    },
+    "why": {
+      "zh": "线索：选项里有「食べたくて」和「たまらない」，是「〜たくてたまらない」（想……想得受不了）。\n怎么排：「食べたくて → たまらない」连在一起放句尾；「国の母の」修饰名词「料理」，所以「国の母の → 料理が」在前，「料理が」是想吃的东西。顺序：国の母の → 料理が → 食べたくて → たまらない，★ 是「たまらない」。\n容易错：把「国の母の」放到「料理が」后面。「の」后面要接名词，这里只能接「料理」。",
+      "en": "Clue: The pieces 「食べたくて」 and 「たまらない」 make 「〜たくてたまらない」 (dying to…).\nOrder: 「食べたくて → たまらない」 go together at the end; 「国の母の」 modifies the noun 「料理」, so 「国の母の → 料理が」 come first, 「料理が」 being what I want to eat: 国の母の → 料理が → 食べたくて → たまらない. The ★ is 「たまらない」.\nTrap: Putting 「国の母の」 after 「料理が」. 「の」 must be followed by a noun, and the only one is 「料理」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l57-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#3"
+    ],
+    "difficulty": 2,
+    "stem": "一人で海外に行った娘のことが心配で（　）。",
+    "options": [
+      "ならない",
+      "かまわない",
+      "すまない",
+      "ほしい"
+    ],
+    "answer": 0,
+    "full": "一人で海外に行った娘のことが心配でならない。",
+    "tr": {
+      "zh": "一个人去了国外的女儿，让我不由得担心。",
+      "en": "I can't stop worrying about my daughter, who's gone abroad on her own."
+    },
+    "why": {
+      "zh": "线索：空格前是「心配で」，说的是父母对独自出国的女儿放心不下的心情。\n规则：「名词／な形容词＋で＋ならない」（心配でならない）＝某种感情自然涌上来、控制不住，“不由得……”。\n容易错：把「ならない」理解成禁止“不可以”。禁止是「〜てはならない」，有「は」；「て形／で＋ならない」是“不由得……”。",
+      "en": "Clue: Before the blank is 「心配で」 — a parent who can't stop worrying about a daughter abroad alone.\nRule: Noun / na-adjective ＋ 「で」 ＋ 「ならない」 (心配でならない) = a feeling wells up on its own and can't be controlled: \"I can't help…\".\nTrap: Reading 「ならない」 as a prohibition. \"Must not\" is 「〜てはならない」, with 「は」; て-form / 「で」 ＋ 「ならない」 means \"can't help feeling…\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「かまわない」是“……也没关系”，“担心也没关系”不符合父母的心情。",
+        "en": "「かまわない」 means \"it's fine (if…)\"; \"it's fine to be worried\" doesn't fit a parent who can't stop worrying."
+      },
+      {
+        "zh": "「すまない」是“（这样）不能了事”或“对不起”，接在「心配で」后面都表达不了“担心得放不下”。",
+        "en": "「すまない」 means \"that won't do / won't end there\" or \"sorry\"; after 「心配で」 neither expresses being unable to stop worrying."
+      },
+      {
+        "zh": "「てほしい」接在动词て形后，不能接在「心配で」后面。",
+        "en": "「てほしい」 follows a verb te-form, not 「心配で」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#3"
+    ],
+    "difficulty": 2,
+    "stem": "この歌を聞くと、学生時代が懐かし（　）ならない。",
+    "options": [
+      "くて",
+      "い",
+      "かった",
+      "さ"
+    ],
+    "answer": 0,
+    "full": "この歌を聞くと、学生時代が懐かしくてならない。",
+    "tr": {
+      "zh": "一听到这首歌，就不由得怀念学生时代。",
+      "en": "Whenever I hear this song, I can't help feeling nostalgic for my student days."
+    },
+    "why": {
+      "zh": "线索：空格前是い形容词「懐かしい」去掉「い」的部分，空格后是「ならない」。\n规则：い形容词接「ならない」要变成「〜くて」：「懐かしくてならない」（不由得怀念），和动词用て形一样。",
+      "en": "Clue: Before the blank is the i-adjective 「懐かしい」 minus its 「い」, and after it comes 「ならない」.\nRule: An i-adjective joins 「ならない」 as 「〜くて」: 「懐かしくてならない」 (I can't help feeling nostalgic), just as a verb uses its て-form."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "い形容词原形不能直接接「ならない」。",
+        "en": "The plain i-adjective can't join 「ならない」 directly."
+      },
+      {
+        "zh": "过去形「懐かしかった」不能接「ならない」；而且「聞くと」说的是每次听都会有的感觉。",
+        "en": "The past 「懐かしかった」 can't take 「ならない」, and 「聞くと」 describes a feeling that comes every time."
+      },
+      {
+        "zh": "「懐かしさ」是名词，不能直接接「ならない」。",
+        "en": "「懐かしさ」 is a noun and can't take 「ならない」 directly."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-009",
+    "type": "narabe",
+    "refs": [
+      "lesson57#3"
+    ],
+    "difficulty": 2,
+    "stem": "明日の面接の [_] [★] [_] [_] 。",
+    "options": [
+      "なって",
+      "ならない",
+      "ことが",
+      "気に"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "明日の面接のことが気になってならない。",
+    "tr": {
+      "zh": "明天的面试让我不由得一直放心不下。",
+      "en": "I can't stop thinking about tomorrow's interview."
+    },
+    "why": {
+      "zh": "线索：选项里有「気に」「なって」「ならない」，是「気になる」（放心不下）的て形接「ならない」。\n怎么排：「気に → なって」是「気になる」的て形，后接「ならない」放句尾；「面接の」后面接名词「ことが」，作「気になる」的主语。顺序：ことが → 気に → なって → ならない，★ 是「気に」。\n容易错：被两个「なる」搞混，把「ならない」放到「なって」前面。先用「気になって」说“在意”，再接「ならない」表示“不由得”。",
+      "en": "Clue: The pieces 「気に」「なって」「ならない」 are the て-form of 「気になる」 (to be on one's mind) ＋ 「ならない」.\nOrder: 「気に → なって」 is the て-form of 「気になる」, followed by 「ならない」 at the end; 「面接の」 takes the noun 「ことが」, the subject of 「気になる」: ことが → 気に → なって → ならない. The ★ is 「気に」.\nTrap: Getting muddled by the two forms of 「なる」 and putting 「ならない」 before 「なって」. 「気になって」 (it's on my mind) comes first, then 「ならない」 (can't help it)."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l57-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#4"
+    ],
+    "difficulty": 1,
+    "stem": "A「すみません、この席に座っても（　）。」\nB「ええ、どうぞ。」",
+    "options": [
+      "かまいませんか",
+      "いけませんか",
+      "たまりませんか",
+      "なりませんか"
+    ],
+    "answer": 0,
+    "full": "A「すみません、この席に座ってもかまいませんか。」 B「ええ、どうぞ。」",
+    "tr": {
+      "zh": "A：不好意思，我可以坐这个座位吗？ B：嗯，请坐。",
+      "en": "A: Excuse me, would you mind if I sat here? B: Not at all, go ahead."
+    },
+    "why": {
+      "zh": "线索：空格前是「座っても」，B 回答「ええ、どうぞ」，可见 A 是在请求许可。\n规则：「て形＋も＋かまいませんか」＝“……可以吗／您不介意吧”，比「てもいいですか」更客气。\n辨析：一般是「も」配许可（「〜てもかまわない」），「は」配禁止（「〜てはいけない」），所以「ても」后面接「かまいません」。",
+      "en": "Clue: Before the blank is 「座っても」, and B answers 「ええ、どうぞ」 — so A is asking permission.\nRule: て-form ＋ 「も」 ＋ 「かまいませんか」 = \"may I… / would you mind if I…\", more polite than 「てもいいですか」.\nContrast: As a rule 「も」 goes with permission (「〜てもかまわない」) and 「は」 with prohibition (「〜てはいけない」), so 「ても」 is followed by 「かまいません」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "禁止是「てはいけない」，「てもいけませんか」不成立。",
+        "en": "Prohibition is 「てはいけない」; 「てもいけませんか」 isn't a phrase."
+      },
+      {
+        "zh": "「たまらない」接て形，不接「ても」，也不是征求许可。",
+        "en": "「たまらない」 follows the te-form, not 「ても」, and doesn't ask permission."
+      },
+      {
+        "zh": "「ならない」接て形表示“不由得”，「てもなりませんか」不成立。",
+        "en": "「ならない」 follows the te-form (can't help…); 「てもなりませんか」 isn't a phrase."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#4"
+    ],
+    "difficulty": 2,
+    "stem": "サイズさえ合えば、色は何色（　）かまいません。",
+    "options": [
+      "でも",
+      "で",
+      "が",
+      "なら"
+    ],
+    "answer": 0,
+    "full": "サイズさえ合えば、色は何色でもかまいません。",
+    "tr": {
+      "zh": "只要尺寸合适，颜色什么颜色都可以。",
+      "en": "As long as the size fits, any colour is fine."
+    },
+    "why": {
+      "zh": "线索：前面有疑问词「何色」，后面是「かまいません」，意思是“什么颜色都行”。\n规则：「疑问词＋でも」表示“不管……都”（だれでも、何でも），后接「かまいません」＝“什么……都可以”。",
+      "en": "Clue: There's the question word 「何色」 before the blank and 「かまいません」 after it: \"any colour is fine\".\nRule: Question word ＋ 「でも」 means \"whatever / whoever…\" (だれでも、何でも); with 「かまいません」 it gives \"any … is fine\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「名词＋でかまいません」本身可以说（これでかまいません），但疑问词「何色」后面要用「でも」才是“什么颜色都”。",
+        "en": "Noun ＋ 「でかまいません」 exists (これでかまいません), but after the question word 「何色」 you need 「でも」 for \"any colour\"."
+      },
+      {
+        "zh": "「何色がかまいません」不成立，「かまわない」前要用「でも」。",
+        "en": "「何色がかまいません」 doesn't work; 「かまわない」 needs 「でも」 before it."
+      },
+      {
+        "zh": "「何色なら」是问句的说法，后面要接问题，不接「かまいません」。",
+        "en": "「何色なら」 introduces a question, not 「かまいません」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-012",
+    "type": "narabe",
+    "refs": [
+      "lesson57#4"
+    ],
+    "difficulty": 2,
+    "stem": "レポートは [_] [_] [★] [_] 。",
+    "options": [
+      "なくても",
+      "手書き",
+      "かまいません",
+      "で"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "レポートは手書きでなくてもかまいません。",
+    "tr": {
+      "zh": "报告不是手写的也没关系。",
+      "en": "Your report doesn't have to be handwritten."
+    },
+    "why": {
+      "zh": "线索：选项里有「なくても」「かまいません」，是「〜なくてもかまわない」（不……也没关系）；名词「手書き」要靠「で」才能接否定。\n怎么排：名词的否定是「手書きでない」，加「ても」成「手書き → で → なくても」；最后接「かまいません」。顺序：手書き → で → なくても → かまいません，★ 是「なくても」。\n容易错：把「で」放到「なくても」后面。名词接否定要先加「で」：「手書きでない」→「手書きでなくても」。",
+      "en": "Clue: The pieces 「なくても」 and 「かまいません」 make 「〜なくてもかまわない」 (it's fine not to be…), and the noun 「手書き」 needs 「で」 before a negative.\nOrder: The negative of a noun is 「手書きでない」; with 「ても」 it becomes 「手書き → で → なくても」, then 「かまいません」: 手書き → で → なくても → かまいません. The ★ is 「なくても」.\nTrap: Putting 「で」 after 「なくても」. A noun takes 「で」 before the negative: 「手書きでない」 → 「手書きでなくても」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l57-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#5"
+    ],
+    "difficulty": 1,
+    "stem": "いつもは自転車で通勤しているが、雨の日はバスで行く（　）。",
+    "options": [
+      "ことがある",
+      "ことか",
+      "ものか",
+      "わけにはいかない"
+    ],
+    "answer": 0,
+    "full": "いつもは自転車で通勤しているが、雨の日はバスで行くことがある。",
+    "tr": {
+      "zh": "平时骑自行车上班，下雨天有时会坐公交去。",
+      "en": "I usually cycle to work, but on rainy days I sometimes take the bus."
+    },
+    "why": {
+      "zh": "线索：「いつもは……が、雨の日は」：平时一种做法，只有下雨天例外，是偶尔的情况。\n规则：「辞书形（「行く」「食べない」）＋ことがある」＝有时会……，表示不是每次都这样。",
+      "en": "Clue: 「いつもは…が、雨の日は」: one habit as a rule, with rainy days as the exception — something that happens now and then.\nRule: Dictionary form (「行く」「食べない」) ＋ 「ことがある」 = sometimes…, i.e. not every time."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことか」是感叹，要和「どんなに」等一起用，这里只是说明习惯。",
+        "en": "「ことか」 is an exclamation used with 「どんなに」 etc.; this just describes a habit."
+      },
+      {
+        "zh": "「ものか」是“怎么会……！”的强烈否定，和说明通勤方式对不上。",
+        "en": "「ものか」 is an emphatic \"as if!\", which doesn't fit describing a commute."
+      },
+      {
+        "zh": "「わけにはいかない」是“不能坐公交”，没有任何理由，和「いつもは……が」的对比也不符。",
+        "en": "「わけにはいかない」 (I can't take the bus) has no reason here and breaks the \"usually… but\" contrast."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#5"
+    ],
+    "difficulty": 2,
+    "stem": "日本に来てもう5年になるが、今でもときどき道に（　）ことがある。",
+    "options": [
+      "迷う",
+      "迷った",
+      "迷って",
+      "迷わず"
+    ],
+    "answer": 0,
+    "full": "日本に来てもう5年になるが、今でもときどき道に迷うことがある。",
+    "tr": {
+      "zh": "来日本已经 5 年了，到现在还时不时会迷路。",
+      "en": "I've been in Japan five years now, but I still get lost sometimes."
+    },
+    "why": {
+      "zh": "线索：「今でもときどき」（到现在也时不时），说的是现在偶尔还会发生的事。\n规则：表示“有时会……”用「辞书形＋ことがある」：「迷うことがある」。",
+      "en": "Clue: 「今でもときどき」 (even now, from time to time): something that still happens occasionally.\nRule: \"Sometimes do…\" is dictionary form ＋ 「ことがある」: 「迷うことがある」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「迷ったことがある」是“迷过路（经验）”，和「今でもときどき」不符。",
+        "en": "「迷ったことがある」 is past experience (I've been lost before), which clashes with 「今でもときどき」."
+      },
+      {
+        "zh": "て形不能接「ことがある」。",
+        "en": "The te-form can't take 「ことがある」."
+      },
+      {
+        "zh": "「迷わず」是“不迷路地”，后面不能直接接「ことがある」。",
+        "en": "「迷わず」 (without getting lost) can't take 「ことがある」 directly."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-015",
+    "type": "narabe",
+    "refs": [
+      "lesson57#5"
+    ],
+    "difficulty": 2,
+    "stem": "たまに寝坊して、[_] [_] [_] [★] 。",
+    "options": [
+      "ことがある",
+      "食べずに",
+      "朝ご飯を",
+      "出かける"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "たまに寝坊して、朝ご飯を食べずに出かけることがある。",
+    "tr": {
+      "zh": "偶尔睡过头，会不吃早饭就出门。",
+      "en": "Now and then I oversleep and head out without breakfast."
+    },
+    "why": {
+      "zh": "线索：「たまに」（偶尔）提示句尾是「辞书形＋ことがある」（有时会）。\n怎么排：「出かける → ことがある」连着放句尾；「食べずに」（不吃就……）修饰「出かける」，放在它前面；「朝ご飯を」是「食べずに」的宾语，放最前。顺序：朝ご飯を → 食べずに → 出かける → ことがある，★ 是「ことがある」。\n容易错：把「食べずに」放在「出かける」后面。「〜ずに」是“不……就（做下一件事）”，要放在后面那个动作「出かける」前面。",
+      "en": "Clue: 「たまに」 (now and then) hints that the sentence ends in dictionary form ＋ 「ことがある」 (sometimes).\nOrder: 「出かける → ことがある」 go together at the end; 「食べずに」 (without eating) modifies 「出かける」 and comes before it; 「朝ご飯を」 is the object of 「食べずに」 and goes first: 朝ご飯を → 食べずに → 出かける → ことがある. The ★ is 「ことがある」.\nTrap: Putting 「食べずに」 after 「出かける」. 「〜ずに」 means \"without doing… (and then the next action)\", so it comes before the action it describes, 「出かける」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l57-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#6"
+    ],
+    "difficulty": 2,
+    "stem": "家族とよく話し合った（　）、会社を辞めて留学することにした。",
+    "options": [
+      "結果",
+      "せいで",
+      "ついでに",
+      "くせに"
+    ],
+    "answer": 0,
+    "full": "家族とよく話し合った結果、会社を辞めて留学することにした。",
+    "tr": {
+      "zh": "和家人充分商量的结果，决定辞职去留学。",
+      "en": "After talking it over carefully with my family, I decided to quit my job and study abroad."
+    },
+    "why": {
+      "zh": "线索：空格前是た形「話し合った」，后面「〜ことにした」是商量后做出的决定。\n规则：「た形＋結果」（「考えた結果」「話し合った結果」）＝经过这个过程，得出了后面的结果或结论，好坏都可以。",
+      "en": "Clue: Before the blank is the た-form 「話し合った」, and 「〜ことにした」 after it is the decision that came out of the talk.\nRule: た-form ＋ 「結果」 (「考えた結果」「話し合った結果」) = after this process, the outcome or conclusion that follows; it can be good or bad."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「せいで」用于怪罪坏结果的原因，自己的决定不是要怪罪的坏事。",
+        "en": "「せいで」 blames a cause for something bad; one's own decision isn't that."
+      },
+      {
+        "zh": "「ついでに」是“顺便”，辞职留学这样的大决定不是顺便做的事。",
+        "en": "「ついでに」 means \"while at it\"; quitting a job to study abroad isn't something done in passing."
+      },
+      {
+        "zh": "「くせに」带责备，是说别人“明明……却”，和自己的决定不符。",
+        "en": "「くせに」 criticises someone (\"even though…\"); it doesn't fit my own decision."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-017",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson57#6"
+    ],
+    "difficulty": 1,
+    "stem": "健康診断の（　）、少し血圧が高いことが分かった。",
+    "options": [
+      "結果",
+      "ついでに",
+      "くせに",
+      "せいで"
+    ],
+    "answer": 0,
+    "full": "健康診断の結果、少し血圧が高いことが分かった。",
+    "tr": {
+      "zh": "体检的结果显示血压有点高。",
+      "en": "My health check showed that my blood pressure is a little high."
+    },
+    "why": {
+      "zh": "线索：空格前是「健康診断の」（名词＋の），后面「〜ことが分かった」是检查之后才知道的事。\n规则：「名词＋の＋結果」＝……的结果，后面接由此得知或产生的事（「調査の結果、原因が分かった」）。",
+      "en": "Clue: Before the blank is 「健康診断の」 (noun ＋ の), and 「〜ことが分かった」 after it is what the check-up revealed.\nRule: Noun ＋ 「の」 ＋ 「結果」 = as a result of…, followed by what was learned or came of it (「調査の結果、原因が分かった」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ついでに」是“顺便”，知道血压高是体检本身的结论，不是顺便做的事。",
+        "en": "「ついでに」 is \"while I was at it\"; finding the blood pressure was the check-up's result, not a side errand."
+      },
+      {
+        "zh": "「くせに」用于责备“明明……却……”，这里没有责备的意思。",
+        "en": "「くせに」 criticises (\"even though… yet\"); nothing is criticised here."
+      },
+      {
+        "zh": "「せいで」是坏结果的原因，体检本身不会让血压变高。",
+        "en": "「せいで」 blames a cause; the check-up didn't make the blood pressure high."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-018",
+    "type": "narabe",
+    "refs": [
+      "lesson57#6"
+    ],
+    "difficulty": 2,
+    "stem": "何度も [_] [_] [_] [★] 完成した。",
+    "options": [
+      "繰り返した",
+      "新しい薬が",
+      "結果",
+      "実験を"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "何度も実験を繰り返した結果新しい薬が完成した。",
+    "tr": {
+      "zh": "反复做了很多次实验，结果新药终于研制成功了。",
+      "en": "After repeating the experiments many times, the new drug was finally completed."
+    },
+    "why": {
+      "zh": "线索：句尾「完成した」还缺主语；选项里有「結果」，想到「た形＋結果」（……的结果）。\n怎么排：「実験を → 繰り返した」是宾语加动词，被「何度も」修饰；「繰り返した → 結果」连成“反复实验的结果”；「新しい薬が」作「完成した」的主语，紧贴句尾。顺序：実験を → 繰り返した → 結果 → 新しい薬が，★ 是「新しい薬が」。\n容易错：把「新しい薬が」放到前面。「結果」前面是过程，后面才是结果，完成的「新しい薬が」要放在「結果」后面。",
+      "en": "Clue: 「完成した」 at the end still needs a subject, and the piece 「結果」 suggests た-form ＋ 「結果」 (as a result of…).\nOrder: 「実験を → 繰り返した」 is object ＋ verb, modified by 「何度も」; 「繰り返した → 結果」 make \"as a result of repeating the experiments\"; 「新しい薬が」 is the subject of 「完成した」, right before it: 実験を → 繰り返した → 結果 → 新しい薬が. The ★ is 「新しい薬が」.\nTrap: Putting 「新しい薬が」 near the front. The process comes before 「結果」 and the outcome after it, so the finished 「新しい薬が」 goes after 「結果」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l57-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#4"
+    ],
+    "difficulty": 1,
+    "stem": "A「この書類は今日中に出さなければなりませんか。」\nB「いいえ、急ぎませんから、来週（　）。」",
+    "options": [
+      "出すわけにはいきません",
+      "出してもかまいません",
+      "出すおそれがあります",
+      "出したことがあります"
+    ],
+    "answer": 1,
+    "full": "A「この書類は今日中に出さなければなりませんか。」\nB「いいえ、急ぎませんから、来週出してもかまいません。」",
+    "tr": {
+      "zh": "A：“这份文件必须今天之内交吗？” B：“不，不着急，下周交也没关系。”",
+      "en": "A: \"Does this document have to be handed in today?\" B: \"No, there's no hurry, so you may hand it in next week.\""
+    },
+    "why": {
+      "zh": "线索：B先说「いいえ」，理由是「急ぎませんから」：不必今天交，晚一点也可以。\n规则：「动词て形＋もかまわない」＝……也没关系，表示许可或让步，比「てもいい」稍微郑重一些。",
+      "en": "Clue: B says 「いいえ」 and gives the reason 「急ぎませんから」: it needn't be today, later is fine.\nRule: Verb て-form + 「もかまわない」 = \"it's all right to …\": permission or concession, a little more formal than 「てもいい」."
+    },
+    "wrong": [
+      {
+        "zh": "「わけにはいかない」是“（情理上）不能……”，不着急却说下周不能交，前后矛盾。",
+        "en": "「わけにはいかない」 means \"can't (it wouldn't be right)\"; saying it can't be handed in next week contradicts there being no hurry."
+      },
+      null,
+      {
+        "zh": "「おそれがある」是“恐怕会发生（坏事）”，不能用来回答对方的询问、表示许可。",
+        "en": "「おそれがある」 warns of something bad that may happen; it can't answer the question with permission."
+      },
+      {
+        "zh": "「たことがある」表示过去的经历，和「来週」这个将来的时间不合。",
+        "en": "「たことがある」 is past experience; it clashes with the future time 「来週」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l57-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson57#2"
+    ],
+    "difficulty": 1,
+    "stem": "隣の部屋で工事をしていて、その音が毎日朝から夕方まで（　）。早く終わってほしい。",
+    "options": [
+      "うるさくてもかまわない",
+      "うるさいとは限らない",
+      "うるさくてたまらない",
+      "うるさくなるはずがない"
+    ],
+    "answer": 2,
+    "full": "隣の部屋で工事をしていて、その音が毎日朝から夕方までうるさくてたまらない。早く終わってほしい。",
+    "tr": {
+      "zh": "隔壁房间在施工，那声音每天从早到傍晚吵得受不了。真希望快点结束。",
+      "en": "They are doing building work next door, and every day the noise is unbearable from morning till evening. I wish it would end soon."
+    },
+    "why": {
+      "zh": "线索：后一句是「早く終わってほしい」：说话人已经受不了这个声音了；「毎日朝から夕方まで」也在强调程度。\n规则：「形容词て形＋たまらない」＝……得受不了，表示说话人自己的感觉、心情强烈到无法忍受（「うるさい」→「うるさくて」）。",
+      "en": "Clue: The next sentence is 「早く終わってほしい」: the speaker can't stand the noise any longer; 「毎日朝から夕方まで」 stresses how bad it is.\nRule: Adjective て-form + 「たまらない」 = \"unbearably …\": the speaker's own feeling or sensation at its strongest (「うるさい」 → 「うるさくて」)."
+    },
+    "wrong": [
+      {
+        "zh": "「てもかまわない」是“……也没关系”，既然没关系，就不会说「早く終わってほしい」。",
+        "en": "「てもかまわない」 means \"I don't mind if …\"; someone who didn't mind wouldn't say 「早く終わってほしい」."
+      },
+      {
+        "zh": "「とは限らない」是“不一定……”，可是这里说的是每天从早到晚实际听到的声音，而且希望它快点结束。",
+        "en": "「とは限らない」 means \"not necessarily\", but this is noise the speaker actually hears all day, every day, and wants to end."
+      },
+      null,
+      {
+        "zh": "「はずがない」是“不可能……”，“不可能变吵”和希望工程快点结束矛盾。",
+        "en": "「はずがない」 means \"can't possibly\"; \"it can't possibly get noisy\" contradicts wanting the work to end soon."
+      }
+    ]
+  }
+]

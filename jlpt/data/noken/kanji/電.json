@@ -1,0 +1,50 @@
+{
+  "character": "電",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["electricidad"],
+    "en": ["electricity"]
+  },
+  "onyomi": ["デン"],
+  "kunyomi": [],
+  "strokes": 13,
+  "examples": [
+    {
+      "word": "電気[でんき]",
+      "meaning": {
+        "es": "electricidad, luz",
+        "en": "electricity, light"
+      }
+    },
+    {
+      "word": "電車[でんしゃ]",
+      "meaning": {
+        "es": "tren",
+        "en": "train"
+      }
+    },
+    {
+      "word": "電話[でんわ]",
+      "meaning": {
+        "es": "teléfono",
+        "en": "telephone"
+      }
+    },
+    {
+      "word": "電子[でんし]",
+      "meaning": {
+        "es": "electrón",
+        "en": "electron"
+      }
+    },
+    {
+      "word": "電球[でんきゅう]",
+      "meaning": {
+        "es": "bombilla",
+        "en": "light bulb"
+      }
+    }
+  ],
+  "similar": ["雨"]
+}

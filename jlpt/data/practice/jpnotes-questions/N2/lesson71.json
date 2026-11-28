@@ -1,0 +1,981 @@
+[
+  {
+    "id": "n2-l71-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#1"
+    ],
+    "difficulty": 1,
+    "stem": "数学（　）、彼はクラスで誰にも負けない。",
+    "options": [
+      "に沿って",
+      "をめぐって",
+      "にかけては",
+      "に先立って"
+    ],
+    "answer": 2,
+    "full": "数学にかけては、彼はクラスで誰にも負けない。",
+    "tr": {
+      "zh": "说到数学，他在班上谁都不输。",
+      "en": "When it comes to math, he's second to none in his class."
+    },
+    "why": {
+      "zh": "线索：后半句「誰にも負けない」是夸他在某方面最强，「数学」是那个领域。\n规则：「名词＋にかけては」＝说到……（方面），提出一个领域，后面多是“谁都比不上”之类的积极评价。",
+      "en": "Clue: 「誰にも負けない」 in the second half praises him as the best at something, and 「数学」 is the field.\nRule: 「Noun ＋ にかけては」 = when it comes to…; it names a field and is usually followed by praise like \"second to none\"."
+    },
+    "wrong": [
+      {
+        "zh": "「に沿って」是“沿着／按照”，不用于擅长的领域。",
+        "en": "「に沿って」 (along / in line with) doesn't mark a field of skill."
+      },
+      {
+        "zh": "「をめぐって」是“围绕……（争论、对立）”，后面要接争论、议论，不接“谁也比不上他”。",
+        "en": "「をめぐって」 (over / surrounding ~) leads to a dispute or debate, not \"nobody beats him\"."
+      },
+      null,
+      {
+        "zh": "「に先立って」是“在……之前（先做）”，“在数学之前”说不通。",
+        "en": "「に先立って」 means \"prior to ~\"; \"prior to math\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-002",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson71#1"
+    ],
+    "difficulty": 2,
+    "stem": "料理（　）、母の右に出る者はいない。",
+    "options": [
+      "に際して",
+      "に応じて",
+      "にかけては",
+      "をめぐって"
+    ],
+    "answer": 2,
+    "full": "料理にかけては、母の右に出る者はいない。",
+    "tr": {
+      "zh": "说到做菜，没有人能比得上我妈妈。",
+      "en": "When it comes to cooking, nobody beats my mother."
+    },
+    "why": {
+      "zh": "线索：「母の右に出る者はいない」（没人能超过妈妈），是对某方面能力的最高评价，「料理」是那个领域。\n规则：「名词＋にかけては」＝说到……方面，暗示这方面特别拿手，后面接积极评价。",
+      "en": "Clue: 「母の右に出る者はいない」 (no one surpasses Mom) is top praise for a skill, and 「料理」 is the field.\nRule: 「Noun ＋ にかけては」 = when it comes to…; it implies real skill in that area and leads to praise."
+    },
+    "wrong": [
+      {
+        "zh": "「に際して」是“在……之际”，接某个时机（入学、出发），不接“做菜”这种领域。",
+        "en": "「に際して」 (on the occasion of ~) takes an occasion like entering school, not a field like cooking."
+      },
+      {
+        "zh": "「に応じて」是“根据……（而变化）”，后面要有随之改变的内容；这里后面是对妈妈厨艺的评价。",
+        "en": "「に応じて」 means \"according to\" and needs something that changes with it; what follows here praises Mom's cooking."
+      },
+      null,
+      {
+        "zh": "「をめぐって」是“围绕……（争论）”，后面要接争论、对立。",
+        "en": "「をめぐって」 (over ~) leads to a dispute, not to praise of someone's skill."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-003",
+    "type": "narabe",
+    "refs": [
+      "lesson71#1"
+    ],
+    "difficulty": 2,
+    "stem": "彼は口数は少ないが、 [_] [★] [_] [_] 負けない。",
+    "options": [
+      "にかけては",
+      "仕事の",
+      "誰にも",
+      "正確さ"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "彼は口数は少ないが、 仕事の 正確さ にかけては 誰にも 負けない。",
+    "tr": {
+      "zh": "他话不多，但说到工作的准确性，谁都比不上他。",
+      "en": "He doesn't say much, but when it comes to accuracy in his work, he's second to none."
+    },
+    "why": {
+      "zh": "线索：「にかけては」和后面的「負けない」呼应；「にかけては」前面要一个名词表示领域。\n怎么排：「仕事の」修饰名词「正確さ」，合成领域「仕事の正確さ」，后接「にかけては」；「誰にも」修饰「負けない」，紧挨在它前面。顺序：仕事の → 正確さ → にかけては → 誰にも，★ 是「正確さ」。\n容易错：把「誰にも」放到「にかけては」前面。「誰にも負けない」是一个整体的评价，领域要先说出来。",
+      "en": "Clue: 「にかけては」 answers to 「負けない」 at the end, and it needs a noun before it naming the field.\nOrder: 「仕事の」 modifies the noun 「正確さ」, making the field 「仕事の正確さ」, which takes 「にかけては」; 「誰にも」 goes with 「負けない」, right before it: 仕事の → 正確さ → にかけては → 誰にも. The ★ is 「正確さ」.\nTrap: Putting 「誰にも」 before 「にかけては」. 「誰にも負けない」 is one unit of praise, and the field has to be named first."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l71-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#2"
+    ],
+    "difficulty": 2,
+    "stem": "あれだけ練習していたのだから、彼が優勝したのは驚く（　）。",
+    "options": [
+      "ものがある",
+      "に当たらない",
+      "に越したことはない",
+      "ところだった"
+    ],
+    "answer": 1,
+    "full": "あれだけ練習していたのだから、彼が優勝したのは驚くに当たらない。",
+    "tr": {
+      "zh": "他练了那么多，夺冠一点也不值得惊讶。",
+      "en": "He practiced that much, so it's no surprise that he won."
+    },
+    "why": {
+      "zh": "线索：「あれだけ練習していたのだから」（练了那么多），说明夺冠是意料之中的事。\n规则：「动词辞书形＋に当たらない」＝不值得……、用不着……，常见「驚くに当たらない」「心配するに当たらない」，书面语。",
+      "en": "Clue: 「あれだけ練習していたのだから」 (he practiced that much) makes the win something to be expected.\nRule: 「Dictionary form ＋ に当たらない」 = there's no call to…, typically 「驚くに当たらない」 or 「心配するに当たらない」; formal."
+    },
+    "wrong": [
+      {
+        "zh": "「驚くものがある」是“有让人惊讶的地方”，和“练了那么多（所以理所当然）”矛盾。",
+        "en": "「驚くものがある」 (there's something surprising) contradicts \"he practiced that much\"."
+      },
+      null,
+      {
+        "zh": "「驚くに越したことはない」是“当然惊讶最好”，说不通。",
+        "en": "\"It's best to be surprised\" makes no sense."
+      },
+      {
+        "zh": "「驚くところだった」是“差点就惊讶了”，可这句说的是他夺冠不足为奇。",
+        "en": "「驚くところだった」 means \"I almost got surprised\", but the sentence says his win is no surprise."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#2"
+    ],
+    "difficulty": 1,
+    "stem": "検査の結果、ただの疲れだとわかったので、（　）に当たらない。",
+    "options": [
+      "心配した",
+      "心配して",
+      "心配しない",
+      "心配する"
+    ],
+    "answer": 3,
+    "full": "検査の結果、ただの疲れだとわかったので、心配するに当たらない。",
+    "tr": {
+      "zh": "检查结果知道只是疲劳，用不着担心。",
+      "en": "The tests showed it's just tiredness, so there's no need to worry."
+    },
+    "why": {
+      "zh": "线索：「ただの疲れだとわかったので」，所以结论是“用不着担心”，空格后是「に当たらない」。\n规则：「に当たらない」前接动词辞书形（「心配する」「驚く」）或名词。\n容易错：“不用担心”的否定已经在「当たらない」里了，前面用肯定的辞书形。",
+      "en": "Clue: 「ただの疲れだとわかったので」 leads to \"no need to worry\", and 「に当たらない」 follows the blank.\nRule: 「に当たらない」 follows a verb's dictionary form (「心配する」, 「驚く」) or a noun.\nTrap: The \"no need\" is already in 「当たらない」, so the verb before it stays positive, in the dictionary form."
+    },
+    "wrong": [
+      {
+        "zh": "「に当たらない」不接た形。",
+        "en": "「に当たらない」 doesn't follow the ta-form."
+      },
+      {
+        "zh": "「に当たらない」不接て形。",
+        "en": "「に当たらない」 doesn't follow the te-form."
+      },
+      {
+        "zh": "「心配しないに当たらない」是双重否定，说不通。",
+        "en": "「心配しないに当たらない」 is a garbled double negative."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l71-006",
+    "type": "narabe",
+    "refs": [
+      "lesson71#2"
+    ],
+    "difficulty": 2,
+    "stem": "初めての試合だったのだから、 [_] [_] [_] [★] 。",
+    "options": [
+      "恥じる",
+      "当たらない",
+      "に",
+      "負けても"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "初めての試合だったのだから、 負けても 恥じる に 当たらない 。",
+    "tr": {
+      "zh": "毕竟是第一次比赛，就算输了也不必感到羞耻。",
+      "en": "It was his first match, so there's nothing to be ashamed of even if he lost."
+    },
+    "why": {
+      "zh": "线索：「に」和「当たらない」拼成「に当たらない」（用不着……）；「恥じる」是辞书形，正好接在它前面。\n怎么排：先说让步的情况「負けても」；然后「恥じる＋に＋当たらない」，三块连在一起结句。顺序：負けても → 恥じる → に → 当たらない，★ 是「当たらない」。\n容易错：把「負けても」插进「恥じる」和「に当たらない」中间。「〜に当たらない」前面要直接是被否定的动作。",
+      "en": "Clue: 「に」 and 「当たらない」 make 「に当たらない」 (no call to…); 「恥じる」 is the dictionary form that goes right before it.\nOrder: First the concession 「負けても」; then 「恥じる ＋ に ＋ 当たらない」 together end the sentence: 負けても → 恥じる → に → 当たらない. The ★ is 「当たらない」.\nTrap: Wedging 「負けても」 between 「恥じる」 and 「に当たらない」. The action being dismissed must sit directly before 「〜に当たらない」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l71-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#3"
+    ],
+    "difficulty": 2,
+    "stem": "店の中で一時間も迷った（　）、結局何も買わずに帰った。",
+    "options": [
+      "からには",
+      "あげく",
+      "ところ",
+      "とたん"
+    ],
+    "answer": 1,
+    "full": "店の中で一時間も迷ったあげく、結局何も買わずに帰った。",
+    "tr": {
+      "zh": "在店里犹豫了整整一个小时，结果什么都没买就回去了。",
+      "en": "After dithering in the shop for a whole hour, I ended up going home without buying anything."
+    },
+    "why": {
+      "zh": "线索：「一時間も迷った」是长时间的犹豫，「結局何も買わずに帰った」是不理想的结局。\n规则：「动词た形＋あげく」＝折腾了很久，最后（多是不好的）结果；后面常有「結局」「とうとう」。",
+      "en": "Clue: 「一時間も迷った」 is a long spell of dithering, and 「結局何も買わずに帰った」 is a disappointing end.\nRule: 「Verb ta-form ＋ あげく」 = after a long struggle, in the end… (usually something bad); 「結局」 or 「とうとう」 often follows."
+    },
+    "wrong": [
+      {
+        "zh": "「からには」是“既然……就（一定）”，后面接决心、义务，不接“什么都没买”。",
+        "en": "「からには」 (now that) leads to a resolve or duty, not \"bought nothing\"."
+      },
+      null,
+      {
+        "zh": "「たところ」后面接意外发现的结果（「聞いたところ、わかった」），不接自己的行动。",
+        "en": "「たところ」 is followed by something discovered, not one's own choice to leave."
+      },
+      {
+        "zh": "「たとたん」是“刚……就（马上发生意外的事）”，和“犹豫了一个小时”“结果”接不上。",
+        "en": "「たとたん」 means \"the moment ~, (something sudden)\"; it doesn't fit an hour of dithering and 「結局」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#3"
+    ],
+    "difficulty": 1,
+    "stem": "二人はさんざん（　）あげく、とうとう別れてしまった。",
+    "options": [
+      "口論する",
+      "口論した",
+      "口論して",
+      "口論しよう"
+    ],
+    "answer": 1,
+    "full": "二人はさんざん口論したあげく、とうとう別れてしまった。",
+    "tr": {
+      "zh": "两个人吵来吵去，最后还是分手了。",
+      "en": "After arguing endlessly, the two of them finally broke up."
+    },
+    "why": {
+      "zh": "线索：空格后是「あげく」，前面「さんざん」说吵了很久，后面「とうとう別れてしまった」是坏结果。\n规则：「あげく」前接动词た形（「口論した」）或「名词＋の」（「議論のあげく」）。",
+      "en": "Clue: 「あげく」 follows the blank; 「さんざん」 says the arguing went on and on, and 「とうとう別れてしまった」 is a bad result.\nRule: 「あげく」 follows a verb's ta-form (「口論した」) or 「noun ＋ の」 (「議論のあげく」)."
+    },
+    "wrong": [
+      {
+        "zh": "「あげく」不接辞书形。",
+        "en": "「あげく」 doesn't follow the dictionary form."
+      },
+      null,
+      {
+        "zh": "「あげく」不接て形。",
+        "en": "「あげく」 doesn't follow the te-form."
+      },
+      {
+        "zh": "「あげく」不接意志形。",
+        "en": "「あげく」 doesn't follow the volitional form."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-009",
+    "type": "narabe",
+    "refs": [
+      "lesson71#3"
+    ],
+    "difficulty": 2,
+    "stem": "彼は [_] [_] [★] [_] 自己破産してしまった。",
+    "options": [
+      "重ねた",
+      "ギャンブルにはまって",
+      "あげく",
+      "借金を"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "彼は ギャンブルにはまって 借金を 重ねた あげく 自己破産してしまった。",
+    "tr": {
+      "zh": "他沉迷赌博，欠债越来越多，最后宣告了个人破产。",
+      "en": "He got hooked on gambling, ran up debt after debt, and ended up declaring bankruptcy."
+    },
+    "why": {
+      "zh": "线索：「あげく」前要动词た形，「重ねた」正是た形；「借金を」是它的宾语。句末「自己破産してしまった」是坏结局。\n怎么排：起因「ギャンブルにはまって」在最前；「借金を＋重ねた」接「あげく」，再接结局。顺序：ギャンブルにはまって → 借金を → 重ねた → あげく，★ 是「重ねた」。\n容易错：把「ギャンブルにはまって」放到「あげく」前面。て形不能接「あげく」，要「重ねた」这样的た形。",
+      "en": "Clue: 「あげく」 needs a ta-form before it, which 「重ねた」 is, with 「借金を」 as its object; 「自己破産してしまった」 is the bad ending.\nOrder: The trigger 「ギャンブルにはまって」 comes first; 「借金を ＋ 重ねた」 takes 「あげく」, then the outcome: ギャンブルにはまって → 借金を → 重ねた → あげく. The ★ is 「重ねた」.\nTrap: Putting 「ギャンブルにはまって」 right before 「あげく」. A te-form can't take 「あげく」; it needs a ta-form like 「重ねた」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l71-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#4"
+    ],
+    "difficulty": 1,
+    "stem": "彼は一度も休む（　）、10年間働き続けた。",
+    "options": [
+      "ことには",
+      "ことなく",
+      "ものなら",
+      "上で"
+    ],
+    "answer": 1,
+    "full": "彼は一度も休むことなく、10年間働き続けた。",
+    "tr": {
+      "zh": "他一次也没休息，连续工作了10年。",
+      "en": "He worked for ten years straight without taking a single day off."
+    },
+    "why": {
+      "zh": "线索：「一度も」（一次也……）和后面的「働き続けた」，是“一次都没休息地连续工作”。\n规则：「动词辞书形＋ことなく」＝不……地、没有……就……，比「ないで」更书面，和「一度も」连用时强调完全没有。",
+      "en": "Clue: 「一度も」 (not even once) together with 「働き続けた」: he kept working without a single break.\nRule: 「Dictionary form ＋ ことなく」 = without…ing; more formal than 「ないで」, and with 「一度も」 it stresses \"not at all\"."
+    },
+    "wrong": [
+      {
+        "zh": "这里能用的只有「〜ないことには」（「休まないことには」，不……就……），要接ない形，后面接否定结果，和“一次也没休息地连续工作”接不上。",
+        "en": "Here 「ことには」 would have to be 「〜ないことには」 (「休まないことには」, unless…), which takes the nai-form and leads to a negative result; that doesn't fit \"worked ten years without a break\"."
+      },
+      null,
+      {
+        "zh": "「ものなら」接可能形或意志形，后面接愿望或严重后果；这句在叙述已经发生的事，接不上。",
+        "en": "「ものなら」 takes the potential or volitional form and leads to a wish or a dire consequence; this sentence reports what actually happened."
+      },
+      {
+        "zh": "辞书形＋「上で」是“在……方面”，“在休息方面工作了10年”说不通。",
+        "en": "Dictionary form + 「上で」 (in doing ~) makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#4"
+    ],
+    "difficulty": 2,
+    "stem": "失敗を（　）ことなく、新しいことに挑戦してほしい。",
+    "options": [
+      "恐れた",
+      "恐れて",
+      "恐れる",
+      "恐れない"
+    ],
+    "answer": 2,
+    "full": "失敗を恐れることなく、新しいことに挑戦してほしい。",
+    "tr": {
+      "zh": "希望你不要害怕失败，勇于挑战新事物。",
+      "en": "I hope you'll take on new things without fearing failure."
+    },
+    "why": {
+      "zh": "线索：空格后是「ことなく」，要选能接它的动词形。\n规则：「ことなく」前接动词辞书形：「恐れる＋ことなく」＝不害怕地。\n容易错：意思是“不怕”，但「ことなく」本身就是否定，前面用肯定的辞书形；「恐れることなく」和「恐れずに」意思相同，只是更书面。",
+      "en": "Clue: 「ことなく」 follows the blank, so pick the verb form that attaches to it.\nRule: 「ことなく」 follows a verb's dictionary form: 「恐れる ＋ ことなく」 = without fearing.\nTrap: The meaning is \"not afraid\", but 「ことなく」 is already negative, so the verb before it stays positive; 「恐れることなく」 means the same as 「恐れずに」, only more formal."
+    },
+    "wrong": [
+      {
+        "zh": "「ことなく」不接た形。",
+        "en": "「ことなく」 doesn't follow the ta-form."
+      },
+      {
+        "zh": "「ことなく」不接て形。",
+        "en": "「ことなく」 doesn't follow the te-form."
+      },
+      null,
+      {
+        "zh": "「ことなく」本身就是否定，前面不能再接ない形。",
+        "en": "「ことなく」 is already negative; it can't follow the nai-form."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-012",
+    "type": "narabe",
+    "refs": [
+      "lesson71#4"
+    ],
+    "difficulty": 2,
+    "stem": "彼は42キロを [★] [_] [_] [_] 。",
+    "options": [
+      "走りきった",
+      "立ち止まる",
+      "ことなく",
+      "一度も"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "彼は42キロを 一度も 立ち止まる ことなく 走りきった 。",
+    "tr": {
+      "zh": "他一次也没停下，跑完了42公里。",
+      "en": "He ran the full 42 kilometers without stopping once."
+    },
+    "why": {
+      "zh": "线索：「立ち止まる」是辞书形，正好接「ことなく」；「一度も」常和否定连用，这里配「ことなく」。\n怎么排：「一度も」修饰「立ち止まる」，放在它前面；「立ち止まる＋ことなく」说明怎样跑；谓语「走りきった」放最后。顺序：一度も → 立ち止まる → ことなく → 走りきった，★ 是「一度も」。\n容易错：把「一度も」放到「ことなく」后面。「一度も」否定的是“停下”，要紧贴在「立ち止まる」前面。",
+      "en": "Clue: 「立ち止まる」 is the dictionary form that 「ことなく」 needs; 「一度も」 goes with a negative, here 「ことなく」.\nOrder: 「一度も」 modifies 「立ち止まる」 and goes before it; 「立ち止まる ＋ ことなく」 says how he ran; the predicate 「走りきった」 comes last: 一度も → 立ち止まる → ことなく → 走りきった. The ★ is 「一度も」.\nTrap: Putting 「一度も」 after 「ことなく」. What 「一度も」 negates is the stopping, so it sits right before 「立ち止まる」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l71-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#5"
+    ],
+    "difficulty": 1,
+    "stem": "雨がすぐに止んだので、タクシーを使わ（　）。",
+    "options": [
+      "ずにはいられなかった",
+      "ずに済んだ",
+      "ざるを得なかった",
+      "ないことには"
+    ],
+    "answer": 1,
+    "full": "雨がすぐに止んだので、タクシーを使わずに済んだ。",
+    "tr": {
+      "zh": "雨很快就停了，所以不用打车了。",
+      "en": "The rain stopped quickly, so I didn't have to take a taxi."
+    },
+    "why": {
+      "zh": "线索：「雨がすぐに止んだので」是好运的原因，本来可能要打车，结果不用了。\n规则：「ない形去掉ない＋ずに済む」（「使わ」＋「ずに済んだ」）＝幸好不用做……就过去了。\n辨析：四个选项都接在「使わ」后面，只能靠意思选。",
+      "en": "Clue: 「雨がすぐに止んだので」 is a lucky reason: a taxi might have been needed, but it wasn't.\nRule: 「ない-form minus ない ＋ ずに済む」 (「使わ」 ＋ 「ずに済んだ」) = luckily got by without….\nContrast: All four attach to 「使わ」, so only the meaning decides."
+    },
+    "wrong": [
+      {
+        "zh": "「ずにはいられなかった」是“忍不住打了车”，和“雨停了”的原因矛盾。",
+        "en": "「ずにはいられなかった」 (couldn't help taking a taxi) contradicts the rain stopping."
+      },
+      null,
+      {
+        "zh": "「ざるを得なかった」是“不得不打车”，和“雨停了”矛盾。",
+        "en": "「ざるを得なかった」 (had no choice but to) contradicts the rain stopping."
+      },
+      {
+        "zh": "「ないことには」是“不……的话就（不行）”，后面还要接一个否定的结果，句子没说完。",
+        "en": "「ないことには」 (unless …) needs a negative result after it; the sentence would be left unfinished."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-014",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson71#5"
+    ],
+    "difficulty": 2,
+    "stem": "保険に入っていたので、大きな出費を（　）。",
+    "options": [
+      "せざるを得なかった",
+      "せずに済んだ",
+      "せずにはいられなかった",
+      "せずにおいた"
+    ],
+    "answer": 1,
+    "full": "保険に入っていたので、大きな出費をせずに済んだ。",
+    "tr": {
+      "zh": "因为上了保险，所以不用花一大笔钱。",
+      "en": "I had insurance, so I was spared a big expense."
+    },
+    "why": {
+      "zh": "线索：「保険に入っていたので」，本来要花的一大笔钱因此免了。\n规则：「ずに済む」＝原本可能要做的事，幸好不用做了；「する」变成「せずに済む」。",
+      "en": "Clue: 「保険に入っていたので」: a big expense that might have come was avoided because of it.\nRule: 「ずに済む」 = something you might have had to do turns out unnecessary; 「する」 becomes 「せずに済む」."
+    },
+    "wrong": [
+      {
+        "zh": "「ざるを得なかった」是“不得不花”，和“因为上了保险”的前因相矛盾。",
+        "en": "「ざるを得なかった」 (had no choice but to spend) contradicts having insurance."
+      },
+      null,
+      {
+        "zh": "「ずにはいられなかった」是“忍不住要……”，表示控制不住的冲动，和“因为上了保险”这个原因接不上。",
+        "en": "「ずにはいられなかった」 = couldn't help doing it, an impulse you can't control; that doesn't follow from \"because I had insurance\"."
+      },
+      {
+        "zh": "「ずにおいた」是“特意不做、先放着”，表示有意的选择，和“因为有保险”这个原因接不上。",
+        "en": "「ずにおいた」 (deliberately left undone) is a choice, which doesn't follow from having insurance."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-015",
+    "type": "narabe",
+    "refs": [
+      "lesson71#5"
+    ],
+    "difficulty": 1,
+    "stem": "早めに謝った [_] [_] [★] [_] 。",
+    "options": [
+      "大きな問題に",
+      "済んだ",
+      "おかげで",
+      "ならずに"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "早めに謝った おかげで 大きな問題に ならずに 済んだ 。",
+    "tr": {
+      "zh": "多亏及早道了歉，才没有闹成大问题。",
+      "en": "Thanks to apologizing early, it didn't turn into a big problem."
+    },
+    "why": {
+      "zh": "线索：「ずに」和「済んだ」要连成「ずに済んだ」；「謝った」是た形，后面接「おかげで」说原因。\n怎么排：「謝った＋おかげで」是原因；「大きな問題に＋ならずに」（没变成大问题），再接「済んだ」。顺序：おかげで → 大きな問題に → ならずに → 済んだ，★ 是「ならずに」。\n容易错：把「大きな問題に」放在「おかげで」前面。「に」要和「ならずに」配成「〜にならずに」，而「謝った」后面先要「おかげで」。",
+      "en": "Clue: 「ずに」 and 「済んだ」 join as 「ずに済んだ」; 「謝った」 is a ta-form, followed by 「おかげで」 for the cause.\nOrder: 「謝った ＋ おかげで」 is the cause; 「大きな問題に ＋ ならずに」 (without becoming a big problem) then takes 「済んだ」: おかげで → 大きな問題に → ならずに → 済んだ. The ★ is 「ならずに」.\nTrap: Putting 「大きな問題に」 before 「おかげで」. Its 「に」 pairs with 「ならずに」 (「〜にならずに」), and 「謝った」 needs 「おかげで」 first."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l71-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#6"
+    ],
+    "difficulty": 1,
+    "stem": "友達が声をかけてくれなかったら、電車に乗り遅れる（　）。",
+    "options": [
+      "ところだ",
+      "ところに",
+      "ところだった",
+      "ところで"
+    ],
+    "answer": 2,
+    "full": "友達が声をかけてくれなかったら、電車に乗り遅れるところだった。",
+    "tr": {
+      "zh": "要不是朋友叫我一声，我就差点没赶上电车。",
+      "en": "If my friend hadn't called out to me, I'd have missed the train."
+    },
+    "why": {
+      "zh": "线索：「声をかけてくれなかったら」是和事实相反的假设（实际上朋友叫了），后面说的是差点发生、但没发生的事。\n规则：「辞书形＋ところだった」＝差一点就……了，常和「〜たら」「もう少しで」「危うく」连用。",
+      "en": "Clue: 「声をかけてくれなかったら」 is contrary to fact (the friend did call out), so what follows almost happened but didn't.\nRule: 「Dictionary form ＋ ところだった」 = very nearly…; it often goes with 「〜たら」, 「もう少しで」 or 「危うく」."
+    },
+    "wrong": [
+      {
+        "zh": "「ところだ」是“正要……”，表示现在的时间点，和对过去的假设不符。",
+        "en": "「ところだ」 (about to) is about the present and doesn't fit the past hypothetical."
+      },
+      {
+        "zh": "「ところに」后面要接句子（“正要……的时候，……”），句子不完整。",
+        "en": "「ところに」 needs a following clause; the sentence is incomplete."
+      },
+      null,
+      {
+        "zh": "「ところで」后面要接句子，句子不完整。",
+        "en": "「ところで」 needs a following clause; the sentence is incomplete."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#6"
+    ],
+    "difficulty": 2,
+    "stem": "危うく大事な書類を電車に忘れる（　）。",
+    "options": [
+      "ところだった",
+      "ことだった",
+      "ものだった",
+      "はずだった"
+    ],
+    "answer": 0,
+    "full": "危うく大事な書類を電車に忘れるところだった。",
+    "tr": {
+      "zh": "差点把重要文件忘在电车上。",
+      "en": "I very nearly left some important documents on the train."
+    },
+    "why": {
+      "zh": "线索：句首「危うく」（差点、险些），说的是差一点发生的坏事。\n规则：「危うく／もう少しで＋辞书形＋ところだった」＝差一点就……了，实际上没发生。",
+      "en": "Clue: 「危うく」 (nearly, narrowly) at the start points to something bad that almost happened.\nRule: 「危うく / もう少しで ＋ dictionary form ＋ ところだった」 = very nearly…, but it didn't happen."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことだった」不表示“差点”，和「危うく」不搭配。",
+        "en": "「ことだった」 doesn't mean \"nearly\" and doesn't go with 「危うく」."
+      },
+      {
+        "zh": "「ものだった」是回忆过去的习惯“以前常常……”，和「危うく」不搭配。",
+        "en": "「ものだった」 recalls a past habit; it doesn't go with 「危うく」."
+      },
+      {
+        "zh": "「はずだった」是“本来应该……”，指预定的事没实现，不和「危うく」搭配。",
+        "en": "「はずだった」 (was supposed to) is about a plan that fell through, not with 「危うく」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-018",
+    "type": "narabe",
+    "refs": [
+      "lesson71#6"
+    ],
+    "difficulty": 2,
+    "stem": "あと5分 [_] [_] [_] [★] ところだった。",
+    "options": [
+      "飛行機に",
+      "家を出るのが",
+      "乗り遅れる",
+      "遅かったら"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "あと5分 家を出るのが 遅かったら 飛行機に 乗り遅れる ところだった。",
+    "tr": {
+      "zh": "要是再晚5分钟出门，就赶不上飞机了。",
+      "en": "If I'd left the house five minutes later, I'd have missed my flight."
+    },
+    "why": {
+      "zh": "线索：句末「ところだった」（差点就……）前面要辞书形「乗り遅れる」；「遅かったら」是和事实相反的假设。\n怎么排：「あと5分」接「家を出るのが＋遅かったら」，是假设；后面「飛行機に＋乗り遅れる」接「ところだった」。顺序：家を出るのが → 遅かったら → 飛行機に → 乗り遅れる，★ 是「乗り遅れる」。\n容易错：把「飛行機に乗り遅れる」放在前面。条件「〜たら」要先说，差点发生的结果放在「ところだった」前面。",
+      "en": "Clue: 「ところだった」 (nearly…) at the end needs the dictionary form 「乗り遅れる」; 「遅かったら」 is contrary to fact.\nOrder: 「あと5分」 leads into 「家を出るのが ＋ 遅かったら」, the hypothetical; then 「飛行機に ＋ 乗り遅れる」 takes 「ところだった」: 家を出るのが → 遅かったら → 飛行機に → 乗り遅れる. The ★ is 「乗り遅れる」.\nTrap: Putting 「飛行機に乗り遅れる」 first. The 「〜たら」 condition comes first, and the near-miss result goes right before 「ところだった」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l71-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#6",
+      "lesson71#5"
+    ],
+    "difficulty": 2,
+    "stem": "資料の数字の間違いに、会議の直前に後輩が気づいてくれた。あのままだったら、取引先の前で（　）。",
+    "options": [
+      "大恥をかいたところだった",
+      "大恥をかくことはない",
+      "大恥をかくところだった",
+      "大恥をかかずに済んでいた"
+    ],
+    "answer": 2,
+    "full": "資料の数字の間違いに、会議の直前に後輩が気づいてくれた。あのままだったら、取引先の前で大恥をかくところだった。",
+    "tr": {
+      "zh": "开会前，后辈发现了资料里的数字错误。要是就那样拿去，我差点在客户面前出大丑。",
+      "en": "Just before the meeting a junior colleague noticed a wrong figure in the materials. If it had gone as it was, I would have made a fool of myself in front of the client."
+    },
+    "why": {
+      "zh": "线索：「あのままだったら」是和事实相反的假设：实际上错误被发现了，没有出丑。\n规则：「动词辞书形＋ところだった」＝差一点就……（实际没有发生），常和「〜たら」「もう少しで」「危うく」一起用。",
+      "en": "Clue: 「あのままだったら」 is a condition contrary to fact: the mistake was in fact caught and there was no embarrassment.\nRule: 「verb dictionary form ＋ ところだった」 = almost … (but it didn't happen), often with 「〜たら」「もう少しで」「危うく」."
+    },
+    "wrong": [
+      {
+        "zh": "「た形＋ところだった」是“那时刚……完”，不表示“差点就……”。",
+        "en": "「ta-form ＋ ところだった」 means \"had just …ed\"; it doesn't mean \"almost\"."
+      },
+      {
+        "zh": "「ことはない」是“用不着……”，是劝对方的话，接在假设「あのままだったら」后面不成立。",
+        "en": "「ことはない」 means \"there's no need to …\", said to reassure someone; it doesn't follow the hypothetical 「あのままだったら」."
+      },
+      null,
+      {
+        "zh": "「ずに済む」是“不用……就过去了”；“要是就那样，就不用出丑了”意思反了。",
+        "en": "「ずに済む」 means \"got by without …\"; \"if it had gone as it was, I'd have avoided embarrassment\" says the opposite."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#5"
+    ],
+    "difficulty": 2,
+    "stem": "人気の展覧会だったが、事前にネットで予約しておいたおかげで、当日は一時間待ちの窓口の列に（　）。",
+    "options": [
+      "並ばずに済んだ",
+      "並ばざるを得なかった",
+      "並ぶどころではなかった",
+      "並ぶことにした"
+    ],
+    "answer": 0,
+    "full": "人気の展覧会だったが、事前にネットで予約しておいたおかげで、当日は一時間待ちの窓口の列に並ばずに済んだ。",
+    "tr": {
+      "zh": "那是个很热门的展览，不过多亏事先在网上预约了，当天没有去排窗口前那条要等一小时的队。",
+      "en": "It was a popular exhibition, but thanks to booking online beforehand, I didn't have to join the one-hour queue at the ticket window on the day."
+    },
+    "why": {
+      "zh": "线索：「おかげで」后面是好结果：因为提前预约，避免了麻烦。\n规则：「动词ない形去掉ない＋ずに済む」（「並ばずに済む」「買わずに済む」）＝本来可能要做的麻烦事，结果不用做就解决了。\n容易错：「ざるを得ない」和「ずに済む」都有「ず」，别看混：前者结果是做了，后者是没做。",
+      "en": "Clue: A good result follows 「おかげで」: booking ahead spared the speaker some trouble.\nRule: 「verb nai-stem ＋ ずに済む」 (「並ばずに済む」「買わずに済む」) = something troublesome that might have been necessary turned out not to be.\nTrap: 「ざるを得ない」 and 「ずに済む」 both contain 「ず」; don't mix them up: with the first the thing gets done, with the second it doesn't."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ざるを得なかった」是“不得不排”，是坏结果，和表示好结果的「おかげで」矛盾。",
+        "en": "「ざるを得なかった」 means \"had no choice but to queue\", a bad result that contradicts 「おかげで」."
+      },
+      {
+        "zh": "「どころではなかった」是“根本顾不上……”，表示没有余力做，不是预约带来的好处。",
+        "en": "「どころではなかった」 means \"was in no position to …\"; that isn't a benefit of having booked."
+      },
+      {
+        "zh": "「ことにした」是“（自己）决定……”；“多亏预约了，所以决定去排要等一小时的队”说不通。",
+        "en": "「ことにした」 means \"(I) decided to …\"; \"thanks to booking, I decided to join the one-hour queue\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-021",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#3"
+    ],
+    "difficulty": 2,
+    "stem": "彼は上司と何度も衝突を繰り返した（　）、とうとう先月、誰にも相談せずに会社を辞めてしまった。",
+    "options": [
+      "とたんに",
+      "あげくに",
+      "からには",
+      "ついでに"
+    ],
+    "answer": 1,
+    "full": "彼は上司と何度も衝突を繰り返したあげくに、とうとう先月、誰にも相談せずに会社を辞めてしまった。",
+    "tr": {
+      "zh": "他和上司一再发生冲突，最后在上个月，没跟任何人商量就辞职了。",
+      "en": "After clashing with his boss again and again, he finally quit the company last month without consulting anyone."
+    },
+    "why": {
+      "zh": "线索：前面是「何度も…繰り返した」这样拖了很久的过程，后面是「とうとう…辞めてしまった」这个令人遗憾的结局。\n规则：「动词た形／名词の＋あげく（に）」＝经过很长的、费劲的过程，最后落得一个不好的结果，常和「結局」「とうとう」呼应。",
+      "en": "Clue: A drawn-out process, 「何度も…繰り返した」, comes before the blank, and a regrettable ending, 「とうとう…辞めてしまった」, after it.\nRule: 「verb ta-form / noun の ＋ あげく（に）」 = after a long, wearing process, things end badly; it often pairs with 「結局」「とうとう」."
+    },
+    "wrong": [
+      {
+        "zh": "「とたんに」是“刚一……就”，前面是一瞬间的动作，和「何度も繰り返した」不合。",
+        "en": "「とたんに」 means \"the instant …\" and follows a momentary action, which doesn't fit 「何度も繰り返した」."
+      },
+      null,
+      {
+        "zh": "「からには」是“既然……就（要）”，后面接决心或义务，不接「辞めてしまった」这样已经发生的结果。",
+        "en": "「からには」 means \"now that …, (one must)\" and leads to resolve or duty, not to something that has already happened like 「辞めてしまった」."
+      },
+      {
+        "zh": "「ついでに」是“顺便”；辞职不是和上司冲突时顺便做的事。",
+        "en": "「ついでに」 means \"while one is at it\"; quitting isn't something done on the side while clashing with a boss."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-022",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#7"
+    ],
+    "difficulty": 1,
+    "stem": "駅前の店に電話で在庫を問い合わせた（　）、もう売り切れだと言われた。",
+    "options": [
+      "ところで",
+      "ところ",
+      "ところへ",
+      "ところだった"
+    ],
+    "answer": 1,
+    "full": "駅前の店に電話で在庫を問い合わせたところ、もう売り切れだと言われた。",
+    "tr": {
+      "zh": "打电话向车站前的店询问库存，结果被告知已经卖完了。",
+      "en": "When I phoned the shop by the station to ask if they had it in stock, I was told it was already sold out."
+    },
+    "why": {
+      "zh": "线索：前句是说话人做的动作「問い合わせた」，后句是由此得知的结果「売り切れだと言われた」。\n规则：动词た形＋「ところ」＝做了……，结果……，后句是已经发生的发现或结果。\n辨析：「たところで」＝就算……也（没用），后面要接否定的判断，不接已经发生的事实。",
+      "en": "Clue: The first half is the speaker's action, 「問い合わせた」, and the second is what came of it, 「売り切れだと言われた」.\nRule: verb ta-form ＋ 「ところ」 = when I did…, it turned out…; the second half is a finding or result that has happened.\nContrast: 「たところで」 (even if…, no use) needs a negative judgment after it, not a fact that happened."
+    },
+    "wrong": [
+      {
+        "zh": "「たところで」是“就算……也没用”，后面要接否定判断，不接已经发生的结果。",
+        "en": "「たところで」 (even if… it's no use) needs a negative judgment, not a result that happened."
+      },
+      null,
+      {
+        "zh": "「たところへ」是“正当……时（有人来）”，后面要接有人或事情突然到来，不接询问的结果。",
+        "en": "「たところへ」 (just as… someone came) needs an arrival after it, not the result of an inquiry."
+      },
+      {
+        "zh": "「ところだった」是“差点……”，放在句末，不能接逗号引出后句。",
+        "en": "「ところだった」 (almost…) ends a sentence and can't lead into a second clause."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-023",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#7"
+    ],
+    "difficulty": 2,
+    "stem": "念のため、もう一度データを確認した（　）、入力ミスが三か所見つかった。",
+    "options": [
+      "あげく",
+      "上で",
+      "ところ",
+      "ところで"
+    ],
+    "answer": 2,
+    "full": "念のため、もう一度データを確認したところ、入力ミスが三か所見つかった。",
+    "tr": {
+      "zh": "为了慎重起见又核对了一遍数据，结果发现了三处输入错误。",
+      "en": "I checked the data once more just to be safe, and found three input errors."
+    },
+    "why": {
+      "zh": "线索：「念のため」确认了一次，后句「見つかった」是确认后发现的情况，不是有意的行为。\n规则：「た形＋ところ」＝做了……，结果发现……，书面、报告中常用。\n辨析：「た上で」＝在做完……之后再（有意地做），后面要接人的意志行为（「決める」「申し込む」），「見つかった」不是。",
+      "en": "Clue: The check was 「念のため」, and 「見つかった」 is what turned up afterwards — not a deliberate act.\nRule: 「ta-form ＋ ところ」 = when I did…, I found…, common in reports.\nContrast: 「た上で」 (after doing…, then) needs a deliberate action next (「決める」「申し込む」); 「見つかった」 isn't one."
+    },
+    "wrong": [
+      {
+        "zh": "「あげく」是“折腾很久之后，最后（坏结果）”，「念のため」确认一次不是长时间的过程。",
+        "en": "「あげく」 (after much…, in the end) needs a long struggle; one check 「念のため」 isn't one."
+      },
+      {
+        "zh": "「上で」后面要接有意的行为，「見つかった」是发现的结果。",
+        "en": "「上で」 needs a deliberate action next; 「見つかった」 is a finding."
+      },
+      null,
+      {
+        "zh": "「ところで」是“就算……也没用”，后面要接否定判断，和发现错误的事实不合。",
+        "en": "「ところで」 (even if… no use) needs a negative judgment, not a discovered fact."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-024",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#8"
+    ],
+    "difficulty": 2,
+    "stem": "凍った道で滑って、もう少しで転び（　）。",
+    "options": [
+      "ところだった",
+      "そうになった",
+      "ようがなかった",
+      "がちだった"
+    ],
+    "answer": 1,
+    "full": "凍った道で滑って、もう少しで転びそうになった。",
+    "tr": {
+      "zh": "在结冰的路上滑了一下，差点摔倒。",
+      "en": "I slipped on the icy road and very nearly fell."
+    },
+    "why": {
+      "zh": "线索：「転び」是ます形；「もう少しで」表示差一点。\n规则：动词ます形＋「そうになった」＝差点……（但没有），描写当时快要发生的状态。\n辨析：「ところだった」也表示“差点”，但前面接辞书形：「転ぶところだった」，不能接「転び」。",
+      "en": "Clue: 「転び」 is a masu-stem; 「もう少しで」 means \"very nearly.\"\nRule: masu-stem ＋ 「そうになった」 = almost… (but didn't), describing the moment it was about to happen.\nContrast: 「ところだった」 also means \"almost,\" but it follows the dictionary form: 「転ぶところだった」, not 「転び」."
+    },
+    "wrong": [
+      {
+        "zh": "「ところだった」前面要接辞书形「転ぶ」，「転びところだった」接法不对。",
+        "en": "「ところだった」 needs the dictionary form 「転ぶ」; 「転びところだった」 is the wrong form."
+      },
+      null,
+      {
+        "zh": "「ようがなかった」是“没办法……”，“没办法摔倒”和「もう少しで」矛盾。",
+        "en": "「ようがなかった」 (there was no way to…) contradicts 「もう少しで」."
+      },
+      {
+        "zh": "「がちだった」是“往往……”，表示经常的倾向，和一次差点摔倒的情况不合。",
+        "en": "「がちだった」 (tended to…) is a habit, not one near-fall."
+      }
+    ]
+  },
+  {
+    "id": "n2-l71-025",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#8"
+    ],
+    "difficulty": 2,
+    "stem": "映画のラストシーンがあまりに感動的で、思わず涙がこぼれ（　）。",
+    "options": [
+      "ぎみだった",
+      "がちだった",
+      "ようがなかった",
+      "そうになった"
+    ],
+    "answer": 3,
+    "full": "映画のラストシーンがあまりに感動的で、思わず涙がこぼれそうになった。",
+    "tr": {
+      "zh": "电影的最后一幕太感人了，眼泪不由得差点掉下来。",
+      "en": "The last scene of the film was so moving that I almost cried in spite of myself."
+    },
+    "why": {
+      "zh": "线索：「思わず」（不由得）表示控制不住；「こぼれ」是ます形。\n规则：「ます形＋そうになった」＝差点……，用于不受控制的变化（哭、笑、摔、睡着）。\n辨析：「がちだった」也接ます形，但表示“往往、经常”，看一次电影的反应不是习惯。",
+      "en": "Clue: 「思わず」 (in spite of oneself) means it was beyond control, and 「こぼれ」 is a masu-stem.\nRule: 「masu-stem ＋ そうになった」 = almost…, for things one can't control (crying, laughing, falling, dozing off).\nContrast: 「がちだった」 also takes a masu-stem but means \"tended to,\" and a reaction to one film isn't a habit."
+    },
+    "wrong": [
+      {
+        "zh": "「ぎみだった」是“有点……的倾向”（「風邪ぎみ」），不接「こぼれ」表示一瞬间的事。",
+        "en": "「ぎみだった」 (a touch of…, as in 「風邪ぎみ」) doesn't attach to 「こぼれ」 for a single moment."
+      },
+      {
+        "zh": "「がちだった」是“往往……”，表示经常的倾向，和看一次电影的反应不合。",
+        "en": "「がちだった」 (tended to…) is a habit, not the reaction to one film."
+      },
+      {
+        "zh": "「ようがなかった」是“没办法……”，“眼泪没办法掉”和「思わず」矛盾。",
+        "en": "「ようがなかった」 (no way to…) contradicts 「思わず」."
+      },
+      null
+    ]
+  }
+]

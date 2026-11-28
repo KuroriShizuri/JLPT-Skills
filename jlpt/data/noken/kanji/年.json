@@ -1,0 +1,64 @@
+{
+  "character": "年",
+  "level": "n5",
+  "lesson": 5,
+  "meanings": {
+    "es": ["año"],
+    "en": ["year"]
+  },
+  "onyomi": ["ネン"],
+  "kunyomi": ["とし"],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "去年[きょねん]",
+      "meaning": {
+        "es": "el año pasado",
+        "en": "last year"
+      }
+    },
+    {
+      "word": "来年[らいねん]",
+      "meaning": {
+        "es": "el año que viene",
+        "en": "next year"
+      }
+    },
+    {
+      "word": "年[とし]",
+      "meaning": {
+        "es": "año, edad",
+        "en": "year, age"
+      }
+    },
+    {
+      "word": "年金[ねんきん]",
+      "meaning": {
+        "es": "pensión anual",
+        "en": "annual pension"
+      }
+    },
+    {
+      "word": "中年[ちゅうねん]",
+      "meaning": {
+        "es": "de mediana edad",
+        "en": "middle-aged"
+      }
+    },
+    {
+      "word": "定年[ていねん]",
+      "meaning": {
+        "es": "jubilación",
+        "en": "retirement"
+      }
+    },
+    {
+      "word": "今年[ことし]",
+      "meaning": {
+        "es": "este año",
+        "en": "this year"
+      }
+    }
+  ],
+  "similar": ["午"]
+}

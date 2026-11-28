@@ -1,0 +1,123 @@
+{
+  "level": "n5",
+  "slug": "demonstratives",
+  "title": {
+    "es": "Demostrativos",
+    "en": "Demonstratives"
+  },
+  "description": {
+    "es": "La serie こ・そ・あ・ど: cerca de mí, cerca de ti, lejos de ambos y la pregunta.",
+    "en": "The こ・そ・あ・ど series: near me, near you, far from both, and the question."
+  },
+  "order": 7,
+  "sections": [
+    {
+      "id": "table",
+      "title": {
+        "es": "La serie こ・そ・あ・ど",
+        "en": "The こ・そ・あ・ど series"
+      },
+      "tables": [
+        {
+          "headers": [
+            {
+              "es": ""
+            },
+            {
+              "es": "こ〜 (cerca del hablante)",
+              "en": "こ〜 (near the speaker)"
+            },
+            {
+              "es": "そ〜 (cerca del oyente)",
+              "en": "そ〜 (near the listener)"
+            },
+            {
+              "es": "あ〜 (lejos de ambos)",
+              "en": "あ〜 (far from both)"
+            },
+            {
+              "es": "ど〜 (pregunta)",
+              "en": "ど〜 (question)"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "es": "Cosa",
+                "en": "Thing"
+              },
+              "これ",
+              "それ",
+              "あれ",
+              "どれ"
+            ],
+            [
+              {
+                "es": "Cosa + sustantivo",
+                "en": "Thing + noun"
+              },
+              "この〜",
+              "その〜",
+              "あの〜",
+              "どの〜"
+            ],
+            [
+              {
+                "es": "Lugar",
+                "en": "Place"
+              },
+              "ここ",
+              "そこ",
+              "あそこ",
+              "どこ"
+            ],
+            [
+              {
+                "es": "Lugar / dirección (cortés)",
+                "en": "Place / direction (polite)"
+              },
+              "こちら",
+              "そちら",
+              "あちら",
+              "どちら"
+            ],
+            [
+              {
+                "es": "Lugar / dirección (informal)",
+                "en": "Place / direction (informal)"
+              },
+              "こっち",
+              "そっち",
+              "あっち",
+              "どっち"
+            ],
+            [
+              {
+                "es": "Persona",
+                "en": "Person"
+              },
+              "この 人[ひと]",
+              "その 人[ひと]",
+              "あの 人[ひと]",
+              "どの 人[ひと]"
+            ],
+            [
+              {
+                "es": "Persona (cortés)",
+                "en": "Person (polite)"
+              },
+              "この 方[かた]",
+              "その 方[かた]",
+              "あの 方[かた]",
+              "どなた"
+            ]
+          ]
+        }
+      ],
+      "note": {
+        "es": "これ・それ・あれ funcionan solos, como un sustantivo. この・その・あの nunca van solos: siempre acompañan a un sustantivo.",
+        "en": "これ・それ・あれ stand alone, like a noun. この・その・あの never stand alone: they always accompany a noun."
+      }
+    }
+  ]
+}

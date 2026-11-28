@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "n3-mg-301",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson54#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "レポートの（　）は 来週の 金曜日なので、それまでに 出さなければ ならない。",
+    "options": [
+      "計画",
+      "記録",
+      "締め切り",
+      "感想"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "报告的截止日期是下周五，所以必须在那之前交。",
+      "en": "The report's deadline is next Friday, so I have to hand it in before then."
+    },
+    "why": {
+      "zh": "线索：「来週の 金曜日」是一个日期，「それまでに 出さなければ ならない」说明它是交报告的最后期限。\n词义：「締め切り」（しめきり）＝提交、报名等的截止日期，常说「締め切りに 間に合う」「締め切りを 守る」。",
+      "en": "Clue: 「来週の 金曜日」 is a date, and 「それまでに 出さなければ ならない」 makes it the last day for handing the report in.\nMeaning: 「締め切り」 (しめきり) is a deadline for handing something in or applying: 「締め切りに 間に合う」 (make the deadline), 「締め切りを 守る」 (keep to it)."
+    },
+    "wrong": [
+      {
+        "zh": "「計画」是计划，计划不是某一天，也不是“交”的期限。",
+        "en": "「計画」 is a plan; a plan isn't a date you hand something in by."
+      },
+      {
+        "zh": "「記録」是记录，和交报告的日期无关。",
+        "en": "「記録」 is a record — nothing to do with the date for handing it in."
+      },
+      null,
+      {
+        "zh": "「感想」是感想，不会“是下周五”。",
+        "en": "「感想」 is one's impressions; it can't be \"next Friday\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-354",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "台風の（　）で、今日は 午後から 電車が 止まる かもしれない。",
+    "options": [
+      "影響",
+      "効果",
+      "原因",
+      "印象"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "受台风影响，今天下午起电车可能会停运。",
+      "en": "Because of the typhoon, trains may stop running from this afternoon."
+    },
+    "why": {
+      "zh": "线索：「台風の（　）で」，结果是「電車が 止まる かもしれない」——台风带来的作用、后果。\n词义：「影響」（えいきょう）＝影响，常说「台風の 影響で」「〜に 影響を 与える」「〜の 影響を 受ける」。\n辨析：「原因」要说「台風が 原因で」，不说「台風の 原因で」（那是“台风形成的原因”）。",
+      "en": "Clue: 「台風の（　）で」, with the result 「電車が 止まる かもしれない」 — an effect the typhoon has.\nMeaning: 「影響」 (えいきょう) is influence or effect: 「台風の 影響で」 (because of the typhoon), 「〜に 影響を 与える」 (affect …), 「〜の 影響を 受ける」 (be affected by …).\nContrast: with 「原因」 you say 「台風が 原因で」; 「台風の 原因」 is what causes a typhoon."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「効果」是好的效果、功效，台风让电车停运不是「効果」。",
+        "en": "「効果」 is a (desired) effect or benefit; trains stopping isn't a typhoon's 「効果」."
+      },
+      {
+        "zh": "「台風の 原因」是“台风产生的原因”，表示原因要说「台風が 原因で」。",
+        "en": "「台風の 原因」 is what causes a typhoon; for a cause you'd say 「台風が 原因で」."
+      },
+      {
+        "zh": "「印象」是印象、感觉，和电车停运无关。",
+        "en": "「印象」 is an impression — unrelated to trains stopping."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-341",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "病院では 病気が うつらない ように、部屋や 道具を いつも（　）に 保って いる。",
+    "options": [
+      "新鮮",
+      "清潔",
+      "正確",
+      "豊か"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "医院里为了不让疾病传染，总是让房间和器具保持清洁。",
+      "en": "In a hospital, rooms and equipment are always kept clean so that illnesses don't spread."
+    },
+    "why": {
+      "zh": "线索：为了「病気が うつらない ように」，让「部屋や 道具」一直保持干净、没有细菌的状态。\n词义：「清潔」（せいけつ）＝清洁、卫生，常说「清潔に 保つ」「清潔な タオル」。\n辨析：「新鮮」说食物、空气新鲜；「清潔」说干净卫生。",
+      "en": "Clue: so that 「病気が うつらない」, the 「部屋や 道具」 are kept free of dirt and germs.\nMeaning: 「清潔」 (せいけつ) is clean and hygienic: 「清潔に 保つ」 (keep clean), 「清潔な タオル」 (a clean towel).\nContrast: 「新鮮」 is fresh (food, air); 「清潔」 is clean and hygienic."
+    },
+    "wrong": [
+      {
+        "zh": "「新鮮」是食物、空气新鲜，不说把房间和器具“保持新鲜”。",
+        "en": "「新鮮」 is fresh, of food or air; rooms and tools aren't kept \"fresh\"."
+      },
+      null,
+      {
+        "zh": "「正確」是准确无误，和防止传染无关。",
+        "en": "「正確」 is accurate — nothing to do with stopping infection."
+      },
+      {
+        "zh": "「豊か」是丰富、富裕，不能形容房间和器具的卫生状态。",
+        "en": "「豊か」 is rich or plentiful; it doesn't describe how hygienic a room is."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-342",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "熱が 39度も あって、立ち上がると 体が（　）して まっすぐ 歩けない。",
+    "options": [
+      "いらいら",
+      "ふらふら",
+      "ぺらぺら",
+      "のんびり"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "发烧到39度，一站起来身子就摇摇晃晃，走不了直线。",
+      "en": "I have a fever of 39 degrees, and when I stand up I'm so unsteady I can't walk straight."
+    },
+    "why": {
+      "zh": "线索：发高烧，一「立ち上がる」身体就站不稳，「まっすぐ 歩けない」。\n词义：「ふらふら」＝（因生病、疲劳）身体摇晃、站不稳，常说「体が ふらふらする」「ふらふら 歩く」；也指漫无目的地闲逛。",
+      "en": "Clue: with a high fever, 「立ち上がる」 makes the body unsteady, so 「まっすぐ 歩けない」.\nMeaning: 「ふらふら」 is unsteady, swaying (from illness or fatigue): 「体が ふらふらする」 (feel unsteady), 「ふらふら 歩く」 (totter along); it can also mean wandering about aimlessly."
+    },
+    "wrong": [
+      {
+        "zh": "「いらいら」是焦躁、着急，是心情，不会让人走不了直线。",
+        "en": "「いらいら」 is irritation, a mood; it doesn't stop you walking straight."
+      },
+      null,
+      {
+        "zh": "「ぺらぺら」是说外语流利，和发烧站不稳无关。",
+        "en": "「ぺらぺら」 is speaking fluently — nothing to do with a feverish body."
+      },
+      {
+        "zh": "「のんびり」是悠闲自在，悠闲不会让人走不了直线。",
+        "en": "「のんびり」 is relaxed and unhurried; that doesn't stop you walking straight."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-343",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "ロンドンへの 直行便が なかったので、ソウル（　）で 行く ことに した。",
+    "options": [
+      "方面",
+      "経由",
+      "行き",
+      "付近"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "因为没有去伦敦的直飞航班，决定经首尔去。",
+      "en": "There was no direct flight to London, so I decided to go via Seoul."
+    },
+    "why": {
+      "zh": "线索：没有「直行便」，只能在中途某地转一下再去伦敦；「〜で 行く」表示走哪条路线。\n词义：「経由」（けいゆ）＝经过、途经某地，常说「ソウル経由で 行く」「大阪経由の バス」。",
+      "en": "Clue: no 「直行便」, so the trip passes through somewhere on the way; 「〜で 行く」 names the route.\nMeaning: 「経由」 (けいゆ) is going via a place: 「ソウル経由で 行く」 (go via Seoul), 「大阪経由の バス」 (a bus via Osaka)."
+    },
+    "wrong": [
+      {
+        "zh": "「方面」是“……方向”，「ソウル方面」是往首尔那边，不能接「で 行く」表示路线。",
+        "en": "「方面」 is \"in the direction of\"; 「ソウル方面で 行く」 doesn't name a route."
+      },
+      null,
+      {
+        "zh": "「行き」是目的地，「ソウル行き」是开往首尔，而目的地是伦敦。",
+        "en": "「行き」 marks the destination — 「ソウル行き」 is bound for Seoul, but the goal is London."
+      },
+      {
+        "zh": "「付近」是附近，「ソウル付近で 行く」说不通。",
+        "en": "「付近」 is the vicinity; 「ソウル付近で 行く」 makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-344",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "知らない 男が 家の 前を 何度も（　）して いたので、少し 怖く なった。",
+    "options": [
+      "ごろごろ",
+      "そわそわ",
+      "うろうろ",
+      "ぺらぺら"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "一个陌生男人在家门前来回转悠了好几次，我有点害怕了。",
+      "en": "A man I didn't know kept hanging around in front of the house, and I got a bit scared."
+    },
+    "why": {
+      "zh": "线索：「家の 前を 何度も」——「を」表示经过的地方，人在门前来回走动，让人「怖く なった」。\n词义：「うろうろ」＝没有目的地来回走动、徘徊，常说「駅の 前を うろうろする」「道が 分からなくて うろうろする」。\n辨析：「そわそわ」是心神不定坐不住，是状态，不说在某处来回走。",
+      "en": "Clue: 「家の 前を 何度も」 — 「を」 marks the ground covered; the man walks back and forth there, which is scary.\nMeaning: 「うろうろ」 is wandering back and forth, hanging around: 「駅の 前を うろうろする」 (loiter in front of the station), 「道が 分からなくて うろうろする」 (wander about, lost).\nContrast: 「そわそわ」 is being restless or fidgety, a state, not walking up and down a place."
+    },
+    "wrong": [
+      {
+        "zh": "「ごろごろ」是躺着无所事事或东西滚动，不能在门前“来回走”。",
+        "en": "「ごろごろ」 is lazing about or rolling; it isn't moving back and forth in front of a house."
+      },
+      {
+        "zh": "「そわそわ」是坐立不安的心情，不和「家の 前を」这种经过的地点连用。",
+        "en": "「そわそわ」 is restlessness; it doesn't take a place you move through like 「家の 前を」."
+      },
+      null,
+      {
+        "zh": "「ぺらぺら」是说话流利，和在门口徘徊无关。",
+        "en": "「ぺらぺら」 is speaking fluently — unrelated to hanging around a door."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-345",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "この 道路は 時速 40キロの 速度（　）が あるので、それ以上 出しては いけない。",
+    "options": [
+      "制限",
+      "限界",
+      "範囲",
+      "禁止"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这条路限速每小时40公里，不能开得比这更快。",
+      "en": "This road has a speed limit of 40 km/h, so you mustn't go any faster."
+    },
+    "why": {
+      "zh": "线索：规定了「時速 40キロ」，「それ以上 出しては いけない」——是规则定下的上限。\n词义：「制限」（せいげん）＝规定的限度、限制，常说「速度制限」「年齢制限」「制限時間」。\n辨析：「限界」是能力、体力的极限，不是规则定的。",
+      "en": "Clue: a set figure, 「時速 40キロ」, and 「それ以上 出しては いけない」 — an upper limit fixed by a rule.\nMeaning: 「制限」 (せいげん) is a limit or restriction set by rules: 「速度制限」 (speed limit), 「年齢制限」 (age limit), 「制限時間」 (time limit).\nContrast: 「限界」 is the limit of what someone or something can do, not one set by rules."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「限界」是能力、体力的极限，交通规则定的速度不叫「限界」。",
+        "en": "「限界」 is the limit of one's ability or strength, not a speed set by traffic rules."
+      },
+      {
+        "zh": "「範囲」是范围，不说「速度範囲が ある」来表示限速。",
+        "en": "「範囲」 is a range; 「速度範囲が ある」 isn't how a speed limit is said."
+      },
+      {
+        "zh": "「禁止」是禁止，「40キロの 速度禁止」意思不通——40公里本身并不被禁止。",
+        "en": "「禁止」 is a ban; \"a 40 km/h speed ban\" makes no sense — 40 itself isn't banned."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-346",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "先週 買った 靴は サイズが（　）で、一日中 歩いても 足が 痛く ならない。",
+    "options": [
+      "すっきり",
+      "しっかり",
+      "ぎりぎり",
+      "ぴったり"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "上周买的鞋尺码正合适，走一整天脚也不疼。",
+      "en": "The shoes I bought last week are exactly my size, so my feet don't hurt even after walking all day."
+    },
+    "why": {
+      "zh": "线索：「サイズが（　）で」，结果「一日中 歩いても 足が 痛く ならない」，说明尺码正好。\n词义：「ぴったり」＝正合适、严丝合缝，常说「サイズが ぴったりだ」「ぴったり 合う」；也指时间、数量正好：「ぴったり 千円」。\n辨析：「ぎりぎり」是勉强刚够，鞋子勉强穿得进，走一天脚会疼。",
+      "en": "Clue: 「サイズが（　）で」, and as a result 「一日中 歩いても 足が 痛く ならない」 — the size is just right.\nMeaning: 「ぴったり」 is a perfect fit, exactly right: 「サイズが ぴったりだ」 (it's exactly my size), 「ぴったり 合う」 (fit perfectly); also exact amounts: 「ぴったり 千円」 (exactly 1,000 yen).\nContrast: 「ぎりぎり」 is only just enough — shoes that barely fit would hurt after a day."
+    },
+    "wrong": [
+      {
+        "zh": "「すっきり」是清爽、舒畅，不形容尺码。",
+        "en": "「すっきり」 is refreshed or neat; it doesn't describe a size."
+      },
+      {
+        "zh": "「しっかり」是牢固、扎实，不说「サイズが しっかりだ」。",
+        "en": "「しっかり」 is firm or solid; 「サイズが しっかりだ」 isn't said."
+      },
+      {
+        "zh": "「ぎりぎり」是勉强刚够，勉强穿得下的鞋走一天会疼，和后文矛盾。",
+        "en": "「ぎりぎり」 is barely enough; shoes that only just fit would hurt, contradicting the rest."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n3-mg-355",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "駅で 別れる とき、友達は 電車が 見えなく なるまで 手を（　）くれた。",
+    "options": [
+      "打って",
+      "振って",
+      "回して",
+      "押して"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "在车站分别时，朋友一直挥手，直到电车看不见为止。",
+      "en": "When we parted at the station, my friend kept waving until the train was out of sight."
+    },
+    "why": {
+      "zh": "线索：「別れる とき」，一直到「電車が 見えなく なるまで」——是送别时挥手。\n词义：「振る」（ふる）＝挥动、摇动，常说「手を 振る」「首を 横に 振る」（摇头）；也指甩掉恋人：「彼女に 振られた」。",
+      "en": "Clue: 「別れる とき」, all the way 「電車が 見えなく なるまで」 — waving goodbye.\nMeaning: 「振る」 (ふる) is to wave or shake: 「手を 振る」 (wave), 「首を 横に 振る」 (shake one's head); also to dump someone: 「彼女に 振られた」 (she dumped me)."
+    },
+    "wrong": [
+      {
+        "zh": "「手を 打つ」是采取措施或拍手成交，不是送别的动作。",
+        "en": "「手を 打つ」 is taking measures (or clapping on a deal), not a goodbye."
+      },
+      null,
+      {
+        "zh": "「手を 回す」是暗中安排、疏通，不是挥手告别。",
+        "en": "「手を 回す」 is pulling strings, not waving goodbye."
+      },
+      {
+        "zh": "「手を 押す」意思不通；送别时不“推手”。",
+        "en": "「手を 押す」 doesn't mean anything here; you don't push your hand goodbye."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-356",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "毎日 自分で 料理を するのは（　）ので、つい コンビニの お弁当を 買って しまう。",
+    "options": [
+      "恥ずかしい",
+      "面倒くさい",
+      "もったいない",
+      "懐かしい"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "每天自己做饭太麻烦了，所以总是忍不住买便利店的盒饭。",
+      "en": "Cooking for myself every day is such a hassle that I end up buying convenience-store bentos."
+    },
+    "why": {
+      "zh": "线索：觉得「料理を する」是负担，所以「つい」去买现成的「お弁当」。\n词义：「面倒くさい」（めんどうくさい）＝嫌麻烦、懒得做，常说「〜のは 面倒くさい」「面倒くさい 手続き」。口语也说「めんどくさい」。",
+      "en": "Clue: cooking 「料理を する」 feels like a chore, so I 「つい」 buy a ready-made 「お弁当」.\nMeaning: 「面倒くさい」 (めんどうくさい) is too much bother, a hassle: 「〜のは 面倒くさい」 (… is a pain), 「面倒くさい 手続き」 (tiresome paperwork). Casually also 「めんどくさい」."
+    },
+    "wrong": [
+      {
+        "zh": "「恥ずかしい」是害羞、丢脸，自己做饭并不丢脸，也推不出去买盒饭。",
+        "en": "「恥ずかしい」 is embarrassing; cooking for yourself isn't, and it doesn't lead to buying bentos."
+      },
+      null,
+      {
+        "zh": "「もったいない」是浪费、可惜，自己做饭不浪费，反而是买盒饭更花钱。",
+        "en": "「もったいない」 is wasteful; cooking isn't — buying bentos costs more."
+      },
+      {
+        "zh": "「懐かしい」是怀念，和做饭麻烦、去买盒饭的因果不合。",
+        "en": "「懐かしい」 is nostalgic; it doesn't explain buying bentos."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-357",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "ゆうべ 遅くまで 起きて いて 眠かったので、授業中に 何度も 大きな（　）を して しまった。",
+    "options": [
+      "くしゃみ",
+      "いびき",
+      "あくび",
+      "しゃっくり"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "昨晚熬到很晚，困得很，上课时打了好几个大哈欠。",
+      "en": "I stayed up late last night and was so sleepy that I kept giving big yawns in class."
+    },
+    "why": {
+      "zh": "线索：「遅くまで 起きて いて 眠かった」——困了才会打的东西，后面接「を して」。\n词义：「あくび」＝哈欠，常说「あくびを する」「あくびが 出る」。\n辨析：「いびき」是打鼾，搭配「いびきを かく」，而且是睡着时才有。",
+      "en": "Clue: 「遅くまで 起きて いて 眠かった」 — what sleepiness brings on, followed by 「を して」.\nMeaning: 「あくび」 is a yawn: 「あくびを する」 (yawn), 「あくびが 出る」 (a yawn comes out).\nContrast: 「いびき」 is snoring, used as 「いびきを かく」, and only while asleep."
+    },
+    "wrong": [
+      {
+        "zh": "「くしゃみ」是喷嚏，由感冒、花粉等引起，不是因为困。",
+        "en": "「くしゃみ」 is a sneeze, caused by colds or pollen, not sleepiness."
+      },
+      {
+        "zh": "「いびき」是打鼾，要说「いびきを かく」，而且是睡着以后的事。",
+        "en": "「いびき」 is snoring — 「いびきを かく」, and only once asleep."
+      },
+      null,
+      {
+        "zh": "「しゃっくり」是打嗝，和困不困没有关系。",
+        "en": "「しゃっくり」 is hiccups, which have nothing to do with being sleepy."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-347",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "この 映画は、有名な 歌手が 主人公の 父親の 役で（　）する ことで 話題に なった。",
+    "options": [
+      "出場",
+      "出席",
+      "登場",
+      "出発"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "这部电影因为有名的歌手以主人公父亲的角色登场而成为话题。",
+      "en": "This film got people talking because a famous singer appears in it as the hero's father."
+    },
+    "why": {
+      "zh": "线索：在「映画」里以「父親の 役で」出现——是角色在作品中出场。\n词义：「登場」（とうじょう）＝（人物）在舞台、作品中出场，（新产品）问世，常说「主人公が 登場する」「新しい 商品が 登場する」。\n辨析：「出場」是参加比赛：「大会に 出場する」。",
+      "en": "Clue: appearing in a 「映画」 「父親の 役で」 — a character coming on in a work.\nMeaning: 「登場」 (とうじょう) is (a character) appearing on stage or in a story, or (a product) coming out: 「主人公が 登場する」 (the hero appears), 「新しい 商品が 登場する」 (a new product appears).\nContrast: 「出場」 is taking part in a competition: 「大会に 出場する」."
+    },
+    "wrong": [
+      {
+        "zh": "「出場」是参加比赛、大会，电影里演角色不说「出場」。",
+        "en": "「出場」 is competing in a contest; playing a role in a film isn't 「出場」."
+      },
+      {
+        "zh": "「出席」是出席会议、课程，不用于在电影里演角色。",
+        "en": "「出席」 is attending a meeting or class, not playing a role in a film."
+      },
+      null,
+      {
+        "zh": "「出発」是出发，和演角色无关。",
+        "en": "「出発」 is setting off — unrelated to playing a part."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-348",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "初めて 大勢の 前で スピーチを した とき、胸が（　）して 声が ふるえた。",
+    "options": [
+      "ぺこぺこ",
+      "からから",
+      "どきどき",
+      "ぶらぶら"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "第一次在很多人面前演讲时，心怦怦直跳，声音都发抖了。",
+      "en": "The first time I gave a speech in front of a lot of people, my heart was pounding and my voice shook."
+    },
+    "why": {
+      "zh": "线索：「初めて 大勢の 前で」演讲，紧张得「声が ふるえた」，主语是「胸」。\n词义：「どきどき」＝（因紧张、兴奋、害怕）心怦怦跳，常说「胸が どきどきする」「どきどきしながら 待つ」。",
+      "en": "Clue: speaking 「初めて 大勢の 前で」, so nervous that 「声が ふるえた」, with 「胸」 as the subject.\nMeaning: 「どきどき」 is the heart pounding (from nerves, excitement or fear): 「胸が どきどきする」 (one's heart pounds), 「どきどきしながら 待つ」 (wait nervously)."
+    },
+    "wrong": [
+      {
+        "zh": "「ぺこぺこ」是肚子饿或点头哈腰，不说「胸が ぺこぺこ」。",
+        "en": "「ぺこぺこ」 is being hungry or bowing; 「胸が ぺこぺこ」 isn't said."
+      },
+      {
+        "zh": "「からから」是干巴巴，如「のどが からから」，不形容紧张的心跳。",
+        "en": "「からから」 is bone dry, as in 「のどが からから」, not a nervous heartbeat."
+      },
+      null,
+      {
+        "zh": "「ぶらぶら」是闲逛或晃来晃去，和紧张无关。",
+        "en": "「ぶらぶら」 is strolling or dangling — nothing to do with nerves."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-349",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "朝ご飯を 食べる 時間が なかったので、昼前には もう おなかが（　）だった。",
+    "options": [
+      "ぺらぺら",
+      "ぴかぴか",
+      "ぺこぺこ",
+      "ばらばら"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "没时间吃早饭，还没到中午肚子就已经饿扁了。",
+      "en": "I had no time for breakfast, so I was already starving before noon."
+    },
+    "why": {
+      "zh": "线索：「朝ご飯を 食べる 時間が なかった」，到「昼前」主语「おなか」已经空了。\n词义：「ぺこぺこ」＝肚子很饿，常说「おなかが ぺこぺこだ」；也指不停点头哈腰：「ぺこぺこ 頭を 下げる」。",
+      "en": "Clue: 「朝ご飯を 食べる 時間が なかった」, so by 「昼前」 the 「おなか」 is empty.\nMeaning: 「ぺこぺこ」 is starving: 「おなかが ぺこぺこだ」 (I'm starving); it also means bowing again and again: 「ぺこぺこ 頭を 下げる」."
+    },
+    "wrong": [
+      {
+        "zh": "「ぺらぺら」是说外语流利，不形容肚子。",
+        "en": "「ぺらぺら」 is fluent (in a language), not a stomach."
+      },
+      {
+        "zh": "「ぴかぴか」是闪闪发亮，不形容肚子饿。",
+        "en": "「ぴかぴか」 is shiny — not hunger."
+      },
+      null,
+      {
+        "zh": "「ばらばら」是七零八落、分散，不形容肚子。",
+        "en": "「ばらばら」 is scattered or in pieces, not a stomach."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-315",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson44#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "歯が 痛かったが、病院が 休みだったので 朝まで（　）した。",
+    "options": [
+      "我慢",
+      "遠慮",
+      "安心",
+      "油断"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "牙很痛，但医院休息，所以一直忍到了早上。",
+      "en": "My tooth hurt, but the clinic was closed, so I put up with it until morning."
+    },
+    "why": {
+      "zh": "线索：「歯が 痛かった」，可是「病院が 休み」，只好一直忍到「朝まで」。\n词义：「我慢」（がまん）＝忍住疼痛、欲望等，常说「痛みを 我慢する」「トイレを 我慢する」。",
+      "en": "Clue: 「歯が 痛かった」 but 「病院が 休み」, so there was nothing to do but bear it 「朝まで」.\nMeaning: 「我慢」 (がまん) is putting up with pain or holding back a want: 「痛みを 我慢する」 (bear the pain), 「トイレを 我慢する」 (hold on till you can get to a toilet)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「遠慮」是客气、谢绝，不用于忍痛。",
+        "en": "「遠慮」 is holding back out of politeness, not enduring pain."
+      },
+      {
+        "zh": "牙痛又看不了医生，不会“放心”。",
+        "en": "With toothache and no doctor, you wouldn't feel 「安心」 (relieved)."
+      },
+      {
+        "zh": "「油断」是大意，和忍痛无关。",
+        "en": "「油断」 is carelessness — nothing to do with enduring pain."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-316",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson53#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "彼は いつも、料理が まずいとか 量が 少ないとか（　）ばかり 言って いる。",
+    "options": [
+      "お礼",
+      "文句",
+      "お世辞",
+      "あいさつ"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "他总是抱怨，说菜难吃啦、量少啦。",
+      "en": "He's always complaining — the food tastes bad, the portions are small."
+    },
+    "why": {
+      "zh": "线索：「まずいとか 量が 少ないとか」都是不满的话，后面接「ばかり 言って いる」。\n词义：「文句」（もんく）＝牢骚、抱怨的话，常说「文句を 言う」「文句ばかり 言う」；没有意见是「文句は ない」。",
+      "en": "Clue: 「まずいとか 量が 少ないとか」 are complaints, followed by 「ばかり 言って いる」.\nMeaning: 「文句」 (もんく) is a complaint, grumbling: 「文句を 言う」 (complain), 「文句ばかり 言う」 (do nothing but complain). Having no objection is 「文句は ない」."
+    },
+    "wrong": [
+      {
+        "zh": "「お礼」是道谢，内容是抱怨，不是感谢。",
+        "en": "「お礼」 is thanks, but what he says is complaining."
+      },
+      null,
+      {
+        "zh": "「お世辞」是奉承话，说“难吃”不是奉承。",
+        "en": "「お世辞」 is flattery; saying the food is bad isn't flattery."
+      },
+      {
+        "zh": "「あいさつ」是问候，不是这些抱怨的话。",
+        "en": "「あいさつ」 is a greeting, not complaints like these."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-317",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson43#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "あの 店が 来月 閉まると いう（　）を 聞いたが、本当だろうか。",
+    "options": [
+      "噂",
+      "予報",
+      "返事",
+      "命令"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "听到传言说那家店下个月要关门，是真的吗？",
+      "en": "I heard a rumour that that shop is closing next month — I wonder if it's true."
+    },
+    "why": {
+      "zh": "线索：「〜と いう（　）を 聞いた」，后面又问「本当だろうか」，是从别人那里听来、真假不明的消息。\n词义：「噂」（うわさ）＝传闻、传言，常说「噂を 聞く」「噂が 広まる」。",
+      "en": "Clue: 「〜と いう（　）を 聞いた」 followed by 「本当だろうか」 — something heard from others that may not be true.\nMeaning: 「噂」 (うわさ) is a rumour: 「噂を 聞く」 (hear a rumour), 「噂が 広まる」 (a rumour spreads)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「予報」是天气等的预报，店关门不说“预报”。",
+        "en": "「予報」 is a forecast (weather etc.), not news about a shop."
+      },
+      {
+        "zh": "「返事」是对问题或来信的回复，这里没有提问。",
+        "en": "「返事」 is a reply to a question or letter; nobody asked anything."
+      },
+      {
+        "zh": "「命令」是命令，“店要关门的命令”与“是真的吗”不合。",
+        "en": "「命令」 is an order; it doesn't fit \"I wonder if it's true\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-318",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson43#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "台風が 来るので、明日の 運動会は 来週に（　）された。",
+    "options": [
+      "中止",
+      "延期",
+      "予約",
+      "出発"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "因为台风要来，明天的运动会延期到了下周。",
+      "en": "Because a typhoon is coming, tomorrow's sports day has been postponed to next week."
+    },
+    "why": {
+      "zh": "线索：「台風が 来るので」，运动会没有取消，而是改到「来週に」。\n词义：「延期」（えんき）＝把预定的活动往后推，常说「〜に 延期する」「試合が 延期に なる」。",
+      "en": "Clue: 「台風が 来るので」 — the sports day isn't cancelled but moved 「来週に」.\nMeaning: 「延期」 (えんき) is putting a planned event off: 「〜に 延期する」 (postpone to …), 「試合が 延期に なる」 (the match is postponed)."
+    },
+    "wrong": [
+      {
+        "zh": "「中止」是取消，取消了就不会“到下周”。",
+        "en": "「中止」 is cancelling; a cancelled event doesn't move \"to next week\"."
+      },
+      null,
+      {
+        "zh": "「予約」是预约，运动会不是“被预约到下周”。",
+        "en": "「予約」 is a reservation; a sports day isn't \"reserved to next week\"."
+      },
+      {
+        "zh": "「出発」是出发，运动会不会出发。",
+        "en": "「出発」 is departure; a sports day doesn't depart."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-350",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "今の 成績なら、来年の 試験に 合格するのは ほぼ（　）だと 先生に 言われた。",
+    "options": [
+      "正確",
+      "丁寧",
+      "確実",
+      "正直"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "老师说按现在的成绩，明年考试几乎肯定能通过。",
+      "en": "My teacher told me that with my current grades, passing next year's exam is almost certain."
+    },
+    "why": {
+      "zh": "线索：根据「今の 成績」判断「合格するのは ほぼ（　）だ」，说的是这件事有多大把握。\n词义：「確実」（かくじつ）＝确实、肯定会那样，常说「合格は 確実だ」「確実な 方法」。\n辨析：「正確」是准确无误（「正確な 時間」），不表示“一定会发生”。",
+      "en": "Clue: judging from 「今の 成績」 that 「合格するのは ほぼ（　）だ」 — how sure the outcome is.\nMeaning: 「確実」 (かくじつ) is certain, sure to happen: 「合格は 確実だ」 (passing is certain), 「確実な 方法」 (a sure method).\nContrast: 「正確」 is accurate (「正確な 時間」), not \"sure to happen\"."
+    },
+    "wrong": [
+      {
+        "zh": "「正確」是准确，不能说“合格这件事很准确”。",
+        "en": "「正確」 is accurate; passing an exam can't be \"accurate\"."
+      },
+      {
+        "zh": "「丁寧」是礼貌、仔细，不形容会不会合格。",
+        "en": "「丁寧」 is polite or careful, not how likely passing is."
+      },
+      null,
+      {
+        "zh": "「正直」是诚实，不形容合格的可能性。",
+        "en": "「正直」 is honest; it doesn't describe a chance of passing."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-320",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson44#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "仕事が 終わらなくて、毎晩 九時まで（　）して いる。",
+    "options": [
+      "残業",
+      "出張",
+      "休憩",
+      "通勤"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "工作做不完，每天晚上加班到九点。",
+      "en": "My work never gets finished, so I do overtime until nine every night."
+    },
+    "why": {
+      "zh": "线索：「仕事が 終わらなくて」，下班后还要继续工作到「九時まで」。\n词义：「残業」（ざんぎょう）＝加班，在规定时间以外留下来工作，常说「残業する」「残業が 多い」。",
+      "en": "Clue: 「仕事が 終わらなくて」 — so the work goes on after hours, 「九時まで」.\nMeaning: 「残業」 (ざんぎょう) is overtime, working past normal hours: 「残業する」 (work overtime), 「残業が 多い」 (lots of overtime)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「出張」是出差，不会“每天晚上到九点”出差。",
+        "en": "「出張」 is a business trip — not something done \"until nine every night\"."
+      },
+      {
+        "zh": "工作做不完还“休息到九点”，前后矛盾。",
+        "en": "Resting until nine when work isn't finished contradicts itself."
+      },
+      {
+        "zh": "「通勤」是上下班路上，不是因为工作没做完。",
+        "en": "「通勤」 is commuting; it's not caused by unfinished work."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-321",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson50#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "来週は 大阪へ（　）するので、会議には 出られません。",
+    "options": [
+      "残業",
+      "出張",
+      "出勤",
+      "帰国"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "下周要去大阪出差，所以不能参加会议。",
+      "en": "I'm going to Osaka on business next week, so I can't attend the meeting."
+    },
+    "why": {
+      "zh": "线索：要「大阪へ」去，而且因此「会議には 出られません」，是因为工作去外地。\n词义：「出張」（しゅっちょう）＝出差，常说「〜へ 出張する」「出張に 行く」。",
+      "en": "Clue: going 「大阪へ」 and therefore 「会議には 出られません」 — a trip elsewhere for work.\nMeaning: 「出張」 (しゅっちょう) is a business trip: 「〜へ 出張する」 (go to … on business), 「出張に 行く」 (go on a business trip)."
+    },
+    "wrong": [
+      {
+        "zh": "「残業」是加班，不说「大阪へ 残業する」。",
+        "en": "「残業」 is overtime; you can't 「大阪へ 残業する」."
+      },
+      null,
+      {
+        "zh": "「出勤」是去公司上班，去上班反而能参加会议。",
+        "en": "「出勤」 is going in to work — that wouldn't stop you attending the meeting."
+      },
+      {
+        "zh": "「帰国」是回国，大阪在日本国内。",
+        "en": "「帰国」 is returning to one's country; Osaka is in Japan."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-322",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson50#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "東京は（　）が 高いので、生活するのに お金が かかる。",
+    "options": [
+      "給料",
+      "人口",
+      "物価",
+      "収入"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "东京物价高，生活很花钱。",
+      "en": "Prices are high in Tokyo, so living there costs a lot."
+    },
+    "why": {
+      "zh": "线索：「（　）が 高い」，结果「生活するのに お金が かかる」。\n词义：「物価」（ぶっか）＝物价，指东西价格的整体水平，常说「物価が 高い」「物価が 上がる」。",
+      "en": "Clue: 「（　）が 高い」 is the reason 「生活するのに お金が かかる」.\nMeaning: 「物価」 (ぶっか) is the general level of prices: 「物価が 高い」 (prices are high), 「物価が 上がる」 (prices rise)."
+    },
+    "wrong": [
+      {
+        "zh": "工资高的话，生活花钱多就不是因果关系。",
+        "en": "High salaries don't explain why living costs a lot."
+      },
+      {
+        "zh": "「人口」不说「高い」，要说「多い」。",
+        "en": "「人口」 isn't 「高い」 — it's 「多い」."
+      },
+      null,
+      {
+        "zh": "收入高和“生活花钱多”不成因果。",
+        "en": "High income isn't the reason living costs a lot."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-323",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson51#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "両親の（　）に こたえる ために、一生懸命 勉強した。",
+    "options": [
+      "心配",
+      "期待",
+      "不満",
+      "迷惑"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "为了不辜负父母的期望，拼命学习了。",
+      "en": "I studied as hard as I could to live up to my parents' expectations."
+    },
+    "why": {
+      "zh": "线索：后面的「〜に こたえる」是固定搭配，为此「一生懸命 勉強した」。\n词义：「期待」（きたい）＝期望、期待，常说「期待に こたえる」（不辜负期望）「期待して いる」。",
+      "en": "Clue: the set phrase 「〜に こたえる」, and studying hard 「一生懸命」 to do it.\nMeaning: 「期待」 (きたい) is expectation, hope: 「期待に こたえる」 (live up to expectations), 「期待して いる」 (be looking forward to, expect)."
+    },
+    "wrong": [
+      {
+        "zh": "「心配」不和「こたえる」搭配，“回应担心”说不通。",
+        "en": "「心配」 doesn't go with 「こたえる」."
+      },
+      null,
+      {
+        "zh": "“回应不满”而努力学习，不是自然说法。",
+        "en": "\"Responding to their dissatisfaction\" by studying isn't how it's said."
+      },
+      {
+        "zh": "「迷惑」是麻烦，不能“回应麻烦”。",
+        "en": "「迷惑」 is trouble caused; you can't 「こたえる」 it."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-351",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "やせたので、去年 買った ズボンが（　）なって、ベルトが ないと 落ちて しまう。",
+    "options": [
+      "浅く",
+      "薄く",
+      "緩く",
+      "軽く"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "因为瘦了，去年买的裤子变松了，不系皮带就会掉下来。",
+      "en": "I've lost weight, so the trousers I bought last year have got loose and fall down without a belt."
+    },
+    "why": {
+      "zh": "线索：「やせたので」，裤子不系「ベルト」就「落ちて しまう」——腰围变大了。\n词义：「緩い」（ゆるい）＝松、不紧；坡度平缓；规定宽松，常说「ズボンが 緩い」「緩い 坂」「規則が 緩い」。反义词「きつい」。",
+      "en": "Clue: 「やせたので」, the trousers 「落ちて しまう」 without a 「ベルト」 — they're too big at the waist now.\nMeaning: 「緩い」 (ゆるい) is loose; also gentle (slope) or lax (rules): 「ズボンが 緩い」 (the trousers are loose), 「緩い 坂」 (a gentle slope), 「規則が 緩い」 (the rules are lax). Opposite: 「きつい」."
+    },
+    "wrong": [
+      {
+        "zh": "「浅い」是浅，形容水、盘子等的深度，不形容裤子松。",
+        "en": "「浅い」 is shallow (water, dishes), not loose trousers."
+      },
+      {
+        "zh": "「薄い」是布料薄，人瘦了布料不会变薄，也不会因此掉下来。",
+        "en": "「薄い」 is thin (fabric); losing weight doesn't make cloth thinner or make it fall down."
+      },
+      null,
+      {
+        "zh": "「軽い」是重量轻，裤子变轻不是往下掉的原因。",
+        "en": "「軽い」 is light in weight; lighter trousers don't fall down because of it."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-352",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "となりの 部屋の 大きな 音で、夜中に 目が（　）、それから 眠れなかった。",
+    "options": [
+      "冷めて",
+      "覚めて",
+      "覚えて",
+      "起こして"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "因为隔壁房间的巨大声响，半夜醒了，之后就再也睡不着了。",
+      "en": "A loud noise from the next room woke me in the middle of the night, and I couldn't get back to sleep."
+    },
+    "why": {
+      "zh": "线索：被「大きな 音」吵到，「目が（　）」，之后「眠れなかった」——是从睡眠中醒来。\n词义：「覚める」（さめる）＝醒来，常说「目が 覚める」「夢から 覚める」。\n辨析：同音的「冷める」是变凉：「スープが 冷める」。",
+      "en": "Clue: woken by a 「大きな 音」, 「目が（　）」, and then 「眠れなかった」 — coming out of sleep.\nMeaning: 「覚める」 (さめる) is to wake up: 「目が 覚める」 (wake up), 「夢から 覚める」 (wake from a dream).\nContrast: its homophone 「冷める」 is to cool down: 「スープが 冷める」."
+    },
+    "wrong": [
+      {
+        "zh": "「冷める」读音相同，意思是变凉，如「料理が 冷める」，不说「目が 冷める」。",
+        "en": "「冷める」 sounds the same but means to cool, as in 「料理が 冷める」; not 「目が 冷める」."
+      },
+      null,
+      {
+        "zh": "「覚える」是记住，「目が 覚えて」意思不通。",
+        "en": "「覚える」 is to memorize; 「目が 覚えて」 makes no sense."
+      },
+      {
+        "zh": "「起こす」是他动词“叫醒（别人）”，前面要用「を」，不说「目が 起こして」。",
+        "en": "「起こす」 is transitive (wake someone), taking 「を」; 「目が 起こして」 is wrong."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-326",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson43#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "夜中に 家の 前を 何度も 行ったり 来たり して いる（　）男が いる。",
+    "options": [
+      "怪しい",
+      "懐かしい",
+      "悔しい",
+      "寂しい"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "半夜有个可疑的男人在家门前来回走了好几趟。",
+      "en": "There's a suspicious man walking back and forth in front of the house in the middle of the night."
+    },
+    "why": {
+      "zh": "线索：「夜中に」在别人「家の 前を 何度も 行ったり 来たり」，让人觉得不对劲。\n词义：「怪しい」（あやしい）＝可疑、不对劲，常说「怪しい 人」「怪しい メール」。",
+      "en": "Clue: 「夜中に」, walking 「家の 前を 何度も 行ったり 来たり」 — behaviour that seems wrong.\nMeaning: 「怪しい」 (あやしい) is suspicious, fishy: 「怪しい 人」 (a suspicious person), 「怪しい メール」 (a dodgy email)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「懐かしい」是怀念，不用来形容陌生男子。",
+        "en": "「懐かしい」 is nostalgic; it doesn't describe a stranger."
+      },
+      {
+        "zh": "「悔しい」是不甘心，是自己的感受，不形容别人的样子。",
+        "en": "「悔しい」 is one's own frustration, not how someone else looks."
+      },
+      {
+        "zh": "「寂しい」是寂寞，看到的是可疑行为，不是寂寞。",
+        "en": "「寂しい」 is lonely; what's described is suspicious behaviour."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-327",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson57#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "古い アルバムを 見て、子どもの ころを 思い出し、（　）気持ちに なった。",
+    "options": [
+      "怪しい",
+      "懐かしい",
+      "悔しい",
+      "うるさい"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "看旧相册想起小时候，心里很怀念。",
+      "en": "Looking at an old album and remembering my childhood, I felt nostalgic."
+    },
+    "why": {
+      "zh": "线索：看「古い アルバム」，「子どもの ころを 思い出し」，是想起过去的心情。\n词义：「懐かしい」（なつかしい）＝怀念、让人想起过去而感到亲切，常说「懐かしい 写真」「昔が 懐かしい」。",
+      "en": "Clue: looking at a 「古い アルバム」 and 「子どもの ころを 思い出し」 — a feeling about the past.\nMeaning: 「懐かしい」 (なつかしい) is the warm feeling of remembering the past, nostalgic: 「懐かしい 写真」 (photos that bring back memories), 「昔が 懐かしい」 (miss the old days)."
+    },
+    "wrong": [
+      {
+        "zh": "「怪しい」是可疑，不是看相册的心情。",
+        "en": "「怪しい」 is suspicious, not a feeling about old photos."
+      },
+      null,
+      {
+        "zh": "「悔しい」是输了等的不甘心，想起童年不一定。",
+        "en": "「悔しい」 is frustration (after losing etc.), not what remembering childhood brings."
+      },
+      {
+        "zh": "「うるさい」是吵，不形容心情。",
+        "en": "「うるさい」 is noisy — not a feeling."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-328",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson57#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "あと 一点で 負けて しまって、とても（　）。",
+    "options": [
+      "懐かしい",
+      "うらやましい",
+      "悔しい",
+      "怪しい"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "只差一分输了，非常不甘心。",
+      "en": "I lost by just one point — it's so frustrating."
+    },
+    "why": {
+      "zh": "线索：「あと 一点で 負けて しまって」，差一点就赢，输得不甘心。\n词义：「悔しい」（くやしい）＝（输了、失败时）不甘心、懊恼，常说「負けて 悔しい」「悔しくて 泣く」。",
+      "en": "Clue: 「あと 一点で 負けて しまって」 — so close to winning, so it hurts.\nMeaning: 「悔しい」 (くやしい) is the frustration of losing or failing: 「負けて 悔しい」 (frustrated at losing), 「悔しくて 泣く」 (cry with frustration)."
+    },
+    "wrong": [
+      {
+        "zh": "「懐かしい」是怀念过去，刚输掉不会怀念。",
+        "en": "「懐かしい」 is nostalgia — not what you feel right after losing."
+      },
+      {
+        "zh": "「うらやましい」是羡慕别人，句子说的是自己输了。",
+        "en": "「うらやましい」 is envying someone; the sentence is about your own loss."
+      },
+      null,
+      {
+        "zh": "「怪しい」是可疑，不是输掉的心情。",
+        "en": "「怪しい」 is suspicious, not how losing feels."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-358",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "祖父は 年を とって、立ったり 座ったり する（　）が ゆっくりに なった。",
+    "options": [
+      "態度",
+      "性格",
+      "動作",
+      "姿勢"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "爷爷上了年纪，站起来坐下去的动作都变慢了。",
+      "en": "My grandfather has got old, and his movements when standing up and sitting down have become slow."
+    },
+    "why": {
+      "zh": "线索：「立ったり 座ったり する」是身体的一个个动作，「ゆっくりに なった」说的是动作的速度。\n词义：「動作」（どうさ）＝身体的动作，常说「動作が 遅い」「動作が ゆっくりだ」；机器“运行”也说「動作」。\n辨析：「姿勢」是身体的姿势、架子（「姿勢が いい」），不说快慢。",
+      "en": "Clue: 「立ったり 座ったり する」 are bodily movements, and 「ゆっくりに なった」 is about their speed.\nMeaning: 「動作」 (どうさ) is a movement or motion of the body: 「動作が 遅い」 (slow in one's movements), 「動作が ゆっくりだ」; also a machine's operation.\nContrast: 「姿勢」 is posture (「姿勢が いい」), which isn't fast or slow."
+    },
+    "wrong": [
+      {
+        "zh": "「態度」是对人对事的态度，不能“站起坐下的态度变慢”。",
+        "en": "「態度」 is attitude; an attitude doesn't get slower."
+      },
+      {
+        "zh": "「性格」是性格，不说快慢，也不是“站和坐”。",
+        "en": "「性格」 is personality — not something that stands, sits or slows down."
+      },
+      null,
+      {
+        "zh": "「姿勢」是姿势，只有好坏、端正与否，不说“变慢”。",
+        "en": "「姿勢」 is posture; it can be good or bad, not slow."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-359",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson57#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "暑い 中を 一時間も 歩いたので、のどが（　）、水を 二本も 飲んだ。",
+    "options": [
+      "空いて",
+      "冷えて",
+      "渇いて",
+      "疲れて"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "在大热天里走了一个小时，渴得喝了两瓶水。",
+      "en": "I walked for a whole hour in the heat, so I was thirsty and drank two bottles of water."
+    },
+    "why": {
+      "zh": "线索：「暑い 中を 一時間も 歩いた」，结果「水を 二本も 飲んだ」——是口渴。\n词义：「渇く」（かわく）＝口渴，固定说「のどが 渇く」。\n辨析：「おなかが 空く」是肚子饿，喉咙不说「空く」。",
+      "en": "Clue: 「暑い 中を 一時間も 歩いた」, and then 「水を 二本も 飲んだ」 — thirst.\nMeaning: 「渇く」 (かわく) is to be thirsty, in the set phrase 「のどが 渇く」.\nContrast: 「空く」 goes with the stomach, 「おなかが 空く」 (be hungry), not the throat."
+    },
+    "wrong": [
+      {
+        "zh": "「空く」用于「おなかが 空く」（饿），不说「のどが 空く」。",
+        "en": "「空く」 goes in 「おなかが 空く」 (hungry), not 「のどが 空く」."
+      },
+      {
+        "zh": "「冷える」是变冷，大热天走路喉咙不会变冷。",
+        "en": "「冷える」 is getting cold; walking in the heat doesn't chill your throat."
+      },
+      null,
+      {
+        "zh": "「のどが 疲れる」是说话、唱歌太多嗓子累，走路不会这样，喝水也不是因为这个。",
+        "en": "「のどが 疲れる」 is a strained voice from talking or singing, not from walking."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-331",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "あの 二人は 双子なので、顔が（　）だ。",
+    "options": [
+      "すっかり",
+      "そっくり",
+      "うっかり",
+      "ぐっすり"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "那两个人是双胞胎，长得一模一样。",
+      "en": "Those two are twins, so they look exactly alike."
+    },
+    "why": {
+      "zh": "线索：「双子なので」，两个人的「顔が」一模一样。\n词义：「そっくり」＝非常像、一模一样，常说「〜に そっくりだ」，如「母に そっくりだ」「声が そっくりだ」。",
+      "en": "Clue: 「双子なので」 — their 「顔が」 look exactly alike.\nMeaning: 「そっくり」 is looking or sounding just like: 「〜に そっくりだ」, e.g. 「母に そっくりだ」 (just like my mother), 「声が そっくりだ」 (their voices are identical)."
+    },
+    "wrong": [
+      {
+        "zh": "「すっかり」是“完全（变化了）”，修饰动词，不形容长相相似。",
+        "en": "「すっかり」 is \"completely (changed)\"; it doesn't mean looking alike."
+      },
+      null,
+      {
+        "zh": "「うっかり」是不小心，和长相无关。",
+        "en": "「うっかり」 is \"carelessly\" — nothing to do with looks."
+      },
+      {
+        "zh": "「ぐっすり」是睡得很熟，和长相无关。",
+        "en": "「ぐっすり」 is sleeping soundly — nothing to do with looks."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-360",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "日本は 石油などの（　）が 少ないので、多くを 外国から 輸入して いる。",
+    "options": [
+      "資料",
+      "資格",
+      "資金",
+      "資源"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "日本石油等资源很少，大部分从国外进口。",
+      "en": "Japan has few natural resources such as oil, so it imports most of them from abroad."
+    },
+    "why": {
+      "zh": "线索：「石油などの」是自然界里能开采利用的东西，少了只能「外国から 輸入して いる」。\n词义：「資源」（しげん）＝资源（石油、煤、水等），常说「資源が 少ない」「天然資源」「資源ごみ」（可回收垃圾）。",
+      "en": "Clue: 「石油などの」 points to things taken from nature for use; having few of them means 「外国から 輸入して いる」.\nMeaning: 「資源」 (しげん) is resources (oil, coal, water …): 「資源が 少ない」 (resource-poor), 「天然資源」 (natural resources), 「資源ごみ」 (recyclable waste)."
+    },
+    "wrong": [
+      {
+        "zh": "「資料」是资料、材料文件，石油不是「資料」。",
+        "en": "「資料」 is documents or data; oil isn't 「資料」."
+      },
+      {
+        "zh": "「資格」是资格、证书，和石油无关。",
+        "en": "「資格」 is a qualification — unrelated to oil."
+      },
+      {
+        "zh": "「資金」是资金、钱，石油不是钱。",
+        "en": "「資金」 is funds, money; oil isn't money."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n3-mg-333",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "（　）して、電車に 傘を 置いて きて しまった。",
+    "options": [
+      "うっかり",
+      "しっかり",
+      "のんびり",
+      "さっぱり"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "一不小心，把伞落在电车上了。",
+      "en": "I carelessly left my umbrella on the train."
+    },
+    "why": {
+      "zh": "线索：「電車に 傘を 置いて きて しまった」是不留神造成的失误，空格后接「して」。\n词义：「うっかり」＝不留神、一不小心，常说「うっかり 忘れる」「うっかり 寝て しまう」。",
+      "en": "Clue: 「電車に 傘を 置いて きて しまった」 is a slip of attention, and the blank is followed by 「して」.\nMeaning: 「うっかり」 is carelessly, absent-mindedly: 「うっかり 忘れる」 (forget without thinking), 「うっかり 寝て しまう」 (doze off without meaning to)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しっかりする」是认真、可靠，那样就不会忘伞。",
+        "en": "「しっかりする」 is being careful and alert — then you wouldn't leave it."
+      },
+      {
+        "zh": "「のんびりする」是悠闲，不是忘东西的原因。",
+        "en": "「のんびりする」 is relaxing at leisure, not why you'd lose an umbrella."
+      },
+      {
+        "zh": "「さっぱりする」是清爽、痛快，和忘伞无关。",
+        "en": "「さっぱりする」 is feeling refreshed — unrelated to losing an umbrella."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-334",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "昨日は とても 疲れて いたので、朝まで（　）眠った。",
+    "options": [
+      "ぐっすり",
+      "うっかり",
+      "はっきり",
+      "そっくり"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "昨天很累，一觉睡到了早上。",
+      "en": "I was very tired yesterday, so I slept soundly until morning."
+    },
+    "why": {
+      "zh": "线索：「とても 疲れて いた」，空格修饰「眠った」，一觉睡到「朝まで」。\n词义：「ぐっすり」＝（睡得）很熟、很沉，常说「ぐっすり 眠る」「ぐっすり 寝る」。",
+      "en": "Clue: 「とても 疲れて いた」, and the blank describes 「眠った」 all the way 「朝まで」.\nMeaning: 「ぐっすり」 is (sleeping) soundly: 「ぐっすり 眠る」, 「ぐっすり 寝る」 (sleep like a log)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「うっかり 眠る」是不小心睡着，和“因为很累睡到早上”不合。",
+        "en": "「うっかり」 is \"by accident\"; it doesn't fit sleeping deeply from tiredness."
+      },
+      {
+        "zh": "「はっきり」是清楚，不修饰睡觉。",
+        "en": "「はっきり」 is \"clearly\" and doesn't describe sleep."
+      },
+      {
+        "zh": "「そっくり」是一模一样，不修饰睡觉。",
+        "en": "「そっくり」 is \"exactly alike\" and doesn't describe sleep."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-335",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "明日は 雨らしいから、（　）早く 家を 出た ほうが いい。",
+    "options": [
+      "せっかく",
+      "とうとう",
+      "なるべく",
+      "わざわざ"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "听说明天下雨，最好尽量早点出门。",
+      "en": "It's supposed to rain tomorrow, so you'd better leave home as early as you can."
+    },
+    "why": {
+      "zh": "线索：「早く 家を 出た ほうが いい」是建议，要表示“尽量早”。\n词义：「なるべく」＝尽量、尽可能，多用于建议、请求，常说「なるべく 早く 来て ください」「なるべく 歩くように する」。",
+      "en": "Clue: 「早く 家を 出た ほうが いい」 is advice, and it needs \"as early as you can\".\nMeaning: 「なるべく」 is as … as possible, mostly in advice and requests: 「なるべく 早く 来て ください」 (please come as early as you can), 「なるべく 歩くように する」 (try to walk when possible)."
+    },
+    "wrong": [
+      {
+        "zh": "「せっかく」用于“难得、特意……”，后接可惜或珍惜，这里是建议。",
+        "en": "「せっかく」 is \"having gone to the trouble\"; this is advice."
+      },
+      {
+        "zh": "「とうとう」是“终于”，用于已经发生的结果。",
+        "en": "「とうとう」 is \"at last\", for results that already happened."
+      },
+      null,
+      {
+        "zh": "「わざわざ」是“特地（费事）”，不修饰“早”。",
+        "en": "「わざわざ」 is \"going out of one's way\" and doesn't modify \"early\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-353",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "弟は テストの 点が 悪かったので、答案を 母に 見つからない ように ベッドの 下に（　）。",
+    "options": [
+      "拾った",
+      "閉めた",
+      "隠した",
+      "渡した"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "弟弟考试分数很差，就把卷子藏到了床底下，免得被妈妈发现。",
+      "en": "My little brother got a bad mark, so he hid the test paper under his bed so that Mum wouldn't find it."
+    },
+    "why": {
+      "zh": "线索：「母に 見つからない ように」放到「ベッドの 下に」——不想让人看到。\n词义：「隠す」（かくす）＝藏起来、隐瞒，常说「お金を 隠す」「本当の 気持ちを 隠す」。自动词是「隠れる」（躲起来）。",
+      "en": "Clue: putting it 「ベッドの 下に」 「母に 見つからない ように」 — so no one sees it.\nMeaning: 「隠す」 (かくす) is to hide or conceal: 「お金を 隠す」 (hide money), 「本当の 気持ちを 隠す」 (hide one's true feelings). The intransitive is 「隠れる」 (to hide oneself)."
+    },
+    "wrong": [
+      {
+        "zh": "「拾う」是捡起来，不能“捡到床底下”，也和不想被发现无关。",
+        "en": "「拾う」 is picking up; you can't pick something up \"under the bed\", and it isn't about not being found."
+      },
+      {
+        "zh": "「閉める」是关门、关窗，卷子不能“关”。",
+        "en": "「閉める」 is shutting a door or window; you can't shut a test paper."
+      },
+      null,
+      {
+        "zh": "「渡す」是交给某人，床底下不是人，也和怕被发现矛盾。",
+        "en": "「渡す」 is handing to someone; under the bed isn't a person, and it clashes with hiding."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-361",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "かぜを（　）ために、外から 帰ったら 必ず 手を 洗う ように して いる。",
+    "options": [
+      "守る",
+      "防ぐ",
+      "治す",
+      "止める"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "为了预防感冒，从外面回来一定洗手。",
+      "en": "To keep from catching colds, I always wash my hands when I come home."
+    },
+    "why": {
+      "zh": "线索：「外から 帰ったら 必ず 手を 洗う」是事先做的，目的是不让「かぜ」找上门。\n词义：「防ぐ」（ふせぐ）＝防止、预防（坏事发生），常说「かぜを 防ぐ」「事故を 防ぐ」。\n辨析：「守る」的对象是要保护的东西（「約束を 守る」「子どもを 守る」），不能“守感冒”。",
+      "en": "Clue: 「外から 帰ったら 必ず 手を 洗う」 is done in advance, to keep 「かぜ」 away.\nMeaning: 「防ぐ」 (ふせぐ) is to prevent (something bad): 「かぜを 防ぐ」 (prevent colds), 「事故を 防ぐ」 (prevent accidents).\nContrast: 「守る」 takes what you protect or keep (「約束を 守る」, 「子どもを 守る」), so not a cold."
+    },
+    "wrong": [
+      {
+        "zh": "「守る」是保护、遵守，宾语是要保护的东西，「かぜを 守る」意思反了。",
+        "en": "「守る」 is to protect or keep; 「かぜを 守る」 would mean protecting the cold."
+      },
+      null,
+      {
+        "zh": "「治す」是治好已经得的病，洗手是预防，不是治疗。",
+        "en": "「治す」 is curing an illness you have; washing hands prevents, it doesn't cure."
+      },
+      {
+        "zh": "「止める」是停下、阻止进行中的事，不说「かぜを 止める」。",
+        "en": "「止める」 is stopping something in motion; 「かぜを 止める」 isn't said."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-338",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "会議の 時間が 変わったので、みんなに メールで（　）。",
+    "options": [
+      "預けた",
+      "知らせた",
+      "払った",
+      "貸した"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "会议时间变了，所以用邮件通知了大家。",
+      "en": "The meeting time changed, so I let everyone know by email."
+    },
+    "why": {
+      "zh": "线索：「会議の 時間が 変わった」，要「みんなに メールで」把这个消息告诉大家。\n词义：「知らせる」（しらせる）＝通知、告知，常说「結果を 知らせる」「〜に メールで 知らせる」；名词是「お知らせ」（通知）。",
+      "en": "Clue: 「会議の 時間が 変わった」, and the news goes 「みんなに メールで」.\nMeaning: 「知らせる」 (しらせる) is to let someone know, inform: 「結果を 知らせる」 (let someone know the result), 「〜に メールで 知らせる」 (tell … by email). The noun is 「お知らせ」 (a notice)."
+    },
+    "wrong": [
+      {
+        "zh": "「預ける」是寄存东西，消息不能寄存。",
+        "en": "「預ける」 is leaving something in someone's care; news isn't kept like that."
+      },
+      null,
+      {
+        "zh": "「払う」是付钱，和时间变更无关。",
+        "en": "「払う」 is paying — unrelated to a time change."
+      },
+      {
+        "zh": "「貸す」是借出东西，不能“借出”消息。",
+        "en": "「貸す」 is lending; you can't lend news."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-339",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson42#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "夏は 食べ物を 冷蔵庫に 入れて おかないと、すぐ（　）。",
+    "options": [
+      "割れる",
+      "枯れる",
+      "腐る",
+      "破れる"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "夏天食物不放冰箱，很快就会坏。",
+      "en": "In summer, food goes bad quickly if you don't keep it in the fridge."
+    },
+    "why": {
+      "zh": "线索：「食べ物」不放进「冷蔵庫」，夏天「すぐ」就会坏掉。\n词义：「腐る」（くさる）＝（食物等）腐烂、变质，常说「牛乳が 腐る」「腐った 卵」。",
+      "en": "Clue: 「食べ物」 left out of the 「冷蔵庫」 goes off 「すぐ」 in summer.\nMeaning: 「腐る」 (くさる) is (food) going bad, rotting: 「牛乳が 腐る」 (the milk goes off), 「腐った 卵」 (a rotten egg)."
+    },
+    "wrong": [
+      {
+        "zh": "「割れる」是玻璃等碎裂，不用于食物变质。",
+        "en": "「割れる」 is breaking like glass, not food spoiling."
+      },
+      {
+        "zh": "「枯れる」是植物枯萎。",
+        "en": "「枯れる」 is plants withering."
+      },
+      null,
+      {
+        "zh": "「破れる」是纸、布等破了。",
+        "en": "「破れる」 is paper or cloth tearing."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-340",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "大事な 試合の 前で、（　）を 感じて 眠れなかった。",
+    "options": [
+      "アドバイス",
+      "スケジュール",
+      "ルール",
+      "プレッシャー"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "在重要比赛前感到压力，睡不着。",
+      "en": "Before the big match I felt the pressure and couldn't sleep."
+    },
+    "why": {
+      "zh": "线索：「大事な 試合の 前」，空格后接「を 感じて」，是让人「眠れなかった」的心理负担。\n词义：「プレッシャー」＝心理压力，常说「プレッシャーを 感じる」「プレッシャーに 弱い」。",
+      "en": "Clue: 「大事な 試合の 前」, the blank followed by 「を 感じて」, and it kept me from sleeping.\nMeaning: 「プレッシャー」 is psychological pressure: 「プレッシャーを 感じる」 (feel the pressure), 「プレッシャーに 弱い」 (crack under pressure)."
+    },
+    "wrong": [
+      {
+        "zh": "「アドバイス」是建议，不说“感到建议”。",
+        "en": "「アドバイス」 is advice; you don't 「感じる」 it."
+      },
+      {
+        "zh": "「スケジュール」是日程，不是感受到的东西。",
+        "en": "「スケジュール」 is a schedule, not something you feel."
+      },
+      {
+        "zh": "「ルール」是规则，不会让人“感到”而睡不着。",
+        "en": "「ルール」 is a rule; you don't feel it so much you can't sleep."
+      },
+      null
+    ]
+  }
+]

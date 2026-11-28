@@ -1,0 +1,49 @@
+{
+  "character": "高",
+  "level": "n5",
+  "lesson": 8,
+  "meanings": {
+    "es": ["alto", "caro"],
+    "en": ["tall, high", "expensive"]
+  },
+  "onyomi": ["コウ"],
+  "kunyomi": ["たか.い"],
+  "strokes": 10,
+  "examples": [
+    {
+      "word": "高[たか]い",
+      "meaning": {
+        "es": "alto, caro",
+        "en": "tall, expensive"
+      }
+    },
+    {
+      "word": "高校[こうこう]",
+      "meaning": {
+        "es": "instituto",
+        "en": "high school"
+      }
+    },
+    {
+      "word": "高速[こうそく]",
+      "meaning": {
+        "es": "alta velocidad",
+        "en": "high speed"
+      }
+    },
+    {
+      "word": "最高[さいこう]",
+      "meaning": {
+        "es": "máximo, el más alto",
+        "en": "maximum, the highest"
+      }
+    },
+    {
+      "word": "高価[こうか]",
+      "meaning": {
+        "es": "caro, de alto precio",
+        "en": "expensive, high-priced"
+      }
+    }
+  ]
+}

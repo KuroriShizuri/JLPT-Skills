@@ -1,0 +1,49 @@
+{
+  "character": "売",
+  "level": "n5",
+  "meanings": {
+    "es": ["vender"],
+    "en": ["to sell"]
+  },
+  "onyomi": ["バイ"],
+  "kunyomi": ["う.る"],
+  "strokes": 7,
+  "examples": [
+    {
+      "word": "売[う]る",
+      "meaning": {
+        "es": "vender",
+        "en": "to sell"
+      }
+    },
+    {
+      "word": "売店[ばいてん]",
+      "meaning": {
+        "es": "quiosco",
+        "en": "kiosk"
+      }
+    },
+    {
+      "word": "商売[しょうばい]",
+      "meaning": {
+        "es": "negocio",
+        "en": "business"
+      }
+    },
+    {
+      "word": "販売[はんばい]",
+      "meaning": {
+        "es": "venta",
+        "en": "sale"
+      }
+    },
+    {
+      "word": "売[う]り 場[ば]",
+      "meaning": {
+        "es": "sección, mostrador",
+        "en": "counter, department"
+      }
+    }
+  ],
+  "similar": ["読"]
+}

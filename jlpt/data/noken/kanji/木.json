@@ -1,0 +1,50 @@
+{
+  "character": "木",
+  "level": "n5",
+  "lesson": 4,
+  "meanings": {
+    "es": ["árbol", "madera"],
+    "en": ["tree", "wood"]
+  },
+  "onyomi": ["モク", "ボク"],
+  "kunyomi": ["き"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "木曜日[もくようび]",
+      "meaning": {
+        "es": "jueves",
+        "en": "Thursday"
+      }
+    },
+    {
+      "word": "木[き]",
+      "meaning": {
+        "es": "árbol",
+        "en": "tree"
+      }
+    },
+    {
+      "word": "植木[うえき]",
+      "meaning": {
+        "es": "planta en maceta",
+        "en": "potted plant"
+      }
+    },
+    {
+      "word": "木材[もくざい]",
+      "meaning": {
+        "es": "madera",
+        "en": "wood"
+      }
+    },
+    {
+      "word": "木造[もくぞう]",
+      "meaning": {
+        "es": "de madera",
+        "en": "wooden"
+      }
+    }
+  ],
+  "similar": ["本", "休"]
+}

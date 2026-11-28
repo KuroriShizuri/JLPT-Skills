@@ -1,0 +1,63 @@
+{
+  "character": "帰",
+  "level": "n5",
+  "lesson": 5,
+  "meanings": {
+    "es": ["volver", "regresar"],
+    "en": ["to return"]
+  },
+  "onyomi": ["キ"],
+  "kunyomi": ["かえ.る"],
+  "strokes": 10,
+  "examples": [
+    {
+      "word": "帰[かえ]ります",
+      "meaning": {
+        "es": "volver",
+        "en": "to return"
+      }
+    },
+    {
+      "word": "お 帰[かえ]りなさい",
+      "meaning": {
+        "es": "bienvenido de vuelta",
+        "en": "welcome back"
+      }
+    },
+    {
+      "word": "帰[かえ]る",
+      "meaning": {
+        "es": "volver",
+        "en": "to return"
+      }
+    },
+    {
+      "word": "帰[かえ]り 道[みち]",
+      "meaning": {
+        "es": "camino de vuelta",
+        "en": "way home"
+      }
+    },
+    {
+      "word": "帰国[きこく]",
+      "meaning": {
+        "es": "regreso al país",
+        "en": "returning to one's country"
+      }
+    },
+    {
+      "word": "帰宅[きたく]",
+      "meaning": {
+        "es": "vuelta a casa",
+        "en": "returning home"
+      }
+    },
+    {
+      "word": "帰路[きろ]",
+      "meaning": {
+        "es": "camino de regreso",
+        "en": "way back"
+      }
+    }
+  ]
+}

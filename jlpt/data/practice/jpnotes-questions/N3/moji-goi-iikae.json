@@ -1,0 +1,817 @@
+[
+  {
+    "id": "n3-mg-427",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "毎日 新しい 単語を 十個 <<暗記する>> ことに して いる。",
+    "options": [
+      "調べる",
+      "覚える",
+      "書き写す",
+      "復習する"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "我规定自己每天背十个新单词。",
+      "en": "I make a point of memorising ten new words every day."
+    },
+    "why": {
+      "zh": "线索：划线的「暗記する」的对象是「新しい 単語」，意思是背下来，对应「覚える」。\n词义：「暗記」（あんき）＝背诵、记住，常说「単語を 暗記する」「丸暗記」。\n辨析：「復習」是温习学过的内容，不一定背下来；「暗記」是记到不看也能说出来。",
+      "en": "Clue: what the underlined 「暗記する」 acts on is 「新しい 単語」 — learning them by heart, which is 「覚える」.\nMeaning: 「暗記」 (あんき) is memorising: 「単語を 暗記する」 (memorise words), 「丸暗記」 (rote learning).\nContrast: 「復習」 is going over what you've studied, not necessarily learning it by heart; 「暗記」 means you can say it without looking."
+    },
+    "wrong": [
+      {
+        "zh": "「調べる」是查，查了不一定记住。",
+        "en": "「調べる」 is to look up; looking up isn't memorising."
+      },
+      null,
+      {
+        "zh": "「書き写す」是抄写，说的是动作，不是记住。",
+        "en": "「書き写す」 is to copy out — an action, not memorising."
+      },
+      {
+        "zh": "「復習する」是复习学过的东西，而这里是「新しい」单词。",
+        "en": "「復習する」 is reviewing what you've learned, but these words are 「新しい」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-428",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "窓から 入る 日の 光が <<まぶしい>>。",
+    "options": [
+      "暖かくて 気持ちいい",
+      "暑くて 汗が 出る",
+      "暗くて 見えにくい",
+      "明るすぎて 見にくい"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "从窗户照进来的阳光很刺眼。",
+      "en": "The sunlight coming through the window is dazzling."
+    },
+    "why": {
+      "zh": "线索：划线的「まぶしい」形容「日の 光」，是光太强、睁不开眼，对应「明るすぎて 見にくい」。\n词义：「まぶしい」＝耀眼、刺眼，常说「太陽が まぶしい」「まぶしくて 目を 閉じる」。",
+      "en": "Clue: the underlined 「まぶしい」 describes 「日の 光」 — light so strong you can hardly look, which is 「明るすぎて 見にくい」.\nMeaning: 「まぶしい」 is dazzling, glaring: 「太陽が まぶしい」 (the sun is blinding), 「まぶしくて 目を 閉じる」 (close your eyes against the glare)."
+    },
+    "wrong": [
+      {
+        "zh": "「暖かくて 気持ちいい」说的是温度舒服，「まぶしい」说的是光太亮。",
+        "en": "「暖かくて 気持ちいい」 is about pleasant warmth; 「まぶしい」 is about light that's too bright."
+      },
+      {
+        "zh": "「暑くて 汗が 出る」说的是热，不是光刺眼。",
+        "en": "「暑くて 汗が 出る」 is about heat, not glare."
+      },
+      {
+        "zh": "「暗くて 見えにくい」是太暗，和「まぶしい」正好相反。",
+        "en": "「暗くて 見えにくい」 is too dark — the opposite of 「まぶしい」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n3-mg-429",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "新しい 部屋は <<キッチン>>が 広くて 使いやすい。",
+    "options": [
+      "玄関",
+      "台所",
+      "お風呂",
+      "寝室"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "新房间的厨房宽敞好用。",
+      "en": "The new flat has a big kitchen that's easy to use."
+    },
+    "why": {
+      "zh": "线索：划线的「キッチン」是房间里做饭的地方，对应「台所」。\n词义：「キッチン」（kitchen）＝厨房，和「台所」（だいどころ）同义，常说「キッチンで 料理する」「システムキッチン」。",
+      "en": "Clue: the underlined 「キッチン」 is the room where you cook, which is 「台所」.\nMeaning: 「キッチン」 (kitchen) means the same as 「台所」 (だいどころ): 「キッチンで 料理する」 (cook in the kitchen), 「システムキッチン」 (fitted kitchen)."
+    },
+    "wrong": [
+      {
+        "zh": "「玄関」是门口（进门脱鞋的地方），不是厨房。",
+        "en": "「玄関」 is the entrance hall, not the kitchen."
+      },
+      null,
+      {
+        "zh": "「お風呂」是浴室，不是做饭的地方。",
+        "en": "「お風呂」 is the bathroom, not where you cook."
+      },
+      {
+        "zh": "「寝室」是卧室，不是厨房。",
+        "en": "「寝室」 is the bedroom, not the kitchen."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-430",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "今日の 授業は これで <<おしまい>>です。",
+    "options": [
+      "始まり",
+      "半分",
+      "休み",
+      "終わり"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "今天的课就到这里。",
+      "en": "That's the end of today's class."
+    },
+    "why": {
+      "zh": "线索：「これで」+ 划线的「おしまい」，是到这里结束，对应「終わり」。\n词义：「おしまい」＝结束、完了，口语，常说「今日は これで おしまい」「もう おしまいだ」。",
+      "en": "Clue: 「これで」 + the underlined 「おしまい」 — it ends here, which is 「終わり」.\nMeaning: 「おしまい」 is the end, finished (casual): 「今日は これで おしまい」 (that's it for today), 「もう おしまいだ」 (it's all over)."
+    },
+    "wrong": [
+      {
+        "zh": "「始まり」是开始，和「おしまい」相反。",
+        "en": "「始まり」 is the beginning, the opposite of 「おしまい」."
+      },
+      {
+        "zh": "「半分」是一半，「おしまい」是全部结束。",
+        "en": "「半分」 is half; 「おしまい」 is completely over."
+      },
+      {
+        "zh": "「休み」是休息、放假，课之后还可能继续；「おしまい」是结束。",
+        "en": "「休み」 is a break — the class could continue after it; 「おしまい」 is the end."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n3-mg-431",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "兄は 少し <<短気>>だ。",
+    "options": [
+      "すぐ 泣く",
+      "すぐ 疲れる",
+      "すぐ 怒る",
+      "すぐ あきる"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "哥哥脾气有点急。",
+      "en": "My brother is a bit short-tempered."
+    },
+    "why": {
+      "zh": "线索：划线的「短気」是一个人的性格：没耐心、一点小事就发火，对应「すぐ 怒る」。\n词义：「短気」（たんき）＝性子急、脾气暴，常说「短気な 人」「短気を 起こす」，也说「気が 短い」。\n辨析：「すぐ あきる」是容易腻（「あきっぽい」），不是爱发火。",
+      "en": "Clue: the underlined 「短気」 is a personality trait — impatient, flaring up over little things — which is 「すぐ 怒る」.\nMeaning: 「短気」 (たんき) is short-tempered: 「短気な 人」 (a hot-tempered person), 「短気を 起こす」 (lose your temper); also 「気が 短い」.\nContrast: 「すぐ あきる」 is getting bored quickly (「あきっぽい」), not losing your temper."
+    },
+    "wrong": [
+      {
+        "zh": "「すぐ 泣く」是爱哭，和脾气急不同。",
+        "en": "「すぐ 泣く」 is crying easily, not being short-tempered."
+      },
+      {
+        "zh": "「すぐ 疲れる」是容易累，说的是体力。",
+        "en": "「すぐ 疲れる」 is tiring easily — about stamina."
+      },
+      null,
+      {
+        "zh": "「すぐ あきる」是三分钟热度，不是爱发火。",
+        "en": "「すぐ あきる」 is losing interest quickly, not losing your temper."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-432",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "先生に 理由を 聞かれたが、彼は <<黙って いた>>。",
+    "options": [
+      "何も 言わなかった",
+      "大きな 声で 答えた",
+      "下を 向いて 泣いた",
+      "笑って ごまかした"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "老师问他原因，他却一言不发。",
+      "en": "The teacher asked him why, but he said nothing."
+    },
+    "why": {
+      "zh": "线索：「聞かれたが」后面是划线的「黙って いた」，被问了却不出声，对应「何も 言わなかった」。\n词义：「黙る」（だまる）＝沉默、不说话，常说「黙って 聞く」「急に 黙り込む」。",
+      "en": "Clue: after 「聞かれたが」 comes the underlined 「黙って いた」 — asked, but silent — which is 「何も 言わなかった」.\nMeaning: 「黙る」 (だまる) is to fall silent: 「黙って 聞く」 (listen in silence), 「急に 黙り込む」 (suddenly go quiet)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「大きな 声で 答えた」是回答了，和不说话相反。",
+        "en": "「大きな 声で 答えた」 means he answered — the opposite of keeping quiet."
+      },
+      {
+        "zh": "「黙る」只是不说话，不包含哭。",
+        "en": "「黙る」 is just not speaking; it says nothing about crying."
+      },
+      {
+        "zh": "「笑って ごまかした」是笑着搪塞，不是沉默。",
+        "en": "「笑って ごまかした」 is laughing it off, not silence."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-409",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "駅で <<偶然>> 先生に 会った。",
+    "options": [
+      "久しぶりに",
+      "たまたま",
+      "やっと",
+      "初めて"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "在车站偶然碰到了老师。",
+      "en": "I ran into my teacher at the station by chance."
+    },
+    "why": {
+      "zh": "线索：划线的「偶然」修饰「先生に 会った」，没有约好却碰上了，对应「たまたま」。\n词义：「偶然」（ぐうぜん）＝偶然、碰巧，常说「偶然 会う」「偶然に 見つける」；也可作名词：「偶然ですね」（真巧啊）。",
+      "en": "Clue: the underlined 「偶然」 describes 「先生に 会った」 — no plan, it just happened, which is 「たまたま」.\nMeaning: 「偶然」 (ぐうぜん) is by chance: 「偶然 会う」 (meet by chance), 「偶然に 見つける」 (find by accident). As a noun: 「偶然ですね」 (what a coincidence)."
+    },
+    "wrong": [
+      {
+        "zh": "「久しぶりに」是“隔了很久”，不表示“碰巧”。",
+        "en": "「久しぶりに」 is \"for the first time in ages\", not \"by chance\"."
+      },
+      null,
+      {
+        "zh": "「やっと」是“终于”，表示等了很久，不是碰巧。",
+        "en": "「やっと」 is \"at last\", after waiting, not by chance."
+      },
+      {
+        "zh": "「初めて」是“第一次”，不表示碰巧。",
+        "en": "「初めて」 is \"for the first time\", not \"by chance\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-433",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "一日中 立って 仕事を して、<<くたびれた>>。",
+    "options": [
+      "疲れた",
+      "困った",
+      "飽きた",
+      "慣れた"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "站着工作了一整天，累坏了。",
+      "en": "I worked on my feet all day and I'm worn out."
+    },
+    "why": {
+      "zh": "线索：「一日中 立って 仕事を して」之后划线的「くたびれた」，是身体累了，对应「疲れた」。\n词义：「くたびれる」＝疲劳、累，也可指东西用旧（「くたびれた 靴」），常说「歩き くたびれる」。\n辨析：「飽きる」是腻了、没兴趣，不是身体累。",
+      "en": "Clue: after 「一日中 立って 仕事を して」 comes the underlined 「くたびれた」 — physically tired, which is 「疲れた」.\nMeaning: 「くたびれる」 is to get tired, also to get worn (「くたびれた 靴」 worn-out shoes): 「歩き くたびれる」 (be tired from walking).\nContrast: 「飽きる」 is to get bored, not to get physically tired."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「困った」是为难，不是累。",
+        "en": "「困った」 is being in trouble, not tired."
+      },
+      {
+        "zh": "「飽きた」是腻了，说的是兴趣，不是体力。",
+        "en": "「飽きた」 is bored — about interest, not stamina."
+      },
+      {
+        "zh": "「慣れた」是习惯了，和累意思相反。",
+        "en": "「慣れた」 is having got used to it, almost the opposite."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-434",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "人気の パンは 昼前に <<売り切れた>>。",
+    "options": [
+      "安く なった",
+      "新しく 並んだ",
+      "全部 売れた",
+      "焼き上がった"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "受欢迎的面包中午前就卖光了。",
+      "en": "The popular bread sold out before noon."
+    },
+    "why": {
+      "zh": "线索：划线的「売り切れた」=「売る」+「切れる」（完、尽），卖到一个不剩，对应「全部 売れた」。\n词义：「売り切れる」（うりきれる）＝卖光，常说「チケットが 売り切れる」，名词「売り切れ」。",
+      "en": "Clue: the underlined 「売り切れた」 is 「売る」 + 「切れる」 (run out) — sold until none were left, which is 「全部 売れた」.\nMeaning: 「売り切れる」 (うりきれる) is to sell out: 「チケットが 売り切れる」 (tickets sell out); noun 「売り切れ」."
+    },
+    "wrong": [
+      {
+        "zh": "「安く なった」是降价，不是卖光。",
+        "en": "「安く なった」 is getting cheaper, not selling out."
+      },
+      {
+        "zh": "「新しく 並んだ」是新摆上架，和卖光相反。",
+        "en": "「新しく 並んだ」 is newly put out — the opposite of selling out."
+      },
+      null,
+      {
+        "zh": "「焼き上がった」是烤好了，没说卖掉。",
+        "en": "「焼き上がった」 is finished baking; nothing about being sold."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-435",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "この 先は 道が <<カーブして いる>>ので、気を つけて ください。",
+    "options": [
+      "狭く なって いる",
+      "曲がって いる",
+      "坂に なって いる",
+      "込んで いる"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "前面道路有弯，请小心。",
+      "en": "The road bends ahead, so please be careful."
+    },
+    "why": {
+      "zh": "线索：划线的「カーブして いる」说的是道路的形状：路是弯的，对应「曲がって いる」。\n词义：「カーブ」（curve）＝弯道、弯曲，常说「急な カーブ」「道が カーブする」。",
+      "en": "Clue: the underlined 「カーブして いる」 is about the road's shape — it bends, which is 「曲がって いる」.\nMeaning: 「カーブ」 (curve) is a bend: 「急な カーブ」 (a sharp bend), 「道が カーブする」 (the road curves)."
+    },
+    "wrong": [
+      {
+        "zh": "「狭く なって いる」是路变窄，不是拐弯。",
+        "en": "「狭く なって いる」 is the road narrowing, not bending."
+      },
+      null,
+      {
+        "zh": "「坂に なって いる」是有坡，说的是上下，不是左右弯。",
+        "en": "「坂に なって いる」 is a slope — up and down, not a bend."
+      },
+      {
+        "zh": "「込んで いる」是拥堵，说的是车多，不是路的形状。",
+        "en": "「込んで いる」 is congested — about traffic, not the road's shape."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-436",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "この 店では、注文した 料理を <<配達して もらえる>>。",
+    "options": [
+      "温めて もらえる",
+      "安く して もらえる",
+      "選んで もらえる",
+      "届けて もらえる"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "这家店可以把点的菜送上门。",
+      "en": "This restaurant will deliver the food you order."
+    },
+    "why": {
+      "zh": "线索：划线的「配達して もらえる」是店里把东西送到客人那里，对应「届けて もらえる」。\n词义：「配達」（はいたつ）＝投递、送货，常说「新聞を 配達する」「配達料」。",
+      "en": "Clue: the underlined 「配達して もらえる」 is the shop bringing the order to you, which is 「届けて もらえる」.\nMeaning: 「配達」 (はいたつ) is delivery: 「新聞を 配達する」 (deliver newspapers), 「配達料」 (delivery charge)."
+    },
+    "wrong": [
+      {
+        "zh": "「温めて もらえる」是帮忙加热，不是送过来。",
+        "en": "「温めて もらえる」 is having it heated up, not delivered."
+      },
+      {
+        "zh": "「安く して もらえる」是打折，和送货无关。",
+        "en": "「安く して もらえる」 is getting a discount, nothing to do with delivery."
+      },
+      {
+        "zh": "「選んで もらえる」是帮忙挑选，不是送货。",
+        "en": "「選んで もらえる」 is having it chosen for you, not delivered."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n3-mg-415",
+    "rev": 2,
+    "type": "iikae",
+    "refs": [
+      "lesson53#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "弟は <<文句>>ばかり 言って いる。",
+    "options": [
+      "冗談",
+      "お礼",
+      "不満",
+      "うそ"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "弟弟总是在抱怨。",
+      "en": "My younger brother does nothing but complain."
+    },
+    "why": {
+      "zh": "线索：划线的「文句」后接「ばかり 言って いる」，是总在说不满意的话，对应「不満」。\n词义：「文句」（もんく）＝牢骚、抱怨，常说「文句を 言う」「文句は ない」（没意见）。\n辨析：「不満」偏指心里的不满，但也说「不満を 言う」；「文句」多指说出口的抱怨，在「〜を 言う」里两者相当。",
+      "en": "Clue: the underlined 「文句」 is followed by 「ばかり 言って いる」 — he keeps saying he's unhappy, which is 「不満」.\nMeaning: 「文句」 (もんく) is a complaint, grumbling: 「文句を 言う」 (complain), 「文句は ない」 (have no objection).\nContrast: 「不満」 is mainly the feeling, but 「不満を 言う」 is also said; 「文句」 is mostly the spoken complaint, so with 「〜を 言う」 they match."
+    },
+    "wrong": [
+      {
+        "zh": "「冗談」是玩笑，不是抱怨。",
+        "en": "「冗談」 is jokes, not complaints."
+      },
+      {
+        "zh": "「お礼」是道谢，不是抱怨。",
+        "en": "「お礼」 is thanks, not complaints."
+      },
+      null,
+      {
+        "zh": "「うそ」是谎话，不是抱怨。",
+        "en": "「うそ」 is lies, not complaints."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-416",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "この 先の 道は <<通行止めだ>>。",
+    "options": [
+      "混んで いる",
+      "通れない",
+      "一方通行だ",
+      "有料だ"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "前面的路禁止通行。",
+      "en": "The road ahead is closed."
+    },
+    "why": {
+      "zh": "线索：划线的「通行止めだ」说的是「この 先の 道」，就是封路、过不去，对应「通れない」。\n词义：「通行止め」（つうこうどめ）＝（因施工、事故、大雪等）禁止通行，常说「通行止めに なる」「雪で 通行止めだ」。",
+      "en": "Clue: the underlined 「通行止めだ」 is about 「この 先の 道」 — it's closed and you can't get through, which is 「通れない」.\nMeaning: 「通行止め」 (つうこうどめ) is a road closure (for works, an accident, snow): 「通行止めに なる」 (be closed to traffic), 「雪で 通行止めだ」 (closed because of snow)."
+    },
+    "wrong": [
+      {
+        "zh": "「混んで いる」是拥堵，车多但还能通过。",
+        "en": "「混んで いる」 is congested — busy, but you can still get through."
+      },
+      null,
+      {
+        "zh": "「一方通行」是单行道，一个方向还能走，不是完全禁止通行。",
+        "en": "「一方通行」 is one-way; you can still drive in one direction."
+      },
+      {
+        "zh": "「有料」是收费，付钱就能通过。",
+        "en": "「有料」 is a toll road — you can pass if you pay."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-417",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "この 靴は 少し <<きつい>>。",
+    "options": [
+      "高い",
+      "重い",
+      "古い",
+      "小さい"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "这双鞋有点紧。",
+      "en": "These shoes are a bit tight."
+    },
+    "why": {
+      "zh": "线索：划线的「きつい」说的是「靴」，鞋子挤脚，就是尺寸小了，对应「小さい」。\n词义：「きつい」＝（衣服、鞋）紧、挤；也指（工作）辛苦，常说「ズボンが きつい」「仕事が きつい」；衣服松是「ゆるい」。",
+      "en": "Clue: the underlined 「きつい」 is about 「靴」 — they pinch, i.e. they're too small, which is 「小さい」.\nMeaning: 「きつい」 is tight (clothes, shoes), and also hard, tough (work): 「ズボンが きつい」 (the trousers are tight), 「仕事が きつい」 (the work is tough). Loose is 「ゆるい」."
+    },
+    "wrong": [
+      {
+        "zh": "「高い」是贵，和紧不紧无关。",
+        "en": "「高い」 is expensive, nothing to do with fit."
+      },
+      {
+        "zh": "「重い」是重，和紧不紧无关。",
+        "en": "「重い」 is heavy, nothing to do with fit."
+      },
+      {
+        "zh": "「古い」是旧，和紧不紧无关。",
+        "en": "「古い」 is old, nothing to do with fit."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n3-mg-418",
+    "rev": 2,
+    "type": "iikae",
+    "refs": [
+      "lesson37#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "彼は <<たびたび>> 遅刻する。",
+    "options": [
+      "よく",
+      "急に",
+      "わざと",
+      "必ず"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他经常迟到。",
+      "en": "He's often late."
+    },
+    "why": {
+      "zh": "线索：划线的「たびたび」修饰「遅刻する」，说的是次数多，对应「よく」（经常）。\n词义：「たびたび」（度々）＝屡次、多次，语气比「よく」稍郑重，常说「たびたび 訪ねる」「たびたび すみません」（屡次打扰，不好意思）。",
+      "en": "Clue: the underlined 「たびたび」 describes 「遅刻する」 — it's about how often, which is 「よく」 (often).\nMeaning: 「たびたび」 (度々) is repeatedly, many times, a little more formal than 「よく」: 「たびたび 訪ねる」 (visit often), 「たびたび すみません」 (sorry to bother you again)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「急に」是突然，说的是方式，不是次数。",
+        "en": "「急に」 is \"suddenly\", not how often."
+      },
+      {
+        "zh": "「わざと」是故意，说的是意图，不是次数。",
+        "en": "「わざと」 is \"on purpose\", about intention, not frequency."
+      },
+      {
+        "zh": "「必ず」是“每次都一定”，比「たびたび」（经常）程度更绝对。",
+        "en": "「必ず」 is \"every single time\", stronger than 「たびたび」 (often)."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-419",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "夜道は <<用心した>> ほうが いい。",
+    "options": [
+      "急いだ",
+      "気を つけた",
+      "避けた",
+      "静かに した"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "走夜路最好小心点。",
+      "en": "You should be careful on the streets at night."
+    },
+    "why": {
+      "zh": "线索：划线的「用心した ほうが いい」，说的是走「夜道」时要提防危险，对应「気を つけた」。\n词义：「用心」（ようじん）＝提防、小心（危险、坏事），常说「火の 用心」（小心火烛）「用心深い」（谨慎）。",
+      "en": "Clue: the underlined 「用心した ほうが いい」 is about watching out for danger on 「夜道」, which is 「気を つけた」.\nMeaning: 「用心」 (ようじん) is caution, being on guard against danger: 「火の 用心」 (beware of fire), 「用心深い」 (cautious)."
+    },
+    "wrong": [
+      {
+        "zh": "「急いだ」是快点走，不是小心。",
+        "en": "「急いだ」 is hurrying, not being careful."
+      },
+      null,
+      {
+        "zh": "「避けた」是避开不走，「用心」是走的时候小心。",
+        "en": "「避けた」 is avoiding it altogether; 「用心」 is taking care when you do go."
+      },
+      {
+        "zh": "「静かに した」是保持安静，不是小心提防。",
+        "en": "「静かに した」 is keeping quiet, not being on your guard."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-426",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "この 車の <<欠点>>は、ガソリンを たくさん 使う ことだ。",
+    "options": [
+      "便利な ところ",
+      "新しい ところ",
+      "悪い ところ",
+      "珍しい ところ"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "这辆车的缺点是很费油。",
+      "en": "This car's weak point is that it uses a lot of petrol."
+    },
+    "why": {
+      "zh": "线索：划线的「欠点」说的是「ガソリンを たくさん 使う」这种不好的地方，对应「悪い ところ」。\n词义：「欠点」（けってん）＝缺点、不足之处，常说「欠点が ある」「欠点を 直す」。\n辨析：反义词是「長所」（優点）；「短所」和「欠点」意思相近。",
+      "en": "Clue: the underlined 「欠点」 is the bad side — using a lot of petrol — which is 「悪い ところ」.\nMeaning: 「欠点」 (けってん) is a fault, weak point: 「欠点が ある」 (have a flaw), 「欠点を 直す」 (fix a flaw).\nContrast: its opposite is 「長所」 (strong point); 「短所」 is close to 「欠点」."
+    },
+    "wrong": [
+      {
+        "zh": "「便利な ところ」是方便之处，是优点，正好相反。",
+        "en": "「便利な ところ」 is a convenient point — a strength, the opposite."
+      },
+      {
+        "zh": "「新しい ところ」是新的地方，和好坏无关。",
+        "en": "「新しい ところ」 is what's new about it, nothing to do with good or bad."
+      },
+      null,
+      {
+        "zh": "「珍しい ところ」是少见的地方，不是缺点。",
+        "en": "「珍しい ところ」 is what's unusual, not a flaw."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-421",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "<<ようやく>> 仕事が 終わった。",
+    "options": [
+      "急に",
+      "簡単に",
+      "やっと",
+      "早めに"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "工作终于做完了。",
+      "en": "The work is finally done."
+    },
+    "why": {
+      "zh": "线索：划线的「ようやく」修饰「仕事が 終わった」，是花了很长时间、很费劲才做完，对应「やっと」。\n词义：「ようやく」＝终于、好不容易，比「やっと」稍书面，常说「ようやく 完成した」「ようやく 春に なった」。",
+      "en": "Clue: the underlined 「ようやく」 describes 「仕事が 終わった」 — done at last after a long struggle, which is 「やっと」.\nMeaning: 「ようやく」 is at last, finally, a little more formal than 「やっと」: 「ようやく 完成した」 (was finally completed), 「ようやく 春に なった」 (spring has come at last)."
+    },
+    "wrong": [
+      {
+        "zh": "「急に」是突然，「ようやく」是经过很久才。",
+        "en": "「急に」 is \"suddenly\"; 「ようやく」 is \"after a long time\"."
+      },
+      {
+        "zh": "「簡単に」是轻松地，「ようやく」带有“费了好大劲”的意思。",
+        "en": "「簡単に」 is \"easily\"; 「ようやく」 implies it took a lot of effort."
+      },
+      null,
+      {
+        "zh": "「早めに」是提早，和“终于”的意思不同。",
+        "en": "「早めに」 is \"early\", not \"at last\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-422",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "この かばんが <<気に 入った>>。",
+    "options": [
+      "好きに なった",
+      "見つかった",
+      "重く なった",
+      "安く なった"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我喜欢上了这个包。",
+      "en": "I've taken a liking to this bag."
+    },
+    "why": {
+      "zh": "线索：划线的「気に 入った」，对象是「この かばん」，就是看中、喜欢上了，对应「好きに なった」。\n词义：「気に 入る」（きにいる）＝中意、喜欢上，常说「〜が 気に 入る」「お気に入りの 店」（喜欢的店）。",
+      "en": "Clue: the underlined 「気に 入った」 is about 「この かばん」 — I've taken to it, which is 「好きに なった」.\nMeaning: 「気に 入る」 (きにいる) is coming to like something, being pleased with it: 「〜が 気に 入る」, 「お気に入りの 店」 (a favourite shop)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「見つかった」是找到了，不是喜欢上了。",
+        "en": "「見つかった」 is \"was found\", not \"I like it\"."
+      },
+      {
+        "zh": "「重く なった」是变重了，和喜欢无关。",
+        "en": "「重く なった」 is \"got heavier\", nothing to do with liking."
+      },
+      {
+        "zh": "「安く なった」是降价了，和喜欢无关。",
+        "en": "「安く なった」 is \"got cheaper\", nothing to do with liking."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-423",
+    "rev": 2,
+    "type": "iikae",
+    "refs": [
+      "lesson54#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "彼は <<正直な>> 人だ。",
+    "options": [
+      "人に 親切な",
+      "うそを つかない",
+      "よく 働く",
+      "時間を 守る"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "他是个诚实的人。",
+      "en": "He's an honest person."
+    },
+    "why": {
+      "zh": "线索：划线的「正直な」修饰「人」，说的是诚实、不撒谎，对应「うそを つかない」。\n词义：「正直」（しょうじき）＝诚实、老实，常说「正直な 人」「正直に 話す」；「正直に 言うと」＝说实话。",
+      "en": "Clue: the underlined 「正直な」 describes 「人」 — someone who tells the truth, which is 「うそを つかない」.\nMeaning: 「正直」 (しょうじき) is honest: 「正直な 人」 (an honest person), 「正直に 話す」 (speak honestly). 「正直に 言うと」 means \"to be honest\"."
+    },
+    "wrong": [
+      {
+        "zh": "「人に 親切な」是对人亲切，不是诚实。",
+        "en": "「人に 親切な」 is kind to people, not honest."
+      },
+      null,
+      {
+        "zh": "「よく 働く」是勤快，不是诚实。",
+        "en": "「よく 働く」 is hard-working, not honest."
+      },
+      {
+        "zh": "「時間を 守る」是守时，不是诚实。",
+        "en": "「時間を 守る」 is punctual, not honest."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-424",
+    "rev": 2,
+    "type": "iikae",
+    "refs": [
+      "lesson49#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "弟の 部屋は いつも <<散らかって いる>>。",
+    "options": [
+      "日当たりが 悪い",
+      "冷えて いる",
+      "ごちゃごちゃして いる",
+      "風通しが いい"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "弟弟的房间总是乱七八糟。",
+      "en": "My younger brother's room is always a mess."
+    },
+    "why": {
+      "zh": "线索：划线的「散らかって いる」说的是「部屋」，东西扔得到处都是，对应「ごちゃごちゃして いる」。\n词义：「散らかる」（ちらかる）＝（东西）散乱，是自动词，常说「部屋が 散らかる」；他动词是「散らかす」：「おもちゃを 散らかす」。",
+      "en": "Clue: the underlined 「散らかって いる」 is about the 「部屋」 — things lying all over, which is 「ごちゃごちゃして いる」.\nMeaning: 「散らかる」 (ちらかる) is (things) being scattered about, intransitive: 「部屋が 散らかる」 (the room gets messy). The transitive is 「散らかす」: 「おもちゃを 散らかす」 (leave toys all over)."
+    },
+    "wrong": [
+      {
+        "zh": "「日当たりが 悪い」是采光不好，和乱不乱无关。",
+        "en": "「日当たりが 悪い」 is getting little sun, nothing to do with mess."
+      },
+      {
+        "zh": "「冷えて いる」是冷，和乱不乱无关。",
+        "en": "「冷えて いる」 is cold, nothing to do with mess."
+      },
+      null,
+      {
+        "zh": "「風通しが いい」是通风好，和乱不乱无关。",
+        "en": "「風通しが いい」 is well-ventilated, nothing to do with mess."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-425",
+    "rev": 2,
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "冷蔵庫の 中は <<空っぽだ>>。",
+    "options": [
+      "冷えて いない",
+      "古い 物ばかりだ",
+      "片付いて いる",
+      "何も ない"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "冰箱里空空的。",
+      "en": "The fridge is empty."
+    },
+    "why": {
+      "zh": "线索：划线的「空っぽだ」说的是「冷蔵庫の 中」，里面什么也没有，对应「何も ない」。\n词义：「空っぽ」（からっぽ）＝空空的、什么都没有，常说「財布が 空っぽだ」「空っぽの 箱」。",
+      "en": "Clue: the underlined 「空っぽだ」 is about 「冷蔵庫の 中」 — there's nothing in it, which is 「何も ない」.\nMeaning: 「空っぽ」 (からっぽ) is completely empty: 「財布が 空っぽだ」 (my wallet is empty), 「空っぽの 箱」 (an empty box)."
+    },
+    "wrong": [
+      {
+        "zh": "「冷えて いない」是不冷，说的是温度，不是有没有东西。",
+        "en": "「冷えて いない」 is \"not cold\", about temperature, not contents."
+      },
+      {
+        "zh": "「古い 物ばかりだ」是里面都是旧东西，还是有东西的。",
+        "en": "「古い 物ばかりだ」 means it's all old stuff — there is still something inside."
+      },
+      {
+        "zh": "「片付いて いる」是整理得很整齐，但里面还可能有东西。",
+        "en": "「片付いて いる」 is neat and tidy, but there can still be things inside."
+      },
+      null
+    ]
+  }
+]

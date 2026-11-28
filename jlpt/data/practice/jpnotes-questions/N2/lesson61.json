@@ -1,0 +1,742 @@
+[
+  {
+    "id": "n2-l61-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#1"
+    ],
+    "difficulty": 1,
+    "stem": "これはあくまで私個人の意見（　）ので、参考程度に聞いてください。",
+    "options": [
+      "にほかならない",
+      "に過ぎない",
+      "に限る",
+      "に違いない"
+    ],
+    "answer": 1,
+    "full": "これはあくまで私個人の意見に過ぎないので、参考程度に聞いてください。",
+    "tr": {
+      "zh": "这只不过是我个人的意见，请仅作参考。",
+      "en": "This is merely my personal opinion, so please take it just as a reference."
+    },
+    "why": {
+      "zh": "线索：「あくまで」（终究只是）和后半句「参考程度に聞いて」都在把自己的意见往小里说。\n规则：「名词＋に過ぎない」＝只不过是……，用来淡化、谦虚。",
+      "en": "Clue: 「あくまで」 (only, after all) and 「参考程度に聞いて」 in the second half both shrink the speaker's opinion.\nRule: 「noun ＋ に過ぎない」 = nothing more than…, used to downplay or to be modest."
+    },
+    "wrong": [
+      {
+        "zh": "「にほかならない」是“正是……”的强烈断定，和“仅作参考”的谦虚语气相反。",
+        "en": "「にほかならない」 (nothing other than) asserts strongly — the opposite of \"just for reference\"."
+      },
+      null,
+      {
+        "zh": "「に限る」是“……最好”，“我的个人意见最好”和后半句不符。",
+        "en": "「に限る」 (… is best) doesn't fit \"please take it just as a reference\"."
+      },
+      {
+        "zh": "「に違いない」是“一定是”，说话人不会推测自己的意见“一定是个人意见”。",
+        "en": "「に違いない」 (must be) is a guess; a speaker doesn't guess that their own view is their opinion."
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#1"
+    ],
+    "difficulty": 1,
+    "stem": "私にできたのは、ほんの少しの手伝い（　）。",
+    "options": [
+      "に越したことはない",
+      "にほかならない",
+      "に過ぎない",
+      "というものだ"
+    ],
+    "answer": 2,
+    "full": "私にできたのは、ほんの少しの手伝いに過ぎない。",
+    "tr": {
+      "zh": "我能做的，只不过是一点点帮忙而已。",
+      "en": "All I could do was help a tiny bit."
+    },
+    "why": {
+      "zh": "线索：「ほんの少しの」（仅仅一点点的）表示说话人把自己的帮忙说得很小。\n规则：「に過ぎない」＝只不过是……，谦虚地说自己做的事没什么大不了。",
+      "en": "Clue: 「ほんの少しの」 (just a tiny bit of) shows the speaker making their help sound small.\nRule: 「に過ぎない」 = nothing more than…, a modest way of saying what you did was no big deal."
+    },
+    "wrong": [
+      {
+        "zh": "「に越したことはない」是“最好……”，与“我能做的只是一点帮忙”不符。",
+        "en": "「に越したことはない」 means 'it's best to…'; it doesn't fit 'all I could do was a little help'."
+      },
+      {
+        "zh": "「にほかならない」是“正是……”，用于强调断定原因或本质，不表示“只不过”的谦虚。",
+        "en": "「にほかならない」 means 'is nothing other than' and asserts; it isn't the modest 'merely'."
+      },
+      null,
+      {
+        "zh": "「というものだ」是“这才叫……”，表示评价或感叹，与“只是一点”不符。",
+        "en": "「というものだ」 means 'that's what… is' — a judgment, not 'merely'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-003",
+    "type": "narabe",
+    "refs": [
+      "lesson61#1"
+    ],
+    "difficulty": 2,
+    "stem": "彼は [_] [★] [_] [_] と謙遜した。",
+    "options": [
+      "過ぎない",
+      "偶然",
+      "成功したのは",
+      "に"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "彼は成功したのは偶然に過ぎないと謙遜した。",
+    "tr": {
+      "zh": "他谦虚地说，成功只不过是偶然。",
+      "en": "He modestly said that his success was merely luck."
+    },
+    "why": {
+      "zh": "线索：句尾「と謙遜した」（谦虚地说），再看到「に」「過ぎない」，就是“只不过是……”的谦虚说法。\n怎么排：「に＋過ぎない」连在一起，前面放名词「偶然」；被淡化的话题「成功したのは」放在最前，接在「彼は」后面。顺序：成功したのは → 偶然 → に → 過ぎない，★ 是「偶然」。\n容易错：把「偶然」放在「成功したのは」前面，读成“偶然成功”，这样「に過ぎない」前面就没有名词了。",
+      "en": "Clue: The ending 「と謙遜した」 (said modestly), plus 「に」 and 「過ぎない」, signals the modest \"nothing more than…\".\nOrder: 「に ＋ 過ぎない」 go together with the noun 「偶然」 before them; the topic being played down, 「成功したのは」, comes first, right after 「彼は」: 成功したのは → 偶然 → に → 過ぎない. The ★ is 「偶然」.\nTrap: Putting 「偶然」 before 「成功したのは」 as \"succeeded by chance\" leaves 「に過ぎない」 with no noun in front."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l61-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#2"
+    ],
+    "difficulty": 2,
+    "stem": "今回の優勝は決して偶然ではない。チーム全員が努力を重ねてきた結果（　）。",
+    "options": [
+      "に過ぎない",
+      "に限る",
+      "にほかならない",
+      "どころではない"
+    ],
+    "answer": 2,
+    "full": "今回の優勝は決して偶然ではない。チーム全員が努力を重ねてきた結果にほかならない。",
+    "tr": {
+      "zh": "这次夺冠绝不是偶然，正是全队成员不断努力的结果。",
+      "en": "This championship was no fluke. It is nothing other than the result of the whole team's hard work."
+    },
+    "why": {
+      "zh": "线索：前一句「決して偶然ではない」先否定了偶然，第二句要说出真正的原因，而且语气很肯定。\n规则：「名词＋にほかならない」＝正是……、不外乎……，强烈断定本质或原因，多用于书面语。",
+      "en": "Clue: The first sentence, 「決して偶然ではない」, rules out luck, so the second has to name the real cause, and firmly.\nRule: 「noun ＋ にほかならない」 = nothing other than…, an emphatic statement of what something really is or what caused it; mostly written style."
+    },
+    "wrong": [
+      {
+        "zh": "「に過ぎない」是“只不过是”，淡化努力的意义，和前句强调的语气相反。",
+        "en": "「に過ぎない」 (merely) belittles the effort, against the emphatic tone of the first sentence."
+      },
+      {
+        "zh": "「に限る」是“……最好”，“努力的结果最好”意思不通。",
+        "en": "「に限る」 (… is best) makes no sense here."
+      },
+      null,
+      {
+        "zh": "「どころではない」是“哪谈得上……”，和夺冠的原因说明接不上。",
+        "en": "「どころではない」 (no time for) doesn't explain the win."
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#2"
+    ],
+    "difficulty": 2,
+    "stem": "彼女が合格できたのは、才能があったからではない。毎日欠かさず勉強を続けた（　）。",
+    "options": [
+      "にほかならない",
+      "からに限る",
+      "からにほかならない",
+      "からといって"
+    ],
+    "answer": 2,
+    "full": "彼女が合格できたのは、才能があったからではない。毎日欠かさず勉強を続けたからにほかならない。",
+    "tr": {
+      "zh": "她能合格不是因为有天赋，正是因为每天坚持不懈地学习。",
+      "en": "She didn't pass because she was talented. It was precisely because she studied every day without fail."
+    },
+    "why": {
+      "zh": "线索：「合格できたのは、…からではない」先否定一个原因，后句给出真正的原因，空格前是动词「続けた」。\n规则：强调原因时用动词简体（「続けた」「あった」）＋「からにほかならない」＝正是因为……。「にほかならない」本身主要接名词。\n容易错：选只有「にほかならない」的选项，漏了「から」。前句用「からではない」否定原因，后句也要用「から」把原因说出来，两句是对应的。",
+      "en": "Clue: 「合格できたのは、…からではない」 rejects one reason; the next sentence gives the real one, and the word before the blank is the verb 「続けた」.\nRule: To stress a reason, use plain-form verb (「続けた」, 「あった」) ＋ 「からにほかならない」 = precisely because…. 「にほかならない」 on its own mainly follows nouns.\nTrap: Picking bare 「にほかならない」 and dropping 「から」. The first sentence denies a reason with 「からではない」, and the second states the real one with 「から」 to match."
+    },
+    "wrong": [
+      {
+        "zh": "表示原因时动词后不能直接接「にほかならない」，要用「からにほかならない」。",
+        "en": "For a reason, 「にほかならない」 can't attach directly to the verb; it needs 「から」."
+      },
+      {
+        "zh": "「に限る」是“……最好”，「からに限る」不成立。",
+        "en": "「に限る」 means \"… is best\"; 「からに限る」 isn't a form."
+      },
+      null,
+      {
+        "zh": "「からといって」后面必须接后半句，不能结句。",
+        "en": "「からといって」 must be followed by another clause; it can't end the sentence."
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-006",
+    "type": "narabe",
+    "refs": [
+      "lesson61#2"
+    ],
+    "difficulty": 2,
+    "stem": "この法律が作られたのは、[_] [_] [_] [★]。",
+    "options": [
+      "守る",
+      "にほかならない",
+      "ため",
+      "市民の安全を"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "この法律が作られたのは、市民の安全を守るためにほかならない。",
+    "tr": {
+      "zh": "制定这部法律，正是为了保护市民的安全。",
+      "en": "This law was made for no other reason than to protect citizens' safety."
+    },
+    "why": {
+      "zh": "线索：「この法律が作られたのは、」后面要说目的，四块里有「ため」和「にほかならない」，组成「〜ためにほかならない」（正是为了……）。\n怎么排：「ため」后面直接接「にほかならない」；「ため」前面放修饰它的动词「守る」，「市民の安全を」是「守る」的宾语，放在最前。顺序：市民の安全を → 守る → ため → にほかならない，★ 是「にほかならない」。\n容易错：让「にほかならない」直接跟在「守る」后面，「ため」就没地方放了。",
+      "en": "Clue: After 「この法律が作られたのは、」 comes the purpose, and the pieces 「ため」 and 「にほかならない」 make 「〜ためにほかならない」 (for no other reason than to…).\nOrder: 「にほかならない」 follows 「ため」 directly; before 「ため」 goes the verb describing it, 「守る」, and its object 「市民の安全を」 comes first: 市民の安全を → 守る → ため → にほかならない. The ★ is 「にほかならない」.\nTrap: Attaching 「にほかならない」 straight to 「守る」 leaves 「ため」 with nowhere to go."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l61-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#3"
+    ],
+    "difficulty": 1,
+    "stem": "疲れがたまったときは、何も考えずにゆっくり休む（　）。",
+    "options": [
+      "までもない",
+      "に限る",
+      "わけがない",
+      "ものか"
+    ],
+    "answer": 1,
+    "full": "疲れがたまったときは、何も考えずにゆっくり休むに限る。",
+    "tr": {
+      "zh": "疲劳积累的时候，什么都不想、好好休息最好了。",
+      "en": "When you're worn out, there's nothing better than resting and not thinking about anything."
+    },
+    "why": {
+      "zh": "线索：「疲れがたまったときは」设定了场合，后面「何も考えずにゆっくり休む」是说话人推荐的做法，空格在句尾。\n规则：动词辞书形（「休む」「寝る」）＋「に限る」＝……最好了，表示说话人认为这是最佳做法，语气是强烈推荐。",
+      "en": "Clue: 「疲れがたまったときは」 sets the situation, and 「何も考えずにゆっくり休む」 is what the speaker recommends; the blank ends the sentence.\nRule: Dictionary-form verb (「休む」, 「寝る」) ＋ 「に限る」 = nothing beats…, the speaker's strong recommendation of the best thing to do."
+    },
+    "wrong": [
+      {
+        "zh": "「までもない」是“用不着……”，与“累了就该休息”的建议相反。",
+        "en": "「までもない」 means 'there's no need to', the opposite of the advice."
+      },
+      null,
+      {
+        "zh": "「わけがない」是“不可能……”，与提建议的语境不符。",
+        "en": "「わけがない」 means 'there's no way that', not advice."
+      },
+      {
+        "zh": "「ものか」是“才不……呢”，表示强烈否定，与建议相反。",
+        "en": "「ものか」 is a strong 'I'll never…', the opposite of advice."
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#3"
+    ],
+    "difficulty": 2,
+    "stem": "体調が悪いときは、無理をしない（　）。",
+    "options": [
+      "わけにはいかない",
+      "ことはない",
+      "どころではない",
+      "に限る"
+    ],
+    "answer": 3,
+    "full": "体調が悪いときは、無理をしないに限る。",
+    "tr": {
+      "zh": "身体不舒服的时候，还是别勉强最好。",
+      "en": "When you're not feeling well, it's best not to push yourself."
+    },
+    "why": {
+      "zh": "线索：「体調が悪いときは」＋「無理をしない」，是在给身体不舒服的人出主意。\n规则：「に限る」除了接辞书形，也可以接ない形（「しない」「行かない」）：「無理をしないに限る」＝还是别勉强最好。\n容易错：以为「に限る」前面不能接否定，于是改选另外两个带「しない」的选项。",
+      "en": "Clue: 「体調が悪いときは」 ＋ 「無理をしない」: the sentence is advice for someone feeling unwell.\nRule: Besides the dictionary form, 「に限る」 also follows the ない-form (「しない」, 「行かない」): 「無理をしないに限る」 = it's best not to push yourself.\nTrap: Assuming a negative can't come before 「に限る」 and switching to one of the other two options with 「しない」."
+    },
+    "wrong": [
+      {
+        "zh": "「しないわけにはいかない」是“不得不做”，“不得不不勉强”说不通。",
+        "en": "「しないわけにはいかない」 means 'can't not do'; 'can't not avoid overdoing it' makes no sense."
+      },
+      {
+        "zh": "「しないことはない」是“并非不……”，与“身体不好时最好别勉强”的建议不符。",
+        "en": "「しないことはない」 means 'it's not that one doesn't'; it isn't advice."
+      },
+      {
+        "zh": "「どころではない」是“哪有心思……”，接“不勉强”说不通。",
+        "en": "「どころではない」 means 'no time for'; it doesn't fit 'not overdoing it'."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l61-009",
+    "type": "narabe",
+    "refs": [
+      "lesson61#3"
+    ],
+    "difficulty": 2,
+    "stem": "ストレスが [_] [★] [_] [_]。",
+    "options": [
+      "体を動かす",
+      "に限る",
+      "外に出て",
+      "たまったら"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "full": "ストレスがたまったら外に出て体を動かすに限る。",
+    "tr": {
+      "zh": "压力积累了的话，到外面去活动活动身体最好了。",
+      "en": "When stress builds up, nothing beats getting outside and moving your body."
+    },
+    "why": {
+      "zh": "线索：「に限る」放句尾，前面是推荐的做法；「たまったら」是条件“压力积累了的话”。\n怎么排：「に限る」前面要接辞书形（或ない形），四块里只有「体を動かす」合适，所以是「体を動かす＋に限る」；「外に出て」用て形连到下一个动作，放在「体を動かす」前；「たまったら」紧跟「ストレスが」。顺序：たまったら → 外に出て → 体を動かす → に限る，★ 是「外に出て」。\n容易错：把「に限る」接在「外に出て」后面。て形不能接「に限る」。",
+      "en": "Clue: 「に限る」 ends the sentence with the recommended action before it; 「たまったら」 is the condition \"when (stress) builds up\".\nOrder: 「に限る」 needs a dictionary form (or a ない-form), and 「体を動かす」 is the only one here, so 「体を動かす ＋ に限る」; the て-form 「外に出て」 links to the next action, so it goes before 「体を動かす」; 「たまったら」 follows 「ストレスが」: たまったら → 外に出て → 体を動かす → に限る. The ★ is 「外に出て」.\nTrap: Attaching 「に限る」 to 「外に出て」. A て-form can't take 「に限る」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l61-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#4"
+    ],
+    "difficulty": 1,
+    "stem": "彼女は人目（　）、駅のホームで大声で泣き出した。",
+    "options": [
+      "もかまわず",
+      "をものともせず",
+      "にかかわらず",
+      "を問わず"
+    ],
+    "answer": 0,
+    "full": "彼女は人目もかまわず、駅のホームで大声で泣き出した。",
+    "tr": {
+      "zh": "她不顾旁人的目光，在车站站台上放声大哭起来。",
+      "en": "Not caring who was watching, she burst into loud sobs on the station platform."
+    },
+    "why": {
+      "zh": "线索：「人目」（旁人的目光）是一般人会在意的东西，她却在站台上大哭，等于不管不顾。\n规则：「名词＋もかまわず」＝不顾本该在意的……就去做，常带惊讶或批评的语气。「人目もかまわず」是很常见的固定说法。",
+      "en": "Clue: 「人目」 (other people's eyes) is something people normally mind, yet she sobbed on the platform anyway.\nRule: 「noun ＋ もかまわず」 = doing something without caring about what one should mind, often with surprise or criticism. 「人目もかまわず」 is a very common set phrase."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「をものともせず」是“不畏（困难）”，褒扬克服困难的勇气，“旁人目光”不是要克服的困难。",
+        "en": "「をものともせず」 (undaunted by) praises courage against a hardship; onlookers aren't a hardship."
+      },
+      {
+        "zh": "「にかかわらず」接“有无、天气”等对立或变动的词，「人目にかかわらず」不成立。",
+        "en": "「にかかわらず」 follows contrasting or variable terms (有無, 天候 …); 「人目にかかわらず」 doesn't work."
+      },
+      {
+        "zh": "「を問わず」是“不论……”，接“男女、年龄”等范围，不接「人目」。",
+        "en": "「を問わず」 (regardless of) follows ranges like age or gender, not 「人目」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#4"
+    ],
+    "difficulty": 2,
+    "stem": "服が汚れる（　）、子どもたちは泥だらけになって遊んでいる。",
+    "options": [
+      "もかまわず",
+      "をものともせず",
+      "のもかまわず",
+      "にもかまわず"
+    ],
+    "answer": 2,
+    "full": "服が汚れるのもかまわず、子どもたちは泥だらけになって遊んでいる。",
+    "tr": {
+      "zh": "孩子们不在乎衣服会弄脏，玩得满身是泥。",
+      "en": "Not caring that their clothes are getting dirty, the children are playing and getting covered in mud."
+    },
+    "why": {
+      "zh": "线索：空格前是动词「汚れる」，不是名词；后面孩子们照样满身泥地玩，是不在乎衣服脏。\n规则：「もかまわず」直接接名词；接动词时要先加「の」变成名词：动词辞书形（「汚れる」「濡れる」）＋「のもかまわず」。",
+      "en": "Clue: The word before the blank is the verb 「汚れる」, not a noun; the children play in the mud regardless, not caring about dirty clothes.\nRule: 「もかまわず」 attaches straight to a noun; after a verb, add 「の」 first to turn it into one: dictionary-form verb (「汚れる」, 「濡れる」) ＋ 「のもかまわず」."
+    },
+    "wrong": [
+      {
+        "zh": "「もかまわず」不能直接接动词辞书形，要加「の」。",
+        "en": "「もかまわず」 can't attach directly to a dictionary-form verb; it needs 「の」."
+      },
+      {
+        "zh": "「をものともせず」只接名词，而且表示“不畏困难”，衣服脏不是困难。",
+        "en": "「をものともせず」 only follows nouns and means braving a hardship; dirty clothes aren't one."
+      },
+      null,
+      {
+        "zh": "没有「にもかまわず」这种说法，正确形式是「（の）もかまわず」。",
+        "en": "「にもかまわず」 isn't a form; it's 「（の）もかまわず」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-012",
+    "type": "narabe",
+    "refs": [
+      "lesson61#4"
+    ],
+    "difficulty": 2,
+    "stem": "隣の住人は、[_] [_] [★] [_] 音楽を流している。",
+    "options": [
+      "大音量で",
+      "のもかまわず",
+      "深夜",
+      "だという"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "隣の住人は、深夜だというのもかまわず大音量で音楽を流している。",
+    "tr": {
+      "zh": "隔壁的住户不顾已是深夜，把音乐放得很大声。",
+      "en": "My neighbour is playing music at full volume, never mind that it's the middle of the night."
+    },
+    "why": {
+      "zh": "线索：「のもかまわず」以「の」开头，前面要接一个句子；「深夜」和「だという」能组成“已经是深夜”这个句子。\n怎么排：「深夜＋だという」组成句子，再接「のもかまわず」；「大音量で」修饰后面的「流している」，放在「音楽を」前。顺序：深夜 → だという → のもかまわず → 大音量で，★ 是「のもかまわず」。\n容易错：把「大音量で」放在「深夜」前。它说的是怎么放音乐，要靠近「流している」。",
+      "en": "Clue: 「のもかまわず」 starts with 「の」, so a clause must come before it; 「深夜」 and 「だという」 make the clause \"it's the middle of the night\".\nOrder: 「深夜 ＋ だという」 form the clause, then 「のもかまわず」; 「大音量で」 describes 「流している」, so it goes just before 「音楽を」: 深夜 → だという → のもかまわず → 大音量で. The ★ is 「のもかまわず」.\nTrap: Putting 「大音量で」 before 「深夜」. It says how the music is played, so it belongs next to 「流している」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l61-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#5"
+    ],
+    "difficulty": 2,
+    "stem": "救助隊は激しい暴風雨（　）、被災地へ向かった。",
+    "options": [
+      "をめぐって",
+      "を通じて",
+      "をもとに",
+      "をものともせず"
+    ],
+    "answer": 3,
+    "full": "救助隊は激しい暴風雨をものともせず、被災地へ向かった。",
+    "tr": {
+      "zh": "救援队不畏猛烈的暴风雨，奔赴灾区。",
+      "en": "Undaunted by the fierce storm, the rescue team headed for the disaster area."
+    },
+    "why": {
+      "zh": "线索：「激しい暴風雨」是困难，救援队照样「被災地へ向かった」，是顶着困难出发。\n规则：「名词＋をものともせず」＝不畏……、不把……当回事，书面语，带褒义，夸人有勇气。",
+      "en": "Clue: 「激しい暴風雨」 is a hardship, and the team 「被災地へ向かった」 regardless: they set out in the teeth of it.\nRule: 「noun ＋ をものともせず」 = undaunted by…, treating it as nothing; written, positive, praising courage."
+    },
+    "wrong": [
+      {
+        "zh": "「をめぐって」是“围绕……（争论）”，“围绕暴风雨奔赴灾区”说不通。",
+        "en": "「をめぐって」 (concerning, around a dispute) makes no sense with heading out."
+      },
+      {
+        "zh": "「を通じて」是“通过……／在整个期间”，“通过暴风雨奔赴灾区”说不通。",
+        "en": "「を通じて」 (through, via) makes no sense with a storm here."
+      },
+      {
+        "zh": "「をもとに」是“以……为基础”，暴风雨不是行动的依据。",
+        "en": "「をもとに」 (based on) — the storm isn't a basis for anything."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l61-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#5"
+    ],
+    "difficulty": 2,
+    "stem": "選手たちは厳しい暑さをものとも（　）、最後まで全力で戦った。",
+    "options": [
+      "されず",
+      "させず",
+      "せず",
+      "すれば"
+    ],
+    "answer": 2,
+    "full": "選手たちは厳しい暑さをものともせず、最後まで全力で戦った。",
+    "tr": {
+      "zh": "选手们不畏酷暑，拼尽全力战斗到了最后。",
+      "en": "Undaunted by the fierce heat, the athletes fought with everything they had to the very end."
+    },
+    "why": {
+      "zh": "线索：「厳しい暑さをものとも」后面接「最後まで全力で戦った」，是不畏酷暑的固定句型。\n规则：这个句型的形式固定为「をものともせず」，「せず」就是「しないで」的书面说法，不用被动或使役。",
+      "en": "Clue: 「厳しい暑さをものとも」 followed by 「最後まで全力で戦った」 is the set pattern for braving a hardship.\nRule: The pattern is fixed as 「をものともせず」; 「せず」 is the written form of 「しないで」, with no passive or causative."
+    },
+    "wrong": [
+      {
+        "zh": "「されず」是被动的否定，「ものともされず」不是这个句型的形式。",
+        "en": "「されず」 is a negative passive; 「ものともされず」 isn't this pattern."
+      },
+      {
+        "zh": "「させず」是使役的否定，「ものともさせず」不是这个句型的形式。",
+        "en": "「させず」 is a negative causative; 「ものともさせず」 isn't this pattern."
+      },
+      null,
+      {
+        "zh": "「すれば」是假定，「ものともすれば」不成立，也接不上后面的“战斗到最后”。",
+        "en": "「すれば」 is conditional; 「ものともすれば」 isn't a form and doesn't fit the rest."
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-015",
+    "type": "narabe",
+    "refs": [
+      "lesson61#5"
+    ],
+    "difficulty": 2,
+    "stem": "彼女は [★] [_] [_] [_]、世界記録を打ち立てた。",
+    "options": [
+      "ものともせず",
+      "壁",
+      "年齢の",
+      "を"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "彼女は年齢の壁をものともせず、世界記録を打ち立てた。",
+    "tr": {
+      "zh": "她不畏年龄的壁垒，创造了世界纪录。",
+      "en": "Undaunted by the barrier of age, she set a world record."
+    },
+    "why": {
+      "zh": "线索：有「を」和「ものともせず」，后面是「世界記録を打ち立てた」，说的是不畏某个障碍。\n怎么排：「を＋ものともせず」连在一起，前面放名词；「年齢の」修饰「壁」，组成「年齢の壁」。顺序：年齢の → 壁 → を → ものともせず，★ 是「年齢の」。\n容易错：★ 在第一格，就把主要名词「壁」放进去。「年齢の」是修饰语，要在「壁」前面。",
+      "en": "Clue: 「を」 and 「ものともせず」, followed by 「世界記録を打ち立てた」, describe braving some obstacle.\nOrder: 「を ＋ ものともせず」 go together with a noun in front; 「年齢の」 describes 「壁」, making 「年齢の壁」: 年齢の → 壁 → を → ものともせず. The ★ is 「年齢の」.\nTrap: Putting the main noun 「壁」 in the first slot because the ★ is there. 「年齢の」 is the modifier and must come before 「壁」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l61-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#1"
+    ],
+    "difficulty": 2,
+    "stem": "社長の発言はメディアで批判されているが、あれは会議で出た一つの案を（　）、会社としての正式な決定ではない。",
+    "options": [
+      "紹介するのみならず",
+      "紹介したばかりか",
+      "紹介したに過ぎず",
+      "紹介するに限らず"
+    ],
+    "answer": 2,
+    "full": "社長の発言はメディアで批判されているが、あれは会議で出た一つの案を紹介したに過ぎず、会社としての正式な決定ではない。",
+    "tr": {
+      "zh": "社长的发言受到媒体批评，但那只不过是介绍了会上提出的一个方案，并不是公司的正式决定。",
+      "en": "The president's remark is being criticised in the media, but he was merely presenting one idea raised at a meeting; it is not the company's official decision."
+    },
+    "why": {
+      "zh": "线索：后面是「正式な決定ではない」，前面有「一つの案」，是在把事情往小里说。\n规则：「普通形＋に過ぎない」＝只不过是……；句中停顿时用「に過ぎず」。",
+      "en": "Clue: What follows is 「正式な決定ではない」, and 「一つの案」 comes before: the speaker is playing the matter down.\nRule: plain form ＋ 「に過ぎない」 = merely, nothing more than; mid-sentence it becomes 「に過ぎず」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜のみならず」是“不仅……”，后面要追加别的内容，接不上「正式な決定ではない」。",
+        "en": "「〜のみならず」 (not only) needs an addition after it, not 「正式な決定ではない」."
+      },
+      {
+        "zh": "「〜ばかりか」是“岂止……甚至……”，后面是更进一步的事，和否定的后半句不合。",
+        "en": "「〜ばかりか」 (not just… but even) leads to something further, which the negative second half is not."
+      },
+      null,
+      {
+        "zh": "「〜に限らず」是“不限于……”，前面接名词，意思也是追加，不合这里。",
+        "en": "「〜に限らず」 (not limited to) follows a noun and also adds something, which doesn't fit."
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「最近、仕事の疲れがなかなか取れないんです。」\nB「そういうときは、無理をしないで早く家に帰って（　）よ。」",
+    "options": [
+      "ゆっくり休むに過ぎません",
+      "ゆっくり休むに限ります",
+      "ゆっくり休むとは限りません",
+      "ゆっくり休むわけがありません"
+    ],
+    "answer": 1,
+    "full": "A「最近、仕事の疲れがなかなか取れないんです。」\nB「そういうときは、無理をしないで早く家に帰ってゆっくり休むに限りますよ。」",
+    "tr": {
+      "zh": "A：“最近工作的疲劳老是消不掉。”\nB：“这种时候，别勉强，早点回家好好休息最好了。”",
+      "en": "A: \"Lately I just can't shake off the tiredness from work.\"\nB: \"At times like that, nothing beats not pushing yourself, going home early and getting a good rest.\""
+    },
+    "why": {
+      "zh": "线索：B 用「そういうときは」开头，是在针对对方的烦恼提出自己认为最好的办法。\n规则：「辞书形（休む）＋に限る」＝……最好，是说话人的主观推荐，常用「〜ときは〜に限る」。",
+      "en": "Clue: B starts with 「そういうときは」, offering what he thinks is the best remedy for A's trouble.\nRule: dictionary form (「休む」) ＋ 「に限る」 = …is the best thing, a personal recommendation, often as 「〜ときは〜に限る」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜に過ぎない」是“只不过……”，把事情说小，不能用来给建议。",
+        "en": "「〜に過ぎない」 (merely) plays something down; it can't give advice."
+      },
+      null,
+      {
+        "zh": "「〜とは限らない」是“不一定……”，“早点回家不一定好好休息”作为建议说不通。",
+        "en": "「〜とは限らない」 means \"not necessarily\"; that makes no sense as advice."
+      },
+      {
+        "zh": "「〜わけがない」是“不可能……”，是强烈的否定判断，不是建议。",
+        "en": "「〜わけがない」 (no way that…) is a strong denial, not advice."
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-018",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#1"
+    ],
+    "difficulty": 2,
+    "stem": "どんなに優れたアイデアも、形にしなければただの思いつき（　）。",
+    "options": [
+      "に限る",
+      "でしかない",
+      "に越したことはない",
+      "どころではない"
+    ],
+    "answer": 1,
+    "full": "どんなに優れたアイデアも、形にしなければただの思いつきでしかない。",
+    "tr": {
+      "zh": "再好的点子，不把它变成现实，也只不过是一时的念头而已。",
+      "en": "However good an idea is, unless you turn it into something real, it's nothing but a passing thought."
+    },
+    "why": {
+      "zh": "线索：「ただの思いつき」（只是一时的念头）和「形にしなければ」都在贬低这个点子的价值。\n规则：名词＋「でしかない」＝只不过是……，和「に過ぎない」意思相近，语气更重，常带否定、批评。\n辨析：「に限る」＝……最好；「でしかない」＝只不过是……，方向正好相反。",
+      "en": "Clue: 「ただの思いつき」 (a mere passing thought) and 「形にしなければ」 both play down the idea's worth.\nRule: noun ＋ 「でしかない」 = nothing but…, close to 「に過ぎない」 but heavier, often critical.\nContrast: 「に限る」 = … is best; 「でしかない」 = nothing but…, the opposite direction."
+    },
+    "wrong": [
+      {
+        "zh": "「に限る」是“……最好”，推荐某事，和「ただの」贬低的语气矛盾。",
+        "en": "「に限る」 (… is best) recommends something, clashing with the belittling 「ただの」."
+      },
+      null,
+      {
+        "zh": "「に越したことはない」是“最好……”，“最好是一时的念头”说不通。",
+        "en": "「に越したことはない」 (it's best to…) makes no sense with \"a passing thought.\""
+      },
+      {
+        "zh": "「どころではない」是“哪有心思……”，前面要接活动，不接“念头”这种评价。",
+        "en": "「どころではない」 (in no position to…) follows an activity, not a judgment like \"a passing thought.\""
+      }
+    ]
+  },
+  {
+    "id": "n2-l61-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#1"
+    ],
+    "difficulty": 2,
+    "stem": "社長は「今回の値下げは一時的な対策（　）。根本的な解決にはならない」と話した。",
+    "options": [
+      "ではいられない",
+      "でならない",
+      "でしかない",
+      "でたまらない"
+    ],
+    "answer": 2,
+    "full": "社長は「今回の値下げは一時的な対策でしかない。根本的な解決にはならない」と話した。",
+    "tr": {
+      "zh": "社长说：“这次降价只不过是权宜之计，解决不了根本问题。”",
+      "en": "The president said, \"This price cut is no more than a stopgap. It won't solve the underlying problem.\""
+    },
+    "why": {
+      "zh": "线索：后一句「根本的な解決にはならない」说明这个对策不够，前一句是在把它的作用往小里说。\n规则：名词＋「でしかない」＝只不过是……，表示仅此而已、没有更多价值。\n辨析：「でならない」「でたまらない」接在な形容词后表示感情强烈（「残念でならない」），不接「対策」这类名词。",
+      "en": "Clue: The next sentence, 「根本的な解決にはならない」, says the measure falls short, so the first sentence is downplaying it.\nRule: noun ＋ 「でしかない」 = nothing more than…, just that and no more.\nContrast: 「でならない」「でたまらない」 follow na-adjectives to show a strong feeling (「残念でならない」), not nouns like 「対策」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜てはいられない」是“不能再……下去”，接动词て形，“对策ではいられない”不成立。",
+        "en": "「〜てはいられない」 (can't keep…) follows a verb's te-form; 「対策ではいられない」 doesn't work."
+      },
+      {
+        "zh": "「でならない」表示感情强烈（「残念でならない」），前面要接感情词，不接「対策」。",
+        "en": "「でならない」 shows a strong feeling (「残念でならない」) and needs a feeling word, not 「対策」."
+      },
+      null,
+      {
+        "zh": "「でたまらない」同样表示感情、感觉强烈，“对策得受不了”说不通。",
+        "en": "「でたまらない」 also shows an intense feeling; it can't follow 「対策」."
+      }
+    ]
+  }
+]

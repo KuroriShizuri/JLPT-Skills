@@ -1,0 +1,748 @@
+[
+  {
+    "id": "n2-l68-001",
+    "rev": 2,
+    "type": "bunpou",
+    "refs": [
+      "lesson68#1"
+    ],
+    "difficulty": 1,
+    "stem": "来週、10年ぶりに故郷の友人に会う。今から楽しみ（　）。",
+    "options": [
+      "にすぎない",
+      "でしかたがない",
+      "どころではない",
+      "にかぎる"
+    ],
+    "answer": 1,
+    "full": "来週、10年ぶりに故郷の友人に会う。今から楽しみでしかたがない。",
+    "tr": {
+      "zh": "下周要见到十年没见的老家朋友，现在就期待得不得了。",
+      "en": "Next week I'm meeting a friend from home for the first time in ten years — I can hardly wait."
+    },
+    "why": {
+      "zh": "线索：「10年ぶりに」见老朋友，「今から楽しみ」，期待的心情很强烈。\n规则：「〜てしかたがない」＝某种感情强到控制不住，……得不得了；名词和な形容词用「で」接（「楽しみでしかたがない」），い形容词用「くて」（「懐かしくてしかたがない」）。",
+      "en": "Clue: Meeting a friend 「10年ぶりに」 and 「今から楽しみ」: the anticipation is very strong.\nRule: 「〜てしかたがない」 = a feeling so strong you can't hold it back. Nouns and na-adjectives join with 「で」 (「楽しみでしかたがない」), i-adjectives with 「くて」 (「懐かしくてしかたがない」)."
+    },
+    "wrong": [
+      {
+        "zh": "「にすぎない」是“只不过是……”，带有轻视语气，和十年后见老朋友的兴奋不符。",
+        "en": "「にすぎない」 means 'merely'; it belittles, not fitting the excitement of meeting old friends."
+      },
+      null,
+      {
+        "zh": "「どころではない」是“哪有心思……”，和期待的心情相反。",
+        "en": "「どころではない」 means 'in no mood for', the opposite of looking forward."
+      },
+      {
+        "zh": "「にかぎる」是“……最好”，接「楽しみ」说不通。",
+        "en": "「にかぎる」 means '… is best'; it doesn't follow 「楽しみ」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#1",
+      "lesson68#2"
+    ],
+    "difficulty": 2,
+    "stem": "試験の結果が気になって（　）。何度もメールを確認してしまう。",
+    "options": [
+      "はいられない",
+      "もかまわない",
+      "はいけない",
+      "しかたがない"
+    ],
+    "answer": 3,
+    "full": "試験の結果が気になってしかたがない。何度もメールを確認してしまう。",
+    "tr": {
+      "zh": "考试结果让我担心得不行，忍不住一遍遍查邮件。",
+      "en": "I can't stop worrying about the exam results — I keep checking my email."
+    },
+    "why": {
+      "zh": "线索：后一句「何度もメールを確認してしまう」，「〜てしまう」说明忍不住，担心的心情控制不住。\n规则：「动词て形＋しかたがない」＝……得不得了，表示感情或感觉强烈到控制不住（「気になってしかたがない」）。",
+      "en": "Clue: The next sentence, 「何度もメールを確認してしまう」, uses 「〜てしまう」: the speaker can't help it, so the worry is out of control.\nRule: 「verb te-form ＋ しかたがない」 = unbearably…; a feeling or sensation too strong to control (「気になってしかたがない」)."
+    },
+    "wrong": [
+      {
+        "zh": "「気になってはいられない」是“不能再担心下去了”，和后面忍不住查邮件矛盾。",
+        "en": "「気になってはいられない」 means \"I can't keep worrying\", which contradicts compulsively checking email."
+      },
+      {
+        "zh": "「気になってもかまわない」是“担心也没关系”，是许可，接不上后面忍不住反复查邮件。",
+        "en": "「気になってもかまわない」 (\"it's fine to worry\") gives permission; it doesn't lead into checking email again and again."
+      },
+      {
+        "zh": "「てはいけない」是禁止，“结果不可以在意”和后面“忍不住反复看邮件”接不上。",
+        "en": "「てはいけない」 is a prohibition; it doesn't lead to 'I keep checking my email'."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l68-003",
+    "type": "narabe",
+    "refs": [
+      "lesson68#1"
+    ],
+    "difficulty": 2,
+    "stem": "一人暮らしを始めてから、 [_] [_] [★] [_] 。",
+    "options": [
+      "しかたがない",
+      "母の",
+      "懐かしくて",
+      "料理が"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "一人暮らしを始めてから、 母の 料理が 懐かしくて しかたがない 。",
+    "tr": {
+      "zh": "自从开始一个人生活，就特别怀念妈妈做的菜。",
+      "en": "Since I started living alone, I miss my mother's cooking terribly."
+    },
+    "why": {
+      "zh": "线索：「しかたがない」前面要接て形，选项中「懐かしくて」是い形容词的て形，组成「懐かしくてしかたがない」。\n怎么排：「懐かしくて＋しかたがない」放在句尾；怀念的对象「料理が」放在它前面，「母の」修饰「料理」。顺序：母の → 料理が → 懐かしくて → しかたがない，★ 是「懐かしくて」。\n容易错：不知道「料理が」放哪。感情句里「〜が」表示感情的对象：「料理が懐かしい」＝怀念那些菜，所以「料理が」紧挨在「懐かしくて」前面。",
+      "en": "Clue: 「しかたがない」 needs a te-form before it, and 「懐かしくて」 is the te-form of an i-adjective: 「懐かしくてしかたがない」.\nOrder: 「懐かしくて ＋ しかたがない」 goes at the end; what is missed, 「料理が」, comes right before it, with 「母の」 modifying 「料理」: 母の → 料理が → 懐かしくて → しかたがない. The ★ is 「懐かしくて」.\nTrap: Not knowing where 「料理が」 goes. With feeling words, 「〜が」 marks what the feeling is about (「料理が懐かしい」 = to miss the cooking), so it sits just before 「懐かしくて」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l68-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#2"
+    ],
+    "difficulty": 1,
+    "stem": "締め切りまであと二日しかない。のんびり（　）。",
+    "options": [
+      "してしょうがない",
+      "してはいられない",
+      "しているところだ",
+      "したものだ"
+    ],
+    "answer": 1,
+    "full": "締め切りまであと二日しかない。のんびりしてはいられない。",
+    "tr": {
+      "zh": "离截止只剩两天了，不能再悠闲下去了。",
+      "en": "There are only two days left until the deadline. I can't just take it easy."
+    },
+    "why": {
+      "zh": "线索：「あと二日しかない」，时间紧迫，不能再保持「のんびり」的状态。\n规则：「动词て形＋はいられない」＝因为情况紧迫，不能再维持现在的状态，得做点什么。",
+      "en": "Clue: 「あと二日しかない」: time is short, so the 「のんびり」 state can't go on.\nRule: 「verb te-form ＋ はいられない」 = the situation is too pressing to keep things as they are; something has to be done."
+    },
+    "wrong": [
+      {
+        "zh": "「のんびりしてしょうがない」是“悠闲得不得了”，和截止紧迫的语境矛盾。",
+        "en": "「のんびりしてしょうがない」 (\"so relaxed I can't help it\") contradicts the looming deadline."
+      },
+      null,
+      {
+        "zh": "「しているところだ」是“正在……”，离截止只剩两天，不会说“正在悠闲”。",
+        "en": "「しているところだ」 means 'I'm in the middle of'; with two days left, relaxing isn't the point."
+      },
+      {
+        "zh": "「したものだ」是回忆过去的习惯，和眼前的截止日期不符。",
+        "en": "「したものだ」 recalls past habits; it doesn't fit a deadline two days away."
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#2"
+    ],
+    "difficulty": 2,
+    "stem": "隣の家から煙が出ているのに気づいて、黙って見て（　）、すぐに119番に電話した。",
+    "options": [
+      "ばかりいて",
+      "はいられず",
+      "からでないと",
+      "いるうちに"
+    ],
+    "answer": 1,
+    "full": "隣の家から煙が出ているのに気づいて、黙って見てはいられず、すぐに119番に電話した。",
+    "tr": {
+      "zh": "发现邻居家冒烟，没法光在一旁看着，马上打了119。",
+      "en": "Noticing smoke coming from next door, I couldn't just stand and watch, and called 119 right away."
+    },
+    "why": {
+      "zh": "线索：后面是「すぐに119番に電話した」，看到冒烟不能干看着，立刻行动了。\n规则：「てはいられない」＝不能再维持现状，必须做点什么；句子中途停顿、后面还要接下去时，用连接形「てはいられず」（「ず」＝书面的「ないで／なくて」）。",
+      "en": "Clue: 「すぐに119番に電話した」 follows: seeing the smoke, the speaker couldn't just watch and acted at once.\nRule: 「てはいられない」 = can't keep things as they are, must act. When the sentence pauses and carries on, it takes the linking form 「てはいられず」 (「ず」 is the written form of 「ないで／なくて」)."
+    },
+    "wrong": [
+      {
+        "zh": "「見てばかりいて」是“光看着”，和后面“马上打119”矛盾。",
+        "en": "「見てばかりいて」 means 'just kept watching', contradicting 'called 119 at once'."
+      },
+      null,
+      {
+        "zh": "「見てからでないと、すぐに電話した」前后矛盾，「てからでないと」后面要接否定。",
+        "en": "「てからでないと」 needs a negative clause after it, not 「すぐに電話した」."
+      },
+      {
+        "zh": "「見ているうちに」是“看着看着”，表示一段时间，和「すぐに」矛盾。",
+        "en": "「見ているうちに」 means 'while watching for a while', which clashes with 「すぐに」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-006",
+    "type": "narabe",
+    "refs": [
+      "lesson68#2"
+    ],
+    "difficulty": 2,
+    "stem": "後輩があんなに頑張っているのだから、 [_] [_] [★] [_] 。",
+    "options": [
+      "負けて",
+      "いられない",
+      "先輩の私も",
+      "は"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "後輩があんなに頑張っているのだから、 先輩の私も 負けて は いられない 。",
+    "tr": {
+      "zh": "后辈都那么努力，作为前辈的我也不能输。",
+      "en": "My junior is working that hard, so I can't afford to fall behind either, as the senior."
+    },
+    "why": {
+      "zh": "线索：「負けて」「は」「いられない」三块组成「てはいられない」（不能再……下去）。\n怎么排：「負けて＋は＋いられない」顺序固定，放在句尾；剩下的主语「先輩の私も」放在最前面，「も」呼应前半句的「後輩が」（后辈那么努力，我也……）。顺序：先輩の私も → 負けて → は → いられない，★ 是「は」。\n容易错：把「は」放到「負けて」前面。「は」夹在て形和「いられない」中间（口语里也可省掉「は」，但这里四块都要用上）。",
+      "en": "Clue: 「負けて」, 「は」 and 「いられない」 make 「てはいられない」 (can't go on …ing).\nOrder: 「負けて ＋ は ＋ いられない」 is a fixed sequence at the end; the remaining subject, 「先輩の私も」, goes first, its 「も」 answering 「後輩が」 in the first half: 先輩の私も → 負けて → は → いられない. The ★ is 「は」.\nTrap: Putting 「は」 before 「負けて」. 「は」 goes between the te-form and 「いられない」 (speech can drop it, but here all four pieces are used)."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l68-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#3"
+    ],
+    "difficulty": 1,
+    "stem": "この服が似合うかどうかは、実際に着て（　）わからない。",
+    "options": [
+      "みるまでもなく",
+      "みたうえで",
+      "みないことには",
+      "みてはじめて"
+    ],
+    "answer": 2,
+    "full": "この服が似合うかどうかは、実際に着てみないことにはわからない。",
+    "tr": {
+      "zh": "这件衣服合不合适，不实际穿一下是不知道的。",
+      "en": "You won't know whether these clothes suit you unless you actually try them on."
+    },
+    "why": {
+      "zh": "线索：句尾是否定「わからない」，前面「実際に着て」是必须先做的事。\n规则：动词ない形（「みない」「聞かない」）＋「ことには」＝不……的话就……不了，强调前面的事是必要前提，后面多为否定（「わからない」「できない」）。",
+      "en": "Clue: The sentence ends in the negative 「わからない」, and 「実際に着て」 is what has to be done first.\nRule: verb nai-form (「みない」「聞かない」) ＋ 「ことには」 = unless…, (you) can't…; it marks a necessary precondition and is usually followed by a negative (「わからない」「できない」)."
+    },
+    "wrong": [
+      {
+        "zh": "「みるまでもなく」是“不用……就知道”，后面应接“知道”，和「わからない」矛盾。",
+        "en": "「みるまでもなく」 means 'no need to try — it's obvious', which clashes with 「わからない」."
+      },
+      {
+        "zh": "「みたうえで」是“……之后再（做某事）”，后面要接下一步行动，不接「わからない」。",
+        "en": "「みたうえで」 means 'after trying, then (do)'; it leads to an action, not 「わからない」."
+      },
+      null,
+      {
+        "zh": "「てはじめて」是“……之后才（明白）”，后面要接肯定的「わかる」。",
+        "en": "「てはじめて」 means 'only after… (do you realise)'; it needs a positive 「わかる」."
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#3"
+    ],
+    "difficulty": 2,
+    "stem": "本人に直接話を聞かないことには、（　）。",
+    "options": [
+      "本当の理由がよくわかった",
+      "本当の理由はわからない",
+      "すぐに理由を聞いてみよう",
+      "本当の理由がわかるだろう"
+    ],
+    "answer": 1,
+    "full": "本人に直接話を聞かないことには、本当の理由はわからない。",
+    "tr": {
+      "zh": "不直接问本人的话，就不知道真正的理由。",
+      "en": "Unless you ask the person directly, you won't know the real reason."
+    },
+    "why": {
+      "zh": "线索：前半已经是「聞かないことには」，要选能和它呼应的后半句。\n规则：「ないことには」后面通常接否定或消极的结果（“就……不了”），如「わからない」「できない」；不接已经发生的事，也不接「〜よう」这类劝诱。",
+      "en": "Clue: The first half is already 「聞かないことには」; the task is to pick the second half that fits it.\nRule: 「ないことには」 is usually followed by a negative result (\"won't be able to…\"), such as 「わからない」「できない」, not by something that already happened or by an invitation like 「〜よう」."
+    },
+    "wrong": [
+      {
+        "zh": "“已经很明白了”是肯定的过去事实，和「ないことには」要求的否定后句不符。",
+        "en": "\"I understood well\" is a positive past fact; 「ないことには」 needs a negative outcome."
+      },
+      null,
+      {
+        "zh": "“不问的话，马上去问吧”前后意思矛盾，「ないことには」后面也不能接意志、劝诱。",
+        "en": "\"Unless we ask, let's ask right away\" is contradictory, and 「ないことには」 isn't followed by a suggestion."
+      },
+      {
+        "zh": "「ないことには」后面要接否定的结果（“就……不了”），“会明白吧”是肯定。",
+        "en": "「ないことには」 must be followed by a negative result; 'we'll understand' is positive."
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-009",
+    "type": "narabe",
+    "refs": [
+      "lesson68#3"
+    ],
+    "difficulty": 2,
+    "stem": "この計画は、 [_] [★] [_] [_] 。",
+    "options": [
+      "ことには",
+      "予算が",
+      "進められない",
+      "決まらない"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "この計画は、 予算が 決まらない ことには 進められない 。",
+    "tr": {
+      "zh": "这个计划，预算不定下来就没法推进。",
+      "en": "This plan can't move forward until the budget is decided."
+    },
+    "why": {
+      "zh": "线索：「ことには」前面要接ない形，选项中「決まらない」正好是ない形，组成「〜ないことには」。\n怎么排：「決まらない＋ことには」先连好，它的主语「予算が」放在前面；「ないことには」后面接否定结果「進められない」，放句尾。顺序：予算が → 決まらない → ことには → 進められない，★ 是「決まらない」。\n容易错：两个否定「決まらない」「進められない」放反。前提（预算定不下来）接「ことには」，结果（没法推进）放最后。",
+      "en": "Clue: 「ことには」 needs a nai-form before it, and 「決まらない」 is one, giving 「〜ないことには」.\nOrder: Join 「決まらない ＋ ことには」 first, with its subject 「予算が」 before it; 「ないことには」 is followed by the negative result 「進められない」 at the end: 予算が → 決まらない → ことには → 進められない. The ★ is 「決まらない」.\nTrap: Swapping the two negatives 「決まらない」 and 「進められない」. The precondition (the budget not being set) takes 「ことには」; the result (can't proceed) comes last."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l68-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#4"
+    ],
+    "difficulty": 1,
+    "stem": "この部屋には、受付で手続きを済ませて（　）入れません。",
+    "options": [
+      "からこそ",
+      "からも",
+      "からなら",
+      "からでないと"
+    ],
+    "answer": 3,
+    "full": "この部屋には、受付で手続きを済ませてからでないと入れません。",
+    "tr": {
+      "zh": "不先在前台办完手续，就不能进这个房间。",
+      "en": "You can't enter this room until you've completed the procedure at reception."
+    },
+    "why": {
+      "zh": "线索：前面是て形「済ませて」，后面是否定「入れません」。\n规则：「动词て形＋からでないと」＝不先做完A，就不能B，强调先后顺序，后面接否定（「入れません」「できない」）。",
+      "en": "Clue: The te-form 「済ませて」 comes before the blank and the negative 「入れません」 after it.\nRule: 「verb te-form ＋ からでないと」 = B can't happen until A is done; it stresses the order, and a negative follows (「入れません」「できない」)."
+    },
+    "wrong": [
+      {
+        "zh": "「てからこそ」是“正因为……之后才”，后面不接“不能进”。",
+        "en": "「てからこそ」 (\"precisely after ~\") doesn't lead to \"can't enter\"."
+      },
+      {
+        "zh": "「てからも」是“……之后也”，“办完手续之后也不能进”和规定的意思不符。",
+        "en": "「てからも」 means 'even after'; 'can't enter even after checking in' isn't the rule."
+      },
+      {
+        "zh": "「てからなら」是“……之后的话就（可以）”，后面要接肯定「入れます」，这里是「入れません」。",
+        "en": "「てからなら」 means 'after that, it's fine' and needs 「入れます」; the sentence ends 「入れません」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l68-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#4"
+    ],
+    "difficulty": 2,
+    "stem": "店長の許可を（　）、新しい商品の値段を決めることはできない。",
+    "options": [
+      "得たあげく",
+      "得た上で",
+      "得てからでないと",
+      "得ようものなら"
+    ],
+    "answer": 2,
+    "full": "店長の許可を得てからでないと、新しい商品の値段を決めることはできない。",
+    "tr": {
+      "zh": "不先得到店长的许可，就不能决定新商品的价格。",
+      "en": "You can't set the price of a new product until you've got the manager's approval."
+    },
+    "why": {
+      "zh": "线索：后半是否定「決めることはできない」，许可要在决定之前拿到。\n规则：「てからでないと〜ない」＝A必须先完成，否则B不行，强调时间先后。",
+      "en": "Clue: The second half is the negative 「決めることはできない」: approval has to come before the decision.\nRule: 「てからでないと〜ない」 = A has to be done first, otherwise B is not possible; it stresses the order in time."
+    },
+    "wrong": [
+      {
+        "zh": "「あげく」表示折腾很久后的（多为不好的）结果，“得到许可”不是这样的过程。",
+        "en": "「あげく」 is a (usually bad) result after a long struggle; getting approval isn't that."
+      },
+      {
+        "zh": "「た上で」只是客观叙述“……之后再（做）”，不带“不先……就不行”的意思；“得到许可之后不能决定价格”意思反了。",
+        "en": "「た上で」 just states \"after …, (do)\" without the sense of \"not unless … first\"; \"after getting approval you can't set the price\" says the opposite."
+      },
+      null,
+      {
+        "zh": "「ようものなら」是“要是胆敢……就会有严重后果”，得到许可不是坏事。",
+        "en": "「ようものなら」 warns of bad consequences if one dares to do something; getting approval isn't that."
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-012",
+    "type": "narabe",
+    "refs": [
+      "lesson68#4"
+    ],
+    "difficulty": 2,
+    "stem": "この機械は、 [★] [_] [_] [_] 使えません。",
+    "options": [
+      "でないと",
+      "よく読んで",
+      "説明書を",
+      "から"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "この機械は、 説明書を よく読んで から でないと 使えません。",
+    "tr": {
+      "zh": "这台机器，不先仔细读说明书就不能用。",
+      "en": "You can't use this machine until you've read the manual carefully."
+    },
+    "why": {
+      "zh": "线索：「から」「でないと」加上て形，组成「てからでないと」，后面的「使えません」正是否定。\n怎么排：「よく読んで＋から＋でないと」顺序固定（て形 → から → でないと）；宾语「説明書を」放在「よく読んで」前面。顺序：説明書を → よく読んで → から → でないと，★ 是「説明書を」。\n容易错：把「でないと」放到「から」前面。「から」紧跟在て形后面组成「〜てから」，再接「でないと」。",
+      "en": "Clue: 「から」 and 「でないと」 plus a te-form make 「てからでないと」, and 「使えません」 after it is the negative it needs.\nOrder: 「よく読んで ＋ から ＋ でないと」 is fixed (te-form → から → でないと); the object 「説明書を」 goes before 「よく読んで」: 説明書を → よく読んで → から → でないと. The ★ is 「説明書を」.\nTrap: Putting 「でないと」 before 「から」. 「から」 attaches straight to the te-form as 「〜てから」, and 「でないと」 follows."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l68-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#2"
+    ],
+    "difficulty": 2,
+    "stem": "取引先から今日中に必ず返事がほしいと言われた以上、部長が来週出張から戻るのを（　）。",
+    "options": [
+      "のんびり待つに越したことはない",
+      "のんびり待ってはいられない",
+      "のんびり待たずにはいられない",
+      "のんびり待っても差し支えない"
+    ],
+    "answer": 1,
+    "full": "取引先から今日中に必ず返事がほしいと言われた以上、部長が来週出張から戻るのをのんびり待ってはいられない。",
+    "tr": {
+      "zh": "既然客户说今天之内一定要答复，就不能悠闲地等部长下周出差回来了。",
+      "en": "Since the client has said they must have an answer today, we can't just sit and wait for the manager to get back from the trip next week."
+    },
+    "why": {
+      "zh": "线索：前半「今日中に必ず返事がほしいと言われた以上」说明时间很紧，后面应该是“不能慢慢等”。\n规则：「动词て形＋はいられない」＝情况紧迫，不能再继续某种状态（「待ってはいられない」「のんびりしてはいられない」）。",
+      "en": "Clue: 「今日中に必ず返事がほしいと言われた以上」 says time is short, so what follows must mean \"we can't wait around\".\nRule: 「verb te-form ＋ はいられない」 = the situation is pressing, so one can't stay in that state (「待ってはいられない」「のんびりしてはいられない」)."
+    },
+    "wrong": [
+      {
+        "zh": "「に越したことはない」是“最好……”；对方要求今天答复，“最好悠闲地等”说不通。",
+        "en": "「に越したことはない」 means \"it's best to\"; with an answer due today, \"it's best to wait at leisure\" makes no sense."
+      },
+      null,
+      {
+        "zh": "「待たずにはいられない」是“忍不住要等”，和“今天之内必须答复”的紧迫情况不合。",
+        "en": "「待たずにはいられない」 means \"can't help waiting\", which doesn't fit the urgency of an answer due today."
+      },
+      {
+        "zh": "「ても差し支えない」是“……也没关系”；既然今天要答复，慢慢等就有关系了。",
+        "en": "「ても差し支えない」 means \"it's no problem to\"; with the answer due today, waiting around is a problem."
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「新しいシステムに何か問題はありそうですか。」\nB「実際に現場で（　）、どこに問題があるかは何とも言えませんね。」",
+    "options": [
+      "動かしてみるにしたがって",
+      "動かしてみたからには",
+      "動かしてみているうちに",
+      "動かしてみないことには"
+    ],
+    "answer": 3,
+    "full": "A「新しいシステムに何か問題はありそうですか。」\nB「実際に現場で動かしてみないことには、どこに問題があるかは何とも言えませんね。」",
+    "tr": {
+      "zh": "A“新系统看起来会有什么问题吗？” B“不在现场实际运行一下，哪里有问题还说不好。”",
+      "en": "A: \"Does the new system look like it has any problems?\" B: \"Until we actually run it on site, there's no telling where the problems are.\""
+    },
+    "why": {
+      "zh": "线索：句尾是否定的「何とも言えません」（还说不好），前面要的是“不……的话”这个条件。\n规则：「动词ない形＋ことには」＝不先做A，B就无法成立，后面一定接否定或消极的内容（「わからない」「何とも言えない」「始まらない」）。",
+      "en": "Clue: The sentence ends in the negative 「何とも言えません」 (can't say), so the blank must give the condition \"unless we …\".\nRule: 「verb nai-form ＋ ことには」 = without A first, B can't happen; a negative or unfavourable statement always follows (「わからない」「何とも言えない」「始まらない」)."
+    },
+    "wrong": [
+      {
+        "zh": "「にしたがって」是“随着……（逐渐变化）”，后面要接变化，不能接「何とも言えません」。",
+        "en": "「にしたがって」 means \"as … (things gradually change)\"; a change must follow, not 「何とも言えません」."
+      },
+      {
+        "zh": "「からには」是“既然……就（应该／要）”，后面接决心或义务；“既然运行过了就说不好”逻辑不通。",
+        "en": "「からには」 means \"now that …, (one must)\" and leads to resolve or duty; \"now that we've run it, we can't say\" is illogical."
+      },
+      {
+        "zh": "「うちに」是“在……的过程中（不知不觉变成）”，后面应是出现的变化，如「問題が見えてくる」。",
+        "en": "「うちに」 means \"while … (something comes about)\"; a change such as 「問題が見えてくる」 should follow."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l68-015",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#1"
+    ],
+    "difficulty": 2,
+    "stem": "昨日の面接でうまく答えられなかった質問のことが（　）。今朝から何度も思い出しては、ため息をついている。",
+    "options": [
+      "気になるわけではない",
+      "気になるというほどでもない",
+      "気になってしかたがない",
+      "気になるとは限らない"
+    ],
+    "answer": 2,
+    "full": "昨日の面接でうまく答えられなかった質問のことが気になってしかたがない。今朝から何度も思い出しては、ため息をついている。",
+    "tr": {
+      "zh": "昨天面试时没答好的那个问题，让我在意得不得了。从今天早上起一次次想起来，不停地叹气。",
+      "en": "I can't stop thinking about the question I answered badly in yesterday's interview. Since this morning I keep remembering it and sighing."
+    },
+    "why": {
+      "zh": "线索：后一句「何度も思い出しては、ため息をついている」说明这种心情压不住。\n规则：「て形＋しかたがない／しょうがない」＝某种感情或感觉强烈到自己控制不了（「気になってしかたがない」「眠くてしかたがない」）。前面多是表示感情、感觉的词。",
+      "en": "Clue: The next sentence, 「何度も思い出しては、ため息をついている」, shows a feeling the speaker can't shake off.\nRule: 「te-form ＋ しかたがない／しょうがない」 = a feeling or sensation so strong one can't control it (「気になってしかたがない」「眠くてしかたがない」). A word of feeling or sensation comes before it."
+    },
+    "wrong": [
+      {
+        "zh": "「わけではない」是“并不是……”；说“并不在意”，就和后面反复想起、叹气矛盾了。",
+        "en": "「わけではない」 means \"it's not that …\"; \"it's not that it bothers me\" contradicts the remembering and sighing that follow."
+      },
+      {
+        "zh": "「というほどでもない」是“还谈不上……”；谈不上在意的人不会一上午都在叹气。",
+        "en": "「というほどでもない」 means \"not really enough to call it …\"; someone it hardly bothers wouldn't be sighing all morning."
+      },
+      null,
+      {
+        "zh": "「とは限らない」是“不一定……”，是对一般情况的判断，不能用来说自己此刻的心情，也和后一句矛盾。",
+        "en": "「とは限らない」 means \"not necessarily\", a judgement about things in general; it can't describe one's own feeling right now, and it contradicts the next sentence."
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#5"
+    ],
+    "difficulty": 2,
+    "stem": "長年信頼してきた部下に裏切られたことは、どうしても受け入れ（　）。",
+    "options": [
+      "がちだ",
+      "がたい",
+      "ぎみだ",
+      "っぽい"
+    ],
+    "answer": 1,
+    "full": "長年信頼してきた部下に裏切られたことは、どうしても受け入れがたい。",
+    "tr": {
+      "zh": "被多年来一直信任的下属背叛，无论如何也难以接受。",
+      "en": "Being betrayed by a subordinate I had trusted for years is something I simply can't accept."
+    },
+    "why": {
+      "zh": "线索：「どうしても」后面要接“做不到”的意思；「受け入れる」是心理上接不接受的问题。\n规则：动词ます形＋「がたい」＝难以……，心理、感情上几乎做不到，多接「信じる・許す・受け入れる・理解する」。\n辨析：「がちだ」也接ます形，但意思是“容易（经常）……”，和「どうしても」不搭。",
+      "en": "Clue: 「どうしても」 calls for \"can't,\" and 「受け入れる」 is about accepting something emotionally.\nRule: masu-stem ＋ 「がたい」 = hard to…, almost impossible emotionally; typical with 「信じる・許す・受け入れる・理解する」.\nContrast: 「がちだ」 also takes a masu-stem but means \"tend to…,\" which doesn't go with 「どうしても」."
+    },
+    "wrong": [
+      {
+        "zh": "「がちだ」是“容易……、往往……”，表示倾向，“往往接受”和「どうしても」矛盾。",
+        "en": "「がちだ」 (tend to…) shows a tendency; it contradicts 「どうしても」."
+      },
+      null,
+      {
+        "zh": "「ぎみだ」是“有点……的倾向”（「風邪ぎみ」），不接「受け入れ」。",
+        "en": "「ぎみだ」 (a touch of…, as in 「風邪ぎみ」) doesn't attach to 「受け入れ」."
+      },
+      {
+        "zh": "「っぽい」是“像……、容易……”（「忘れっぽい」），“容易接受”和前文意思相反。",
+        "en": "「っぽい」 (-ish, prone to, as in 「忘れっぽい」) would mean the opposite of the context."
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#5"
+    ],
+    "difficulty": 2,
+    "stem": "子どもを危険な目にあわせるような大人の行為は、許し（　）ものだ。",
+    "options": [
+      "つつある",
+      "ぬいた",
+      "がたい",
+      "かけた"
+    ],
+    "answer": 2,
+    "full": "子どもを危険な目にあわせるような大人の行為は、許しがたいものだ。",
+    "tr": {
+      "zh": "让孩子遭遇危险的大人的行为，是不可原谅的。",
+      "en": "Adults who put children in danger are doing something unforgivable."
+    },
+    "why": {
+      "zh": "线索：「許し」是ます形，后面接名词「もの」；句子是在谴责大人的行为。\n规则：「ます形＋がたい」按い形容词变化，可以直接修饰名词：「許しがたいもの」＝难以原谅的事。\n辨析：「かけた」是“做到一半／差点……”，“差点原谅的事”和谴责的语气不合。",
+      "en": "Clue: 「許し」 is a masu-stem followed by the noun 「もの」; the sentence condemns adults' behavior.\nRule: 「masu-stem ＋ がたい」 conjugates like an i-adjective and can modify a noun directly: 「許しがたいもの」 = something unforgivable.\nContrast: 「かけた」 (half-done / almost) would mean \"something almost forgiven,\" which doesn't match the condemnation."
+    },
+    "wrong": [
+      {
+        "zh": "「つつある」是“正在逐渐……”，“正在逐渐原谅的事”和谴责的语气不合。",
+        "en": "「つつある」 (in the process of…) would mean \"something being forgiven,\" which clashes with the condemnation."
+      },
+      {
+        "zh": "「ぬいた」是“彻底做完”，“彻底原谅了的事”和句意相反。",
+        "en": "「ぬいた」 (did to the very end) would mean \"thoroughly forgiven,\" the opposite of the sentence."
+      },
+      null,
+      {
+        "zh": "「かけた」是“做到一半、差点”，不能表达“不可原谅”。",
+        "en": "「かけた」 (half-done, almost) can't express \"unforgivable.\""
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-018",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#6"
+    ],
+    "difficulty": 1,
+    "stem": "退職される部長に、部員一同、感謝の気持ち（　）花束を贈った。",
+    "options": [
+      "をめぐって",
+      "を込めて",
+      "を通じて",
+      "を問わず"
+    ],
+    "answer": 1,
+    "full": "退職される部長に、部員一同、感謝の気持ちを込めて花束を贈った。",
+    "tr": {
+      "zh": "全体部员满怀感激之情，向即将退休的部长献上了花束。",
+      "en": "The whole department gave the retiring department head a bouquet, with our heartfelt thanks."
+    },
+    "why": {
+      "zh": "线索：「感謝の気持ち」是一种心意，后面是送花这个行为。\n规则：表示感情的名词＋「を込めて」＝满怀……（地做），把心意放进行为里。\n辨析：「を通じて」是“通过……（手段、途径）”，前面要接媒介，「感謝の気持ち」不是手段。",
+      "en": "Clue: 「感謝の気持ち」 is a feeling, and giving flowers is the action that follows.\nRule: feeling noun ＋ 「を込めて」 = with…, putting the feeling into the action.\nContrast: 「を通じて」 (through…) needs a means or channel before it; 「感謝の気持ち」 isn't one."
+    },
+    "wrong": [
+      {
+        "zh": "「をめぐって」是“围绕……（争论）”，后面要接争议，送花不是。",
+        "en": "「をめぐって」 (over / surrounding) needs a dispute after it; giving flowers isn't one."
+      },
+      null,
+      {
+        "zh": "「を通じて」是“通过……”，前面接手段、媒介，感谢的心情不是手段。",
+        "en": "「を通じて」 (through) needs a means or medium; gratitude isn't one."
+      },
+      {
+        "zh": "「を問わず」是“不论……”，前面接有不同种类的词（年龄、性别），“不论感激之情”说不通。",
+        "en": "「を問わず」 (regardless of) needs something with variants, like age or sex; \"regardless of gratitude\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n2-l68-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson68#6"
+    ],
+    "difficulty": 2,
+    "stem": "祖母が心（　）編んでくれたセーターは、十年たった今でも大切に着ている。",
+    "options": [
+      "のもとで",
+      "に沿って",
+      "をもとに",
+      "を込めて"
+    ],
+    "answer": 3,
+    "full": "祖母が心を込めて編んでくれたセーターは、十年たった今でも大切に着ている。",
+    "tr": {
+      "zh": "奶奶用心为我织的毛衣，十年后的今天我还珍惜地穿着。",
+      "en": "I still wear the sweater my grandmother knitted for me with such care, ten years on."
+    },
+    "why": {
+      "zh": "线索：「心」后面接「編んでくれた」，是奶奶织毛衣时倾注的心意。\n规则：「心を込めて」＝用心地、诚心诚意地，是「名词＋を込めて」最常见的搭配。\n辨析：「をもとに」是“以……为素材、依据”，“以心为素材织”说不通。",
+      "en": "Clue: 「心」 is followed by 「編んでくれた」 — the care Grandma put into knitting it.\nRule: 「心を込めて」 = with care, wholeheartedly, the most common 「noun ＋ を込めて」 phrase.\nContrast: 「をもとに」 (based on, using as material) gives \"knitted based on her heart,\" which makes no sense."
+    },
+    "wrong": [
+      {
+        "zh": "「のもとで」是“在……之下（指导、条件）”，“在心之下织”说不通。",
+        "en": "「のもとで」 (under someone's guidance or conditions) gives \"knitted under her heart,\" which makes no sense."
+      },
+      {
+        "zh": "「に沿って」是“按照、沿着……”，前面接方针、道路，不接「心」。",
+        "en": "「に沿って」 (in line with, along) needs a plan or a road, not 「心」."
+      },
+      {
+        "zh": "「をもとに」是“以……为基础、素材”，「心」不是织毛衣的素材。",
+        "en": "「をもとに」 (based on) needs material or a source; 「心」 isn't what the sweater is made from."
+      },
+      null
+    ]
+  }
+]

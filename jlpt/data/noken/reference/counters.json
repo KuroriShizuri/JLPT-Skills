@@ -1,0 +1,450 @@
+{
+  "level": "n5",
+  "slug": "counters",
+  "title": {
+    "es": "Contadores",
+    "en": "Counters"
+  },
+  "description": {
+    "es": "Los sufijos de conteo del libro: cada tipo de cosa se cuenta con un contador distinto.",
+    "en": "The counter suffixes in the book: each kind of thing is counted with its own counter."
+  },
+  "order": 5,
+  "sections": [
+    {
+      "id": "table",
+      "title": {
+        "es": "Sufijos de conteo",
+        "en": "Counter suffixes"
+      },
+      "tables": [
+        {
+          "headers": [
+            {
+              "es": "Cantidad",
+              "en": "Quantity"
+            },
+            {
+              "es": "objetos",
+              "en": "objects"
+            },
+            {
+              "es": "personas",
+              "en": "people"
+            },
+            {
+              "es": "orden",
+              "en": "order"
+            },
+            {
+              "es": "cosas finas y planas",
+              "en": "thin, flat things"
+            },
+            {
+              "es": "máquinas y vehículos",
+              "en": "machines and vehicles"
+            },
+            {
+              "es": "edad",
+              "en": "age"
+            },
+            {
+              "es": "libros y cuadernos",
+              "en": "books and notebooks"
+            },
+            {
+              "es": "ropa",
+              "en": "clothes"
+            },
+            {
+              "es": "frecuencia",
+              "en": "frequency"
+            },
+            {
+              "es": "objetos pequeños",
+              "en": "small objects"
+            },
+            {
+              "es": "calzado y calcetines",
+              "en": "footwear and socks"
+            },
+            {
+              "es": "viviendas",
+              "en": "houses, dwellings"
+            },
+            {
+              "es": "pisos de un edificio",
+              "en": "floors of a building"
+            },
+            {
+              "es": "objetos largos",
+              "en": "long objects"
+            },
+            {
+              "es": "bebidas en vaso o taza",
+              "en": "drinks in a glass or cup"
+            },
+            {
+              "es": "animales pequeños",
+              "en": "small animals"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "ひとつ",
+              "ひとり",
+              "いちばん",
+              "いちまい",
+              "いちだい",
+              "いっさい",
+              "いっさつ",
+              "いっちゃく",
+              "いっかい",
+              "いっこ",
+              "いっそく",
+              "いっけん",
+              "いっかい",
+              "いっぽん",
+              "いっぱい",
+              "いっぴき"
+            ],
+            [
+              "2",
+              "ふたつ",
+              "ふたり",
+              "にばん",
+              "にまい",
+              "にだい",
+              "にさい",
+              "にさつ",
+              "にちゃく",
+              "にかい",
+              "にこ",
+              "にそく",
+              "にけん",
+              "にかい",
+              "にほん",
+              "にはい",
+              "にひき"
+            ],
+            [
+              "3",
+              "みっつ",
+              "さんにん",
+              "さんばん",
+              "さんまい",
+              "さんだい",
+              "さんさい",
+              "さんさつ",
+              "さんちゃく",
+              "さんかい",
+              "さんこ",
+              "さんぞく",
+              "さんげん",
+              "さんがい",
+              "さんぼん",
+              "さんばい",
+              "さんびき"
+            ],
+            [
+              "4",
+              "よっつ",
+              "よにん",
+              "よんばん",
+              "よんまい",
+              "よんだい",
+              "よんさい",
+              "よんさつ",
+              "よんちゃく",
+              "よんかい",
+              "よんこ",
+              "よんそく",
+              "よんけん",
+              "よんかい",
+              "よんほん",
+              "よんはい",
+              "よんひき"
+            ],
+            [
+              "5",
+              "いつつ",
+              "ごにん",
+              "ごばん",
+              "ごまい",
+              "ごだい",
+              "ごさい",
+              "ごさつ",
+              "ごちゃく",
+              "ごかい",
+              "ごこ",
+              "ごそく",
+              "ごけん",
+              "ごかい",
+              "ごほん",
+              "ごはい",
+              "ごひき"
+            ],
+            [
+              "6",
+              "むっつ",
+              "ろくにん",
+              "ろくばん",
+              "ろくまい",
+              "ろくだい",
+              "ろくさい",
+              "ろくさつ",
+              "ろくちゃく",
+              "ろっかい",
+              "ろっこ",
+              "ろくそく",
+              "ろっけん",
+              "ろっかい",
+              "ろっぽん",
+              "ろっぱい",
+              "ろっぴき"
+            ],
+            [
+              "7",
+              "ななつ",
+              "ななにん、しちにん",
+              "ななばん",
+              "ななまい",
+              "ななだい",
+              "ななさい",
+              "ななさつ",
+              "ななちゃく",
+              "ななかい",
+              "ななこ",
+              "ななそく",
+              "ななけん",
+              "ななかい",
+              "ななほん",
+              "ななはい",
+              "ななひき"
+            ],
+            [
+              "8",
+              "やっつ",
+              "はちにん",
+              "はちばん",
+              "はちまい",
+              "はちだい",
+              "はっさい",
+              "はっさつ",
+              "はっちゃく",
+              "はっかい",
+              "はっこ",
+              "はっそく",
+              "はっけん",
+              "はっかい",
+              "はっぽん",
+              "はっぱい",
+              "はっぴき"
+            ],
+            [
+              "9",
+              "ここのつ",
+              "きゅうにん",
+              "きゅうばん",
+              "きゅうまい",
+              "きゅうだい",
+              "きゅうさい",
+              "きゅうさつ",
+              "きゅうちゃく",
+              "きゅうかい",
+              "きゅうこ",
+              "きゅうそく",
+              "きゅうけん",
+              "きゅうかい",
+              "きゅうほん",
+              "きゅうはい",
+              "きゅうひき"
+            ],
+            [
+              "10",
+              "とお",
+              "じゅうにん",
+              "じゅうばん",
+              "じゅうまい",
+              "じゅうだい",
+              "じゅっさい、じっさい",
+              "じゅっさつ、じっさつ",
+              "じゅっちゃく、じっちゃく",
+              "じゅっかい、じっかい",
+              "じゅっこ、じっこ",
+              "じゅっそく、じっそく",
+              "じゅっけん、じっけん",
+              "じゅっかい、じっかい",
+              "じゅっぽん、じっぽん",
+              "じゅっぱい、じっぱい",
+              "じゅっぴき、じっぴき"
+            ],
+            [
+              "?",
+              "いくつ",
+              "なんにん",
+              "なんばん",
+              "なんまい",
+              "なんだい",
+              "なんさい",
+              "なんさつ",
+              "なんちゃく",
+              "なんかい",
+              "なんこ",
+              "なんぞく",
+              "なんげん",
+              "なんがい",
+              "なんぼん",
+              "なんばい",
+              "なんびき"
+            ]
+          ],
+          "caption": {
+            "es": "Cada columna es un contador; la última fila es la forma interrogativa.",
+            "en": "Each column is a counter; the last row is the question form."
+          }
+        }
+      ],
+      "note": {
+        "es": "Los contadores cambian de sonido con 1, 3, 6, 8 y 10. La fila «?» es la pregunta correspondiente (なんにん, なんまい…). La serie ひとつ〜とお sirve para objetos genéricos y solo llega a diez.",
+        "en": "Counters change sound with 1, 3, 6, 8 and 10. The \"?\" row is the matching question (なんにん, なんまい…). The ひとつ〜とお series works for generic objects and only goes up to ten."
+      }
+    },
+    {
+      "id": "suffixes",
+      "title": {
+        "es": "Referencia rápida de sufijos",
+        "en": "Quick reference of suffixes"
+      },
+      "tables": [
+        {
+          "headers": [
+            {
+              "es": "Contador",
+              "en": "Counter"
+            },
+            {
+              "es": "Se usa para",
+              "en": "Used for"
+            }
+          ],
+          "rows": [
+            [
+              "〜つ",
+              {
+                "es": "objetos",
+                "en": "objects"
+              }
+            ],
+            [
+              "〜人[にん]",
+              {
+                "es": "personas",
+                "en": "people"
+              }
+            ],
+            [
+              "〜番[ばん]",
+              {
+                "es": "orden",
+                "en": "order"
+              }
+            ],
+            [
+              "〜枚[まい]",
+              {
+                "es": "cosas finas y planas",
+                "en": "thin, flat things"
+              }
+            ],
+            [
+              "〜台[だい]",
+              {
+                "es": "máquinas y vehículos",
+                "en": "machines and vehicles"
+              }
+            ],
+            [
+              "〜歳[さい]",
+              {
+                "es": "edad",
+                "en": "age"
+              }
+            ],
+            [
+              "〜冊[さつ]",
+              {
+                "es": "libros y cuadernos",
+                "en": "books and notebooks"
+              }
+            ],
+            [
+              "〜着[ちゃく]",
+              {
+                "es": "ropa",
+                "en": "clothes"
+              }
+            ],
+            [
+              "〜回[かい]",
+              {
+                "es": "frecuencia",
+                "en": "frequency"
+              }
+            ],
+            [
+              "〜個[こ]",
+              {
+                "es": "objetos pequeños",
+                "en": "small objects"
+              }
+            ],
+            [
+              "〜足[そく]",
+              {
+                "es": "calzado y calcetines",
+                "en": "footwear and socks"
+              }
+            ],
+            [
+              "〜軒[けん]",
+              {
+                "es": "viviendas",
+                "en": "houses, dwellings"
+              }
+            ],
+            [
+              "〜階[かい]",
+              {
+                "es": "pisos de un edificio",
+                "en": "floors of a building"
+              }
+            ],
+            [
+              "〜本[ほん]",
+              {
+                "es": "objetos largos",
+                "en": "long objects"
+              }
+            ],
+            [
+              "〜杯[はい]",
+              {
+                "es": "bebidas en vaso o taza",
+                "en": "drinks in a glass or cup"
+              }
+            ],
+            [
+              "〜匹[ひき]",
+              {
+                "es": "animales pequeños",
+                "en": "small animals"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

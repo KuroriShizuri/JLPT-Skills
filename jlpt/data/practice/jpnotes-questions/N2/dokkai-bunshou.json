@@ -1,0 +1,1534 @@
+[
+  {
+    "id": "n2-dk-101",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "次の文章は、新聞に載ったコラムです。",
+    "passage": "スマートフォンの地図アプリを使うようになってから、道に迷うことはほとんどなくなった。初めての場所へ出かけるときも、以前のように紙の地図を広げたり、駅員に道を尋ねたりする必要はない。目的地を入力し[[1]]、どの角を曲がればいいかまで教えてくれるのだから、これほど便利なものはない。\nところが先日、電池が切れた状態で、以前何度か訪れたことのある町を歩くことになり、私は駅から十分ほどの店にたどり着けなかった。結局、通りがかりの人に道を尋ね、約束の時間に二十分も遅れてしまった。何度も通ったはずの道なのに、周りの景色をまったく覚えていなかったのである。画面の矢印ばかり見て歩いていたのだから、[[2]]。\n地図アプリが悪いと言いたいわけではない。[[3]]、知らない町でも安心して歩けるのは、この技術のおかげだ。ただ、道具に頼りすぎると、自分で考えて判断する機会が失われてしまう。どの道を通ればいいか迷ったとき、建物や店の看板を目印にして方向を確かめる。そうした小さな判断の積み重ねこそが、町を覚えるということなのだろう。迷うことは時間の無駄だと思われがちだが、迷いながら歩いた[[4]]見えてくる景色もあるはずだ。\n最近、私は時間に余裕がある日だけ、あえてアプリを使わずに歩くようにしている。便利さを手放すのは簡単ではないが、自分の感覚を取り戻すためには、たまには不便を選ぶことも必要[[5]]。",
+    "tr": {
+      "zh": "自从用上手机的地图应用，我几乎再也没迷过路。去陌生的地方时，也不必再像以前那样摊开纸质地图，或是向车站工作人员问路。只要输入目的地，它连该在哪个路口拐弯都会告诉你，没有比这更方便的东西了。\n可是前几天，我在手机没电的情况下走在一个以前去过好几次的小镇上，结果怎么也找不到离车站只有十分钟左右的那家店。最后只好向路人问路，比约好的时间迟到了足足二十分钟。明明是走过好多次的路，周围的景色我却完全不记得。一直只盯着屏幕上的箭头走路，记不住也难怪。\n我并不是想说地图应用不好。倒不如说，在陌生的城市也能放心地走，正是多亏了这项技术。只是，过于依赖工具，就会失去自己思考、判断的机会。不知道该走哪条路时，以建筑物或店铺招牌为标记来确认方向——正是这些小小判断的积累，才是记住一座城市的方式吧。迷路往往被认为是浪费时间，但正因为是一边迷路一边走，才看得到一些风景。\n最近，我只在时间充裕的日子特意不用应用走路。放下便利并不容易，但为了找回自己的感觉，偶尔选择不便，不也是必要的吗？",
+      "en": "Since I started using the map app on my smartphone, I've hardly ever got lost. Even when I go somewhere new, I no longer need to spread out a paper map or ask station staff for directions as I used to. As long as you enter your destination, it tells you even which corner to turn at — nothing could be more convenient.\nThe other day, though, my battery was dead while I was walking around a town I had visited several times before, and I couldn't find a shop about ten minutes from the station. In the end I had to ask a passer-by and arrived a full twenty minutes late. It was a road I must have walked many times, yet I didn't remember the scenery around it at all. Since I had walked looking only at the arrow on the screen, it's no wonder I didn't remember.\nI'm not saying map apps are bad. On the contrary, it's thanks to this technology that I can walk around unfamiliar towns without worry. But if we rely on tools too much, we lose the chance to think and judge for ourselves. When you're unsure which way to go, you check your direction using buildings or shop signs as landmarks. Perhaps it's precisely the build-up of such small judgements that adds up to learning a town. Getting lost tends to be seen as a waste of time, yet there must be scenery you see precisely because you walked while lost.\nLately, only on days when I have time to spare, I deliberately walk without the app. Giving up convenience isn't easy, but to get my own senses back, isn't it sometimes necessary to choose inconvenience?"
+    },
+    "questions": [
+      {
+        "options": [
+          "たところで",
+          "さえすれば",
+          "ようものなら",
+          "ないことには"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：空格前是「目的地を入力し」，后面是「どの角を曲がればいいかまで教えてくれる」「これほど便利なものはない」，是“只做这一件事就够了”的正面条件。\n规则：「ます形词干＋さえすれば」＝只要……就……，强调条件只需这一个（「押しさえすれば動く」）。",
+          "en": "Clue: Before the blank is 「目的地を入力し」, and after it 「どの角を曲がればいいかまで教えてくれる」 and 「これほど便利なものはない」: a positive \"this one step is enough\" condition.\nRule: Stem + 「さえすれば」 = as long as you just…, stressing that one condition is all it takes (「押しさえすれば動く」)."
+        },
+        "wrong": [
+          {
+            "zh": "「〜たところで」是“即使…也没用”，后面要接否定的结果，和“告诉你怎么走”的便利矛盾。",
+            "en": "「〜たところで」 (even if you do … it's no use) needs a negative result; here the app does tell you the way."
+          },
+          null,
+          {
+            "zh": "「〜ようものなら」是“万一…就会糟糕”，后面接坏结果，这里说的是方便。",
+            "en": "「〜ようものなら」 (if you dare … something bad follows) leads to trouble, but the sentence praises the convenience."
+          },
+          {
+            "zh": "「〜ないことには」后面要接“就不能…”的否定，这里接的是肯定的「教えてくれる」。",
+            "en": "「〜ないことには」 must be followed by a negative (… won't happen), not the positive 「教えてくれる」."
+          }
+        ]
+      },
+      {
+        "options": [
+          "覚えているに違いない",
+          "覚えずにはいられない",
+          "覚えるわけにはいかない",
+          "覚えていないのも無理はない"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：前句「周りの景色をまったく覚えていなかった」是已知事实，空格前「画面の矢印ばかり見て歩いていたのだから」给出理由。\n规则：「〜のだから、〜のも無理はない」＝既然……，……也难怪：承认这个结果合情合理。",
+          "en": "Clue: The sentence before, 「周りの景色をまったく覚えていなかった」, is a known fact, and 「画面の矢印ばかり見て歩いていたのだから」 gives the reason.\nRule: 「〜のだから、〜のも無理はない」 = since…, no wonder…: the result is accepted as natural."
+        },
+        "wrong": [
+          {
+            "zh": "前一句明说「まったく覚えていなかった」，不可能推断“一定记得”。",
+            "en": "The sentence before says 「まったく覚えていなかった」; he can't conclude he must remember."
+          },
+          {
+            "zh": "「〜ずにはいられない」是“忍不住要…”，和完全没记住的事实不符。",
+            "en": "「〜ずにはいられない」 (can't help doing) contradicts the fact that he remembered nothing."
+          },
+          {
+            "zh": "「〜わけにはいかない」是出于情理“不能…”，这里说的是记忆的结果，不是该不该。",
+            "en": "「〜わけにはいかない」 is about what one can't do for social or moral reasons, not about memory."
+          },
+          null
+        ]
+      },
+      {
+        "options": [
+          "むしろ",
+          "とはいえ",
+          "そのうえ",
+          "したがって"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前句「地図アプリが悪いと言いたいわけではない」否定了“应用不好”，后面「知らない町でも安心して歩けるのは、この技術のおかげだ」说的是它的好处。\n规则：「むしろ」＝倒不如说、反而：否定一种说法后，提出方向相反、更准确的说法。\n辨析：这一段的保留要到下一句的「ただ」才出现，所以这里还不能用「とはいえ」。",
+          "en": "Clue: 「地図アプリが悪いと言いたいわけではない」 denies that the app is bad, and 「知らない町でも安心して歩けるのは、この技術のおかげだ」 praises it.\nRule: 「むしろ」 = rather, if anything: after rejecting one view it gives the opposite, more accurate one.\nContrast: The reservation only comes with 「ただ」 in the next sentence, so 「とはいえ」 doesn't fit here yet."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「とはいえ」是让步转折，后面应是与前面相反的保留意见，可这里后文和“并非不好”同方向。",
+            "en": "「とはいえ」 introduces a reservation against what came before, but the next sentence agrees that the app isn't bad."
+          },
+          {
+            "zh": "「そのうえ」是在同类事情上再加一项，前面是否定句，没有可以累加的内容。",
+            "en": "「そのうえ」 adds another point of the same kind; the sentence before is a denial, with nothing to add to."
+          },
+          {
+            "zh": "「したがって」表示逻辑结论，“不是说它不好”推不出“多亏了它”。",
+            "en": "「したがって」 states a logical consequence; \"I'm not saying it's bad\" doesn't lead to \"it's thanks to it\" as a conclusion."
+          }
+        ]
+      },
+      {
+        "options": [
+          "からといって",
+          "くせに",
+          "からこそ",
+          "あまり"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：前面「迷うことは時間の無駄だと思われがちだが」是一般看法，空格后「見えてくる景色もあるはずだ」是迷路的价值。\n规则：「〜からこそ」＝正因为……才……，强调正是这个原因带来了后面的结果；这里把一般认为浪费时间的“迷路”说成看到风景的原因。",
+          "en": "Clue: 「迷うことは時間の無駄だと思われがちだが」 is the common view, and 「見えてくる景色もあるはずだ」 after the blank is the value of getting lost.\nRule: 「〜からこそ」 = precisely because…, stressing that this very reason brings about what follows; here getting lost, usually seen as a waste of time, becomes the reason you see something."
+        },
+        "wrong": [
+          {
+            "zh": "「からといって」后面要接否定（“并不因此就…”），这里接的是肯定的「見えてくる景色もある」。",
+            "en": "「からといって」 needs a negative after it (that doesn't mean …), but 「見えてくる景色もある」 is positive."
+          },
+          {
+            "zh": "「くせに」带有责备、不满，和作者肯定迷路价值的语气相反。",
+            "en": "「くせに」 carries blame, the opposite of the writer's positive view of getting lost."
+          },
+          null,
+          {
+            "zh": "「〜たあまり」是“过于…以至于（坏结果）”，这里后面是好的结果。",
+            "en": "「〜たあまり」 means doing something so much that something bad results; here the result is good."
+          }
+        ]
+      },
+      {
+        "options": [
+          "であるわけがない",
+          "なのではないだろうか",
+          "にすぎない",
+          "どころではない"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：作者在解释自己为什么特意不用应用，句子前半是「便利さを手放すのは簡単ではないが」，空格前是「たまには不便を選ぶことも必要」。\n规则：「〜のではないだろうか」委婉地提出自己的主张（不也是……吗）；名词、な形容词后用「なのではないだろうか」。",
+          "en": "Clue: The author is explaining why he deliberately walks without the app: 「便利さを手放すのは簡単ではないが」, then 「たまには不便を選ぶことも必要」 before the blank.\nRule: 「〜のではないだろうか」 puts forward one's own claim softly (isn't it…?); after a noun or な-adjective it is 「なのではないだろうか」."
+        },
+        "wrong": [
+          {
+            "zh": "「であるわけがない」是“不可能是必要的”，和作者特意不用应用的做法矛盾。",
+            "en": "「であるわけがない」 (can't possibly be necessary) contradicts his deliberately walking without the app."
+          },
+          null,
+          {
+            "zh": "「にすぎない」是“只不过是”，“只不过是必要”说不通。",
+            "en": "「にすぎない」 (is merely) makes no sense with 「必要」."
+          },
+          {
+            "zh": "「どころではない」是“根本顾不上”，意思和上下文完全不符。",
+            "en": "「どころではない」 (in no position to …) doesn't fit the meaning at all."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-102",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "次の文章は、ビジネス雑誌に載ったコラムです。",
+    "passage": "部下に信頼される上司とは、どのような人だろうか。仕事ができて、決して失敗しない人だと考える人も多い[[1]]。しかし、私がこれまで出会った中で最も信頼できた上司は、自分の失敗をよく話す人だった。部下の前で弱いところを見せることを、少しも恐れていないようだった。\nその上司は、新人時代に大事な書類をなくし、取引先に頭を下げに行った話を、笑いながら何度もしてくれた。[[2]]、私たち部下は、小さなミスでもすぐに相談できるようになった。ミスを隠して後で大きな問題になるより、早く報告したほうがいいと、自然に思えたのである。実際、その部署では大きなトラブルがほとんど起きなかった。問題が小さいうちに、皆で解決できたからだ。\n一方、失敗を決して認めない上司の下では、部下は叱られることを恐れて、問題を報告しなくなる。上司が完璧に見えれば見えるほど、部下は「自分だけが失敗するわけにはいかない」と[[3]]のだ。こうして報告が遅れれば、小さなミスも、やがて取り返しのつかない問題に育ってしまう。\n[[4]]、失敗を話しさえすればいいというものではない。同じ失敗を何度も繰り返したり、責任を部下に押しつけたりする上司では、信頼される[[5]]。失敗を語ることは、反省の代わりにはならないのである。大切なのは、失敗から何を学んだかを、自分の言葉で伝えることなのだろう。",
+    "tr": {
+      "zh": "受下属信赖的上司是什么样的人呢？很多人大概会认为是能干、从不失败的人吧。但是，我至今遇到的上司里最值得信赖的一位，却是经常讲自己失败经历的人。他似乎一点也不怕在下属面前暴露自己的弱点。\n那位上司笑着给我们讲过好几次他新人时期弄丢了重要文件、去客户那里赔礼道歉的事。也许正是多亏了这一点，我们这些下属即使犯了小错也能马上去找他商量。我们自然而然地觉得，与其隐瞒错误、日后酿成大问题，不如尽早报告。实际上，那个部门几乎没出过大的纰漏，因为问题在还小的时候就被大家一起解决了。\n另一方面，在绝不承认失败的上司手下，下属害怕挨骂，就不再报告问题。上司看起来越完美，下属就越会认定“不能只有我一个人失败”。报告就这样一拖再拖，小小的失误最终也会发展成无法挽回的问题。\n话虽如此，并不是只要讲讲失败就行。同样的失败一犯再犯、把责任推给下属的上司，是不可能得到信赖的。讲述失败并不能代替反省。重要的或许是用自己的话讲出从失败中学到了什么。",
+      "en": "What kind of boss do subordinates trust? Many people probably think it's someone capable who never fails. Yet the boss I trusted most of all those I've met was someone who often talked about his own failures. He didn't seem the least bit afraid of showing his weak points in front of his staff.\nHe told us many times, laughing, how as a new employee he had lost an important document and had to go and apologise to a client. Perhaps thanks to that, we on his team came to consult him straight away even about small mistakes. It felt natural to report early rather than hide a mistake and let it grow into a big problem later. In fact, that department hardly ever had any serious trouble, because problems were solved together while they were still small.\nUnder a boss who never admits failure, on the other hand, subordinates fear being scolded and stop reporting problems. The more perfect the boss looks, the more they become convinced that \"I can't be the only one who fails.\" And when reports are delayed like this, even a small mistake eventually grows into a problem that can't be undone.\nThat said, it isn't enough just to talk about your failures. A boss who repeats the same failures or pushes responsibility onto subordinates can't possibly be trusted. Talking about failure is no substitute for reflecting on it. What matters, perhaps, is to say in your own words what you learned from your failures."
+    },
+    "questions": [
+      {
+        "difficulty": 1,
+        "options": [
+          "に限る",
+          "わけにはいかない",
+          "ほかない",
+          "のではないだろうか"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：「仕事ができて、決して失敗しない人だと考える人も多い」，下一句马上用「しかし、私がこれまで出会った中で」反驳。\n规则：先用「〜のではないだろうか」推测一般人的看法（大概很多人这样想吧），再用「しかし」说出自己的观点，是论说文常见的结构。",
+          "en": "Clue: 「仕事ができて、決して失敗しない人だと考える人も多い」 is answered at once with 「しかし、私がこれまで出会った中で」.\nRule: 「〜のではないだろうか」 first guesses at the common view (many people probably think so), then 「しかし」 brings in the author's own: a standard essay pattern."
+        },
+        "wrong": [
+          {
+            "zh": "「〜に限る」是“…最好”，接在「多い」后面不成句。",
+            "en": "「〜に限る」 (… is best) doesn't attach to 「多い」 to make sense."
+          },
+          {
+            "zh": "「わけにはいかない」接在动作动词后表示“不能做”，「多いわけにはいかない」不成立。",
+            "en": "「わけにはいかない」 follows an action verb (can't do); 「多いわけにはいかない」 isn't a sentence."
+          },
+          {
+            "zh": "「ほかない」接在动词后表示“只好”，不能接形容词「多い」。",
+            "en": "「ほかない」 (have no choice but) follows a verb, not the adjective 「多い」."
+          },
+          null
+        ]
+      },
+      {
+        "options": [
+          "そのおかげか",
+          "それにもかかわらず",
+          "それどころか",
+          "とはいえ"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面上司把自己的失败「笑いながら何度もしてくれた」，后面「小さなミスでもすぐに相談できるようになった」是好结果。\n规则：「そのおかげか」＝也许是多亏了这一点：「おかげ」表示带来好结果的原因，「か」带“大概”的推测语气。",
+          "en": "Clue: The boss told his failure story 「笑いながら何度もしてくれた」, and then 「小さなミスでもすぐに相談できるようになった」 is a good result.\nRule: 「そのおかげか」 = perhaps thanks to that: 「おかげ」 marks the cause of a good outcome, and 「か」 adds \"probably\"."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「それにもかかわらず」是“尽管如此”，前后应相反，可这里是顺接的因果。",
+            "en": "「それにもかかわらず」 (despite that) needs a contrast; here one thing leads to the other."
+          },
+          {
+            "zh": "「それどころか」是“不但不…反而”，前面需要被否定的内容，这里没有。",
+            "en": "「それどころか」 (far from it) needs something being denied before it; there is none."
+          },
+          {
+            "zh": "「とはいえ」是让步转折，后文并不是对前文的保留。",
+            "en": "「とはいえ」 introduces a reservation; what follows isn't one."
+          }
+        ]
+      },
+      {
+        "options": [
+          "思わずにすむ",
+          "思うどころではない",
+          "思い込んでしまう",
+          "思うにすぎない"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：「上司が完璧に見えれば見えるほど」，空格前是「「自分だけが失敗するわけにはいかない」と」，句尾「のだ」在解释上一句部下为什么不报告问题。\n规则：「思い込む」＝深信、认定（往往是不对的想法），「〜てしまう」表示不由自主地陷进去。",
+          "en": "Clue: 「上司が完璧に見えれば見えるほど」, then 「「自分だけが失敗するわけにはいかない」と」 before the blank; the closing 「のだ」 explains why staff stop reporting problems.\nRule: 「思い込む」 = be convinced of (often wrongly); 「〜てしまう」 shows they slip into it."
+        },
+        "wrong": [
+          {
+            "zh": "「〜ずにすむ」是“不用那样想也行”，和下属因害怕而不报告的描述相反。",
+            "en": "「〜ずにすむ」 (get away without thinking so) is the opposite of staff too afraid to report."
+          },
+          {
+            "zh": "「どころではない」是“根本顾不上想”，和“越…越…”的递进不符。",
+            "en": "「どころではない」 (in no state to think) doesn't fit the \"the more …, the more …\" pattern."
+          },
+          null,
+          {
+            "zh": "「にすぎない」是“只不过是想想”，削弱了语气，解释不了为什么不报告问题。",
+            "en": "「にすぎない」 (merely think) weakens it and doesn't explain why staff stop reporting."
+          }
+        ]
+      },
+      {
+        "options": [
+          "そのため",
+          "とはいえ",
+          "それどころか",
+          "むしろ"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：前面一直在肯定讲失败的上司，空格后「失敗を話しさえすればいいというものではない」加上保留。\n规则：「とはいえ」＝话虽如此：承认前面的说法，再补充限制。",
+          "en": "Clue: Everything so far praises bosses who talk about failure; 「失敗を話しさえすればいいというものではない」 after the blank adds a reservation.\nRule: 「とはいえ」 = that said: it grants what came before and then limits it."
+        },
+        "wrong": [
+          {
+            "zh": "「そのため」表示因果，“讲失败好”推不出“并不是讲了就行”。",
+            "en": "「そのため」 (therefore) — \"talking about failure helps\" doesn't lead to \"talking isn't enough\"."
+          },
+          null,
+          {
+            "zh": "「それどころか」是更进一步地反驳，后文并不是比前文更强烈的同向内容。",
+            "en": "「それどころか」 pushes further in a contrary direction; the next sentence is a limitation, not an escalation."
+          },
+          {
+            "zh": "「むしろ」是“倒不如说”，会推翻前面的说法；后文并没有否定讲失败的好处，只是说光讲还不够。",
+            "en": "「むしろ」 (rather) overturns what came before; the next sentence doesn't deny that talking about failure helps, it only says talking isn't enough."
+          }
+        ]
+      },
+      {
+        "options": [
+          "に違いない",
+          "ほかない",
+          "べきだ",
+          "はずがない"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：「同じ失敗を何度も繰り返したり、責任を部下に押しつけたりする上司では」，说的是不好的上司。\n规则：「〜はずがない」＝按道理不可能……，表示说话人强烈的否定判断。",
+          "en": "Clue: 「同じ失敗を何度も繰り返したり、責任を部下に押しつけたりする上司では」 describes a bad boss.\nRule: 「〜はずがない」 = there's no way…, a strong negative judgement from reasoning."
+        },
+        "wrong": [
+          {
+            "zh": "「に違いない」是“一定会被信赖”，和推卸责任的描述矛盾。",
+            "en": "「に違いない」 (must surely be trusted) contradicts a boss who blames his staff."
+          },
+          {
+            "zh": "「ほかない」是“只能被信赖”，意思不通。",
+            "en": "「ほかない」 (have no choice but to be trusted) makes no sense."
+          },
+          {
+            "zh": "「べきだ」是“应该被信赖”，和对这种上司的否定评价相反。",
+            "en": "「べきだ」 (ought to be trusted) is the opposite of the writer's judgement of such a boss."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-103",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "次の文章は、新聞に載ったエッセイです。",
+    "passage": "私が子どものころに通っていた駅前の商店街は、今ではシャッターを下ろした店ばかりになってしまった。大型のショッピングモールができ、インターネットでも何でも買えるようになったのだから、客が減るのは当然[[1]]。\n[[2]]、去年久しぶりに帰省したとき、その商店街の一角に小さな本屋が新しく開いているのを見つけて驚いた。店主は東京から移ってきた三十代の女性で、店の奥には誰でも自由に使える机が置かれている。放課後の中学生が宿題をしたり、近所のお年寄りが新聞を読んだりしていて、本を買う客[[3]]、ただ立ち寄るだけの人も多いという。\nこれで商売になるのかと心配になって尋ねると、彼女は「本を売るだけなら、ネットにはかないません。だから、ここに来る理由をつくりたいんです」と答えた。\n商店街の衰退は、時代の流れだから仕方がないと言われる。確かにそうかもしれない。[[4]]、彼女の店を見ていると、人が集まる場所をなくしてきたのは、便利さばかりを追い求めた私たち自身なのではないかと思えてくる。物を買うだけの場所[[5]]、人と人とが出会う場所として、商店街にはまだできることがあるのかもしれない。",
+    "tr": {
+      "zh": "我小时候常去的车站前商店街，如今几乎全是拉下卷帘门的店铺。有了大型购物中心，在网上也什么都能买到，顾客减少或许也是理所当然的。\n然而，去年我久违地回老家时，惊讶地发现商店街的一角新开了一家小书店。店主是一位从东京搬来的三十多岁的女性，店里头放着谁都可以自由使用的桌子。放学后的中学生在那里写作业，附近的老人在那里看报纸，据说不光有买书的客人，只是顺路进来坐坐的人也很多。\n我担心这样能不能做得成生意，就问了她，她回答说：“如果只是卖书，是比不过网上的。所以我想创造一个来这里的理由。”\n人们常说，商店街的衰落是时代的潮流，没有办法。也许确实如此。但是，看着她的店，我不禁觉得，让人们聚集的地方一个个消失的，不正是只顾追求便利的我们自己吗？不是作为只用来买东西的地方，而是作为人与人相遇的地方，商店街或许还有可以做的事。",
+      "en": "The shopping street in front of the station that I used to go to as a child is now almost nothing but shuttered shops. With big shopping malls built and everything available online, it may be only natural that customers have fallen away.\nYet when I went home last year for the first time in a while, I was surprised to find a small bookshop newly opened in a corner of that street. The owner is a woman in her thirties who moved from Tokyo, and at the back of the shop there are desks anyone can use freely. Junior high students do their homework there after school and elderly neighbours read the newspaper, and she says many people just drop in, not only customers who buy books.\nWorried whether she could make a living like that, I asked her, and she answered: \"If all I did was sell books, I couldn't compete with the internet. So I want to create a reason to come here.\"\nPeople say the decline of shopping streets is the tide of the times and can't be helped. Perhaps that's true. But looking at her shop, I come to think that it may be we ourselves, chasing only convenience, who have done away with places where people gather. Not as a place only for buying things, but as a place where people meet one another, shopping streets may still have something to offer."
+    },
+    "questions": [
+      {
+        "options": [
+          "かもしれない",
+          "とは限らない",
+          "どころではない",
+          "に越したことはない"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：「大型のショッピングモールができ、インターネットでも何でも買えるようになったのだから」给出理由，下一段却用转折写意外的发现。\n规则：「当然かもしれない」＝也许是理所当然的：作者先让步承认一般看法，为后面的转折做铺垫。",
+          "en": "Clue: 「大型のショッピングモールができ、インターネットでも何でも買えるようになったのだから」 gives reasons, and the next paragraph turns to a surprise.\nRule: 「当然かもしれない」 = may well be natural: the author first concedes the usual view, setting up the turn."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「とは限らない」是“未必理所当然”，和前面「〜のだから」给出的理由矛盾。",
+            "en": "「とは限らない」 (not necessarily natural) contradicts the reasons just given with 「〜のだから」."
+          },
+          {
+            "zh": "「どころではない」是“根本顾不上”，接在「当然」后面不成句。",
+            "en": "「どころではない」 (in no position to) doesn't make sense after 「当然」."
+          },
+          {
+            "zh": "「に越したことはない」是“最好…”，“顾客减少最好”意思不通。",
+            "en": "「に越したことはない」 (it's best if …) — \"best that customers fall away\" makes no sense."
+          }
+        ]
+      },
+      {
+        "options": [
+          "それゆえ",
+          "要するに",
+          "ところが",
+          "そのうえ"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：前面说客人减少理所当然，后面「小さな本屋が新しく開いているのを見つけて驚いた」，有「驚いた」。\n规则：「ところが」＝然而（出乎意料）：结果和前面的预想相反，多用于叙述已经发生的事。",
+          "en": "Clue: After \"of course customers fell away\" comes 「小さな本屋が新しく開いているのを見つけて驚いた」, with 「驚いた」.\nRule: 「ところが」 = but then, unexpectedly: what happened runs against expectation; used in narrating past events."
+        },
+        "wrong": [
+          {
+            "zh": "「それゆえ」表示因果，“顾客减少”不是“发现新书店”的原因。",
+            "en": "「それゆえ」 (for that reason) — customers declining isn't why a new shop opened."
+          },
+          {
+            "zh": "「要するに」是总结前文，后文是新的事情，不是总结。",
+            "en": "「要するに」 (in short) sums up; what follows is a new event."
+          },
+          null,
+          {
+            "zh": "「そのうえ」是同方向追加，可后文的新店和前面的衰落方向相反。",
+            "en": "「そのうえ」 adds more of the same, but a new shop runs against the decline just described."
+          }
+        ]
+      },
+      {
+        "options": [
+          "にとって",
+          "ばかりでなく",
+          "にもかかわらず",
+          "に限って"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：空格后「ただ立ち寄るだけの人も多い」有「も」，和空格前的「本を買う客」并列。\n规则：「AばかりでなくBも」＝不仅A，B也……；名词直接接「ばかりでなく」。",
+          "en": "Clue: 「ただ立ち寄るだけの人も多い」 after the blank has 「も」, pairing with 「本を買う客」 before it.\nRule: 「AばかりでなくBも」 = not only A but also B; a noun takes 「ばかりでなく」 directly."
+        },
+        "wrong": [
+          {
+            "zh": "「にとって」表示“对…来说”，“对买书的客人来说，顺路的人很多”意思不通。",
+            "en": "「にとって」 (for/to) — \"for book buyers, many just drop in\" makes no sense."
+          },
+          null,
+          {
+            "zh": "「にもかかわらず」接在名词后要表示“尽管是…”，“尽管是买书的客人”和后文接不上。",
+            "en": "「にもかかわらず」 (despite being book buyers) doesn't connect to what follows."
+          },
+          {
+            "zh": "「に限って」是“偏偏…就”，用于不如意的事，这里只是在列举来店的人。",
+            "en": "「に限って」 (of all people, …) is for annoying exceptions; here he's just listing who comes."
+          }
+        ]
+      },
+      {
+        "difficulty": 1,
+        "options": [
+          "だから",
+          "それに",
+          "要するに",
+          "だが"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：前句「確かにそうかもしれない」先让步，后面「私たち自身なのではないかと思えてくる」是作者的不同看法。\n规则：「確かに〜。だが〜」先承认再转折，重点在「だが」后面。",
+          "en": "Clue: 「確かにそうかもしれない」 concedes, and 「私たち自身なのではないかと思えてくる」 is the author's different view.\nRule: 「確かに〜。だが〜」 grants a point, then turns; the weight is after 「だが」."
+        },
+        "wrong": [
+          {
+            "zh": "「だから」是顺接因果，“也许确实如此”推不出相反的看法。",
+            "en": "「だから」 (so) — conceding the point can't lead to the opposite view."
+          },
+          {
+            "zh": "「それに」是同方向追加，后文和“没有办法”的说法方向相反。",
+            "en": "「それに」 adds in the same direction; what follows challenges \"it can't be helped\"."
+          },
+          {
+            "zh": "「要するに」是总结，后文不是对前文的概括。",
+            "en": "「要するに」 (in short) sums up, but the next sentence isn't a summary."
+          },
+          null
+        ]
+      },
+      {
+        "options": [
+          "ではなく",
+          "にすぎず",
+          "であるからこそ",
+          "であるうえに"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格前「物を買うだけの場所」，后面「人と人とが出会う場所として」，两种“场所”形成对比。\n规则：「AではなくB」＝不是A而是B。",
+          "en": "Clue: 「物を買うだけの場所」 before the blank and 「人と人とが出会う場所として」 after it set two kinds of place against each other.\nRule: 「AではなくB」 = not A but B."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「にすぎず」是“只不过是买东西的地方”，后面再说“作为相遇的地方”就前后矛盾。",
+            "en": "「にすぎず」 (is merely a place to buy) clashes with going on to call it a meeting place."
+          },
+          {
+            "zh": "「であるからこそ」是“正因为只是买东西的地方”，和后面的“相遇的地方”构不成因果。",
+            "en": "「であるからこそ」 (precisely because it's only for buying) gives no reason for being a meeting place."
+          },
+          {
+            "zh": "「であるうえに」是“不仅只是…而且”，「だけ」和“而且还是”互相矛盾。",
+            "en": "「であるうえに」 (on top of being) clashes with 「だけ」 (only)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-104",
+    "type": "bunshou",
+    "difficulty": 3,
+    "intro": "次の文章は、雑誌に載ったエッセイです。",
+    "passage": "都会のマンションでは、隣にどんな人が住んでいるのか知らないという人も珍しくない。互いの生活に立ち入らずに済むのは、気楽である[[1]]。私も引っ越してきた当初は、近所の人とあいさつ以上の話をすることはほとんどなかった。エレベーターで一緒になっても軽く頭を下げるだけで、相手の名前を聞こうと思ったこともない。\nところが去年の夏、大雨で近くの川があふれそうになり、夜中に避難を呼びかける放送が流れた。そのとき真っ先にうちのドアをたたいてくれたのは、それまで名前も知らなかった隣の老夫婦だった。[[2]]、二人は足の悪い上の階の女性にも声をかけ、一緒に避難所まで連れて行ったのである。避難所でも二人は、持ってきた毛布や水を分け合いながら、不安そうな住人たちに朝まで声をかけ続けていた。\n人とのつながりをわずらわしいと感じること自体は、おかしなことではない。[[3]]、つながりを避け続けた結果、いざというときに誰にも頼れなくなってしまうとしたら、それは問題だ。一人で暮らす人が増えている今、近所に知り合いが一人もいないままでは、困ったときに助けを求めることさえできなくなり[[4]]。\n深い付き合いをする必要はないだろう。無理に付き合いを広げようとすれば、かえって疲れてしまう。だが、顔を合わせたときに一言声をかけ合う程度の関係まで、面倒だという理由で手放す[[5]]と私は思う。",
+    "tr": {
+      "zh": "在城市的公寓里，不知道隔壁住着什么人的情况并不少见。不必介入彼此的生活，一定很轻松。我刚搬来的时候，和邻居之间也几乎只是打个招呼而已。在电梯里碰到，也只是轻轻点个头，从没想过要问对方的名字。\n可是去年夏天，大雨让附近的河眼看就要决堤，半夜里响起了呼吁避难的广播。那时第一个来敲我家门的，是此前连名字都不知道的隔壁一对老夫妇。而且，两人还招呼了楼上腿脚不好的女士，把她一起带到了避难所。在避难所里，两人也一边分享带来的毯子和水，一边整夜和忐忑不安的住户们说话，直到天亮。\n觉得人与人之间的联系很麻烦，这本身并不奇怪。话虽如此，如果一直回避联系，结果到了关键时刻谁也指望不上，那就是问题了。在独居者越来越多的今天，如果附近一个熟人都没有，遇到困难时恐怕连求助都做不到。\n也许没有必要深交。勉强去扩大交往，反而会让人疲惫。但是，我认为不应该因为嫌麻烦，就连见面时互相打声招呼这种程度的关系也放弃掉。",
+      "en": "In city apartment blocks it's not unusual for people not to know who lives next door. Not having to intrude on each other's lives must be easy and relaxed. When I first moved in, I too hardly ever said more than hello to my neighbours. If we met in the lift, I'd just give a small nod; it never occurred to me to ask their names.\nThen last summer, heavy rain brought the nearby river close to overflowing, and an announcement in the middle of the night urged us to evacuate. The first to knock on my door was the elderly couple next door, whose names I hadn't even known. What's more, the two of them also called on a woman upstairs who has trouble walking and took her with them to the shelter. At the shelter, too, they shared the blankets and water they had brought and kept talking to anxious residents until morning.\nFinding ties with other people bothersome isn't strange in itself. Even so, if avoiding ties for good means that when it really matters you have no one to rely on, that's a problem. Now that more and more people live alone, if you don't know a single person in your neighbourhood, you may well be unable even to ask for help when you're in trouble.\nThere's probably no need for close friendships. Forcing yourself to widen your circle only wears you out. But I think we shouldn't give up, just because it's a bother, even the kind of relationship where we say a word to each other when we meet."
+    },
+    "questions": [
+      {
+        "options": [
+          "ことはない",
+          "ものか",
+          "に違いない",
+          "わけにはいかない"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：「互いの生活に立ち入らずに済むのは、気楽である」，下一句「私も引っ越してきた当初は」说作者当初也是这样过的。\n规则：「〜に違いない」＝一定……，说话人有把握的判断；「である」后可直接接。",
+          "en": "Clue: 「互いの生活に立ち入らずに済むのは、気楽である」, and the next sentence 「私も引っ越してきた当初は」 says the author lived that way too.\nRule: 「〜に違いない」 = surely…, a confident judgement; it can follow 「である」 directly."
+        },
+        "wrong": [
+          {
+            "zh": "「〜ことはない」接在动词后表示“不必”，接在「気楽である」后面不成立。",
+            "en": "「〜ことはない」 (no need to) follows a verb; it doesn't work after 「気楽である」."
+          },
+          {
+            "zh": "「ものか」是强烈否定“怎么会轻松”，可作者自己当初也是这样过的，后面还说觉得麻烦「おかしなことではない」。",
+            "en": "「ものか」 (as if it were relaxing!) denies the point, but he lived that way himself and later calls finding ties bothersome 「おかしなことではない」."
+          },
+          null,
+          {
+            "zh": "「わけにはいかない」是出于情理“不能…”，“不能轻松”和作者承认这种生活方式的语气相反。",
+            "en": "「わけにはいかない」 (can't afford to be relaxed) clashes with his granting that this way of life is easy."
+          }
+        ]
+      },
+      {
+        "options": [
+          "にもかかわらず",
+          "しかも",
+          "たとえば",
+          "ところで"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：前句老夫妇「真っ先にうちのドアをたたいてくれた」，后面「足の悪い上の階の女性にも声をかけ」有「にも」，是再加一层。\n规则：「しかも」＝而且：在同方向上进一步追加，后面往往更让人佩服。",
+          "en": "Clue: The couple 「真っ先にうちのドアをたたいてくれた」, and then 「足の悪い上の階の女性にも声をかけ」 with 「にも」 adds another layer.\nRule: 「しかも」 = what's more: it adds in the same direction, often something even more striking."
+        },
+        "wrong": [
+          {
+            "zh": "「にもかかわらず」表示逆接，后文和前文并不对立，而是同方向的更进一步。",
+            "en": "「にもかかわらず」 (despite that) needs a contrast; the next sentence goes further in the same direction."
+          },
+          null,
+          {
+            "zh": "「たとえば」用于举例，带上楼上的女士并不是“来敲门”的例子。",
+            "en": "「たとえば」 (for example) — taking the woman upstairs isn't an example of knocking on his door."
+          },
+          {
+            "zh": "「ところで」用于转换话题，后文仍在讲同一晚的事。",
+            "en": "「ところで」 (by the way) changes the subject, but he's still describing the same night."
+          }
+        ]
+      },
+      {
+        "options": [
+          "むしろ",
+          "それどころか",
+          "したがって",
+          "とはいえ"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：「人とのつながりをわずらわしいと感じること自体は、おかしなことではない」先承认，空格后「いざというときに誰にも頼れなくなってしまうとしたら、それは問題だ」提出问题。\n规则：「とはいえ」＝话虽如此：承认之后再加保留。",
+          "en": "Clue: 「人とのつながりをわずらわしいと感じること自体は、おかしなことではない」 grants a point, and 「いざというときに誰にも頼れなくなってしまうとしたら、それは問題だ」 after the blank raises a problem.\nRule: 「とはいえ」 = that said: concede, then qualify."
+        },
+        "wrong": [
+          {
+            "zh": "「むしろ」是“倒不如说”，后文不是对前文的更好说法，而是提出问题。",
+            "en": "「むしろ」 (rather) prefers one option; the sentence raises a problem instead."
+          },
+          {
+            "zh": "「それどころか」要求后文比前文更进一步，可这里方向相反。",
+            "en": "「それどころか」 (far from it) escalates; here the sentence pulls back with a reservation."
+          },
+          {
+            "zh": "「したがって」表示结论，“并不奇怪”推不出“是问题”。",
+            "en": "「したがって」 (therefore) — \"not strange\" can't lead to \"a problem\"."
+          },
+          null
+        ]
+      },
+      {
+        "options": [
+          "かねない",
+          "かねる",
+          "がたい",
+          "っこない"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：「近所に知り合いが一人もいないままでは」，空格前是ます形词干「できなくなり」，说的是可能出现的坏结果。\n规则：「ます形词干＋かねない」＝有可能会（造成坏结果）（「事故になりかねない」）。\n辨析：「かねる」＝不便做、难以做到（「お答えしかねます」），说的是说话人自己，不表示担心坏结果。",
+          "en": "Clue: 「近所に知り合いが一人もいないままでは」, and the stem 「できなくなり」 before the blank: a bad outcome that could happen.\nRule: Stem + 「かねない」 = could well (lead to something bad) (「事故になりかねない」).\nContrast: 「かねる」 = can't bring oneself to, be unable to (「お答えしかねます」), about the speaker, not a feared outcome."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「〜かねる」是“难以做到”，接在「できなくなり」后面不成句。",
+            "en": "「〜かねる」 (can't bring oneself to) makes no sense after 「できなくなり」."
+          },
+          {
+            "zh": "「〜がたい」是“难以…”，用于「信じがたい」等，不接在「できなくなる」后表示担心。",
+            "en": "「〜がたい」 (hard to …) as in 「信じがたい」 doesn't express a worry after 「できなくなる」."
+          },
+          {
+            "zh": "「〜っこない」是口语的“绝不会”，否定了担心，和前文举出的危险相反，语体也不符。",
+            "en": "「〜っこない」 (no way it'll happen) is casual and denies the very risk he is describing."
+          }
+        ]
+      },
+      {
+        "options": [
+          "にほかならない",
+          "わけだ",
+          "べきではない",
+          "ほかない"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：「深い付き合いをする必要はないだろう」…「だが」，后面「顔を合わせたときに一言声をかけ合う程度の関係まで、面倒だという理由で手放す」，句尾「と私は思う」是作者的主张。\n规则：「〜べきではない」＝不应该……，用来提出主张。",
+          "en": "Clue: 「深い付き合いをする必要はないだろう」…「だが」, then 「顔を合わせたときに一言声をかけ合う程度の関係まで、面倒だという理由で手放す」, closing with 「と私は思う」: the author's claim.\nRule: 「〜べきではない」 = one shouldn't…, used to state a position."
+        },
+        "wrong": [
+          {
+            "zh": "「にほかならない」是“正是…”，“正是放弃”和作者的主张不符。",
+            "en": "「にほかならない」 (is nothing but giving up) doesn't express his claim."
+          },
+          {
+            "zh": "「わけだ」是“所以才放弃”，和「だが」后面应提出的主张不符。",
+            "en": "「わけだ」 (that's why we give it up) doesn't fit the claim that 「だが」 introduces."
+          },
+          null,
+          {
+            "zh": "「ほかない」是“只能放弃”，和全文经历（邻居救了自己）得出的结论相反。",
+            "en": "「ほかない」 (have no choice but to give up) contradicts the lesson of the whole story."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-105",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "次の文章は、雑誌に載ったエッセイです。",
+    "passage": "好きなことを仕事にしたい。若いころの私は、ずっとそう思っていた。そして三十歳のとき、趣味で続けていた写真を仕事にしようと、会社を辞めて独立した。周りからは反対されたが、好きなことなら苦労も楽しめるはずだと信じていた。\n写真を撮ること自体は、今でも好きだ。[[1]]、仕事になってからは、楽しいことばかりではなくなった。客の希望に合わせて撮らなければならないので、自分が撮りたいものを撮る時間はほとんどない。締め切りに追われ、撮った写真の修正や請求書の作成といった細かい作業にも時間を取られる。休みの日にカメラを持って出かける気にもなれず、趣味として写真を楽しむことは[[2]]。\nでは、好きなことを仕事にしたのは間違いだったのか。そう聞かれたら、私は「いいえ」と答える。仕事にしたことで、光の使い方や構図について、趣味のころとは比べものにならないほど深く考えるようになった。一枚の写真のために、同じ場所に何度も足を運ぶことも珍しくない。客に「この写真を一生大切にします」と言われたときの喜びは、趣味では[[3]]。\n好きなことを仕事にすれば毎日が楽しくなる、と思っている人がいたら、それは違うと言いたい。[[4]]、好きなことだからこそ、苦しい時期も乗り越えられるのだ。仕事にするかどうかは、楽しさが減ることも覚悟したうえで決める[[5]]。",
+    "tr": {
+      "zh": "我想把喜欢的事当成工作。年轻时的我一直这样想。于是三十岁那年，我辞去公司的工作，独立出来，想把一直作为爱好的摄影变成职业。周围的人都反对，但我相信只要是喜欢的事，再辛苦也能乐在其中。\n拍照这件事本身，我现在也依然喜欢。话虽如此，成了工作以后，就不再全是快乐的事了。因为必须按照客户的要求拍，几乎没有时间拍自己想拍的东西。我被截止日期追着跑，修照片、开账单这些琐碎的事也占去了不少时间。休息日也提不起劲带着相机出门，作为爱好享受摄影的时光已经完全没有了。\n那么，把喜欢的事当成工作是错的吗？如果被这样问，我会回答“不”。成为工作之后，我对光线的运用和构图的思考，深入到了做爱好时无法相比的程度。为了一张照片，几次三番跑同一个地方也不稀奇。客人对我说“我会一辈子珍惜这张照片”时的喜悦，是做爱好时绝对体会不到的。\n如果有人以为把喜欢的事当成工作就能每天都很开心，我想说并不是这样。倒不如说，正因为是喜欢的事，才能熬过艰难的时期。要不要把它当成工作，难道不应该在做好快乐会减少的心理准备之后再决定吗？",
+      "en": "I want to make what I love my job. When I was young, I always thought that. And at thirty, I quit my company and went freelance to turn photography, which I had kept up as a hobby, into my work. People around me were against it, but I believed that if it was something I loved, I would enjoy even the hardships.\nI still love taking photos in itself. Even so, since it became my job, it's no longer all fun. I have to shoot what clients want, so I have almost no time to shoot what I want. I am chased by deadlines, and small jobs like retouching photos and writing invoices eat up my time as well. I don't even feel like going out with my camera on my days off, and enjoying photography as a hobby has disappeared completely.\nSo was it a mistake to make what I love my job? If asked, I'd say \"no.\" Because it became my work, I've come to think about the use of light and composition far more deeply than I ever did as a hobby. It is not unusual for me to go back to the same place again and again for a single photo. The joy of a client telling me \"I'll treasure this photo all my life\" is something I could never have felt as a hobby.\nIf anyone thinks that making what they love their job will make every day fun, I want to tell them that's not so. Rather, it's precisely because it's something you love that you can get through the hard times. Shouldn't you decide whether to make it your job only after preparing yourself for the fun to shrink?"
+    },
+    "questions": [
+      {
+        "options": [
+          "それどころか",
+          "とはいえ",
+          "むしろ",
+          "だからこそ"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：「写真を撮ること自体は、今でも好きだ」，空格后「仕事になってからは、楽しいことばかりではなくなった」。\n规则：「とはいえ」＝话虽如此：承认前面，再补充相反的一面。",
+          "en": "Clue: 「写真を撮ること自体は、今でも好きだ」, then 「仕事になってからは、楽しいことばかりではなくなった」 after the blank.\nRule: 「とはいえ」 = that said: grant the first point, then add the other side."
+        },
+        "wrong": [
+          {
+            "zh": "「それどころか」是“非但不…反而”，前面是肯定句“喜欢”，后面并没有否定喜欢。",
+            "en": "「それどころか」 (far from it) would deny that he likes it, but he says he still does."
+          },
+          null,
+          {
+            "zh": "「むしろ」是“倒不如说”，后文不是对“喜欢”的更好说法，而是转折。",
+            "en": "「むしろ」 (rather) doesn't fit; the next sentence is a reservation, not a better way of putting it."
+          },
+          {
+            "zh": "「だからこそ」是“正因为喜欢”，推不出“不全是快乐”。",
+            "en": "「だからこそ」 (precisely because he loves it) can't lead to \"it's not all fun\"."
+          }
+        ]
+      },
+      {
+        "options": [
+          "なくてはならなくなった",
+          "せずにはいられなくなった",
+          "ますます増えていった",
+          "すっかりなくなってしまった"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：「自分が撮りたいものを撮る時間はほとんどない」「休みの日にカメラを持って出かける気にもなれず」，都说明爱好的摄影没了。\n规则：「すっかり〜てしまった」＝完全……了，带着遗憾。",
+          "en": "Clue: 「自分が撮りたいものを撮る時間はほとんどない」 and 「休みの日にカメラを持って出かける気にもなれず」 both show photography as a hobby has gone.\nRule: 「すっかり〜てしまった」 = has completely…, with regret."
+        },
+        "wrong": [
+          {
+            "zh": "「なくてはならない」是“必须”，和休息日都不想出门的描述矛盾。",
+            "en": "「なくてはならない」 (has become a must) contradicts not even wanting to go out on days off."
+          },
+          {
+            "zh": "「せずにはいられない」是“忍不住要做”，和「出かける気にもなれず」相反。",
+            "en": "「せずにはいられない」 (can't help doing it) is the opposite of 「出かける気にもなれず」."
+          },
+          {
+            "zh": "“越来越多”和“没时间拍自己想拍的”矛盾。",
+            "en": "\"Grew more and more\" contradicts having almost no time for his own photos."
+          },
+          null
+        ]
+      },
+      {
+        "options": [
+          "決して味わえないものだった",
+          "味わえるに決まっている",
+          "味わうわけにはいかなかった",
+          "味わったことがあるに違いない"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：这一段回答「いいえ」，在讲成为工作的好处；空格前「趣味では」把范围限定在“作为爱好的时候”。\n规则：「決して〜ない」＝绝对不……；「味わえない」是可能形的否定。",
+          "en": "Clue: This paragraph answers 「いいえ」 and lists what turning pro gave the author; 「趣味では」 before the blank limits it to \"as a hobby\".\nRule: 「決して〜ない」 = never; 「味わえない」 is the negative potential."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "“当然能体会到”就否定了工作的特别之处，和这一段回答「いいえ」的论点相反。",
+            "en": "\"Of course you could feel it\" would undercut the paragraph's point that work gave him something new."
+          },
+          {
+            "zh": "「わけにはいかない」表示出于情理不能做，和“体会喜悦”这种感受不搭。",
+            "en": "「わけにはいかない」 is about what one mustn't do for social reasons, not about feeling joy."
+          },
+          {
+            "zh": "「に違いない」推测自己过去的经历很不自然，也和“工作带来新的喜悦”的论点矛盾。",
+            "en": "Guessing with 「に違いない」 about his own past is odd, and it contradicts the point that work brought new joy."
+          }
+        ]
+      },
+      {
+        "options": [
+          "したがって",
+          "にもかかわらず",
+          "むしろ",
+          "そのうえ"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：前句「好きなことを仕事にすれば毎日が楽しくなる、と思っている人がいたら、それは違うと言いたい」否定了一种看法，后面「好きなことだからこそ、苦しい時期も乗り越えられるのだ」。\n规则：「むしろ」＝倒不如说：否定一种说法后，给出更准确的另一种说法。",
+          "en": "Clue: 「好きなことを仕事にすれば毎日が楽しくなる、と思っている人がいたら、それは違うと言いたい」 rejects a view, and 「好きなことだからこそ、苦しい時期も乗り越えられるのだ」 follows.\nRule: 「むしろ」 = rather: after rejecting one view it offers a truer one."
+        },
+        "wrong": [
+          {
+            "zh": "「したがって」表示结论，“不会每天开心”推不出“正因喜欢才能熬过”。",
+            "en": "「したがって」 (therefore) — \"not every day is fun\" doesn't lead logically to the next sentence."
+          },
+          {
+            "zh": "「にもかかわらず」表示“尽管如此”，后文并不是与前文相反的意外结果。",
+            "en": "「にもかかわらず」 (despite that) needs an unexpected contrary result; this is a better way of seeing it."
+          },
+          null,
+          {
+            "zh": "「そのうえ」是同方向追加，后文不是“并不开心”的又一个理由。",
+            "en": "「そのうえ」 adds another point of the same kind; the sentence isn't another reason it's not fun."
+          }
+        ]
+      },
+      {
+        "options": [
+          "わけにはいかない",
+          "べきではないだろうか",
+          "に違いない",
+          "までもない"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：结尾「楽しさが減ることも覚悟したうえで決める」，作者在向读者提建议。\n规则：「〜べきではないだろうか」＝难道不应该……吗，委婉地提出主张。",
+          "en": "Clue: The ending 「楽しさが減ることも覚悟したうえで決める」 is advice to the reader.\nRule: 「〜べきではないだろうか」 = shouldn't one…?, a soft way to make a claim."
+        },
+        "wrong": [
+          {
+            "zh": "「わけにはいかない」是“不能决定”，和“做好准备后再决定”的建议矛盾。",
+            "en": "「わけにはいかない」 (can't decide) contradicts advising when to decide."
+          },
+          null,
+          {
+            "zh": "「に違いない」是对事实的推测，不是建议，和对读者说话的语气不符。",
+            "en": "「に違いない」 guesses at a fact; the sentence gives advice."
+          },
+          {
+            "zh": "「までもない」是“不必决定”，和全文的建议相反。",
+            "en": "「までもない」 (no need to decide) is the opposite of his advice."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-106",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "次の文章は、新聞に載ったエッセイです。",
+    "passage": "人気のラーメン店の前に、長い行列ができているのを見かけることがある。以前の私は、そうした光景を見る[[1]]、食事のために一時間も待つなんて理解できないと思っていた。\nところが先日、友人に誘われて、断り切れずに初めて行列に並ぶことになった。最初のうちは、時間を無駄にしているような気がして落ち着かなかった。[[2]]、前後に並んでいる人たちの会話を聞いているうちに、少しずつ考えが変わってきた。遠くから電車を乗り継いで来たという学生や、毎月この店に通っているという年配の夫婦など、皆それぞれの思いを持って並んでいたのだ。\n四十分ほど待って、ようやく店に入ることができた。待った時間の長さ[[3]]、運ばれてきたラーメンは格別においしく感じられた。もちろん、味そのものも確かによかった。だが、それだけではなかったように思う。期待しながら待つ時間が、料理の味をいっそう引き立てていた[[4]]。\nすぐに手に入るものがあふれる今の時代、待つことは損だと考えられがちだ。しかし、待つ時間があるからこそ味わえる喜びもある。行列は時間の無駄だと決めつける[[5]]。",
+    "tr": {
+      "zh": "有时会看到人气拉面店门前排着长队。以前的我，每次看到那种情景，都觉得为了吃一顿饭要等一个小时简直不可理喻。\n可是前几天，朋友邀我去，我推辞不掉，第一次排了队。一开始，我总觉得是在浪费时间，心神不宁。但是，听着前后排队的人聊天，我的想法渐渐变了。有说是换乘好几趟电车从远方赶来的学生，也有说每个月都来这家店的老年夫妇，大家都怀着各自的心情在排队。\n等了四十分钟左右，终于进了店。也许是因为等了很久，端上来的拉面吃起来格外香。当然，味道本身也确实很好。但我觉得不仅仅是这样。满怀期待地等待的时间，难道不是让菜的味道更加出色了吗？\n在什么都能马上得到的当今时代，人们往往认为等待是吃亏。但是，也有正因为有等待的时间才能体会到的喜悦。一口断定排队是浪费时间，或许有点可惜。",
+      "en": "You sometimes see a long queue outside a popular ramen shop. In the past, every time I saw such a scene, I thought it incomprehensible to wait as long as an hour for a meal.\nThe other day, though, a friend invited me and I couldn't refuse, so for the first time I joined a queue. At first I felt restless, as if I were wasting time. But as I listened to the conversations of the people in front of and behind me, my thinking gradually changed. There were students who said they had changed trains several times to come from far away, an elderly couple who said they came to this shop every month — everyone was queuing with their own feelings.\nAfter about forty minutes, we finally got in. Perhaps partly because of the long wait, the ramen that was brought tasted exceptionally good. Of course, the flavour itself was certainly good too. But I don't think that was all. Wasn't the time spent waiting in anticipation bringing out the taste of the food even more?\nIn today's world, overflowing with things you can get immediately, waiting tends to be seen as a loss. But there are also pleasures you can enjoy precisely because there is time to wait. It would be a shame to dismiss queues as a waste of time."
+    },
+    "questions": [
+      {
+        "options": [
+          "たびに",
+          "ことなく",
+          "どころか",
+          "以上"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：「以前の私は、そうした光景を見る」，后面「食事のために一時間も待つなんて理解できないと思っていた」是过去反复出现的想法。\n规则：「动词辞书形＋たびに」＝每次……都……（「会うたびに」）。",
+          "en": "Clue: 「以前の私は、そうした光景を見る」, then 「食事のために一時間も待つなんて理解できないと思っていた」: a thought that came back each time.\nRule: Dictionary form + 「たびに」 = every time… (「会うたびに」)."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「見ることなく」是“没看就…”，但他正是看到队伍才这么想的。",
+            "en": "「見ることなく」 means without seeing, but it was seeing the queues that made him think so."
+          },
+          {
+            "zh": "「どころか」是“别说…了，反而”，后面没有和“看到”相反的内容。",
+            "en": "「どころか」 (far from) needs a contrary statement, which doesn't follow."
+          },
+          {
+            "zh": "「以上」表示“既然…就应该”，后面接义务或决心，不接“觉得不可理喻”。",
+            "en": "「以上」 (since) leads to an obligation or resolve, not to 'I thought it incomprehensible'."
+          }
+        ]
+      },
+      {
+        "options": [
+          "そのため",
+          "しかし",
+          "それに",
+          "すなわち"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：前句「時間を無駄にしているような気がして落ち着かなかった」，后面「少しずつ考えが変わってきた」。\n规则：「しかし」＝但是，前后转折。",
+          "en": "Clue: 「時間を無駄にしているような気がして落ち着かなかった」, then 「少しずつ考えが変わってきた」.\nRule: 「しかし」 = but: a turn between the two."
+        },
+        "wrong": [
+          {
+            "zh": "「そのため」表示因果，“觉得浪费时间”推不出“想法改变”。",
+            "en": "「そのため」 (so) — feeling time was wasted doesn't cause his change of mind."
+          },
+          null,
+          {
+            "zh": "「それに」是同方向追加，后文和前文方向相反。",
+            "en": "「それに」 adds a similar point; the next sentence goes the other way."
+          },
+          {
+            "zh": "「すなわち」是换个说法，后文不是对前文的解释。",
+            "en": "「すなわち」 (that is) restates; the next sentence isn't a restatement."
+          }
+        ]
+      },
+      {
+        "options": [
+          "もあってか",
+          "を問わず",
+          "に限って",
+          "をめぐって"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：「待った時間の長さ」后面是「格別においしく感じられた」，接着又说「味そのものも確かによかった。だが、それだけではなかった」——好吃不止一个原因。\n规则：「名词＋もあってか」＝也许部分是因为……：举出一个可能的原因，「も」暗示还有别的原因。",
+          "en": "Clue: 「待った時間の長さ」 is followed by 「格別においしく感じられた」, then 「味そのものも確かによかった。だが、それだけではなかった」: more than one reason.\nRule: Noun + 「もあってか」 = perhaps partly because of…: one likely cause, with 「も」 hinting at others."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「を問わず」是“不管…”，和下文“等待让味道更好”的意思相反。",
+            "en": "「を問わず」 (regardless of) contradicts the point that the wait made it taste better."
+          },
+          {
+            "zh": "「に限って」是“偏偏在…的时候”，多接不如意的事，不接“格外好吃”。",
+            "en": "「に限って」 (of all times) usually introduces something unwelcome, not a treat."
+          },
+          {
+            "zh": "「をめぐって」是“围绕…（争论等）”，后面不能接“觉得好吃”。",
+            "en": "「をめぐって」 (over, concerning a dispute) can't lead into 'it tasted good'."
+          }
+        ]
+      },
+      {
+        "options": [
+          "のではないだろうか",
+          "わけがない",
+          "ことになっている",
+          "というわけではない"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前句「だが、それだけではなかったように思う」，作者在委婉地说自己的看法。\n规则：「〜のではないだろうか」＝不是……吗，委婉的推测或主张。",
+          "en": "Clue: 「だが、それだけではなかったように思う」 shows the author offering his view gently.\nRule: 「〜のではないだろうか」 = wasn't it that…?, a soft guess or claim."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「わけがない」是“不可能”，否定了作者自己的看法。",
+            "en": "「わけがない」 (can't possibly) denies the very idea he is proposing."
+          },
+          {
+            "zh": "「ことになっている」表示规定或预定，不用来表达自己的感受。",
+            "en": "「ことになっている」 states a rule or arrangement, not his impression."
+          },
+          {
+            "zh": "「というわけではない」否定了等待的作用，和前一句「それだけではなかった」矛盾。",
+            "en": "「というわけではない」 denies the wait had any effect, contradicting 「それだけではなかった」."
+          }
+        ]
+      },
+      {
+        "options": [
+          "のは、もったいない",
+          "ほかないのである",
+          "に越したことはない",
+          "べきなのである"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前句「しかし、待つ時間があるからこそ味わえる喜びもある」，空格前「行列は時間の無駄だと決めつける」。\n规则：「〜のは、もったいない」＝……太可惜了：把这种做法评价为错过了好东西。",
+          "en": "Clue: 「しかし、待つ時間があるからこそ味わえる喜びもある」, then 「行列は時間の無駄だと決めつける」 before the blank.\nRule: 「〜のは、もったいない」 = it's a waste to…: the habit misses something good."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「ほかない」是“只能断定”，和作者改变后的想法相反。",
+            "en": "「ほかない」 (have no choice but to dismiss them) is the opposite of his new view."
+          },
+          {
+            "zh": "「に越したことはない」是“最好断定”，和全文的结论相反。",
+            "en": "「に越したことはない」 (it's best to dismiss them) contradicts his conclusion."
+          },
+          {
+            "zh": "「べきなのである」是“应该断定”，和全文的结论相反。",
+            "en": "「べきなのである」 (one should dismiss them) contradicts his conclusion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-107",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "次の文章は、日本語教師が書いたコラムです。",
+    "passage": "日本語を学ぶ留学生から、「日本人はなぜお礼を言うときにも『すみません』と言うのですか」と聞かれたことがある。席を譲ってもらったときも、落とし物を拾ってもらったときも、多くの人は「ありがとう」ではなく「すみません」と口にする。謝る必要のない場面で謝っているように見えて、不思議に感じるらしい。彼の国の言葉では、感謝と謝罪ははっきり別の言葉なのだそうだ。\n[[1]]質問を受けるまで、私自身はこの習慣を特に意識したことがなかった。しかし考えてみると、「すみません」と言うとき、私たちは自分が得をしたこと[[2]]、相手に手間をかけさせたことのほうに目を向けている。席を譲った人は、その分立っていなければならない。落とし物を拾ってくれた人は、わざわざ足を止めてくれた。その負担を思って、「このままでは私の気持ちが済まない」と伝えているのである。[[3]]、「すみません」は謝罪の言葉である以前に、相手の立場を想像する言葉だと言える。\nもっとも、最近は「すみません」より「ありがとう」と言われるほうが気持ちがいいという意見もよく耳にする。確かに、何度も謝られると、[[4]]。こちらは何も悪いことをされたわけではないからだ。親切にした側としては、申し訳なさそうな顔より、うれしそうな顔が見たいものだ。\nだから私は留学生に、どちらを使っても間違いではないと答えたうえで、こう付け加えることにしている。迷ったら「すみません、ありがとうございます」と両方言えばいい。相手への気づかいと自分の喜びを一度に伝えられるのだから、これほど便利な言い方は[[5]]。",
+    "tr": {
+      "zh": "曾有学日语的留学生问我：“日本人为什么道谢的时候也说‘すみません’呢？”别人给自己让座的时候也好，帮自己捡起掉的东西的时候也好，很多人说出口的不是“ありがとう”，而是“すみません”。看上去像是在不必道歉的场合道歉，他似乎觉得很奇怪。据说在他国家的语言里，感谢和道歉是分得清清楚楚的两个词。\n在被问到那样的问题之前，我自己从没有特别留意过这个习惯。但是想一想，说“すみません”的时候，比起自己得了好处，我们更把目光放在让对方费了事这一点上。让座的人，就得相应地站着。帮忙捡东西的人，特地为我们停下了脚步。想到这份负担，我们是在表达“就这样的话我心里过意不去”。也就是说，“すみません”在作为道歉的话之前，可以说是一句想象对方立场的话。\n不过，最近也常听到这样的意见：比起“すみません”，被人说“ありがとう”心里更舒服。确实，被人一再道歉，反而会觉得不自在。因为自己并没有受到什么不好的对待。作为帮了忙的一方，比起一脸过意不去的表情，更想看到高兴的表情。\n所以我先回答留学生“用哪个都不算错”，然后总要补上这么一句：拿不准的时候，就说“すみません、ありがとうございます”，两个都说就行了。既然能把对对方的体贴和自己的喜悦一次传达出去，这么方便的说法恐怕再没有别的了吧。",
+      "en": "A foreign student learning Japanese once asked me, 'Why do Japanese people say sumimasen even when they are thanking someone?' When someone gives up a seat for them, or picks up something they dropped, many people say not arigatou but sumimasen. It looks like apologising where no apology is needed, and it apparently strikes him as strange. In his own language, he said, thanks and apology are clearly separate words.\nUntil I was asked that kind of question, I had never particularly noticed the habit myself. But when I think about it, when we say sumimasen we are looking not so much at what we gained as at the trouble we put the other person to. The person who gave up the seat has to stand for that long. The person who picked up what we dropped went out of their way to stop. Thinking of that burden, we are telling them, 'I can't feel right leaving it at this.' In other words, before it is a word of apology, sumimasen can be called a word that imagines the other person's position.\nThat said, these days I also often hear the opinion that being told arigatou feels better than sumimasen. Certainly, when someone apologises again and again, you end up feeling uneasy instead. After all, nothing bad has been done to you. The one who did the kindness would rather see a happy face than an apologetic one.\nSo, after telling the student that neither is wrong, I always add this: when in doubt, say both — 'sumimasen, arigatou gozaimasu.' Since it conveys your consideration for the other person and your own pleasure at once, there can hardly be another expression as handy as this."
+    },
+    "questions": [
+      {
+        "options": [
+          "ああいう",
+          "そういう",
+          "どういう",
+          "いわゆる"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：空格后是「質問を受けるまで」，这个「質問」就是上一段留学生问的「なぜお礼を言うときにも『すみません』と言うのですか」。\n规则：文章里指刚刚写过的内容用「そ」系：「そういう＋名词」＝那样的……。",
+          "en": "Clue: The blank is followed by 「質問を受けるまで」, and that question is the student's 「なぜお礼を言うときにも『すみません』と言うのですか」 in the paragraph above.\nRule: In writing, something just mentioned is pointed to with the 「そ」 series: 「そういう」 + noun = that kind of…."
+        },
+        "wrong": [
+          {
+            "zh": "「ああいう」指双方早就知道的事，读者是刚从文中读到这个问题的。",
+            "en": "「ああいう」 points to something both sides already know; the reader has only just read the question here."
+          },
+          null,
+          {
+            "zh": "「どういう」是疑问词，“在被问到什么样的问题之前”，句子不成立。",
+            "en": "「どういう」 is a question word; 'until I was asked what kind of question' makes no sentence here."
+          },
+          {
+            "zh": "「いわゆる」是“所谓的”，用于世间通行的说法；留学生的这个问题不是固定的叫法。",
+            "en": "「いわゆる」 (so-called) goes with a set, widely used label; the student's question isn't one."
+          }
+        ]
+      },
+      {
+        "options": [
+          "にしては",
+          "によって",
+          "よりも",
+          "とともに"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：空格后有「相手に手間をかけさせたことのほうに目を向けている」，「〜のほうに」说明是在两件事之间比较。后面几句也只讲对方的负担。\n规则：「AよりもBのほう」＝比起A，更是B。",
+          "en": "Clue: After the blank comes 「相手に手間をかけさせたことのほうに目を向けている」; 「〜のほうに」 shows two things are being compared. The next sentences talk only about the other person's burden.\nRule: 「AよりもBのほう」 = B rather than A."
+        },
+        "wrong": [
+          {
+            "zh": "「にしては」是“就…来说（出乎意料）”，后面要接和预想不符的评价，这里没有。",
+            "en": "「にしては」 (considering…) needs a judgement that goes against expectation, which doesn't follow."
+          },
+          {
+            "zh": "「によって」表示原因、手段，“因为自己得了好处而看向对方的麻烦”，意思不通，也和「のほう」的比较不搭。",
+            "en": "「によって」 gives a cause or means; 'because of our gain we look at their trouble' makes no sense and doesn't match the comparison in 「のほう」."
+          },
+          null,
+          {
+            "zh": "「とともに」是“和…同时”，两边并列；「のほうに」表示的是二者取一。",
+            "en": "「とともに」 (along with) keeps both in view, while 「のほうに」 picks one of the two."
+          }
+        ]
+      },
+      {
+        "options": [
+          "つまり",
+          "ところが",
+          "それでも",
+          "あるいは"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面用让座、捡东西的例子说明「その負担を思って…伝えているのである」，空格后是「相手の立場を想像する言葉だと言える」，把前面的说明归纳成一句话。\n规则：「つまり」＝也就是说，用来归纳、换个说法。",
+          "en": "Clue: The examples of the seat and the dropped item lead to 「その負担を思って…伝えているのである」, and after the blank 「相手の立場を想像する言葉だと言える」 sums that up in one line.\nRule: 「つまり」 = in other words: it restates and sums up."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「ところが」表示转折，后一句和前面的说明方向一致。",
+            "en": "「ところが」 marks a turn, but the next sentence goes the same way as the explanation before it."
+          },
+          {
+            "zh": "「それでも」是“即便如此还是”，前面没有要被克服的不利条件。",
+            "en": "「それでも」 (even so) needs something to push against, and nothing before it plays that role."
+          },
+          {
+            "zh": "「あるいは」是“或者”，用来列出另一种可能；后一句不是另一个选项，而是结论。",
+            "en": "「あるいは」 (or) offers an alternative; the next sentence is a conclusion, not another option."
+          }
+        ]
+      },
+      {
+        "options": [
+          "もっと親切にしたくなるものだ",
+          "相手の気持ちがよく伝わってくる",
+          "お礼を言われたようでうれしい",
+          "かえって落ち着かない気分になる"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：前一句「『ありがとう』と言われるほうが気持ちがいいという意見」，空格前是「確かに」；空格后「こちらは何も悪いことをされたわけではないからだ」「申し訳なさそうな顔より、うれしそうな顔が見たい」。\n推理：「確かに」表示赞同那个意见，所以这里要写被一再道歉时的不舒服；后一句的「からだ」正是在解释为什么不自在。\n容易错：只看「何度も謝られると」这半句，四个选项都通顺；一定要和前后两句连起来看。",
+          "en": "Evidence: The sentence before reports the view 「『ありがとう』と言われるほうが気持ちがいいという意見」 and the blank's sentence opens with 「確かに」; after it come 「こちらは何も悪いことをされたわけではないからだ」 and 「申し訳なさそうな顔より、うれしそうな顔が見たい」.\nReasoning: 「確かに」 agrees with that view, so the blank must say what is uncomfortable about repeated apologies; the following 「からだ」 gives the reason for that unease.\nTrap: With only 「何度も謝られると」 in view, all four read smoothly; the sentences on both sides decide it."
+        },
+        "wrong": [
+          {
+            "zh": "“会想对他更好”是正面的结果，和「確かに」所赞同的意见、以及后面「うれしそうな顔が見たい」相反。",
+            "en": "Wanting to be even kinder is a happy result, against the view 「確かに」 agrees with and against 「うれしそうな顔が見たい」."
+          },
+          {
+            "zh": "“对方的心情传达得很清楚”是在肯定道歉，后一句的「悪いことをされたわけではないからだ」就接不上了。",
+            "en": "'Their feelings come across well' praises the apology, and then 「悪いことをされたわけではないからだ」 no longer follows."
+          },
+          {
+            "zh": "被道歉却“像被道谢一样高兴”，和这一段“道歉不如道谢”的意思正相反。",
+            "en": "Being glad 'as if thanked' is the reverse of this paragraph's point that apology feels worse than thanks."
+          },
+          null
+        ]
+      },
+      {
+        "options": [
+          "あってはならない",
+          "ほかにないだろう",
+          "ないわけではない",
+          "あるにすぎない"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：前半句「相手への気づかいと自分の喜びを一度に伝えられるのだから」是在举出优点作为理由，空格前是「これほど便利な言い方は」。\n规则：「これほど〜はほかにない」＝再没有比这更……的了，是表示最高评价的固定说法；「だろう」把语气放缓。",
+          "en": "Clue: The first half, 「相手への気づかいと自分の喜びを一度に伝えられるのだから」, gives a merit as the reason, and the blank follows 「これほど便利な言い方は」.\nRule: 「これほど〜はほかにない」 = there is nothing else as … as this, a set way of giving top marks; 「だろう」 softens it."
+        },
+        "wrong": [
+          {
+            "zh": "「あってはならない」是“不该有”，把自己推荐的说法否定了。",
+            "en": "「あってはならない」 (must not exist) rejects the very expression the writer recommends."
+          },
+          null,
+          {
+            "zh": "「ないわけではない」是“并非没有”，有保留的说法接不上「のだから」举出的优点。",
+            "en": "「ないわけではない」 (not that there are none) is a hedge that doesn't follow from the merit given with 「のだから」."
+          },
+          {
+            "zh": "「あるにすぎない」是“不过是有而已”，带轻视的语气，和称赞它方便的理由矛盾。",
+            "en": "「あるにすぎない」 (merely exists) belittles it, against the reason praising how handy it is."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-108",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "次の文章は、会社員が雑誌に書いたエッセイです。",
+    "passage": "仕事が遅いと言われ続けてきた私は、長い間、原因は自分の能力にあると思い込んでいた。朝、机に向かうと、その日にやるべきことを紙に書き出す。多い日には二十項目を超える。そして夕方、半分も終わっていない紙を見ては、ため息をつくのが習慣になっていた。残業をしても、項目は翌日に持ち越されるだけだった。\nある日、同じ部署の先輩の机に、妙なメモが貼ってあるのに気がついた。「午前中はメールを見ない」「頼まれてもその場で引き受けない」。ほかにも、「会議の資料は三枚以上作らない」というものまであった。やることではなく、やらないことが並んでいたのである。理由を尋ねると、先輩は「時間は増やせないから、[[1]]」と笑った。\nその晩、私は自分の紙を見直してみた。[[2]]、二十項目のうち、本当に今日でなければならないものは三つか四つしかなかった。残りは、やっておいたほうが安心だという程度のもの[[3]]。それらに少しずつ手をつけるせいで、肝心の仕事がいつまでも片づかなかったのだ。\nそれ以来、私も毎朝、やらないことを先に決めるようにしている。不思議なことに、仕事の量は変わっていないのに、夕方の疲れ方がまるで違う。以前は、終わらなかった項目の数だけ、自分がだめな人間に思えたものだ。終わらなかったこと[[4]]、自分で選んで後回しにしたことなら、気にならないからだろう。\n能力が足りないのだと自分を責める前に、まず抱えているものを数えて、今日はやらないものを決めてみるといい。[[5]]だけで気持ちが楽になる人は、案外多いのではないかと思う。",
+    "tr": {
+      "zh": "一直被人说做事慢的我，长期以来认定原因在于自己的能力。早上一坐到桌前，就把当天该做的事写在纸上。多的时候超过二十项。然后到了傍晚，看着连一半都没做完的那张纸叹气，成了我的习惯。就算加班，那些项目也只是被带到第二天而已。\n有一天，我注意到同部门前辈的桌上贴着一张奇怪的便条。“上午不看邮件”“别人拜托的事不当场答应”。除此之外，甚至还有“会议资料不做三页以上”这样的。上面列的不是要做的事，而是不做的事。我问他理由，前辈笑着说：“时间增加不了，所以先定好能减掉的东西啊。”\n那天晚上，我重新看了看自己的那张纸。结果发现，二十项当中，真正非今天做不可的只有三四项。剩下的，不过是“做了会比较安心”这种程度的事。正因为每一件都去碰一点，最要紧的工作才总也做不完。\n从那以后，我也每天早上先决定不做的事。奇怪的是，工作量并没有变，傍晚的疲劳感却完全不同。以前，有多少项没做完，就觉得自己有多没用。大概是因为，即使同样是没做完的事，如果是自己选择往后放的，就不会在意吧。\n在责备自己能力不够之前，不妨先数一数手上的事，定下今天不做的。我想，只要这样做心里就会轻松起来的人，出乎意料地多吧。",
+      "en": "Having been told for years that I was slow at my work, I long believed the cause lay in my own ability. In the morning, as soon as I sat at my desk, I wrote out on paper what had to be done that day. On busy days it ran to more than twenty items. Then in the evening I would look at the sheet, not even half finished, and sigh — that had become a habit. Even if I worked overtime, the items were simply carried over to the next day.\nOne day I noticed some odd notes stuck on the desk of a senior colleague in my department. 'No email in the morning.' 'Don't agree on the spot when asked.' There was even one that said, 'No more than two pages of material for a meeting.' What was listed was not things to do but things not to do. When I asked why, he laughed and said, 'You can't add time, so I decide first what I can cut.'\nThat evening I looked again at my own sheet. When I did, I found that of the twenty items only three or four really had to be done today. The rest were no more than things it would feel safer to have done. Because I kept doing a little of each, the work that mattered never got finished.\nSince then I too decide every morning, first, what I won't do. Strangely, though the amount of work hasn't changed, I am tired in a completely different way in the evening. I used to feel worthless in proportion to the number of items left undone. It is probably because, even when something is left unfinished, it doesn't bother you if you chose to put it off yourself.\nBefore blaming yourself for lacking ability, try counting what you are carrying and deciding what you won't do today. I suspect there are more people than you'd think who would feel lighter just by doing that."
+    },
+    "questions": [
+      {
+        "options": [
+          "早く出勤するようにしているんだ",
+          "頼まれたことは全部引き受けるんだ",
+          "減らせるものを先に決めておくんだ",
+          "やることを残らず書き出すんだ"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：便条上写的是「午前中はメールを見ない」「頼まれてもその場で引き受けない」，前一句说「やることではなく、やらないことが並んでいた」；空格前是「時間は増やせないから」。\n推理：既然时间增加不了，能做的就是减少要做的事——这正好说明了为什么要写“不做的事”。",
+          "en": "Evidence: The notes say 「午前中はメールを見ない」 and 「頼まれてもその場で引き受けない」, and the sentence before sums up 「やることではなく、やらないことが並んでいた」; the blank follows 「時間は増やせないから」.\nReasoning: If time can't be added, what's left is to cut the things to do — which explains why he lists what he won't do."
+        },
+        "wrong": [
+          {
+            "zh": "早点上班等于增加时间，和他刚说的「時間は増やせない」矛盾。",
+            "en": "Coming in early is adding time, against what he has just said: 「時間は増やせない」."
+          },
+          {
+            "zh": "便条上写着「頼まれてもその場で引き受けない」，“全部答应”正好相反。",
+            "en": "His note says 「頼まれてもその場で引き受けない」; taking on everything is the opposite."
+          },
+          null,
+          {
+            "zh": "前一句说便条上「やることではなく、やらないことが並んでいた」，“把要做的事全写出来”是作者自己原来的做法。",
+            "en": "The sentence before says the notes listed 「やることではなく、やらないこと」; writing out everything to do is the writer's own old habit."
+          }
+        ]
+      },
+      {
+        "options": [
+          "それなのに",
+          "すると",
+          "ところで",
+          "なぜなら"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：前一句「自分の紙を見直してみた」是一个动作，空格后「三つか四つしかなかった」是做了这个动作之后发现的事。\n规则：「すると」＝于是、结果（发现）……：前面的动作之后，紧接着看到的结果。",
+          "en": "Clue: 「自分の紙を見直してみた」 is an action, and 「三つか四つしかなかった」 after the blank is what that action turned up.\nRule: 「すると」 = and then / when I did: what is seen right after the action before it."
+        },
+        "wrong": [
+          {
+            "zh": "「それなのに」表示“明明…却…”，前后句没有矛盾关系。",
+            "en": "「それなのに」 (and yet) needs the two sentences to clash, and they don't."
+          },
+          null,
+          {
+            "zh": "「ところで」用来换话题，后一句还在说那张纸。",
+            "en": "「ところで」 (by the way) changes the subject, but the next sentence is still about the sheet."
+          },
+          {
+            "zh": "「なぜなら」后面是说明理由（常和「からだ」呼应），“只有三四项”不是重新看的理由，而是结果。",
+            "en": "「なぜなら」 introduces a reason (usually with 「からだ」); 'only three or four' is the result of looking, not the reason for it."
+          }
+        ]
+      },
+      {
+        "options": [
+          "であるはずがなかった",
+          "でなければならなかった",
+          "どころではなかった",
+          "にすぎなかった"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：前一句「本当に今日でなければならないものは三つか四つしかなかった」，空格前是「やっておいたほうが安心だという程度のもの」——「程度」说明分量不重。\n规则：「名词＋にすぎない」＝只不过是……，表示分量小、不重要。",
+          "en": "Clue: The sentence before says 「本当に今日でなければならないものは三つか四つしかなかった」, and the blank follows 「やっておいたほうが安心だという程度のもの」, where 「程度」 marks it as minor.\nRule: Noun + 「にすぎない」 = no more than…: small, unimportant."
+        },
+        "wrong": [
+          {
+            "zh": "「はずがなかった」是“不可能是”，等于否定了自己刚看到的事实。",
+            "en": "「はずがなかった」 (couldn't have been) denies what he has just seen for himself."
+          },
+          {
+            "zh": "「でなければならなかった」是“必须是”，表示要求；这里是在说看了之后发现的事实。",
+            "en": "「でなければならなかった」 (had to be) states a requirement; this sentence reports what he found."
+          },
+          {
+            "zh": "「どころではなかった」是“远不止这种程度”，那样剩下的事就很重要了，和下一句“因为去碰它们才耽误了要紧的工作”矛盾。",
+            "en": "「どころではなかった」 (far more than that) would make the rest important, against the next sentence, where touching them holds up the work that matters."
+          },
+          null
+        ]
+      },
+      {
+        "options": [
+          "にしても",
+          "にしては",
+          "にとって",
+          "について"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格前「終わらなかったこと」，后面「自分で選んで後回しにしたことなら、気にならない」——同样是没做完，条件不同，感受就不同。\n规则：「名词＋にしても」＝即使（同样）是……：先承认这一点，再说后面的情况。",
+          "en": "Clue: 「終わらなかったこと」 comes before the blank and 「自分で選んで後回しにしたことなら、気にならない」 after it: unfinished either way, but the feeling changes with the condition.\nRule: Noun + 「にしても」 = even if it is…: grant that much, then say what follows."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「にしては」是“就…来说（却…）”，后面要接出乎意料的评价，这里接的是条件。",
+            "en": "「にしては」 (for a…) calls for a surprising judgement; what follows here is a condition."
+          },
+          {
+            "zh": "「にとって」前面是人或组织，表示“对…来说”；「終わらなかったこと」不是做判断的主体。",
+            "en": "「にとって」 follows a person or group (for…); 「終わらなかったこと」 is not someone who judges."
+          },
+          {
+            "zh": "「について」是“关于…”，后面要接说、想、调查等，接不上「自分で選んで後回しにしたことなら」。",
+            "en": "「について」 (about) leads to speaking, thinking or looking into, not to 「自分で選んで後回しにしたことなら」."
+          }
+        ]
+      },
+      {
+        "options": [
+          "ああする",
+          "どうする",
+          "そうなる",
+          "そうする"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：前一句「抱えているものを数えて、今日はやらないものを決めてみるといい」是建议读者做的动作，空格后是「だけで気持ちが楽になる」。\n规则：指前一句刚说过的动作用「そうする」＝那样做。",
+          "en": "Clue: 「抱えているものを数えて、今日はやらないものを決めてみるといい」 recommends an action, and the blank is followed by 「だけで気持ちが楽になる」.\nRule: An action named in the sentence before is picked up with 「そうする」 = do that."
+        },
+        "wrong": [
+          {
+            "zh": "「ああする」指双方都早已知道的做法，而这里指的是前一句刚写的内容。",
+            "en": "「ああする」 points to a way of doing things both sides already know; here it is what the last sentence has just said."
+          },
+          {
+            "zh": "「どうする」是疑问，“只要怎么做就轻松”，句子不成立。",
+            "en": "「どうする」 is a question; 'just by doing what' makes no sentence."
+          },
+          {
+            "zh": "「そうなる」是“变成那样”，前一句说的是自己去数、去决定，不是自然的变化。",
+            "en": "「そうなる」 (become so) is for a change that just happens; the sentence before is about counting and deciding yourself."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-109",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "次の文章は、地域の情報誌に載った読者のエッセイです。",
+    "passage": "駅から自宅までの道は、十年間ずっと同じでした。大通りをまっすぐ歩いて七分。途中にあるのは銀行とコンビニくらいで、特に面白いものはありません。ほかの道を通ろうと考えたこと[[1]]ありませんでした。毎日のことですから、一分でも早く家に着くほうがいいに決まっていると思っていたのです。\nところが先月、大通りで水道工事が始まり、一本裏の細い道を歩かなければならなくなりました。初めは面倒だとしか思いませんでした。街灯が少なくて暗いうえ、道が曲がっていて歩きにくかったからです。[[2]]、三日目の夕方、どこからかいい香りがしてきて、思わず足を止めました。見ると、古い木造の家の一階が小さな豆腐屋になっています。店先では、白い帽子をかぶったおばあさんが、大きな鍋の前に立っていました。十年も近くに住んでいながら、[[3]]。\nその日買った豆腐は、スーパーのものとは比べものにならないほどおいしく、今では週に二度は寄るようになりました。店のおばあさんとも顔なじみになり、季節の野菜のおいしい食べ方を教えてもらうこともあります。仕事で疲れて帰る日も、店の明かりが見えるとほっとします。\n工事はもう終わりましたが、私は今も裏の道を歩いています。家に着くまでの時間は、前より三分ほど長くなりました。けれども、[[4]]三分を惜しいと思ったことは一度もありません。早く着くことばかり考えていた頃の私は、家と駅の間にあるものを何も見ていなかった[[5]]。\n近道がいつもいちばんいい道だとは限らない。そんな当たり前のことを、工事の看板に教えられたような気がします。",
+    "tr": {
+      "zh": "从车站到家的路，十年来一直是同一条。沿着大街笔直走七分钟。路上有的不过是银行和便利店，没什么特别有意思的东西。我连想都没想过要走别的路。因为是每天的事，我一直认为，哪怕早一分钟到家也肯定更好。\n可是上个月，大街上开始了自来水管道施工，我不得不走后面一条的小路。起初只觉得麻烦。因为路灯少、很暗，再加上路弯弯曲曲不好走。但是，第三天傍晚，不知从哪里飘来一阵好闻的香味，我不由得停下了脚步。一看，一栋旧木造房子的一楼是一家小小的豆腐店。店门口，一位戴着白帽子的老奶奶站在一口大锅前。在附近住了十年，我竟然不知道有这样一家店。\n那天买的豆腐，好吃得超市的根本没法比，现在我每星期至少去两次。和店里的老奶奶也混熟了，有时她还会教我时令蔬菜怎么做好吃。工作累了回家的日子，一看到店里的灯光就松一口气。\n施工已经结束了，但我现在还是走后面那条路。到家的时间比以前长了三分钟左右。可是，我一次也没有觉得那三分钟可惜。我想，只想着早点到家的那时候的我，大概对家和车站之间的东西什么都没看见吧。\n近路不一定总是最好的路。这么理所当然的事，我觉得好像是施工的告示牌教给我的。",
+      "en": "For ten years my way home from the station was always the same: seven minutes straight along the main street. All there is on the way is a bank and a convenience store or so, nothing of any interest. I had never even thought of taking another route. Since I walk it every day, I was sure that getting home even one minute sooner had to be better.\nLast month, however, waterworks began on the main street, and I had to walk along a narrow street one block behind it. At first I thought of it only as a nuisance, because there were few street lamps and it was dark, and besides the road wound about and was hard to walk on. But on the evening of the third day, a lovely smell drifted from somewhere and I stopped in spite of myself. I looked, and the ground floor of an old wooden house was a small tofu shop. At the front, an old woman in a white cap was standing before a large pot. Though I had lived nearby for ten whole years, I had not known there was such a shop.\nThe tofu I bought that day was so good that the supermarket's doesn't bear comparison, and now I drop in at least twice a week. I have got to know the old woman at the shop, and sometimes she tells me good ways to eat the vegetables in season. Even on days when I come home tired from work, I feel relieved when I see the shop's light.\nThe works are finished now, but I still walk along the back street. It takes about three minutes longer than before to get home. Yet I have never once begrudged those three minutes. I think that the me of those days, who thought only of arriving quickly, was probably seeing nothing of what lay between home and the station.\nThe shortest way is not always the best way. I feel as if a construction signboard taught me something that obvious."
+    },
+    "questions": [
+      {
+        "options": [
+          "こそ",
+          "だけ",
+          "さえ",
+          "ほど"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：前面「十年間ずっと同じでした」，空格前后是「ほかの道を通ろうと考えたこと（　）ありませんでした」——别说真的走，连“想”都没有。\n规则：「名词＋さえ＋ない」＝连……都没有：举出最起码的一项，表示其他更不用说。",
+          "en": "Clue: After 「十年間ずっと同じでした」 comes 「ほかの道を通ろうと考えたこと（　）ありませんでした」: never mind taking one, there wasn't even the thought.\nRule: Noun + 「さえ」 + 「ない」 = not even…: the least thing is named, so the rest goes without saying."
+        },
+        "wrong": [
+          {
+            "zh": "「こそ」是“正是”的强调，「〜こそないが」后面要有转折，这里句子就此结束。",
+            "en": "「こそ」 stresses 'this very'; 「〜こそないが」 needs a contrast to follow, and the sentence ends here."
+          },
+          {
+            "zh": "「だけ」是“只有”，“只有想过的事没有”，意思不通。",
+            "en": "「だけ」 (only) gives 'only the thought didn't exist', which makes no sense."
+          },
+          null,
+          {
+            "zh": "「ほど」表示程度或比较，「考えたことほどありません」不成句。",
+            "en": "「ほど」 marks degree or comparison; 「考えたことほどありません」 is not a sentence."
+          }
+        ]
+      },
+      {
+        "options": [
+          "しかし",
+          "したがって",
+          "そのうえ",
+          "たとえば"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面是「初めは面倒だとしか思いませんでした」和它的理由（又暗又不好走），空格后是「いい香りがしてきて、思わず足を止めました」——从这里开始出现好事。\n规则：「しかし」＝但是，前后内容方向相反。",
+          "en": "Clue: Before the blank are 「初めは面倒だとしか思いませんでした」 and its reasons (dark, hard to walk); after it, 「いい香りがしてきて、思わず足を止めました」 — the good part begins.\nRule: 「しかし」 = but: the two sides point opposite ways."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「したがって」表示因果，“又暗又难走”推不出“闻到香味停下脚步”。",
+            "en": "「したがって」 (therefore) — dark and hard to walk doesn't lead to stopping for a lovely smell."
+          },
+          {
+            "zh": "「そのうえ」是同方向的追加，后一句是好事，和前面的抱怨方向相反。",
+            "en": "「そのうえ」 adds in the same direction, but what follows is pleasant, against the complaints before it."
+          },
+          {
+            "zh": "「たとえば」是举例，后一句不是“麻烦”的例子。",
+            "en": "「たとえば」 gives an example, and the next sentence isn't an example of the nuisance."
+          }
+        ]
+      },
+      {
+        "options": [
+          "その店にはもう何度も通っていました",
+          "そんな店があるとは知りませんでした",
+          "引っ越したいとは思いませんでした",
+          "まさか道に迷うとは思いませんでした"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：第一段「ほかの道を通ろうと考えたことさえありませんでした」，这一段「見ると、古い木造の家の一階が小さな豆腐屋になっています」；空格前是「十年も近くに住んでいながら」。\n推理：「〜ながら」在这里是“虽然……却……”。住得这么近、这么久，照理应该知道，却不知道——作者是这天才第一次发现这家店。\n容易错：下一段的「今では週に二度は寄るようになりました」是后来的事，不能据此选“已经去过很多次”。",
+          "en": "Evidence: Paragraph one has 「ほかの道を通ろうと考えたことさえありませんでした」, and this paragraph 「見ると、古い木造の家の一階が小さな豆腐屋になっています」; the blank follows 「十年も近くに住んでいながら」.\nReasoning: 「〜ながら」 here means 'although'. Living so near for so long, one would expect to know — yet he didn't; this is the day he first finds the shop.\nTrap: 「今では週に二度は寄るようになりました」 in the next paragraph is what came later; it doesn't support 'had been there many times'."
+        },
+        "wrong": [
+          {
+            "zh": "作者十年来从没走过这条路，这天才看到这家店，不可能“已经去过很多次”；而且和表示转折的「住んでいながら」也接不上。",
+            "en": "He had never walked this street in ten years and sees the shop for the first time today, so he can't have been there often; nor does it follow the 'although' of 「住んでいながら」."
+          },
+          null,
+          {
+            "zh": "文中完全没有提到搬家，和刚发现豆腐店的场面接不上。",
+            "en": "Moving house is nowhere in the text and has nothing to do with the moment he finds the tofu shop."
+          },
+          {
+            "zh": "作者并没有迷路，他是闻到香味自己停下来的。",
+            "en": "He didn't lose his way; he stopped because of the smell."
+          }
+        ]
+      },
+      {
+        "options": [
+          "あの",
+          "どの",
+          "ある",
+          "その"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：前一句「前より三分ほど長くなりました」，空格后是「三分を惜しいと思ったことは一度もありません」——指的就是刚说的那三分钟。\n规则：文章里指前一句刚出现的内容用「その」。",
+          "en": "Clue: The sentence before says 「前より三分ほど長くなりました」, and after the blank comes 「三分を惜しいと思ったことは一度もありません」 — the same three minutes.\nRule: In writing, what the previous sentence has just mentioned is picked up with 「その」."
+        },
+        "wrong": [
+          {
+            "zh": "「あの」指双方早已共同知道的事物，这里是前一句刚写的内容。",
+            "en": "「あの」 points to something both already share; here it is what the previous sentence has just said."
+          },
+          {
+            "zh": "「どの」是疑问词，“哪三分钟”，句子不成立。",
+            "en": "「どの」 is a question word (which three minutes), and no sentence results."
+          },
+          {
+            "zh": "「ある」是“某个”，指不特定的东西；这里说的是特定的、多出来的那三分钟。",
+            "en": "「ある」 (a certain) is for something unspecified; these are the specific extra three minutes."
+          },
+          null
+        ]
+      },
+      {
+        "options": [
+          "わけがありません",
+          "のだろうと思います",
+          "ものではありません",
+          "ことになっています"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：空格前「早く着くことばかり考えていた頃の私は、家と駅の間にあるものを何も見ていなかった」，是现在回头看过去的自己。豆腐店就在附近却十年没发现，正说明“什么都没看见”。\n规则：「〜のだろうと思います」＝我想大概是……：对过去的事做出自己的解释。",
+          "en": "Clue: 「早く着くことばかり考えていた頃の私は、家と駅の間にあるものを何も見ていなかった」 is the writer looking back at his earlier self. Missing a tofu shop nearby for ten years is just what 'seeing nothing' means.\nRule: 「〜のだろうと思います」 = I suppose it was that…: the writer's own reading of the past."
+        },
+        "wrong": [
+          {
+            "zh": "「わけがありません」是“不可能”，变成“不可能什么都没看见”，和十年没发现豆腐店的事实相反。",
+            "en": "「わけがありません」 (can't be) gives 'he can't have seen nothing', against his missing the shop for ten years."
+          },
+          null,
+          {
+            "zh": "「ものではありません」接在动词辞书形后面表示“不应该…”，是劝告，接不上过去的事实「見ていなかった」。",
+            "en": "「ものではありません」 (one shouldn't) follows a dictionary form as advice; it can't attach to the past fact 「見ていなかった」."
+          },
+          {
+            "zh": "「ことになっています」表示规定或安排，不用来回顾自己过去的状态。",
+            "en": "「ことになっています」 states a rule or arrangement, not a look back at how he used to be."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-110",
+    "type": "bunshou",
+    "difficulty": 3,
+    "intro": "次の文章は、新聞に載ったコラムです。",
+    "passage": "スマートフォンで写真を撮るようになってから、私の手元にある写真は数万枚に増えた。フィルムの時代には、一年に撮る写真はせいぜい百枚ほどだったから、数[[1]]何百倍にもなったことになる。\nでは、思い出もそれだけ豊かになったのだろうか。残念ながら、[[2]]とは言いがたい。旅行先で何十枚も撮った料理や景色の写真を、帰ってから見返すことはほとんどない。それどころか、どこに保存したのかさえ思い出せないものも多い。撮った瞬間に安心して、目の前のものをよく見なくなっているのかもしれない。\n先日、実家の片づけをしていて、古いアルバムを見つけた。色のあせた写真が一ページに四枚ずつ貼られ、横に母の字で日付と短い言葉が書いてある。「初めての海。泣いてばかり」といった具合だ。枚数は少ないのに、一枚見るごとにその日の天気や会話まで浮かんできた。当時、フィルムは高く、失敗は許されなかった。[[3]]、撮る前によく見て、撮った後は選んで貼るという手間が必要だった。その手間こそが、[[4]]。\n技術は、撮ることと残すことを限りなく簡単にしてくれた。一日に何十枚撮っても、お金は一円もかからない。しかし、簡単になった分だけ、一枚一枚に向き合う時間は失われた。記録が増えれば記憶も増えるというのは、私たちの思い込みに[[5]]。\n最近、私は月に一度、その月に撮った写真の中から十枚だけを選んで印刷することにしている。選ぶためには、すべてをもう一度見なければならない。面倒ではあるが、その時間が意外に楽しい。先月選んだ十枚は、台所の壁に貼ってある。",
+    "tr": {
+      "zh": "自从用智能手机拍照以来，我手头的照片增加到了几万张。胶卷时代，一年拍的照片顶多一百张左右，所以从数量上说，等于增加了几百倍。\n那么，回忆也相应地变得丰富了吗？很遗憾，似乎不能这么说。在旅行地拍了几十张的菜肴和风景的照片，回来以后几乎不会再看。不仅如此，连存在哪里都想不起来的也很多。也许是按下快门的那一刻就放了心，不再好好看眼前的东西了。\n前几天，我在老家收拾东西，发现了旧相册。褪了色的照片每页贴四张，旁边是母亲的字迹，写着日期和简短的话。比如“第一次看海。一直在哭”。张数虽然少，但每看一张，连那天的天气和说过的话都浮现出来。当时，胶卷很贵，不允许拍坏。因此，拍之前要好好看，拍完以后要挑出来贴上，这些工夫是少不了的。正是那份工夫，让记忆变得牢靠。\n技术让“拍”和“留”变得无比简单。一天拍几十张，也一分钱都不花。但是，变简单了多少，面对每一张照片的时间就失去了多少。“记录多了，记忆也会多”，这也许只不过是我们的一厢情愿。\n最近，我每个月一次，从当月拍的照片里只选出十张打印出来。要选，就得把所有照片再看一遍。虽然麻烦，那段时间却意外地快乐。上个月选的十张，贴在厨房的墙上。",
+      "en": "Since I began taking pictures with a smartphone, the photographs I have on hand have grown to tens of thousands. In the days of film I took a hundred or so a year at most, so in terms of numbers they have multiplied several hundred times.\nWell then, have my memories grown that much richer? Unfortunately, it doesn't look as if I can say so. I hardly ever look back, once home, at the dozens of pictures of food and scenery I took on a trip. Far from it: there are many I can't even remember where I saved. Perhaps I feel reassured the moment I take the picture and stop looking properly at what is in front of me.\nThe other day, clearing up at my parents' house, I found an old album. Faded photographs were pasted four to a page, with the date and a few words beside them in my mother's hand — 'First time at the sea. Cried the whole time', that sort of thing. Few as they were, each one I looked at brought back even that day's weather and conversations. In those days film was expensive and mistakes were not allowed. For that reason, it took effort: looking carefully before shooting, then choosing and pasting afterwards. It was that very effort that made the memories firm.\nTechnology has made taking and keeping pictures endlessly easy. Take dozens a day and it costs not a single yen. But to the same degree that it became easy, the time spent facing each picture was lost. That more records mean more memories may be no more than an assumption of ours.\nLately, once a month, I choose just ten pictures from those I took that month and print them. To choose, I have to look at all of them once more. It is a bother, but that time is surprisingly enjoyable. The ten I chose last month are on the kitchen wall."
+    },
+    "questions": [
+      {
+        "options": [
+          "のもとでは",
+          "にとっては",
+          "のわりには",
+          "のうえでは"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：前面拿「数万枚」和「せいぜい百枚ほど」比较，空格后是「何百倍にもなったことになる」；下一段马上问「では、思い出もそれだけ豊かになったのだろうか」——先只看“数量”这一面。\n规则：「名词＋のうえでは」＝从……这方面看：「数のうえでは」＝从数量上说（暗示实质未必如此）。",
+          "en": "Clue: 「数万枚」 is set against 「せいぜい百枚ほど」, and after the blank comes 「何百倍にもなったことになる」; the next paragraph at once asks 「では、思い出もそれだけ豊かになったのだろうか」 — so this looks at number alone.\nRule: Noun + 「のうえでは」 = as far as … goes: 「数のうえでは」 = in terms of numbers (hinting the substance may differ)."
+        },
+        "wrong": [
+          {
+            "zh": "「のもとで」是“在…（条件、指导）之下”，「数」不是条件或指导，「数のもとでは」说不通。",
+            "en": "「のもとで」 means under (a condition, someone's guidance); 「数」 is neither, so 「数のもとでは」 doesn't work."
+          },
+          {
+            "zh": "「にとっては」前面要是人或组织，「数」不是判断的主体。",
+            "en": "「にとっては」 needs a person or group before it; 「数」 is not one."
+          },
+          {
+            "zh": "「のわりには」是“和…不相称”，后面要接出乎意料的评价，不能接“增加了几百倍”这个计算结果。",
+            "en": "「のわりには」 (considering…) needs an unexpected judgement after it, not the plain result of a calculation."
+          },
+          null
+        ]
+      },
+      {
+        "options": [
+          "こう",
+          "そう",
+          "ああ",
+          "どう"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：前一句是提问「思い出もそれだけ豊かになったのだろうか」，空格后是「とは言いがたい」——回答的就是前一句的内容。\n规则：指前面刚说过的内容用「そう」：「そうとは言えない」＝不能那么说。",
+          "en": "Clue: The sentence before asks 「思い出もそれだけ豊かになったのだろうか」, and the blank is followed by 「とは言いがたい」 — the answer refers to what was just asked.\nRule: What has just been said is picked up with 「そう」: 「そうとは言えない」 = one can't say so."
+        },
+        "wrong": [
+          {
+            "zh": "「こう」多指下面要说的内容，这里指的是前一句的提问。",
+            "en": "「こう」 mostly points to what comes next; here the reference is to the question just asked."
+          },
+          null,
+          {
+            "zh": "「ああ」指双方早已知道的内容，不用来指文章里刚写的句子。",
+            "en": "「ああ」 points to something both already know, not to a sentence just written."
+          },
+          {
+            "zh": "「どう」是疑问词，「どうとは言いがたい」不成句。",
+            "en": "「どう」 is a question word; 「どうとは言いがたい」 is not a sentence."
+          }
+        ]
+      },
+      {
+        "options": [
+          "それでも",
+          "ところが",
+          "そのため",
+          "あるいは"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：前一句「フィルムは高く、失敗は許されなかった」，空格后「撮る前によく見て、撮った後は選んで貼るという手間が必要だった」——因为贵、不能失败，所以要花工夫。\n规则：「そのため」＝因此，前面是原因，后面是结果。",
+          "en": "Clue: 「フィルムは高く、失敗は許されなかった」 comes before the blank and 「撮る前によく見て、撮った後は選んで貼るという手間が必要だった」 after it: expensive, no mistakes allowed, hence the effort.\nRule: 「そのため」 = for that reason: cause before, result after."
+        },
+        "wrong": [
+          {
+            "zh": "「それでも」是“尽管如此”，后面应是和前面相反的事，这里是顺接的结果。",
+            "en": "「それでも」 (even so) needs something that runs against what precedes; this is a straightforward result."
+          },
+          {
+            "zh": "「ところが」表示意外的转折，“贵、不能失败”和“要花工夫”之间没有转折。",
+            "en": "「ところが」 marks an unexpected turn, and there is none between 'expensive, no mistakes' and 'effort was needed'."
+          },
+          null,
+          {
+            "zh": "「あるいは」是“或者”，后一句不是另一种可能，而是结果。",
+            "en": "「あるいは」 (or) offers an alternative; the next sentence is a result."
+          }
+        ]
+      },
+      {
+        "options": [
+          "記憶を確かにしていたのである",
+          "写真の数を増やしていたのである",
+          "撮影を簡単にしてくれたのである",
+          "思い出を薄れさせていたのである"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：这一段说旧相册「枚数は少ないのに、一枚見るごとにその日の天気や会話まで浮かんできた」，原因是「撮る前によく見て、撮った後は選んで貼るという手間」；空格前「その手間こそが」。下一段又说「簡単になった分だけ、一枚一枚に向き合う時間は失われた」。\n推理：张数少却记得清楚，作者把原因归到“工夫”上；所以「その手間こそが」后面是工夫带来的好处——让记忆牢靠。\n容易错：别被「手間」这个带负面感觉的词带走，「こそ」在这里是把它当作优点来强调。",
+          "en": "Evidence: Of the old album this paragraph says 「枚数は少ないのに、一枚見るごとにその日の天気や会話まで浮かんできた」, and the cause given is 「撮る前によく見て、撮った後は選んで貼るという手間」; the blank follows 「その手間こそが」. The next paragraph adds 「簡単になった分だけ、一枚一枚に向き合う時間は失われた」.\nReasoning: Few pictures, yet vivid memories — and the writer puts that down to the effort; so after 「その手間こそが」 comes what the effort gave: firm memories.\nTrap: Don't be led by the negative ring of 「手間」; 「こそ」 holds it up here as the good thing."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "前面说「枚数は少ないのに」，照片数量并没有增加；数量多的是现在的手机照片。",
+            "en": "The text says 「枚数は少ないのに」: the number was small; it is today's phone pictures that are many."
+          },
+          {
+            "zh": "「手間」是费工夫，和“让拍摄变简单”正相反；让它变简单的是下一段的「技術」。",
+            "en": "「手間」 is effort, the opposite of making shooting easy; what made it easy is 「技術」 in the next paragraph."
+          },
+          {
+            "zh": "旧相册「一枚見るごとに…浮かんできた」，回忆并没有变淡，而是很清楚。",
+            "en": "The old album brought everything back (「一枚見るごとに…浮かんできた」); the memories hadn't faded."
+          }
+        ]
+      },
+      {
+        "options": [
+          "かぎったことではない",
+          "こたえなければならない",
+          "すぎないのかもしれない",
+          "よるものとは言えない"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：前面说照片多了却不再看、连存在哪里都想不起来，上一句「一枚一枚に向き合う時間は失われた」；空格前是「記録が増えれば記憶も増えるというのは、私たちの思い込みに」。\n规则：「名词＋にすぎない」＝只不过是……；加上「のかもしれない」，语气变得委婉。",
+          "en": "Clue: More pictures, yet never looked at and not even findable, and just before, 「一枚一枚に向き合う時間は失われた」; the blank follows 「記録が増えれば記憶も増えるというのは、私たちの思い込みに」.\nRule: Noun + 「にすぎない」 = no more than…; 「のかもしれない」 softens it."
+        },
+        "wrong": [
+          {
+            "zh": "「に限ったことではない」是“不只限于…”，前面要是范围；“不只限于我们的想当然”在这里意思不通。",
+            "en": "「に限ったことではない」 (not limited to) needs a range before it; 'not limited to our assumption' means nothing here."
+          },
+          {
+            "zh": "「にこたえる」是“回应（期待、要求）”，「思い込みにこたえなければならない」和上下文无关。",
+            "en": "「にこたえる」 is to meet (hopes, demands); 'must meet our assumption' has nothing to do with the context."
+          },
+          null,
+          {
+            "zh": "「思い込みによるものとは言えない」是“不能说是出于想当然”，等于认为记录多记忆就多，和前面的论述相反。",
+            "en": "「思い込みによるものとは言えない」 (can't be put down to an assumption) would accept that more records mean more memories, against the argument so far."
+          }
+        ]
+      }
+    ]
+  }
+]

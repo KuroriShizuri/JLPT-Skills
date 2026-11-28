@@ -1,0 +1,57 @@
+{
+  "character": "万",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["diez mil"],
+    "en": ["ten thousand"]
+  },
+  "onyomi": ["マン", "バン"],
+  "kunyomi": [],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "一万[いちまん]",
+      "meaning": {
+        "es": "diez mil",
+        "en": "ten thousand"
+      }
+    },
+    {
+      "word": "万[まん]",
+      "meaning": {
+        "es": "diez mil",
+        "en": "ten thousand"
+      }
+    },
+    {
+      "word": "万年[まんねん]",
+      "meaning": {
+        "es": "diez mil años",
+        "en": "ten thousand years"
+      }
+    },
+    {
+      "word": "万一[まんいち]",
+      "meaning": {
+        "es": "por si acaso",
+        "en": "just in case"
+      }
+    },
+    {
+      "word": "万引[まんび]き",
+      "meaning": {
+        "es": "robo en una tienda",
+        "en": "shoplifting"
+      }
+    },
+    {
+      "word": "万歳[ばんざい]",
+      "meaning": {
+        "es": "¡hurra!",
+        "en": "hurray!"
+      }
+    }
+  ],
+  "similar": ["方"]
+}

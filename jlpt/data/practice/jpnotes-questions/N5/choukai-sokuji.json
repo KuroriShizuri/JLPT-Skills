@@ -1,0 +1,1747 @@
+[
+ {
+  "id": "n5-ck-501",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "すみません、ここに すわっても いいですか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "ええ、どうぞ どうぞ。",
+   "はい、すわりました。",
+   "いいえ、すわって ください。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "不好意思，我可以坐这里吗？"
+    ],
+    "options": [
+     "请坐请坐。",
+     "是的，坐下了。",
+     "不，请坐。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Excuse me, may I sit here?"
+    ],
+    "options": [
+     "Sure, go ahead.",
+     "Yes, I sat down.",
+     "No, please sit."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的问：「すみません、ここに すわっても いいですか。」\n推理：「〜ても いいですか」是请求许可，被问的男的同意时用「どうぞ」回应，说两遍更显热情。回答的是对方能不能坐，不是自己坐没坐。",
+   "en": "Evidence: The woman asks: 「すみません、ここに すわっても いいですか。」\nReasoning: 「〜ても いいですか」 asks for permission; the man, who is being asked, grants it with 「どうぞ」, doubled to sound warm. He answers whether she may sit, not whether he sat."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「すわりました」照搬了问句里的动词，说的是自己已经坐了，没有回答她能不能坐。",
+    "en": "「すわりました」 echoes the verb from the question and says he has already sat; it doesn't say whether she may sit."
+   },
+   {
+    "zh": "先说「いいえ」又说「请坐」，前后矛盾。",
+    "en": "「いいえ」 (no) followed by \"please sit\" contradicts itself."
+   }
+  ],
+  "traps": [
+   "tense",
+   "contradiction"
+  ]
+ },
+ {
+  "id": "n5-ck-502",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "田中さん、きのう どこかへ 行きましたか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "はい、あしたは デパートへ 行きます。",
+   "いいえ、どこにも 行きませんでした。",
+   "こんどは デパートへ 行きたいです。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "田中，你昨天去哪儿了吗？"
+    ],
+    "options": [
+     "是的，明天去百货商店。",
+     "没有，哪儿都没去。",
+     "下次想去百货商店。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Tanaka-san, did you go anywhere yesterday?"
+    ],
+    "options": [
+     "Yes, I'm going to the department store tomorrow.",
+     "No, I didn't go anywhere.",
+     "Next time I want to go to the department store."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「田中さん、きのう どこかへ 行きましたか。」\n推理：关键是「きのう」和过去式「行きましたか」，问的是昨天的事，所以要用过去式回答；没去就说「どこにも 行きませんでした」。",
+   "en": "Evidence: The man asks: 「田中さん、きのう どこかへ 行きましたか。」\nReasoning: The key words are 「きのう」 and the past 「行きましたか」: he asks about yesterday, so the reply must be in the past. Not going anywhere is 「どこにも 行きませんでした」."
+  },
+  "wrong": [
+   {
+    "zh": "「あした」是将来，时间对不上。",
+    "en": "「あした」 is about tomorrow — wrong time."
+   },
+   null,
+   {
+    "zh": "「行きたいです」是愿望，没有回答昨天的事。",
+    "en": "「行きたいです」 is a wish; it doesn't say what happened yesterday."
+   }
+  ],
+  "traps": [
+   "tense"
+  ]
+ },
+ {
+  "id": "n5-ck-503",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "その かばん、いいですね。どこで 買いましたか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "駅の 前の 店です。",
+   "きのう 買いました。",
+   "はい、買いました。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "那个包真好看。在哪儿买的？"
+    ],
+    "options": [
+     "车站前面的店。",
+     "昨天买的。",
+     "是的，买了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "That bag is nice. Where did you buy it?"
+    ],
+    "options": [
+     "At the shop in front of the station.",
+     "I bought it yesterday.",
+     "Yes, I bought it."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的问：「どこで 買いましたか。」\n推理：疑问词是「どこで」（在哪儿），男的要回答一个地点，「駅の 前の 店です」正好是地点。",
+   "en": "Evidence: The woman asks: 「どこで 買いましたか。」\nReasoning: The question word is 「どこで」 (where), so the man must name a place, and 「駅の 前の 店です」 is one."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「きのう」回答的是什么时候，不是在哪儿。",
+    "en": "「きのう」 answers when, not where."
+   },
+   {
+    "zh": "疑问词问句不能用「はい」回答。",
+    "en": "A question-word question can't be answered with 「はい」."
+   }
+  ],
+  "traps": [
+   "question-word"
+  ]
+ },
+ {
+  "id": "n5-ck-504",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "いっしょに 昼ごはんを 食べませんか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "いいえ、食べませんでした。",
+   "はい、昼ごはんです。",
+   "ええ、食べましょう。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "要不要一起吃午饭？"
+    ],
+    "options": [
+     "不，没吃。",
+     "是的，是午饭。",
+     "好啊，一起吃吧。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Shall we have lunch together?"
+    ],
+    "options": [
+     "No, I didn't eat.",
+     "Yes, it's lunch.",
+     "Sure, let's eat."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「いっしょに 昼ごはんを 食べませんか。」\n推理：「いっしょに〜ませんか」是邀请，不是问对方吃没吃。接受邀请时说「ええ、〜ましょう」，所以回答「ええ、食べましょう」。",
+   "en": "Evidence: The man says: 「いっしょに 昼ごはんを 食べませんか。」\nReasoning: 「いっしょに〜ませんか」 is an invitation, not a question about whether she ate. Accepting is 「ええ、〜ましょう」, so 「ええ、食べましょう」."
+  },
+  "wrong": [
+   {
+    "zh": "把邀请听成了“你没吃吗”，用过去否定回答，意思不对。",
+    "en": "Hears the invitation as \"didn't you eat?\" and answers in the past — wrong meaning."
+   },
+   {
+    "zh": "只是重复了「昼ごはん」这个词，没有回应邀请。",
+    "en": "Just repeats 「昼ごはん」 without answering the invitation."
+   },
+   null
+  ],
+  "traps": [
+   "intent",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-505",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "あした、何時に 来ますか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "九時ごろ 来ます。",
+   "バスで 来ます。",
+   "九時間 かかります。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "明天几点来？"
+    ],
+    "options": [
+     "九点左右来。",
+     "坐公交车来。",
+     "要花九个小时。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "What time are you coming tomorrow?"
+    ],
+    "options": [
+     "Around nine.",
+     "I'll come by bus.",
+     "It takes nine hours."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的问：「あした、何時に 来ますか。」\n推理：「何時」问的是几点，男的要回答一个时刻：「九時ごろ」是九点左右。",
+   "en": "Evidence: The woman asks: 「あした、何時に 来ますか。」\nReasoning: 「何時」 asks what time, so he gives a clock time: 「九時ごろ」, around nine."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「バスで」回答的是怎么来，不是几点。",
+    "en": "「バスで」 answers how, not what time."
+   },
+   {
+    "zh": "「九時間」是九个小时（时长），不是九点。",
+    "en": "「九時間」 is nine hours (a duration), not nine o'clock."
+   }
+  ],
+  "traps": [
+   "question-word",
+   "number"
+  ]
+ },
+ {
+  "id": "n5-ck-506",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "この りんご、一つ いくらですか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "三つです。",
+   "百円です。",
+   "一つ ください。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这个苹果一个多少钱？"
+    ],
+    "options": [
+     "三个。",
+     "一百日元。",
+     "请给我一个。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "How much is one of these apples?"
+    ],
+    "options": [
+     "Three.",
+     "100 yen.",
+     "One, please."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「この りんご、一つ いくらですか。」\n推理：「いくら」问的是价钱，回答的女的是卖苹果的人，要说价格：「百円です」。",
+   "en": "Evidence: The man asks: 「この りんご、一つ いくらですか。」\nReasoning: 「いくら」 asks the price, and the woman answering is the seller, so she gives one: 「百円です」."
+  },
+  "wrong": [
+   {
+    "zh": "听到「一つ」就回答个数，但问的是价格。",
+    "en": "Picks up on 「一つ」 and answers with a number of items, but the question is the price."
+   },
+   null,
+   {
+    "zh": "「一つ ください」是买东西的人说的话，不是回答价格的店员说的。",
+    "en": "「一つ ください」 is what the customer says, not the shop assistant answering the price."
+   }
+  ],
+  "traps": [
+   "repeat-word",
+   "perspective"
+  ]
+ },
+ {
+  "id": "n5-ck-507",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "おいしい ケーキが ありますよ。一つ どうですか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "ええ、とても おいしいです。",
+   "いいえ、ありません。",
+   "じゃあ、いただきます。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "有好吃的蛋糕哦。来一个怎么样？"
+    ],
+    "options": [
+     "嗯，非常好吃。",
+     "不，没有。",
+     "那我就不客气了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "There's some nice cake. Would you like a piece?"
+    ],
+    "options": [
+     "Yes, it's very good.",
+     "No, there isn't.",
+     "Then I'll have some, thanks."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「おいしい ケーキが ありますよ。一つ どうですか。」\n推理：「一つ どうですか」是请对方吃一块，不是问味道。接受别人给的吃的，说「じゃあ、いただきます」。",
+   "en": "Evidence: The woman says: 「おいしい ケーキが ありますよ。一つ どうですか。」\nReasoning: 「一つ どうですか」 offers him a piece; it doesn't ask how it tastes. Accepting food you are offered is 「じゃあ、いただきます」."
+  },
+  "wrong": [
+   {
+    "zh": "把「どうですか」听成问味道，可他还没吃。",
+    "en": "Takes 「どうですか」 as \"how does it taste?\", but he hasn't eaten any yet."
+   },
+   {
+    "zh": "重复了「あります」，但对方是在请他吃，不是问有没有。",
+    "en": "Echoes 「あります」, but she's offering cake, not asking whether there is any."
+   },
+   null
+  ],
+  "traps": [
+   "intent",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-508",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "あ、雨ですね。かさ、ありますか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "はい、雨が ふって います。",
+   "いいえ、わすれました。",
+   "はい、雨が すきです。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "啊，下雨了。你带伞了吗？"
+    ],
+    "options": [
+     "是的，在下雨。",
+     "没有，忘带了。",
+     "是的，我喜欢下雨。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Oh, it's raining. Do you have an umbrella?"
+    ],
+    "options": [
+     "Yes, it's raining.",
+     "No, I forgot it.",
+     "Yes, I like rain."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「かさ、ありますか。」\n推理：前面的「雨ですね」只是开场，真正的问题是有没有伞。女的回答「いいえ」再说明「わすれました」（忘带了）。",
+   "en": "Evidence: The man asks: 「かさ、ありますか。」\nReasoning: 「雨ですね」 is just the lead-in; the real question is whether she has an umbrella. She says 「いいえ」 and explains 「わすれました」 (she forgot it)."
+  },
+  "wrong": [
+   {
+    "zh": "重复了「雨」，但问的是伞，不是天气。",
+    "en": "Echoes 「雨」, but the question is about the umbrella, not the weather."
+   },
+   null,
+   {
+    "zh": "也是抓住「雨」这个词，和伞无关。",
+    "en": "Also latches onto 「雨」 — nothing to do with the umbrella."
+   }
+  ],
+  "traps": [
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-509",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "この 本、もう 読みましたか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "はい、これから 読みます。",
+   "いいえ、もう 読みません。",
+   "いいえ、まだ 読んで いません。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这本书你已经看了吗？"
+    ],
+    "options": [
+     "是的，现在开始看。",
+     "不，再也不看了。",
+     "不，还没看。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Have you read this book yet?"
+    ],
+    "options": [
+     "Yes, I'm going to read it now.",
+     "No, I won't read it any more.",
+     "No, I haven't read it yet."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的问：「この 本、もう 読みましたか。」\n推理：「もう〜ましたか」问“已经……了吗”。还没做的回答固定是「いいえ、まだ〜て いません」，所以说「まだ 読んで いません」。",
+   "en": "Evidence: The woman asks: 「この 本、もう 読みましたか。」\nReasoning: 「もう〜ましたか」 asks \"have you … yet?\". The set reply for \"not yet\" is 「いいえ、まだ〜て いません」, so 「まだ 読んで いません」."
+  },
+  "wrong": [
+   {
+    "zh": "「はい」表示已经看了，后面又说「これから」（接下来才看），前后矛盾。",
+    "en": "「はい」 says yes, then 「これから」 says he hasn't started — contradictory."
+   },
+   {
+    "zh": "「もう＋否定」是“再也不…”，不是“还没…”。",
+    "en": "「もう」 + negative means \"not any more\", not \"not yet\"."
+   },
+   null
+  ],
+  "traps": [
+   "contradiction",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-510",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "山田さん、日曜日、ひまですか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "あしたは 日曜日ですね。",
+   "日曜日は ちょっと……。",
+   "はい、日曜日は ひまでした。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "山田，星期天有空吗？"
+    ],
+    "options": [
+     "明天是星期天吧。",
+     "星期天有点……",
+     "是的，星期天那天有空。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Yamada-san, are you free on Sunday?"
+    ],
+    "options": [
+     "Tomorrow's Sunday, isn't it.",
+     "Sunday's a bit…",
+     "Yes, I was free on Sunday."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「山田さん、日曜日、ひまですか。」\n推理：问星期天有没有空，往往是要约人。「日曜日は ちょっと……」话说一半，是日语里委婉表示“不方便”的说法。",
+   "en": "Evidence: The man asks: 「山田さん、日曜日、ひまですか。」\nReasoning: Asking if someone is free on Sunday usually leads to an invitation. Trailing off with 「日曜日は ちょっと……」 is the soft Japanese way to say it's not convenient."
+  },
+  "wrong": [
+   {
+    "zh": "只重复了「日曜日」，没有回答有没有空。",
+    "en": "Just repeats 「日曜日」 without saying whether she's free."
+   },
+   null,
+   {
+    "zh": "「ひまでした」是过去式，问的是这个星期天（将来）。",
+    "en": "「ひまでした」 is past tense; the question is about the coming Sunday."
+   }
+  ],
+  "traps": [
+   "repeat-word",
+   "tense"
+  ]
+ },
+ {
+  "id": "n5-ck-511",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "じゃ、いってきます。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "おかえりなさい。",
+   "いってらっしゃい。",
+   "いってきます。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "那我出门了。"
+    ],
+    "options": [
+     "你回来啦。",
+     "路上小心。",
+     "我出门了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Well, I'm off."
+    ],
+    "options": [
+     "Welcome back.",
+     "See you later.",
+     "I'm off."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「じゃ、いってきます。」\n推理：「いってきます」是出门的人说的，留在家里送他的女的回「いってらっしゃい」。",
+   "en": "Evidence: The man says: 「じゃ、いってきます。」\nReasoning: 「いってきます」 is said by the person leaving; the woman staying home answers 「いってらっしゃい」."
+  },
+  "wrong": [
+   {
+    "zh": "「おかえりなさい」是对方回家时说的，他现在是要出门。",
+    "en": "「おかえりなさい」 greets someone coming home; he is just leaving."
+   },
+   null,
+   {
+    "zh": "「いってきます」是出门的人自己说的话，留在家的人不说。",
+    "en": "「いってきます」 is the leaving person's own line, not the reply."
+   }
+  ],
+  "traps": [
+   "timing",
+   "perspective",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-512",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "ただいま。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "いってらっしゃい。",
+   "ただいま。",
+   "おかえりなさい。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "我回来了。"
+    ],
+    "options": [
+     "路上小心。",
+     "我回来了。",
+     "你回来啦。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "I'm home."
+    ],
+    "options": [
+     "See you later.",
+     "I'm home.",
+     "Welcome back."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「ただいま。」\n推理：「ただいま」是回到家的人说的，家里的男的回「おかえりなさい」。",
+   "en": "Evidence: The woman says: 「ただいま。」\nReasoning: 「ただいま」 is said by the one arriving home; the man at home answers 「おかえりなさい」."
+  },
+  "wrong": [
+   {
+    "zh": "「いってらっしゃい」是送别人出门时说的，她是刚回来。",
+    "en": "「いってらっしゃい」 sees someone off; she has just come back."
+   },
+   {
+    "zh": "「ただいま」是回家的人自己说的，照搬过来不对。",
+    "en": "「ただいま」 is what the person arriving says — echoing it doesn't work."
+   },
+   null
+  ],
+  "traps": [
+   "timing",
+   "perspective",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-513",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "きのうは かさ、どうも ありがとう ございました。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "ありがとう ございました。",
+   "いいえ、どう いたしまして。",
+   "いいえ、かさは ありません。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "昨天借我伞，真是谢谢了。"
+    ],
+    "options": [
+     "谢谢您了。",
+     "不，不客气。",
+     "不，没有伞。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Thank you so much for the umbrella yesterday."
+    ],
+    "options": [
+     "Thank you.",
+     "Oh, you're welcome.",
+     "No, I don't have an umbrella."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「きのうは かさ、どうも ありがとう ございました。」\n推理：男的在为昨天借伞道谢，说明伞是女的借给他的。回应道谢说「いいえ、どう いたしまして」。",
+   "en": "Evidence: The man says: 「きのうは かさ、どうも ありがとう ございました。」\nReasoning: He is thanking her for yesterday's umbrella, so she was the one who lent it. The reply to thanks is 「いいえ、どう いたしまして」."
+  },
+  "wrong": [
+   {
+    "zh": "伞是她借给对方的，她没有要道谢的事，照搬「ありがとう」不对。",
+    "en": "She lent the umbrella, so she has nothing to thank him for — echoing 「ありがとう」 doesn't fit."
+   },
+   null,
+   {
+    "zh": "抓住了「かさ」这个词，但对方是在道谢，不是问有没有伞。",
+    "en": "Latches onto 「かさ」, but he's thanking her, not asking whether she has one."
+   }
+  ],
+  "traps": [
+   "repeat-word",
+   "perspective"
+  ]
+ },
+ {
+  "id": "n5-ck-514",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "おそく なって、すみません。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "はい、おそく なりました。",
+   "どう いたしまして。",
+   "だいじょうぶですよ。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "来晚了，对不起。"
+    ],
+    "options": [
+     "是的，晚了。",
+     "不客气。",
+     "没关系的。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Sorry I'm late."
+    ],
+    "options": [
+     "Yes, it got late.",
+     "You're welcome.",
+     "That's all right."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「おそく なって、すみません。」\n推理：「すみません」在这里是为迟到道歉，男的接受道歉时说「だいじょうぶですよ」（没关系）。",
+   "en": "Evidence: The woman says: 「おそく なって、すみません。」\nReasoning: Here 「すみません」 apologises for being late; the man accepts it with 「だいじょうぶですよ」 (that's fine)."
+  },
+  "wrong": [
+   {
+    "zh": "照搬「おそく」，回答的是“确实晚了”，没有回应道歉。",
+    "en": "Echoes 「おそく」 and just agrees she is late — it doesn't answer the apology."
+   },
+   {
+    "zh": "「どう いたしまして」是回应道谢的，不能回应道歉。",
+    "en": "「どう いたしまして」 answers thanks, not an apology."
+   },
+   null
+  ],
+  "traps": [
+   "repeat-word",
+   "intent"
+  ]
+ },
+ {
+  "id": "n5-ck-515",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "じゃ、おさきに しつれいします。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "おつかれさまでした。",
+   "いってらっしゃい。",
+   "はい、しつれいしました。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "那我先走了。"
+    ],
+    "options": [
+     "辛苦了。",
+     "路上小心，早点回来。",
+     "是的，失礼了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Well, I'll be going now."
+    ],
+    "options": [
+     "Thanks for your hard work.",
+     "See you later.",
+     "Yes, excuse me."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「じゃ、おさきに しつれいします。」\n推理：这是下班比别人先走时的招呼，留下的同事回「おつかれさまでした」（辛苦了）。",
+   "en": "Evidence: The man says: 「じゃ、おさきに しつれいします。」\nReasoning: This is what you say leaving work before others; the colleague staying answers 「おつかれさまでした」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「いってらっしゃい」用于出去还会回来的人，他是下班回家。",
+    "en": "「いってらっしゃい」 is for someone who will come back; he is going home for the day."
+   },
+   {
+    "zh": "照搬「しつれい」，又说成自己失礼了，不是回应对方的话。",
+    "en": "Echoes 「しつれい」 as if she were the one excusing herself — not a reply."
+   }
+  ],
+  "traps": [
+   "timing",
+   "repeat-word",
+   "perspective"
+  ]
+ },
+ {
+  "id": "n5-ck-516",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "おじゃまします。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "おかえりなさい。",
+   "はい、おじゃまします。",
+   "いらっしゃい。どうぞ。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "打扰了。（进门时）"
+    ],
+    "options": [
+     "你回来啦。",
+     "是的，打扰了。",
+     "欢迎，请进。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Sorry to intrude. (coming in)"
+    ],
+    "options": [
+     "Welcome home.",
+     "Yes, sorry to intrude.",
+     "Welcome, come on in."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「おじゃまします。」\n推理：「おじゃまします」是客人进别人家时说的，回答的男的是主人，要说欢迎的话：「いらっしゃい。どうぞ」。",
+   "en": "Evidence: The woman says: 「おじゃまします。」\nReasoning: 「おじゃまします」 is what a guest says coming into a home; the man answering is the host, so he welcomes her: 「いらっしゃい。どうぞ」."
+  },
+  "wrong": [
+   {
+    "zh": "「おかえりなさい」是对回家的家人说的，客人来访时不用。",
+    "en": "「おかえりなさい」 greets family coming home, not a visitor."
+   },
+   {
+    "zh": "照搬客人的「おじゃまします」，主人不这么说。",
+    "en": "Echoes the guest's 「おじゃまします」; the host doesn't say that."
+   },
+   null
+  ],
+  "traps": [
+   "timing",
+   "perspective",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-517",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "さあ、どうぞ。たくさん 食べて ください。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "ごちそうさまでした。",
+   "じゃ、いただきます。",
+   "はい、たくさん あります。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "来，请吧。多吃点。"
+    ],
+    "options": [
+     "我吃好了，谢谢款待。",
+     "那我开动了。",
+     "是的，有很多。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Here you are. Please eat as much as you like."
+    ],
+    "options": [
+     "Thank you for the meal.",
+     "Then I'll start, thank you.",
+     "Yes, there's a lot."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「さあ、どうぞ。たくさん 食べて ください。」\n推理：「さあ、どうぞ」是请对方开始吃，说明男的还没吃。开始吃之前说「いただきます」。",
+   "en": "Evidence: The woman says: 「さあ、どうぞ。たくさん 食べて ください。」\nReasoning: 「さあ、どうぞ」 invites him to start, so he hasn't eaten yet, and before eating you say 「いただきます」."
+  },
+  "wrong": [
+   {
+    "zh": "「ごちそうさまでした」是吃完以后说的，现在还没吃。",
+    "en": "「ごちそうさまでした」 is said after the meal; he hasn't started yet."
+   },
+   null,
+   {
+    "zh": "照搬「たくさん」，说“有很多”，没有回应对方的劝吃。",
+    "en": "Echoes 「たくさん」 (\"there's a lot\") without answering her invitation to eat."
+   }
+  ],
+  "traps": [
+   "timing",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-518",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "新しい 学校は どうですか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "とても たのしいです。",
+   "駅の 近くに あります。",
+   "はい、新しいです。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "新学校怎么样？"
+    ],
+    "options": [
+     "非常开心。",
+     "在车站附近。",
+     "是的，是新的。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "How's your new school?"
+    ],
+    "options": [
+     "It's a lot of fun.",
+     "It's near the station.",
+     "Yes, it's new."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「新しい 学校は どうですか。」\n推理：「〜は どうですか」问的是感受、印象，女的要说自己觉得怎么样：「とても たのしいです」。",
+   "en": "Evidence: The man asks: 「新しい 学校は どうですか。」\nReasoning: 「〜は どうですか」 asks for her impression, so she says how she finds it: 「とても たのしいです」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "回答的是学校在哪儿，问的是觉得怎么样。",
+    "en": "Says where the school is, but he asked how she likes it."
+   },
+   {
+    "zh": "照搬「新しい」，而且疑问词问句不能用「はい」回答。",
+    "en": "Echoes 「新しい」, and a question like 「どうですか」 can't be answered with 「はい」."
+   }
+  ],
+  "traps": [
+   "question-word",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-519",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "すみません、まどを あけて ください。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "いいえ、あけて いません。",
+   "はい、あけて ください。",
+   "はい、いいですよ。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "不好意思，请把窗户打开。"
+    ],
+    "options": [
+     "不，没开。",
+     "好的，请打开。",
+     "好的，可以啊。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Excuse me, could you open the window?"
+    ],
+    "options": [
+     "No, I haven't opened it.",
+     "Yes, please open it.",
+     "Sure, no problem."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「すみません、まどを あけて ください。」\n推理：「〜て ください」是在请男的开窗，他答应请求时说「はい、いいですよ」。",
+   "en": "Evidence: The woman says: 「すみません、まどを あけて ください。」\nReasoning: 「〜て ください」 asks the man to open the window; he agrees with 「はい、いいですよ」."
+  },
+  "wrong": [
+   {
+    "zh": "把请求听成了“你开了吗”，回答“没开”，答非所问。",
+    "en": "Hears the request as \"have you opened it?\" and says no — it doesn't answer the request."
+   },
+   {
+    "zh": "照搬「あけて ください」，反过来请对方开，立场反了。",
+    "en": "Echoes 「あけて ください」 back, asking her to do it — the roles are reversed."
+   },
+   null
+  ],
+  "traps": [
+   "intent",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-520",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "駅から 学校まで どのぐらい かかりますか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "二十分ぐらいです。",
+   "八時に つきます。",
+   "はい、かかります。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "从车站到学校要多长时间？"
+    ],
+    "options": [
+     "二十分钟左右。",
+     "八点到。",
+     "是的，要花。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "How long does it take from the station to the school?"
+    ],
+    "options": [
+     "About twenty minutes.",
+     "I get there at eight.",
+     "Yes, it takes time."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「駅から 学校まで どのぐらい かかりますか。」\n推理：「どのぐらい かかりますか」问的是要花多长时间，回答时长：「二十分ぐらいです」。",
+   "en": "Evidence: The man asks: 「駅から 学校まで どのぐらい かかりますか。」\nReasoning: 「どのぐらい かかりますか」 asks how long it takes, so the reply is a length of time: 「二十分ぐらいです」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「八時に」回答的是什么时候到，不是要多久。",
+    "en": "「八時に」 says when she arrives, not how long it takes."
+   },
+   {
+    "zh": "照搬「かかります」，疑问词问句不能用「はい」回答。",
+    "en": "Echoes 「かかります」; a 「どのぐらい」 question can't be answered with 「はい」."
+   }
+  ],
+  "traps": [
+   "question-word",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-521",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "あ、田中さん。おげんきですか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "はい、げんきです。",
+   "はい、げんきでした。",
+   "いいえ、どう いたしまして。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "啊，田中小姐。你好吗？"
+    ],
+    "options": [
+     "嗯，我很好。",
+     "嗯，以前很好。",
+     "不，不客气。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Oh, Tanaka-san. How are you?"
+    ],
+    "options": [
+     "Yes, I'm fine.",
+     "Yes, I was fine.",
+     "No, you're welcome."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「おげんきですか。」\n推理：问现在身体好不好，用现在式回答「はい、げんきです」。",
+   "en": "Evidence: The man asks: 「おげんきですか。」\nReasoning: He asks how she is now, so she answers in the present: 「はい、げんきです」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「げんきでした」是过去式，问的是现在。",
+    "en": "「げんきでした」 is past tense; he asks about now."
+   },
+   {
+    "zh": "「どう いたしまして」是别人道谢时的回答。",
+    "en": "「どう いたしまして」 replies to thanks."
+   }
+  ],
+  "traps": [
+   "tense",
+   "timing"
+  ]
+ },
+ {
+  "id": "n5-ck-522",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "山田さん、けっこん、おめでとう ございます。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "はい、おめでとう ございます。",
+   "いいえ、まだ けっこんして いません。",
+   "どうも ありがとう ございます。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "山田先生，恭喜你结婚。"
+    ],
+    "options": [
+     "嗯，恭喜恭喜。",
+     "不，我还没结婚。",
+     "非常感谢。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Yamada-san, congratulations on your wedding."
+    ],
+    "options": [
+     "Yes, congratulations.",
+     "No, I'm not married yet.",
+     "Thank you very much."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「けっこん、おめでとう ございます。」\n推理：别人祝贺自己，回答「ありがとう ございます」表示感谢。",
+   "en": "Evidence: The woman says: 「けっこん、おめでとう ございます。」\nReasoning: When someone congratulates you, you thank them: 「ありがとう ございます」."
+  },
+  "wrong": [
+   {
+    "zh": "照搬「おめでとう」，是祝贺别人的话，立场反了。",
+    "en": "Echoing 「おめでとう」 congratulates her — the wrong side."
+   },
+   {
+    "zh": "对方在祝贺他结婚，说还没结婚前后矛盾。",
+    "en": "She's congratulating him on his wedding; denying it contradicts that."
+   },
+   null
+  ],
+  "traps": [
+   "repeat-word",
+   "perspective",
+   "contradiction"
+  ]
+ },
+ {
+  "id": "n5-ck-523",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "じゃ、また あした。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "ええ、また あした。",
+   "はい、あしたは 休みでした。",
+   "おかえりなさい。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "那明天见。"
+    ],
+    "options": [
+     "嗯，明天见。",
+     "是的，明天是休息了。",
+     "你回来啦。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Well, see you tomorrow."
+    ],
+    "options": [
+     "Yes, see you tomorrow.",
+     "Yes, tomorrow was a day off.",
+     "Welcome home."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「じゃ、また あした。」\n推理：分别时说明天见，同样回一句「また あした」就可以。",
+   "en": "Evidence: The woman says: 「じゃ、また あした。」\nReasoning: Parting with \"see you tomorrow\", you simply say 「また あした」 back."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「あした」用了过去式「でした」，说不通。",
+    "en": "Past tense 「でした」 with 「あした」 doesn't make sense."
+   },
+   {
+    "zh": "「おかえりなさい」是迎接回家的人，时机不对。",
+    "en": "「おかえりなさい」 welcomes someone home — wrong moment."
+   }
+  ],
+  "traps": [
+   "timing",
+   "tense",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-524",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "この へや、ちょっと さむいですね。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "まど、しめましょうか。",
+   "はい、さむかったです。",
+   "ええ、ひろい へやですね。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这个房间有点冷啊。"
+    ],
+    "options": [
+     "我把窗户关上吧？",
+     "是的，以前很冷。",
+     "嗯，房间很大啊。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "This room is a little cold, isn't it?"
+    ],
+    "options": [
+     "Shall I close the window?",
+     "Yes, it was cold.",
+     "Yes, it's a big room."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「この へや、ちょっと さむいですね。」\n推理：她说房间有点冷，男的主动提出关窗「まど、しめましょうか」，是最自然的回应。",
+   "en": "Evidence: The woman says: 「この へや、ちょっと さむいですね。」\nReasoning: She says the room is a bit cold; offering to close the window, 「まど、しめましょうか」, is the most natural reply."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「さむかったです」是过去式，现在正冷。",
+    "en": "「さむかったです」 is past; it's cold now."
+   },
+   {
+    "zh": "只接了「へや」这个词，没有回应冷的问题。",
+    "en": "It just picks up 「へや」 and ignores the cold."
+   }
+  ],
+  "traps": [
+   "intent",
+   "tense",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-525",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "すみません、この いす、つかって いますか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "はい、とても いい いすですね。",
+   "いいえ、どうぞ つかって ください。",
+   "はい、いっしょに つかいましょう。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "不好意思，这把椅子有人用吗？"
+    ],
+    "options": [
+     "是的，椅子很好啊。",
+     "没有，请用吧。",
+     "是的，一起用吧。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Excuse me, is anyone using this chair?"
+    ],
+    "options": [
+     "Yes, it's a very nice chair.",
+     "No, please go ahead and use it.",
+     "Yes, let's use it together."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「この いす、つかって いますか。」\n推理：问椅子有没有人用，其实是想用它。没人用就说「いいえ、どうぞ つかって ください」。",
+   "en": "Evidence: The man asks: 「この いす、つかって いますか。」\nReasoning: Asking if a chair is in use means he wants it. If not, you say 「いいえ、どうぞ つかって ください」."
+  },
+  "wrong": [
+   {
+    "zh": "只接了「いす」这个词，没有回答有没有人用。",
+    "en": "It just echoes 「いす」 without saying whether it's in use."
+   },
+   null,
+   {
+    "zh": "一把椅子不能一起用，而且把问话当成了邀请。",
+    "en": "Two can't share a chair, and it treats the question as an invitation."
+   }
+  ],
+  "traps": [
+   "intent",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-526",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "なつ休みは 何を しますか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "なつは あついですね。",
+   "きょねんは 山へ 行きました。",
+   "国へ かえります。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "暑假打算做什么？"
+    ],
+    "options": [
+     "夏天很热啊。",
+     "去年去了山里。",
+     "回国。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "What are you doing for the summer holidays?"
+    ],
+    "options": [
+     "Summer is hot, isn't it?",
+     "Last year I went to the mountains.",
+     "I'm going back to my country."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的问：「なつ休みは 何を しますか。」\n推理：问这个暑假的打算，用将来的事回答「国へ かえります」。",
+   "en": "Evidence: The woman asks: 「なつ休みは 何を しますか。」\nReasoning: She asks about this summer's plans, so he answers with what he will do: 「国へ かえります」."
+  },
+  "wrong": [
+   {
+    "zh": "只接了「なつ」，没有回答做什么。",
+    "en": "It just picks up 「なつ」 and doesn't say what he'll do."
+   },
+   {
+    "zh": "问的是这个暑假，回答的是去年。",
+    "en": "She asks about this summer; this answers about last year."
+   },
+   null
+  ],
+  "traps": [
+   "tense",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-527",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "かわいい お子さんですね。おいくつですか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "二人 います。",
+   "三つ ください。",
+   "五さいです。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "孩子真可爱。几岁了？"
+    ],
+    "options": [
+     "有两个。",
+     "请给我三个。",
+     "五岁。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "What a cute child. How old is she?"
+    ],
+    "options": [
+     "I have two.",
+     "Three, please.",
+     "She's five."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「おいくつですか。」\n推理：说到孩子时「おいくつですか」是问年龄，回答「五さいです」。",
+   "en": "Evidence: The man asks: 「おいくつですか。」\nReasoning: Said about a child, 「おいくつですか」 asks the age: 「五さいです」."
+  },
+  "wrong": [
+   {
+    "zh": "问的是年龄，不是有几个孩子。",
+    "en": "He asks the age, not how many children."
+   },
+   {
+    "zh": "把「いくつ」听成了买东西的个数。",
+    "en": "It takes 「いくつ」 as a quantity to buy."
+   },
+   null
+  ],
+  "traps": [
+   "question-word",
+   "number"
+  ]
+ },
+ {
+  "id": "n5-ck-528",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "きょうの じゅぎょうは 何時に おわりますか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "1時からです。",
+   "3時ごろです。",
+   "2時間ぐらいです。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "今天的课几点结束？"
+    ],
+    "options": [
+     "一点开始。",
+     "三点左右。",
+     "两个小时左右。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "What time do today's classes finish?"
+    ],
+    "options": [
+     "It starts at one.",
+     "Around three.",
+     "About two hours."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的问：「何時に おわりますか。」\n推理：问几点结束，回答结束的时刻「3時ごろです」。",
+   "en": "Evidence: The woman asks: 「何時に おわりますか。」\nReasoning: She asks what time it ends, so he gives the end time: 「3時ごろです」."
+  },
+  "wrong": [
+   {
+    "zh": "「〜から」是开始的时间，问的是结束。",
+    "en": "「〜から」 gives the start; she asks about the end."
+   },
+   null,
+   {
+    "zh": "「2時間」是时长，问的是几点。",
+    "en": "「2時間」 is a length of time; she asks for a clock time."
+   }
+  ],
+  "traps": [
+   "question-word",
+   "number"
+  ]
+ },
+ {
+  "id": "n5-ck-529",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "にもつ、一つ もちましょうか。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "はい、いっしょに もちましょう。",
+   "あ、すみません。おねがいします。",
+   "はい、一つ もちます。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "行李我帮你拿一个吧？"
+    ],
+    "options": [
+     "好，一起拿吧。",
+     "啊，不好意思，麻烦你了。",
+     "好，我拿一个。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Shall I carry one of your bags?"
+    ],
+    "options": [
+     "Yes, let's carry it together.",
+     "Oh, thank you. Yes, please.",
+     "Yes, I'll carry one."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「にもつ、一つ もちましょうか。」\n推理：「〜ましょうか」是主动提出帮忙，接受时说「すみません。おねがいします」。",
+   "en": "Evidence: The man says: 「にもつ、一つ もちましょうか。」\nReasoning: 「〜ましょうか」 offers help; to accept you say 「すみません。おねがいします」."
+  },
+  "wrong": [
+   {
+    "zh": "「〜ましょうか」是他主动帮忙，不是邀请一起拿。",
+    "en": "「〜ましょうか」 is his offer to help, not an invitation to carry together."
+   },
+   null,
+   {
+    "zh": "「もちましょうか」是他要帮她拿，回答「一つ もちます」变成自己拿，立场反了。",
+    "en": "He offers to carry it; 「一つ もちます」 has her carrying it instead — the wrong side."
+   }
+  ],
+  "traps": [
+   "intent",
+   "perspective",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n5-ck-530",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "きのうの よる、電話しましたが、いませんでしたね。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "すみません、出かけて いました。",
+   "ええ、電話を かけました。",
+   "いいえ、今 うちに いますよ。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "昨天晚上我打电话了，你不在啊。"
+    ],
+    "options": [
+     "不好意思，我出去了。",
+     "嗯，我打了电话。",
+     "不，我现在在家哦。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "I called last night, but you weren't in."
+    ],
+    "options": [
+     "Sorry, I was out.",
+     "Yes, I made a call.",
+     "No, I'm at home now."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「きのうの よる、電話しましたが、いませんでしたね。」\n推理：对方说昨晚打电话你不在，解释当时的情况「出かけて いました」最自然。",
+   "en": "Evidence: The woman says: 「きのうの よる、電話しましたが、いませんでしたね。」\nReasoning: She called last night and he wasn't there; explaining 「出かけて いました」 is the natural reply."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "打电话的是女的，男的说「我打了」立场反了。",
+    "en": "She made the call; saying he did gets it backwards."
+   },
+   {
+    "zh": "说的是现在，对方问的是昨晚。",
+    "en": "It's about now; she's talking about last night."
+   }
+  ],
+  "traps": [
+   "perspective",
+   "tense"
+  ]
+ }
+]

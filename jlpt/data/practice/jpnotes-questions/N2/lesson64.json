@@ -1,0 +1,743 @@
+[
+  {
+    "id": "n2-l64-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#1"
+    ],
+    "difficulty": 2,
+    "stem": "本当は行きたくないが、お世話になった部長の送別会なので、出席（　）。",
+    "options": [
+      "しないわけにはいかない",
+      "するわけにはいかない",
+      "しないわけではない",
+      "するわけがない"
+    ],
+    "answer": 0,
+    "full": "本当は行きたくないが、お世話になった部長の送別会なので、出席しないわけにはいかない。",
+    "tr": {
+      "zh": "其实不想去，但因为是一直关照我的部长的欢送会，不能不出席。",
+      "en": "I don't really want to go, but it's the farewell party for a manager who has done a lot for me, so I can't not attend."
+    },
+    "why": {
+      "zh": "线索：「本当は行きたくないが」＋「お世話になった部長の送別会なので」：不想去，但碍于人情。\n规则：「ない形＋わけにはいかない」是双重否定，“不做说不过去”＝必须做，多出于道义、人情；ない形如「出席しない」。",
+      "en": "Clue: 「本当は行きたくないが」 is followed by 「お世話になった部長の送別会なので」: I don't want to, but I owe him.\nRule: 「nai-form ＋ わけにはいかない」 is a double negative: \"not doing it isn't acceptable\" = must do it, usually out of duty or social ties. The nai-form is 「出席しない」, 「行かない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「するわけにはいかない」是“不能出席”，和“因为是恩人的欢送会”这一理由方向相反。",
+        "en": "「するわけにはいかない」 means \"I can't attend\" — the opposite of what the obligation calls for."
+      },
+      {
+        "zh": "「しないわけではない」是“并不是不出席”，是部分否定，接在“不想去，但因为是恩人的欢送会”后面语气不通。",
+        "en": "「しないわけではない」 is a hedge (\"it's not that I won't attend\"); it doesn't follow from the reason given."
+      },
+      {
+        "zh": "「するわけがない」是“绝不可能出席”，和“因为是恩人的欢送会”的理由矛盾。",
+        "en": "「するわけがない」 says attending is impossible, which contradicts the reason given."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「明日の飲み会、行く？」\nB「あまり気が進まないけど、課長が幹事だから、行か（　）よ。」",
+    "options": [
+      "ないわけにはいかない",
+      "なくてもいい",
+      "ないことにしている",
+      "ないものか"
+    ],
+    "answer": 0,
+    "full": "A「明日の飲み会、行く？」 B「あまり気が進まないけど、課長が幹事だから、行かないわけにはいかないよ。」",
+    "tr": {
+      "zh": "A：明天的聚餐你去吗？ B：不太想去，但科长是组织者，不能不去啊。",
+      "en": "A: Are you going to the drinks tomorrow? B: I'm not keen, but the section chief is organizing it, so I can't not go."
+    },
+    "why": {
+      "zh": "线索：「気が進まないけど」先说不想去，「けど」一转，再用「課長が幹事だから」给出人情上的理由。\n规则：“本来不想、但碍于情面不做不行”用「〜ないわけにはいかない」；空前的「行か」正好接「ない」。",
+      "en": "Clue: 「気が進まないけど」 says he doesn't want to; 「けど」 turns it, and 「課長が幹事だから」 gives a social reason.\nRule: \"I don't want to, but I can't decently skip it\" is 「〜ないわけにはいかない」; the 「行か」 before the blank takes 「ない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なくてもいい」是“不去也行”，但「けど」转折之后，结论应该和“不想去”相反。",
+        "en": "「なくてもいい」 means \"I don't have to go\", but after the turn made by 「けど」 the conclusion should go against \"I'm not keen\"."
+      },
+      {
+        "zh": "「ないことにしている」是“我的习惯是不去”，和“因为科长是组织者”的理由连不起来。",
+        "en": "「ないことにしている」 means \"I make it a rule not to go\", which doesn't follow from the boss organizing it."
+      },
+      {
+        "zh": "「ないものか」表示“能不能……呢”的愿望，不能用来回答“你去不去”。",
+        "en": "「ないものか」 expresses a wish (\"isn't there some way…\"); it doesn't answer \"are you going?\"."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-003",
+    "type": "narabe",
+    "refs": [
+      "lesson64#1"
+    ],
+    "difficulty": 2,
+    "stem": "明日は大事な取引先との [_] [_] [★] [_] わけにはいかない。",
+    "options": [
+      "出席しない",
+      "ので",
+      "ある",
+      "会議が"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "明日は大事な取引先との会議があるので出席しないわけにはいかない。",
+    "tr": {
+      "zh": "明天有和重要客户的会议，所以不能不出席。",
+      "en": "Tomorrow there's a meeting with an important client, so I can't not attend."
+    },
+    "why": {
+      "zh": "线索：句尾是「わけにはいかない」，四块里只有「出席しない」是ない形，拼成“不能不出席”。\n怎么排：「出席しない」紧贴句尾的「わけにはいかない」；「取引先との」修饰名词，所以先接「会議が」，再接「ある」；「ので」说明理由，放在结论前。顺序：会議が → ある → ので → 出席しない，★ 是「ので」。\n容易错：把「出席しない」放到「ので」前面，变成“因为不出席所以……”，理由和结论就颠倒了。",
+      "en": "Clue: The sentence ends in 「わけにはいかない」, and 「出席しない」 is the only nai-form piece, giving \"can't not attend\".\nOrder: 「出席しない」 sits right before 「わけにはいかない」; 「取引先との」 modifies a noun, so 「会議が」 comes next, then 「ある」; 「ので」 gives the reason and goes before the conclusion: 会議が → ある → ので → 出席しない. The ★ is 「ので」.\nTrap: Putting 「出席しない」 before 「ので」 (\"because I won't attend…\") swaps the reason and the conclusion."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l64-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#2"
+    ],
+    "difficulty": 2,
+    "stem": "現場に残された指紋が彼のものと一致した。彼が犯人である（　）。",
+    "options": [
+      "に相違ない",
+      "はずがない",
+      "に越したことはない",
+      "にすぎない"
+    ],
+    "answer": 0,
+    "full": "現場に残された指紋が彼のものと一致した。彼が犯人であるに相違ない。",
+    "tr": {
+      "zh": "现场留下的指纹和他的一致。他一定就是犯人。",
+      "en": "The fingerprints left at the scene matched his. He is undoubtedly the culprit."
+    },
+    "why": {
+      "zh": "线索：前一句「指紋が彼のものと一致した」是有力的证据，后一句要据此下肯定的结论。\n规则：「〜に相違ない」＝毫无疑问是……，表示根据证据的强烈确信，是书面语；名词常用「名詞である＋に相違ない」，如「犯人である」。",
+      "en": "Clue: The first sentence, 「指紋が彼のものと一致した」, is strong evidence; the second draws a positive conclusion from it.\nRule: 「〜に相違ない」 = there is no doubt that…, a firm conviction based on evidence, in written style; with a noun it often takes 「名詞である」, as in 「犯人である」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はずがない」是“不可能是犯人”，和指纹一致的证据矛盾。",
+        "en": "「はずがない」 says he can't be the culprit, contradicting the evidence."
+      },
+      {
+        "zh": "「に越したことはない」是“……最好不过”，“是犯人最好”说不通。",
+        "en": "「に越したことはない」 means \"nothing is better than…\"; \"being the culprit is best\" makes no sense."
+      },
+      {
+        "zh": "「にすぎない」是“只不过是”，“只不过是犯人”不符合由证据推出结论的语境。",
+        "en": "「にすぎない」 means \"merely\"; \"he is merely the culprit\" doesn't fit a conclusion drawn from evidence."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#2"
+    ],
+    "difficulty": 2,
+    "stem": "あの慎重な田中さんがこの案に賛成したのだから、事前に十分検討した（　）。",
+    "options": [
+      "に相違ない",
+      "わけがない",
+      "とは限らない",
+      "までもない"
+    ],
+    "answer": 0,
+    "full": "あの慎重な田中さんがこの案に賛成したのだから、事前に十分検討したに相違ない。",
+    "tr": {
+      "zh": "连那么谨慎的田中都赞成了这个方案，他事先一定充分研究过了。",
+      "en": "If even the careful Tanaka agreed to this plan, he must certainly have studied it thoroughly beforehand."
+    },
+    "why": {
+      "zh": "线索：「あの慎重な田中さんがこの案に賛成したのだから」用「のだから」摆出确定的根据，后面要接有把握的结论。\n规则：「普通形＋に相違ない」＝一定是……；过去的事直接接过去式，如「検討したに相違ない」。",
+      "en": "Clue: 「あの慎重な田中さんがこの案に賛成したのだから」 uses 「のだから」 to lay down a firm reason, so a confident conclusion follows.\nRule: 「plain form ＋ に相違ない」 = it must be that…; for a past event the past form goes straight in: 「検討したに相違ない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「わけがない」是“不可能……”，与“慎重的田中先生都赞成了”这一根据矛盾。",
+        "en": "「わけがない」 means 'there's no way', contradicting the evidence that careful Tanaka agreed."
+      },
+      {
+        "zh": "「とは限らない」是“未必……”，与「のだから」提出的确定根据不符。",
+        "en": "「とは限らない」 means 'not necessarily', which doesn't follow from the firm reason given by 「のだから」."
+      },
+      {
+        "zh": "「までもない」是“用不着……”，接“事先检讨过”意思不通。",
+        "en": "「までもない」 means 'there's no need to'; it doesn't fit 'must have examined it'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-006",
+    "type": "narabe",
+    "refs": [
+      "lesson64#2"
+    ],
+    "difficulty": 3,
+    "stem": "窓ガラスが内側に割れていることから考えて、犯人は [_] [_] [_] [★] 相違ない。",
+    "options": [
+      "入った",
+      "窓から",
+      "に",
+      "の"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "full": "窓ガラスが内側に割れていることから考えて、犯人は窓から入ったのに相違ない。",
+    "tr": {
+      "zh": "从窗玻璃是向内碎的来看，犯人一定是从窗户进来的。",
+      "en": "Judging from the window glass being broken inward, the culprit must have come in through the window."
+    },
+    "why": {
+      "zh": "线索：句尾的「相違ない」前面一定要有「に」，组成「に相違ない」。\n怎么排：「に」紧贴「相違ない」；「窓から」说明从哪儿进，修饰「入った」；「の」把「窓から入った」变成“从窗户进来这件事”，再接「に相違ない」。顺序：窓から → 入った → の → に，★ 是「に」。\n容易错：看到「の」「に」就想成「のに」（虽然……却），把它们拆开放到中间。这里的「の」是把前面变成名词，「に」属于「に相違ない」。",
+      "en": "Clue: 「相違ない」 at the end needs 「に」 right before it: 「に相違ない」.\nOrder: 「に」 attaches to 「相違ない」; 「窓から」 says where he got in, so it modifies 「入った」; 「の」 turns 「窓から入った」 into \"the fact that he came in through the window\", which then takes 「に相違ない」: 窓から → 入った → の → に. The ★ is 「に」.\nTrap: Reading 「の」 ＋ 「に」 as 「のに」 (although) and placing them mid-sentence. Here 「の」 makes what precedes it a noun, and 「に」 belongs to 「に相違ない」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l64-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#3"
+    ],
+    "difficulty": 1,
+    "stem": "一度も練習しないで、本番でうまく弾ける（　）。",
+    "options": [
+      "わけがない",
+      "に相違ない",
+      "に越したことはない",
+      "ことになっている"
+    ],
+    "answer": 0,
+    "full": "一度も練習しないで、本番でうまく弾けるわけがない。",
+    "tr": {
+      "zh": "一次都不练习，正式演出时不可能弹得好。",
+      "en": "There's no way you can play well on the day without practicing even once."
+    },
+    "why": {
+      "zh": "线索：「一度も練習しないで」——一次都没练，按常理推不出“正式演出弹得好”。\n规则：「普通形＋わけがない」＝从道理、常识上看绝不可能，是很强的否定；可能形「弾ける」直接接。",
+      "en": "Clue: 「一度も練習しないで」 — never practised once, so by common sense playing well on the day can't follow.\nRule: 「plain form ＋ わけがない」 = impossible by logic or common sense, a strong denial; the potential form 「弾ける」 goes straight in."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に相違ない」是“一定……”，与“一次都没练习”矛盾。",
+        "en": "「に相違ない」 means 'surely', which contradicts 'never practised once'."
+      },
+      {
+        "zh": "「に越したことはない」是“最好……”，表示建议，与“没练习不可能弹好”的判断不符。",
+        "en": "「に越したことはない」 means 'it's best if', a suggestion, not the judgment needed."
+      },
+      {
+        "zh": "「ことになっている」表示规定或预定，“按规定正式演出能弹好”说不通，这里要的是判断。",
+        "en": "「ことになっている」 states a rule or arrangement; playing well on the day isn't something a rule sets, and a judgment is needed here."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「田中さん、試験大丈夫かな。」\nB「毎日10時間も勉強しているんだから、合格し（　）よ。」",
+    "options": [
+      "ないわけがない",
+      "ないわけにはいかない",
+      "ないに相違ない",
+      "ないほうがいい"
+    ],
+    "answer": 0,
+    "full": "A「田中さん、試験大丈夫かな。」 B「毎日10時間も勉強しているんだから、合格しないわけがないよ。」",
+    "tr": {
+      "zh": "A：田中考试没问题吧？ B：他每天学十个小时，不可能考不过的。",
+      "en": "A: I wonder if Tanaka will be OK in the exam. B: He studies ten hours a day — there's no way he won't pass."
+    },
+    "why": {
+      "zh": "线索：A 担心的是“能不能考过”，问的是可能性；B 用「毎日10時間も勉強しているんだから」给出根据。\n规则：「〜ないわけがない」是双重否定：“不可能不……”＝肯定会，用于很有把握的判断。",
+      "en": "Clue: A is worried whether Tanaka will pass — a question of likelihood; B gives a reason, 「毎日10時間も勉強しているんだから」.\nRule: 「〜ないわけがない」 is a double negative: \"there's no way he won't\" = he certainly will, a confident judgment."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ないわけにはいかない」是“（出于义务）不能不做”，回答“能不能考过”这种可能性的问题不对。",
+        "en": "「ないわけにはいかない」 is about obligation (\"can't not do\"), not about how likely something is."
+      },
+      {
+        "zh": "「ないに相違ない」是“一定考不过”，和“每天学十小时”的根据矛盾，而且是生硬的书面语。",
+        "en": "「ないに相違ない」 says he certainly won't pass — contradicting the reason, and far too formal for chat."
+      },
+      {
+        "zh": "「ないほうがいい」是“最好别考过”，说不通。",
+        "en": "「ないほうがいい」 means \"he'd better not pass\" — nonsense here."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-009",
+    "type": "narabe",
+    "refs": [
+      "lesson64#3"
+    ],
+    "difficulty": 2,
+    "stem": "ピアノを始めたばかりの彼が、一週間で [_] [★] [_] [_] わけがない。",
+    "options": [
+      "なる",
+      "ように",
+      "弾ける",
+      "この曲を"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "full": "ピアノを始めたばかりの彼が、一週間でこの曲を弾けるようになるわけがない。",
+    "tr": {
+      "zh": "刚开始学钢琴的他，不可能一周就能弹这首曲子。",
+      "en": "Someone who has only just started piano can't possibly learn to play this piece in a week."
+    },
+    "why": {
+      "zh": "线索：有「ように」和「なる」，是「可能形＋ようになる」（变得会……）；「一週間で」说的正是这种能力的变化。\n怎么排：「ように＋なる」连在一起，「なる」紧贴「わけがない」；「ように」前放可能形「弾ける」；「弾ける」的对象「この曲を」放最前。顺序：この曲を → 弾ける → ように → なる，★ 是「弾ける」。\n容易错：把「弾ける」直接接到「わけがない」前面，「ように」「なる」就没地方放了。“变得会弹”要说「弾けるようになる」。",
+      "en": "Clue: 「ように」 and 「なる」 make 「potential form ＋ ようになる」 (come to be able to), the change that 「一週間で」 is about.\nOrder: 「ように ＋ なる」 stay together, with 「なる」 right before 「わけがない」; 「ように」 is preceded by the potential 「弾ける」, and its object 「この曲を」 goes first: この曲を → 弾ける → ように → なる. The ★ is 「弾ける」.\nTrap: Putting 「弾ける」 straight before 「わけがない」 leaves nowhere for 「ように」 and 「なる」. \"Come to be able to play\" is 「弾けるようになる」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l64-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#4"
+    ],
+    "difficulty": 1,
+    "stem": "出かける前に確かに鍵をかけたのだから、ドアが開いている（　）。",
+    "options": [
+      "はずがない",
+      "はずだ",
+      "に相違ない",
+      "わけにはいかない"
+    ],
+    "answer": 0,
+    "full": "出かける前に確かに鍵をかけたのだから、ドアが開いているはずがない。",
+    "tr": {
+      "zh": "出门前我确实锁了门，门不可能是开着的。",
+      "en": "I definitely locked it before going out, so the door can't be open."
+    },
+    "why": {
+      "zh": "线索：「確かに鍵をかけたのだから」——根据是说话人自己确认过的事实。\n规则：「普通形＋はずがない」＝根据自己知道的情况，判断不可能；「開いている」直接接。",
+      "en": "Clue: 「確かに鍵をかけたのだから」 — the basis is something the speaker personally made sure of.\nRule: 「plain form ＋ はずがない」 = from what I know, it can't be; 「開いている」 goes straight in."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はずだ」是“应该开着”，和“确实锁了门”矛盾。",
+        "en": "「はずだ」 says it should be open, contradicting \"I definitely locked it\"."
+      },
+      {
+        "zh": "「に相違ない」是“一定开着”，同样和前句矛盾。",
+        "en": "「に相違ない」 says it's certainly open — also a contradiction."
+      },
+      {
+        "zh": "「わけにはいかない」表示“出于情理不能做”，门开着不是谁的义务问题。",
+        "en": "「わけにはいかない」 is about what one can't do for social reasons; a door being open isn't that."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#4"
+    ],
+    "difficulty": 1,
+    "stem": "A「山田さん、今日は休みだって。」\nB「え、そんな（　）。さっき廊下で会ったよ。」",
+    "options": [
+      "はずはない",
+      "わけだ",
+      "ものだ",
+      "はずだった"
+    ],
+    "answer": 0,
+    "full": "A「山田さん、今日は休みだって。」 B「え、そんなはずはない。さっき廊下で会ったよ。」",
+    "tr": {
+      "zh": "A：听说山田今天请假了。 B：咦，不可能吧。我刚才还在走廊碰到他了。",
+      "en": "A: I heard Yamada is off today. B: What? That can't be. I just ran into him in the corridor."
+    },
+    "why": {
+      "zh": "线索：B 紧接着说「さっき廊下で会ったよ」，是用自己亲眼见到的事实反驳 A 的消息。\n规则：「そんなはずはない」是常用的反驳说法：根据我知道的情况，那不可能；「はずがない」也常说成「はずはない」。",
+      "en": "Clue: B immediately adds 「さっき廊下で会ったよ」, using what B has just seen to contradict A's news.\nRule: 「そんなはずはない」 is a common way to push back: from what I know, that can't be; 「はずがない」 is often said as 「はずはない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「そんなわけだ」是“原来如此/就是这么回事”，表示认可，与后面“刚才还见到他”的反驳矛盾。",
+        "en": "「そんなわけだ」 means 'so that's why' — agreement, which contradicts 'I just saw him'."
+      },
+      {
+        "zh": "「ものだ」表示常理或感慨，「そんなものだ」是“就是那样”，与反驳不符。",
+        "en": "「そんなものだ」 means 'that's how it is' — acceptance, not denial."
+      },
+      {
+        "zh": "「はずだった」是“本应……（结果没有）”，与“断定不可能”不符。",
+        "en": "「はずだった」 means 'it was supposed to be', not 'it can't be'."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-012",
+    "type": "narabe",
+    "refs": [
+      "lesson64#4"
+    ],
+    "difficulty": 2,
+    "stem": "[★] [_] [_] [_] まずいはずがない。",
+    "options": [
+      "高い",
+      "こんなに値段が",
+      "料理が",
+      "店の"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "full": "こんなに値段が高い店の料理がまずいはずがない。",
+    "tr": {
+      "zh": "价格这么贵的店的菜，不可能难吃。",
+      "en": "Food from a restaurant this expensive can't be bad."
+    },
+    "why": {
+      "zh": "线索：句尾「まずいはずがない」，说的是“菜”不可能难吃，所以主语「料理が」紧贴「まずい」。\n怎么排：「こんなに値段が」后面接「高い」，组成「こんなに値段が高い」，一起修饰「店」，得到「店の」；「店の」再修饰「料理」。顺序：こんなに値段が → 高い → 店の → 料理が，★ 是「こんなに値段が」。\n容易错：把「店の」和「料理が」排反。「の」连接两个名词，前面的限定后面的：「店の料理」＝店里的菜。",
+      "en": "Clue: The sentence ends in 「まずいはずがない」, and what can't be bad is the food, so the subject 「料理が」 sits right before 「まずい」.\nOrder: 「こんなに値段が」 is followed by 「高い」, making 「こんなに値段が高い」, which together describes 「店」, giving 「店の」, which in turn describes 「料理」: こんなに値段が → 高い → 店の → 料理が. The ★ is 「こんなに値段が」.\nTrap: Swapping 「店の」 and 「料理が」. 「の」 links two nouns, the first narrowing the second: 「店の料理」 = the restaurant's food."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 1
+  },
+  {
+    "id": "n2-l64-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#5"
+    ],
+    "difficulty": 1,
+    "stem": "最終バスに乗り遅れてしまったので、駅から家まで歩いて帰る（　）。",
+    "options": [
+      "わけがない",
+      "までもない",
+      "ほかない",
+      "ものか"
+    ],
+    "answer": 2,
+    "full": "最終バスに乗り遅れてしまったので、駅から家まで歩いて帰るほかない。",
+    "tr": {
+      "zh": "没赶上末班公交车，只好从车站走回家。",
+      "en": "I missed the last bus, so I have no choice but to walk home from the station."
+    },
+    "why": {
+      "zh": "线索：「最終バスに乗り遅れてしまったので」——末班车没了，别的办法都没了。\n规则：「辞书形＋ほかない」＝没有别的选择，只好……，带无可奈何的语气；辞书形如「帰る」「行く」。",
+      "en": "Clue: 「最終バスに乗り遅れてしまったので」 — the last bus is gone, and with it every other option.\nRule: 「dictionary form ＋ ほかない」 = there's no other choice, so one has to…, with a resigned tone; dictionary forms are 「帰る」, 「行く」."
+    },
+    "wrong": [
+      {
+        "zh": "「わけがない」是“不可能……”，与“错过了末班车”这一原因矛盾。",
+        "en": "「わけがない」 means 'there's no way', which contradicts having missed the last bus."
+      },
+      {
+        "zh": "「までもない」是“用不着……”，错过末班车后走回家不是“没必要”。",
+        "en": "「までもない」 means 'there's no need to'; having missed the bus, walking isn't unnecessary."
+      },
+      null,
+      {
+        "zh": "「ものか」是“才不……呢”，与“只好走回去”的无奈相反。",
+        "en": "「ものか」 means 'I'll never…', the opposite of reluctantly having to."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#5"
+    ],
+    "difficulty": 2,
+    "stem": "誰も手伝ってくれないのだから、自分一人で（　）。",
+    "options": [
+      "やらないよりほかない",
+      "やるよりほかない",
+      "やるまでもない",
+      "やりかねない"
+    ],
+    "answer": 1,
+    "full": "誰も手伝ってくれないのだから、自分一人でやるよりほかない。",
+    "tr": {
+      "zh": "既然没有人帮忙，就只能自己一个人干了。",
+      "en": "Since nobody will help, I'll just have to do it by myself."
+    },
+    "why": {
+      "zh": "线索：「誰も手伝ってくれないのだから」——没人帮忙，剩下的路只有“自己干”。\n规则：「辞书形＋よりほかない」＝除了这样做没有别的办法；这里的「より」是“除了……以外”，不是比较。",
+      "en": "Clue: 「誰も手伝ってくれないのだから」 — no one will help, so the only path left is doing it yourself.\nRule: 「dictionary form ＋ よりほかない」 = there's no way other than doing this; 「より」 here means \"other than\", not a comparison."
+    },
+    "wrong": [
+      {
+        "zh": "「よりほかない」接辞书形，「やらないよりほかない」变成“只能不做”，意思相反。",
+        "en": "「よりほかない」 takes the dictionary form; 「やらないよりほかない」 would mean \"can only not do it,\" the opposite."
+      },
+      null,
+      {
+        "zh": "「までもない」是“用不着……”，没人帮忙正说明必须自己做，与“用不着做”矛盾。",
+        "en": "「までもない」 means \"there's no need to\"; with nobody helping, the point is that one must do it, not that it's unnecessary."
+      },
+      {
+        "zh": "「かねない」表示“有可能（发生坏事）”，用于担心的事态，不能表示“只好自己做”。",
+        "en": "「かねない」 means \"might (do something bad)\" — a worry about an outcome, not \"have no choice but to\"."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-015",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#5"
+    ],
+    "difficulty": 2,
+    "stem": "台風で飛行機が全部欠航になってしまった。旅行は来週に延期する（　）。",
+    "options": [
+      "わけにはいかない",
+      "ものではない",
+      "ことはない",
+      "ほかしかたがない"
+    ],
+    "answer": 3,
+    "full": "台風で飛行機が全部欠航になってしまった。旅行は来週に延期するほかしかたがない。",
+    "tr": {
+      "zh": "因为台风，航班全部停飞了。旅行只好推迟到下周。",
+      "en": "Every flight was cancelled because of the typhoon. There's nothing for it but to put the trip off until next week."
+    },
+    "why": {
+      "zh": "线索：「台風で飛行機が全部欠航になってしまった」——客观情况把路堵死了，只剩“延期”。\n规则：「辞书形＋ほかしかたがない」＝除此之外没有办法，只好……，比「ほかない」语气稍强。",
+      "en": "Clue: 「台風で飛行機が全部欠航になってしまった」 — circumstances have closed every road except postponing.\nRule: 「dictionary form ＋ ほかしかたがない」 = there's no other way, so one has to…, a little stronger than 「ほかない」."
+    },
+    "wrong": [
+      {
+        "zh": "「わけにはいかない」是“不能延期”，航班都停了却说不能延期，不合情理。",
+        "en": "「わけにはいかない」 says \"can't postpone,\" which makes no sense when every flight is cancelled."
+      },
+      {
+        "zh": "「ものではない」是“不应该……”的劝诫，“不应该延期”和前句矛盾。",
+        "en": "「ものではない」 is advice — \"one shouldn't postpone\" — which contradicts the situation."
+      },
+      {
+        "zh": "「ことはない」是“没必要……”，航班都停了却说没必要延期，说不通。",
+        "en": "「ことはない」 means \"there's no need to\"; with all flights cancelled that makes no sense."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l64-016",
+    "type": "narabe",
+    "refs": [
+      "lesson64#5"
+    ],
+    "difficulty": 2,
+    "stem": "薬を飲んでも熱が下がらないなら、[★] [_] [_] [_]だろう。",
+    "options": [
+      "ほかない",
+      "行く",
+      "病院へ",
+      "より"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "薬を飲んでも熱が下がらないなら、病院へ行くよりほかないだろう。",
+    "tr": {
+      "zh": "要是吃了药还不退烧，就只能去医院了吧。",
+      "en": "If the fever won't go down even with medicine, I guess there's nothing for it but to go to the hospital."
+    },
+    "why": {
+      "zh": "线索：有「より」和「ほかない」，组成「よりほかない」（只能……）；句尾「だろう」接在「ほかない」后面。\n怎么排：「より＋ほかない」连在一起放最后；「より」前接辞书形「行く」；「病院へ」是「行く」的方向，放最前。顺序：病院へ → 行く → より → ほかない，★ 是「病院へ」。\n容易错：把「より」当成比较（「病院へ行くより」＝与其去医院），以为后面还要接别的选择。这里「よりほかない」是一个整体。",
+      "en": "Clue: 「より」 and 「ほかない」 make 「よりほかない」 (can only…), and 「だろう」 at the end follows 「ほかない」.\nOrder: 「より ＋ ほかない」 stay together at the end; 「より」 is preceded by the dictionary form 「行く」; 「病院へ」 is where one goes, so it comes first: 病院へ → 行く → より → ほかない. The ★ is 「病院へ」.\nTrap: Reading 「より」 as a comparison (「病院へ行くより」 = rather than going to hospital) and expecting another option after it. Here 「よりほかない」 is one unit."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l64-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「今度の土曜日も出勤なんだって？」\nB「うん。本当は休みたいんだけど、担当している取引先の式典だから、（　）んだ。」",
+    "options": [
+      "出席せずにはいられない",
+      "出席しなくてもかまわない",
+      "出席しないわけにはいかない",
+      "出席するわけにはいかない"
+    ],
+    "answer": 2,
+    "full": "A「今度の土曜日も出勤なんだって？」\nB「うん。本当は休みたいんだけど、担当している取引先の式典だから、出席しないわけにはいかないんだ。」",
+    "tr": {
+      "zh": "A：“听说你这周六也要上班？”\nB：“嗯。其实很想休息，可那是我负责的客户的典礼，不能不出席啊。”",
+      "en": "A: \"I hear you're working this Saturday too?\"\nB: \"Yeah. I'd really like the day off, but it's a ceremony for a client I'm in charge of, so I can't very well not attend.\""
+    },
+    "why": {
+      "zh": "线索：「本当は休みたいんだけど」说明心里不想去；「担当している取引先…だから」是从立场上非去不可的理由。\n规则：ない形「出席しない」＋「わけにはいかない」＝出于责任、情理，不能不做。",
+      "en": "Clue: 「本当は休みたいんだけど」 shows he doesn't want to go; 「担当している取引先…だから」 is why his position obliges him to.\nRule: ない-form 「出席しない」 ＋ 「わけにはいかない」 = can't not do it, out of duty or social sense."
+    },
+    "wrong": [
+      {
+        "zh": "「〜ずにはいられない」是感情上“忍不住要……”，和「本当は休みたい」矛盾。",
+        "en": "「〜ずにはいられない」 is an urge one can't hold back, which contradicts 「本当は休みたい」."
+      },
+      {
+        "zh": "「〜なくてもかまわない」是“不……也行”，那就不必周六上班了，和对话不合。",
+        "en": "「〜なくてもかまわない」 (it's fine not to) would mean no need to work on Saturday, against the dialogue."
+      },
+      null,
+      {
+        "zh": "「出席するわけにはいかない」是“不能出席”，意思反了：他是不能不去。",
+        "en": "「出席するわけにはいかない」 means \"I can't attend\", the reverse: he can't stay away."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-018",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#5"
+    ],
+    "difficulty": 2,
+    "stem": "終電に乗り遅れたうえに、タクシー乗り場にも長い列ができていたので、家まで一時間かけて（　）。",
+    "options": [
+      "歩いて帰るわけがなかった",
+      "歩いて帰るよりほかなかった",
+      "歩いて帰ることはなかった",
+      "歩いて帰るどころではなかった"
+    ],
+    "answer": 1,
+    "full": "終電に乗り遅れたうえに、タクシー乗り場にも長い列ができていたので、家まで一時間かけて歩いて帰るよりほかなかった。",
+    "tr": {
+      "zh": "没赶上末班电车，出租车站又排着长队，只好花一个小时走回家。",
+      "en": "I missed the last train, and on top of that there was a long queue at the taxi stand, so I had no choice but to walk home, which took an hour."
+    },
+    "why": {
+      "zh": "线索：「終電に乗り遅れた」「タクシー乗り場にも長い列」，别的办法一个个都没了，「ので」后面是剩下的唯一办法。\n规则：「辞书形（帰る）＋（より）ほかない」＝没有别的办法，只好……。",
+      "en": "Clue: 「終電に乗り遅れた」 and 「タクシー乗り場にも長い列」: the other ways are gone one by one, and after 「ので」 comes the only one left.\nRule: dictionary form (「帰る」) ＋ 「（より）ほかない」 = there is nothing for it but to…"
+    },
+    "wrong": [
+      {
+        "zh": "「〜わけがない」是“不可能……”的判断，不能用来讲自己实际做了的事。",
+        "en": "「〜わけがない」 judges that something is impossible; it can't describe what one actually did."
+      },
+      null,
+      {
+        "zh": "「〜ことはない」是“没必要……”，没有电车也坐不上出租车，却说没必要走，前后不通。",
+        "en": "「〜ことはない」 means \"no need to\"; with no train and no taxi, \"no need to walk\" doesn't follow."
+      },
+      {
+        "zh": "「〜どころではない」是“哪谈得上……”，前面的理由说的正是只能走路，意思相反。",
+        "en": "「〜どころではない」 (no situation for…) says the opposite of what the reasons lead to: walking was all that was left."
+      }
+    ]
+  },
+  {
+    "id": "n2-l64-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#4"
+    ],
+    "difficulty": 2,
+    "stem": "この書類は昨日、私が自分の手で金庫に入れて鍵をかけたのだから、ほかの社員が勝手に（　）。",
+    "options": [
+      "持ち出せるはずがない",
+      "持ち出さないはずがない",
+      "持ち出すよりほかない",
+      "持ち出すわけにはいかない"
+    ],
+    "answer": 0,
+    "full": "この書類は昨日、私が自分の手で金庫に入れて鍵をかけたのだから、ほかの社員が勝手に持ち出せるはずがない。",
+    "tr": {
+      "zh": "这份文件是昨天我亲手放进保险柜上了锁的，别的员工不可能擅自拿出去。",
+      "en": "I put this document in the safe and locked it with my own hands yesterday, so there is no way another employee could have taken it out without permission."
+    },
+    "why": {
+      "zh": "线索：「鍵をかけたのだから」是说话人有把握的根据，后面是由此得出的判断。\n规则：「普通形＋はずがない」＝按道理不可能……；这里接可能形「持ち出せる」＝不可能拿得出去。",
+      "en": "Clue: 「鍵をかけたのだから」 is firm ground the speaker has, and a judgement drawn from it follows.\nRule: plain form ＋ 「はずがない」 = by all reason it can't be that…; here on the potential 「持ち出せる」 = couldn't possibly take it out."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「持ち出さないはずがない」是双重否定“肯定会拿出去”，和上了锁的根据相反。",
+        "en": "「持ち出さないはずがない」 is a double negative, \"they surely would take it out\", against the fact that it was locked."
+      },
+      {
+        "zh": "「〜よりほかない」是“只好……”，上了锁并不会让别人“只好拿出去”。",
+        "en": "「〜よりほかない」 (no choice but to) makes no sense: locking it doesn't force anyone to take it out."
+      },
+      {
+        "zh": "「〜わけにはいかない」说的是说话人自己出于情理不能做，不用于推断别人做不做得到。",
+        "en": "「〜わけにはいかない」 is about what the speaker can't do for social reasons, not a deduction about whether others could."
+      }
+    ]
+  }
+]

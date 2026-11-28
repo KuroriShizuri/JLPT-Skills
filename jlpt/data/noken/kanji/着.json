@@ -1,0 +1,49 @@
+{
+  "character": "着",
+  "level": "n5",
+  "meanings": {
+    "es": ["vestir", "llegar"],
+    "en": ["to wear", "to arrive"]
+  },
+  "onyomi": ["チャク"],
+  "kunyomi": ["き.る", "つ.く"],
+  "strokes": 12,
+  "examples": [
+    {
+      "word": "着[き]る",
+      "meaning": {
+        "es": "vestir, ponerse",
+        "en": "to wear, to put on"
+      }
+    },
+    {
+      "word": "着[つ]く",
+      "meaning": {
+        "es": "llegar",
+        "en": "to arrive"
+      }
+    },
+    {
+      "word": "着物[きもの]",
+      "meaning": {
+        "es": "kimono",
+        "en": "kimono"
+      }
+    },
+    {
+      "word": "到着[とうちゃく]",
+      "meaning": {
+        "es": "llegada",
+        "en": "arrival"
+      }
+    },
+    {
+      "word": "着席[ちゃくせき]",
+      "meaning": {
+        "es": "tomar asiento",
+        "en": "to take a seat"
+      }
+    }
+  ],
+  "similar": ["目"]
+}

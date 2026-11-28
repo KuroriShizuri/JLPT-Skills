@@ -1,0 +1,1670 @@
+[
+  {
+    "id": "n4-mg-348",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "わたしが かいた さくぶんが きのうの しんぶんに （　）。",
+    "options": [
+      "のりました",
+      "つきました",
+      "とまりました",
+      "すみました"
+    ],
+    "okj": [
+      "載りました",
+      "着きました",
+      "止まりました",
+      "済みました"
+    ],
+    "kj": "私が書いた作文が昨日の新聞に載りました。",
+    "answer": 0,
+    "tr": {
+      "zh": "我写的作文登在了昨天的报纸上。",
+      "en": "An essay I wrote appeared in yesterday's newspaper."
+    },
+    "why": {
+      "zh": "线索：「さくぶんが しんぶんに」，文章出现在报纸上。\n词义：「のる」（載る）＝（文章、照片）登在报纸、杂志上：「しんぶんに のる」「ざっしに しゃしんが のる」；和坐车的「乗る」同音。",
+      "en": "Clue: 「さくぶんが しんぶんに」 — writing appearing in a paper.\nMeaning: 「のる」 (載る) is for an article or photo to appear in a newspaper or magazine: 「しんぶんに のる」, 「ざっしに しゃしんが のる」. It sounds the same as 「乗る」 (ride)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「つく」是到达，作文不能“到达报纸”。",
+        "en": "「つく」 is arriving; an essay doesn't arrive at a newspaper."
+      },
+      {
+        "zh": "「とまる」是停下，不能用于登报。",
+        "en": "「とまる」 (stop) can't mean appearing in print."
+      },
+      {
+        "zh": "「すむ」是事情办完，和登报无关。",
+        "en": "「すむ」 is finishing something, not appearing in print."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-302",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson21#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "車を 買うために、まいつき おかねを（　）います。",
+    "options": [
+      "ためて",
+      "かえして",
+      "おとして",
+      "ひろって"
+    ],
+    "okj": [
+      null,
+      "返して",
+      "落として",
+      "拾って"
+    ],
+    "kj": "車を買うために、毎月お金をためています。",
+    "answer": 0,
+    "tr": {
+      "zh": "为了买车，每个月都在攒钱。",
+      "en": "I'm saving money every month to buy a car."
+    },
+    "why": {
+      "zh": "线索：「車を 買うために、まいつき」，为了将来买车，每月一点点存起来。\n词义：「ためる」＝攒、积存，常说「おかねを ためる」「ポイントを ためる」；自动词是「たまる」：「おかねが たまる」。",
+      "en": "Clue: 「車を 買うために、まいつき」 — putting some aside every month for a future car.\nMeaning: 「ためる」 is saving up or accumulating: 「おかねを ためる」, 「ポイントを ためる」. The intransitive is 「たまる」 (「おかねが たまる」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「かえす」是还钱，“为了买车”是还没买，谈不上还。",
+        "en": "「かえす」 is paying back; the car isn't bought yet, so there's nothing to repay."
+      },
+      {
+        "zh": "「おとす」是把钱弄丢，不会每个月为了买车而丢钱。",
+        "en": "「おとす」 is dropping/losing money — nobody does that monthly to buy a car."
+      },
+      {
+        "zh": "「ひろう」是捡到，不能靠每个月捡钱来买车。",
+        "en": "「ひろう」 is picking up money found on the ground — not a plan for buying a car."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-303",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "この ドアは かたくて、なんかいも おしましたが、（　）あきませんでした。",
+    "options": [
+      "なかなか",
+      "ずいぶん",
+      "きっと",
+      "すっかり"
+    ],
+    "kj": "このドアは固くて、何回も押しましたが、なかなかあきませんでした。",
+    "answer": 0,
+    "tr": {
+      "zh": "这扇门很紧，推了好几次也怎么都打不开。",
+      "en": "This door is stiff — I pushed it many times, but it just wouldn't open."
+    },
+    "why": {
+      "zh": "线索：「なんかいも おしましたが」后接否定「あきませんでした」，试了多次还是不开。\n词义：「なかなか〜ない」＝怎么也不…、迟迟不…，常说「なかなか あかない」「バスが なかなか 来ない」；接肯定时是“相当”：「なかなか おいしい」。",
+      "en": "Clue: 「なんかいも おしましたが」 plus the negative 「あきませんでした」 — tried many times, still shut.\nMeaning: 「なかなか〜ない」 means \"just won't\" or \"takes ages to\": 「なかなか あかない」, 「バスが なかなか 来ない」. With a positive it means \"quite\": 「なかなか おいしい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ずいぶん」是“相当、很”，表示程度，不能修饰“打不开”。",
+        "en": "「ずいぶん」 (quite, very) expresses degree; it can't describe \"didn't open\"."
+      },
+      {
+        "zh": "「きっと」是推测“一定”，而这里是已经发生的事实。",
+        "en": "「きっと」 is a confident guess, but this already happened."
+      },
+      {
+        "zh": "「すっかり」是“完全、全部”，用于已经完成的变化，不和“打不开”搭配。",
+        "en": "「すっかり」 (completely) describes a finished change; it doesn't go with \"wouldn't open\"."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-304",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "ひさしぶりに 会った めいは、（　）大きく なって いて、びっくりしました。",
+    "options": [
+      "ずいぶん",
+      "なるべく",
+      "もうすぐ",
+      "ときどき"
+    ],
+    "kj": "久しぶりに会っためいは、ずいぶん大きくなっていて、びっくりしました。",
+    "answer": 0,
+    "tr": {
+      "zh": "好久没见的侄女长高了好多，吓了我一跳。",
+      "en": "My niece, whom I hadn't seen in ages, had grown a lot — I was surprised."
+    },
+    "why": {
+      "zh": "线索：「ひさしぶりに 会った」「びっくりしました」，变化大到让人吃惊。\n词义：「ずいぶん」＝相当、非常，多带意外的感觉，常说「ずいぶん 大きく なった」「ずいぶん さむいですね」。",
+      "en": "Clue: 「ひさしぶりに 会った」 and 「びっくりしました」 — the change was big enough to surprise.\nMeaning: 「ずいぶん」 means \"quite a lot, really\", often with a note of surprise: 「ずいぶん 大きく なった」, 「ずいぶん さむいですね」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なるべく」是“尽量”，用于人的努力，不能描述侄女长了多少。",
+        "en": "「なるべく」 (as … as possible) is about effort; it can't say how much she'd grown."
+      },
+      {
+        "zh": "「もうすぐ」是“马上（将要）”，可「なって いて」是已经长大了。",
+        "en": "「もうすぐ」 (soon) is about the future, but 「なって いて」 has already happened."
+      },
+      {
+        "zh": "「ときどき」是“有时”，长高不是时有时无的事。",
+        "en": "「ときどき」 (sometimes) doesn't fit growing taller, which isn't an on-and-off event."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-341",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "この みちを まっすぐ 100メートルぐらい （　）と、みぎに ぎんこうが あります。",
+    "options": [
+      "すすむ",
+      "まがる",
+      "わたる",
+      "とまる"
+    ],
+    "okj": [
+      "進む",
+      "曲がる",
+      "渡る",
+      "止まる"
+    ],
+    "kj": "この道をまっすぐ100メートルぐらい進むと、右に銀行があります。",
+    "answer": 0,
+    "tr": {
+      "zh": "沿这条路一直往前走大约100米，右边就有一家银行。",
+      "en": "Go straight along this road for about 100 metres and there's a bank on the right."
+    },
+    "why": {
+      "zh": "线索：「まっすぐ 100メートルぐらい」，沿着路一直往前走一段距离。\n词义：「すすむ」（進む）＝向前走、前进：「まえへ すすむ」「まっすぐ すすむ」；也说工作进展：「しごとが すすむ」。",
+      "en": "Clue: 「まっすぐ 100メートルぐらい」 — going straight ahead for some distance.\nMeaning: 「すすむ」 (進む) is to move forward: 「まえへ すすむ」, 「まっすぐ すすむ」; also of work progressing: 「しごとが すすむ」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まがる」是拐弯，和「まっすぐ」（一直）矛盾。",
+        "en": "「まがる」 (turn) contradicts 「まっすぐ」 (straight)."
+      },
+      {
+        "zh": "「わたる」是横穿马路，不会“过马路100米”。",
+        "en": "「わたる」 is crossing a road, not going 100 metres along it."
+      },
+      {
+        "zh": "「とまる」是停下，不能“停100米”。",
+        "en": "「とまる」 (stop) can't go with \"for 100 metres\"."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-306",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "とても いい 映画でしたよ。あなたも（　）見て ください。",
+    "options": [
+      "ぜひ",
+      "ずいぶん",
+      "なかなか",
+      "ほとんど"
+    ],
+    "kj": "とてもいい映画でしたよ。あなたもぜひ見てください。",
+    "answer": 0,
+    "tr": {
+      "zh": "那部电影非常好，你也一定要去看看。",
+      "en": "It was a really good film. You should definitely see it too."
+    },
+    "why": {
+      "zh": "线索：「とても いい 映画でしたよ」后接请求「見て ください」，是热情推荐。\n词义：「ぜひ」＝务必、无论如何，表示强烈的希望或推荐，常和「〜て ください」「〜たい」一起用：「ぜひ 来て ください」「ぜひ 行きたい」。",
+      "en": "Clue: 「とても いい 映画でしたよ」 followed by the request 「見て ください」 — a warm recommendation.\nMeaning: 「ぜひ」 means \"by all means, do\", a strong wish or recommendation, used with 「〜て ください」 or 「〜たい」: 「ぜひ 来て ください」, 「ぜひ 行きたい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ずいぶん」表示程度“相当”，不能修饰请求。",
+        "en": "「ずいぶん」 (quite) expresses degree and can't soften or stress a request."
+      },
+      {
+        "zh": "「なかなか」是“相当”或接否定“怎么也不”，不用于请求。",
+        "en": "「なかなか」 means \"quite\" or, with a negative, \"just won't\" — not used in requests."
+      },
+      {
+        "zh": "「ほとんど」是“几乎”，“几乎看看”说不通。",
+        "en": "「ほとんど」 (almost) makes \"almost watch it\", which makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-307",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "（　）あした 雨が ふったら、しあいは ちゅうしです。",
+    "options": [
+      "もし",
+      "きっと",
+      "たとえ",
+      "なるべく"
+    ],
+    "kj": "もし明日雨が降ったら、試合は中止です。",
+    "answer": 0,
+    "tr": {
+      "zh": "如果明天下雨，比赛就取消。",
+      "en": "If it rains tomorrow, the match will be called off."
+    },
+    "why": {
+      "zh": "线索：后面是「ふったら」，「〜たら」表示假设，句首配「もし」。\n词义：「もし」＝如果、假如，放在句首预告下面是假设，常和「〜たら」「〜ば」呼应：「もし 雨が ふったら」「もし よかったら どうぞ」。",
+      "en": "Clue: the verb is 「ふったら」 — 「〜たら」 sets up a supposition, which 「もし」 opens.\nMeaning: 「もし」 means \"if, supposing\"; it signals a supposition and pairs with 「〜たら」 or 「〜ば」: 「もし 雨が ふったら」, 「もし よかったら どうぞ」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「きっと」表示有把握的推测，不和“如果下雨”一起表示假设。",
+        "en": "「きっと」 is a confident guess, not the \"if\" of a supposition."
+      },
+      {
+        "zh": "「たとえ」要和「〜ても」呼应（即使……也），这里是「ふったら」。",
+        "en": "「たとえ」 pairs with 「〜ても」 (even if); here the verb is 「ふったら」."
+      },
+      {
+        "zh": "「なるべく」是“尽量”，下雨不是人能努力的事。",
+        "en": "「なるべく」 (as far as possible) is about effort; rain isn't something anyone tries to do."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-308",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "日が つよいので、まどの（　）を しめて ください。",
+    "options": [
+      "カーテン",
+      "ガラス",
+      "スクリーン",
+      "ベル"
+    ],
+    "kj": "日が強いので、窓のカーテンを閉めてください。",
+    "answer": 0,
+    "tr": {
+      "zh": "阳光太强了，请把窗帘拉上。",
+      "en": "The sun is strong, so please close the curtains."
+    },
+    "why": {
+      "zh": "线索：「日が つよい」「まどの」「しめて」，挡阳光要拉上窗边的东西。\n词义：「カーテン」＝窗帘，拉上说「カーテンを しめる」，拉开说「カーテンを あける」。",
+      "en": "Clue: 「日が つよい」, 「まどの」, 「しめて」 — something at the window you close to keep out the sun.\nMeaning: 「カーテン」 is a curtain: 「カーテンを しめる」 (draw them), 「カーテンを あける」 (open them)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ガラス」是玻璃，窗玻璃本来就在，不能“关上”。",
+        "en": "「ガラス」 is the glass itself; you don't \"close\" glass."
+      },
+      {
+        "zh": "「スクリーン」是屏幕、银幕，窗户上一般不说。",
+        "en": "「スクリーン」 is a screen (cinema, projector), not something on a window."
+      },
+      {
+        "zh": "「ベル」是铃，和阳光、窗户无关。",
+        "en": "「ベル」 is a bell — nothing to do with sunlight or windows."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-342",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "うちの いぬは とても （　）ので、しらない 人が 来ても ほえません。",
+    "options": [
+      "おとなしい",
+      "うるさい",
+      "あぶない",
+      "いそがしい"
+    ],
+    "okj": [
+      null,
+      null,
+      "危ない",
+      "忙しい"
+    ],
+    "kj": "うちの犬はとてもおとなしいので、知らない人が来ても吠えません。",
+    "answer": 0,
+    "tr": {
+      "zh": "我家的狗很乖，陌生人来了也不叫。",
+      "en": "Our dog is very quiet, so it doesn't bark even when strangers come."
+    },
+    "why": {
+      "zh": "线索：「しらない 人が 来ても ほえません」，说明狗性格安静、不吵闹。\n词义：「おとなしい」＝老实、安静、乖：「おとなしい いぬ」「おとなしい 子ども」；反义是「うるさい」。",
+      "en": "Clue: 「しらない 人が 来ても ほえません」 — the dog is calm and doesn't make a fuss.\nMeaning: 「おとなしい」 is quiet, gentle, well-behaved: 「おとなしい いぬ」, 「おとなしい 子ども」. The opposite is 「うるさい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「うるさい」是吵，吵的狗会叫，和「ほえません」矛盾。",
+        "en": "「うるさい」 (noisy) contradicts 「ほえません」."
+      },
+      {
+        "zh": "「あぶない」（危险）的狗不是不叫的理由。",
+        "en": "A dangerous dog (「あぶない」) isn't a reason for it not to bark."
+      },
+      {
+        "zh": "「いそがしい」（忙）不用来说狗的性格。",
+        "en": "「いそがしい」 (busy) doesn't describe a dog's nature."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-310",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "この 店では、おかねは あちらの（　）で はらって ください。",
+    "options": [
+      "レジ",
+      "レシート",
+      "レポート",
+      "レストラン"
+    ],
+    "kj": "この店では、お金はあちらのレジで払ってください。",
+    "answer": 0,
+    "tr": {
+      "zh": "在本店，请到那边的收银台付款。",
+      "en": "In this shop, please pay at the register over there."
+    },
+    "why": {
+      "zh": "线索：「この 店では」「おかねは あちらの（　）で はらって」，店里付钱的地方。\n词义：「レジ」＝收银台，常说「レジで はらう」「レジに ならぶ」（在收银台排队）。付完钱拿到的收据是「レシート」。",
+      "en": "Clue: 「この 店では」 and 「おかねは あちらの（　）で はらって」 — the place in a shop where you pay.\nMeaning: 「レジ」 is the checkout or till: 「レジで はらう」, 「レジに ならぶ」 (queue at the till). The slip you get afterwards is the 「レシート」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「レシート」是收据，是付完钱拿到的，不是付钱的地方。",
+        "en": "「レシート」 is the receipt you get after paying, not where you pay."
+      },
+      {
+        "zh": "「レポート」是报告，和付钱无关。",
+        "en": "「レポート」 is a report — nothing to do with paying."
+      },
+      {
+        "zh": "「レストラン」是餐厅，不会在店里指着“那边的餐厅”付钱。",
+        "en": "「レストラン」 is a restaurant; you don't pay at a restaurant inside the shop."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-343",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "めがねを なくして しまったので、いま へやの 中を （　） います。",
+    "options": [
+      "さがして",
+      "しらべて",
+      "ひろって",
+      "あつめて"
+    ],
+    "okj": [
+      "探して",
+      "調べて",
+      "拾って",
+      "集めて"
+    ],
+    "kj": "眼鏡をなくしてしまったので、今部屋の中を探しています。",
+    "answer": 0,
+    "tr": {
+      "zh": "眼镜丢了，我正在房间里找。",
+      "en": "I've lost my glasses, so I'm searching the room."
+    },
+    "why": {
+      "zh": "线索：「めがねを なくして しまった」，丢了东西就要找。\n词义：「さがす」（探す）＝寻找（丢的东西或想要的东西）：「さいふを さがす」「へやを さがす」；“调查、查”是「しらべる」。",
+      "en": "Clue: 「めがねを なくして しまった」 — when you've lost something you look for it.\nMeaning: 「さがす」 (探す) is to look for something lost or wanted: 「さいふを さがす」, 「へやを さがす」. Looking something up is 「しらべる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しらべる」是查资料、调查原因，不是找丢失的东西。",
+        "en": "「しらべる」 is to look up or investigate, not to search for a lost thing."
+      },
+      {
+        "zh": "「ひろう」是捡起地上的东西，眼镜还没找到，捡不了。",
+        "en": "「ひろう」 is picking something up — you haven't found the glasses yet."
+      },
+      {
+        "zh": "「あつめる」是收集很多东西，和丢了眼镜不合。",
+        "en": "「あつめる」 is collecting many things; it doesn't fit lost glasses."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-312",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "がくひを はらうために、よる コンビニで（　）を して います。",
+    "options": [
+      "アルバイト",
+      "ボランティア",
+      "ショッピング",
+      "ダイエット"
+    ],
+    "kj": "学費を払うために、夜コンビニでアルバイトをしています。",
+    "answer": 0,
+    "tr": {
+      "zh": "为了付学费，晚上在便利店打工。",
+      "en": "I work part-time at a convenience store at night to pay my tuition."
+    },
+    "why": {
+      "zh": "线索：「がくひを はらうために」「コンビニで」，为了挣学费在便利店做的事。\n词义：「アルバイト」＝打工、兼职，口语常说「バイト」，常说「コンビニで アルバイトを する」「アルバイトを さがす」。",
+      "en": "Clue: 「がくひを はらうために」 and 「コンビニで」 — work at a convenience store to earn tuition money.\nMeaning: 「アルバイト」 (often 「バイト」) is part-time work: 「コンビニで アルバイトを する」, 「アルバイトを さがす」 (look for a part-time job)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ボランティア」是无偿的志愿活动，挣不到学费。",
+        "en": "「ボランティア」 is unpaid volunteering; it can't pay tuition."
+      },
+      {
+        "zh": "「ショッピング」是购物，花钱而不是挣钱。",
+        "en": "「ショッピング」 is shopping — spending money, not earning it."
+      },
+      {
+        "zh": "「ダイエット」是减肥，和交学费无关。",
+        "en": "「ダイエット」 is dieting, nothing to do with paying tuition."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-313",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "あしたは 9時に 駅で 会う（　）を しました。",
+    "options": [
+      "やくそく",
+      "よやく",
+      "ようじ",
+      "へんじ"
+    ],
+    "okj": [
+      "約束",
+      "予約",
+      "用事",
+      "返事"
+    ],
+    "kj": "明日は9時に駅で会う約束をしました。",
+    "answer": 0,
+    "tr": {
+      "zh": "约好了明天九点在车站见面。",
+      "en": "We arranged to meet at the station at nine tomorrow."
+    },
+    "why": {
+      "zh": "线索：「9時に 駅で 会う」，和人约好时间、地点见面。\n词义：「やくそく」（約束）＝约定、约会，常说「会う やくそくを する」「やくそくを まもる」（守约）。",
+      "en": "Clue: 「9時に 駅で 会う」 — agreeing with someone on a time and place to meet.\nMeaning: 「やくそく」 (約束) is a promise or arrangement: 「会う やくそくを する」, 「やくそくを まもる」 (keep a promise)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「よやく」用于预订餐厅、酒店等，和人约见面不用它。",
+        "en": "「よやく」 is booking a restaurant or hotel, not arranging to meet a friend."
+      },
+      {
+        "zh": "「ようじ」是要办的事，不说「会う ようじを しました」。",
+        "en": "「ようじ」 is an errand; 「会う ようじを しました」 isn't said."
+      },
+      {
+        "zh": "「へんじ」是回复，“做了见面的回复”说不通。",
+        "en": "「へんじ」 is a reply; \"made a reply to meet\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-314",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson18#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "日本で はたらいた（　）が ありますか。",
+    "options": [
+      "けいけん",
+      "けいかく",
+      "けんぶつ",
+      "せつめい"
+    ],
+    "okj": [
+      "経験",
+      "計画",
+      "見物",
+      "説明"
+    ],
+    "kj": "日本で働いた経験がありますか。",
+    "answer": 0,
+    "tr": {
+      "zh": "你有在日本工作过的经验吗？",
+      "en": "Do you have experience working in Japan?"
+    },
+    "why": {
+      "zh": "线索：过去式「はたらいた」＋「（　）が ありますか」，问以前做过没有。\n词义：「けいけん」（経験）＝经验、经历，常说「〜た けいけんが ある」「いい けいけんに なる」（成为好的经历）。",
+      "en": "Clue: past 「はたらいた」 + 「（　）が ありますか」 — asking whether you've done it before.\nMeaning: 「けいけん」 (経験) is experience: 「〜た けいけんが ある」, 「いい けいけんに なる」 (turn out to be a good experience)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「けいかく」是计划，是将来的事，和过去式「はたらいた」不搭。",
+        "en": "「けいかく」 is a plan, about the future — it clashes with past 「はたらいた」."
+      },
+      {
+        "zh": "「けんぶつ」是游览、观光，“工作过的游览”说不通。",
+        "en": "「けんぶつ」 is sightseeing; \"sightseeing of having worked\" makes no sense."
+      },
+      {
+        "zh": "「せつめい」是说明，“有工作过的说明吗”意思不通。",
+        "en": "「せつめい」 is an explanation; the question wouldn't make sense."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-315",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson18#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "わからない ことが あったら、いつでも わたしに（　）して ください。",
+    "options": [
+      "そうだん",
+      "はんたい",
+      "はっぴょう",
+      "しっぱい"
+    ],
+    "okj": [
+      "相談",
+      "反対",
+      "発表",
+      "失敗"
+    ],
+    "kj": "分からないことがあったら、いつでも私に相談してください。",
+    "answer": 0,
+    "tr": {
+      "zh": "有不懂的地方随时来找我商量。",
+      "en": "If there's anything you don't understand, come and talk to me any time."
+    },
+    "why": {
+      "zh": "线索：「わからない ことが あったら」「わたしに（　）して」，有问题来找我商量。\n词义：「そうだん」（相談）＝商量、找人出主意，对象用「に」或「と」：「先生に そうだんする」「りょうしんと そうだんする」。",
+      "en": "Clue: 「わからない ことが あったら」 and 「わたしに（　）して」 — come to me for advice when stuck.\nMeaning: 「そうだん」 (相談) is consulting someone or talking a problem over; the person takes 「に」 or 「と」: 「先生に そうだんする」, 「りょうしんと そうだんする」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はんたい」是反对，有不懂的事不会让人“反对我”。",
+        "en": "「はんたい」 is opposing; not knowing something is no reason to oppose me."
+      },
+      {
+        "zh": "「はっぴょう」是发表，不说「わたしに はっぴょうする」。",
+        "en": "「はっぴょう」 is presenting; 「わたしに はっぴょうする」 doesn't fit."
+      },
+      {
+        "zh": "「しっぱい」是失败，没有人会请对方“失败”。",
+        "en": "「しっぱい」 is failing; no one asks someone to fail."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-316",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson33#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "でんしゃが とまって いて、かいぎに（　）ませんでした。",
+    "options": [
+      "まにあい",
+      "なれ",
+      "かち",
+      "あい"
+    ],
+    "okj": [
+      "間に合い",
+      "慣れ",
+      "勝ち",
+      null
+    ],
+    "kj": "電車が止まっていて、会議に間に合いませんでした。",
+    "answer": 0,
+    "tr": {
+      "zh": "电车停运了，没赶上会议。",
+      "en": "The trains had stopped, so I didn't make it to the meeting in time."
+    },
+    "why": {
+      "zh": "线索：「でんしゃが とまって いて」「かいぎに」＋否定，电车停了，所以没赶上。\n词义：「まにあう」（間に合う）＝赶得上、来得及，用「〜に まにあう」：「じゅぎょうに まにあう」「でんしゃに まにあわない」。",
+      "en": "Clue: 「でんしゃが とまって いて」 + 「かいぎに」 + a negative — the trains stopped, so I didn't make it.\nMeaning: 「まにあう」 (間に合う) is being in time for something, with 「に」: 「じゅぎょうに まにあう」, 「でんしゃに まにあわない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なれる」是习惯，电车停运和是否习惯会议无关。",
+        "en": "「なれる」 is getting used to; stopped trains have nothing to do with that."
+      },
+      {
+        "zh": "「かつ」是赢，会议不能“赢”。",
+        "en": "「かつ」 is winning; you can't win a meeting."
+      },
+      {
+        "zh": "「あう」是“合适”或“见面”，「かいぎに あう」不成立。",
+        "en": "「あう」 (fit / meet) doesn't work as 「かいぎに あう」."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-317",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson33#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "会社を 休む ときは、かならず じょうしに（　）して ください。",
+    "options": [
+      "れんらく",
+      "よやく",
+      "ちゅうい",
+      "さんか"
+    ],
+    "okj": [
+      "連絡",
+      "予約",
+      "注意",
+      "参加"
+    ],
+    "kj": "会社を休むときは、必ず上司に連絡してください。",
+    "answer": 0,
+    "tr": {
+      "zh": "请假的时候，一定要联系上司。",
+      "en": "When you take a day off work, be sure to let your boss know."
+    },
+    "why": {
+      "zh": "线索：「会社を 休む ときは」「じょうしに」，请假时要告诉上司一声。\n词义：「れんらく」（連絡）＝联系、通知，常说「〜に れんらくする」「でんわで れんらくする」「れんらくが ある」。",
+      "en": "Clue: 「会社を 休む ときは」 and 「じょうしに」 — when you're off you have to let your boss know.\nMeaning: 「れんらく」 (連絡) is getting in touch or letting someone know: 「〜に れんらくする」, 「でんわで れんらくする」, 「れんらくが ある」 (hear from someone)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「よやく」是预订，不能“预订上司”。",
+        "en": "「よやく」 is booking; you can't book your boss."
+      },
+      {
+        "zh": "「ちゅうい」是提醒、警告，下属请假时不会去“警告上司”。",
+        "en": "「ちゅうい」 is warning someone; you don't warn your boss when you're off."
+      },
+      {
+        "zh": "「さんか」是参加，「じょうしに さんかする」说不通。",
+        "en": "「さんか」 is taking part; 「じょうしに さんかする」 makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-344",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "きょうは 天気が よくて かぜも あるので、せんたくものが すぐ （　）でしょう。",
+    "options": [
+      "かわく",
+      "ぬれる",
+      "よごれる",
+      "こわれる"
+    ],
+    "okj": [
+      "乾く",
+      "濡れる",
+      "汚れる",
+      "壊れる"
+    ],
+    "kj": "今日は天気が良くて風もあるので、洗濯物がすぐ乾くでしょう。",
+    "answer": 0,
+    "tr": {
+      "zh": "今天天气好又有风，洗的衣服很快就会干吧。",
+      "en": "It's sunny and windy today, so the washing will dry quickly."
+    },
+    "why": {
+      "zh": "线索：「天気が よくて かぜも ある」，晾的衣服很快会干。\n词义：「かわく」（乾く）＝变干：「せんたくものが かわく」；“口渴”也说「のどが かわく」。他动词是「かわかす」。",
+      "en": "Clue: 「天気が よくて かぜも ある」 — good drying weather.\nMeaning: 「かわく」 (乾く) is to dry: 「せんたくものが かわく」; also being thirsty: 「のどが かわく」. The transitive is 「かわかす」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ぬれる」是淋湿，天气好时不会。",
+        "en": "「ぬれる」 (get wet) doesn't happen in sunny weather."
+      },
+      {
+        "zh": "「よごれる」是变脏，和天气好、有风无关。",
+        "en": "「よごれる」 (get dirty) has nothing to do with sun and wind."
+      },
+      {
+        "zh": "「こわれる」是东西坏了，衣服不说「こわれる」。",
+        "en": "「こわれる」 is for things breaking, not laundry."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-321",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson33#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "レポートの（　）は 金曜日ですから、それまでに 出して ください。",
+    "options": [
+      "しめきり",
+      "よやく",
+      "ようい",
+      "へんじ"
+    ],
+    "okj": [
+      "締め切り",
+      "予約",
+      "用意",
+      "返事"
+    ],
+    "kj": "レポートの締め切りは金曜日ですから、それまでに出してください。",
+    "answer": 0,
+    "tr": {
+      "zh": "报告的截止日期是星期五，请在那之前交。",
+      "en": "The report's deadline is Friday, so please hand it in by then."
+    },
+    "why": {
+      "zh": "线索：「金曜日ですから、それまでに 出して」，在某天之前必须交的期限。\n词义：「しめきり」（締め切り）＝截止日期，常说「しめきりに まにあう」「しめきりを まもる」（按期交）。",
+      "en": "Clue: 「金曜日ですから、それまでに 出して」 — a date you must hand it in by.\nMeaning: 「しめきり」 (締め切り) is a deadline: 「しめきりに まにあう」, 「しめきりを まもる」 (meet the deadline)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「よやく」是预订，报告没有“预订”。",
+        "en": "「よやく」 is a booking; a report doesn't have one."
+      },
+      {
+        "zh": "「ようい」是准备，“报告的准备是星期五”和“在那之前交”矛盾。",
+        "en": "「ようい」 is preparation; \"preparation is Friday, hand it in before\" doesn't hold together."
+      },
+      {
+        "zh": "「へんじ」是回复，报告不说“回复是星期五”。",
+        "en": "「へんじ」 is a reply; it doesn't fit a report due date."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-322",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson31#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "雨で みちが（　）やすいですから、気を つけて ください。",
+    "options": [
+      "すべり",
+      "こわれ",
+      "われ",
+      "こげ"
+    ],
+    "okj": [
+      "滑り",
+      "壊れ",
+      "割れ",
+      "焦げ"
+    ],
+    "kj": "雨で道が滑りやすいですから、気をつけてください。",
+    "answer": 0,
+    "tr": {
+      "zh": "下雨路滑，请小心。",
+      "en": "The rain makes the road slippery, so be careful."
+    },
+    "why": {
+      "zh": "线索：「雨で みちが」「気を つけて」，下雨路面湿，人容易摔。\n词义：「すべる」（滑る）＝滑、打滑，常说「みちが すべる」「すべって ころぶ」（滑倒）；「すべりやすい」＝容易滑。",
+      "en": "Clue: 「雨で みちが」 and 「気を つけて」 — a wet road where you could fall.\nMeaning: 「すべる」 (滑る) is to slip or slide: 「みちが すべる」, 「すべって ころぶ」 (slip and fall); 「すべりやすい」 is slippery."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「こわれる」用于机器、东西坏掉，路不说“坏”。",
+        "en": "「こわれる」 is for machines and objects breaking, not roads."
+      },
+      {
+        "zh": "「われる」用于玻璃、盘子碎裂，下雨不会让路“碎”。",
+        "en": "「われる」 is glass or plates cracking; rain doesn't do that to a road."
+      },
+      {
+        "zh": "「こげる」是烧焦，和雨、路无关。",
+        "en": "「こげる」 is burning (food); nothing to do with rain on a road."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-323",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson32#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "にくを やきすぎて、すこし（　）しまいました。",
+    "options": [
+      "こげて",
+      "われて",
+      "すべって",
+      "こわれて"
+    ],
+    "okj": [
+      "焦げて",
+      "割れて",
+      "滑って",
+      "壊れて"
+    ],
+    "kj": "肉を焼きすぎて、少し焦げてしまいました。",
+    "answer": 0,
+    "tr": {
+      "zh": "肉烤过头了，有点烤焦了。",
+      "en": "I grilled the meat too long and it got a bit burnt."
+    },
+    "why": {
+      "zh": "线索：「にくを やきすぎて」，烤过头的结果。\n词义：「こげる」（焦げる）＝烧焦，多用于食物，常说「パンが こげる」「こげた においが する」（有焦味）。",
+      "en": "Clue: 「にくを やきすぎて」 — what happens when you grill too long.\nMeaning: 「こげる」 (焦げる) is to burn or scorch, mostly of food: 「パンが こげる」, 「こげた においが する」 (smell burning)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「われる」是碎裂，肉烤久了不会“碎”。",
+        "en": "「われる」 is cracking; meat doesn't crack from grilling."
+      },
+      {
+        "zh": "「すべる」是滑，和烤肉无关。",
+        "en": "「すべる」 is slipping — unrelated to grilling."
+      },
+      {
+        "zh": "「こわれる」用于机器、东西坏掉，不用于食物。",
+        "en": "「こわれる」 is for machines and objects breaking, not food."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-324",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson25#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "この ことは だれにも 言わないで ください。ふたりだけの（　）です。",
+    "options": [
+      "ひみつ",
+      "うそ",
+      "いけん",
+      "もんく"
+    ],
+    "okj": [
+      "秘密",
+      null,
+      "意見",
+      "文句"
+    ],
+    "kj": "このことは誰にも言わないでください。二人だけの秘密です。",
+    "answer": 0,
+    "tr": {
+      "zh": "这件事请不要告诉任何人。这是只有我们两个知道的秘密。",
+      "en": "Please don't tell anyone about this. It's a secret between the two of us."
+    },
+    "why": {
+      "zh": "线索：「だれにも 言わないで」「ふたりだけの」，不能告诉别人的事。\n词义：「ひみつ」（秘密）＝秘密，常说「ひみつを まもる」（保守秘密）「ひみつに する」（瞒着）。",
+      "en": "Clue: 「だれにも 言わないで」 and 「ふたりだけの」 — something no one else may hear.\nMeaning: 「ひみつ」 (秘密) is a secret: 「ひみつを まもる」 (keep a secret), 「ひみつに する」 (keep something quiet)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「うそ」是谎话，“只有两人的谎话”和“别告诉别人”接不上。",
+        "en": "「うそ」 is a lie; it doesn't explain \"don't tell anyone\"."
+      },
+      {
+        "zh": "「いけん」是意见，不要求“不要告诉任何人”。",
+        "en": "「いけん」 is an opinion — not something that needs to be kept quiet."
+      },
+      {
+        "zh": "「もんく」是抱怨，“只属于两个人的抱怨”说不通。",
+        "en": "「もんく」 is a complaint; \"a complaint just between us\" doesn't follow."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-325",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson23#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "となりの へやが よる おそくまで うるさいので、（　）を 言いに 行きました。",
+    "options": [
+      "もんく",
+      "おれい",
+      "ひみつ",
+      "じょうだん"
+    ],
+    "okj": [
+      "文句",
+      "お礼",
+      "秘密",
+      "冗談"
+    ],
+    "kj": "隣の部屋が夜遅くまでうるさいので、文句を言いに行きました。",
+    "answer": 0,
+    "tr": {
+      "zh": "隔壁房间到深夜都很吵，所以我去抱怨了。",
+      "en": "The room next door was noisy until late at night, so I went to complain."
+    },
+    "why": {
+      "zh": "线索：「よる おそくまで うるさいので」「言いに 行きました」，被吵到，去表达不满。\n词义：「もんく」（文句）＝抱怨、牢骚，常说「もんくを 言う」「〜に もんくが ある」。",
+      "en": "Clue: 「よる おそくまで うるさいので」 and 「言いに 行きました」 — noise is a reason to go and complain.\nMeaning: 「もんく」 (文句) is a complaint: 「もんくを 言う」, 「〜に もんくが ある」 (have a complaint about)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「おれい」是道谢，邻居吵闹不会去道谢。",
+        "en": "「おれい」 is thanks; no one thanks a noisy neighbour."
+      },
+      {
+        "zh": "「ひみつ」是秘密，「ひみつを 言いに 行く」和吵闹没有因果关系。",
+        "en": "「ひみつ」 is a secret; noise is no reason to go and tell one."
+      },
+      {
+        "zh": "「じょうだん」是玩笑，被吵到不会去开玩笑。",
+        "en": "「じょうだん」 is a joke; being kept awake isn't a reason to go joking."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-345",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "しゅくだいを 出す まえに、まちがいが ないか もう いちど （　）しましょう。",
+    "options": [
+      "チェック",
+      "コピー",
+      "サイン",
+      "メモ"
+    ],
+    "kj": "宿題を出す前に、間違いがないかもう一度チェックしましょう。",
+    "answer": 0,
+    "tr": {
+      "zh": "交作业之前，再检查一遍有没有错吧。",
+      "en": "Before handing in your homework, check it once more for mistakes."
+    },
+    "why": {
+      "zh": "线索：「まちがいが ないか」，确认有没有错误。\n词义：「チェック」＝检查、核对，用「チェックする」：「しゅくだいを チェックする」「メールを チェックする」。",
+      "en": "Clue: 「まちがいが ないか」 — making sure there are no mistakes.\nMeaning: 「チェック」 is checking, used as 「チェックする」: 「しゅくだいを チェックする」, 「メールを チェックする」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「コピー」是复印，复印不能找出错误。",
+        "en": "「コピー」 (copy) doesn't find mistakes."
+      },
+      {
+        "zh": "「サイン」是签名，和看有没有错无关。",
+        "en": "「サイン」 (sign) has nothing to do with looking for mistakes."
+      },
+      {
+        "zh": "「メモ」是做笔记，不是确认有没有错。",
+        "en": "「メモ」 (note) isn't checking for mistakes."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-327",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson31#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "この いすは（　）ので、子どもが のっても こわれません。",
+    "options": [
+      "じょうぶな",
+      "ふくざつな",
+      "かんたんな",
+      "ていねいな"
+    ],
+    "okj": [
+      "丈夫な",
+      "複雑な",
+      "簡単な",
+      "丁寧な"
+    ],
+    "kj": "この椅子は丈夫なので、子どもが乗っても壊れません。",
+    "answer": 0,
+    "tr": {
+      "zh": "这把椅子很结实，孩子站上去也不会坏。",
+      "en": "This chair is sturdy, so it won't break even if a child stands on it."
+    },
+    "why": {
+      "zh": "线索：「子どもが のっても こわれません」，不会坏是因为结实。\n词义：「じょうぶ」（丈夫）＝结实、耐用；说人时是身体健壮，常说「じょうぶな くつ」「からだが じょうぶだ」。",
+      "en": "Clue: 「子どもが のっても こわれません」 — it won't break because it's sturdy.\nMeaning: 「じょうぶ」 (丈夫) is strong, durable; of people, physically robust: 「じょうぶな くつ」, 「からだが じょうぶだ」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ふくざつ」是复杂，复杂不是不坏的理由。",
+        "en": "「ふくざつ」 (complicated) is no reason a chair won't break."
+      },
+      {
+        "zh": "「かんたん」是简单，简单的椅子不一定不坏。",
+        "en": "「かんたん」 (simple, easy) doesn't explain it not breaking."
+      },
+      {
+        "zh": "「ていねい」形容人的态度、做法细致，不形容椅子结实。",
+        "en": "「ていねい」 describes careful or polite people and work, not a sturdy chair."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-328",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson31#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "この きかいは つかいかたが（　）で、せつめいしょを 読んでも よく わかりません。",
+    "options": [
+      "ふくざつ",
+      "かんたん",
+      "じょうぶ",
+      "しずか"
+    ],
+    "okj": [
+      "複雑",
+      "簡単",
+      "丈夫",
+      "静か"
+    ],
+    "kj": "この機械は使い方が複雑で、説明書を読んでもよく分かりません。",
+    "answer": 0,
+    "tr": {
+      "zh": "这台机器用法很复杂，看了说明书也不太明白。",
+      "en": "This machine is complicated to use — even reading the manual, I don't really get it."
+    },
+    "why": {
+      "zh": "线索：「せつめいしょを 読んでも よく わかりません」，看了说明书也不懂。\n词义：「ふくざつ」（複雑）＝复杂，反义是「かんたん」，常说「つかいかたが ふくざつだ」「ふくざつな 気持ち」（复杂的心情）。",
+      "en": "Clue: 「せつめいしょを 読んでも よく わかりません」 — even the manual doesn't help.\nMeaning: 「ふくざつ」 (複雑) is complicated, the opposite of 「かんたん」: 「つかいかたが ふくざつだ」, 「ふくざつな 気持ち」 (mixed feelings)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「かんたん」是简单，简单就不会看不懂。",
+        "en": "「かんたん」 (easy) contradicts not understanding it."
+      },
+      {
+        "zh": "「じょうぶ」是结实，不能形容用法。",
+        "en": "「じょうぶ」 (sturdy) can't describe how something is used."
+      },
+      {
+        "zh": "「しずか」是安静，不能形容用法。",
+        "en": "「しずか」 (quiet) can't describe how something is used."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-329",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson30#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "よる おそく 一人で くらい みちを あるくのは（　）です。",
+    "options": [
+      "こわい",
+      "うらやましい",
+      "はずかしい",
+      "ねむい"
+    ],
+    "okj": [
+      "怖い",
+      "羨ましい",
+      "恥ずかしい",
+      "眠い"
+    ],
+    "kj": "夜遅く一人で暗い道を歩くのは怖いです。",
+    "answer": 0,
+    "tr": {
+      "zh": "深夜一个人走黑路很可怕。",
+      "en": "Walking alone down a dark street late at night is scary."
+    },
+    "why": {
+      "zh": "线索：「よる おそく 一人で くらい みちを」，深夜独自走黑路让人害怕。\n词义：「こわい」（怖い）＝可怕、害怕，常说「〜のが こわい」「こわい ゆめを 見る」（做噩梦）。",
+      "en": "Clue: 「よる おそく 一人で くらい みちを」 — alone on a dark street late at night is frightening.\nMeaning: 「こわい」 (怖い) is scary or afraid: 「〜のが こわい」, 「こわい ゆめを 見る」 (have a nightmare)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「うらやましい」是羡慕，走黑路不会让人羡慕。",
+        "en": "「うらやましい」 is envious; nobody envies walking a dark road."
+      },
+      {
+        "zh": "「はずかしい」是难为情，一个人走路没什么可害羞的。",
+        "en": "「はずかしい」 is embarrassing; there's nothing embarrassing about walking alone."
+      },
+      {
+        "zh": "「ねむい」是困，形容自己的状态，不能说“走路这件事很困”。",
+        "en": "「ねむい」 (sleepy) describes a person, not the act of walking."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-330",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson30#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "ともだちが 会社を 休んで、1か月 ヨーロッパを 旅行して いると 聞いて、（　）と 思いました。",
+    "options": [
+      "うらやましい",
+      "はずかしい",
+      "こわい",
+      "かなしい"
+    ],
+    "okj": [
+      "羨ましい",
+      "恥ずかしい",
+      "怖い",
+      "悲しい"
+    ],
+    "kj": "友達が会社を休んで、1か月ヨーロッパを旅行していると聞いて、羨ましいと思いました。",
+    "answer": 0,
+    "tr": {
+      "zh": "听说朋友请了假，在欧洲旅行一个月，我觉得很羡慕。",
+      "en": "When I heard my friend had taken time off to travel round Europe for a month, I felt envious."
+    },
+    "why": {
+      "zh": "线索：「会社を 休んで、1か月 ヨーロッパを 旅行して いる」，别人有自己也想要的好事。\n词义：「うらやましい」（羨ましい）＝羡慕，常说「ともだちが うらやましい」「うらやましいと 思う」。",
+      "en": "Clue: 「会社を 休んで、1か月 ヨーロッパを 旅行して いる」 — a friend has something you'd like too.\nMeaning: 「うらやましい」 (羨ましい) is envious, wishing you had what someone else has: 「ともだちが うらやましい」, 「うらやましいと 思う」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はずかしい」是难为情，听说朋友去旅行，自己没有理由害羞。",
+        "en": "「はずかしい」 is embarrassed; there's nothing embarrassing for me in a friend's trip."
+      },
+      {
+        "zh": "「こわい」是害怕，朋友去欧洲旅行不是可怕的事。",
+        "en": "「こわい」 is scared; a friend travelling in Europe isn't frightening."
+      },
+      {
+        "zh": "「かなしい」是悲伤，好消息不会让人难过。",
+        "en": "「かなしい」 is sad; good news about a holiday isn't sad."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-332",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson20#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "こんどの 日曜日に（　）するので、にもつを はこぶのを てつだって ください。",
+    "options": [
+      "ひっこし",
+      "ねぼう",
+      "ちこく",
+      "けんか"
+    ],
+    "okj": [
+      "引っ越し",
+      "寝坊",
+      "遅刻",
+      null
+    ],
+    "kj": "今度の日曜日に引っ越しするので、荷物を運ぶのを手伝ってください。",
+    "answer": 0,
+    "tr": {
+      "zh": "这个星期天要搬家，请帮我搬行李。",
+      "en": "I'm moving this Sunday, so please help me carry my things."
+    },
+    "why": {
+      "zh": "线索：「こんどの 日曜日に」「にもつを はこぶのを てつだって」，定好日子、要搬东西的事。\n词义：「ひっこし」（引っ越し）＝搬家，常说「ひっこしを する」；动词是「ひっこす」：「あたらしい いえに ひっこす」。",
+      "en": "Clue: 「こんどの 日曜日に」 and 「にもつを はこぶのを てつだって」 — a planned day when things have to be carried.\nMeaning: 「ひっこし」 (引っ越し) is moving house: 「ひっこしを する」; the verb is 「ひっこす」 (「あたらしい いえに ひっこす」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ねぼう」是睡过头，不会提前计划，也不需要搬东西。",
+        "en": "「ねぼう」 (oversleeping) isn't planned and needs no carrying."
+      },
+      {
+        "zh": "「ちこく」是迟到，不会预定在星期天迟到并搬行李。",
+        "en": "「ちこく」 (being late) isn't planned, and has nothing to do with luggage."
+      },
+      {
+        "zh": "「けんか」是吵架，和搬行李无关。",
+        "en": "「けんか」 (a quarrel) has nothing to do with carrying things."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-333",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson18#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "先生に いい さくぶんだと（　）、うれしかったです。",
+    "options": [
+      "ほめられて",
+      "しかられて",
+      "さそわれて",
+      "ふまれて"
+    ],
+    "okj": [
+      "褒められて",
+      "叱られて",
+      "誘われて",
+      "踏まれて"
+    ],
+    "kj": "先生にいい作文だと褒められて、うれしかったです。",
+    "answer": 0,
+    "tr": {
+      "zh": "被老师夸是篇好作文，我很高兴。",
+      "en": "My teacher praised my essay as a good one, and I was happy."
+    },
+    "why": {
+      "zh": "线索：「いい さくぶんだと」「うれしかったです」，老师说了好话，我很高兴。\n词义：「ほめる」（褒める）＝表扬、夸奖，被动是「ほめられる」，常说「先生に ほめられる」「子どもを ほめる」；反义是「しかる」。",
+      "en": "Clue: 「いい さくぶんだと」 and 「うれしかったです」 — the teacher said something good and I was happy.\nMeaning: 「ほめる」 (褒める) is to praise; passive 「ほめられる」: 「先生に ほめられる」, 「子どもを ほめる」. The opposite is 「しかる」 (scold)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しかる」是批评，被批评不会说是“好作文”，也不会高兴。",
+        "en": "「しかる」 is scolding — it doesn't go with \"good essay\" or with being happy."
+      },
+      {
+        "zh": "「さそう」是邀请，「いい さくぶんだと さそう」说不通。",
+        "en": "「さそう」 is inviting; you can't invite someone \"that it's a good essay\"."
+      },
+      {
+        "zh": "「ふむ」是踩，被踩不会和作文好坏有关。",
+        "en": "「ふむ」 is stepping on; it has nothing to do with an essay."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-334",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson18#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "ともだちに パーティーに（　）けれど、用事が あって 行けませんでした。",
+    "options": [
+      "さそわれた",
+      "ほめられた",
+      "しかられた",
+      "ぬすまれた"
+    ],
+    "okj": [
+      "誘われた",
+      "褒められた",
+      "叱られた",
+      "盗まれた"
+    ],
+    "kj": "友達にパーティーに誘われたけれど、用事があって行けませんでした。",
+    "answer": 0,
+    "tr": {
+      "zh": "朋友邀请我去派对，但我有事没能去。",
+      "en": "A friend invited me to a party, but I had something on and couldn't go."
+    },
+    "why": {
+      "zh": "线索：「パーティーに」「行けませんでした」，有人请我去派对。\n词义：「さそう」（誘う）＝邀请、约（别人一起做某事），被动是「さそわれる」，常说「えいがに さそう」「食事に さそわれる」。",
+      "en": "Clue: 「パーティーに」 and 「行けませんでした」 — someone asked me along to a party.\nMeaning: 「さそう」 (誘う) is to invite someone to join you; passive 「さそわれる」: 「えいがに さそう」, 「食事に さそわれる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ほめる」是表扬，「パーティーに ほめられる」说不通。",
+        "en": "「ほめる」 is praising; 「パーティーに ほめられる」 makes no sense."
+      },
+      {
+        "zh": "「しかる」是批评，和“去不了派对”接不上。",
+        "en": "「しかる」 is scolding; it doesn't lead to \"but I couldn't go\"."
+      },
+      {
+        "zh": "「ぬすむ」是偷，人不会“被偷去派对”。",
+        "en": "「ぬすむ」 is stealing; you can't be stolen to a party."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-346",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "子どもの ときから、ねる まえに はを みがく （　）が あります。",
+    "options": [
+      "しゅうかん",
+      "しゅみ",
+      "よてい",
+      "けいかく"
+    ],
+    "okj": [
+      "習慣",
+      "趣味",
+      "予定",
+      "計画"
+    ],
+    "kj": "子どもの時から、寝る前に歯を磨く習慣があります。",
+    "answer": 0,
+    "tr": {
+      "zh": "我从小就有睡前刷牙的习惯。",
+      "en": "Since I was a child I've had the habit of brushing my teeth before bed."
+    },
+    "why": {
+      "zh": "线索：「子どもの ときから」＋每天「ねる まえに」做的事，是长期养成的习惯。\n词义：「しゅうかん」（習慣）＝习惯：「〜する しゅうかんが ある」「よい しゅうかん」。",
+      "en": "Clue: 「子どもの ときから」 plus something done every night 「ねる まえに」 — a long-standing habit.\nMeaning: 「しゅうかん」 (習慣) is a habit: 「〜する しゅうかんが ある」, 「よい しゅうかん」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しゅみ」是爱好，刷牙不是爱好。",
+        "en": "「しゅみ」 is a hobby; brushing your teeth isn't one."
+      },
+      {
+        "zh": "「よてい」是将来的安排，和「子どもの ときから」不合。",
+        "en": "「よてい」 is a future plan; it clashes with 「子どもの ときから」."
+      },
+      {
+        "zh": "「けいかく」是计划，也是将来的事。",
+        "en": "「けいかく」 is a plan, also about the future."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-336",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson32#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "3かい しけんを うけて、（　）ごうかくしました。",
+    "options": [
+      "やっと",
+      "なかなか",
+      "もうすぐ",
+      "なるべく"
+    ],
+    "kj": "3回試験を受けて、やっと合格しました。",
+    "answer": 0,
+    "tr": {
+      "zh": "考了三次，终于及格了。",
+      "en": "After taking the exam three times, I finally passed."
+    },
+    "why": {
+      "zh": "线索：「3かい しけんを うけて」后接已发生的「ごうかくしました」，试了几次终于成功。\n词义：「やっと」＝终于、好不容易，指费了劲或等了很久才实现，常说「やっと できた」「やっと 着いた」。",
+      "en": "Clue: 「3かい しけんを うけて」 followed by the past 「ごうかくしました」 — success after several tries.\nMeaning: 「やっと」 is \"finally, at last\", after effort or a long wait: 「やっと できた」, 「やっと 着いた」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なかなか」接肯定是“相当”，表示评价，“相当及格了”说不通。",
+        "en": "Affirmative 「なかなか」 means \"quite\" (an evaluation); \"quite passed\" doesn't work."
+      },
+      {
+        "zh": "「もうすぐ」是“马上（将要）”，不能和已经发生的「ごうかくしました」连用。",
+        "en": "「もうすぐ」 (soon) can't go with 「ごうかくしました」, which has already happened."
+      },
+      {
+        "zh": "「なるべく」是“尽量”，用于打算或请求，不描述已经考上的结果。",
+        "en": "「なるべく」 (as far as possible) is for plans or requests, not a result that happened."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-337",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson23#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "ダイエットちゅうなのに、ケーキを 見ると（　）食べて しまいます。",
+    "options": [
+      "つい",
+      "なるべく",
+      "やっと",
+      "ちょうど"
+    ],
+    "kj": "ダイエット中なのに、ケーキを見るとつい食べてしまいます。",
+    "answer": 0,
+    "tr": {
+      "zh": "明明在减肥，一看到蛋糕就忍不住吃了。",
+      "en": "I'm on a diet, yet whenever I see cake I can't help eating it."
+    },
+    "why": {
+      "zh": "线索：「ダイエットちゅうなのに」「食べて しまいます」，不该吃却忍不住吃了。\n词义：「つい」＝不由得、一不小心（不想做却做了），常和「〜て しまう」一起用：「つい 食べて しまう」「つい わらって しまった」。",
+      "en": "Clue: 「ダイエットちゅうなのに」 and 「食べて しまいます」 — eating when you shouldn't.\nMeaning: 「つい」 is \"without meaning to, can't help it\", usually with 「〜て しまう」: 「つい 食べて しまう」, 「つい わらって しまった」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なるべく」是“尽量”，“尽量吃”和「ダイエットちゅうなのに」（明明在减肥）矛盾。",
+        "en": "「なるべく」 (as much as possible) — \"trying to eat it\" clashes with 「ダイエットちゅうなのに」."
+      },
+      {
+        "zh": "「やっと」是“终于”，表示期待已久，和“明明在减肥”矛盾。",
+        "en": "「やっと」 (at last) implies a long-awaited result — the opposite of a diet slip."
+      },
+      {
+        "zh": "「ちょうど」是“正好”，“一看到蛋糕正好吃掉”说不通，也没有“忍不住”的意思。",
+        "en": "「ちょうど」 (exactly, just) makes no sense here and lacks the \"can't help it\" meaning."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-338",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson21#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "あしたは 朝 はやいので、こんやは（　）はやく ねます。",
+    "options": [
+      "なるべく",
+      "やっと",
+      "たまに",
+      "だいたい"
+    ],
+    "kj": "明日は朝早いので、今夜はなるべく早く寝ます。",
+    "answer": 0,
+    "tr": {
+      "zh": "明天早上要早起，今晚尽量早点睡。",
+      "en": "I have an early start tomorrow, so tonight I'll go to bed as early as I can."
+    },
+    "why": {
+      "zh": "线索：「あしたは 朝 はやいので」「こんやは」，为明天早起，打算今晚尽可能早睡。\n词义：「なるべく」＝尽量、尽可能，用于自己的打算或请求，常说「なるべく はやく」「なるべく 歩くように する」。",
+      "en": "Clue: 「あしたは 朝 はやいので」 and 「こんやは」 — tonight's plan, made for an early start.\nMeaning: 「なるべく」 is \"as … as possible\", for your own plans or requests: 「なるべく はやく」, 「なるべく 歩くように する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「やっと」是“终于”，用于等待后实现的事，不用于今晚的打算。",
+        "en": "「やっと」 (at last) is for a long-awaited result, not tonight's plan."
+      },
+      {
+        "zh": "「たまに」是“偶尔”，说的是习惯，和「こんやは」（今晚这一次）不合。",
+        "en": "「たまに」 (occasionally) describes a habit, not tonight (「こんやは」)."
+      },
+      {
+        "zh": "「だいたい」是“大致、通常”，也是说平时的习惯，不是今晚的打算。",
+        "en": "「だいたい」 (usually, roughly) is also about habits, not tonight's plan."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-339",
+    "type": "bunmyaku",
+    "refs": [
+      "lesson31#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "さっきまで はれて いたのに、（　）雨が ふって きました。",
+    "options": [
+      "きゅうに",
+      "なるべく",
+      "やっと",
+      "ずっと"
+    ],
+    "okj": [
+      "急に",
+      null,
+      null,
+      null
+    ],
+    "kj": "さっきまで晴れていたのに、急に雨が降ってきました。",
+    "answer": 0,
+    "tr": {
+      "zh": "刚才还是晴天，突然下起雨来了。",
+      "en": "It was sunny a moment ago, but suddenly it started to rain."
+    },
+    "why": {
+      "zh": "线索：「さっきまで はれて いたのに」，刚才还晴，雨来得突然。\n词义：「きゅうに」（急に）＝突然、忽然，常说「きゅうに 雨が ふりだす」「きゅうに 用事が できた」（突然有事）。",
+      "en": "Clue: 「さっきまで はれて いたのに」 — sunny a moment ago, so the rain came without warning.\nMeaning: 「きゅうに」 (急に) is \"suddenly\": 「きゅうに 雨が ふりだす」, 「きゅうに 用事が できた」 (something suddenly came up)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なるべく」是“尽量”，用于人的努力，下雨不是人能努力的事。",
+        "en": "「なるべく」 (as much as possible) is about effort; rain makes no effort."
+      },
+      {
+        "zh": "「やっと」是“终于”，表示盼了很久，和「はれて いたのに」（明明还晴着）的意外语气矛盾。",
+        "en": "「やっと」 (at last) means it was awaited, which clashes with the surprise in 「はれて いたのに」."
+      },
+      {
+        "zh": "「ずっと」是“一直”，可刚才还是晴天，雨不是一直在下。",
+        "en": "「ずっと」 (all along) contradicts 「さっきまで はれて いた」."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-347",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "ゆうめいな せんしゅに あえる （　）は あまり ないので、ぜったい 行きたいです。",
+    "options": [
+      "チャンス",
+      "ニュース",
+      "サービス",
+      "ルール"
+    ],
+    "kj": "有名な選手に会えるチャンスはあまりないので、絶対行きたいです。",
+    "answer": 0,
+    "tr": {
+      "zh": "能见到有名选手的机会不多，所以我一定要去。",
+      "en": "Chances to meet a famous athlete don't come often, so I really want to go."
+    },
+    "why": {
+      "zh": "线索：「あえる」「あまり ない」「ぜったい 行きたい」，难得的好时机。\n词义：「チャンス」＝机会：「チャンスが ある」「チャンスを のがす」（错过机会）。",
+      "en": "Clue: 「あえる」, 「あまり ない」, 「ぜったい 行きたい」 — a rare opportunity.\nMeaning: 「チャンス」 is a chance: 「チャンスが ある」, 「チャンスを のがす」 (miss a chance)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ニュース」是新闻，和“能见到选手”连不上。",
+        "en": "「ニュース」 (news) doesn't connect with getting to meet an athlete."
+      },
+      {
+        "zh": "「サービス」是服务，意思不合。",
+        "en": "「サービス」 (service) doesn't fit."
+      },
+      {
+        "zh": "「ルール」是规则，“能见到选手的规则不多”说不通。",
+        "en": "「ルール」 (rule) makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-349",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "じしんで 本だなが （　）、本が ぜんぶ ゆかに おちました。",
+    "options": [
+      "たおれて",
+      "ならんで",
+      "ひえて",
+      "すいて"
+    ],
+    "okj": [
+      "倒れて",
+      "並んで",
+      "冷えて",
+      "空いて"
+    ],
+    "kj": "地震で本棚が倒れて、本が全部床に落ちました。",
+    "answer": 0,
+    "tr": {
+      "zh": "地震把书架震倒了，书全掉在了地上。",
+      "en": "The bookcase fell over in the earthquake and all the books ended up on the floor."
+    },
+    "why": {
+      "zh": "线索：「じしんで」＋「本が ぜんぶ ゆかに おちました」，书架倒了，书才会全掉下来。\n词义：「たおれる」（倒れる）＝（立着的东西）倒下：「木が たおれる」「本だなが たおれる」；人病倒也说「たおれる」。",
+      "en": "Clue: 「じしんで」 plus 「本が ぜんぶ ゆかに おちました」 — the bookcase fell, so every book landed on the floor.\nMeaning: 「たおれる」 (倒れる) is for something standing to fall over: 「木が たおれる」, 「本だなが たおれる」; also a person collapsing."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ならぶ」是排成一排，不会让书全掉下来。",
+        "en": "「ならぶ」 (stand in a row) wouldn't make the books fall."
+      },
+      {
+        "zh": "「ひえる」是变凉，和地震、书掉下来无关。",
+        "en": "「ひえる」 (get cold) has nothing to do with an earthquake."
+      },
+      {
+        "zh": "「すく」是变空，书架空了就没有书可掉。",
+        "en": "「すく」 (become empty) — an empty shelf has no books to drop."
+      }
+    ]
+  },
+  {
+    "id": "n4-mg-350",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "その ぼうしの いろ、あなたに よく （　） いますね。",
+    "options": [
+      "にあって",
+      "まにあって",
+      "ひかって",
+      "ならんで"
+    ],
+    "okj": [
+      "似合って",
+      "間に合って",
+      "光って",
+      "並んで"
+    ],
+    "kj": "その帽子の色、あなたによく似合っていますね。",
+    "answer": 0,
+    "tr": {
+      "zh": "那顶帽子的颜色很适合你呢。",
+      "en": "The colour of that hat really suits you."
+    },
+    "why": {
+      "zh": "线索：「あなたに よく」，在夸帽子的颜色和对方很相配。\n词义：「にあう」（似合う）＝（衣服、颜色等）适合某人：「〜に にあう」「よく にあう」；长得像是「にて いる」。",
+      "en": "Clue: 「あなたに よく」 — complimenting how the hat's colour looks on the person.\nMeaning: 「にあう」 (似合う) is for clothes or a colour to suit someone: 「〜に にあう」, 「よく にあう」. Looking alike is 「にて いる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まにあう」是赶得上（时间），和帽子颜色无关。",
+        "en": "「まにあう」 is being in time, nothing to do with a hat's colour."
+      },
+      {
+        "zh": "「ひかる」是发光，“颜色在你身上发光”说不通。",
+        "en": "「ひかる」 (shine) makes no sense with 「あなたに」."
+      },
+      {
+        "zh": "「ならぶ」是排成一排，不能用于颜色。",
+        "en": "「ならぶ」 (line up) can't describe a colour."
+      }
+    ]
+  }
+]

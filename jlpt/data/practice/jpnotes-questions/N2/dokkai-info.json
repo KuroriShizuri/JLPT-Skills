@@ -1,0 +1,792 @@
+[
+  {
+    "id": "n2-dk-401",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "山本さんは、さくら市に住み、ひばり市内の会社に勤めている。仕事は平日の18時半に終わり、会社から講座の会場までは15分ほどかかる。土曜日の午前中は、子どもの習い事の送り迎えがある。パソコンを使う講座を受けたいが、ノートパソコンは持っていない。なお、去年「はじめての表計算」を受講した。",
+    "passage": "ひばり市　秋の市民講座　受講生募集\n| 講座 | 日時（全6回） | 対象 | 受講料（全6回分） | 定員 |\n| ①　はじめての表計算 | 火曜日　19:30〜21:00 | 市内在住・在勤・在学の方 | 6,000円 | 20名 |\n| ②　ホームページ作成入門 | 土曜日　10:00〜12:00 | 市内在住・在勤・在学の方 | 7,200円 | 15名 |\n| ③　スマートフォン活用講座 | 水曜日　14:00〜15:30 | 市内在住の60歳以上の方 | 3,000円 | 20名 |\n| ④　写真編集と動画づくり | 日曜日　13:00〜15:00 | どなたでも | 9,000円 | 12名 |\n| ⑤　ビジネス文書の書き方 | 日曜日　10:00〜12:00 | 市内在住・在勤・在学の方 | 4,800円 | 20名 |\n| ⑥　英会話（初級） | 木曜日　19:30〜21:00 | 市内在住・在勤・在学の方 | 6,000円 | 15名 |\n＊対象が「どなたでも」の講座を、市内に在住・在勤・在学していない方が受講する場合は、受講料が2割増しになります。\n＊①②④⑤はパソコンを使います。ノートパソコンをお持ちください。お持ちでない方には、1回につき500円で貸し出します（申し込みの際にお知らせください）。\n＊過去に同じ講座を受講したことのある方は、申し込めません。\n＊お一人2講座まで申し込めます。\n＊申し込みは、10月15日（必着）までに、往復はがきまたは市のホームページからお願いします。定員を超えた場合は抽選となります。",
+    "tr": {
+      "zh": "云雀市 秋季市民讲座 招收学员。\n①初学电子表格：周二19:30–21:00，对象为市内居住·工作·上学者，学费6,000日元（共6次），名额20人。\n②网页制作入门：周六10:00–12:00，市内居住·工作·上学者，7,200日元，15人。\n③智能手机活用讲座：周三14:00–15:30，居住在市内的60岁以上者，3,000日元，20人。\n④照片编辑与视频制作：周日13:00–15:00，任何人，9,000日元，12人。\n⑤商务文书写法：周日10:00–12:00，市内居住·工作·上学者，4,800日元，20人。\n⑥英语会话（初级）：周四19:30–21:00，市内居住·工作·上学者，6,000日元，15人。\n＊对象为「任何人」的讲座，不在市内居住·工作·上学的人参加时，学费加收两成。\n＊①②④⑤使用电脑，请自带笔记本电脑。没有的人每次500日元出借（报名时请告知）。\n＊以前上过同一讲座的人不能报名。\n＊每人最多报名2个讲座。\n＊请在10月15日（必须寄到）前用往返明信片或通过市官网报名。超过名额时抽签。",
+      "en": "Hibari City autumn community courses — applications open.\n① Spreadsheets for beginners: Tue 19:30–21:00, for those living, working or studying in the city, ¥6,000 (6 sessions), 20 places.\n② Intro to making web pages: Sat 10:00–12:00, same eligibility, ¥7,200, 15 places.\n③ Getting more from your smartphone: Wed 14:00–15:30, city residents aged 60+, ¥3,000, 20 places.\n④ Photo editing and video making: Sun 13:00–15:00, anyone, ¥9,000, 12 places.\n⑤ Writing business documents: Sun 10:00–12:00, living/working/studying in the city, ¥4,800, 20 places.\n⑥ English conversation (beginner): Thu 19:30–21:00, same, ¥6,000, 15 places.\n* For courses open to 'anyone', people who neither live, work nor study in the city pay 20% more.\n* Courses ①②④⑤ use computers; please bring a laptop. Those without one can borrow one for ¥500 per session (tell us when you apply).\n* You can't apply for a course you have taken before.\n* Up to two courses per person.\n* Apply by reply-paid postcard or on the city website, to arrive by 15 October. If a course is oversubscribed, places are decided by lottery."
+    },
+    "questions": [
+      {
+        "q": "山本さんが申し込むことができ、パソコンを使う講座をすべて挙げたものはどれか。",
+        "tr": {
+          "zh": "哪一项列出了山本可以报名、且需要使用电脑的全部课程？",
+          "en": "Which option lists all the courses that Yamamoto can apply for and that use a computer?"
+        },
+        "options": [
+          "①と⑤",
+          "②と④",
+          "④と⑤",
+          "⑤と⑥"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「①②④⑤はパソコンを使います」；「過去に同じ講座を受講したことのある方は、申し込めません」；②「土曜日　10:00〜12:00」。\n推理：先圈出用电脑的①②④⑤，再逐个排除：①去年上过，不能报；②是周六上午，要接送孩子。④对象「どなたでも」，⑤山本在市内上班，符合「在勤」；两者都在周日、时间不冲突。剩下④⑤。",
+          "en": "Evidence: 「①②④⑤はパソコンを使います」; 「過去に同じ講座を受講したことのある方は、申し込めません」; ② 「土曜日　10:00〜12:00」.\nReasoning: Take the computer courses ①②④⑤ and strike out: ① he took last year, so he can't apply; ② is Saturday morning, when he drives his child. ④ is open to 「どなたでも」, and ⑤ he qualifies for as someone working in the city; both are on Sunday at different times. That leaves ④ and ⑤."
+        },
+        "wrong": [
+          {
+            "zh": "①时间赶得上，但山本去年已经上过，「過去に同じ講座を受講した」的人不能报名。",
+            "en": "① fits his hours, but he took it last year, and past participants can't apply."
+          },
+          {
+            "zh": "②在周六上午，山本要接送孩子。",
+            "en": "② is Saturday morning, when he takes his child to lessons."
+          },
+          null,
+          {
+            "zh": "⑥他能参加，但英语会话不用电脑。",
+            "en": "He could attend ⑥, but English conversation doesn't use computers."
+          }
+        ]
+      },
+      {
+        "q": "山本さんが、申し込める講座のうちパソコンを使うものをすべて受講する場合、受講料とパソコンの貸出料を合わせていくら払うか。",
+        "tr": {
+          "zh": "如果山本参加可以报名的课程中所有需要使用电脑的课程，听课费和电脑租借费一共要付多少钱？",
+          "en": "If Yamamoto takes all the courses open to Yamamoto that use a computer, how much will Yamamoto pay in total for the course fees and the computer rental?"
+        },
+        "options": [
+          "13,800円",
+          "14,800円",
+          "19,800円",
+          "21,600円"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：④「9,000円」、⑤「4,800円」；「お持ちでない方には、1回につき500円で貸し出します」；「市内に在住・在勤・在学していない方が受講する場合は、受講料が2割増しになります」。\n推理：学费9,000＋4,800＝13,800日元。山本在市内上班，④不加两成。他没有笔记本电脑，每次借500日元，每个讲座6次、两个讲座12次：500×12＝6,000日元。合计19,800日元。",
+          "en": "Evidence: ④ 「9,000円」, ⑤ 「4,800円」; 「お持ちでない方には、1回につき500円で貸し出します」; 「市内に在住・在勤・在学していない方が受講する場合は、受講料が2割増しになります」.\nReasoning: Fees 9,000 + 4,800 = 13,800 yen. He works in the city, so no 20% surcharge on ④. He has no laptop: 500 yen per session, six sessions each, twelve in all: 6,000 yen. Total 19,800 yen."
+        },
+        "wrong": [
+          {
+            "zh": "只算了学费，忘了他没有电脑，要付借用费。",
+            "en": "That's the course fees only; he has no laptop, so the rental must be added."
+          },
+          {
+            "zh": "借用费是「1回につき」500日元，不是每个讲座500日元。",
+            "en": "The rental is ¥500 「1回につき」 (per session), not per course."
+          },
+          null,
+          {
+            "zh": "这是给④加了两成的金额，但山本在市内工作，不用加。",
+            "en": "That adds 20% to ④, but he works in the city, so the surcharge doesn't apply."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-402",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "留学生のリンさんは、あおば大学の2年生である。前年度のGPAは3.2だった。学外の財団から月25,000円の奨学金を受けていて、今年度も受け続ける予定だ。去年は地域の日本語教室でボランティアをし、合計20時間活動した。家族の年収は合計400万円である。",
+    "passage": "あおば大学　学内奨学金　募集要項\n| 奨学金 | 対象 | 支給額 | 応募の条件 | 他の奨学金との併用 |\n| A　みどり給付奨学金 | 2〜4年生 | 月30,000円（12か月） | 前年度のGPAが3.0以上 | 不可 |\n| B　国際交流奨学金 | 留学生（1〜4年生） | 月20,000円（12か月） | 前年度のGPAが2.5以上（1年生は入学試験の成績による） | 可 |\n| C　学業優秀者奨励金 | 3・4年生 | 200,000円（一括） | 前年度のGPAが3.5以上 | 可 |\n| D　地域貢献奨学金 | 1〜4年生 | 100,000円（一括） | 前年度に地域でのボランティア活動を合計30時間以上行ったこと | 可 |\n| E　生活支援奨学金 | 1〜4年生 | 月40,000円（12か月） | 家族の年収の合計が300万円以下 | 不可 |\n＊併用「不可」の奨学金を受ける人は、ほかの奨学金（学外の奨学金を含む）を同時に受けることはできません。\n＊申し込めるのは、お一人2種類までです。\n＊応募書類：申請書、成績証明書。Dはボランティア活動の証明書、Eは収入を証明する書類もあわせて提出してください。\n＊締め切り：4月20日（月）17時。学生課の窓口に直接提出してください（郵送は受け付けません）。\n＊審査の結果は、5月下旬に大学のポータルサイトでお知らせします。",
+    "tr": {
+      "zh": "青叶大学 校内奖学金 招募简章。\nA 绿色给付奖学金：2–4年级，每月30,000日元（12个月），条件为上一年度GPA 3.0以上，不可与其他奖学金并用。\nB 国际交流奖学金：留学生（1–4年级），每月20,000日元（12个月），上一年度GPA 2.5以上（1年级按入学考试成绩），可并用。\nC 学业优秀者奖励金：3·4年级，一次性200,000日元，上一年度GPA 3.5以上，可并用。\nD 地区贡献奖学金：1–4年级，一次性100,000日元，上一年度在地区进行志愿活动合计30小时以上，可并用。\nE 生活支援奖学金：1–4年级，每月40,000日元（12个月），家庭年收入合计300万日元以下，不可并用。\n＊领取「不可」并用的奖学金的人，不能同时领取其他奖学金（包括校外奖学金）。\n＊每人最多申请2种。\n＊申请材料：申请书、成绩证明。D还需提交志愿活动证明，E还需提交收入证明。\n＊截止：4月20日（周一）17点。请直接交到学生课窗口（不接受邮寄）。\n＊审查结果将于5月下旬在大学门户网站公布。",
+      "en": "Aoba University internal scholarships — application guide.\nA Midori grant: years 2–4, ¥30,000 a month (12 months), previous year's GPA 3.0+, cannot be combined.\nB International exchange scholarship: international students (years 1–4), ¥20,000 a month (12 months), previous year's GPA 2.5+ (first-years by entrance exam results), can be combined.\nC Academic excellence award: years 3–4, ¥200,000 lump sum, previous year's GPA 3.5+, can be combined.\nD Community contribution scholarship: years 1–4, ¥100,000 lump sum, at least 30 hours of local volunteering in the previous year, can be combined.\nE Living support scholarship: years 1–4, ¥40,000 a month (12 months), total family income ¥3 million or less, cannot be combined.\n* Anyone receiving a scholarship marked 'cannot be combined' may not receive any other scholarship (including outside ones) at the same time.\n* Up to two scholarships per person.\n* Documents: application form and transcript; D also needs a certificate of volunteer work, E proof of income.\n* Deadline: Monday 20 April, 17:00, in person at the Student Affairs counter (no post).\n* Results will be announced on the university portal in late May."
+    },
+    "questions": [
+      {
+        "q": "リンさんが、今受けている学外の奨学金を続けながら受けられる学内の奨学金はどれか。",
+        "tr": {
+          "zh": "林同学在继续领取现在的校外奖学金的同时，可以领取哪一项校内奖学金？",
+          "en": "Which university scholarship can Lin receive while continuing to receive the outside scholarship Lin has now?"
+        },
+        "options": [
+          "Aだけ",
+          "Bだけ",
+          "AとB",
+          "BとD"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「併用「不可」の奨学金を受ける人は、ほかの奨学金（学外の奨学金を含む）を同時に受けることはできません」；B「留学生（1〜4年生）」「前年度のGPAが2.5以上（1年生は入学試験の成績による）」「可」。\n推理：要继续领校外奖学金，先排除「不可」的A和E。B：留学生、GPA 3.2≥2.5、可并用，符合。C只限3·4年级；D要30小时，她只有20小时。所以只有B。",
+          "en": "Evidence: 「併用「不可」の奨学金を受ける人は、ほかの奨学金（学外の奨学金を含む）を同時に受けることはできません」; B 「留学生（1〜4年生）」 「前年度のGPAが2.5以上（1年生は入学試験の成績による）」 「可」.\nReasoning: Keeping the outside scholarship rules out A and E (「不可」). B: international student, GPA 3.2 ≥ 2.5, combinable — fits. C is for third and fourth years only; D needs 30 hours and she has 20. Only B."
+        },
+        "wrong": [
+          {
+            "zh": "A不可与其他奖学金（包括校外）并用，而林同学要继续领校外奖学金。",
+            "en": "A can't be held alongside any other scholarship, outside ones included, and Lin is keeping hers."
+          },
+          null,
+          {
+            "zh": "AとB里的A不能和其他奖学金并用，而林同学要继续领校外奖学金。",
+            "en": "A in 'A and B' can't be held with any other scholarship, and Lin is keeping her outside one."
+          },
+          {
+            "zh": "D要求志愿活动30小时以上，林同学只有20小时。",
+            "en": "D requires 30+ hours of volunteering; Lin did only 20."
+          }
+        ]
+      },
+      {
+        "q": "来年度、3年生になったリンさんの状況が次のようになったとする。前年度のGPAは3.6、前年度のボランティアは合計35時間、学外の奨学金はもう受けていない、家族の年収は変わらない。同じ募集要項で、申し込んだものがすべて採用されるとすると、1年間に受け取る金額の合計がもっとも多くなるのはどの申し込み方か。",
+        "tr": {
+          "zh": "假设明年林同学升入三年级后情况如下：上一年度的GPA为3.6，上一年度志愿活动共35小时，已不再领取校外奖学金，家庭年收入不变。如果招募要求相同，且申请的全部都被录取，哪种申请方式一年内领取的总金额最多？",
+          "en": "Suppose that next year, when Lin is in the third year, Lin's situation is as follows: GPA for the previous year 3.6, 35 hours of volunteering in total that year, no longer receiving the outside scholarship, and family annual income unchanged. Under the same application guidelines, and assuming every application is accepted, which way of applying gives the largest total amount for the year?"
+        },
+        "options": [
+          "Aだけ",
+          "AとC",
+          "BとC",
+          "CとD"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「申し込めるのは、お一人2種類までです」；A「月30,000円（12か月）」「不可」；B「月20,000円（12か月）」；C「200,000円（一括）」；D「100,000円（一括）」。\n推理：新条件下A、B、C、D都符合（E年收入不符）。A不可并用，只能单独领：360,000日元。可并用的两种组合里，B 240,000＋C 200,000＝440,000日元最多；C＋D只有300,000日元。",
+          "en": "Evidence: 「申し込めるのは、お一人2種類までです」; A 「月30,000円（12か月）」 「不可」; B 「月20,000円（12か月）」; C 「200,000円（一括）」; D 「100,000円（一括）」.\nReasoning: Under the new situation she qualifies for A, B, C and D (not E: income). A can't be combined, so alone it gives 360,000 yen. Of the combinable pairs, B 240,000 + C 200,000 = 440,000 yen is the most; C + D is only 300,000."
+        },
+        "wrong": [
+          {
+            "zh": "A单独只有360,000日元，比B＋C的440,000日元少。",
+            "en": "A alone is ¥360,000, less than B + C at ¥440,000."
+          },
+          {
+            "zh": "A不可并用，领A就不能同时领C。",
+            "en": "A can't be combined, so she can't receive C with it."
+          },
+          null,
+          {
+            "zh": "C＋D＝300,000日元，比B＋C少。",
+            "en": "C + D = ¥300,000, less than B + C."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-403",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "一般社員の森さんは、来週、東京の本社から大阪へ2泊3日の出張をする（片道約500km）。泊まるホテルは大阪市の中心部にあり、料金は1泊13,000円である。",
+    "passage": "株式会社みなと商事　国内出張旅費規程（抜粋）\n| 役職 | 宿泊費（1泊の上限） | 日当（1日につき） |\n| 部長以上 | 14,000円 | 3,000円 |\n| 課長 | 12,000円 | 2,500円 |\n| 一般社員 | 10,000円 | 2,000円 |\n＊宿泊費は、上限額までの実費を支給する。上限を超えた分は自己負担とする。\n＊出張の際は、出発の3日前までに出張申請書を提出し、所属長の承認を得ること。\n＊東京23区・大阪市・名古屋市に宿泊する場合は、上限額を2,000円引き上げる。\n＊日当は、片道100km以上の出張に対し、出張の日数分を支給する（2泊3日の場合は3日分）。ただし、日帰りの出張で、会社を出てから戻るまでが6時間未満の場合は、半額とする。\n＊交通費は実費を支給する。片道100km未満は在来線、100km以上は新幹線の普通車指定席を利用できる。課長以上は、新幹線のグリーン車も利用できる。\n＊飛行機を利用する場合は、事前に所属部長の許可を得ること。\n＊精算は、出張から戻った日から2週間以内に、領収書を添えて経理部に申請すること。期限を過ぎたものは精算できない。\n＊出張先での取引先との会食の費用は、本規程ではなく「交際費規程」に従って精算する。",
+    "tr": {
+      "zh": "港商事株式会社 国内出差差旅费规定（节选）。\n部长以上：住宿费（每晚上限）14,000日元，日补贴（每天）3,000日元。\n课长：12,000日元，2,500日元。\n普通职员：10,000日元，2,000日元。\n＊住宿费按实际费用在上限内支付，超出部分自付。\n＊出差须在出发3天前提交出差申请书，并获得所属上级的批准。\n＊住在东京23区、大阪市、名古屋市时，上限提高2,000日元。\n＊日补贴对单程100km以上的出差按出差天数支付（两晚三天为3天）。但当天往返的出差，从离开公司到返回不足6小时的，减半。\n＊交通费按实际支付。单程不足100km乘普通铁路，100km以上可乘新干线普通车厢对号座。课长以上也可乘新干线绿色车厢。\n＊乘飞机须事先获得所属部长的批准。\n＊报销须在出差回来之日起两周内，附上收据向财务部申请。过期不予报销。\n＊在出差地与客户聚餐的费用，不按本规定，而按「交际费规定」报销。",
+      "en": "Minato Trading Co. — domestic business travel rules (extract).\nDepartment head and above: accommodation up to ¥14,000 a night, daily allowance ¥3,000.\nSection chief: ¥12,000, ¥2,500.\nRegular staff: ¥10,000, ¥2,000.\n* Accommodation is reimbursed at cost up to the limit; anything above it is paid by the employee.\n* Before any trip, submit a travel request at least 3 days before departure and get your manager's approval.\n* For stays in Tokyo's 23 wards, Osaka City or Nagoya City, the limit is raised by ¥2,000.\n* The daily allowance is paid for trips of 100 km or more one way, for each day of the trip (3 days for a 2-night, 3-day trip). For day trips of under 6 hours from leaving the office to returning, it is halved.\n* Transport is reimbursed at cost: under 100 km one way, conventional lines; 100 km or more, a reserved standard-class shinkansen seat. Section chiefs and above may also use Green Car.\n* Flying requires prior approval from your department head.\n* Claim expenses with receipts at the Accounting Department within two weeks of returning; late claims cannot be paid.\n* Meals with clients during a trip are claimed under the entertainment expenses rules, not these rules."
+    },
+    "questions": [
+      {
+        "q": "森さんに支給される宿泊費と日当は、合わせていくらか。",
+        "tr": {
+          "zh": "支付给森的住宿费和日补贴一共是多少？",
+          "en": "How much will Mori receive in total for accommodation and the daily allowance?"
+        },
+        "options": [
+          "26,000円",
+          "28,000円",
+          "30,000円",
+          "32,000円"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「一般社員」「10,000円」「2,000円」；「東京23区・大阪市・名古屋市に宿泊する場合は、上限額を2,000円引き上げる」；「上限を超えた分は自己負担とする」。\n推理：住宿上限10,000，住大阪市提高到12,000；房费13,000超出的1,000自付，所以12,000×2晚＝24,000日元。单程500km≥100km，日补贴2,000×3天＝6,000日元。合计30,000日元。",
+          "en": "Evidence: 「一般社員」 「10,000円」 「2,000円」; 「東京23区・大阪市・名古屋市に宿泊する場合は、上限額を2,000円引き上げる」; 「上限を超えた分は自己負担とする」.\nReasoning: The lodging cap of 10,000 rises to 12,000 in Osaka city; the extra 1,000 of the 13,000 room is his own, so 12,000 × 2 nights = 24,000 yen. 500 km one way is over 100 km, so the daily allowance is 2,000 × 3 days = 6,000 yen. Total 30,000 yen."
+        },
+        "wrong": [
+          {
+            "zh": "这是按上限10,000日元计算的，忘了大阪市要提高2,000日元。",
+            "en": "That uses the ¥10,000 limit, forgetting the ¥2,000 increase for Osaka City."
+          },
+          {
+            "zh": "日补贴只算了2天，规定写明两晚三天按3天支付。",
+            "en": "That counts the allowance for 2 days; the rules say a 2-night trip counts as 3."
+          },
+          null,
+          {
+            "zh": "这是按实际房费13,000日元计算的，但超出上限的部分自付。",
+            "en": "That reimburses the full ¥13,000 room rate, but anything over the limit is self-paid."
+          }
+        ]
+      },
+      {
+        "q": "課長の木村さんは、片道150kmの取引先へ日帰りで出張する。会社を10時に出て、15時半に戻る予定である。規程に合っているものはどれか。",
+        "tr": {
+          "zh": "木村科长要去单程150公里的客户处当日往返出差，计划10点离开公司，15点半回来。哪一项符合规定？",
+          "en": "Section manager Kimura is making a day trip to a client 150 km away (one way). The plan is to leave the office at 10:00 and return at 15:30. Which of the following is in line with the rules?"
+        },
+        "options": [
+          "新幹線のグリーン車を利用でき、日当は1,250円支給される。",
+          "新幹線のグリーン車を利用でき、日当は2,500円支給される。",
+          "新幹線の普通車しか利用できず、日当は1,250円支給される。",
+          "在来線しか利用できず、日当は支給されない。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「100km以上は新幹線の普通車指定席を利用できる。課長以上は、新幹線のグリーン車も利用できる」；「日帰りの出張で、会社を出てから戻るまでが6時間未満の場合は、半額とする」。\n推理：单程150km，可乘新干线；木村是课长，还能坐绿色车厢。课长日补贴2,500日元，10点出发15点半回来，共5个半小时，不足6小时，减半为1,250日元。",
+          "en": "Evidence: 「100km以上は新幹線の普通車指定席を利用できる。課長以上は、新幹線のグリーン車も利用できる」; 「日帰りの出張で、会社を出てから戻るまでが6時間未満の場合は、半額とする」.\nReasoning: 150 km one way allows the shinkansen, and as a section chief Kimura may use the Green Car. His daily allowance is 2,500 yen, but 10:00 to 15:30 is five and a half hours, under six, so it is halved: 1,250 yen."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "从10点到15点半只有5个半小时，不足6小时，日补贴要减半。",
+            "en": "10:00 to 15:30 is 5½ hours, under 6, so the allowance is halved."
+          },
+          {
+            "zh": "课长以上也可以乘新干线绿色车厢。",
+            "en": "Section chiefs and above may also use Green Car."
+          },
+          {
+            "zh": "单程150km，在100km以上，可以乘新干线，也有日补贴。",
+            "en": "At 150 km one way (100 km or more) he can take the shinkansen and gets an allowance."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-404",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "市内に住む田村さんは、料理サークルの代表である。来月の土曜日に、メンバー18人で料理教室を開き、作った料理を同じ部屋で食べながら話し合いをしたい。準備と片付けを含めて、10時から15時まで部屋を使う予定である。",
+    "passage": "みなみ市民センター　部屋の利用案内\n| 部屋 | 定員 | 午前 9:00〜12:00 | 午後 13:00〜17:00 | 夜間 18:00〜21:00 |\n| 会議室A | 12名 | 1,200円 | 1,600円 | 1,800円 |\n| 会議室B | 30名 | 2,000円 | 2,800円 | 3,200円 |\n| 和室 | 20名 | 1,500円 | 2,000円 | 2,400円 |\n| 調理室 | 24名 | 2,500円 | 3,300円 | 3,600円 |\n| ホール | 100名 | 6,000円 | 8,000円 | 9,000円 |\n＊料金は1区分あたりの金額です。2つ以上の区分を続けて利用する場合は、各区分の料金を合計します。区分の間の時間（12:00〜13:00、17:00〜18:00）は、続けて利用する場合に限り、無料でお使いいただけます。\n＊代表者が市外にお住まいの団体は、部屋の利用料金が1.5倍になります（設備の使用料は変わりません）。\n＊ホールでマイク・プロジェクターを使う場合は、1区分につき各500円の使用料がかかります。会議室では無料でお使いいただけます。\n＊申し込みは、利用日の3か月前の1日から7日前まで、窓口またはホームページで受け付けます。\n＊利用日の7日前を過ぎてから取り消す場合は、利用料金の半額をいただきます。\n＊毎月第2月曜日は休館日です。",
+    "tr": {
+      "zh": "南市民中心 房间使用指南。\n会议室A：12人，上午9:00–12:00 1,200日元，下午13:00–17:00 1,600日元，晚间18:00–21:00 1,800日元。\n会议室B：30人，2,000／2,800／3,200日元。\n和室：20人，1,500／2,000／2,400日元。\n烹饪室：24人，2,500／3,300／3,600日元。\n大厅：100人，6,000／8,000／9,000日元。\n＊费用为每个时段的金额。连续使用两个以上时段时，各时段费用相加。时段之间（12:00–13:00、17:00–18:00）仅在连续使用时可免费使用。\n＊代表人住在市外的团体，房间使用费为1.5倍（设备使用费不变）。\n＊在大厅使用麦克风、投影仪时，每个时段各收500日元使用费。会议室可免费使用。\n＊在使用日3个月前的1日起至7天前，通过窗口或官网受理申请。\n＊过了使用日7天前再取消的，收取使用费的一半。\n＊每月第二个星期一休馆。",
+      "en": "Minami Community Centre — room hire.\nMeeting Room A: 12 people; morning 9:00–12:00 ¥1,200, afternoon 13:00–17:00 ¥1,600, evening 18:00–21:00 ¥1,800.\nMeeting Room B: 30; ¥2,000 / ¥2,800 / ¥3,200.\nJapanese-style room: 20; ¥1,500 / ¥2,000 / ¥2,400.\nCooking room: 24; ¥2,500 / ¥3,300 / ¥3,600.\nHall: 100; ¥6,000 / ¥8,000 / ¥9,000.\n* Prices are per time slot. For two or more consecutive slots, add the slot prices together. The gaps between slots (12:00–13:00, 17:00–18:00) are free only when you book the slots on both sides.\n* Groups whose representative lives outside the city pay 1.5 times the room fee (equipment fees stay the same).\n* Using a microphone or projector in the hall costs ¥500 each per slot; in meeting rooms they are free.\n* Bookings are taken at the counter or online from the 1st of the month three months ahead until 7 days before.\n* Cancelling later than 7 days before costs half the room fee.\n* Closed on the second Monday of every month."
+    },
+    "questions": [
+      {
+        "q": "田村さんが払う部屋の利用料金はいくらか。",
+        "tr": {
+          "zh": "田村要付的房间使用费是多少？",
+          "en": "How much will Tamura pay to use the room?"
+        },
+        "options": [
+          "2,500円",
+          "3,300円",
+          "5,800円",
+          "8,700円"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「調理室」「24名」「2,500円」「3,300円」；「2つ以上の区分を続けて利用する場合は、各区分の料金を合計します」。\n推理：做菜要用烹饪室，定员24人，18人可以。10点到15点跨上午、下午两个时段：2,500＋3,300＝5,800日元；中间12点到13点连续使用免费。田村住在市内，不乘1.5。",
+          "en": "Evidence: 「調理室」 「24名」 「2,500円」 「3,300円」; 「2つ以上の区分を続けて利用する場合は、各区分の料金を合計します」.\nReasoning: Cooking needs the cooking room, which holds 24, so 18 fit. 10:00–15:00 spans the morning and afternoon slots: 2,500 + 3,300 = 5,800 yen; 12:00–13:00 is free when used straight through. Tamura lives in the city, so no ×1.5."
+        },
+        "wrong": [
+          {
+            "zh": "只算了上午时段，但要用到15点。",
+            "en": "That's only the morning slot, but they stay until 15:00."
+          },
+          {
+            "zh": "只算了下午时段，但10点就开始用。",
+            "en": "That's only the afternoon slot, but they start at 10:00."
+          },
+          null,
+          {
+            "zh": "这是乘了1.5倍的金额，但田村住在市内。",
+            "en": "That applies the ×1.5, but Tamura lives in the city."
+          }
+        ]
+      },
+      {
+        "q": "隣の市に住む佐々木さんが代表を務める合唱団は、40人で、平日の18時から21時まで練習したい。練習ではマイクを1本使う。部屋とマイクの料金は、合わせていくらか。",
+        "tr": {
+          "zh": "住在邻市的佐佐木担任代表的合唱团有40人，想在工作日的18点到21点练习，练习时使用1支麦克风。房间和麦克风的费用一共是多少？",
+          "en": "The choir led by Sasaki, who lives in the neighbouring city, has 40 members and wants to practise on a weekday from 18:00 to 21:00, using one microphone. How much will the room and the microphone cost in total?"
+        },
+        "options": [
+          "4,800円",
+          "9,500円",
+          "13,500円",
+          "14,000円"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「ホール」「100名」「9,000円」；「代表者が市外にお住まいの団体は、部屋の利用料金が1.5倍になります（設備の使用料は変わりません）」；「ホールでマイク・プロジェクターを使う場合は、1区分につき各500円の使用料がかかります」。\n推理：40人只能用大厅。晚间9,000日元，代表住市外，房费×1.5＝13,500日元；麦克风是设备费，不乘1.5，加500日元，合计14,000日元。",
+          "en": "Evidence: 「ホール」 「100名」 「9,000円」; 「代表者が市外にお住まいの団体は、部屋の利用料金が1.5倍になります（設備の使用料は変わりません）」; 「ホールでマイク・プロジェクターを使う場合は、1区分につき各500円の使用料がかかります」.\nReasoning: 40 people fit only in the hall. Evening is 9,000 yen, ×1.5 for an out-of-city leader = 13,500 yen; the microphone is an equipment fee, not multiplied, so add 500: 14,000 yen."
+        },
+        "wrong": [
+          {
+            "zh": "这是会议室B晚间乘1.5的金额，但会议室B定员30人，40人进不去。",
+            "en": "That's Meeting Room B's evening fee ×1.5, but it holds only 30."
+          },
+          {
+            "zh": "忘了代表住在市外，房间费要乘1.5。",
+            "en": "That forgets the ×1.5 for a representative living outside the city."
+          },
+          {
+            "zh": "只算了房间费，没加大厅麦克风的500日元。",
+            "en": "That's the room fee only, without the ¥500 for the hall microphone."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-405",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "大学生の木下さんは、来月から、あおば駅前の駐輪場を定期利用したいと考えている。自転車は通学に毎日使うので、雨にぬれない場所に置きたい。料金はできるだけ安くしたい。",
+    "passage": "あおば市　駅前駐輪場　定期利用のご案内\n| 駐輪場 | 種類 | 屋根 | 一般（1か月） | 学生（1か月） |\n| 第1駐輪場（駅から徒歩1分） | 自転車 | あり | 2,500円 | 1,800円 |\n| 第1駐輪場（駅から徒歩1分） | 原付バイク | あり | 3,500円 | 3,000円 |\n| 第2駐輪場（駅から徒歩5分） | 自転車 | なし | 1,500円 | 1,000円 |\n| 第3駐輪場（駅から徒歩8分） | 自転車 | あり | 2,000円 | 1,500円 |\n| 第3駐輪場（駅から徒歩8分） | 原付バイク | あり | 3,000円 | 2,500円 |\n＊学生料金は、高校生・大学生・専門学校生の方が対象です。お申し込みの際に、学生証をお見せください。\n＊3か月分をまとめてお支払いいただくと、合計金額から10％割引いたします（6か月分の場合は15％）。\n＊お申し込みは、利用を開始する月の前の月の20日から末日まで、各駐輪場の管理室で受け付けます。\n＊第1駐輪場は空きが少ないため、毎月抽選で利用者を決めます。抽選の結果は、前の月の末日までにお知らせします。\n＊定期利用の方には、料金と引きかえに定期シールをお渡しします。自転車の見やすい場所に貼ってください。\n＊原付バイクの場合は、お申し込みの際にナンバープレートの番号をお知らせください。\n＊利用期間の途中で利用をやめた場合、残りの期間の料金はお返しできません。",
+    "tr": {
+      "zh": "青叶市 车站前停车场 定期使用指南。\n第1停车场（距车站步行1分钟）：自行车，有顶棚，普通（1个月）2,500日元，学生（1个月）1,800日元；\n电动轻便摩托，有顶棚，3,500日元／3,000日元。\n第2停车场（步行5分钟）：自行车，无顶棚，1,500日元／1,000日元。\n第3停车场（步行8分钟）：自行车，有顶棚，2,000日元／1,500日元；\n电动轻便摩托，有顶棚，3,000日元／2,500日元。\n＊学生价适用于高中生、大学生、专门学校学生。申请时请出示学生证。\n＊一次性支付3个月费用的，总金额打九折（6个月的打八五折）。\n＊申请时间为开始使用月份的前一个月的20日至月底，在各停车场管理室受理。\n＊第1停车场空位较少，每月通过抽签决定使用者。抽签结果在前一个月的月底之前通知。\n＊定期使用者付费时领取定期贴纸，请贴在自行车显眼的位置。\n＊电动轻便摩托请在申请时告知车牌号。\n＊在使用期间中途停止使用的，剩余期间的费用不予退还。",
+      "en": "Aoba City station bicycle parking — monthly passes.\nNo. 1 (1 min from the station): bicycles, roofed, general ¥2,500 / student ¥1,800 a month;\nmopeds, roofed, ¥3,500 / ¥3,000.\nNo. 2 (5 min): bicycles, no roof, ¥1,500 / ¥1,000.\nNo. 3 (8 min): bicycles, roofed, ¥2,000 / ¥1,500;\nmopeds, roofed, ¥3,000 / ¥2,500.\n* Student rates are for high-school, university and vocational-school students; show your student ID when applying.\n* Paying for three months at once takes 10% off the total (15% for six months).\n* Applications are taken at each car park's office from the 20th to the last day of the month before you start.\n* No. 1 has few spaces, so users are chosen by lottery every month; results are announced by the last day of the previous month.\n* Pass holders receive a sticker on payment; put it where it can easily be seen on the bicycle.\n* For mopeds, give the number-plate number when applying.\n* If you stop using the space part-way through, the fee for the remaining period is not refunded."
+    },
+    "questions": [
+      {
+        "q": "木下さんが条件に合う駐輪場を選び、3か月分をまとめて払う場合、料金はいくらか。",
+        "tr": {
+          "zh": "如果木下选择符合条件的自行车停车场，并一次性支付3个月的费用，要付多少钱？",
+          "en": "If Kinoshita chooses the bicycle parking that meets Kinoshita's conditions and pays for three months at once, how much will it cost?"
+        },
+        "options": [
+          "2,700円",
+          "4,050円",
+          "4,500円",
+          "4,860円"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：第3駐輪場「自転車」「あり」「1,500円」；「3か月分をまとめてお支払いいただくと、合計金額から10％割引いたします」。\n推理：要有顶棚的自行车停车场：第1或第3。学生价第3（1,500）比第1（1,800）便宜。1,500×3＝4,500日元，一次付3个月打九折：4,050日元。",
+          "en": "Evidence: Lot 3 「自転車」 「あり」 「1,500円」; 「3か月分をまとめてお支払いいただくと、合計金額から10％割引いたします」.\nReasoning: A covered bicycle lot means lot 1 or lot 3; at the student rate lot 3 (1,500) beats lot 1 (1,800). 1,500 × 3 = 4,500 yen, minus 10% for paying three months at once: 4,050 yen."
+        },
+        "wrong": [
+          {
+            "zh": "这是第2停车场（1,000×3打九折）的金额，但第2没有顶棚。",
+            "en": "That's No. 2 (¥1,000 × 3 less 10%), which has no roof."
+          },
+          null,
+          {
+            "zh": "忘了一次付3个月可以打九折。",
+            "en": "That forgets the 10% discount for three months."
+          },
+          {
+            "zh": "这是第1停车场学生价（1,800×3打九折），比第3贵。",
+            "en": "That's No. 1 at the student rate (¥1,800 × 3 less 10%), dearer than No. 3."
+          }
+        ]
+      },
+      {
+        "q": "会社員の村田さんは、来月から第1駐輪場に自転車を置きたい。正しいものはどれか。",
+        "tr": {
+          "zh": "公司职员村田想从下个月起把自行车停在第1自行车停车场。哪一项是正确的？",
+          "en": "Murata, an office worker, wants to keep a bicycle at Bicycle Parking No. 1 from next month. Which of the following is correct?"
+        },
+        "options": [
+          "今月20日から末日までに申し込めば、来月から必ず利用できる。",
+          "今月20日から末日までに申し込み、抽選に当たれば利用できる。",
+          "来月に入ってから申し込めば、その日から利用を始められる。",
+          "申し込みの際に料金を払えば、抽選なしで利用できる。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「お申し込みは、利用を開始する月の前の月の20日から末日まで、各駐輪場の管理室で受け付けます」；「第1駐輪場は空きが少ないため、毎月抽選で利用者を決めます」。\n推理：来月开始用，就要在本月20日到月底申请；第1停车场还要抽签，中签才能用。选项两点都对上了。",
+          "en": "Evidence: 「お申し込みは、利用を開始する月の前の月の20日から末日まで、各駐輪場の管理室で受け付けます」; 「第1駐輪場は空きが少ないため、毎月抽選で利用者を決めます」.\nReasoning: To start next month, apply between the 20th and the end of this month; lot 1 is also decided by lottery, so you can use it only if you win. The option has both points."
+        },
+        "wrong": [
+          {
+            "zh": "第1停车场要抽签，申请了不一定能用。",
+            "en": "No. 1 goes by lottery, so applying doesn't guarantee a space."
+          },
+          null,
+          {
+            "zh": "申请必须在开始使用的前一个月办理。",
+            "en": "You must apply in the month before you start."
+          },
+          {
+            "zh": "文中没有付费就免抽签的规定；费用是领贴纸时付的。",
+            "en": "Nothing lets you skip the lottery by paying; payment comes with the sticker."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-406",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "留学生のチャンさんは、アルバイトを探している。大学の授業は平日の16時に終わり、土曜日と日曜日は授業がない。留学生は1週間に28時間までしか働くことができない。日本語能力試験はN3に合格している。できるだけ時給の高い仕事がしたい。",
+    "passage": "さくら駅前　アルバイト募集一覧\n| | 仕事 | 勤務時間 | 勤務日 | 時給 | 条件 |\n| A | カフェの店員 | 17:00〜22:00 | 週3日以上 | 1,150円 | 特になし |\n| B | ホテルの受付 | 18:00〜23:00 | 週6日 | 1,400円 | 特になし |\n| C | 倉庫での仕分け | 9:00〜15:00 | 平日、週2日以上 | 1,300円 | 特になし |\n| D | 塾の受付事務 | 17:00〜21:00 | 週3日（月・水・金） | 1,250円 | 特になし |\n| E | 空港の案内係 | 17:00〜21:00 | 週4日以上 | 1,500円 | 日本語能力試験N2以上 |\n| F | レストランの調理補助 | 10:00〜15:00 | 土・日 | 1,200円 | 特になし |\n＊応募は、各勤務先へ電話でお申し込みください。面接の日時は、その際にお伝えします。\n＊面接には、写真付きの履歴書をお持ちください。留学生の方は、在留カードもお持ちください。\n＊Dは、面接の際に簡単な計算の試験を行います。\n＊交通費は、A・D・Fのみ、1日500円まで支給します。\n＊どの仕事も、最初の1か月は研修期間のため、時給が100円低くなります。\n＊勤務を始める日は、採用が決まった後で相談して決めます。",
+    "tr": {
+      "zh": "樱站前 招聘兼职一览。\nA 咖啡店店员：17:00–22:00，每周3天以上，时薪1,150日元，无特别要求。\nB 酒店前台：18:00–23:00，每周6天，1,400日元，无特别要求。\nC 仓库分拣：9:00–15:00，工作日、每周2天以上，1,300日元，无特别要求。\nD 补习班前台事务：17:00–21:00，每周3天（周一、三、五），1,250日元，无特别要求。\nE 机场问询员：17:00–21:00，每周4天以上，1,500日元，日语能力考试N2以上。\nF 餐厅帮厨：10:00–15:00，周六、周日，1,200日元，无特别要求。\n＊应聘请打电话联系各工作单位，届时会告知面试时间。\n＊面试请携带贴有照片的简历。留学生请同时携带在留卡。\n＊D在面试时会进行简单的计算测试。\n＊交通费仅A、D、F每天最多支付500日元。\n＊所有工作的第一个月为培训期，时薪低100日元。\n＊开始工作的日期在录用决定后商量确定。",
+      "en": "Sakura Station area — part-time jobs.\nA Café staff: 17:00–22:00, 3+ days a week, ¥1,150 an hour, no requirements.\nB Hotel reception: 18:00–23:00, 6 days a week, ¥1,400, none.\nC Warehouse sorting: 9:00–15:00, weekdays, 2+ days, ¥1,300, none.\nD Cram-school front desk: 17:00–21:00, 3 days (Mon, Wed, Fri), ¥1,250, none.\nE Airport information desk: 17:00–21:00, 4+ days, ¥1,500, JLPT N2 or above.\nF Restaurant kitchen help: 10:00–15:00, Sat and Sun, ¥1,200, none.\n* Apply by phoning the workplace; you'll be told the interview date and time then.\n* Bring a CV with a photo to the interview; international students should also bring their residence card.\n* D gives a simple arithmetic test at the interview.\n* Travel costs of up to ¥500 a day are paid for A, D and F only.\n* In every job the first month is a training period, paid ¥100 an hour less.\n* The start date is agreed after you are hired."
+    },
+    "questions": [
+      {
+        "q": "チャンさんが応募できる仕事のうち、時給が最も高いものはどれか。",
+        "tr": {
+          "zh": "陈同学可以应聘的工作中，时薪最高的是哪一个？",
+          "en": "Of the jobs Chan can apply for, which has the highest hourly wage?"
+        },
+        "options": [
+          "Bのホテルの受付",
+          "Cの倉庫での仕分け",
+          "Eの空港の案内係",
+          "Dの塾の受付事務"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「留学生は1週間に28時間までしか働くことができない」；B「18:00〜23:00」「週6日」；C「9:00〜15:00」「平日、週2日以上」；E「日本語能力試験N2以上」；D「1,250円」。\n推理：B每天5小时×6天＝30小时，超过28小时；C在工作日白天，她16点才下课；E要N2，她只有N3。剩下A、D、F里时薪最高的是D。",
+          "en": "Evidence: 「留学生は1週間に28時間までしか働くことができない」; B 「18:00〜23:00」 「週6日」; C 「9:00〜15:00」 「平日、週2日以上」; E 「日本語能力試験N2以上」; D 「1,250円」.\nReasoning: B is 5 hours × 6 days = 30 hours, over 28; C is weekday daytime, but her classes end at 16:00; E needs N2 and she has N3. Of A, D and F, D pays most."
+        },
+        "wrong": [
+          {
+            "zh": "每周6天、每天5小时，共30小时，超过留学生的28小时上限。",
+            "en": "Six five-hour days is 30 hours, over the 28-hour limit."
+          },
+          {
+            "zh": "9点到15点是工作日，她要上课到16点。",
+            "en": "9:00–15:00 on weekdays clashes with classes until 16:00."
+          },
+          {
+            "zh": "要求N2以上，她只通过了N3。",
+            "en": "It requires N2; she has passed only N3."
+          },
+          null
+        ]
+      },
+      {
+        "q": "チャンさんがDの仕事に応募する場合、どうしなければならないか。",
+        "tr": {
+          "zh": "如果陈同学应聘D工作，必须怎么做？",
+          "en": "If Chan applies for job D, what must Chan do?"
+        },
+        "options": [
+          "履歴書を勤務先に郵送してから、面接の日時の連絡を待つ。",
+          "電話で申し込み、面接には履歴書と在留カードを持っていく。",
+          "面接の日より前に、塾で計算の試験を受けて合格しておく。",
+          "電話で申し込んで、面接には写真付きの履歴書だけを持っていく。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「応募は、各勤務先へ電話でお申し込みください」；「面接には、写真付きの履歴書をお持ちください。留学生の方は、在留カードもお持ちください」。\n推理：先打电话申请，面试带照片简历；她是留学生，「も」表示还要加带在留卡。选项把这两步都说到了。",
+          "en": "Evidence: 「応募は、各勤務先へ電話でお申し込みください」; 「面接には、写真付きの履歴書をお持ちください。留学生の方は、在留カードもお持ちください」.\nReasoning: Apply by phone, and bring a CV with photo to the interview; as an international student she also (「も」) brings her residence card. The option covers both steps."
+        },
+        "wrong": [
+          {
+            "zh": "是打电话申请，不是邮寄简历。",
+            "en": "You apply by phone, not by posting a CV."
+          },
+          null,
+          {
+            "zh": "计算测试是「面接の際に」进行的，不是面试前。",
+            "en": "The test is 「面接の際に」, not beforehand."
+          },
+          {
+            "zh": "她是留学生，还要带「在留カード」。",
+            "en": "As an international student she must also bring her 「在留カード」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-407",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "会社員の小林さんは東京に住んでいる。大阪に住む姉に、3辺の合計が75cm、重さが8kgの荷物を1個送りたい。平日は仕事で忙しいので、土曜日の午前中に発送するつもりである。できるだけ安く送りたい。",
+    "passage": "はやて運輸　宅配便料金表（東京から発送する場合・税込）\n| サイズ（3辺の合計／重さ） | 関東 | 関西 | 九州 |\n| 60サイズ（60cmまで／2kgまで） | 940円 | 1,060円 | 1,280円 |\n| 80サイズ（80cmまで／5kgまで） | 1,220円 | 1,340円 | 1,560円 |\n| 100サイズ（100cmまで／10kgまで） | 1,500円 | 1,620円 | 1,840円 |\n| 120サイズ（120cmまで／15kgまで） | 1,790円 | 1,910円 | 2,130円 |\n＊サイズは、3辺の合計と重さのうち、大きいほうのサイズで決まります。\n＊営業所に直接お持ちいただくと、1個につき100円割引になります。コンビニからの発送は割引の対象外です。\n＊同じお届け先に2個以上を同時に送る場合は、2個目から1個につき150円割引になります（持ち込み割引と併用できます）。\n＊クール便（冷蔵・冷凍）は、上記の料金に、60・80サイズは220円、100サイズは330円、120サイズは440円を加えます。\n＊営業所の受付時間は、平日8:00〜20:00、土曜9:00〜17:00です。日曜・祝日は営業所での受付はできません（コンビニからは毎日発送できます）。\n＊お届け日時の指定は、発送日の翌々日以降でお願いします。",
+    "tr": {
+      "zh": "疾风运输 快递价格表（从东京寄出时，含税）\n60尺寸（三边之和60cm以内／2kg以内）：关东940日元，关西1,060日元，九州1,280日元。\n80尺寸（80cm以内／5kg以内）：关东1,220日元，关西1,340日元，九州1,560日元。\n100尺寸（100cm以内／10kg以内）：关东1,500日元，关西1,620日元，九州1,840日元。\n120尺寸（120cm以内／15kg以内）：关东1,790日元，关西1,910日元，九州2,130日元。\n＊尺寸按三边之和与重量中较大的一方决定。\n＊直接拿到营业所寄，每件优惠100日元。从便利店寄不享受优惠。\n＊同时寄两件以上到同一地址时，从第二件起每件优惠150日元（可与自带优惠同时使用）。\n＊冷藏冷冻快递在上述价格基础上，60、80尺寸加220日元，100尺寸加330日元，120尺寸加440日元。\n＊营业所受理时间：工作日8:00–20:00，周六9:00–17:00。周日和节假日营业所不受理（便利店每天都可以寄）。\n＊指定送达日期时间，请指定寄出日的后天以后。",
+      "en": "Hayate Transport — parcel rates (sent from Tokyo, tax included)\n60 size (sides up to 60 cm / up to 2 kg): Kanto ¥940, Kansai ¥1,060, Kyushu ¥1,280.\n80 size (up to 80 cm / 5 kg): Kanto ¥1,220, Kansai ¥1,340, Kyushu ¥1,560.\n100 size (up to 100 cm / 10 kg): Kanto ¥1,500, Kansai ¥1,620, Kyushu ¥1,840.\n120 size (up to 120 cm / 15 kg): Kanto ¥1,790, Kansai ¥1,910, Kyushu ¥2,130.\n* The size is whichever is larger of the size by total of the three sides and the size by weight.\n* Bringing a parcel directly to one of our offices gives ¥100 off per parcel. Sending from a convenience store is not eligible.\n* When sending two or more parcels to the same address at once, the second and each further parcel get ¥150 off (can be combined with the drop-off discount).\n* Cool delivery (chilled/frozen) adds ¥220 for 60 and 80 sizes, ¥330 for 100 size and ¥440 for 120 size to the rates above.\n* Office hours: weekdays 8:00–20:00, Saturdays 9:00–17:00. Offices do not accept parcels on Sundays or public holidays (convenience stores accept them every day).\n* Delivery dates/times can be specified from two days after the day of sending."
+    },
+    "questions": [
+      {
+        "q": "小林さんが姉に荷物を送る場合、料金はいくらになるか。",
+        "tr": {
+          "zh": "小林给姐姐寄包裹的话，费用是多少？",
+          "en": "How much will it cost for Kobayashi to send the parcel to Kobayashi's older sister?"
+        },
+        "options": [
+          "1,340円",
+          "1,240円",
+          "1,520円",
+          "1,620円"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「サイズは、3辺の合計と重さのうち、大きいほうのサイズで決まります」；「100サイズ（100cmまで／10kgまで）」关西「1,620円」；「営業所に直接お持ちいただくと、1個につき100円割引」；「土曜9:00〜17:00」。\n推理：75cm按长度是80尺寸，但8kg超过5kg，按重量是100尺寸，取大的：100尺寸、寄关西1,620日元。周六上午营业所开门，自己拿去减100日元，最便宜是1,520日元。",
+          "en": "Evidence: 「サイズは、3辺の合計と重さのうち、大きいほうのサイズで決まります」; 「100サイズ（100cmまで／10kgまで）」 Kansai 「1,620円」; 「営業所に直接お持ちいただくと、1個につき100円割引」; 「土曜9:00〜17:00」.\nReasoning: 75 cm is 80 size by length, but 8 kg exceeds 5 kg, so by weight it's 100 size; the larger applies: ¥1,620 to Kansai. Offices open Saturday morning, so dropping it off saves ¥100: ¥1,520."
+        },
+        "wrong": [
+          {
+            "zh": "这是只按三边之和算成80尺寸的价格；8kg超过80尺寸的5kg上限。",
+            "en": "That's 80 size by length only; 8 kg is over the 5 kg limit for 80 size."
+          },
+          {
+            "zh": "按80尺寸再减自带优惠的价格，尺寸算错了。",
+            "en": "80 size minus the drop-off discount: wrong size."
+          },
+          null,
+          {
+            "zh": "这是100尺寸不打折的价格；周六上午营业所开门，自己拿去能便宜100日元。",
+            "en": "That's 100 size undiscounted; the office is open Saturday morning, so dropping it off saves ¥100."
+          }
+        ]
+      },
+      {
+        "q": "小林さんは、九州に住む両親に、冷凍の食品を2個同時に送りたい。荷物はどちらも3辺の合計が55cm、重さが3kgで、日曜日に発送する。料金は合わせていくらか。",
+        "tr": {
+          "zh": "小林想同时给住在九州的父母寄2件冷冻食品。两件包裹的三边之和都是55厘米，重3公斤，星期天寄出。费用一共是多少？",
+          "en": "Kobayashi wants to send two parcels of frozen food at the same time to Kobayashi's parents in Kyushu. Each parcel measures 55 cm in total (length + width + height) and weighs 3 kg, and they will be sent on a Sunday. How much will it cost in total?"
+        },
+        "options": [
+          "2,850円",
+          "3,410円",
+          "3,260円",
+          "3,560円"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「80サイズ（80cmまで／5kgまで）」九州「1,560円」；「60・80サイズは220円」；「2個目から1個につき150円割引」；「日曜・祝日は営業所での受付はできません」。\n推理：55cm是60尺寸，但3kg超过2kg，按80尺寸：1,560＋冷冻220＝1,780日元。第二件减150日元：1,780＋1,630＝3,410日元。周日营业所不受理，只能从便利店寄，没有自带优惠。",
+          "en": "Evidence: 「80サイズ（80cmまで／5kgまで）」 Kyushu 「1,560円」; 「60・80サイズは220円」; 「2個目から1個につき150円割引」; 「日曜・祝日は営業所での受付はできません」.\nReasoning: 55 cm is 60 size, but 3 kg exceeds 2 kg, so 80 size: ¥1,560 + ¥220 cool = ¥1,780. The second gets ¥150 off: ¥1,780 + ¥1,630 = ¥3,410. On Sunday only convenience stores accept parcels, so no drop-off discount."
+        },
+        "wrong": [
+          {
+            "zh": "这是按60尺寸算的；3kg超过60尺寸的2kg上限。",
+            "en": "That uses 60 size; 3 kg exceeds the 2 kg limit."
+          },
+          null,
+          {
+            "zh": "优惠是「2個目から」，第一件不减150日元。",
+            "en": "The discount is 「2個目から」; the first parcel isn't reduced."
+          },
+          {
+            "zh": "这是两件都不打折的价格，漏了第二件的150日元优惠。",
+            "en": "That ignores the ¥150 off the second parcel."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-408",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "みどり市に住む石川さんは、引っ越しのため、2人掛けのソファ1つ、大人用の自転車1台、電子レンジ1台を粗大ごみとして出したい。平日は仕事があるので、土曜日に処分したいと考えている。",
+    "passage": "みどり市　粗大ごみの出し方\n粗大ごみ（一辺が30cmを超えるもの）を出すには、事前の申し込みが必要です。\n| 品目 | 手数料（1点） | 備考 |\n| ソファ（1人掛け） | 800円 | |\n| ソファ（2人掛け以上） | 1,600円 | |\n| 自転車 | 400円 | 子ども用（16インチ以下）は200円 |\n| 電子レンジ | 400円 | |\n| たんす・本棚 | 800円 | 高さ90cm以上は1,200円 |\n| 布団 | 200円 | 2枚までひもでしばれば1点 |\n＊テレビ・冷蔵庫・洗濯機・エアコンは、市では回収できません。購入した店か、専門の業者にご相談ください。\n＊申し込みは、収集日または持ち込み日の1週間前までに、電話またはインターネットで行ってください。\n＊収集の場合、手数料は、コンビニで「粗大ごみ処理券」を購入して支払います。品物1点ごとに、手数料の金額分の処理券を貼ってください。\n＊収集日は、地域ごとに決まった平日です。収集日の朝8時までに、指定された場所に出してください。\n＊平日に出せない方は、毎月第2・第4土曜日の9:00〜15:00に、市のクリーンセンターへ直接持ち込むことができます。持ち込みの場合、手数料は半額になります。処理券は不要で、窓口で現金でお支払いください。",
+    "tr": {
+      "zh": "绿市 大件垃圾的扔法\n扔大件垃圾（有一边超过30cm的物品）需要事先申请。\n单人沙发：800日元。双人以上沙发：1,600日元。自行车：400日元（儿童用16英寸以下为200日元）。微波炉：400日元。衣柜、书架：800日元（高90cm以上为1,200日元）。被子：200日元（用绳子捆好、两床以内算1件）。\n＊电视、冰箱、洗衣机、空调市里不能回收。请咨询购买的商店或专业公司。\n＊请在收集日或送交日的1周前，通过电话或网络申请。\n＊上门收集时，手续费通过在便利店购买“大件垃圾处理券”支付。每件物品请贴上与手续费金额相应的处理券。\n＊收集日是各地区规定的工作日。请在收集日早上8点前放到指定地点。\n＊工作日无法扔的人，可以在每月第2、第4个周六的9:00–15:00直接送到市清洁中心。自己送去的话，手续费减半。不需要处理券，请在窗口用现金支付。",
+      "en": "Midori City — how to put out oversized rubbish\nTo put out oversized rubbish (items with a side over 30 cm), you must apply in advance.\nSofa (one-seater): ¥800. Sofa (two seats or more): ¥1,600. Bicycle: ¥400 (children's, 16 inches or under: ¥200). Microwave: ¥400. Chest of drawers / bookcase: ¥800 (90 cm tall or more: ¥1,200). Futon: ¥200 (up to two tied together with string count as one item).\n* The city cannot collect TVs, refrigerators, washing machines or air conditioners. Consult the shop where you bought them or a specialist company.\n* Apply by phone or online at least one week before the collection day or drop-off day.\n* For collection, pay the fee by buying 'oversized rubbish tickets' at a convenience store. Attach tickets worth the fee to each item.\n* Collection days are set weekdays for each area. Put items out at the designated place by 8 a.m. on the collection day.\n* Those who can't put items out on weekdays may bring them directly to the city Clean Centre on the second and fourth Saturdays of each month, 9:00–15:00. For drop-offs the fee is halved. No tickets are needed; pay in cash at the counter."
+    },
+    "questions": [
+      {
+        "q": "石川さんが3つの品物を処分する場合、手数料は合わせていくらか。",
+        "tr": {
+          "zh": "石川处理3件物品的话，手续费一共是多少？",
+          "en": "If Ishikawa disposes of the three items, how much will the fees be in total?"
+        },
+        "options": [
+          "1,200円",
+          "800円",
+          "2,400円",
+          "1,600円"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「ソファ（2人掛け以上）」「1,600円」；「自転車」「400円」；「電子レンジ」「400円」；「持ち込みの場合、手数料は半額になります」。\n推理：三件原价1,600＋400＋400＝2,400日元。她工作日没空，只能周六送到清洁中心，手续费减半，为1,200日元。",
+          "en": "Evidence: 「ソファ（2人掛け以上）」 「1,600円」; 「自転車」 「400円」; 「電子レンジ」 「400円」; 「持ち込みの場合、手数料は半額になります」.\nReasoning: Full price is ¥1,600 + ¥400 + ¥400 = ¥2,400. She can only go on a Saturday drop-off, which halves the fee: ¥1,200."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "这是把沙发按单人800日元算再减半的金额；她的是双人沙发。",
+            "en": "That halves a total with the sofa at the one-seater ¥800; hers is a two-seater."
+          },
+          {
+            "zh": "这是上门收集的原价；周六送去手续费减半。",
+            "en": "That's the collection price; the Saturday drop-off halves it."
+          },
+          {
+            "zh": "这是沙发按单人800日元算的原价，沙发种类和减半都错了。",
+            "en": "That uses the one-seater price and no halving."
+          }
+        ]
+      },
+      {
+        "q": "石川さんがしなければならないことはどれか。",
+        "tr": {
+          "zh": "石川必须做的是哪一项？",
+          "en": "Which of the following does Ishikawa have to do?"
+        },
+        "options": [
+          "収集日の朝8時までに、品物を指定の場所に出しておく。",
+          "コンビニで処理券を買い、品物1点ごとに貼っておく。",
+          "申し込みはせずに、第2か第4土曜日にクリーンセンターへ運ぶ。",
+          "前もって申し込み、第2か第4土曜日にクリーンセンターへ運ぶ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「申し込みは、収集日または持ち込み日の1週間前までに」；「平日に出せない方は、毎月第2・第4土曜日の9:00〜15:00に、市のクリーンセンターへ直接持ち込むことができます」。\n推理：她只能周六处理，所以要在第2或第4个周六送去清洁中心；自己送去也需要提前一周申请。",
+          "en": "Evidence: 「申し込みは、収集日または持ち込み日の1週間前までに」; 「平日に出せない方は、毎月第2・第4土曜日の9:00〜15:00に、市のクリーンセンターへ直接持ち込むことができます」.\nReasoning: She can only do it on a Saturday, so she takes the items to the Clean Centre on the 2nd or 4th Saturday, and drop-offs also require applying a week ahead."
+        },
+        "wrong": [
+          {
+            "zh": "收集日是「平日」，她工作日没空。",
+            "en": "Collection days are 「平日」, when she works."
+          },
+          {
+            "zh": "处理券是上门收集用的；自己送去「処理券は不要」，在窗口付现金。",
+            "en": "Tickets are for collection; drop-offs need none (「処理券は不要」) and are paid in cash."
+          },
+          {
+            "zh": "申请对「収集日または持ち込み日」都是必须的。",
+            "en": "Applying is required for both 「収集日または持ち込み日」."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-409",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "大学生の西田さんは22歳で、スマートフォンの料金プランを選んでいる。データ通信は毎月15GBほど使い、速度が遅くなるのは困る。電話はアプリで済ませるので、通話料はかからない。家族とは別に、一人で契約する予定である。毎月の料金をできるだけ安くしたい。",
+    "passage": "ソラモバイル　料金プランのご案内（月額・税込）\n| プラン | データ容量 | 月額料金 | 通話料 |\n| ミニ | 3GBまで | 990円 | 30秒ごとに22円 |\n| ライト | 10GBまで | 1,980円 | 30秒ごとに22円 |\n| スタンダード | 20GBまで | 2,970円 | 30秒ごとに22円 |\n| たっぷり | 無制限 | 4,950円 | 国内通話かけ放題 |\n＊データ容量を超えると、通信速度が遅くなります。1GBにつき550円で容量を追加できます。\n＊オプション「5分かけ放題」（月額550円）：1回5分以内の国内通話が何回でも無料になります。5分を超えた分は、30秒ごとに22円かかります。\n＊学割：25歳以下の学生の方は、ライト・スタンダードの月額料金から、毎月500円を割り引きます（お申し込みの際に学生証が必要です）。\n＊家族割：同じ家族で2回線以上ご契約の場合、全プランの月額料金から1回線につき330円を割り引きます（学割との併用はできません）。\n＊プランの変更は毎月1回まで、翌月1日から適用されます。",
+    "tr": {
+      "zh": "天空移动 资费套餐介绍（月费，含税）\n迷你：流量3GB以内，月费990日元，通话费每30秒22日元。\n轻量：10GB以内，1,980日元，每30秒22日元。\n标准：20GB以内，2,970日元，每30秒22日元。\n充足：无限流量，4,950日元，国内通话无限打。\n＊超过流量后网速会变慢。可以按每1GB 550日元追加流量。\n＊附加服务“5分钟无限打”（月费550日元）：每次5分钟以内的国内通话不限次数免费。超过5分钟的部分，每30秒收22日元。\n＊学生优惠：25岁以下的学生，轻量和标准套餐的月费每月减500日元（申请时需要学生证）。\n＊家庭优惠：同一家庭签约2条以上线路时，所有套餐月费每条线路减330日元（不能与学生优惠同时使用）。\n＊套餐变更每月限1次，从下个月1日起生效。",
+      "en": "Sora Mobile — price plans (monthly, tax included)\nMini: up to 3 GB data, ¥990 a month, calls ¥22 per 30 seconds.\nLite: up to 10 GB, ¥1,980, ¥22 per 30 seconds.\nStandard: up to 20 GB, ¥2,970, ¥22 per 30 seconds.\nPlenty: unlimited data, ¥4,950, unlimited domestic calls.\n* Once you exceed your data allowance, speeds slow down. You can add data at ¥550 per GB.\n* Option '5-minute unlimited calls' (¥550 a month): domestic calls of up to 5 minutes each are free, any number of times. Anything over 5 minutes costs ¥22 per 30 seconds.\n* Student discount: students aged 25 or under get ¥500 off the monthly fee of Lite and Standard each month (student ID required when applying).\n* Family discount: when one family has two or more lines, each line gets ¥330 off the monthly fee on all plans (cannot be combined with the student discount).\n* Plans can be changed once a month, taking effect from the 1st of the following month."
+    },
+    "questions": [
+      {
+        "q": "西田さんの条件に合う契約のうち、毎月の料金が最も安いのはいくらか。",
+        "tr": {
+          "zh": "在符合西田条件的套餐中，月费最便宜的是多少钱？",
+          "en": "Of the plans that meet Nishida's conditions, what is the lowest monthly charge?"
+        },
+        "options": [
+          "2,970円",
+          "1,480円",
+          "4,230円",
+          "2,470円"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「スタンダード」「20GBまで」「2,970円」；「学割：25歳以下の学生の方は、ライト・スタンダードの月額料金から、毎月500円を割り引きます」；「1GBにつき550円で容量を追加できます」。\n推理：每月15GB且不能降速。标准套餐20GB够用，学生优惠后2,970－500＝2,470日元。轻量套餐10GB要追加5GB：1,480＋2,750＝4,230日元；充足套餐4,950日元。所以最便宜是2,470日元。",
+          "en": "Evidence: 「スタンダード」 「20GBまで」 「2,970円」; 「学割：25歳以下の学生の方は、ライト・スタンダードの月額料金から、毎月500円を割り引きます」; 「1GBにつき550円で容量を追加できます」.\nReasoning: 15 GB a month with no slowdown. Standard (20 GB) with the student discount is ¥2,970 − ¥500 = ¥2,470. Lite needs 5 GB extra: ¥1,480 + ¥2,750 = ¥4,230; Plenty is ¥4,950. So ¥2,470 is cheapest."
+        },
+        "wrong": [
+          {
+            "zh": "这是标准套餐不用学生优惠的价格；他22岁是学生，可以减500日元。",
+            "en": "That's Standard without the student discount; at 22 and a student he gets ¥500 off."
+          },
+          {
+            "zh": "这是轻量套餐用学生优惠的价格，但只有10GB，用15GB会降速。",
+            "en": "That's Lite with the student discount, but 10 GB isn't enough for 15 GB without slowing down."
+          },
+          {
+            "zh": "轻量套餐加5GB流量也能满足条件，但比标准套餐贵。",
+            "en": "Lite plus 5 GB meets the conditions but costs more than Standard."
+          },
+          null
+        ]
+      },
+      {
+        "q": "西田さんの父親は、データ通信は月に2GBほどしか使わないが、仕事で毎日、10分以上の電話を5回ほどかける。家族割は使わない。父親の料金が最も安くなるのはどれか。",
+        "tr": {
+          "zh": "西田的父亲每月只用大约2GB流量，但因为工作每天要打5次左右10分钟以上的电话，不使用家庭优惠。哪一项能让父亲的费用最便宜？",
+          "en": "Nishida's father uses only about 2 GB of data a month, but for work he makes about five calls of over ten minutes every day. He will not use the family discount. Which option makes the father's charge the lowest?"
+        },
+        "options": [
+          "たっぷりプランにする。",
+          "ミニプランに「5分かけ放題」をつける。",
+          "ミニプランだけにする。",
+          "ライトプランに「5分かけ放題」をつける。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「たっぷり」「国内通話かけ放題」「4,950円」；「5分を超えた分は、30秒ごとに22円かかります」。\n推理：每天5次、每次10分钟以上。迷你套餐每次至少20个30秒，即440日元，一天2,200日元，一个月远超4,950日元；加“5分钟无限打”，超过5分钟的部分照样收费，一个月也要3万多日元。只有充足套餐通话无限打。",
+          "en": "Evidence: 「たっぷり」 「国内通話かけ放題」 「4,950円」; 「5分を超えた分は、30秒ごとに22円かかります」.\nReasoning: Five calls a day of 10+ minutes. On Mini each call is at least 20 × ¥22 = ¥440, ¥2,200 a day, far over ¥4,950 a month; with the 5-minute option the part beyond 5 minutes is still charged, over ¥30,000 a month. Only Plenty has unlimited calls."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「5分かけ放題」只免5分钟以内，超出部分「30秒ごとに22円」，每天5次10分钟以上的通话，一个月要3万多日元。",
+            "en": "The option covers only up to 5 minutes; the rest is 「30秒ごとに22円」, over ¥30,000 a month for his calls."
+          },
+          {
+            "zh": "迷你套餐通话按「30秒ごとに22円」计，每次至少440日元，一个月远超充足套餐。",
+            "en": "Mini charges 「30秒ごとに22円」, at least ¥440 a call, far more than Plenty per month."
+          },
+          {
+            "zh": "他只用2GB，不需要轻量套餐；而且超过5分钟的部分仍要付通话费。",
+            "en": "He uses only 2 GB, and the time beyond 5 minutes is still charged."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-410",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "今日は9月5日である。田中さん（45歳）は、9月14日（日）に、妻（43歳）と小学4年生の娘の3人で、みなと美術館の特別展を見に行く予定である。学芸員の解説を聞きながら見学したいが、娘は人の多い所が苦手なので、できるだけ参加者の少ないツアーを選びたい。",
+    "passage": "みなと美術館　特別展「海をえがく」のご案内\n会期：9月1日（月）〜10月13日（月・祝）　開館時間：9:30〜17:00（入館は16:30まで）\n| 入館料 | 当日券 | 前売り券 |\n| 一般 | 1,600円 | 1,400円 |\n| 大学生・高校生 | 1,000円 | 800円 |\n| 中学生以下 | 無料 | ― |\n＊前売り券は8月31日まで販売しました。\n＊65歳以上の方は、年齢の分かるものをご提示いただくと、一般料金から300円引きになります。\n＊毎週金曜日は20:00まで開館します。17:00以降に入館される方は、一般料金から200円引きになります。\nギャラリーツアー（学芸員による解説つきの見学、約45分）\n| | 曜日 | 時間 | 定員 | 申し込み |\n| A | 土・日 | 11:00 | 30名 | 不要（当日、受付前に集合） |\n| B | 土・日 | 14:00 | 30名 | 不要（当日、受付前に集合） |\n| C | 水 | 14:00 | 15名 | 必要（前日までにホームページから） |\n| D | 金 | 18:00 | 15名 | 必要（前日までにホームページから） |\n| E | 第2日曜 | 10:00 | 10組 | 必要（小学生とその家族向け。前日までに電話で） |\n＊ツアーへの参加は無料ですが、当日の入館券が必要です。",
+    "tr": {
+      "zh": "港美术馆 特别展“描绘大海”介绍\n展期：9月1日（周一）–10月13日（周一・节日） 开馆时间：9:30–17:00（16:30停止入馆）\n门票：普通 当日票1,600日元，预售票1,400日元；大学生・高中生 当日票1,000日元，预售票800日元；初中生及以下免费。\n＊预售票已于8月31日停止销售。\n＊65岁以上的人出示能证明年龄的证件，在普通票价基础上减300日元。\n＊每周五开馆到20:00。17:00以后入馆的人，在普通票价基础上减200日元。\n展厅导览（由策展人讲解的参观，约45分钟）\nA：周六、周日11:00，定员30人，无需申请（当天在前台前集合）。\nB：周六、周日14:00，定员30人，无需申请（当天在前台前集合）。\nC：周三14:00，定员15人，需要申请（前一天之前通过主页）。\nD：周五18:00，定员15人，需要申请（前一天之前通过主页）。\nE：第2个周日10:00，定员10组，需要申请（面向小学生及其家人，前一天之前打电话）。\n＊参加导览免费，但需要当天的门票。",
+      "en": "Minato Art Museum — special exhibition 'Painting the Sea'\nDates: Monday 1 September – Monday 13 October (public holiday). Hours: 9:30–17:00 (last entry 16:30).\nAdmission: general ¥1,600 on the day, ¥1,400 in advance; university/high-school students ¥1,000 on the day, ¥800 in advance; junior-high pupils and younger free.\n* Advance tickets were sold until 31 August.\n* Visitors aged 65 or over get ¥300 off the general price on showing proof of age.\n* Every Friday the museum is open until 20:00. Visitors entering after 17:00 get ¥200 off the general price.\nGallery tours (with a curator's commentary, about 45 minutes)\nA: Sat & Sun 11:00, 30 people, no booking (meet in front of reception on the day).\nB: Sat & Sun 14:00, 30 people, no booking (meet in front of reception on the day).\nC: Wed 14:00, 15 people, booking needed (via the website by the day before).\nD: Fri 18:00, 15 people, booking needed (via the website by the day before).\nE: second Sunday 10:00, 10 groups, booking needed (for primary-school children and their families; by phone by the day before).\n* Tours are free, but a ticket for that day is required."
+    },
+    "questions": [
+      {
+        "q": "田中さんたちに最も合うツアーと、その申し込み方法はどれか。",
+        "tr": {
+          "zh": "最适合田中他们的导览以及报名方法是哪一项？",
+          "en": "Which tour suits Tanaka's group best, and how do they apply for it?"
+        },
+        "options": [
+          "Aのツアーに、当日受付前に集まって参加する。",
+          "Eのツアーに、前日までに電話で申し込む。",
+          "Cのツアーに、前日までにホームページから申し込む。",
+          "Eのツアーに、前日までにホームページから申し込む。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「E」「第2日曜」「10組」「必要（小学生とその家族向け。前日までに電話で）」；「会期：9月1日（月）」。\n推理：9月1日是周一，所以周日是7日和14日，14日正是第2个周日。E面向小学生和家人、只有10组，人数最少；申请方法是前一天之前打电话。",
+          "en": "Evidence: 「E」 「第2日曜」 「10組」 「必要（小学生とその家族向け。前日までに電話で）」; 「会期：9月1日（月）」.\nReasoning: 1 September is a Monday, so the Sundays are the 7th and 14th; the 14th is the second Sunday. E is for primary pupils and families with only 10 groups, the smallest; booking is by phone by the day before."
+        },
+        "wrong": [
+          {
+            "zh": "A在周日有，但定员30人，不是人数最少的。",
+            "en": "A runs on Sunday but takes 30 people, not the fewest."
+          },
+          null,
+          {
+            "zh": "C在周三举行，他们是周日去。",
+            "en": "C is on Wednesdays; they're going on Sunday."
+          },
+          {
+            "zh": "E的申请方式是「電話で」，主页申请的是C和D。",
+            "en": "E is booked 「電話で」; the website is for C and D."
+          }
+        ]
+      },
+      {
+        "q": "田中さんたち3人の入館料は、合わせていくらか。",
+        "tr": {
+          "zh": "田中他们3个人的入馆费一共是多少？",
+          "en": "How much is the admission for Tanaka's group of three in total?"
+        },
+        "options": [
+          "2,800円",
+          "4,200円",
+          "3,200円",
+          "2,600円"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「一般」「当日券」「1,600円」；「中学生以下」「無料」；「前売り券は8月31日まで販売しました」。\n推理：今天是9月5日，预售票已停售，夫妻两人买当日票1,600×2＝3,200日元；小学生女儿免费。两人都不到65岁，周日也没有周五夜间优惠。",
+          "en": "Evidence: 「一般」 「当日券」 「1,600円」; 「中学生以下」 「無料」; 「前売り券は8月31日まで販売しました」.\nReasoning: It's 5 September, so advance tickets are gone: two adults at ¥1,600 = ¥3,200; the primary-school daughter is free. Neither is 65+, and the Friday evening discount doesn't apply on Sunday."
+        },
+        "wrong": [
+          {
+            "zh": "这是两人用预售票的价格；预售票8月31日就停售了。",
+            "en": "That's two advance tickets; they stopped selling on 31 August."
+          },
+          {
+            "zh": "这是把女儿按大学生、高中生的1,000日元算了；初中生及以下免费。",
+            "en": "That charges the daughter ¥1,000; junior-high and younger are free."
+          },
+          null,
+          {
+            "zh": "这是每人减300日元的价格；那是65岁以上的优惠，夫妻俩是40多岁。",
+            "en": "That takes ¥300 off each, the 65+ discount; the couple are in their forties."
+          }
+        ]
+      }
+    ]
+  }
+]

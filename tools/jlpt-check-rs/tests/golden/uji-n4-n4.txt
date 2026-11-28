@@ -1,0 +1,18 @@
+=== metrik.py (jlpt v2.0) — target: N4 (kanji ~245, kosakata ~1.500) ===
+karakter total: 126
+kalimat: 6
+panjang kalimat rata-rata: 19.8 karakter
+panjang kalimat simpangan baku: 8.0
+kalimat panjang (>60 karakter): 0 (0.0%)
+kalimat pendek (<15 karakter): 2 (33.3%)
+rasio kanji: 19.7% (kanji 23 / kana+kanji 117)
+私は: 0 (0.00 per 1000 karakter)
+penghubung formal: 0 (0.00 per paragraf)
+partikel akhir kalimat (ね/よ/かな/さ/な): 2 {'ね': 2, 'よ': 0, 'かな': 0, 'さ': 0, 'な': 0}
+
+--- pola N3+ terdeteksi (target: 0) ---
+  (tidak ada)
+total temuan di atas N4: 0
+
+Catatan: semua angka di atas adalah diagnostik tanpa ambang lolos/gagal.
+Keputusan akhir ada di tangan pembaca (lihat SKILL.md Langkah 5-6).

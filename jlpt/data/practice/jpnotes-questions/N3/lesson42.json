@@ -1,0 +1,742 @@
+[
+  {
+    "id": "n3-l42-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#1"
+    ],
+    "difficulty": 2,
+    "stem": "一人暮らしをしていると、どうしても野菜が不足し（　）。",
+    "options": [
+      "がちだ",
+      "っぽい",
+      "つつある",
+      "かけだ"
+    ],
+    "answer": 0,
+    "full": "一人暮らしをしていると、どうしても野菜が不足しがちだ。",
+    "tr": {
+      "zh": "一个人生活的话，总是容易缺蔬菜。",
+      "en": "When you live alone, you inevitably tend not to get enough vegetables."
+    },
+    "why": {
+      "zh": "线索：「〜していると」（只要过着……的生活）加上「どうしても」，说的是一种总会出现的情况；空格前「不足し」是ます形词干。\n规则：ます形词干（「不足し」）＋「がちだ」＝容易出现某种不好的情况、常常这样，多用于负面。",
+      "en": "Clue: 「〜していると」 (as long as you live like this) plus 「どうしても」 describes something that keeps happening; 「不足し」 before the blank is the ます-stem.\nRule: ます-stem (「不足し」) ＋ 「がちだ」 = something bad tends to happen, often — mostly used for negatives."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「っぽい」接「不足し」不成词，也不表示这种生活中的倾向。",
+        "en": "「不足しっぽい」 isn't a word, and 「っぽい」 doesn't express this kind of tendency."
+      },
+      {
+        "zh": "「つつある」表示变化正在进行，这里说的是一般情况下的倾向，不是某个正在发生的变化。",
+        "en": "「つつある」 is a change in progress; this is a general tendency, not an ongoing change."
+      },
+      {
+        "zh": "「かけ」表示做到一半，“缺到一半”意思不通。",
+        "en": "「かけ」 means half-done; \"half-lacking\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#1"
+    ],
+    "difficulty": 2,
+    "stem": "姉は体が弱くて、子供のころは学校を休み（　）だった。",
+    "options": [
+      "がち",
+      "っぽい",
+      "かけ",
+      "一方"
+    ],
+    "answer": 0,
+    "full": "姉は体が弱くて、子供のころは学校を休みがちだった。",
+    "tr": {
+      "zh": "姐姐身体弱，小时候经常请假不去上学。",
+      "en": "My sister was sickly and often missed school as a child."
+    },
+    "why": {
+      "zh": "线索：「体が弱くて」说明原因，「子供のころは」是一段时期，空格后直接接「だった」。\n规则：「がち」像名词一样接「だ／だった／な」：ます形词干「休み」＋「がちだった」＝那段时间常常请假。",
+      "en": "Clue: 「体が弱くて」 gives the cause, 「子供のころは」 marks a period of time, and 「だった」 follows the blank directly.\nRule: 「がち」 takes だ / だった / な like a noun: ます-stem 「休み」 ＋ 「がちだった」 = was often absent back then."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「っぽい」接动词表示性格（怒りっぽい）；它是い形容词，过去说「っぽかった」，不接「だった」。",
+        "en": "「っぽい」 after a verb describes a character trait (怒りっぽい); it's an い-adjective, so its past is 「っぽかった」, not 「だった」."
+      },
+      {
+        "zh": "「休みかけ」是“休到一半”，意思不通。",
+        "en": "「休みかけ」 would mean \"half-absent\", which makes no sense."
+      },
+      {
+        "zh": "「一方だ」接动词辞书形（休む一方），表示单向的变化，这里也不是变化。",
+        "en": "「一方だ」 needs the dictionary form (休む一方) and describes a one-way change, which this isn't."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-003",
+    "type": "narabe",
+    "refs": [
+      "lesson42#1"
+    ],
+    "difficulty": 2,
+    "stem": "寒くなると [_] [_] [★] [_]、体には気をつけてください。",
+    "options": [
+      "風邪を",
+      "ひき",
+      "がち",
+      "なので"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "寒くなると風邪をひきがちなので、体には気をつけてください。",
+    "tr": {
+      "zh": "天一冷就容易感冒，请注意身体。",
+      "en": "People tend to catch colds when it gets cold, so please take care of yourself."
+    },
+    "why": {
+      "zh": "线索：「風邪を」「ひき」是固定搭配「風邪をひく」；「がち」「なので」接在后面说明原因。\n怎么排：先连「風邪をひく」，用ます形词干「ひき」接「がち」；「がち」像名词，接「なので」说明为什么要注意身体。顺序：風邪を → ひき → がち → なので，★ 是「がち」。\n容易错：把「なので」放在「ひき」后面。「なので」接名词性的「がち」，不接ます形词干。",
+      "en": "Clue: 「風邪を」 and 「ひき」 form the set phrase 「風邪をひく」; 「がち」 and 「なので」 follow and give the reason.\nOrder: Join 「風邪をひく」 first, with the ます-stem 「ひき」 taking 「がち」; 「がち」 acts like a noun, so 「なので」 comes after it to explain why you should take care: 風邪を → ひき → がち → なので. The ★ is 「がち」.\nTrap: Putting 「なので」 right after 「ひき」. 「なので」 attaches to the noun-like 「がち」, not to a ます-stem."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l42-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#2"
+    ],
+    "difficulty": 2,
+    "stem": "部長は昔から怒り（　）性格なので、報告の仕方には気をつけたほうがいい。",
+    "options": [
+      "っぽい",
+      "気味の",
+      "かけの",
+      "つつある"
+    ],
+    "answer": 0,
+    "full": "部長は昔から怒りっぽい性格なので、報告の仕方には気をつけたほうがいい。",
+    "tr": {
+      "zh": "部长一向是爱发脾气的性格，汇报的方式最好注意点。",
+      "en": "The department head has always been short-tempered, so be careful how you report to him."
+    },
+    "why": {
+      "zh": "线索：「昔から」（一向如此）和空格后直接接的名词「性格」；空格前「怒り」是ます形词干。\n规则：ます形词干＋「っぽい」＝容易……，多用来说人的脾性（怒りっぽい、忘れっぽい、飽きっぽい）；它是い形容词，可直接修饰名词。",
+      "en": "Clue: 「昔から」 (always has been) and the noun 「性格」 right after the blank; 「怒り」 before it is the ます-stem.\nRule: ます-stem ＋ 「っぽい」 = easily …, mostly about temperament (怒りっぽい, 忘れっぽい, 飽きっぽい); it's an い-adjective, so it modifies a noun directly."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「気味」表示一时的轻微征兆，不能形容“一向如此的性格”。",
+        "en": "「気味」 is a slight, temporary sign; it can't describe a lifelong character."
+      },
+      {
+        "zh": "「怒りかけ」是“刚要生气”，不能修饰“性格”。",
+        "en": "「怒りかけ」 means \"about to get angry\"; it can't describe a personality."
+      },
+      {
+        "zh": "「つつある」表示变化在进行，和“一向如此的性格”矛盾。",
+        "en": "「つつある」 is an ongoing change, clashing with \"always been\"."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#2"
+    ],
+    "difficulty": 2,
+    "stem": "あの人はもう30歳なのに、考え方がまだ子供（　）。",
+    "options": [
+      "っぽい",
+      "らしい",
+      "がちだ",
+      "気味だ"
+    ],
+    "answer": 0,
+    "full": "あの人はもう30歳なのに、考え方がまだ子供っぽい。",
+    "tr": {
+      "zh": "那个人都30岁了，想法还像小孩一样幼稚。",
+      "en": "He's already thirty, yet he still thinks like a child."
+    },
+    "why": {
+      "zh": "线索：「もう30歳なのに」「まだ」——这个人不是小孩，说话人在批评他的想法。\n规则：名词＋「っぽい」＝本来不是A，看起来却像A，「子供っぽい」常带贬义（幼稚）。",
+      "en": "Clue: 「もう30歳なのに」 and 「まだ」 — this person is not a child, and the speaker is criticising how he thinks.\nRule: Noun ＋ 「っぽい」 = not actually A, yet looks or acts like A; 「子供っぽい」 is often negative (childish)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「子供らしい」是“像个孩子样（褒义）”，用于真正的小孩，和「30歳なのに」的批评不合。",
+        "en": "「子供らしい」 praises a real child for being childlike; it doesn't fit the criticism 「30歳なのに」."
+      },
+      {
+        "zh": "「がちだ」接动词表示反复倾向，「子供がち」不成词。",
+        "en": "「がちだ」 marks recurring tendencies; 「子供がち」 isn't a word."
+      },
+      {
+        "zh": "「気味」表示轻微的不好征兆（風邪気味），「子供気味」不成词。",
+        "en": "「気味」 marks a slight bad sign (風邪気味); 「子供気味」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-006",
+    "type": "narabe",
+    "refs": [
+      "lesson42#2"
+    ],
+    "difficulty": 2,
+    "stem": "年のせいか、[★] [_] [_] [_] 困っている。",
+    "options": [
+      "最近",
+      "忘れ",
+      "っぽく",
+      "なって"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "年のせいか、最近忘れっぽくなって困っている。",
+    "tr": {
+      "zh": "可能是上了年纪，最近变得爱忘事，很苦恼。",
+      "en": "Maybe it's my age, but I've become forgetful lately and it's a problem."
+    },
+    "why": {
+      "zh": "线索：「忘れ」「っぽく」「なって」能连成「忘れっぽくなる」（变得爱忘事）；后面的「困っている」需要て形连接。\n怎么排：「忘れっぽい」变成く形「忘れっぽく」，接「なって」表示变化，再用て形连到「困っている」；副词「最近」放在最前面。顺序：最近 → 忘れ → っぽく → なって，★ 是「最近」。\n容易错：把「最近」插到中间。「忘れっぽく＋なって」是一个整体，中间不插别的词。",
+      "en": "Clue: 「忘れ」, 「っぽく」 and 「なって」 make 「忘れっぽくなる」 (to become forgetful); 「困っている」 after the blanks needs a て-form before it.\nOrder: 「忘れっぽい」 turns into its く-form 「忘れっぽく」, takes 「なって」 for the change, and the て-form links to 「困っている」; the adverb 「最近」 goes first: 最近 → 忘れ → っぽく → なって. The ★ is 「最近」.\nTrap: Slipping 「最近」 into the middle. 「忘れっぽく ＋ なって」 is one unit with nothing inside it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l42-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#3"
+    ],
+    "difficulty": 2,
+    "stem": "昨日から少し風邪（　）なので、今日は早めに寝ます。",
+    "options": [
+      "気味",
+      "がち",
+      "かけ",
+      "一方"
+    ],
+    "answer": 0,
+    "full": "昨日から少し風邪気味なので、今日は早めに寝ます。",
+    "tr": {
+      "zh": "从昨天起有点感冒的感觉，今天早点睡。",
+      "en": "I've been feeling a bit under the weather since yesterday, so I'll go to bed early."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「風邪」，又有「昨日から」「少し」——刚开始、程度轻。\n规则：名词或ます形词干＋「気味」＝有点……的感觉，表示不好的征兆刚出现、程度较轻；接「なので」时像名词一样用。",
+      "en": "Clue: The noun 「風邪」 sits right before the blank, with 「昨日から」 and 「少し」 — it has just started and is mild.\nRule: Noun or ます-stem ＋ 「気味」 = a touch of …, a bad sign that has just appeared, mild; before 「なので」 it behaves like a noun."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「がち」表示反复的倾向，和“从昨天起、有点”的一时状态不合；而且通常说「風邪をひきがち」。",
+        "en": "「がち」 is a recurring tendency, not a slight state since yesterday — and it's normally 「風邪をひきがち」."
+      },
+      {
+        "zh": "「かけ」接动词ます形，「風邪かけ」不成词。",
+        "en": "「かけ」 follows a verb stem; 「風邪かけ」 isn't a word."
+      },
+      {
+        "zh": "「一方」接动词辞书形表示单向变化，「風邪一方」不成句。",
+        "en": "「一方」 follows a dictionary-form verb; 「風邪一方」 isn't grammatical."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#3"
+    ],
+    "difficulty": 2,
+    "stem": "今朝は道が混んでいて、バスが少し遅れ（　）で、会社に着いたのは9時ぎりぎりだった。",
+    "options": [
+      "気味",
+      "がち",
+      "かけ",
+      "っぱなし"
+    ],
+    "answer": 0,
+    "full": "今朝は道が混んでいて、バスが少し遅れ気味で、会社に着いたのは9時ぎりぎりだった。",
+    "tr": {
+      "zh": "今天早上路上堵，公交有点晚点，到公司时刚好9点。",
+      "en": "The roads were busy this morning and the bus was running a little late, so I got to work right at nine."
+    },
+    "why": {
+      "zh": "线索：「少し」说程度轻，空格后接「で」继续说下去；空格前「遅れ」是ます形词干。\n规则：ます形词干＋「気味」＝有点……（轻微的不好状态）；「気味」像名词，可以说「気味だ／気味で／気味の」。",
+      "en": "Clue: 「少し」 says the degree is slight, and 「で」 after the blank carries the sentence on; 「遅れ」 is the ます-stem.\nRule: ます-stem ＋ 「気味」 = a bit … (a mild bad state); 「気味」 behaves like a noun: 気味だ / 気味で / 気味の."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「遅れがち」是“经常晚点”（反复的倾向），而「今朝は」说的是这一次。",
+        "en": "「遅れがち」 means \"tends to be late\" (a repeated tendency), but 「今朝は」 is about this one time."
+      },
+      {
+        "zh": "「遅れかけ」是“快要晚点”，还没晚；这里说的是已经有点晚了。",
+        "en": "「遅れかけ」 means \"about to be late\", not yet late; here the bus was already a bit late."
+      },
+      {
+        "zh": "「遅れっぱなし」是“一直晚着”，和「少し」矛盾。",
+        "en": "「遅れっぱなし」 means \"late the whole time\", which clashes with 「少し」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-009",
+    "type": "narabe",
+    "refs": [
+      "lesson42#3"
+    ],
+    "difficulty": 2,
+    "stem": "残業が続いて [★] [_] [_] [_]、昨日は早く寝ることにした。",
+    "options": [
+      "疲れ",
+      "気味",
+      "だった",
+      "ので"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "残業が続いて疲れ気味だったので、昨日は早く寝ることにした。",
+    "tr": {
+      "zh": "连续加班有点累，所以昨天决定早点睡。",
+      "en": "After days of overtime I was feeling a bit worn out, so I decided to go to bed early last night."
+    },
+    "why": {
+      "zh": "线索：「残業が続いて」是原因，选项里有「疲れ」「気味」，能组成「疲れ気味」（有点累）。\n怎么排：先连「疲れ気味」，「気味」像名词，接「だった」；「ので」放在最后，说明为什么“决定早点睡”。顺序：疲れ → 気味 → だった → ので，★ 是「疲れ」。\n容易错：把「ので」放在「だった」前面。「ので」接在完整的谓语「疲れ気味だった」后面，紧挨着逗号。",
+      "en": "Clue: 「残業が続いて」 is the cause, and the pieces 「疲れ」 and 「気味」 make 「疲れ気味」 (a bit tired).\nOrder: Join 「疲れ気味」 first; 「気味」 acts like a noun and takes 「だった」; 「ので」 goes last, giving the reason for going to bed early: 疲れ → 気味 → だった → ので. The ★ is 「疲れ」.\nTrap: Putting 「ので」 before 「だった」. 「ので」 follows the whole predicate 「疲れ気味だった」, right before the comma."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l42-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#4"
+    ],
+    "difficulty": 2,
+    "stem": "若い人が都市に出て行き、この町の人口は少しずつ減り（　）。",
+    "options": [
+      "つつある",
+      "がちだ",
+      "かけだ",
+      "一方だ"
+    ],
+    "answer": 0,
+    "full": "若い人が都市に出て行き、この町の人口は少しずつ減りつつある。",
+    "tr": {
+      "zh": "年轻人去了城市，这个镇的人口正在逐渐减少。",
+      "en": "Young people are leaving for the cities, and the town's population is gradually shrinking."
+    },
+    "why": {
+      "zh": "线索：「少しずつ」表示变化一点点地进行，空格前「減り」是ます形词干。\n规则：ます形词干＋「つつある」＝正在逐渐……，表示变化正在进行中，偏书面，常说社会现象（人口、经济）。",
+      "en": "Clue: 「少しずつ」 says the change happens bit by bit; 「減り」 before the blank is the ます-stem.\nRule: ます-stem ＋ 「つつある」 = is gradually …, a change in progress; fairly formal, common for social trends (population, economy)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「がちだ」表示反复出现的倾向，人口减少是持续的变化，不是反复发生的事。",
+        "en": "「がちだ」 is a recurring tendency; a falling population is a continuous change, not a repeated event."
+      },
+      {
+        "zh": "「かけ」表示做到一半，“减到一半”意思不对。",
+        "en": "「かけ」 means half-done; \"half-decreased\" doesn't fit."
+      },
+      {
+        "zh": "「一方だ」要接动词辞书形「減る一方だ」，不接ます形词干。",
+        "en": "「一方だ」 takes the dictionary form (減る一方だ), not the masu-stem."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#4"
+    ],
+    "difficulty": 2,
+    "stem": "経済は（　）が、まだ油断はできない。",
+    "options": [
+      "回復しつつある",
+      "回復しがちだ",
+      "回復しっぱなしだ",
+      "回復しようがない"
+    ],
+    "answer": 0,
+    "full": "経済は回復しつつあるが、まだ油断はできない。",
+    "tr": {
+      "zh": "经济正在逐渐恢复，但还不能大意。",
+      "en": "The economy is gradually recovering, but we can't let our guard down yet."
+    },
+    "why": {
+      "zh": "线索：后半句「が、まだ油断はできない」——事情在好转，但还没完全好。\n规则：「つつある」接在表示变化的动词的ます形词干后（回復する→回復し），表示变化正在进行中，好的变化坏的变化都能用。",
+      "en": "Clue: The second half, 「が、まだ油断はできない」 — things are improving but not fully there.\nRule: 「つつある」 follows the ます-stem of a verb of change (回復する → 回復し) and says the change is under way; it works for good and bad changes alike."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「がちだ」用于容易出现的坏倾向（休みがち），不用于“经济恢复”这种好的变化。",
+        "en": "「がちだ」 is for a tendency to something bad (休みがち), not for a recovery."
+      },
+      {
+        "zh": "「っぱなし」是“一直保持某状态不管”（開けっぱなし），不说「回復しっぱなし」。",
+        "en": "「っぱなし」 is leaving something as it is (開けっぱなし); 「回復しっぱなし」 isn't said."
+      },
+      {
+        "zh": "「ようがない」是“没办法……”，“没办法恢复，但还不能大意”前后矛盾。",
+        "en": "「ようがない」 is \"there's no way to\"; \"no way to recover, but don't relax yet\" contradicts itself."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-012",
+    "type": "narabe",
+    "refs": [
+      "lesson42#4"
+    ],
+    "difficulty": 2,
+    "stem": "若い人が興味を持たなくなり、[★] [_] [_] [_]。",
+    "options": [
+      "この町の",
+      "祭りは",
+      "消え",
+      "つつある"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "若い人が興味を持たなくなり、この町の祭りは消えつつある。",
+    "tr": {
+      "zh": "年轻人不再感兴趣，这个镇的节日正在逐渐消失。",
+      "en": "Young people have lost interest, and the town's festival is gradually dying out."
+    },
+    "why": {
+      "zh": "线索：「消え」「つつある」能连成「消えつつある」（正在消失），放在句尾作谓语；「この町の」要接名词。\n怎么排：「この町の」修饰「祭り」，「祭りは」是主题；谓语「消えつつある」放最后。顺序：この 町の → 祭りは → 消え → つつある，★ 是「この 町の」。\n容易错：把「この町の」放到「祭りは」后面。「〜の」后面要紧跟它修饰的名词。",
+      "en": "Clue: 「消え」 and 「つつある」 make 「消えつつある」 (is disappearing), the predicate at the end; 「この町の」 needs a noun after it.\nOrder: 「この町の」 modifies 「祭り」, and 「祭りは」 is the topic; the predicate 「消えつつある」 comes last: この 町の → 祭りは → 消え → つつある. The ★ is 「この 町の」.\nTrap: Putting 「この町の」 after 「祭りは」. A 「〜の」 phrase must sit right before the noun it describes."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l42-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#5"
+    ],
+    "difficulty": 2,
+    "stem": "物価は上がる（　）なのに、給料は少しも上がらない。",
+    "options": [
+      "一方",
+      "つつ",
+      "がち",
+      "かけ"
+    ],
+    "answer": 0,
+    "full": "物価は上がる一方なのに、給料は少しも上がらない。",
+    "tr": {
+      "zh": "物价一个劲地涨，工资却一点也不涨。",
+      "en": "Prices just keep going up, yet wages don't rise at all."
+    },
+    "why": {
+      "zh": "线索：空格前是辞书形「上がる」（不是「上がり」），后面是「なのに」。\n规则：动词辞书形＋「一方だ」＝一个劲儿朝一个方向变，多用于不好的趋势；「一方」像名词，可接「なのに」。",
+      "en": "Clue: Before the blank is the dictionary form 「上がる」 (not 「上がり」), and 「なのに」 follows.\nRule: Dictionary form ＋ 「一方だ」 = keeps moving in one direction, usually a bad trend; 「一方」 acts like a noun, so 「なのに」 can follow."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「つつ」接ます形词干（上がりつつ），不接辞书形。",
+        "en": "「つつ」 follows the masu-stem (上がりつつ), not the dictionary form."
+      },
+      {
+        "zh": "「がち」接ます形词干（上がりがち），不接辞书形。",
+        "en": "「がち」 follows the masu-stem (上がりがち), not the dictionary form."
+      },
+      {
+        "zh": "「かけ」接ます形词干（上がりかけ），不接辞书形。",
+        "en": "「かけ」 follows the masu-stem (上がりかけ), not the dictionary form."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#5"
+    ],
+    "difficulty": 2,
+    "stem": "仕事は毎年増えているのに人は増えず、職場の負担は（　）一方だ。",
+    "options": [
+      "大きくなる",
+      "大きくなり",
+      "大きくなって",
+      "大きくなった"
+    ],
+    "answer": 0,
+    "full": "仕事は毎年増えているのに人は増えず、職場の負担は大きくなる一方だ。",
+    "tr": {
+      "zh": "工作每年都在增加，人手却不增加，职场的负担越来越重。",
+      "en": "The work grows every year but staff doesn't, so the burden at work just keeps getting heavier."
+    },
+    "why": {
+      "zh": "线索：空格后紧接「一方だ」；前面「毎年増えているのに人は増えず」是一个还在继续的趋势。\n规则：「一方だ」接动词辞书形：大きくなる＋一方だ＝负担越来越重。",
+      "en": "Clue: 「一方だ」 comes straight after the blank, and 「毎年増えているのに人は増えず」 describes a trend that is still going.\nRule: 「一方だ」 takes the dictionary form: 大きくなる ＋ 一方だ = the burden keeps getting heavier."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「大きくなり」是ます形词干，「一方だ」不接ます形词干，要接辞书形。",
+        "en": "「大きくなり」 is the masu-stem; 「一方だ」 doesn't take the masu-stem, it needs the dictionary form."
+      },
+      {
+        "zh": "「大きくなって」是て形，「一方だ」前面要用辞书形。",
+        "en": "「大きくなって」 is the て-form; 「一方だ」 needs the dictionary form before it."
+      },
+      {
+        "zh": "「一方だ」表示持续的趋势，不接过去式。",
+        "en": "「一方だ」 describes a continuing trend and doesn't follow the past tense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-015",
+    "type": "narabe",
+    "refs": [
+      "lesson42#5"
+    ],
+    "difficulty": 2,
+    "stem": "いろいろな対策をしているが、[★] [_] [_] [_]。",
+    "options": [
+      "子供の",
+      "数は",
+      "減る",
+      "一方だ"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "いろいろな対策をしているが、子供の数は減る一方だ。",
+    "tr": {
+      "zh": "虽然采取了各种对策，孩子的数量还是一直在减少。",
+      "en": "Despite all sorts of measures, the number of children just keeps falling."
+    },
+    "why": {
+      "zh": "线索：「減る」「一方だ」能连成「減る一方だ」（一直在减少），作句尾谓语；「子供の」要接名词。\n怎么排：「子供の」修饰「数」，「数は」是主题；辞书形「減る」＋「一方だ」放最后。顺序：子供の → 数は → 減る → 一方だ，★ 是「子供の」。\n容易错：把「減る」放到「数は」前面当修饰语（減る数）。这里「減る」要接「一方だ」作谓语。",
+      "en": "Clue: 「減る」 and 「一方だ」 make 「減る一方だ」 (keeps falling), the predicate at the end; 「子供の」 needs a noun after it.\nOrder: 「子供の」 modifies 「数」, and 「数は」 is the topic; dictionary form 「減る」 ＋ 「一方だ」 goes last: 子供の → 数は → 減る → 一方だ. The ★ is 「子供の」.\nTrap: Putting 「減る」 before 「数は」 as a modifier (減る数). Here 「減る」 has to join 「一方だ」 as the predicate."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l42-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#6"
+    ],
+    "difficulty": 1,
+    "stem": "テーブルの上に、誰かの食べ（　）ケーキが置いてある。",
+    "options": [
+      "かけの",
+      "がちな",
+      "っぽい",
+      "気味の"
+    ],
+    "answer": 0,
+    "full": "テーブルの上に、誰かの食べかけのケーキが置いてある。",
+    "tr": {
+      "zh": "桌上放着不知是谁吃了一半的蛋糕。",
+      "en": "There's a half-eaten cake on the table — someone's left it."
+    },
+    "why": {
+      "zh": "线索：空格前「食べ」是ます形词干，空格后直接接名词「ケーキ」；蛋糕“放在那里”，说明没吃完。\n规则：ます形词干＋「かけの」＋名词＝做了一半、还没做完的……（読みかけの本、食べかけのパン）。",
+      "en": "Clue: 「食べ」 before the blank is the ます-stem, the noun 「ケーキ」 follows directly, and the cake is just \"left there\" — not finished.\nRule: ます-stem ＋ 「かけの」 ＋ noun = something half-done, not finished (読みかけの本, 食べかけのパン)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「食べがちな」是“动不动就吃的”，修饰蛋糕意思不通。",
+        "en": "「食べがちな」 (tending to eat) makes no sense describing a cake."
+      },
+      {
+        "zh": "「食べっぽい」不成词。",
+        "en": "「食べっぽい」 isn't a word."
+      },
+      {
+        "zh": "「食べ気味」不成词，「気味」表示轻微的不好征兆。",
+        "en": "「食べ気味」 isn't a word; 「気味」 marks a slight bad sign."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#6"
+    ],
+    "difficulty": 2,
+    "stem": "彼は何か言い（　）、急に黙ってしまった。",
+    "options": [
+      "かけて",
+      "かけの",
+      "がちで",
+      "っぽくて"
+    ],
+    "answer": 0,
+    "full": "彼は何か言いかけて、急に黙ってしまった。",
+    "tr": {
+      "zh": "他刚要说什么，突然就不说话了。",
+      "en": "He started to say something, then suddenly fell silent."
+    },
+    "why": {
+      "zh": "线索：「何か言い」后接空格、逗号，再接「急に黙ってしまった」——刚开始说就停下了。\n规则：ます形词干＋「かける」＝刚开始做……（还没做完）；要连接后面的句子，用て形「言いかけて」。",
+      "en": "Clue: 「何か言い」 is followed by the blank, a comma and 「急に黙ってしまった」 — he started to speak and stopped.\nRule: ます-stem ＋ 「かける」 = to start doing … (without finishing); to link to the next clause, use the て-form 「言いかけて」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「かけの」后面要接名词，这里后面是动词句。",
+        "en": "「かけの」 must be followed by a noun, but a clause follows here."
+      },
+      {
+        "zh": "「言いがち」是“动不动就说”，和“刚要说就沉默了”这一次的动作不合。",
+        "en": "「言いがち」 (tends to say) is a habit, not this one broken-off moment."
+      },
+      {
+        "zh": "「言いっぽい」不成词。",
+        "en": "「言いっぽい」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n3-l42-018",
+    "type": "narabe",
+    "refs": [
+      "lesson42#6"
+    ],
+    "difficulty": 2,
+    "stem": "机の上に [_] [★] [_] [_] 置いてある。",
+    "options": [
+      "読み",
+      "かけ",
+      "の",
+      "本が"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full": "机の上に読みかけの本が置いてある。",
+    "tr": {
+      "zh": "桌上放着一本读了一半的书。",
+      "en": "There's a half-read book on the desk."
+    },
+    "why": {
+      "zh": "线索：「読み」「かけ」「の」能连成「読みかけの」（读了一半的），后面要接名词「本が」。\n怎么排：ます形词干「読み」＋「かけ」＋「の」修饰「本」，「本が」是「置いてある」的主语。顺序：読み → かけ → の → 本が，★ 是「かけ」。\n容易错：漏掉「の」直接连「読みかけ本」。「かけ」修饰名词时要说「かけの」。",
+      "en": "Clue: 「読み」, 「かけ」 and 「の」 make 「読みかけの」 (half-read), which needs a noun after it — 「本が」.\nOrder: The ます-stem 「読み」 ＋ 「かけ」 ＋ 「の」 modifies 「本」, and 「本が」 is the subject of 「置いてある」: 読み → かけ → の → 本が. The ★ is 「かけ」.\nTrap: Dropping the 「の」 (読みかけ本). Before a noun, 「かけ」 needs 「の」: 「かけの」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l42-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson42#5"
+    ],
+    "difficulty": 1,
+    "stem": "この町では、高校を卒業した若い人が都会へ出ていってしまうので、人口は毎年減る（　）。",
+    "options": [
+      "一方だ",
+      "ところだ",
+      "ためだ",
+      "とおりだ"
+    ],
+    "answer": 0,
+    "full": "この町では、高校を卒業した若い人が都会へ出ていってしまうので、人口は毎年減る一方だ。",
+    "tr": {
+      "zh": "在这个镇上，高中毕业的年轻人都去了大城市，所以人口每年都在不断减少。",
+      "en": "In this town the young people leave for the city after high school, so the population just keeps shrinking every year."
+    },
+    "why": {
+      "zh": "线索：空格前是表示变化的动词「減る」，还有「毎年」：变化一直朝一个方向进行。\n规则：「变化动词辞书形＋一方だ」＝越来越……、不断……，多用于不好的变化（「増える」「減る」「悪くなる」）。",
+      "en": "Clue: The blank follows a verb of change, 「減る」, and there is 「毎年」: the change keeps going in one direction.\nRule: Dictionary form of a change verb + 「一方だ」 = \"keeps …ing, more and more\", mostly for unwelcome changes (「増える」, 「減る」, 「悪くなる」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「辞书形＋ところだ」是“正要……”的那一刻，和表示反复的「毎年」不合。",
+        "en": "Dictionary form + 「ところだ」 is \"just about to\", one moment; it clashes with 「毎年」."
+      },
+      {
+        "zh": "「ためだ」用来说明原因（……是因为……），可是原因已经用「ので」说过了，这里要说的是结果。",
+        "en": "「ためだ」 gives a cause (\"it is because …\"), but the cause was already given with 「ので」; what belongs here is the result."
+      },
+      {
+        "zh": "「とおりだ」是“正如……”，前面要有预想或说明的内容，「減るとおりだ」不成句。",
+        "en": "「とおりだ」 means \"just as …\" and needs something predicted or stated before it; 「減るとおりだ」 doesn't work."
+      }
+    ]
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "character": "子",
+  "level": "n5",
+  "lesson": 9,
+  "meanings": {
+    "es": ["niño", "hijo"],
+    "en": ["child", "son"]
+  },
+  "onyomi": ["シ", "ス"],
+  "kunyomi": ["こ"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "子[こ]ども",
+      "meaning": {
+        "es": "niño",
+        "en": "child"
+      }
+    },
+    {
+      "word": "男[おとこ]の 子[こ]",
+      "meaning": {
+        "es": "niño",
+        "en": "child"
+      }
+    },
+    {
+      "word": "椅子[いす]",
+      "meaning": {
+        "es": "silla",
+        "en": "chair"
+      }
+    },
+    {
+      "word": "子[こ]",
+      "meaning": {
+        "es": "niño, niña",
+        "en": "child"
+      }
+    },
+    {
+      "word": "息子[むすこ]",
+      "meaning": {
+        "es": "hijo",
+        "en": "son"
+      }
+    },
+    {
+      "word": "弟子[でし]",
+      "meaning": {
+        "es": "discípulo",
+        "en": "disciple"
+      }
+    },
+    {
+      "word": "女子[じょし]",
+      "meaning": {
+        "es": "niña",
+        "en": "girl"
+      }
+    }
+  ],
+  "similar": ["字", "学"]
+}

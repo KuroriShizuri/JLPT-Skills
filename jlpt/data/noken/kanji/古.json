@@ -1,0 +1,49 @@
+{
+  "character": "古",
+  "level": "n5",
+  "lesson": 8,
+  "meanings": {
+    "es": ["viejo", "antiguo"],
+    "en": ["old", "old, ancient"]
+  },
+  "onyomi": ["コ"],
+  "kunyomi": ["ふる.い"],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "古[ふる]い",
+      "meaning": {
+        "es": "viejo",
+        "en": "old"
+      }
+    },
+    {
+      "word": "中古[ちゅうこ]",
+      "meaning": {
+        "es": "de segunda mano",
+        "en": "second-hand"
+      }
+    },
+    {
+      "word": "古本[ふるほん]",
+      "meaning": {
+        "es": "libro de segunda mano",
+        "en": "second-hand book"
+      }
+    },
+    {
+      "word": "古風[こふう]",
+      "meaning": {
+        "es": "estilo antiguo",
+        "en": "old-fashioned style"
+      }
+    },
+    {
+      "word": "古代[こだい]",
+      "meaning": {
+        "es": "antigüedad",
+        "en": "antiquity"
+      }
+    }
+  ]
+}

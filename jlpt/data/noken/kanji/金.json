@@ -1,0 +1,56 @@
+{
+  "character": "金",
+  "level": "n5",
+  "lesson": 4,
+  "meanings": {
+    "es": ["oro", "dinero", "metal"],
+    "en": ["gold", "money", "metal"]
+  },
+  "onyomi": ["キン", "コン"],
+  "kunyomi": ["かね"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "金曜日[きんようび]",
+      "meaning": {
+        "es": "viernes",
+        "en": "Friday"
+      }
+    },
+    {
+      "word": "お 金[かね]",
+      "meaning": {
+        "es": "dinero",
+        "en": "money"
+      }
+    },
+    {
+      "word": "現金[げんきん]",
+      "meaning": {
+        "es": "efectivo",
+        "en": "cash"
+      }
+    },
+    {
+      "word": "金持[かねも]ち",
+      "meaning": {
+        "es": "rico",
+        "en": "rich"
+      }
+    },
+    {
+      "word": "金属[きんぞく]",
+      "meaning": {
+        "es": "metal",
+        "en": "metal"
+      }
+    },
+    {
+      "word": "純金[じゅんきん]",
+      "meaning": {
+        "es": "oro puro",
+        "en": "pure gold"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "character": "雨",
+  "level": "n5",
+  "lesson": 12,
+  "meanings": {
+    "es": ["lluvia"],
+    "en": ["rain"]
+  },
+  "onyomi": ["ウ"],
+  "kunyomi": ["あめ"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "雨[あめ]",
+      "meaning": {
+        "es": "lluvia",
+        "en": "rain"
+      }
+    },
+    {
+      "word": "大雨[おおあめ]",
+      "meaning": {
+        "es": "lluvia fuerte",
+        "en": "heavy rain"
+      }
+    },
+    {
+      "word": "雨水[あまみず]",
+      "meaning": {
+        "es": "agua de lluvia",
+        "en": "rainwater"
+      }
+    },
+    {
+      "word": "雨雲[あまぐも]",
+      "meaning": {
+        "es": "nube de lluvia",
+        "en": "rain cloud"
+      }
+    },
+    {
+      "word": "雨量[うりょう]",
+      "meaning": {
+        "es": "precipitación",
+        "en": "rainfall"
+      }
+    }
+  ],
+  "similar": ["電"]
+}

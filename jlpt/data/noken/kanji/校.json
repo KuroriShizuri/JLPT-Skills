@@ -1,0 +1,56 @@
+{
+  "character": "校",
+  "level": "n5",
+  "lesson": 5,
+  "meanings": {
+    "es": ["escuela"],
+    "en": ["school"]
+  },
+  "onyomi": ["コウ"],
+  "kunyomi": [],
+  "strokes": 10,
+  "examples": [
+    {
+      "word": "学校[がっこう]",
+      "meaning": {
+        "es": "escuela",
+        "en": "school"
+      }
+    },
+    {
+      "word": "高校[こうこう]",
+      "meaning": {
+        "es": "instituto",
+        "en": "high school"
+      }
+    },
+    {
+      "word": "中学校[ちゅうがっこう]",
+      "meaning": {
+        "es": "escuela secundaria",
+        "en": "secondary school"
+      }
+    },
+    {
+      "word": "校長[こうちょう]",
+      "meaning": {
+        "es": "director de escuela",
+        "en": "head teacher"
+      }
+    },
+    {
+      "word": "登校[とうこう]",
+      "meaning": {
+        "es": "asistencia a la escuela",
+        "en": "school attendance"
+      }
+    },
+    {
+      "word": "校舎[こうしゃ]",
+      "meaning": {
+        "es": "edificio escolar",
+        "en": "school building"
+      }
+    }
+  ]
+}

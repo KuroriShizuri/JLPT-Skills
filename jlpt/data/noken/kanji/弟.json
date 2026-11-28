@@ -1,0 +1,48 @@
+{
+  "character": "弟",
+  "level": "n5",
+  "meanings": {
+    "es": ["hermano menor"],
+    "en": ["younger brother"]
+  },
+  "onyomi": ["テイ", "ダイ"],
+  "kunyomi": ["おとうと"],
+  "strokes": 7,
+  "examples": [
+    {
+      "word": "弟[おとうと]",
+      "meaning": {
+        "es": "hermano menor",
+        "en": "younger brother"
+      }
+    },
+    {
+      "word": "兄弟[きょうだい]",
+      "meaning": {
+        "es": "hermanos",
+        "en": "brothers, siblings"
+      }
+    },
+    {
+      "word": "子弟[してい]",
+      "meaning": {
+        "es": "hijo",
+        "en": "son"
+      }
+    },
+    {
+      "word": "義弟[ぎてい]",
+      "meaning": {
+        "es": "hermanastro menor",
+        "en": "younger stepbrother"
+      }
+    },
+    {
+      "word": "師弟[してい]",
+      "meaning": {
+        "es": "maestro y discípulo",
+        "en": "master and disciple"
+      }
+    }
+  ]
+}

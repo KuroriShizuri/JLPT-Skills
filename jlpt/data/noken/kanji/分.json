@@ -1,0 +1,64 @@
+{
+  "character": "分",
+  "level": "n5",
+  "lesson": 4,
+  "meanings": {
+    "es": ["minuto", "dividir", "entender"],
+    "en": ["minute", "to divide", "to understand"]
+  },
+  "onyomi": ["フン", "ブン"],
+  "kunyomi": ["わ.かる", "わ.ける"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "五分[ごふん]",
+      "meaning": {
+        "es": "cinco minutos",
+        "en": "five minutes"
+      }
+    },
+    {
+      "word": "自分[じぶん]",
+      "meaning": {
+        "es": "uno mismo",
+        "en": "oneself"
+      }
+    },
+    {
+      "word": "半分[はんぶん]",
+      "meaning": {
+        "es": "la mitad",
+        "en": "half"
+      }
+    },
+    {
+      "word": "分[わ]かる",
+      "meaning": {
+        "es": "entender",
+        "en": "to understand"
+      }
+    },
+    {
+      "word": "分[わ]ける",
+      "meaning": {
+        "es": "dividir",
+        "en": "to divide"
+      }
+    },
+    {
+      "word": "二分[にふん]",
+      "meaning": {
+        "es": "dos minutos",
+        "en": "two minutes"
+      }
+    },
+    {
+      "word": "気分[きぶん]",
+      "meaning": {
+        "es": "humor, estado de ánimo",
+        "en": "mood, state of mind"
+      }
+    }
+  ],
+  "similar": ["今"]
+}

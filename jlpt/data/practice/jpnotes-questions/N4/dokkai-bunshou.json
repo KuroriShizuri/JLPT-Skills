@@ -1,0 +1,758 @@
+[
+  {
+    "id": "n4-dk-101",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "リーさんは 「日本の 生活」の さくぶんを 書きました。",
+    "passage": "わたしは 一年前に 日本へ 来ました。来た ときは 日本語が ほとんど 分かりませんでした。駅で 切符の 買い方が 分からなくて 困って いた とき、知らない 女の 人が 親切に 教えて [[1]]。とても うれしかったです。その とき、日本語を もっと 勉強しようと 決めました。\nそれから 毎日 日本語の 勉強を 続けた [[2]]、今では テレビの ニュースも 少し 分かります。アルバイト先の 人とも 日本語で 話せるように なりました。でも、漢字は まだ 苦手です。読む ことは できても、書く ことが 難しいです。先週の 漢字の テストも あまり できませんでした。それで、今は 毎晩 寝る 前に 漢字を 十 書く [[3]]。\n来年から 日本の 会社で 働きたいと 思って います。日本の 会社に [[4]]、もっと 日本語が 上手に ならなければ なりません。",
+    "kj": "私は一年前に日本へ来ました。来たときは日本語がほとんど分かりませんでした。駅で切符の買い方が分からなくて困っていたとき、知らない女の人が親切に教えてくれました。とてもうれしかったです。そのとき、日本語をもっと勉強しようと決めました。\nそれから毎日日本語の勉強を続けたので、今ではテレビのニュースも少し分かります。アルバイト先の人とも日本語で話せるようになりました。でも、漢字はまだ苦手です。読むことはできても、書くことが難しいです。先週の漢字のテストもあまりできませんでした。それで、今は毎晩寝る前に漢字を十書くことにしています。\n来年から日本の会社で働きたいと思っています。日本の会社に入るために、もっと日本語が上手にならなければなりません。",
+    "tr": {
+      "zh": "我一年前来到日本。刚来的时候几乎不懂日语。在车站不知道怎么买票、正发愁的时候，一位不认识的女士热心地教了我。我非常高兴。那时我就下定决心要更努力地学日语。\n从那以后我每天坚持学日语，所以现在连电视新闻也能听懂一点了，和打工地方的人也能用日语交谈了。但是我还是不擅长汉字。虽然能读，可是写起来很难。上周的汉字考试也没考好。所以现在我规定自己每天晚上睡觉前写十个汉字。\n我想从明年开始在日本的公司工作。为了进日本的公司，我必须把日语学得更好。",
+      "en": "I came to Japan a year ago. When I arrived I understood almost no Japanese. When I was stuck at a station, not knowing how to buy a ticket, a woman I didn't know kindly showed me. I was really happy. That was when I decided to study Japanese harder.\nAfter that I kept studying Japanese every day, so now I can even understand a little of the TV news, and I can talk in Japanese with the people at my part-time job. But I'm still bad at kanji. I can read them, but writing them is hard. I didn't do well on last week's kanji test either. So now I make a point of writing ten kanji every night before bed.\nI'd like to work at a Japanese company from next year. To get into a Japanese company, I have to get much better at Japanese."
+    },
+    "questions": [
+      {
+        "options": [
+          "くれました",
+          "もらいました",
+          "あげました",
+          "ほしかったです"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格前是「知らない 女の 人が 親切に 教えて」，做事的人是「女の 人が」，得到帮助的是“我”；后面「とても うれしかったです」说明她真的教了。\n规则：「〜て くれる」＝别人为我（我这一方）做某事，主语是做事的人。",
+          "en": "Clue: Before the blank, 「知らない 女の 人が 親切に 教えて」: the woman (marked by 「が」) does the act and the writer receives it; 「とても うれしかったです」 after it shows she really did teach.\nRule: 「〜て くれる」 = someone does something for me (my side); the subject is the person doing it."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「〜て もらいました」要说「女の 人に 教えて もらいました」，这里用了「が」，主语是那位女士。",
+            "en": "「〜て もらいました」 would need 「女の 人に」; with 「が」 the woman is the subject, so it must be くれる."
+          },
+          {
+            "zh": "「〜て あげました」是我为别人做，可这里是那位女士帮了我。",
+            "en": "「〜て あげました」 is doing something for someone else; here the woman helped the writer."
+          },
+          {
+            "zh": "「教えて ほしかったです」是“（当时）希望她教”，可后面说“很高兴”，说明她真的教了。",
+            "en": "「教えて ほしかったです」 (I wished she had) — the next sentence says he was happy, so she really did help."
+          }
+        ]
+      },
+      {
+        "options": [
+          "ので",
+          "のに",
+          "けれど",
+          "とき"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面「毎日 日本語の 勉強を 続けた」是努力，后面「今では テレビの ニュースも 少し 分かります」是成果，是因果关系。\n规则：「〜ので」接在普通形后面表示原因：「続けたので」＝因为坚持了，所以……。",
+          "en": "Clue: Before the blank, 「毎日 日本語の 勉強を 続けた」 is the effort; after it, 「今では テレビの ニュースも 少し 分かります」 is the result: cause and effect.\nRule: 「〜ので」 after the plain form gives a reason: 「続けたので」 = because I kept at it, so …."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「のに」表示“明明……却”，可坚持学习和能听懂并不矛盾。",
+            "en": "「のに」 (even though) — studying hard and understanding more don't clash."
+          },
+          {
+            "zh": "「けれど」是转折，前后内容是顺着的因果关系，不是相反。",
+            "en": "「けれど」 (but) — the two halves follow from each other, they don't contrast."
+          },
+          {
+            "zh": "「続けた とき」是“坚持的那个时候”，和后面的「今では」时间对不上。",
+            "en": "「続けた とき」 (at the time I kept on) clashes with 「今では」 (now)."
+          }
+        ]
+      },
+      {
+        "options": [
+          "ことに して います",
+          "ことが あります",
+          "ところです",
+          "はずです"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面「漢字の テストも あまり できませんでした。それで」是自己想的办法；空格前有「毎晩」，说的是每天的习惯。\n规则：「辞书形＋ことに して いる」（「書く ことに して いる」）＝自己决定并一直坚持做的事。",
+          "en": "Clue: 「漢字の テストも あまり できませんでした。それで」 leads to a fix the writer chose, and 「毎晩」 before the blank marks a daily habit.\nRule: dictionary form + 「ことに して いる」 (「書く ことに して いる」) = something I decided to do and keep doing."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「ことが あります」是“有时会”，和「毎晩」（每天晚上）矛盾。",
+            "en": "「ことが あります」 means 'sometimes', which clashes with 「毎晩」 (every night)."
+          },
+          {
+            "zh": "「書く ところです」是“正要写”，指眼前的一刻，不能和「毎晩」一起说习惯。",
+            "en": "「書く ところです」 (about to write) is one moment, not an every-night habit."
+          },
+          {
+            "zh": "「はずです」是根据情况推测“应该会”，不能用来说自己决定做的事。",
+            "en": "「はずです」 is an inference ('should be'), not a habit you chose for yourself."
+          }
+        ]
+      },
+      {
+        "options": [
+          "入る ために",
+          "入る ように",
+          "入りながら",
+          "入った のに"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：后面「もっと 日本語が 上手に ならなければ なりません」是为了达到目的要做的事；「入る」是自己想做的事。\n规则：「辞书形＋ために」（「入る ために」）＝为了……，前后主语相同，前面是有意志的动作。",
+          "en": "Clue: After the blank, 「もっと 日本語が 上手に ならなければ なりません」 is what has to be done to reach a goal, and 「入る」 is something he intends to do.\nRule: dictionary form + 「ために」 (「入る ために」) = in order to …; same subject in both halves, with a deliberate action before it."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「ように」表示目的时接非意志的形式（如「入れる ように」），「入る ように」不能表示“为了进公司”。",
+            "en": "Purpose 「ように」 goes with non-volitional forms (「入れる ように」); 「入る ように」 can't mean 'in order to join'."
+          },
+          {
+            "zh": "「入りながら」是“一边进公司一边……”，进公司是一下子的事，而且他还没进。",
+            "en": "「入りながら」 (while joining) — joining isn't ongoing, and he hasn't joined yet."
+          },
+          {
+            "zh": "「入った のに」是“明明进了公司”，可他明年才想去工作，还没进。",
+            "en": "「入った のに」 (even though I joined) — he only hopes to work there from next year."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4-dk-102",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "山田さんは ホームステイに 来る 留学生の ボブさんに メールを 書きました。",
+    "passage": "ボブさん、来週から わたしの 家に 来ますね。家族 みんなで 待って います。わたしの 家は 父と 母と 弟と わたしの 四人家族です。弟は 中学生で、サッカーが 大好きです。\nボブさんの 部屋は 二階です。もう 掃除も 終わって、新しい ふとんも きのう 買って [[1]] から、何も 持って 来なくても 大丈夫です。駅に 着いたら、電話して ください。父が 車で 迎えに 行きます。駅から 家までは 車で 十分ぐらいです。\nそれから、母が 「ボブさんは 何が 好きかな」と 言って いました。好きな 食べ物が [[2]]、教えて ください。母は 料理が 上手で、友だちに よく 「お店の 料理より おいしい」と [[3]]。きっと ボブさんも 気に入ると 思います。週末には 家族 みんなで 近くの 温泉へ 行く 予定です。\nでは、来週 会える [[4]] 楽しみに して います。\n山田 さくら",
+    "kj": "ボブさん、来週から私の家に来ますね。家族みんなで待っています。私の家は父と母と弟と私の四人家族です。弟は中学生で、サッカーが大好きです。\nボブさんの部屋は二階です。もう掃除も終わって、新しい布団も昨日買って用意してありますから、何も持って来なくても大丈夫です。駅に着いたら、電話してください。父が車で迎えに行きます。駅から家までは車で十分ぐらいです。\nそれから、母が「ボブさんは何が好きかな」と言っていました。好きな食べ物があったら、教えてください。母は料理が上手で、友達によく「お店の料理よりおいしい」と言われます。きっとボブさんも気に入ると思います。週末には家族みんなで近くの温泉へ行く予定です。\nでは、来週会えるのを楽しみにしています。\n山田さくら",
+    "tr": {
+      "zh": "鲍勃，你下周就要来我家了吧。全家人都在等你。我家有爸爸、妈妈、弟弟和我四口人。弟弟是初中生，特别喜欢足球。\n你的房间在二楼。已经打扫好了，新被褥昨天也买好准备好了，所以什么都不用带。到了车站请给我打电话，我爸爸会开车去接你。从车站开车到我家大约十分钟。\n还有，妈妈说“不知道鲍勃喜欢吃什么呢”。如果有喜欢吃的东西，请告诉我。妈妈很会做菜，朋友们常说她做的“比饭店的还好吃”。我想你也一定会喜欢的。周末我们打算全家一起去附近的温泉。\n那么，期待下周和你见面。\n山田樱",
+      "en": "Bob, you're coming to stay with us next week, aren't you? The whole family is looking forward to it. There are four of us: my father, my mother, my younger brother and me. My brother is at junior high school and loves football.\nYour room is on the second floor. It's already been cleaned, and a new futon we bought yesterday is ready, so you don't need to bring anything. When you get to the station, please call. My father will come and pick you up by car. It's about ten minutes by car from the station to our house.\nAlso, my mother was wondering, 'What does Bob like?' If there's any food you like, please tell me. My mother is a good cook, and her friends often tell her it's 'better than restaurant food'. I'm sure you'll like it too. At the weekend the whole family is planning to go to a hot spring nearby.\nWell, I'm looking forward to seeing you next week.\n— Sakura Yamada"
+    },
+    "questions": [
+      {
+        "options": [
+          "用意して あります",
+          "用意して おきます",
+          "用意して ほしいです",
+          "用意して いません"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：同一句里有「もう 掃除も 終わって」，被褥是「きのう 買って」，后面说「何も 持って 来なくても 大丈夫です」，讲的是现在已经备好的状态。\n规则：「他动词て形＋ある」（「用意して ある」）＝有人事先做好了，结果一直留到现在。",
+          "en": "Clue: The same sentence has 「もう 掃除も 終わって」 and the futon was 「きのう 買って」; then 「何も 持って 来なくても 大丈夫です」: it describes a state of being ready now.\nRule: transitive て-form + 「ある」 (「用意して ある」) = someone did it in advance and the result is still there."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「用意して おきます」是“（之后）会准备好”，和前面的「もう」（已经）不符。",
+            "en": "「用意して おきます」 (I will get it ready) clashes with 「もう」 (already)."
+          },
+          {
+            "zh": "「用意して ほしいです」是希望别人准备，可是房间是山田家准备的。",
+            "en": "「用意して ほしいです」 asks someone else to prepare it, but the family is doing it."
+          },
+          {
+            "zh": "「用意して いません」是“还没准备”，那就不能说「何も 持って 来なくても 大丈夫です」。",
+            "en": "「用意して いません」 (not ready) wouldn't let her say Bob needn't bring anything."
+          }
+        ]
+      },
+      {
+        "options": [
+          "あったら",
+          "あっても",
+          "あったのに",
+          "ある ために"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：后面是请求「教えて ください」；前面「好きな 食べ物が」有没有还不知道，是假设。\n规则：「た形＋ら」（「あったら」「行ったら」）＝如果……的话，后面可以接请求、建议。",
+          "en": "Clue: After the blank comes a request, 「教えて ください」; whether there is a 「好きな 食べ物が」 is not yet known, so it is a supposition.\nRule: た-form + 「ら」 (「あったら」, 「行ったら」) = if …; a request or suggestion can follow."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「あっても」是“即使有也……”，后面接「教えて ください」意思不通。",
+            "en": "「あっても」 (even if there is) doesn't lead into 'please tell me'."
+          },
+          {
+            "zh": "「あったのに」是“明明有却……”，带有遗憾、不满，不能用来提出请求。",
+            "en": "「あったのに」 (even though there was) expresses regret, not a request."
+          },
+          {
+            "zh": "「ある ために」是“为了有”或“因为有”，不能表示“如果有”。",
+            "en": "「ある ために」 means 'in order to have' or 'because there is', not 'if there is'."
+          }
+        ]
+      },
+      {
+        "options": [
+          "言われます",
+          "言います",
+          "言わせます",
+          "言って あげます"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：主语是「母は」，前面有「友だちに よく」，说的内容是夸奖「お店の 料理より おいしい」，说话的是朋友。\n规则：被动「AはBに 言われる」＝A被B（这样）说；这里是妈妈常被朋友夸。",
+          "en": "Clue: The subject is 「母は」, with 「友だちに よく」 before the blank, and what is said is praise, 「お店の 料理より おいしい」: the friends are the speakers.\nRule: passive 「AはBに 言われる」 = A is told (this) by B; here Mum is often praised by her friends."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「言います」是妈妈自己对朋友说“比饭店好吃”，和“妈妈很会做菜”的意思接不上。",
+            "en": "「言います」 would have the mother saying it herself, which doesn't show she's a good cook."
+          },
+          {
+            "zh": "「言わせます」是“让朋友说”，变成妈妈强迫朋友夸她，不合文意。",
+            "en": "「言わせます」 (makes them say it) would mean she forces her friends to praise her."
+          },
+          {
+            "zh": "「言って あげます」是妈妈为朋友说，说话的人弄反了。",
+            "en": "「言って あげます」 has the mother saying it for her friends — the wrong speaker."
+          }
+        ]
+      },
+      {
+        "options": [
+          "のを",
+          "ことに",
+          "ように",
+          "ために"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：后面是「楽しみに して います」，前面是动词「会える」，要把“能见面”变成名词，作为期待的对象。\n规则：「〜のを 楽しみに して いる」＝期待……；动词普通形加「の」变成名词，再加「を」。",
+          "en": "Clue: After the blank is 「楽しみに して います」, and before it the verb 「会える」: \"being able to meet\" has to become a noun, the thing looked forward to.\nRule: 「〜のを 楽しみに して いる」 = look forward to …; 「の」 turns the plain-form verb into a noun, then 「を」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「楽しみに する」的对象用「を」，「会える ことに」不能接。",
+            "en": "The thing you look forward to takes 「を」; 「会える ことに」 doesn't fit."
+          },
+          {
+            "zh": "「会える ように」是“为了能见面”，后面接「楽しみに して います」意思不通。",
+            "en": "「会える ように」 (so that we can meet) doesn't go with 'looking forward'."
+          },
+          {
+            "zh": "「ために」不接可能形「会える」，而且这里不是目的。",
+            "en": "「ために」 doesn't follow the potential 「会える」, and there's no purpose here."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4-dk-103",
+    "type": "bunshou",
+    "difficulty": 3,
+    "intro": "中村さんは 「子どもの ころの 思い出」の さくぶんを 書きました。",
+    "passage": "わたしは 小学生の とき、ピアノを 習って いました。母は 毎日 わたしに 一時間 ピアノを 練習 [[1]]。友だちが 外で 遊んで いるのに、わたしは 家で 練習しなければ ならなかったので、とても いやでした。\n中学生に なって、ピアノは やめて しまいました。[[2]]、高校の 文化祭で クラスの 友だちに 「ピアノを ひいて」と 頼まれました。久しぶりに ひいたら、みんなが 大きな 拍手を して くれました。その とき、子どもの ころ 母に [[3]] よかったと 思いました。\n今、わたしは 子どもたちに ピアノを 教える 仕事を して います。練習を いやがる 子どもを 見ると、あの ころの 母の 気持ちが 少し 分かる [[4]]。",
+    "kj": "私は小学生のとき、ピアノを習っていました。母は毎日私に一時間ピアノを練習させました。友達が外で遊んでいるのに、私は家で練習しなければならなかったので、とても嫌でした。\n中学生になって、ピアノはやめてしまいました。ところが、高校の文化祭でクラスの友達に「ピアノを弾いて」と頼まれました。久しぶりに弾いたら、みんなが大きな拍手をしてくれました。そのとき、子どものころ母に練習させられてよかったと思いました。\n今、私は子どもたちにピアノを教える仕事をしています。練習を嫌がる子どもを見ると、あのころの母の気持ちが少し分かるようになりました。",
+    "tr": {
+      "zh": "我上小学的时候学过钢琴。妈妈每天让我练一个小时钢琴。朋友们在外面玩，我却必须在家练琴，所以非常讨厌。\n上了中学，我就把钢琴放弃了。然而在高中的文化节上，班里的同学请我“弹一下钢琴”。我好久没弹了，弹完大家都热烈地给我鼓掌。那时我想：小时候被妈妈逼着练琴，真是太好了。\n现在我的工作是教孩子们弹钢琴。看到不愿意练琴的孩子，我渐渐能理解一点当年妈妈的心情了。",
+      "en": "When I was in primary school I took piano lessons. My mother made me practise for an hour every day. My friends were playing outside, but I had to practise at home, so I hated it.\nWhen I started junior high, I gave up the piano. But at my high school's culture festival, my classmates asked me to play. I hadn't played for a long time, but when I did, everyone gave me a big round of applause. At that moment I thought I was glad my mother had made me practise as a child.\nNow my job is teaching piano to children. When I see a child who hates practising, I've come to understand a little of how my mother felt back then."
+    },
+    "questions": [
+      {
+        "options": [
+          "させました",
+          "させられました",
+          "しました",
+          "されました"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：主语是「母は」，「わたしに」是被要求的人；后文说「わたしは 家で 練習しなければ ならなかった」，练琴的是“我”。\n规则：使役「AはBに〜させる」＝A让、叫B做；「練習する」→「練習させる」。",
+          "en": "Clue: The subject is 「母は」, and 「わたしに」 marks the one made to act; later, 「わたしは 家で 練習しなければ ならなかった」 shows the writer did the practising.\nRule: causative 「AはBに〜させる」 = A makes / has B do it; 「練習する」 → 「練習させる」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「させられました」是使役被动，主语应是被迫的人（「わたしは 母に」），这里主语是「母は」。",
+            "en": "「させられました」 (was made to) needs the one forced as subject (「わたしは 母に」); here the subject is 「母は」."
+          },
+          {
+            "zh": "「しました」是妈妈自己练习，可句中有「わたしに」，而且后文说是“我”在家练琴。",
+            "en": "「しました」 would mean the mother practised herself; 「わたしに」 and the next sentence show it was the writer."
+          },
+          {
+            "zh": "「されました」是被动，意思变成“妈妈被练习”，说不通。",
+            "en": "「されました」 is passive — 'the mother was practised' makes no sense."
+          }
+        ]
+      },
+      {
+        "options": [
+          "ところが",
+          "だから",
+          "それに",
+          "つまり"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面「ピアノは やめて しまいました」（已经放弃了），后面却是被同学请去弹琴（「頼まれました」），出乎意料。\n规则：「ところが」放在句首，表示后面的事和前面的情况、预想相反，带“没想到”的语气，用于叙述已经发生的事。",
+          "en": "Clue: Before the blank, 「ピアノは やめて しまいました」 (she had given it up); after it she is asked to play (「頼まれました」), which she didn't expect.\nRule: 「ところが」 at the start of a sentence says what follows runs against the situation or expectation before it, with a sense of \"unexpectedly\"; it narrates past events."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「だから」是“所以”，放弃钢琴不是被请去弹的原因。",
+            "en": "「だから」 (so) — giving up the piano isn't why she was asked to play."
+          },
+          {
+            "zh": "「それに」是“而且”，用来追加同类内容，前后并不是同一方向。",
+            "en": "「それに」 (what's more) adds a similar point; these two go opposite ways."
+          },
+          {
+            "zh": "「つまり」是“也就是说”，后文并不是对前文的换一种说法。",
+            "en": "「つまり」 (in other words) — the next sentence doesn't restate the previous one."
+          }
+        ]
+      },
+      {
+        "options": [
+          "練習させられて",
+          "練習させて",
+          "練習して もらわなくて",
+          "練習されて"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格前是「子どもの ころ 母に」，说的是小时候妈妈逼“我”练琴；后面「よかったと 思いました」，被逼的是“我”。\n规则：使役被动「させられる」（「練習させられる」）＝被（某人）逼着做；「Bに」是逼的人。",
+          "en": "Clue: Before the blank, 「子どもの ころ 母に」: as a child, Mum made the writer practise; 「よかったと 思いました」 follows, and the one made to practise is the writer.\nRule: causative-passive 「させられる」 (「練習させられる」) = be made to do something; 「Bに」 is the person who makes you."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「母に 練習させて」是“我让妈妈练琴”，人物关系反了。",
+            "en": "「母に 練習させて」 would be the writer making her mother practise."
+          },
+          {
+            "zh": "「練習して もらわなくて よかった」是“幸好没请妈妈练”，和大家鼓掌、庆幸学过琴的意思相反。",
+            "en": "「練習して もらわなくて よかった」 ('glad she didn't practise for me') is the opposite of what the applause made her feel."
+          },
+          {
+            "zh": "「練習されて」是普通被动，“被妈妈练习”说不通，被迫做某事要用使役被动。",
+            "en": "「練習されて」 is a plain passive and makes no sense; being made to do something is causative-passive."
+          }
+        ]
+      },
+      {
+        "options": [
+          "ように なりました",
+          "ことに なりました",
+          "ことが できます",
+          "ように 言いました"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面「今、わたしは 子どもたちに ピアノを 教える 仕事を して います」，从当年讨厌练琴到现在能理解妈妈，是心情的变化；空格前是「少し 分かる」。\n规则：「辞书形＋ように なる」（「分かる ように なる」）＝从不能、不会变成能、会，表示状态的变化。",
+          "en": "Clue: 「今、わたしは 子どもたちに ピアノを 教える 仕事を して います」: from hating practice back then to understanding Mum now is a change of feeling; before the blank is 「少し 分かる」.\nRule: dictionary form + 「ように なる」 (「分かる ように なる」) = come to be able to / come to …, a change of state."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「ことに なりました」是“（被）决定了……”，“理解心情”不是被决定的事。",
+            "en": "「ことに なりました」 is 'it has been decided that', which doesn't suit understanding someone's feelings."
+          },
+          {
+            "zh": "「分かる」本身已有“能”的意思，不说「分かる ことが できます」，而且这里讲的是变化。",
+            "en": "「分かる」 already means 'can understand', so 「分かる ことが できます」 isn't used — and the point is a change."
+          },
+          {
+            "zh": "「ように 言いました」是“叫别人……”，可是理解妈妈心情的是作者自己。",
+            "en": "「ように 言いました」 (told someone to) — it's the writer herself who understands."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4-dk-104",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "ホアさんは 「週末の 旅行」の さくぶんを 書きました。",
+    "passage": "今週の 土曜日、友だちと 富士山の 近くの 湖へ 行く 予定です。東京から バスで 二時間半ぐらい かかります。ニュースに よると、土曜日は 天気が [[1]]。友だちの 話では、湖の 近くに おいしい そば屋が ある そうです。わたしは そばが 大好きなので、ぜひ 行って みたいです。\nでも、心配な ことも あります。わたしは バスに 乗ると、すぐ 気分が 悪く なるのです。子どもの ころから ずっと そうで、去年 京都へ 行った ときも、とても 大変でした。友だちに 話したら、「乗る 前に 薬を [[2]] 大丈夫だよ」と 言われました。それで、きのう 薬局で 薬を 買って [[3]]。\n湖では ボートにも 乗る つもりです。湖の 写真を たくさん 撮って、帰ったら クラスの みんなに [[4]] と 思って います。",
+    "kj": "今週の土曜日、友達と富士山の近くの湖へ行く予定です。東京からバスで二時間半ぐらいかかります。ニュースによると、土曜日は天気がいいそうです。友達の話では、湖の近くにおいしいそば屋があるそうです。私はそばが大好きなので、ぜひ行ってみたいです。\nでも、心配なこともあります。私はバスに乗ると、すぐ気分が悪くなるのです。子どものころからずっとそうで、去年京都へ行ったときも、とても大変でした。友達に話したら、「乗る前に薬を飲めば大丈夫だよ」と言われました。それで、昨日薬局で薬を買っておきました。\n湖ではボートにも乗るつもりです。湖の写真をたくさん撮って、帰ったらクラスのみんなに見せてあげようと思っています。",
+    "tr": {
+      "zh": "这个星期六，我打算和朋友去富士山附近的湖。从东京坐巴士大约要两个半小时。据新闻说，星期六天气好。听朋友说，湖附近有一家好吃的荞麦面店。我非常喜欢荞麦面，很想去尝尝。\n不过也有担心的事：我一坐巴士就马上不舒服。从小就一直这样，去年去京都的时候也非常难受。跟朋友说了以后，朋友说：“上车前吃了药就没事了。”所以昨天我在药店先把药买好了。\n在湖上我还打算坐小船。我想拍很多湖的照片，回来以后给班上的同学们看。",
+      "en": "This Saturday I'm going to a lake near Mt Fuji with a friend. It takes about two and a half hours by bus from Tokyo. According to the news, the weather on Saturday will be good. My friend says there's a good soba restaurant near the lake. I love soba, so I really want to try it.\nBut there's one thing I'm worried about: as soon as I get on a bus, I start to feel sick. It's been like that since I was a child, and when I went to Kyoto last year it was awful. When I told my friend, she said, 'If you take some medicine before you get on, you'll be fine.' So yesterday I bought some medicine at the pharmacy in advance.\nI'm also planning to take a boat out on the lake. I'm going to take lots of photos of the lake and show them to everyone in my class when I get back."
+    },
+    "questions": [
+      {
+        "options": [
+          "いい そうです",
+          "よさそうです",
+          "よかった そうです",
+          "いい ことに します"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：句首「ニュースに よると」表示消息来源，是从新闻听来的；而且星期六还没到。\n规则：传闻「普通形＋そうです」（「いい そうです」「雨だ そうです」）＝听说……，常和「〜に よると」一起用。",
+          "en": "Clue: 「ニュースに よると」 at the start names a source: it is something heard from the news, and Saturday hasn't come yet.\nRule: hearsay, plain form + 「そうです」 (「いい そうです」, 「雨だ そうです」) = I hear that …; it often pairs with 「〜に よると」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「よさそうです」是自己看了以后的样态判断“看起来好”，不和「〜に よると」搭配。",
+            "en": "「よさそうです」 is your own impression from looking ('looks good'); it doesn't go with 「〜に よると」."
+          },
+          {
+            "zh": "「よかった そうです」是过去，可星期六还没到。",
+            "en": "「よかった そうです」 is past, but Saturday hasn't come yet."
+          },
+          {
+            "zh": "「ことに します」是自己决定做某事，天气不能由人决定。",
+            "en": "「ことに します」 is deciding to do something; nobody decides the weather."
+          }
+        ]
+      },
+      {
+        "options": [
+          "飲めば",
+          "飲んでも",
+          "飲むのに",
+          "飲みながら"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格后是「大丈夫だよ」，前面「乗る 前に 薬を」是解决晕车的办法。\n规则：「〜ば」（「飲めば」「行けば」）＝只要……就……，前面是条件，后面是结果。",
+          "en": "Clue: After the blank is 「大丈夫だよ」, and before it 「乗る 前に 薬を」 is the fix for travel sickness.\nRule: 「〜ば」 (「飲めば」, 「行けば」) = if you just …, then …; condition first, result after."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「飲んでも 大丈夫」是“吃（药）也没关系”，意思变成允许，不是解决晕车的办法。",
+            "en": "「飲んでも 大丈夫」 means 'it's OK to take it' — permission, not a fix for her carsickness."
+          },
+          {
+            "zh": "「飲むのに」是“明明吃了却……”，和「大丈夫だよ」接不上。",
+            "en": "「飲むのに」 (even though you take it) doesn't lead into 'you'll be fine'."
+          },
+          {
+            "zh": "「飲みながら」是“一边吃药一边……”，而且句中说的是上车「前に」。",
+            "en": "「飲みながら」 (while taking it) — and the advice is to take it 「前に」, before getting on."
+          }
+        ]
+      },
+      {
+        "options": [
+          "おきました",
+          "ありました",
+          "いました",
+          "しまいました"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面「それで、きのう 薬局で 薬を 買って」，是为了星期六的旅行，提前一天先把药买好。\n规则：「〜て おく」＝为了以后的需要事先做好；过去形「買って おきました」。",
+          "en": "Clue: 「それで、きのう 薬局で 薬を 買って」: for Saturday's trip, she bought the medicine a day ahead.\nRule: 「〜て おく」 = do something in advance for later; past: 「買って おきました」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「〜て あります」描写现在留着的状态（「薬が 買って あります」），不用来叙述自己“昨天”做的准备动作。",
+            "en": "「〜て あります」 describes a state that is there now (「薬が 買って あります」), not an action she did yesterday."
+          },
+          {
+            "zh": "「買って いました」是“（那时）正在买”，和「きのう」做完的一次性动作不符。",
+            "en": "「買って いました」 (was buying) doesn't fit a single purchase made yesterday."
+          },
+          {
+            "zh": "「買って しまいました」带有“不小心、遗憾”的语气，可她是为旅行特意准备的。",
+            "en": "「買って しまいました」 suggests regret or an accident; she bought it on purpose for the trip."
+          }
+        ]
+      },
+      {
+        "options": [
+          "見せて あげよう",
+          "見せて もらおう",
+          "見せられよう",
+          "見て くれよう"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面「湖の 写真を たくさん 撮って」，照片是自己拍的；「クラスの みんなに」是给的对象；后面「と 思って います」说自己的打算。\n规则：「〜て あげる」＝我为别人做；意志形「〜て あげよう」加「と 思う」＝打算为别人做。",
+          "en": "Clue: 「湖の 写真を たくさん 撮って」: the photos are hers; 「クラスの みんなに」 are the receivers; 「と 思って います」 after it states her plan.\nRule: 「〜て あげる」 = I do something for others; volitional 「〜て あげよう」 + 「と 思う」 = I plan to do it for them."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「見せて もらおう」是“请同学给我看”，可照片是她自己拍的。",
+            "en": "「見せて もらおう」 would be getting the classmates to show her — but they're her photos."
+          },
+          {
+            "zh": "「見せられる」是被动或可能形，没有「見せられよう」这种意志形用法。",
+            "en": "「見せられよう」 isn't a usable volitional form of the passive/potential."
+          },
+          {
+            "zh": "「くれる」是别人为我做，不能用意志形「くれよう」说自己的打算。",
+            "en": "「くれる」 is others doing something for me; 「くれよう」 can't express her own plan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4-dk-105",
+    "type": "bunshou",
+    "difficulty": 3,
+    "intro": "マイクさんは ホームステイで お世話に なった 家族に 手紙を 書きました。",
+    "passage": "田中さんの ご家族の みなさま\n寒く なりましたが、みなさん お元気ですか。\n先月は 一週間 本当に ありがとう ございました。お母さんが 毎日 作って [[1]] 料理は、どれも とても おいしかったです。特に、てんぷらの 味は 今でも 忘れられません。お父さんと 一緒に 行った 浅草の お祭りも、とても 楽しかったです。\n国へ 帰ってから、日本料理の 本を 買って、てんぷらを 作って みました。[[2]]、なかなか お母さんのように 上手に できません。油の 温度が 難しくて、いつも 失敗して しまいます。今度 日本へ 行ったら、作り方を 教えて [[3]]。\n来年の 春、大学の 友だちと また 日本へ 行く ことに なりました。東京に 着いたら、すぐ 連絡します。みなさんに また [[4]] のを 楽しみに して います。\nマイク",
+    "kj": "田中さんのご家族の皆様\n寒くなりましたが、皆さんお元気ですか。\n先月は一週間本当にありがとうございました。お母さんが毎日作ってくださった料理は、どれもとてもおいしかったです。特に、天ぷらの味は今でも忘れられません。お父さんと一緒に行った浅草のお祭りも、とても楽しかったです。\n国へ帰ってから、日本料理の本を買って、天ぷらを作ってみました。でも、なかなかお母さんのように上手にできません。油の温度が難しくて、いつも失敗してしまいます。今度日本へ行ったら、作り方を教えていただけませんか。\n来年の春、大学の友達とまた日本へ行くことになりました。東京に着いたら、すぐ連絡します。皆さんにまたお会いできるのを楽しみにしています。\nマイク",
+    "tr": {
+      "zh": "田中家的各位：\n天气变冷了，大家都好吗？\n上个月这一个星期真的非常感谢。妈妈每天给我做的饭菜，每一道都很好吃。特别是天妇罗的味道，我到现在都忘不了。和爸爸一起去的浅草庙会也非常开心。\n回国以后，我买了日本料理的书，试着做了天妇罗。但是，怎么也做不到像妈妈那么好。油温很难掌握，总是失败。下次去日本的时候，能请您教我做法吗？\n明年春天，我要和大学的朋友再去日本。到了东京我会马上联系。期待再次见到大家。\n迈克",
+      "en": "Dear Tanaka family,\nit has turned cold — I hope you are all well.\nThank you so much for the week last month. Every dish your mother made for me each day was delicious. I especially can't forget the taste of the tempura. The festival in Asakusa that I went to with your father was great fun too.\nAfter I got home I bought a Japanese cookbook and tried making tempura. But I just can't make it as well as your mother. Getting the oil temperature right is hard, and it always goes wrong. Next time I'm in Japan, could you teach me how to make it?\nNext spring I'll be going to Japan again with friends from university. I'll get in touch as soon as I arrive in Tokyo. I'm looking forward to seeing you all again.\n— Mike"
+    },
+    "questions": [
+      {
+        "options": [
+          "くださった",
+          "いただいた",
+          "さしあげた",
+          "もらった"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格前「お母さんが 毎日 作って」，做菜的是对方的妈妈，得到好处的是“我”；而且是写给恩人一家的感谢信。\n规则：「〜て くださる」是「〜て くれる」的尊敬说法，主语是为我做事的人（用「が」）。",
+          "en": "Clue: Before the blank, 「お母さんが 毎日 作って」: the host mother cooked and the writer benefited, in a thank-you letter to his hosts.\nRule: 「〜て くださる」 is the respectful form of 「〜て くれる」; the subject is the person doing it for me (marked by 「が」)."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「いただく」要说「お母さんに 作って いただいた」，这里用了「が」。",
+            "en": "「いただいた」 would need 「お母さんに」; with 「が」 the mother is the giver."
+          },
+          {
+            "zh": "「さしあげた」是我为对方做，可做菜的是妈妈，方向反了。",
+            "en": "「さしあげた」 is the writer doing something for her — the wrong direction."
+          },
+          {
+            "zh": "「もらった」同样要用「お母さんに」，而且对恩人的妈妈也不够礼貌。",
+            "en": "「もらった」 also needs 「お母さんに」, and it's too plain for a thank-you letter."
+          }
+        ]
+      },
+      {
+        "options": [
+          "でも",
+          "それで",
+          "だから",
+          "それに"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面「てんぷらを 作って みました」，后面「なかなか お母さんのように 上手に できません」，试着做了却做不好，前后相反。\n规则：「でも」放在句首，表示转折“可是”，后面的结果和前面的期待不一样。",
+          "en": "Clue: Before the blank, 「てんぷらを 作って みました」; after it, 「なかなか お母さんのように 上手に できません」: he tried but it didn't turn out well, opposite directions.\nRule: 「でも」 at the start of a sentence = but; the result differs from what came before."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「それで」表示“因此”，试着做了并不是做不好的原因。",
+            "en": "「それで」 (and so) — trying to make it isn't the cause of failing."
+          },
+          {
+            "zh": "「だから」是“所以”，前后没有因果关系。",
+            "en": "「だから」 (so) — there's no cause and effect here."
+          },
+          {
+            "zh": "「それに」是追加“而且”，前后意思是转折而不是累加。",
+            "en": "「それに」 (what's more) adds a point; here the second sentence goes against the first."
+          }
+        ]
+      },
+      {
+        "options": [
+          "いただけませんか",
+          "さしあげませんか",
+          "いただきましたか",
+          "くださいましたか"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面「今度 日本へ 行ったら」是将来的事，「作り方を 教えて」是请妈妈为自己做。\n规则：「〜て いただけませんか」＝能请您……吗，是很礼貌的请求。",
+          "en": "Clue: 「今度 日本へ 行ったら」 points to the future, and 「作り方を 教えて」 is asking the mother to do something for him.\nRule: 「〜て いただけませんか」 = could you please …, a very polite request."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「教えて さしあげませんか」是“我来教您吧”，可要学做法的是迈克。",
+            "en": "「教えて さしあげませんか」 offers to teach her — but Mike is the one who wants to learn."
+          },
+          {
+            "zh": "「いただきましたか」是过去的疑问，可这是「今度 日本へ 行ったら」以后的事。",
+            "en": "「いただきましたか」 is a past question, but this is about his next visit."
+          },
+          {
+            "zh": "「くださいましたか」也是问过去的事，不能用来请求将来的事。",
+            "en": "「くださいましたか」 asks about the past too; it can't make a request for later."
+          }
+        ]
+      },
+      {
+        "options": [
+          "お会いできる",
+          "お会いに なる",
+          "会われる",
+          "お会いさせる"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：后面「のを 楽しみに して います」，见大家的是迈克自己，对象是恩人一家。\n规则：谦让语「お会いする」用于自己的动作，可能形「お会いできる」＝能见到您们。",
+          "en": "Clue: After the blank, 「のを 楽しみに して います」: Mike himself is the one meeting, and the people he meets are his hosts.\nRule: humble 「お会いする」 is for your own action; its potential 「お会いできる」 = be able to see you."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「お会いに なる」是尊敬语，用于对方的动作，不能用在自己身上。",
+            "en": "「お会いに なる」 is honorific, for the other person's actions, not your own."
+          },
+          {
+            "zh": "「会われる」是尊敬语或被动，都不能表示“我能见到大家”。",
+            "en": "「会われる」 is honorific or passive; neither means 'I can see you'."
+          },
+          {
+            "zh": "「お会いさせる」是把谦让语和使役硬凑在一起，不是正确的敬语，也没有“能见到”的意思。",
+            "en": "「お会いさせる」 jams humble keigo and the causative together; it isn't real keigo and doesn't mean 'be able to see'."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4-dk-106",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "学校の 新聞に 次の 文章が 出て いました。",
+    "passage": "みなさんは 学校の 近くの 「さくら公園」を 知って いますか。この 公園は 五十年前に [[1]]、町で いちばん 古い 公園です。公園には 桜の 木が 二百本ぐらい あります。春に なると、たくさんの 人が 花見に 来ます。\nでも、去年は 公園の ごみが とても 多く なって、問題に なりました。花見の 後には、お弁当の 箱や 空き缶が あちこちに 落ちて いました。[[2]]、今年から 公園に ごみ箱を 置かない ことに なりました。ごみは 自分で 家に 持って 帰らなければ なりません。\nこの 話を 聞いた とき、わたしは 「不便だな」と 思いました。でも、ごみ箱が なくなってから、公園は 前より ずっと きれいに [[3]]。今では 花見の 後も、ごみが ほとんど 落ちて いません。\nみなさんも 公園へ 行く ときは、ごみ袋を 一つ [[4]] 行きましょう。",
+    "kj": "皆さんは学校の近くの「さくら公園」を知っていますか。この公園は五十年前に作られた、町で一番古い公園です。公園には桜の木が二百本ぐらいあります。春になると、たくさんの人が花見に来ます。\nでも、去年は公園のごみがとても多くなって、問題になりました。花見の後には、お弁当の箱や空き缶があちこちに落ちていました。それで、今年から公園にごみ箱を置かないことになりました。ごみは自分で家に持って帰らなければなりません。\nこの話を聞いたとき、私は「不便だな」と思いました。でも、ごみ箱がなくなってから、公園は前よりずっときれいになりました。今では花見の後も、ごみがほとんど落ちていません。\n皆さんも公園へ行くときは、ごみ袋を一つ持って行きましょう。",
+    "tr": {
+      "zh": "大家知道学校附近的“樱花公园”吗？这座公园是五十年前建的，是镇上最古老的公园。公园里有两百棵左右的樱花树。一到春天，就有很多人来赏花。\n但是去年公园的垃圾变得非常多，成了问题。赏花过后，便当盒和空罐子扔得到处都是。因此，从今年起公园里不再放垃圾箱了。垃圾必须自己带回家。\n听到这件事的时候，我觉得“真不方便啊”。可是垃圾箱撤掉以后，公园变得比以前干净多了。现在就算赏花过后，地上也几乎没有垃圾。\n大家去公园的时候，也带一个垃圾袋去吧。",
+      "en": "Do you know Sakura Park near our school? It was built fifty years ago and is the oldest park in town. There are about two hundred cherry trees in the park. Every spring lots of people come to see the blossoms.\nBut last year the rubbish in the park grew so much that it became a problem. After the blossom-viewing, lunch boxes and empty cans were lying all over the place. So from this year, there are no bins in the park; you have to take your rubbish home yourself.\nWhen I heard this, I thought, 'That's inconvenient.' But since the bins were removed, the park has become much cleaner than before. Now there is hardly any rubbish on the ground, even after the blossom-viewing.\nWhen you go to the park, take a rubbish bag with you too."
+    },
+    "questions": [
+      {
+        "options": [
+          "作られた",
+          "作った",
+          "作らせた",
+          "作って いる"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：主语是「この 公園は」，公园是被人建的；有「五十年前に」，后面又说「町で いちばん 古い 公園です」。\n规则：被动「Aは〜られる」（「作られる」）＝A被（人）做；不必说出是谁做的时候常用。",
+          "en": "Clue: The subject is 「この 公園は」, and a park is something built; there is 「五十年前に」, and then 「町で いちばん 古い 公園です」.\nRule: passive 「Aは〜られる」 (「作られる」) = A is made / built; common when who did it doesn't matter."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「作った」是主动，变成“公园建了（东西）”，主语不对。",
+            "en": "「作った」 is active — the park can't be the one who built something."
+          },
+          {
+            "zh": "「作らせた」是使役“让人建”，公园不能让别人做事。",
+            "en": "「作らせた」 (had someone build) — a park can't make anyone do anything."
+          },
+          {
+            "zh": "「作って いる」是“正在建”，和「五十年前に」「いちばん 古い」矛盾。",
+            "en": "「作って いる」 (is building) clashes with 「五十年前に」 and 'oldest'."
+          }
+        ]
+      },
+      {
+        "options": [
+          "それで",
+          "ところが",
+          "それとも",
+          "たとえば"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面「ごみが とても 多く なって、問題に なりました」是原因，后面「ごみ箱を 置かない ことに なりました」是对策。\n规则：「それで」放在句首＝因此、于是，前面的事引出后面的结果。",
+          "en": "Clue: Before the blank, 「ごみが とても 多く なって、問題に なりました」 is the cause; after it, 「ごみ箱を 置かない ことに なりました」 is the response.\nRule: 「それで」 at the start of a sentence = so, and therefore; what came before leads to what follows."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「それとも」是“还是”，用于二选一的疑问句，这里并没有在问哪一个。",
+            "en": "「それとも」 (or) is for choosing between two options in a question; nothing is being asked here."
+          },
+          {
+            "zh": "「それとも」是“还是”，用于二选一的疑问句。",
+            "en": "「それとも」 (or) is for choosing between two options in a question."
+          },
+          {
+            "zh": "「たとえば」是“比如”，后面并不是举例。",
+            "en": "「たとえば」 (for example) — what follows isn't an example."
+          }
+        ]
+      },
+      {
+        "options": [
+          "なりました",
+          "しました",
+          "なりそうです",
+          "して おきました"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：主语是「公園は」，「ごみ箱が なくなってから」说的是已经发生的变化；空格前是「きれいに」。\n规则：「な形容词＋に なる」（「きれいに なる」）＝变得……，表示自然的变化；「〜に する」是有人有意去改变。",
+          "en": "Clue: The subject is 「公園は」, and 「ごみ箱が なくなってから」 describes a change that has happened; before the blank is 「きれいに」.\nRule: な-adjective + 「に なる」 (「きれいに なる」) = become …, a change that happens; 「〜に する」 means someone deliberately makes it so."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「きれいに しました」是有人去打扫，公园自己不能“把……弄干净”。",
+            "en": "「きれいに しました」 means someone cleaned it; the park can't do that."
+          },
+          {
+            "zh": "「なりそうです」是“好像要变干净”，可「なくなってから」说的是已经发生的变化。",
+            "en": "「なりそうです」 (looks like it will) — 「なくなってから」 shows the change has already happened."
+          },
+          {
+            "zh": "「して おきました」是有人事先准备，主语是公园，说不通。",
+            "en": "「して おきました」 is someone preparing in advance; the park is the subject."
+          }
+        ]
+      },
+      {
+        "options": [
+          "持って",
+          "持たせて",
+          "持たれて",
+          "持つと"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：后面是「行きましょう」，前面「ごみ袋を 一つ」；前文说垃圾要「自分で 家に 持って 帰らなければ なりません」。\n规则：「〜て 行く」（「持って 行く」）＝带着……去；「〜ましょう」是劝大家一起做。",
+          "en": "Clue: After the blank is 「行きましょう」, before it 「ごみ袋を 一つ」; earlier the text says rubbish must be 「自分で 家に 持って 帰らなければ なりません」.\nRule: 「〜て 行く」 (「持って 行く」) = take … along; 「〜ましょう」 invites everyone to do it."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「持たせて 行く」是“让别人拿着去”，可前文说垃圾要自己带回家。",
+            "en": "「持たせて 行く」 is having someone else carry it; the text says you take your own rubbish home."
+          },
+          {
+            "zh": "「持たれて」是被动，“被拿着”说不通。",
+            "en": "「持たれて」 is passive — 'being held' makes no sense here."
+          },
+          {
+            "zh": "「持つと 行きましょう」不成立，「と」后面不能接劝诱「〜ましょう」。",
+            "en": "「持つと 行きましょう」 doesn't work; conditional 「と」 can't be followed by 「〜ましょう」."
+          }
+        ]
+      }
+    ]
+  }
+]

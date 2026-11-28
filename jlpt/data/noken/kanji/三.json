@@ -1,0 +1,57 @@
+{
+  "character": "三",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["tres"],
+    "en": ["three"]
+  },
+  "onyomi": ["サン"],
+  "kunyomi": ["み.つ", "みっ.つ"],
+  "strokes": 3,
+  "examples": [
+    {
+      "word": "三[さん]",
+      "meaning": {
+        "es": "tres",
+        "en": "three"
+      }
+    },
+    {
+      "word": "三[みっ]つ",
+      "meaning": {
+        "es": "tres cosas",
+        "en": "three things"
+      }
+    },
+    {
+      "word": "三人[さんにん]",
+      "meaning": {
+        "es": "tres personas",
+        "en": "three people"
+      }
+    },
+    {
+      "word": "三月[さんがつ]",
+      "meaning": {
+        "es": "marzo",
+        "en": "March"
+      }
+    },
+    {
+      "word": "三脚[さんきゃく]",
+      "meaning": {
+        "es": "trípode",
+        "en": "tripod"
+      }
+    },
+    {
+      "word": "三日[みっか]",
+      "meaning": {
+        "es": "día 3",
+        "en": "3rd day"
+      }
+    }
+  ],
+  "similar": ["二"]
+}

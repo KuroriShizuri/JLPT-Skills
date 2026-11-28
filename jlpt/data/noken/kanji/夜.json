@@ -1,0 +1,48 @@
+{
+  "character": "夜",
+  "level": "n5",
+  "meanings": {
+    "es": ["noche"],
+    "en": ["night"]
+  },
+  "onyomi": ["ヤ"],
+  "kunyomi": ["よる", "よ"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "夜[よる]",
+      "meaning": {
+        "es": "noche",
+        "en": "night"
+      }
+    },
+    {
+      "word": "夜中[よなか]",
+      "meaning": {
+        "es": "medianoche",
+        "en": "midnight"
+      }
+    },
+    {
+      "word": "夜空[よぞら]",
+      "meaning": {
+        "es": "cielo nocturno",
+        "en": "night sky"
+      }
+    },
+    {
+      "word": "夜間[やかん]",
+      "meaning": {
+        "es": "durante la noche",
+        "en": "during the night"
+      }
+    },
+    {
+      "word": "徹夜[てつや]",
+      "meaning": {
+        "es": "pasar la noche en vela",
+        "en": "to stay up all night"
+      }
+    }
+  ]
+}

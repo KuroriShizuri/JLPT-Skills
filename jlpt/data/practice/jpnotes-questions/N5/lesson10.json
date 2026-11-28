@@ -1,0 +1,251 @@
+[
+  {
+    "id": "n5-l10-001",
+    "type": "bunpou",
+    "refs": ["lesson10#1"],
+    "difficulty": 2,
+    "stem": "この ことばの いみが（　）、先生に 聞いて ください。",
+    "options": ["分からなかったら", "分からないと", "分からなかったと", "分からなくて"],
+    "answer": 0,
+    "full": "この ことばの いみが 分からなかったら、先生に 聞いて ください。",
+    "kj": "この言葉の意味が分からなかったら、先生に聞いてください。",
+    "tr": {
+      "zh": "如果不懂这个词的意思，请问老师。",
+      "en": "If you don't know what this word means, please ask the teacher."
+    },
+    "why": {
+      "zh": "线索：后半是请求「先生に 聞いて ください」，前半是“要是不懂”的假设。\n规则：「たら」后面可以接请求。否定形加「たら」：把「ない」换成「なかったら」，「分からない」→「分からなかったら」。",
+      "en": "Clue: The second half is a request, 「先生に 聞いて ください」, and the first is \"if you don't understand\".\nRule: 「たら」 can be followed by a request. For a negative, ない becomes なかったら: 「分からない」 → 「分からなかったら」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「と」后面不能接「〜てください」这样的请求。",
+        "en": "「と」 can't be followed by a request like 「〜てください」."
+      },
+      {
+        "zh": "条件「と」不接た形，「分からなかったと」不能表示“不懂的话”。",
+        "en": "Conditional 「と」 doesn't follow the た-form; 「分からなかったと」 can't mean \"if you don't understand\"."
+      },
+      {
+        "zh": "「〜なくて」表示原因，原因的て形后面不能接请求。",
+        "en": "「〜なくて」 gives a reason, and a て-form reason can't be followed by a request."
+      }
+    ]
+  },
+  {
+    "id": "n5-l10-002",
+    "type": "bunpou",
+    "refs": ["lesson10#1"],
+    "difficulty": 1,
+    "stem": "あした（　）、いっしょに えいがを 見に 行こう。",
+    "options": ["ひまだったら", "ひまでも", "ひまで", "ひまだと"],
+    "okj": ["暇だったら", "暇でも", "暇で", "暇だと"],
+    "answer": 0,
+    "full": "あした ひまだったら、いっしょに えいがを 見に 行こう。",
+    "kj": "明日暇だったら、一緒に映画を見に行こう。",
+    "tr": {
+      "zh": "明天有空的话，一起去看电影吧。",
+      "en": "If you're free tomorrow, let's go see a movie together."
+    },
+    "why": {
+      "zh": "线索：「あした」有没有空还不知道；后半是邀请「行こう」。\n规则：「たら」后面可以接邀请。な形容词加「だったら」：「ひま」→「ひまだったら」。",
+      "en": "Clue: Whether you're free 「あした」 isn't known yet, and the second half is the invitation 「行こう」.\nRule: 「たら」 can be followed by an invitation. A な-adjective takes だったら: 「ひま」 → 「ひまだったら」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「暇でも」是“即使有空也……”，和“一起去看电影吧”意思不连贯。",
+        "en": "「暇でも」 (even if you're free) doesn't lead into \"let's go see a movie\"."
+      },
+      {
+        "zh": "「暇で」是て形，表示并列或原因，后面不能接「行こう」这样的邀请。",
+        "en": "「暇で」 is the て-form; it can't be followed by an invitation like 「行こう」."
+      },
+      {
+        "zh": "「と」后面不能接「行こう」这样的邀请。",
+        "en": "「と」 can't be followed by an invitation like 「行こう」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l10-003",
+    "rev": 2,
+    "type": "narabe",
+    "refs": ["lesson10#1"],
+    "difficulty": 2,
+    "stem": "れいぞうこを [★] [_] [_] [_] でした。",
+    "options": ["いません", "何も", "あけたら", "入って"],
+    "okj": [null, null, "開けたら", null],
+    "order": [2, 1, 3, 0],
+    "full": "れいぞうこを あけたら 何も 入って いませんでした。",
+    "kj": "冷蔵庫を開けたら何も入っていませんでした。",
+    "tr": {
+      "zh": "打开冰箱一看，里面什么都没有。",
+      "en": "When I opened the fridge, there was nothing in it."
+    },
+    "why": {
+      "zh": "线索：句尾「でした」接在「いません」后面成「いませんでした」，是过去；「れいぞうこを」后面要一个动词。\n怎么排：「れいぞうこを あけたら」（打开一看）放前面；发现的内容是「何も 入って いません」，「入って＋いません」连在一起，「何も」放在前面。顺序：あけたら → 何も → 入って → いません，★ 是「あけたら」。\n容易错：把「何も」放到「入って」后面，拆开了「入って いません」。",
+      "en": "Clue: 「でした」 at the end joins 「いません」 as 「いませんでした」 — past — and 「れいぞうこを」 needs a verb.\nOrder: 「れいぞうこを あけたら」 (on opening it) comes first; what you found is 「何も 入って いません」, with 入って ＋ いません together and 何も in front: あけたら → 何も → 入って → いません. The ★ is 「あけたら」.\nTrap: Putting 「何も」 after 「入って」, which splits 「入って いません」."
+    },
+    "wrong": [null, null, null, null]
+  },
+  {
+    "id": "n5-l10-004",
+    "type": "bunpou",
+    "refs": ["lesson10#2", "lesson10#4"],
+    "difficulty": 3,
+    "stem": "A「来週、きょうとへ 行くんです。」\nB「きょうとへ（　）、この ちずを もって 行って ください。」",
+    "options": ["行くなら", "行ったら", "行くと", "行けば"],
+    "answer": 0,
+    "full": "A「来週、きょうとへ 行くんです。」 B「きょうとへ 行くなら、この ちずを もって 行って ください。」",
+    "kj": "A「来週、京都へ行くんです。」\nB「京都へ行くなら、この地図を持って行ってください。」",
+    "tr": {
+      "zh": "A：我下周要去京都。 B：要去京都的话，请把这张地图带上。",
+      "en": "A: I'm going to Kyoto next week. B: If you're going to Kyoto, take this map with you."
+    },
+    "why": {
+      "zh": "线索：B 接过 A 说的计划给建议；“带上地图”是出发前、在这里就要做的事。\n规则：「辞书形＋なら」是“你要……的话”，接着对方的话给建议，后面的动作可以发生在前面之前。",
+      "en": "Clue: B picks up A's plan and gives advice, and taking the map happens here, before setting off.\nRule: Dictionary form ＋ 「なら」 means \"if you're going to…\"; it picks up what the other person said, and the advice can come before that action."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たら」表示到了京都之后，可是地图要在出发前从这里带走，时间顺序不对。",
+        "en": "「たら」 would mean after arriving in Kyoto, but the map has to be taken from here before leaving."
+      },
+      {
+        "zh": "「と」后面不能接「〜てください」这样的请求。",
+        "en": "「と」 can't be followed by a request like 「〜てください」."
+      },
+      {
+        "zh": "「ば」前后是同一个人、后面又是请求时很不自然；接对方说的计划给建议要用「なら」。",
+        "en": "「ば」 with the same person in both halves and a request after it sounds unnatural; advice on someone's stated plan takes 「なら」."
+      }
+    ]
+  },
+  {
+    "id": "n5-l10-005",
+    "type": "bunpou",
+    "refs": ["lesson10#2"],
+    "difficulty": 1,
+    "stem": "A「新しい パソコンを 買いたいんですが…。」\nB「パソコン（　）、駅の 前の みせが 安いですよ。」",
+    "options": ["なら", "でも", "だけ", "より"],
+    "answer": 0,
+    "full": "A「新しい パソコンを 買いたいんですが…。」 B「パソコンなら、駅の 前の みせが 安いですよ。」",
+    "kj": "A「新しいパソコンを買いたいんですが…。」\nB「パソコンなら、駅の前の店が安いですよ。」",
+    "tr": {
+      "zh": "A：我想买台新电脑…… B：电脑的话，车站前那家店很便宜哦。",
+      "en": "A: I'd like to buy a new computer… B: If it's a computer you want, the shop in front of the station is cheap."
+    },
+    "why": {
+      "zh": "线索：A 说想买电脑，B 接过「パソコン」这个话题，推荐一家店。\n规则：「名词＋なら」是“说到……的话”，接过对方提到的东西给建议或信息。",
+      "en": "Clue: A wants a computer, and B takes up 「パソコン」 as the topic and recommends a shop.\nRule: Noun ＋ 「なら」 means \"if it's … you're after\": it takes what the other person mentioned and gives advice or information about it."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「でも」是“即使是电脑也”，和“推荐买电脑的店”的意思接不上。",
+        "en": "「でも」 means \"even a computer\", which doesn't fit a recommendation for where to buy one."
+      },
+      {
+        "zh": "「だけ」是“只有电脑”，B 的回答没有限定的意思。",
+        "en": "「だけ」 means \"only computers\"; B isn't limiting anything."
+      },
+      {
+        "zh": "「より」用于比较（比电脑……），这里没有比较的对象。",
+        "en": "「より」 compares (\"than a computer\"), and nothing is being compared here."
+      }
+    ]
+  },
+  {
+    "id": "n5-l10-006",
+    "type": "narabe",
+    "refs": ["lesson10#2"],
+    "difficulty": 2,
+    "stem": "A「日本語を べんきょうしたいです。」\nB「[_] [★] [_] [_] いいですよ。」",
+    "options": ["本が", "なら", "べんきょうする", "この"],
+    "okj": [null, null, "勉強する", null],
+    "order": [2, 1, 3, 0],
+    "full": "A「日本語を べんきょうしたいです。」 B「べんきょうするなら この 本が いいですよ。」",
+    "kj": "A「日本語を勉強したいです。」\nB「勉強するならこの本がいいですよ。」",
+    "tr": {
+      "zh": "A：我想学日语。 B：要学的话，这本书不错哦。",
+      "en": "A: I want to study Japanese. B: If you're going to study it, this book is good."
+    },
+    "why": {
+      "zh": "线索：A 说「べんきょうしたいです」，B 接过来推荐；句尾「いいですよ」前面要一个「〜が」。\n怎么排：先接对方的话：「べんきょうする＋なら」；再给建议：「この 本が いいです」，「この」紧挨着「本」。顺序：べんきょうする → なら → この → 本が，★ 是「なら」。\n容易错：把「この」放到「べんきょうする」前面。「この」后面必须直接是名词。",
+      "en": "Clue: A says 「べんきょうしたいです」 and B follows up with a recommendation; 「いいですよ」 needs a 「〜が」 before it.\nOrder: First pick up A's words, 「べんきょうする ＋ なら」, then advise, 「この 本が いいです」, with この right before 本: べんきょうする → なら → この → 本が. The ★ is 「なら」.\nTrap: Putting 「この」 before 「べんきょうする」. この must be followed directly by a noun."
+    },
+    "wrong": [null, null, null, null]
+  },
+  {
+    "id": "n5-l10-007",
+    "type": "bunpou",
+    "refs": ["lesson10#3"],
+    "difficulty": 1,
+    "stem": "水は 0どに（　）、こおりに なります。",
+    "options": ["なると", "なるなら", "なっても", "なったり"],
+    "answer": 0,
+    "full": "水は 0どに なると、こおりに なります。",
+    "kj": "水は0度になると、氷になります。",
+    "tr": {
+      "zh": "水一到0度就会结冰。",
+      "en": "When water reaches 0 degrees, it turns into ice."
+    },
+    "why": {
+      "zh": "线索：「水は 0どに」，说的是自然规律，每次都一定会这样。\n规则：自然规律、必然的结果用「辞书形＋と」：「なる」→「なると」。",
+      "en": "Clue: 「水は 0どに」 — a law of nature that happens every time.\nRule: Natural laws and results that always follow use dictionary form ＋ 「と」: 「なる」 → 「なると」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なら」是承接话题的假设，不能表示自然规律。",
+        "en": "「なら」 is a topic-based \"if\"; it can't state a law of nature."
+      },
+      {
+        "zh": "「〜ても」是“即使到了0度也”，和“会结冰”矛盾。",
+        "en": "「〜ても」 means \"even at 0 degrees\", which contradicts \"turns into ice\"."
+      },
+      {
+        "zh": "「〜たり」是举例“有时……有时……”，要以「する」结尾，不能表示自然规律的条件。",
+        "en": "「〜たり」 lists examples and needs 「する」; it can't state a natural-law condition."
+      }
+    ]
+  },
+  {
+    "id": "n5-l10-008",
+    "type": "bunpou",
+    "refs": ["lesson10#4", "lesson10#3"],
+    "difficulty": 2,
+    "stem": "わたしは 毎日 いえに（　）、すぐ 手を あらいます。",
+    "options": ["かえると", "かえるなら", "かえるまで", "かえっても"],
+    "okj": ["帰ると", "帰るなら", "帰るまで", "帰っても"],
+    "answer": 0,
+    "full": "わたしは 毎日 いえに かえると、すぐ 手を あらいます。",
+    "kj": "私は毎日家に帰ると、すぐ手を洗います。",
+    "tr": {
+      "zh": "我每天一回到家就马上洗手。",
+      "en": "Every day, as soon as I get home, I wash my hands."
+    },
+    "why": {
+      "zh": "线索：「毎日」和「すぐ」，说的是每次都这样的习惯。\n规则：“每次一做 A，就 B”用「辞书形＋と」：「かえる」→「かえると」。",
+      "en": "Clue: 「毎日」 and 「すぐ」 describe a habit that happens every time.\nRule: \"Whenever I do A, I B\" is dictionary form ＋ 「と」: 「かえる」 → 「かえると」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「なら」是“要……的话”，不能表示每天的习惯，也不能表示“回到家马上就……”这样的先后。",
+        "en": "「なら」 means 'if you are going to…'; it can't express a daily habit or 'as soon as I get home'."
+      },
+      {
+        "zh": "「まで」是“直到回家为止”，和「すぐ手を洗います」接不上。",
+        "en": "「まで」 means \"until I get home\", which doesn't fit 「すぐ手を洗います」."
+      },
+      {
+        "zh": "「〜ても」是“即使回家也”，和习惯的意思不符。",
+        "en": "「〜ても」 means \"even if I get home\", which doesn't describe a habit."
+      }
+    ]
+  }
+]

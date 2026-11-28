@@ -1,0 +1,63 @@
+{
+  "character": "来",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["venir"],
+    "en": ["to come"]
+  },
+  "onyomi": ["ライ"],
+  "kunyomi": ["く.る"],
+  "strokes": 7,
+  "examples": [
+    {
+      "word": "来[き]ます",
+      "meaning": {
+        "es": "venir",
+        "en": "to come"
+      }
+    },
+    {
+      "word": "来週[らいしゅう]",
+      "meaning": {
+        "es": "la semana que viene",
+        "en": "next week"
+      }
+    },
+    {
+      "word": "来年[らいねん]",
+      "meaning": {
+        "es": "el año que viene",
+        "en": "next year"
+      }
+    },
+    {
+      "word": "来[く]る",
+      "meaning": {
+        "es": "venir",
+        "en": "to come"
+      }
+    },
+    {
+      "word": "到来[とうらい]",
+      "meaning": {
+        "es": "llegada",
+        "en": "arrival"
+      }
+    },
+    {
+      "word": "由来[ゆらい]",
+      "meaning": {
+        "es": "origen",
+        "en": "origin"
+      }
+    },
+    {
+      "word": "将来[しょうらい]",
+      "meaning": {
+        "es": "futuro",
+        "en": "future"
+      }
+    }
+  ]
+}

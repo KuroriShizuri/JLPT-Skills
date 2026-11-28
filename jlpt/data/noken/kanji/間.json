@@ -1,0 +1,57 @@
+{
+  "character": "間",
+  "level": "n5",
+  "lesson": 9,
+  "meanings": {
+    "es": ["intervalo", "entre"],
+    "en": ["interval", "between"]
+  },
+  "onyomi": ["カン", "ケン"],
+  "kunyomi": ["あいだ", "ま"],
+  "strokes": 12,
+  "examples": [
+    {
+      "word": "時間[じかん]",
+      "meaning": {
+        "es": "tiempo",
+        "en": "time"
+      }
+    },
+    {
+      "word": "間[あいだ]",
+      "meaning": {
+        "es": "entre",
+        "en": "between"
+      }
+    },
+    {
+      "word": "二週間[にしゅうかん]",
+      "meaning": {
+        "es": "dos semanas",
+        "en": "two weeks"
+      }
+    },
+    {
+      "word": "間[ま]に 合[あ]う",
+      "meaning": {
+        "es": "llegar a tiempo",
+        "en": "to be on time"
+      }
+    },
+    {
+      "word": "仲間[なかま]",
+      "meaning": {
+        "es": "compañero",
+        "en": "companion, mate"
+      }
+    },
+    {
+      "word": "空間[くうかん]",
+      "meaning": {
+        "es": "espacio",
+        "en": "space"
+      }
+    }
+  ],
+  "similar": ["聞", "開"]
+}

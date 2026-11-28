@@ -1,0 +1,50 @@
+{
+  "character": "耳",
+  "level": "n5",
+  "lesson": 16,
+  "meanings": {
+    "es": ["oreja", "oído"],
+    "en": ["ear", "ear, hearing"]
+  },
+  "onyomi": ["ジ"],
+  "kunyomi": ["みみ"],
+  "strokes": 6,
+  "examples": [
+    {
+      "word": "耳[みみ]",
+      "meaning": {
+        "es": "oreja",
+        "en": "ear"
+      }
+    },
+    {
+      "word": "左耳[ひだりみみ]",
+      "meaning": {
+        "es": "oído izquierdo",
+        "en": "left ear"
+      }
+    },
+    {
+      "word": "早耳[はやみみ]",
+      "meaning": {
+        "es": "oído fino",
+        "en": "sharp hearing"
+      }
+    },
+    {
+      "word": "内耳[ないじ]",
+      "meaning": {
+        "es": "oído interno",
+        "en": "inner ear"
+      }
+    },
+    {
+      "word": "耳目[じもく]",
+      "meaning": {
+        "es": "orejas y ojos",
+        "en": "ears and eyes"
+      }
+    }
+  ],
+  "similar": ["目", "日"]
+}

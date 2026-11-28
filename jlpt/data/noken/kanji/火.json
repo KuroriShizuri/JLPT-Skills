@@ -1,0 +1,49 @@
+{
+  "character": "火",
+  "level": "n5",
+  "lesson": 4,
+  "meanings": {
+    "es": ["fuego"],
+    "en": ["fire"]
+  },
+  "onyomi": ["カ"],
+  "kunyomi": ["ひ"],
+  "strokes": 4,
+  "examples": [
+    {
+      "word": "火曜日[かようび]",
+      "meaning": {
+        "es": "martes",
+        "en": "Tuesday"
+      }
+    },
+    {
+      "word": "火[ひ]",
+      "meaning": {
+        "es": "fuego",
+        "en": "fire"
+      }
+    },
+    {
+      "word": "花火[はなび]",
+      "meaning": {
+        "es": "fuegos artificiales",
+        "en": "fireworks"
+      }
+    },
+    {
+      "word": "火星[かせい]",
+      "meaning": {
+        "es": "Marte",
+        "en": "Mars"
+      }
+    },
+    {
+      "word": "火事[かじ]",
+      "meaning": {
+        "es": "incendio",
+        "en": "fire"
+      }
+    }
+  ]
+}

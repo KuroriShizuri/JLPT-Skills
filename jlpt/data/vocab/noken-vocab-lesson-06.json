@@ -1,0 +1,516 @@
+{
+  "level": "n5",
+  "lesson": 6,
+  "words": [
+    {
+      "id": "tabemasu",
+      "word": "食[た]べます",
+      "kana": "たべます",
+      "meaning": {
+        "es": "comer",
+        "en": "to eat"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "nomimasu",
+      "word": "飲[の]みます",
+      "kana": "のみます",
+      "meaning": {
+        "es": "beber, tomar",
+        "en": "to drink"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "suimasu",
+      "word": "吸[す]います",
+      "kana": "すいます",
+      "meaning": {
+        "es": "fumar [tabaco]",
+        "en": "to smoke [a cigarette]"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "mimasu",
+      "word": "見[み]ます",
+      "kana": "みます",
+      "meaning": {
+        "es": "ver, mirar",
+        "en": "to see, to watch"
+      },
+      "type": "verb-ichidan"
+    },
+    {
+      "id": "kikimasu",
+      "word": "聞[き]きます",
+      "kana": "ききます",
+      "meaning": {
+        "es": "oír, escuchar",
+        "en": "to hear, to listen"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "yomimasu",
+      "word": "読[よ]みます",
+      "kana": "よみます",
+      "meaning": {
+        "es": "leer",
+        "en": "to read"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "kakimasu",
+      "word": "書[か]きます",
+      "kana": "かきます",
+      "meaning": {
+        "es": "escribir",
+        "en": "to write"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "kaimasu",
+      "word": "買[か]います",
+      "kana": "かいます",
+      "meaning": {
+        "es": "comprar",
+        "en": "to buy"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "torimasu",
+      "word": "撮[と]ります",
+      "kana": "とります",
+      "meaning": {
+        "es": "sacar [fotos]",
+        "en": "to take [photos]"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "shimasu",
+      "word": "します",
+      "kana": "します",
+      "meaning": {
+        "es": "hacer",
+        "en": "to do, to make"
+      },
+      "type": "verb-irregular"
+    },
+    {
+      "id": "aimasu",
+      "word": "会[あ]います",
+      "kana": "あいます",
+      "meaning": {
+        "es": "ver a, encontrarse con [amigos]",
+        "en": "to see, to meet [friends]"
+      },
+      "type": "verb-godan"
+    },
+    {
+      "id": "gohan",
+      "word": "ごはん",
+      "kana": "ごはん",
+      "meaning": {
+        "es": "comida, arroz cocido",
+        "en": "meal, cooked rice"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "asagohan",
+      "word": "朝[あさ]ごはん",
+      "kana": "あさごはん",
+      "meaning": {
+        "es": "desayuno",
+        "en": "breakfast"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "hirugohan",
+      "word": "昼[ひる]ごはん",
+      "kana": "ひるごはん",
+      "meaning": {
+        "es": "almuerzo",
+        "en": "lunch"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "bangohan",
+      "word": "晩[ばん]ごはん",
+      "kana": "ばんごはん",
+      "meaning": {
+        "es": "cena",
+        "en": "dinner"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "pan",
+      "word": "パン",
+      "kana": "パン",
+      "meaning": {
+        "es": "pan",
+        "en": "bread"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "tamago",
+      "word": "卵[たまご]",
+      "kana": "たまご",
+      "meaning": {
+        "es": "huevo",
+        "en": "egg"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "niku",
+      "word": "肉[にく]",
+      "kana": "にく",
+      "meaning": {
+        "es": "carne",
+        "en": "meat"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "sakana",
+      "word": "魚[さかな]",
+      "kana": "さかな",
+      "meaning": {
+        "es": "pescado, pez",
+        "en": "fish"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "yasai",
+      "word": "野菜[やさい]",
+      "kana": "やさい",
+      "meaning": {
+        "es": "verduras, hortalizas",
+        "en": "vegetables"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "kudamono",
+      "word": "果物[くだもの]",
+      "kana": "くだもの",
+      "meaning": {
+        "es": "frutas",
+        "en": "fruit"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "mizu",
+      "word": "水[みず]",
+      "kana": "みず",
+      "meaning": {
+        "es": "agua",
+        "en": "water"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "ocha",
+      "word": "お 茶[ちゃ]",
+      "kana": "おちゃ",
+      "meaning": {
+        "es": "té, té verde",
+        "en": "tea, green tea"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "koucha",
+      "word": "紅茶[こうちゃ]",
+      "kana": "こうちゃ",
+      "meaning": {
+        "es": "té negro",
+        "en": "black tea"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "gyuunyuu",
+      "word": "牛乳[ぎゅうにゅう]（ミルク）",
+      "kana": "ぎゅうにゅう（ミルク）",
+      "meaning": {
+        "es": "leche",
+        "en": "milk"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "juusu",
+      "word": "ジュース",
+      "kana": "ジュース",
+      "meaning": {
+        "es": "zumo, jugo",
+        "en": "juice"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "biiru",
+      "word": "ビール",
+      "kana": "ビール",
+      "meaning": {
+        "es": "cerveza",
+        "en": "beer"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "osake",
+      "word": "[お]酒[さけ]",
+      "kana": "おさけ",
+      "meaning": {
+        "es": "bebida alcohólica, sake",
+        "en": "alcoholic drink, sake"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "tabako",
+      "word": "たばこ",
+      "kana": "たばこ",
+      "meaning": {
+        "es": "cigarrillo",
+        "en": "cigarette"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "tegami",
+      "word": "手紙[てがみ]",
+      "kana": "てがみ",
+      "meaning": {
+        "es": "carta, correspondencia",
+        "en": "letter, mail"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "repooto",
+      "word": "レポート",
+      "kana": "レポート",
+      "meaning": {
+        "es": "informe",
+        "en": "report"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "shashin",
+      "word": "写真[しゃしん]",
+      "kana": "しゃしん",
+      "meaning": {
+        "es": "fotografía",
+        "en": "photograph"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "bideo",
+      "word": "ビデオ",
+      "kana": "ビデオ",
+      "meaning": {
+        "es": "vídeo",
+        "en": "video"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "mise",
+      "word": "店[みせ]",
+      "kana": "みせ",
+      "meaning": {
+        "es": "tienda, negocio",
+        "en": "shop, business"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "niwa",
+      "word": "庭[にわ]",
+      "kana": "にわ",
+      "meaning": {
+        "es": "jardín",
+        "en": "garden"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "shukudai",
+      "word": "宿題[しゅくだい]",
+      "kana": "しゅくだい",
+      "meaning": {
+        "es": "deberes, tarea",
+        "en": "homework"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "tenisu",
+      "word": "テニス",
+      "kana": "テニス",
+      "meaning": {
+        "es": "tenis",
+        "en": "tennis"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "sakkaa",
+      "word": "サッカー",
+      "kana": "サッカー",
+      "meaning": {
+        "es": "fútbol",
+        "en": "football"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "ohanami",
+      "word": "[お]花見[はなみ]",
+      "kana": "おはなみ",
+      "meaning": {
+        "es": "ir a ver los cerezos en flor",
+        "en": "to go cherry-blossom viewing"
+      },
+      "type": "noun"
+    },
+    {
+      "id": "nani",
+      "word": "何[なに]",
+      "kana": "なに",
+      "meaning": {
+        "es": "qué",
+        "en": "what"
+      },
+      "type": "interrogative"
+    },
+    {
+      "id": "isshoni",
+      "word": "いっしょに",
+      "kana": "いっしょに",
+      "meaning": {
+        "es": "junto(s)",
+        "en": "together"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "chotto",
+      "word": "ちょっと",
+      "kana": "ちょっと",
+      "meaning": {
+        "es": "un poco",
+        "en": "a little"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "itsumo",
+      "word": "いつも",
+      "kana": "いつも",
+      "meaning": {
+        "es": "siempre, normalmente",
+        "en": "always, usually"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "tokidoki",
+      "word": "時々[ときどき]",
+      "kana": "ときどき",
+      "meaning": {
+        "es": "a veces, de vez en cuando",
+        "en": "sometimes, now and then"
+      },
+      "type": "adverb"
+    },
+    {
+      "id": "sorekara",
+      "word": "それから",
+      "kana": "それから",
+      "meaning": {
+        "es": "y luego, y después",
+        "en": "and then"
+      },
+      "type": "conjunction"
+    },
+    {
+      "id": "ee",
+      "word": "ええ",
+      "kana": "ええ",
+      "meaning": {
+        "es": "sí",
+        "en": "yes"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "ii-desu-ne",
+      "word": "いいですね",
+      "kana": "いいですね",
+      "meaning": {
+        "es": "es una buena idea",
+        "en": "that's a good idea"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "wakarimashita",
+      "word": "わかりました",
+      "kana": "わかりました",
+      "meaning": {
+        "es": "entendido, muy bien",
+        "en": "understood, very well"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "nan-desu-ka",
+      "word": "何[なん]ですか",
+      "kana": "なんですか",
+      "meaning": {
+        "es": "¿sí? / ¿qué deseaba?",
+        "en": "yes? / how can I help you?"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "ja-mata",
+      "word": "じゃ、また[あした]",
+      "kana": "じゃ、またあした",
+      "meaning": {
+        "es": "entonces, hasta mañana",
+        "en": "see you tomorrow, then"
+      },
+      "type": "expression"
+    },
+    {
+      "id": "mekishiko",
+      "word": "メキシコ",
+      "kana": "メキシコ",
+      "meaning": {
+        "es": "México",
+        "en": "Mexico"
+      },
+      "type": "noun"
+    }
+  ]
+}

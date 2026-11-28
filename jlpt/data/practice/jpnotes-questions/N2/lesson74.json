@@ -1,0 +1,778 @@
+[
+  {
+    "id": "n2-l74-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#1"
+    ],
+    "difficulty": 2,
+    "stem": "彼は自信あり（　）答えたが、実はその答えは間違っていた。",
+    "options": [
+      "げだ",
+      "げの",
+      "げな",
+      "げに"
+    ],
+    "answer": 3,
+    "full": "彼は自信あり げに 答えたが、実はその答えは間違っていた。",
+    "tr": {
+      "zh": "他一副很有自信的样子回答了，可其实那个答案是错的。",
+      "en": "He answered with an air of confidence, but the answer was actually wrong."
+    },
+    "why": {
+      "zh": "线索：空格后面紧接动词「答えた」。\n规则：「〜げ」（看起来……的样子）的变化和な形容词一样：修饰名词用「げな」（「自信ありげな顔」），修饰动词用「げに」（「自信ありげに答えた」），句末用「げだ」。\n容易错：「げな」最常见（「げな顔」），容易顺手选它；先看后面是名词还是动词。",
+      "en": "Clue: The blank is followed directly by the verb 「答えた」.\nRule: 「〜げ」 (looking …) changes like a na-adjective: 「げな」 before a noun (「自信ありげな顔」), 「げに」 before a verb (「自信ありげに答えた」), 「げだ」 at the end of a sentence.\nTrap: 「げな」 is the most common form (「げな顔」), so it's the reflex pick; check first whether a noun or a verb follows."
+    },
+    "wrong": [
+      {
+        "zh": "「げだ」是句末形式，不能直接接动词「答えた」。",
+        "en": "「げだ」 ends a sentence; it can't run straight into the verb 「答えた」."
+      },
+      {
+        "zh": "「げ」作な形容词用，修饰名词用「げな」，不说「げの」，也不能接动词。",
+        "en": "「げ」 behaves like a na-adjective: 「げの」 isn't used, and it can't precede a verb anyway."
+      },
+      {
+        "zh": "「げな」用来修饰名词（「げな顔」），后面是动词「答えた」，要用「げに」。",
+        "en": "「げな」 modifies a noun (「げな顔」); before the verb 「答えた」 you need 「げに」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l74-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#1"
+    ],
+    "difficulty": 2,
+    "stem": "面接の結果を待つ間、彼は（　）様子で何度も時計を見ていた。",
+    "options": [
+      "不安そうに",
+      "不安だらけの",
+      "不安げな",
+      "不安らしい"
+    ],
+    "answer": 2,
+    "full": "面接の結果を待つ間、彼は 不安げな 様子で何度も時計を見ていた。",
+    "tr": {
+      "zh": "等面试结果的时候，他一脸不安地一次又一次看表。",
+      "en": "While waiting for the interview result, he kept checking his watch with an anxious look."
+    },
+    "why": {
+      "zh": "线索：空格后是名词「様子」，说的是从外表看到的他的神情。\n规则：な形容词词干＋「げ」（「不安げ」）＝看上去……的样子；修饰名词用「げな」：「不安げな様子」。\n辨析：「不安げ」和「不安そう」都是“看上去不安”，「げ」更书面，多用来描写神情。",
+      "en": "Clue: The blank comes before the noun 「様子」, describing how he visibly looked.\nRule: na-adjective stem ＋ 「げ」 (「不安げ」) = looking …; before a noun it takes 「な」: 「不安げな様子」.\nContrast: 「不安げ」 and 「不安そう」 both mean \"looking anxious\"; 「げ」 is more literary and mostly describes someone's expression."
+    },
+    "wrong": [
+      {
+        "zh": "「そうに」是修饰动词的形式，后面是名词「様子」，应该用「そうな」或「げな」。",
+        "en": "「そうに」 modifies a verb; before the noun 「様子」 it would have to be 「そうな」 (or 「げな」)."
+      },
+      {
+        "zh": "「だらけ」表示到处都是（多用于负面的东西，如「間違いだらけ」），“满是不安的样子”不说；形容一个人的神情要用「不安げな」。",
+        "en": "「だらけ」 means covered in (「間違いだらけ」); 「不安だらけの様子」 isn't said — a person's look is 「不安げな」."
+      },
+      null,
+      {
+        "zh": "「らしい」是传闻或推断，修饰「様子」时意思变成“听说不安的样子”，不是描写外表。",
+        "en": "「らしい」 is hearsay/inference; it doesn't describe how he visibly looks."
+      }
+    ]
+  },
+  {
+    "id": "n2-l74-003",
+    "type": "narabe",
+    "refs": [
+      "lesson74#1"
+    ],
+    "difficulty": 2,
+    "stem": "彼は [_] [_] [★] [_] していたが、結局最後まで黙っていた。",
+    "options": [
+      "顔を",
+      "言い",
+      "何か",
+      "たげな"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "彼は 何か 言い たげな 顔を していたが、結局最後まで黙っていた。",
+    "tr": {
+      "zh": "他一副想说什么的表情，但最后还是一直没开口。",
+      "en": "He looked as if he wanted to say something, but in the end he stayed silent."
+    },
+    "why": {
+      "zh": "线索：「言い」「たげな」可以组成「言いたげな」（看上去想说……的样子），空格后的「していた」前要「顔を」：「〜顔をしていた」。\n怎么排：ます形去掉「ます」加「たげ」：「言い＋たげな」；「何か」是要说的内容，放在「言い」前；「たげな」修饰名词「顔」，「顔を」接「していた」。顺序：何か → 言い → たげな → 顔を，★ 是「たげな」。\n容易错：把「何か」夹在「たげな」和「顔を」中间。「何か」是「言う」的内容，要放在「言い」前面。",
+      "en": "Clue: 「言い」 and 「たげな」 make 「言いたげな」 (looking as if wanting to say), and 「していた」 after the blanks needs 「顔を」: 「〜顔をしていた」.\nOrder: The ます-stem plus 「たげ」: 「言い」 ＋ 「たげな」; 「何か」, what he wanted to say, goes before 「言い」; 「たげな」 describes the noun 「顔」, and 「顔を」 joins 「していた」: 何か → 言い → たげな → 顔を. The ★ is 「たげな」.\nTrap: Squeezing 「何か」 between 「たげな」 and 「顔を」. 「何か」 is what he'd say, so it goes before 「言い」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l74-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#2"
+    ],
+    "difficulty": 2,
+    "stem": "途中で足が痛くなったが、彼はあきらめずに最後までマラソンを走り（　）。",
+    "options": [
+      "抜いた",
+      "出した",
+      "かけた",
+      "がちだった"
+    ],
+    "answer": 0,
+    "full": "途中で足が痛くなったが、彼はあきらめずに最後までマラソンを走り 抜いた。",
+    "tr": {
+      "zh": "途中脚痛了起来，但他没有放弃，一直把马拉松跑完了。",
+      "en": "His leg started hurting partway, but he didn't give up and ran the marathon all the way to the end."
+    },
+    "why": {
+      "zh": "线索：「足が痛くなったが」「あきらめずに」「最後まで」，说的是克服困难坚持到底。\n规则：ます形去掉「ます」＋「抜く」（「走り抜く」「やり抜く」）＝克服困难，坚持做到最后。",
+      "en": "Clue: 「足が痛くなったが」, 「あきらめずに」, 「最後まで」: pushing through difficulty to the end.\nRule: ます-stem ＋ 「抜く」 (「走り抜く」, 「やり抜く」) = overcome difficulties and keep going to the very end."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「走り出す」是“开始跑”，和「最後まで」「あきらめずに」对不上。",
+        "en": "「走り出す」 means \"start running\"; it doesn't fit 「最後まで」 or 「あきらめずに」."
+      },
+      {
+        "zh": "「走りかけた」是“刚要跑、跑到一半”，和“坚持到最后”矛盾。",
+        "en": "「走りかけた」 means \"started to run / was about to\", contradicting \"to the end\"."
+      },
+      {
+        "zh": "「がちだ」是“往往……、容易……”的倾向，用来说一次马拉松坚持到底不合适。",
+        "en": "「がちだ」 expresses a tendency; it can't describe finishing one marathon."
+      }
+    ]
+  },
+  {
+    "id": "n2-l74-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#2"
+    ],
+    "difficulty": 2,
+    "stem": "将来のことを一晩中考え（　）結果、会社を辞めて留学することにした。",
+    "options": [
+      "かけた",
+      "がちな",
+      "抜いた",
+      "つつある"
+    ],
+    "answer": 2,
+    "full": "将来のことを一晩中考え 抜いた 結果、会社を辞めて留学することにした。",
+    "tr": {
+      "zh": "把将来的事整整想了一晚上，最终决定辞职去留学。",
+      "en": "After thinking my future through all night, I decided to quit my job and study abroad."
+    },
+    "why": {
+      "zh": "线索：「一晩中」加上「〜た結果、……ことにした」，说明是彻底想透之后才作出决定。\n规则：「考え抜く」＝反复想、想到底；「〜抜いた結果」＝经过彻底的努力，最后得出结论。\n容易错：「かけた」也接ます形，形式上没错，要靠意思排除。",
+      "en": "Clue: 「一晩中」 plus 「〜た結果、…ことにした」: the decision came after thinking it through completely.\nRule: 「考え抜く」 = think something through to the end; 「〜抜いた結果」 = after a thorough effort, the conclusion reached.\nTrap: 「かけた」 also follows the ます-stem, so the form is fine; it is ruled out by meaning."
+    },
+    "wrong": [
+      {
+        "zh": "「考えかけた」是“想到一半”，和“一整晚”及“结果作出决定”矛盾。",
+        "en": "「考えかけた」 (started thinking, stopped) contradicts \"all night\" and reaching a decision."
+      },
+      {
+        "zh": "「がち」表示容易出现某种倾向，“一整晚容易思考的结果”不成立。",
+        "en": "「がち」 marks a tendency; \"the result of tending to think all night\" makes no sense."
+      },
+      null,
+      {
+        "zh": "「つつある」表示正在变化中，后面不能接已经得出的「結果」。",
+        "en": "「つつある」 is change in progress; it can't precede a 「結果」 already reached."
+      }
+    ]
+  },
+  {
+    "id": "n2-l74-006",
+    "type": "narabe",
+    "refs": [
+      "lesson74#2"
+    ],
+    "difficulty": 2,
+    "stem": "どんなに苦しくても、自分で決めたことは [_] [_] [★] [_]。",
+    "options": [
+      "やり",
+      "最後まで",
+      "つもりだ",
+      "抜く"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "full": "どんなに苦しくても、自分で決めたことは 最後まで やり 抜く つもりだ。",
+    "tr": {
+      "zh": "无论多么辛苦，自己决定的事我都打算坚持做到最后。",
+      "en": "No matter how hard it gets, I intend to see what I decided on through to the end."
+    },
+    "why": {
+      "zh": "线索：「やり」是ます形，要接补助动词「抜く」组成「やり抜く」（坚持做到底）；「つもりだ」接辞书形，放在句尾。\n怎么排：「最後まで」修饰「やり抜く」，放在前面；「やり＋抜く＋つもりだ」。顺序：最後まで → やり → 抜く → つもりだ，★ 是「抜く」。\n容易错：让「やり」直接接「つもりだ」。「つもりだ」前要辞书形，「やり」后面要先接「抜く」。",
+      "en": "Clue: 「やり」 is a ます-stem that needs the helper verb 「抜く」 to make 「やり抜く」 (see it through); 「つもりだ」 takes a dictionary form and goes last.\nOrder: 「最後まで」 describes 「やり抜く」, so it comes first; then 「やり」 ＋ 「抜く」 ＋ 「つもりだ」: 最後まで → やり → 抜く → つもりだ. The ★ is 「抜く」.\nTrap: Joining 「やり」 straight to 「つもりだ」. 「つもりだ」 needs a dictionary form, and 「やり」 has to take 「抜く」 first."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l74-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#3"
+    ],
+    "difficulty": 2,
+    "stem": "この計画がうまくいくかどうかは、メンバー一人一人のやる気（　）。",
+    "options": [
+      "に限る",
+      "に過ぎない",
+      "どころではない",
+      "次第だ"
+    ],
+    "answer": 3,
+    "full": "この計画がうまくいくかどうかは、メンバー一人一人のやる気 次第だ。",
+    "tr": {
+      "zh": "这个计划能否成功，取决于每个成员的干劲。",
+      "en": "Whether this plan works out depends on each member's motivation."
+    },
+    "why": {
+      "zh": "线索：话题是「うまくいくかどうかは」（成不成功），空格前是名词「やる気」。\n规则：名词＋「次第だ」＝取决于……：结果怎样，要看这个因素。话题是「〜かどうかは」这种还没定的结果时，句尾常用它。",
+      "en": "Clue: The topic is 「うまくいくかどうかは」 (whether it works out), and the blank follows the noun 「やる気」.\nRule: noun ＋ 「次第だ」 = depends on …: how things turn out is decided by that factor. When the topic is an open outcome like 「〜かどうかは」, the sentence often ends this way."
+    },
+    "wrong": [
+      {
+        "zh": "「に限る」是“……最好”，用于推荐，和“成不成功”的话题接不上。",
+        "en": "「に限る」 recommends something as best; it doesn't answer \"whether it succeeds\"."
+      },
+      {
+        "zh": "「に過ぎない」是“只不过是……”，“成不成功只不过是干劲”说不通。",
+        "en": "「に過ぎない」 (\"merely\") — \"whether it succeeds is merely motivation\" doesn't make sense."
+      },
+      {
+        "zh": "「どころではない」是“哪有心思……”，不能接在“能否成功取决于……”的结构里。",
+        "en": "「どころではない」 (\"in no state for…\") doesn't fit a \"whether X depends on Y\" sentence."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l74-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#3"
+    ],
+    "difficulty": 3,
+    "stem": "先日の会議で資料に誤りがあるとご指摘をいただきましたので、修正したものをお送りした（　）。",
+    "options": [
+      "までもありません",
+      "次第で",
+      "次第です",
+      "どころではありません"
+    ],
+    "answer": 2,
+    "full": "先日の会議で資料に誤りがあるとご指摘をいただきましたので、修正したものをお送りした 次第です。",
+    "tr": {
+      "zh": "前几天的会议上您指出资料有误，因此我将修改后的版本发给您。",
+      "en": "At the recent meeting you pointed out errors in the materials, so I am sending you the corrected version."
+    },
+    "why": {
+      "zh": "线索：前面「ご指摘をいただきましたので」在说明经过，空格在句末，前面是た形「お送りした」。\n规则：动词た形＋「次第です」＝事情的经过就是这样（所以我这样做了），用来正式说明来龙去脉，商务邮件里常见。",
+      "en": "Clue: 「ご指摘をいただきましたので」 explains what happened, and the blank ends the sentence after the た-form 「お送りした」.\nRule: た-form ＋ 「次第です」 = that is how it came about (and why I did this); a formal way to explain circumstances, common in business email."
+    },
+    "wrong": [
+      {
+        "zh": "「までもない」接辞书形，表示“不必……”；“已经发出了”不能接「までもない」。",
+        "en": "「までもない」 follows the dictionary form (\"no need to…\"); it can't follow 「お送りした」."
+      },
+      {
+        "zh": "「次第で」是“根据……而……”，接在名词后面（「天候次第で」），后面还要接结果，不能放在句末。",
+        "en": "「次第で」 (depending on) follows a noun (「天候次第で」) and needs a result after it; it can't end the sentence."
+      },
+      null,
+      {
+        "zh": "「どころではない」是“哪有心思……”，和“修正后发送”的说明不符。",
+        "en": "「どころではない」 (\"in no state for…\") doesn't fit explaining why the file was sent."
+      }
+    ]
+  },
+  {
+    "id": "n2-l74-009",
+    "type": "narabe",
+    "refs": [
+      "lesson74#3"
+    ],
+    "difficulty": 2,
+    "stem": "明日の花火大会は、[_] [★] [_] [_] もある。",
+    "options": [
+      "天候",
+      "中止になる",
+      "可能性",
+      "次第では"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "full": "明日の花火大会は、天候 次第では 中止になる 可能性 もある。",
+    "tr": {
+      "zh": "明天的烟花大会，视天气情况也有可能取消。",
+      "en": "Depending on the weather, tomorrow's fireworks festival may be cancelled."
+    },
+    "why": {
+      "zh": "线索：「次第では」接名词，表示“视……情况（可能会……）”；句尾「もある」前要一个名词：「可能性もある」。\n怎么排：「天候＋次第では」；「中止になる」修饰「可能性」；「可能性＋もある」。顺序：天候 → 次第では → 中止になる → 可能性，★ 是「次第では」。\n容易错：排成「中止になる次第では」。这里「次第では」前面要的是决定结果的因素「天候」，不是结果本身。",
+      "en": "Clue: 「次第では」 follows a noun and means \"depending on … (something may happen)\"; 「もある」 at the end needs a noun before it: 「可能性もある」.\nOrder: 「天候」 ＋ 「次第では」; 「中止になる」 describes 「可能性」; 「可能性」 ＋ 「もある」: 天候 → 次第では → 中止になる → 可能性. The ★ is 「次第では」.\nTrap: 「中止になる次第では」. What goes before 「次第では」 is the deciding factor, 「天候」, not the outcome."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l74-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#4"
+    ],
+    "difficulty": 2,
+    "stem": "兄は五年前に家を出た（　）、一度も連絡をよこさない。",
+    "options": [
+      "とたん",
+      "うえに",
+      "きり",
+      "ところ"
+    ],
+    "answer": 2,
+    "full": "兄は五年前に家を出た きり、一度も連絡をよこさない。",
+    "tr": {
+      "zh": "哥哥五年前离开家后，就一次都没联系过。",
+      "en": "My brother left home five years ago and hasn't been in touch even once since."
+    },
+    "why": {
+      "zh": "线索：空格前是た形「出た」，后面「一度も連絡をよこさない」是一直持续到现在的否定。\n规则：动词た形＋「きり」＋否定＝自从……以后，就一直没有……",
+      "en": "Clue: The blank follows the た-form 「出た」, and 「一度も連絡をよこさない」 is a negative that has lasted ever since.\nRule: た-form ＋ 「きり」 ＋ negative = did … and since then has never …."
+    },
+    "wrong": [
+      {
+        "zh": "「たとたん」表示“刚……就突然……”，后面要接一次性的突发事情，不能接持续的「一度も〜ない」。",
+        "en": "「たとたん」 is followed by a sudden one-off event, not an ongoing 「一度も〜ない」."
+      },
+      {
+        "zh": "「うえに」是“不仅……而且……”，追加同方向的事，“离家”和“不联系”之间是“自从……就没再”的关系。",
+        "en": "「うえに」 means \"on top of\"; the link here is \"since then, never\", not addition."
+      },
+      null,
+      {
+        "zh": "「たところ」是“……了一下，结果……”，后面接一次的发现或结果，不接“五年一直不联系”。",
+        "en": "「たところ」 is followed by a one-time discovery, not five years of silence."
+      }
+    ]
+  },
+  {
+    "id": "n2-l74-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#4"
+    ],
+    "difficulty": 2,
+    "stem": "みんなが先に帰ってしまい、会議室には私と部長の二人（　）になった。気まずい沈黙が続いた。",
+    "options": [
+      "次第",
+      "きり",
+      "ごと",
+      "ぶり"
+    ],
+    "answer": 1,
+    "full": "みんなが先に帰ってしまい、会議室には私と部長の二人 きり になった。気まずい沈黙が続いた。",
+    "tr": {
+      "zh": "大家都先回去了，会议室里只剩下我和部长两个人。尴尬的沉默一直持续着。",
+      "en": "Everyone else had gone home, leaving just the manager and me alone in the meeting room. An awkward silence went on."
+    },
+    "why": {
+      "zh": "线索：「みんなが先に帰ってしまい」，空格前是人数「二人」，后面又说「気まずい沈黙」。\n规则：数量词＋「きり」＝只有……：「二人きり」＝只有两个人。",
+      "en": "Clue: 「みんなが先に帰ってしまい」, the blank follows the number 「二人」, and an awkward silence follows.\nRule: number ＋ 「きり」 = only …: 「二人きり」 = just the two of them."
+    },
+    "wrong": [
+      {
+        "zh": "「次第」接名词是“取决于……”，“变成取决于两个人”说不通。",
+        "en": "「noun + 次第」 is \"depends on\"; \"became depends on two people\" makes no sense."
+      },
+      null,
+      {
+        "zh": "「ごと」是“连同……一起”或“每……”，「二人ごとになった」不成立。",
+        "en": "「ごと」 means \"together with\" or \"each\"; 「二人ごとになった」 is ungrammatical."
+      },
+      {
+        "zh": "「ぶり」接时间表示“时隔……”，「二人ぶり」不成立。",
+        "en": "「ぶり」 follows a time span (\"for the first time in…\"); 「二人ぶり」 means nothing."
+      }
+    ]
+  },
+  {
+    "id": "n2-l74-012",
+    "type": "narabe",
+    "refs": [
+      "lesson74#4"
+    ],
+    "difficulty": 2,
+    "stem": "彼は [_] [_] [_] [★] 戻ってこない。",
+    "options": [
+      "朝",
+      "夜になっても",
+      "きり",
+      "出かけた"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "full": "彼は 朝 出かけた きり 夜になっても 戻ってこない。",
+    "tr": {
+      "zh": "他早上出门后，到了晚上也没回来。",
+      "en": "He went out in the morning and still hasn't come back, even though it's night."
+    },
+    "why": {
+      "zh": "线索：「きり」加上句尾的否定「戻ってこない」，是「た形＋きり、〜ない」（自从……就一直没……）。\n怎么排：「朝」修饰「出かけた」；「出かけた＋きり」；「夜になっても」修饰「戻ってこない」，紧挨在它前面。顺序：朝 → 出かけた → きり → 夜になっても，★ 是「夜になっても」。\n容易错：把「夜になっても」放到「きり」前面。「きり」紧跟「出かけた」，后面才是一直持续的结果。",
+      "en": "Clue: 「きり」 plus the negative 「戻ってこない」 at the end: た-form ＋ 「きり」 ＋ 「〜ない」 (did … and never since).\nOrder: 「朝」 goes with 「出かけた」; 「出かけた」 ＋ 「きり」; 「夜になっても」 describes 「戻ってこない」 and sits right before it: 朝 → 出かけた → きり → 夜になっても. The ★ is 「夜になっても」.\nTrap: Putting 「夜になっても」 before 「きり」. 「きり」 follows 「出かけた」 directly; what has lasted since comes after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l74-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#5"
+    ],
+    "difficulty": 1,
+    "stem": "卒業以来一度も会っていなかった友人と、先週、十年（　）再会した。",
+    "options": [
+      "おきに",
+      "ごとに",
+      "につき",
+      "ぶりに"
+    ],
+    "answer": 3,
+    "full": "卒業以来一度も会っていなかった友人と、先週、十年 ぶりに 再会した。",
+    "tr": {
+      "zh": "上周，我和毕业后一次都没见过的朋友时隔十年重逢了。",
+      "en": "Last week I met up again with a friend I hadn't seen once since graduation — for the first time in ten years."
+    },
+    "why": {
+      "zh": "线索：「卒業以来一度も会っていなかった」说明隔了很久，后面「再会した」是再次发生。\n规则：时间长度＋「ぶりに」＝时隔……（又一次）：「十年ぶりに会った」；常带“好久没有了”的感慨。",
+      "en": "Clue: 「卒業以来一度も会っていなかった」 shows a long gap, and 「再会した」 is it happening again.\nRule: length of time ＋ 「ぶりに」 = for the first time in …: 「十年ぶりに会った」, often with a sense of \"it's been so long\"."
+    },
+    "wrong": [
+      {
+        "zh": "「おきに」是“每隔……”，表示反复发生；这里是十年来唯一一次重逢。",
+        "en": "「おきに」 (\"every other…\") is for something repeated; this is a single reunion after ten years."
+      },
+      {
+        "zh": "「ごとに」是“每……”，也表示反复，和“毕业后一次都没见过”矛盾。",
+        "en": "「ごとに」 (\"every…\") also implies repetition, contradicting \"never met since graduating\"."
+      },
+      {
+        "zh": "「につき」是“每……”（比率）或告示中的“因为”，「十年につき再会した」不成立。",
+        "en": "「につき」 means \"per\" or \"due to\" (notices); 「十年につき再会した」 doesn't work."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l74-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#5"
+    ],
+    "difficulty": 2,
+    "stem": "二十年（　）同窓会には、クラスの半分以上が集まった。",
+    "options": [
+      "ぶりから",
+      "ぶりで",
+      "ぶりに",
+      "ぶりの"
+    ],
+    "answer": 3,
+    "full": "二十年 ぶりの 同窓会には、クラスの半分以上が集まった。",
+    "tr": {
+      "zh": "时隔二十年的同学会，全班一半以上的人都来了。",
+      "en": "More than half the class came to the reunion, the first in twenty years."
+    },
+    "why": {
+      "zh": "线索：空格后紧接名词「同窓会」。\n规则：「ぶり」修饰名词用「ぶりの」（「二十年ぶりの同窓会」），修饰动词用「ぶりに」（「二十年ぶりに集まった」）。",
+      "en": "Clue: The blank is followed directly by the noun 「同窓会」.\nRule: 「ぶり」 takes 「の」 before a noun (「二十年ぶりの同窓会」) and 「に」 before a verb (「二十年ぶりに集まった」)."
+    },
+    "wrong": [
+      {
+        "zh": "「ぶり」后面修饰名词要用「の」，「ぶりから」不能接「同窓会」。",
+        "en": "To modify a noun 「ぶり」 takes 「の」; 「ぶりから」 can't precede 「同窓会」."
+      },
+      {
+        "zh": "「ぶりで」用来接后面的动词谓语，不能直接修饰名词「同窓会」。",
+        "en": "「ぶりで」 links to a following verb; it can't modify the noun 「同窓会」."
+      },
+      {
+        "zh": "「ぶりに」修饰动词，后面是名词「同窓会」，要用「ぶりの」。",
+        "en": "「ぶりに」 modifies a verb; before the noun 「同窓会」 it must be 「ぶりの」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-l74-015",
+    "type": "narabe",
+    "refs": [
+      "lesson74#5"
+    ],
+    "difficulty": 2,
+    "stem": "祖母は孫との [★] [_] [_] [_] 喜んでいた。",
+    "options": [
+      "ぶりの",
+      "再会を",
+      "一年",
+      "心から"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "full": "祖母は孫との 一年 ぶりの 再会を 心から 喜んでいた。",
+    "tr": {
+      "zh": "奶奶打心底为和孙子时隔一年的重逢而高兴。",
+      "en": "Grandma was overjoyed to see her grandchild again after a year."
+    },
+    "why": {
+      "zh": "线索：「ぶりの」后面要名词；空格前的「孫との」也要接名词，两者都修饰「再会」：「孫との一年ぶりの再会」。\n怎么排：「一年＋ぶりの」夹在「孫との」和「再会」中间；「再会を」是「喜んでいた」的宾语；「心から」修饰「喜んでいた」，紧挨在它前面。顺序：一年 → ぶりの → 再会を → 心から，★ 是「一年」。\n容易错：把「心から」放在最前。「孫との」后面必须接名词，不能接副词「心から」。",
+      "en": "Clue: 「ぶりの」 needs a noun after it, and so does 「孫との」 before the blanks; both describe 「再会」: 「孫との一年ぶりの再会」.\nOrder: 「一年」 ＋ 「ぶりの」 sits between 「孫との」 and 「再会」; 「再会を」 is the object of 「喜んでいた」; 「心から」 describes 「喜んでいた」 and sits right before it: 一年 → ぶりの → 再会を → 心から. The ★ is 「一年」.\nTrap: Putting 「心から」 first. 「孫との」 has to be followed by a noun, not the adverb 「心から」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l74-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#6"
+    ],
+    "difficulty": 2,
+    "stem": "【お知らせ】本日は店内改装工事中（　）、臨時休業とさせていただきます。",
+    "options": [
+      "につき",
+      "にかけて",
+      "に先立ち",
+      "につけ"
+    ],
+    "answer": 0,
+    "full": "【お知らせ】本日は店内改装工事中 につき、臨時休業とさせていただきます。",
+    "tr": {
+      "zh": "【通知】今日店内装修施工中，因此临时停业。",
+      "en": "[Notice] Due to interior renovation work today, we are temporarily closed."
+    },
+    "why": {
+      "zh": "线索：开头是「【お知らせ】」，是告示；空格前是名词「工事中」，后面「臨時休業」是由它造成的结果。\n规则：名词＋「につき」＝因为……，多用于告示、通知等书面场合（「満席につき」「工事中につき」）。",
+      "en": "Clue: It's a notice (「【お知らせ】」); the blank follows the noun 「工事中」, and 「臨時休業」 is the result of it.\nRule: noun ＋ 「につき」 = due to …, used mostly in notices and announcements (「満席につき」, 「工事中につき」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にかけて」是“从……到……（时间、空间范围）”，「にかけては」是“在……方面”，「工事中にかけて」不成立。",
+        "en": "「にかけて」 marks a span (\"through\") or a field; 「工事中にかけて」 doesn't work."
+      },
+      {
+        "zh": "「に先立ち」是“在……之前”，“在施工中之前休业”说不通。",
+        "en": "「に先立ち」 means \"prior to\"; \"closed prior to being under construction\" makes no sense."
+      },
+      {
+        "zh": "「につけ」是“每当……就……”，用于情感反复涌现，不能用在告示里说明休业原因。",
+        "en": "「につけ」 means \"whenever\" (feelings that recur); it can't give the reason in a notice."
+      }
+    ]
+  },
+  {
+    "id": "n2-l74-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#6"
+    ],
+    "difficulty": 2,
+    "stem": "このツアーでは、参加者一人（　）一枚ずつ、記念の絵はがきを差し上げます。",
+    "options": [
+      "にかけて",
+      "につき",
+      "にとって",
+      "につけ"
+    ],
+    "answer": 1,
+    "full": "このツアーでは、参加者一人 につき 一枚ずつ、記念の絵はがきを差し上げます。",
+    "tr": {
+      "zh": "本次旅行团每位参加者赠送一张纪念明信片。",
+      "en": "On this tour, each participant will receive one commemorative postcard."
+    },
+    "why": {
+      "zh": "线索：空格前是数量「一人」，后面是「一枚ずつ」，在说分配的比例。\n规则：数量词＋「につき」＝每……（单位比率）：「一人につき一枚」＝每人一张。\n辨析：「につき」前面是名词时，在告示里是“因为”（「満席につき」）；前面是数量词时才是“每”。",
+      "en": "Clue: The blank follows the number 「一人」 and comes before 「一枚ずつ」: a rate of distribution.\nRule: number ＋ 「につき」 = per … (a unit rate): 「一人につき一枚」 = one each.\nContrast: After a noun in a notice, 「につき」 means \"due to\" (「満席につき」); only after a number does it mean \"per\"."
+    },
+    "wrong": [
+      {
+        "zh": "「にかけて」是“从……到……”（时间、范围），「にかけては」是“在……方面”，都不表示“每人”。",
+        "en": "「にかけて」 marks a span (from … to …), and 「にかけては」 means \"when it comes to …\"; neither means \"per person\"."
+      },
+      null,
+      {
+        "zh": "「にとって」是“对……来说”，后接评价（重要、难等），不表示分配的单位。",
+        "en": "「にとって」 (\"for/to someone\") is followed by an evaluation, not a per-unit allotment."
+      },
+      {
+        "zh": "「につけ」是“每当……就（产生某种感情）”，不表示单位比率。",
+        "en": "「につけ」 means \"whenever (a feeling arises)\", not a unit rate."
+      }
+    ]
+  },
+  {
+    "id": "n2-l74-018",
+    "type": "narabe",
+    "refs": [
+      "lesson74#6"
+    ],
+    "difficulty": 1,
+    "stem": "この駐車場は [_] [_] [★] [_]。",
+    "options": [
+      "かかる",
+      "三百円",
+      "一時間",
+      "につき"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "この駐車場は 一時間 につき 三百円 かかる。",
+    "tr": {
+      "zh": "这个停车场每小时收费三百日元。",
+      "en": "This car park costs 300 yen per hour."
+    },
+    "why": {
+      "zh": "线索：「につき」前面接数量词表示“每……”；句尾要动词「かかる」（花费）。\n怎么排：「一時間＋につき」＝每小时；金额「三百円」是花费的数额，放在「かかる」前；「かかる」放最后。顺序：一時間 → につき → 三百円 → かかる，★ 是「三百円」。\n容易错：排成「三百円につき一時間」，意思反了。作单位的「一時間」放在「につき」前，数额放后面。",
+      "en": "Clue: 「につき」 after a number means \"per …\", and the sentence needs the verb 「かかる」 (it costs) at the end.\nOrder: 「一時間」 ＋ 「につき」 = per hour; the amount 「三百円」 goes before 「かかる」, which comes last: 一時間 → につき → 三百円 → かかる. The ★ is 「三百円」.\nTrap: 「三百円につき一時間」, which flips the meaning. The unit, 「一時間」, goes before 「につき」 and the amount after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-l74-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#4"
+    ],
+    "difficulty": 2,
+    "stem": "大学時代に親しかった友人とは、五年前に彼の結婚式で（　）。今ごろ元気にしているだろうか。",
+    "options": [
+      "会うたびに連絡を取っている",
+      "会ったきり連絡を取っていない",
+      "会って以来連絡を取り続けている",
+      "会ったあげく連絡を取っていない"
+    ],
+    "answer": 1,
+    "full": "大学時代に親しかった友人とは、五年前に彼の結婚式で会ったきり連絡を取っていない。今ごろ元気にしているだろうか。",
+    "tr": {
+      "zh": "大学时代要好的那位朋友，五年前在他的婚礼上见过一面之后就再没联系。不知他现在过得好不好。",
+      "en": "I haven't been in touch with my close friend from university since I saw him at his wedding five years ago. I wonder how he is doing now."
+    },
+    "why": {
+      "zh": "线索：后一句「元気にしているだろうか」说明不知道对方的近况，也就是五年来一直没有联系。\n规则：「动词た形＋きり」＋否定＝那次之后，本该有的下文一直没有出现（「出かけたきり戻らない」「会ったきり連絡がない」）。",
+      "en": "Clue: The next sentence, 「元気にしているだろうか」, shows the speaker doesn't know how the friend is, so there has been no contact for five years.\nRule: 「verb ta-form ＋ きり」 ＋ negative = since that one time, what should have followed never has (「出かけたきり戻らない」「会ったきり連絡がない」)."
+    },
+    "wrong": [
+      {
+        "zh": "「たびに」是“每次……都”，和「五年前に」这一次的事不合；一直有联系也就不会说「元気にしているだろうか」。",
+        "en": "「たびに」 means \"every time\", which doesn't fit the single occasion 「五年前に」; and someone in regular contact wouldn't say 「元気にしているだろうか」."
+      },
+      null,
+      {
+        "zh": "「会って以来連絡を取り続けている」是“从那以后一直保持联系”，那就应该知道对方的近况，和后一句矛盾。",
+        "en": "「会って以来連絡を取り続けている」 means they have kept in touch ever since; then the speaker would know how he is, which contradicts the next sentence."
+      },
+      {
+        "zh": "「あげく」前面是折腾了很久的过程，“在婚礼上见了一面”不是这样的过程。",
+        "en": "「あげく」 follows a long, wearing process; meeting once at a wedding isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n2-l74-020",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#3"
+    ],
+    "difficulty": 2,
+    "stem": "同じ内容の提案であっても、説明のしかた（　）、相手に与える印象がまったく違ってしまうこともある。",
+    "options": [
+      "のあまり",
+      "に限って",
+      "にかけては",
+      "次第では"
+    ],
+    "answer": 3,
+    "full": "同じ内容の提案であっても、説明のしかた次第では、相手に与える印象がまったく違ってしまうこともある。",
+    "tr": {
+      "zh": "即使是内容相同的提案，有时说明的方式不同，给对方的印象就会完全不一样。",
+      "en": "Even with a proposal of the same content, depending on how it is explained, the impression it makes on the other person can sometimes be completely different."
+    },
+    "why": {
+      "zh": "线索：前面是名词「説明のしかた」，后面是「まったく違ってしまうこともある」：在某种说明方式下，会出现这样的结果。\n规则：「名词＋次第で」＝结果由这个名词决定；加上「は」的「次第では」＝根据它的情况，有可能出现某个特定的结果，后面常是「〜こともある」「〜かもしれない」（「天候次第では中止になることもある」）。",
+      "en": "Clue: The noun 「説明のしかた」 comes before the blank and 「まったく違ってしまうこともある」 after it: with some ways of explaining, this is what can happen.\nRule: 「noun ＋ 次第で」 = the result is decided by that noun; with 「は」, 「次第では」 = depending on how it turns out, one particular result is possible, often followed by 「〜こともある」「〜かもしれない」 (「天候次第では中止になることもある」)."
+    },
+    "wrong": [
+      {
+        "zh": "「のあまり」是“过于……以致”，前面是感情或程度的词（「緊張のあまり」），「説明のしかた」不是。",
+        "en": "「のあまり」 means \"from too much …\" and follows a word of feeling or degree (「緊張のあまり」); 「説明のしかた」 isn't one."
+      },
+      {
+        "zh": "「に限って」是“偏偏……”，前面是特定的人或时候（「急ぐ日に限って」），不表示结果取决于什么。",
+        "en": "「に限って」 means \"of all times / … of all people\" and follows a particular person or occasion (「急ぐ日に限って」); it doesn't say what the result depends on."
+      },
+      {
+        "zh": "「にかけては」后面接“谁也比不上”这类能力评价，不接「印象が違ってしまうこともある」。",
+        "en": "「にかけては」 leads to praise of an ability such as \"second to none\", not to 「印象が違ってしまうこともある」."
+      },
+      null
+    ]
+  }
+]

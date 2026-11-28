@@ -1,0 +1,63 @@
+{
+  "character": "道",
+  "level": "n5",
+  "lesson": 23,
+  "meanings": {
+    "es": ["camino", "calle"],
+    "en": ["road, path", "street"]
+  },
+  "onyomi": ["ドウ"],
+  "kunyomi": ["みち"],
+  "strokes": 12,
+  "examples": [
+    {
+      "word": "道[みち]",
+      "meaning": {
+        "es": "calle",
+        "en": "street"
+      }
+    },
+    {
+      "word": "北海道[ほっかいどう]",
+      "meaning": {
+        "es": "Hokkaido",
+        "en": "Hokkaido"
+      }
+    },
+    {
+      "word": "柔道[じゅうどう]",
+      "meaning": {
+        "es": "judo",
+        "en": "judo"
+      }
+    },
+    {
+      "word": "道路[どうろ]",
+      "meaning": {
+        "es": "carretera",
+        "en": "road, highway"
+      }
+    },
+    {
+      "word": "鉄道[てつどう]",
+      "meaning": {
+        "es": "ferrocarril",
+        "en": "railway"
+      }
+    },
+    {
+      "word": "武道[ぶどう]",
+      "meaning": {
+        "es": "artes marciales",
+        "en": "martial arts"
+      }
+    },
+    {
+      "word": "書道[しょどう]",
+      "meaning": {
+        "es": "caligrafía",
+        "en": "calligraphy"
+      }
+    }
+  ]
+}

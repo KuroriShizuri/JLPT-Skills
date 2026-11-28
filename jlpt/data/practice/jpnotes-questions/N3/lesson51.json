@@ -1,0 +1,590 @@
+[
+  {
+    "id": "n3-l51-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#1"
+    ],
+    "difficulty": 1,
+    "stem": "今日は涼しい（　）、寒いくらいだ。上着を持ってくればよかった。",
+    "options": [
+      "というより",
+      "といっても",
+      "というと",
+      "とおり"
+    ],
+    "answer": 0,
+    "full": "今日は涼しいというより、寒いくらいだ。上着を持ってくればよかった。",
+    "tr": {
+      "zh": "今天与其说凉快，不如说都有点冷了。要是带件外套来就好了。",
+      "en": "It's not so much cool today as cold. I should have brought a jacket."
+    },
+    "why": {
+      "zh": "线索：前面说「涼しい」，后面换成程度更重的「寒いくらいだ」，接着后悔没带外套：说话人觉得“凉快”这个词不够准确。\n规则：「AというよりB」＝与其说A，不如说B：先举出一个说法，再换成说话人认为更贴切的B。",
+      "en": "Clue: 「涼しい」 comes first, then the stronger 「寒いくらいだ」, then regret about the jacket: the speaker finds \"cool\" not quite the right word.\nRule: 「AというよりB」 = not so much A as B: you name one description, then swap in B, the one you think fits better."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「といっても」是把程度往小里说（虽说……其实没那么……），而这里是往更冷的方向修正。",
+        "en": "「といっても」 scales the claim down; here the speaker scales it up (cool → cold)."
+      },
+      {
+        "zh": "「というと」是“说到……就想到……”，用于引出联想，不是修正说法。",
+        "en": "「というと」 introduces an association (\"speaking of…\"), not a correction."
+      },
+      {
+        "zh": "「とおり」表示“和……一样”，「涼しいとおり、寒い」意思不通。",
+        "en": "「とおり」 means \"just as\"; 「涼しいとおり、寒い」 makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n3-l51-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#1"
+    ],
+    "difficulty": 2,
+    "stem": "彼の話し方は、説明している（　）、怒っているように聞こえた。",
+    "options": [
+      "というより",
+      "といえば",
+      "とおりに",
+      "からといって"
+    ],
+    "answer": 0,
+    "full": "彼の話し方は、説明しているというより、怒っているように聞こえた。",
+    "tr": {
+      "zh": "他的说话方式，与其说是在解释，不如说听起来像在发火。",
+      "en": "The way he spoke sounded less like explaining and more like being angry."
+    },
+    "why": {
+      "zh": "线索：「説明している」和后面的「怒っているように聞こえた」是对同一种说话方式的两种描述，说话人选了后者。\n规则：「普通形＋というより」把前一个说法换掉，引出更贴切的说法：「説明しているというより、怒っている」。",
+      "en": "Clue: 「説明している」 and 「怒っているように聞こえた」 are two descriptions of the same way of talking, and the speaker settles on the second.\nRule: Plain form ＋ 「というより」 drops the first description and brings in a better-fitting one: 「説明しているというより、怒っている」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「といえば」是“说到……”，引出联想话题，不能连接两种对比的说法。",
+        "en": "「といえば」 brings up an associated topic; it can't set two descriptions against each other."
+      },
+      {
+        "zh": "「とおりに」是“按照……”，「説明しているとおりに怒っている」意思不通。",
+        "en": "「とおりに」 means \"according to\"; it gives no sense here."
+      },
+      {
+        "zh": "「からといって」后面通常接否定（并不是因为……就……），这里后面是肯定的判断。",
+        "en": "「からといって」 is followed by a negative (\"just because… doesn't mean\"); here the clause is affirmative."
+      }
+    ]
+  },
+  {
+    "id": "n3-l51-003",
+    "type": "narabe",
+    "refs": [
+      "lesson51#1"
+    ],
+    "difficulty": 2,
+    "stem": "今やっていることは、[★] [_] [_] [_] 延長のようなものです。",
+    "options": [
+      "むしろ",
+      "趣味の",
+      "仕事",
+      "というより"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "今やっていることは、仕事というよりむしろ趣味の延長のようなものです。",
+    "tr": {
+      "zh": "我现在做的事，与其说是工作，不如说更像是爱好的延伸。",
+      "en": "What I'm doing now is less a job than an extension of my hobby."
+    },
+    "why": {
+      "zh": "线索：有「というより」和「むしろ」，组成「AというよりむしろB」（与其说A，不如说B）。\n怎么排：被换掉的说法A「仕事」放在「というより」前；「むしろ」引出更贴切的B；「趣味の」修饰空格后的「延長」，放在最后。顺序：仕事 → というより → むしろ → 趣味の，★ 是「仕事」。\n容易错：把「仕事」和「趣味の」对调。说话人想说的是“更像爱好”，所以「趣味の」在「むしろ」后面，紧挨着「延長」。",
+      "en": "Clue: 「というより」 and 「むしろ」 make 「AというよりむしろB」 (not so much A as B).\nOrder: The label being replaced, 「仕事」, goes before 「というより」; 「むしろ」 brings in the better one; 「趣味の」 modifies 「延長」 after the blanks, so it goes last: 仕事 → というより → むしろ → 趣味の. The ★ is 「仕事」.\nTrap: Swapping 「仕事」 and 「趣味の」. The speaker means it's more like a hobby, so 「趣味の」 comes after 「むしろ」, right before 「延長」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l51-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#2"
+    ],
+    "difficulty": 1,
+    "stem": "先週、家族で海外旅行に行った。海外（　）、近くの韓国に二泊しただけだが。",
+    "options": [
+      "といっても",
+      "というより",
+      "といえば",
+      "とおり"
+    ],
+    "answer": 0,
+    "full": "先週、家族で海外旅行に行った。海外といっても、近くの韓国に二泊しただけだが。",
+    "tr": {
+      "zh": "上周全家去了国外旅行。虽说是国外，其实只是去了很近的韩国住了两晚。",
+      "en": "Last week my family went abroad. Well, \"abroad\" — we just spent two nights in nearby Korea."
+    },
+    "why": {
+      "zh": "线索：前面说「海外旅行に行った」，后面马上补充「近くの 韓国に 二泊しただけ」，「だけ」表明实际没那么了不起。\n规则：「AといってもB」＝虽说是A，其实程度没那么高：先承认A，再用B打折扣，B里常有「だけ」「しか〜ない」「ぐらい」。",
+      "en": "Clue: After 「海外旅行に行った」 comes 「近くの 韓国に 二泊しただけ」; 「だけ」 shows it was less grand than it sounds.\nRule: 「AといってもB」 = it may be A, but not to the degree you'd think: grant A, then scale it down with B, which often has 「だけ」, 「しか〜ない」 or 「ぐらい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「というより」是换一个更准确的说法，但韩国本来就是国外，并不是修正“国外”这个说法。",
+        "en": "「というより」 swaps in a more accurate label, but Korea *is* abroad; nothing is being relabelled."
+      },
+      {
+        "zh": "「といえば」是由话题引出联想（说到国外就想到……），后面不会是“只住了两晚”这种限定。",
+        "en": "「といえば」 leads to an association, not to a \"just two nights\" qualification."
+      },
+      {
+        "zh": "「とおり」是“正如……”，名词后面还需要「の」，意思也不通。",
+        "en": "「とおり」 (\"just as\") needs 「の」 after a noun and makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n3-l51-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#2"
+    ],
+    "difficulty": 2,
+    "stem": "A「田中さん、ピアノが弾けるんですか。」\nB「弾ける（　）、子どものころに少し習っただけですよ。」",
+    "options": [
+      "といっても",
+      "のに",
+      "ても",
+      "というと"
+    ],
+    "answer": 0,
+    "full": "A「田中さん、ピアノが弾けるんですか。」  B「弾けるといっても、子どものころに少し習っただけですよ。」",
+    "tr": {
+      "zh": "A：田中，你会弹钢琴吗？ B：虽说会弹，也只是小时候学过一点而已。",
+      "en": "A: Tanaka, you can play the piano? B: Well, I can, but I only took a few lessons as a kid."
+    },
+    "why": {
+      "zh": "线索：B先接过A的「弾ける」，后面用「少し 習っただけ」降低程度，是谦虚的回答。\n规则：「普通形＋といっても」＝虽说……其实没那么……，常用来谦虚地给自己的话打折扣。",
+      "en": "Clue: B picks up A's 「弾ける」 and then plays it down with 「少し 習っただけ」 — a modest reply.\nRule: Plain form ＋ 「といっても」 = \"I may…, but not really…\", often used to modestly scale down what one just admitted."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「のに」表示“明明……却……”的不满或意外，和后面的补充说明接不上。",
+        "en": "「のに」 expresses frustration or surprise (\"even though\"); it doesn't introduce a qualification."
+      },
+      {
+        "zh": "「ても」是假设让步“即使会弹也……”，后面应是不受影响的结果，不是补充说明。",
+        "en": "「ても」 is a hypothetical \"even if\", followed by an unaffected result — not a qualification."
+      },
+      {
+        "zh": "「というと」是“说到……”，引出联想或确认，不能用来给自己的话打折扣。",
+        "en": "「というと」 (\"speaking of\") introduces an association; it can't play down one's own claim."
+      }
+    ]
+  },
+  {
+    "id": "n3-l51-006",
+    "type": "narabe",
+    "refs": [
+      "lesson51#2"
+    ],
+    "difficulty": 2,
+    "stem": "[★] [_] [_] [_] まだ一人もいない。",
+    "options": [
+      "部下は",
+      "課長に",
+      "といっても",
+      "なった"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "課長になったといっても部下はまだ一人もいない。",
+    "tr": {
+      "zh": "虽说当上了科长，手下却一个人都还没有。",
+      "en": "I may have become section chief, but I don't have a single subordinate yet."
+    },
+    "why": {
+      "zh": "线索：有「といっても」，句尾「まだ 一人も いない」是打了折扣的实际情况。\n怎么排：「課長に なった」先连（当上科长），接「といっても」；后半句的主题「部下は」放在「まだ一人もいない」前。顺序：課長に → なった → といっても → 部下は，★ 是「課長に」。\n容易错：把「部下は」放进前半句。“手下一个都没有”是打折扣的内容，「部下は」要和句尾的「いない」放在一起。",
+      "en": "Clue: One piece is 「といっても」, and 「まだ 一人も いない」 at the end is the scaled-down reality.\nOrder: 「課長に なった」 (became section chief) joins first, then 「といっても」; the second half's topic 「部下は」 goes before 「まだ一人もいない」: 課長に → なった → といっても → 部下は. The ★ is 「課長に」.\nTrap: Putting 「部下は」 in the first half. \"No subordinates yet\" is the scaled-down part, so 「部下は」 belongs with 「いない」 at the end."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l51-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#3"
+    ],
+    "difficulty": 1,
+    "stem": "A「来月、京都に行くんです。」\nB「京都（　）、ちょうど紅葉がきれいな時期ですね。」",
+    "options": [
+      "といえば",
+      "といっても",
+      "というより",
+      "とおりに"
+    ],
+    "answer": 0,
+    "full": "A「来月、京都に行くんです。」  B「京都といえば、ちょうど紅葉がきれいな時期ですね。」",
+    "tr": {
+      "zh": "A：我下个月要去京都。 B：说到京都，正好是红叶漂亮的时候呢。",
+      "en": "A: I'm going to Kyoto next month. B: Kyoto — that's just when the autumn leaves are at their best."
+    },
+    "why": {
+      "zh": "线索：B接过A提到的「京都」，后面说的是由京都想到的事（红叶的季节）。\n规则：「名词＋といえば」＝说到……（就想到……）：由一个话题引出和它相关的典型联想，常用来接对方的话。",
+      "en": "Clue: B picks up 「京都」 from A, and what follows is something Kyoto brings to mind (the autumn-leaf season).\nRule: Noun ＋ 「といえば」 = speaking of… (it makes me think of…): a topic leads to a typical association, often used to pick up what the other person said."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「といっても」是“虽说是京都，其实……”，用于降低程度，后面不是联想。",
+        "en": "「といっても」 plays down a claim; what follows here is an association, not a qualification."
+      },
+      {
+        "zh": "「というより」是“与其说京都不如说……”，这里没有修正说法的意思。",
+        "en": "「というより」 corrects a description; B isn't correcting anything."
+      },
+      {
+        "zh": "「とおりに」是“按照京都……”，意思不通，名词后还要加「の」。",
+        "en": "「とおりに」 (\"according to\") makes no sense and would need 「の」 after a noun."
+      }
+    ]
+  },
+  {
+    "id": "n3-l51-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#3"
+    ],
+    "difficulty": 1,
+    "stem": "日本の冬の食べ物（　）、やはり鍋料理でしょう。",
+    "options": [
+      "といえば",
+      "といっても",
+      "とおり",
+      "からといって"
+    ],
+    "answer": 0,
+    "full": "日本の冬の食べ物といえば、やはり鍋料理でしょう。",
+    "tr": {
+      "zh": "说到日本冬天的食物，还得是火锅吧。",
+      "en": "When it comes to Japanese winter food, it has to be hot pot."
+    },
+    "why": {
+      "zh": "线索：空格后有「やはり」，接着举出最典型的「鍋料理」。\n规则：「名词＋といえば」引出话题，后面说最先想到的代表事物，常和「やはり／やっぱり」连用。",
+      "en": "Clue: After the blank comes 「やはり」 and then the most typical example, 「鍋料理」.\nRule: Noun ＋ 「といえば」 raises a topic, and what follows is the first, most typical thing it brings to mind — often with 「やはり / やっぱり」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「といっても」用于降低前面说法的程度，后面应是“其实没那么……”的内容。",
+        "en": "「といっても」 scales a claim down; the sentence would need a \"but actually not so much\" follow-up."
+      },
+      {
+        "zh": "「とおり」接名词时要「の」，而且“按照冬天的食物”意思不通。",
+        "en": "「とおり」 needs 「の」 after a noun, and \"just as the winter food\" means nothing."
+      },
+      {
+        "zh": "「からといって」后面一般接否定（并不是因为……就……），这里是肯定的推测。",
+        "en": "「からといって」 is usually followed by a negative (\"just because… doesn't mean\"); this ends in an affirmative guess."
+      }
+    ]
+  },
+  {
+    "id": "n3-l51-009",
+    "type": "narabe",
+    "refs": [
+      "lesson51#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「この町の名物は何ですか。」\nB「この町 [_] [_] [_] [★] ですね。」",
+    "options": [
+      "新鮮な",
+      "魚",
+      "といえば",
+      "やはり"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "A「この町の名物は何ですか。」  B「この町といえばやはり新鮮な魚ですね。」",
+    "tr": {
+      "zh": "A：这个镇的特产是什么？ B：说到这个镇，还得是新鲜的鱼。",
+      "en": "A: What is this town known for? B: When it comes to this town, it has to be fresh fish."
+    },
+    "why": {
+      "zh": "线索：「この 町」后面是空格，选项里有「といえば」和「やはり」，是“说到……还得是……”的说法。\n怎么排：「この町といえば」先连；「やはり」引出代表事物；「新鮮な」修饰「魚」，「魚」接句尾「ですね」。顺序：といえば → やはり → 新鮮な → 魚，★ 是「魚」。\n容易错：把「やはり」放在「新鮮な」和「魚」之间。な形容词「新鮮な」要紧挨在它修饰的名词「魚」前面。",
+      "en": "Clue: 「この 町」 is followed by blanks, and the pieces include 「といえば」 and 「やはり」 — \"when it comes to…, it has to be…\".\nOrder: 「この町といえば」 joins first; 「やはり」 brings in the typical example; 「新鮮な」 modifies 「魚」, which joins the closing 「ですね」: といえば → やはり → 新鮮な → 魚. The ★ is 「魚」.\nTrap: Putting 「やはり」 between 「新鮮な」 and 「魚」. The な-adjective 「新鮮な」 has to sit right before the noun it describes, 「魚」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "rev": 2
+  },
+  {
+    "id": "n3-l51-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#4"
+    ],
+    "difficulty": 1,
+    "stem": "説明書に書いてある（　）組み立てたのに、うまく動かない。",
+    "options": [
+      "とおりに",
+      "といっても",
+      "というより",
+      "たびに"
+    ],
+    "answer": 0,
+    "full": "説明書に書いてあるとおりに組み立てたのに、うまく動かない。",
+    "tr": {
+      "zh": "我是按照说明书上写的组装的，可还是动不了。",
+      "en": "I put it together exactly as the manual says, but it doesn't work properly."
+    },
+    "why": {
+      "zh": "线索：空格前是「説明書に書いてある」（说明书上写的内容），后面是动作「組み立てた」：组装的方法和说明一致。\n规则：「动词（「言う」「言った」「書いてある」）＋とおりに」＝按照……（去做），表示动作和说明、指示一致；后面的「のに」表示照做了，结果却不如意。",
+      "en": "Clue: Before the blank is 「説明書に書いてある」 (what the manual says), and after it the action 「組み立てた」: it was assembled the way the manual says.\nRule: Verb (「言う」, 「言った」, 「書いてある」) ＋ 「とおりに」 = exactly as…, doing something in line with instructions; the following 「のに」 says it was done that way yet didn't work."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「といっても」是“虽说写着……”，用于降低程度，和“组装”接不上。",
+        "en": "「といっても」 qualifies a claim; it doesn't connect \"what's written\" to how it was assembled."
+      },
+      {
+        "zh": "「というより」是修正说法，“与其说写着不如说组装了”意思不通。",
+        "en": "「というより」 corrects a description; \"rather than written, assembled\" means nothing."
+      },
+      {
+        "zh": "「たびに」是“每次……都……”，“每次写着就组装”意思不通。",
+        "en": "「たびに」 means \"every time\"; it makes no sense with 「書いてある」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l51-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#4"
+    ],
+    "difficulty": 2,
+    "stem": "会議は予定（　）、午後3時に終わった。",
+    "options": [
+      "どおり",
+      "とおり",
+      "どおりの",
+      "次第"
+    ],
+    "answer": 0,
+    "full": "会議は予定どおり、午後3時に終わった。",
+    "tr": {
+      "zh": "会议按照预定，在下午3点结束了。",
+      "en": "The meeting ended at 3 p.m., as scheduled."
+    },
+    "why": {
+      "zh": "线索：空格前是名词「予定」，中间没有「の」；后面是逗号和动词句「終わった」。\n规则：「とおり」直接接在名词后时变成浊音「どおり」：「予定どおり」「計画どおり」；用清音「とおり」就要加「の」：「予定のとおり」。",
+      "en": "Clue: Before the blank is the noun 「予定」 with no 「の」, and after it a comma and the verb clause 「終わった」.\nRule: Directly after a noun, 「とおり」 voices to 「どおり」: 「予定どおり」, 「計画どおり」; plain 「とおり」 needs 「の」: 「予定のとおり」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "名词后直接接时要浊化成「どおり」；不浊化的「とおり」要加「の」：「予定のとおり」。",
+        "en": "Directly after a noun it voices to 「どおり」; plain 「とおり」 needs 「の」: 「予定のとおり」."
+      },
+      {
+        "zh": "「どおりの」是修饰名词的形式（予定どおりの時間），后面是逗号和动词句，不能用「の」。",
+        "en": "「どおりの」 modifies a noun (予定どおりの時間); here a clause follows, so 「の」 is wrong."
+      },
+      {
+        "zh": "「次第」是“一……就……”（決まり次第），「予定次第」是“取决于计划”，和“按计划结束”意思不同。",
+        "en": "「次第」 is \"as soon as\" (決まり次第) or \"depending on\"; 「予定次第」 doesn't mean \"as scheduled\"."
+      }
+    ],
+    "rev": 1
+  },
+  {
+    "id": "n3-l51-012",
+    "type": "narabe",
+    "refs": [
+      "lesson51#4"
+    ],
+    "difficulty": 1,
+    "stem": "[_] [_] [★] [_] やってみたら、うまくいった。",
+    "options": [
+      "とおりに",
+      "もらった",
+      "先輩に",
+      "教えて"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "先輩に教えてもらったとおりにやってみたら、うまくいった。",
+    "tr": {
+      "zh": "按照前辈教我的方法试着做了，结果很顺利。",
+      "en": "I tried doing it exactly the way my senior colleague taught me, and it worked."
+    },
+    "why": {
+      "zh": "线索：有「とおりに」，后面是动作「やってみたら」，说的是照着什么方法去做。\n怎么排：「教えて もらった」是「〜てもらう」（请别人为我做），教的人「先輩に」放在它前面；「とおりに」接在た形「もらった」后，修饰「やってみた」。顺序：先輩に → 教えて → もらった → とおりに，★ 是「もらった」。\n容易错：把「先輩に」放在「とおりに」后面。「先輩に教えてもらった」整个是「とおりに」的内容，不能拆开。",
+      "en": "Clue: One piece is 「とおりに」, and the action 「やってみたら」 follows: doing something the way someone showed.\nOrder: 「教えて もらった」 is 「〜てもらう」 (have someone do it for me), with the teacher 「先輩に」 before it; 「とおりに」 follows the た-form 「もらった」 and modifies 「やってみた」: 先輩に → 教えて → もらった → とおりに. The ★ is 「もらった」.\nTrap: Putting 「先輩に」 after 「とおりに」. The whole of 「先輩に教えてもらった」 is what 「とおりに」 refers to, so it can't be split."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n3-l51-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#1"
+    ],
+    "difficulty": 2,
+    "stem": "兄の部屋は、本や服をいつも床に置いたままにしていて、部屋（　）、まるで物置のようだ。",
+    "options": [
+      "といえば",
+      "というより",
+      "にとっては",
+      "にしては"
+    ],
+    "answer": 1,
+    "full": "兄の部屋は、本や服をいつも床に置いたままにしていて、部屋というより、まるで物置のようだ。",
+    "tr": {
+      "zh": "哥哥的房间里书和衣服总是堆在地上，与其说是房间，不如说简直像个储藏室。",
+      "en": "My brother's room always has books and clothes left on the floor; it's less a room than a storeroom."
+    },
+    "why": {
+      "zh": "线索：前面是「部屋」，后面是「まるで物置のようだ」：换一个更合适的说法。\n规则：「AというよりB」＝与其说是A，不如说是B，表示B这个说法更贴切。B常带「まるで〜のようだ」「むしろ」。",
+      "en": "Clue: 「部屋」 before the blank, 「まるで物置のようだ」 after it: a more fitting word is being offered.\nRule: 「AというよりB」 = \"B rather than A\": B describes it better. B often comes with 「まるで〜のようだ」 or 「むしろ」."
+    },
+    "wrong": [
+      {
+        "zh": "「といえば」是“说到……”，用来提起话题，后面不是给前面的词换一个说法。",
+        "en": "「といえば」 means \"speaking of …\" and raises a topic; it doesn't replace the word with a better one."
+      },
+      null,
+      {
+        "zh": "「にとっては」是“对……来说”，前面一般是人或组织，后面接评价，「部屋にとっては」意思不通。",
+        "en": "「にとっては」 means \"for …\"; it usually follows a person or group and is followed by a judgement, so 「部屋にとっては」 makes no sense."
+      },
+      {
+        "zh": "「にしては」是“就……来说（和预想不符）”，如「学生にしては」，这里不是和标准比较。",
+        "en": "「にしては」 means \"for a …\" (against expectations), as in 「学生にしては」; nothing is being measured against a standard here."
+      }
+    ]
+  },
+  {
+    "id": "n3-l51-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#5"
+    ],
+    "difficulty": 1,
+    "stem": "この掃除機は値段が少し高いが、音が静かだ（　）、ほかの製品より優れている。",
+    "options": [
+      "というより",
+      "という点で",
+      "にとって",
+      "といっても"
+    ],
+    "answer": 1,
+    "full": "この掃除機は値段が少し高いが、音が静かだという点で、ほかの製品より優れている。",
+    "tr": {
+      "zh": "这款吸尘器价格稍贵，但在声音安静这一点上比其他产品优秀。",
+      "en": "This vacuum cleaner is a little expensive, but it beats other products in that it's quiet."
+    },
+    "why": {
+      "zh": "线索：后面是评价「ほかの製品より優れている」，前面是一个具体特征「音が静かだ」。\n规则：普通形（な形容词加「だ」）＋「という点で」＝在……这一点上，限定评价的方面。\n辨析：「というより」是“与其说A不如说B”，要对同一事物换个说法，这里前后不是这种关系。",
+      "en": "Clue: An evaluation follows, 「ほかの製品より優れている」, and a specific feature comes before, 「音が静かだ」.\nRule: Plain form (な-adjectives with 「だ」) + 「という点で」 = in that…: narrows the evaluation to one aspect.\nContrast: 「というより」 means \"rather than A, B\" and rephrases the same thing; that isn't the relation here."
+    },
+    "wrong": [
+      {
+        "zh": "「というより」（本课第1点）是换个更准确的说法，“与其说安静不如说优秀”不通。",
+        "en": "「というより」 (point 1) rephrases more accurately; \"more superior than quiet\" makes no sense."
+      },
+      null,
+      {
+        "zh": "「にとって」接人或团体（我にとって），不接「静かだ」这种句子。",
+        "en": "「にとって」 follows a person or group (私にとって), not a clause like 「静かだ」."
+      },
+      {
+        "zh": "「といっても」（本课第2点）是“虽说……其实没那么……”，后面应该是降低程度的话，不是「優れている」。",
+        "en": "「といっても」 (point 2) means \"I say…, but not really\", and should be followed by a toning-down, not 「優れている」."
+      }
+    ]
+  },
+  {
+    "id": "n3-l51-015",
+    "type": "bunpou",
+    "refs": [
+      "lesson51#5"
+    ],
+    "difficulty": 2,
+    "stem": "A社とB社の案は、どちらも費用が安い（　）同じだが、完成までの期間はA社のほうが短い。",
+    "options": [
+      "というと",
+      "どころか",
+      "という点では",
+      "に比べて"
+    ],
+    "answer": 2,
+    "full": "A社とB社の案は、どちらも費用が安いという点では同じだが、完成までの期間はA社のほうが短い。",
+    "tr": {
+      "zh": "A公司和B公司的方案在费用低这一点上是一样的，但完成所需的时间A公司更短。",
+      "en": "Company A's and Company B's plans are the same in that both are cheap, but A's would be finished sooner."
+    },
+    "why": {
+      "zh": "线索：「どちらも〜同じだが、期間は…」：先说相同的方面，再说不同的方面。\n规则：「〜という点では」＝在……这一点上；加「は」带对比：这一点相同，别的方面另说。\n辨析：「〜に比べて」要接名词（A社に比べて），而且是比较双方，不能接「安い」。",
+      "en": "Clue: 「どちらも〜同じだが、期間は…」: first the respect in which they're the same, then one where they differ.\nRule: 「〜という点では」 = in that…; 「は」 adds contrast: the same here, other respects are another matter.\nContrast: 「〜に比べて」 follows a noun (A社に比べて) and compares two things; it can't follow 「安い」."
+    },
+    "wrong": [
+      {
+        "zh": "「というと」（本课第3点）是“说到……”，用来引出联想，后面不接「同じだが」。",
+        "en": "「というと」 (point 3) means \"speaking of…\" and brings up an association; it doesn't lead into 「同じだが」."
+      },
+      {
+        "zh": "「どころか」（第39课）是“哪里是……反而……”，和「同じ」意思不通。",
+        "en": "「どころか」 (lesson 39) means \"far from…\"; it makes no sense with 「同じ」."
+      },
+      null,
+      {
+        "zh": "「に比べて」（第50课）接名词，不接形容词「安い」，也不是“在哪一点上相同”。",
+        "en": "「に比べて」 (lesson 50) follows a noun, not the adjective 「安い」, and doesn't say in what respect they're the same."
+      }
+    ]
+  }
+]

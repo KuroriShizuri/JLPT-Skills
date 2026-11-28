@@ -1,0 +1,870 @@
+[
+  {
+    "id": "n3-dk-501",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "「最近の若者は本を読まない」とよく言われる。確かに、ある調査によると、一か月に一冊も本を読まない大学生は半分近くいるそうだ。しかし、私はこの言葉をそのまま信じる気にはなれない。\n大学で教えていると、学生たちが毎日かなりの量の文字を読んでいることが分かる。電車の中ではニュースサイトやSNSを見ているし、レポートのために論文を探して読むこともある。読む量だけを比べれば、昔の学生より多いかもしれない。\n問題は、量ではなく読み方のほうだと思う。スマートフォンで読む文章の多くは短く、分からないところがあっても、すぐに次の記事に移ることができる。自分と同じ意見ばかりが表示されることも少なくない。一方、一冊の本を読むには、何時間も同じテーマについて考え続けなければならない。途中で理解できない部分があれば、前のページに戻って読み直す必要もある。こうした経験を通して、人は自分とは違う考え方に出会い、じっくり考える力を身につけていくのではないだろうか。\nだから私は、学生に「本を読みなさい」とは言わない。その代わり、毎学期一冊だけ、少し難しいと感じる本を最後まで読むという課題を出している。最初は文句を言う学生も多いが、学期の終わりには「読み終えたとき、自分の考えが変わった」と書いてくる学生が必ずいる。\n大切なのは、本という形ではない。時間をかけて一つの文章と向き合う経験なのである。",
+    "tr": {
+      "zh": "人们常说「现在的年轻人不读书」。确实，据某项调查，一个月一本书也不读的大学生将近一半。但是，我无法原样相信这句话。\n在大学教书就会发现，学生们每天都读相当多的文字。在电车上看新闻网站和社交媒体，为了写报告也会查找论文来读。只比较阅读量的话，也许比以前的学生还多。\n我认为问题不在于量，而在于读法。在手机上读的文章大多很短，即使有不懂的地方，也能马上跳到下一篇。显示出来的常常都是和自己相同的意见。而读一本书，必须花好几个小时持续思考同一个主题。中途有不理解的部分，还得翻回前面的页重读。人不正是通过这样的经历，遇到和自己不同的想法，并培养出深入思考的能力吗？\n所以，我不对学生说「去读书」。取而代之，我每学期布置一个作业：只读一本觉得有点难的书，并且读完。一开始抱怨的学生很多，但到学期末，一定会有学生写道「读完的时候，我的想法改变了」。\n重要的不是书这种形式，而是花时间与一篇文章认真面对的经历。",
+      "en": "People often say 'young people today don't read books'. True, according to one survey nearly half of university students don't read a single book a month. But I can't bring myself to take that at face value.\nTeaching at a university, I can see that students read a great deal of text every day. On the train they look at news sites and social media, and they search for and read papers for their reports. Measured by quantity alone, they may read more than students used to.\nThe problem, I think, is not quantity but the way they read. Most of what you read on a phone is short, and if there's something you don't understand you can move straight on to the next article. Often all you're shown are opinions like your own. Reading a whole book, on the other hand, means thinking about the same subject for hours. If there's a part you don't understand, you have to go back a few pages and reread it. Isn't it through experiences like this that people meet ways of thinking different from their own and develop the ability to think things through?\nSo I don't tell students 'read books'. Instead, each term I set one task: read to the end a single book they find a little difficult. At first many students complain, but by the end of term there is always someone who writes, 'When I finished it, my thinking had changed.'\nWhat matters is not the form of a book. It is the experience of spending time facing a single text."
+    },
+    "questions": [
+      {
+        "q": "筆者が「この言葉をそのまま信じる気にはなれない」と言うのはなぜか。",
+        "tr": {
+          "zh": "作者为什么说「この言葉をそのまま信じる気にはなれない」？",
+          "en": "Why does the writer say 「この言葉をそのまま信じる気にはなれない」?"
+        },
+        "options": [
+          "学生たちが、本以外の形で毎日多くの文章を読んでいるから",
+          "調査を行った方法に問題があり、数字が信用できないから",
+          "自分が教える学生は、難しい本でも最後まで読み通しているから",
+          "昔の学生も、今の学生と同じくらい本を読まなかったから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「大学で教えていると、学生たちが毎日かなりの量の文字を読んでいることが分かる」；「電車の中ではニュースサイトやSNSを見ているし」。\n推理：「この言葉」指「最近の若者は本を読まない」。作者紧接着在第二段举出反例：学生每天在新闻网站、SNS、论文上读大量文字，只是形式不是书。所以作者不肯全信这句话。",
+          "en": "Evidence: 「大学で教えていると、学生たちが毎日かなりの量の文字を読んでいることが分かる」; 「電車の中ではニュースサイトやSNSを見ているし」.\nReasoning: 「この言葉」 is 「最近の若者は本を読まない」. Paragraph two answers it at once: students read a great deal every day on news sites, social media and papers, just not in book form. That is why the author won't take the saying at face value."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者引用调查时用了「確かに」，承认了这个数字，并没有说调查方法有问题。",
+            "en": "The author introduces the survey with 「確かに」 — he accepts the figure and never questions how it was done."
+          },
+          {
+            "zh": "读完一本难书是作者布置的作业，而且一开始很多学生还抱怨；这不是他怀疑那句话的理由。",
+            "en": "Finishing a hard book is the assignment he sets, and many students complain at first — it isn't why he doubts the saying."
+          },
+          {
+            "zh": "文中只说现在的阅读量可能比以前的学生多，没有说以前的学生也不读书。",
+            "en": "The text only says students today may read more than before; it never says past students didn't read books either."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、スマートフォンで読む文章にはどんな特徴があるか。",
+        "tr": {
+          "zh": "根据作者的说法，在智能手机上读的文章有什么特点？",
+          "en": "According to the writer, what are the features of texts read on a smartphone?"
+        },
+        "options": [
+          "分からないところがあっても、すぐにほかの記事に移れる。",
+          "長い文章が多いので、途中で読むのをやめてしまいやすい。",
+          "自分とは違う考え方の意見に、たくさん出会うことができる。",
+          "分からない部分があると、前に戻って読み直す必要がある。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「スマートフォンで読む文章の多くは短く、分からないところがあっても、すぐに次の記事に移ることができる」。\n推理：选项把「次の記事に移ることができる」换说成「ほかの記事に移れる」，意思相同。",
+          "en": "Evidence: 「スマートフォンで読む文章の多くは短く、分からないところがあっても、すぐに次の記事に移ることができる」.\nReasoning: The option says the same thing, with 「ほかの記事に移れる」 for 「次の記事に移ることができる」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中说手机上的文章「多くは短く」，不是长。",
+            "en": "The text says most of what is read on phones is short (「多くは短く」), not long."
+          },
+          {
+            "zh": "正相反，常常显示的是「自分と同じ意見ばかり」；和不同的想法相遇是读书带来的。",
+            "en": "The opposite: phones often show 「自分と同じ意見ばかり」; meeting different views is what reading a book brings."
+          },
+          {
+            "zh": "翻回前面重读是读整本书时的情况，不是手机阅读的特点。",
+            "en": "Going back to reread is what reading a whole book requires, not a feature of phone reading."
+          }
+        ]
+      },
+      {
+        "q": "筆者が学生に課題を出しているのはなぜか。",
+        "tr": {
+          "zh": "作者为什么给学生布置作业？",
+          "en": "Why does the writer give the students assignments?"
+        },
+        "options": [
+          "時間をかけて、少し難しい文章を読む経験をさせたいから",
+          "学生が一日に読む文字の量を、昔の学生より増やしたいから",
+          "スマートフォンで短い文章ばかり読む時間を減らしたいから",
+          "本を読まない学生が半分近くいるという調査を変えたいから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「問題は、量ではなく読み方のほうだと思う」；「その代わり、毎学期一冊だけ、少し難しいと感じる本を最後まで読むという課題を出している」。\n推理：第三段说读一本书要花几个小时想同一主题、读不懂就翻回去重读，这样才能学会深入思考。「だから」引出作业：让学生获得“花时间读有点难的文章”的经验。",
+          "en": "Evidence: 「問題は、量ではなく読み方のほうだと思う」; 「その代わり、毎学期一冊だけ、少し難しいと感じる本を最後まで読むという課題を出している」.\nReasoning: Paragraph three says a book makes you think about one theme for hours and go back to reread what you don't follow; that is how you learn to think deeply. 「だから」 leads to the assignment: giving students the experience of spending time on a somewhat hard text."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者明确说问题「量ではなく」，学生读的量已经很多了。",
+            "en": "The author says the problem is 「量ではなく」 — students already read plenty."
+          },
+          {
+            "zh": "作者指出了手机阅读的特点，但没有说要减少用手机的时间。",
+            "en": "He describes phone reading but never says he wants students to spend less time on it."
+          },
+          {
+            "zh": "调查数字只是开头引用的说法，作者关心的是读法，不是改变调查结果。",
+            "en": "The survey is just the opening claim; his concern is how students read, not changing survey figures."
+          }
+        ]
+      },
+      {
+        "q": "筆者がこの文章で最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者在这篇文章中最想说的是什么？",
+          "en": "What does the writer most want to say in this text?"
+        },
+        "options": [
+          "本でなくても、一つの文章とじっくり向き合う経験が大切だ。",
+          "若者は、スマートフォンより本でたくさん読むようにするべきだ。",
+          "読む量が多くても、自分と同じ意見ばかり読むのはよくない。",
+          "今の若者は、昔の若者より多くの文字を読んでいるので心配ない。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「大切なのは、本という形ではない。時間をかけて一つの文章と向き合う経験なのである」。\n推理：结尾用「〜ではない。〜なのである」先否定“书的形式”，再肯定“花时间认真面对一篇文章的经验”，这正是选项说的“不是书也可以”。",
+          "en": "Evidence: 「大切なのは、本という形ではない。時間をかけて一つの文章と向き合う経験なのである」.\nReasoning: The closing 「〜ではない。〜なのである」 first rejects \"the book form\", then affirms \"time spent facing one text\": exactly the option's \"even if it isn't a book\"."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者说他不对学生说「本を読みなさい」，也说重要的不是书这个形式。",
+            "en": "He says he doesn't tell students 「本を読みなさい」, and that the book form is not what matters."
+          },
+          {
+            "zh": "「自分と同じ意見ばかり」只是第三段列举的手机阅读特点之一，不是全文的主旨。",
+            "en": "「自分と同じ意見ばかり」 is one feature of phone reading listed in paragraph 3, not the main point."
+          },
+          {
+            "zh": "读的量多是第二段的事实，但作者紧接着说问题在读法，并不是“不用担心”。",
+            "en": "Reading a lot is a fact from paragraph 2, but he goes on to say the problem is how they read — not that there's nothing to worry about."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n3-dk-502",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "入社したばかりのころ、私は上司に頼まれた資料を、完璧にしてから出そうとしていた。間違いがあると恥ずかしいし、仕事ができない人だと思われたくなかったからだ。そのため、一週間かけて作った資料を見せたとき、上司に「方向が違う」と言われ、最初から作り直すことになったことが何度もあった。\nある日、先輩が「七割できたら、一度見せてみたら」と教えてくれた。正直なところ、未完成のものを見せることには抵抗があった。しかし、言われたとおりにしてみると、上司はすぐに「ここはいらない。この点をもっと詳しく」と具体的に指示してくれた。結果として、資料は前より早く、しかも上司の求める形で完成した。\n考えてみれば、上司が何を必要としているかは、上司にしか分からない。それなのに、一人で考え込んで完璧を目指していたのは、相手のためではなく、自分の評価を下げたくなかったからなのだと思う。\nもちろん、何でも早く見せればいいというわけではない。何も考えずに出せば、かえって上司の時間をむだにしてしまう。自分なりに考えた跡が見えることが前提だ。\n今、私は後輩を指導する立場になった。後輩にも、間違いを恐れて一人で抱え込まないでほしいと伝えている。仕事は一人で完成させるものではなく、途中で周りと確かめ合いながら進めていくものだからだ。",
+    "tr": {
+      "zh": "刚进公司的时候，上司交给我的资料，我总想做到完美再交。因为有错误会很丢脸，我也不想被人认为是不会工作的人。所以，好几次我把花一个星期做好的资料拿给上司看时，被说「方向不对」，只好从头重做。\n有一天，前辈告诉我：「做到七成，就先给他看一次吧。」说实话，把没完成的东西拿出去，我心里很抗拒。但是照着做了以后，上司马上就具体地指示我：「这里不需要。这一点要写得更详细。」结果，资料比以前完成得更快，而且是上司想要的样子。\n仔细想想，上司需要什么，只有上司自己知道。尽管如此，我却一个人闷头思考、追求完美，我想那不是为了对方，而是因为不想让自己的评价下降。\n当然，并不是什么都早点拿出去就好。什么都不想就交上去，反而会浪费上司的时间。前提是要能看出自己思考过的痕迹。\n现在，我成了指导后辈的人。我也告诉后辈，希望他们不要因为害怕出错而一个人扛着。因为工作不是一个人完成的，而是在过程中和周围的人互相确认着推进的。",
+      "en": "When I had just joined the company, I tried to make every document my boss asked for perfect before handing it in. Mistakes were embarrassing, and I didn't want to be seen as someone who couldn't do the job. So, many times, when I showed a document I'd spent a week on, my boss said 'this is going in the wrong direction' and I had to redo it from scratch.\nOne day a senior colleague advised me: 'Once it's seventy percent done, why not show it to him?' Honestly, I was reluctant to show something unfinished. But when I did as I was told, my boss immediately gave me specific instructions: 'This part isn't needed. Go into more detail on this point.' As a result, the document was finished faster than before, and in the form my boss wanted.\nCome to think of it, only my boss knew what he needed. Even so, I had shut myself away aiming for perfection — not for his sake, I think, but because I didn't want my own reputation to suffer.\nOf course, that doesn't mean showing everything early is good. Handing something in without thinking only wastes your boss's time. It must show that you've thought it through in your own way.\nNow I'm in a position to guide junior staff. I tell them, too, not to keep things to themselves for fear of mistakes. Because work isn't something you finish alone; it's something you move forward while checking with the people around you along the way."
+    },
+    "questions": [
+      {
+        "q": "筆者が入社したばかりのころ、資料を何度も作り直すことになったのはなぜか。",
+        "tr": {
+          "zh": "作者刚进公司的时候，为什么资料要重做好多次？",
+          "en": "When the writer had just joined the company, why did the documents have to be redone many times?"
+        },
+        "options": [
+          "完成するまで見せず、方向の違いに途中で気づけなかったから",
+          "資料に間違いが多く、上司に何度も注意されてしまったから",
+          "一週間では時間が足りず、完璧な資料が作れなかったから",
+          "先輩に言われたとおり、七割の段階で上司に見せていたから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「私は上司に頼まれた資料を、完璧にしてから出そうとしていた」；「一週間かけて作った資料を見せたとき、上司に「方向が違う」と言われ、最初から作り直すことになった」。\n推理：作者要做到完美才交，所以一周后才第一次给上司看；方向错了，到最后才知道，只好从头重做。选项的“完成前不给看、中途没发现方向不对”就是这个意思。",
+          "en": "Evidence: 「私は上司に頼まれた資料を、完璧にしてから出そうとしていた」; 「一週間かけて作った資料を見せたとき、上司に「方向が違う」と言われ、最初から作り直すことになった」.\nReasoning: Wanting it perfect first, the author showed the boss nothing until a week later, so a wrong direction only came to light at the end and the work had to start over. That is the option's \"didn't show it before it was done, so never noticed the wrong direction\"."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "被指出的是「方向が違う」，不是错误多。",
+            "en": "He was told 「方向が違う」 (wrong direction), not that it had many mistakes."
+          },
+          {
+            "zh": "文中没有说时间不够；问题是一周后才给上司看，方向不对。",
+            "en": "Nothing says a week wasn't enough; the problem was showing it only after a week, in the wrong direction."
+          },
+          {
+            "zh": "七成就给上司看是后来照前辈的建议做的，结果反而更快完成了。",
+            "en": "Showing it at 70% came later, on a senior's advice — and it made things faster."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、自分が完璧を目指していた本当の理由は何だったと考えているか。",
+        "tr": {
+          "zh": "作者认为，自己追求完美的真正原因是什么？",
+          "en": "What does the writer think was the real reason they aimed for perfection?"
+        },
+        "options": [
+          "自分の評価を下げたくなかったから",
+          "上司の時間をむだにしたくなかったから",
+          "上司のために、いい資料を作りたかったから",
+          "先輩にそうするように教えられたから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「一人で考え込んで完璧を目指していたのは、相手のためではなく、自分の評価を下げたくなかったからなのだと思う」。\n推理：「AではなくB」否定了A“为了对方（上司）”，肯定B：真正的理由是不想让自己的评价下降。",
+          "en": "Evidence: 「一人で考え込んで完璧を目指していたのは、相手のためではなく、自分の評価を下げたくなかったからなのだと思う」.\nReasoning: 「AではなくB」 rejects A, \"for the other person (the boss)\", and affirms B: the real reason was not wanting to look worse."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "浪费上司时间是第四段讲「什么都不想就交」时的问题，不是追求完美的理由。",
+            "en": "Wasting the boss's time is the risk of handing things in thoughtlessly (paragraph four), not the reason for perfectionism."
+          },
+          {
+            "zh": "文中明确否定了：「相手のためではなく」。",
+            "en": "The text rules this out: 「相手のためではなく」."
+          },
+          {
+            "zh": "前辈教的是做到七成就给上司看，正好相反。",
+            "en": "The senior taught the opposite — show it at seventy percent."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、資料を早く見せるときに必要なことは何か。",
+        "tr": {
+          "zh": "根据作者的说法，尽早拿资料给别人看时，需要做的是什么？",
+          "en": "According to the writer, what is needed when showing documents early?"
+        },
+        "options": [
+          "自分なりに考えたことが分かるようにすること",
+          "見せる部分には、間違いが一つもないようにすること",
+          "上司の時間があるときを選んで見せること",
+          "上司に見せる前に、先輩に確認してもらうこと"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「何も考えずに出せば、かえって上司の時間をむだにしてしまう。自分なりに考えた跡が見えることが前提だ」。\n推理：「前提」＝先要满足的条件。早点给上司看可以，但条件是「自分なりに考えた跡が見える」，也就是选项“让人看得出自己思考过”。",
+          "en": "Evidence: 「何も考えずに出せば、かえって上司の時間をむだにしてしまう。自分なりに考えた跡が見えることが前提だ」.\nReasoning: 「前提」 = the condition that must be met first. Showing work early is fine provided 「自分なりに考えた跡が見える」, i.e. the option's \"make your own thinking visible\"."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有要求给上司看的部分完全没有错误；作者正是不再追求完美。",
+            "en": "Nothing says the part shown must be error-free — he has stopped aiming for perfection."
+          },
+          {
+            "zh": "第四段提到的是浪费上司的时间，但没有说要挑上司有空的时候。",
+            "en": "Paragraph 4 mentions wasting the boss's time, but says nothing about picking a moment when the boss is free."
+          },
+          {
+            "zh": "前辈只是给了建议，没有说要先让前辈确认。",
+            "en": "The senior only gave advice; nothing says to have the senior check it first."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "在这篇文章中，作者最想说的是什么？",
+          "en": "What does the writer most want to say in this text?"
+        },
+        "options": [
+          "仕事は一人で抱え込まず、周りと確かめ合いながら進めるものだ。",
+          "資料は完璧を目指さず、七割できた段階で上司に出すべきだ。",
+          "間違いを恐れずに、できるだけ早く何でも上司に見せることが大切だ。",
+          "後輩には、失敗しないように一人で完璧に仕上げさせるべきだ。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「仕事は一人で完成させるものではなく、途中で周りと確かめ合いながら進めていくものだからだ」。\n推理：结尾作者把自己的经验总结成一般道理：工作不是一个人做完的，要中途和周围的人互相确认着推进。选项就是这句的改写。",
+          "en": "Evidence: 「仕事は一人で完成させるものではなく、途中で周りと確かめ合いながら進めていくものだからだ」.\nReasoning: The ending turns the author's experience into a general rule: work isn't finished alone but moved forward while checking with others along the way. The option restates this sentence."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「七割」只是前辈的一个建议，作者的结论是中途和周围确认，而且还要有自己思考的痕迹。",
+            "en": "「七割」 was just a senior's tip; his conclusion is about checking with others along the way, with your own thinking visible."
+          },
+          {
+            "zh": "作者明确说「何でも早く見せればいいというわけではない」。",
+            "en": "He says outright 「何でも早く見せればいいというわけではない」."
+          },
+          {
+            "zh": "正相反，作者告诉后辈不要怕出错一个人扛着。",
+            "en": "The opposite: he tells juniors not to fear mistakes and carry everything alone."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n3-dk-503",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "最近、レストランを選ぶとき、インターネットの口コミを見ない人はほとんどいないだろう。私もその一人で、点数の高い店を選べば、まず失敗しないと思っていた。\nところが先日、出張先で携帯の電池が切れてしまい、口コミを調べられないまま、駅の近くの小さな定食屋に入った。店は古く、メニューも少なかったが、出てきた魚の煮物は、これまで食べた中でいちばんと言っていいほどおいしかった。帰ってから調べてみると、その店の点数は平均よりかなり低かった。「店がせまい」「店員が無愛想だ」といった意見が多かったからだ。\nこの経験から、私は二つのことに気づいた。一つは、口コミの点数は味だけで決まるわけではないということだ。店の広さや接客など、書く人が何を大切にするかによって、評価は大きく変わる。もう一つは、口コミを読んでから店に行くと、自分の舌で判断する前に、他人の意見で味を決めてしまいがちだということである。点数の高い店では、「おいしいはずだ」と思いながら食べているのではないだろうか。\nもちろん、口コミは便利なもので、知らない町で店を探すときには役に立つ。私も使うのをやめるつもりはない。ただ、ときには何も調べずに店に入ってみるのもいいと思う。たとえ失敗しても、自分で見つけた店の味は、他人がつけた点数よりも確かな記憶として残るはずだ。",
+    "tr": {
+      "zh": "如今选餐厅的时候，大概没有人不看网上的评价吧。我也是其中之一，以为只要选评分高的店，基本就不会踩雷。\n可是前几天，出差时手机没电了，我没能查评价，就走进了车站附近的一家小定食店。店很旧，菜单也很少，但端上来的炖鱼好吃到可以说是我吃过的最好吃的。回来以后一查，那家店的评分比平均低不少，因为「店面窄」「店员态度冷淡」之类的意见很多。\n从这次经历中，我注意到两件事。一是评价的分数并不只由味道决定。根据写评价的人看重什么，比如店面大小、待客态度等，评价会有很大不同。二是看了评价再去店里，往往在用自己的舌头判断之前，就已经被别人的意见决定了味道。在评分高的店里，我们是不是一边想着「应该很好吃」一边吃呢？\n当然，评价很方便，在陌生的城市找店时很有用。我也不打算不用。只是，我觉得偶尔什么都不查就走进一家店也不错。即使失败了，自己发现的店的味道，也一定会比别人打的分数更真切地留在记忆里。",
+      "en": "These days hardly anyone chooses a restaurant without looking at online reviews. I'm one of them, and I used to think that if I picked a place with a high score I could hardly go wrong.\nBut the other day, on a business trip, my phone battery died, and without being able to check reviews I walked into a small set-meal restaurant near the station. The place was old and the menu was short, but the simmered fish they brought me was so good it was practically the best I'd ever eaten. When I looked it up after getting home, its score was well below average, because many reviews said things like 'the place is cramped' and 'the staff are unfriendly'.\nFrom this I realised two things. One is that a review score isn't decided by taste alone. Depending on what the writer cares about — the size of the place, the service and so on — the rating changes a lot. The other is that when you read reviews before going, you tend to let other people's opinions decide how the food tastes before your own tongue does. At a highly rated place, aren't we eating while thinking 'this must be good'?\nOf course reviews are convenient, and they help when you're looking for somewhere to eat in an unfamiliar town. I have no intention of giving them up. Still, I think it's good now and then to walk into a place without looking anything up. Even if it's a flop, the taste of a place you found yourself will surely stay in your memory more firmly than a score someone else gave."
+    },
+    "questions": [
+      {
+        "q": "筆者が口コミを調べずに定食屋に入ったのはなぜか。",
+        "tr": {
+          "zh": "作者为什么没查评价就走进了那家定食店？",
+          "en": "Why did the writer go into the set-meal restaurant without checking the reviews?"
+        },
+        "difficulty": 1,
+        "options": [
+          "携帯の電池が切れていたから",
+          "口コミを信じないことにしていたから",
+          "その店の点数が低いことを知っていたから",
+          "出張先の人にすすめられたから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「出張先で携帯の電池が切れてしまい、口コミを調べられないまま、駅の近くの小さな定食屋に入った」。\n推理：「〜てしまい」在这里表示原因：手机没电了，所以没法查评价（「調べられないまま」＝在查不了的状态下）就进了店，不是主动不查。",
+          "en": "Evidence: 「出張先で携帯の電池が切れてしまい、口コミを調べられないまま、駅の近くの小さな定食屋に入った」.\nReasoning: Here 「〜てしまい」 gives the cause: the phone died, so the author went in unable to check reviews (「調べられないまま」 = still unable to look them up). It wasn't a choice."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "第一段作者说自己也总看评价、相信高分店，并没有决定不信评价。",
+            "en": "In paragraph one the author always used reviews and trusted high scores; there was no decision to distrust them."
+          },
+          {
+            "zh": "店的评分是回家之后才查到的。",
+            "en": "The author only looked up the score after getting home."
+          },
+          {
+            "zh": "文中没有说有人推荐。",
+            "en": "Nobody recommended it in the text."
+          }
+        ]
+      },
+      {
+        "q": "その定食屋の点数が低かったのはなぜか。",
+        "tr": {
+          "zh": "那家定食店的评分为什么低？",
+          "en": "Why was that set-meal restaurant's rating low?"
+        },
+        "options": [
+          "店の広さや接客について、不満を書く人が多かったから",
+          "料理の味について、満足できないという意見が多かったから",
+          "店が古く、メニューも少ないという意見が多かったから",
+          "口コミを書いた人が少なく、平均より低くなったから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「「店がせまい」「店員が無愛想だ」といった意見が多かったからだ」。\n推理：「店がせまい」是店的大小，「店員が無愛想だ」是接待态度，对应选项的“店的大小和接待”。第三段也说评分「味だけで決まるわけではない」。",
+          "en": "Evidence: 「「店がせまい」「店員が無愛想だ」といった意見が多かったからだ」.\nReasoning: 「店がせまい」 is about size and 「店員が無愛想だ」 about service, matching the option's \"size of the shop and service\". Paragraph three adds that scores 「味だけで決まるわけではない」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者说味道非常好，评价里提到的是店面和店员，不是味道。",
+            "en": "The author found the food excellent; the reviews were about the room and the staff, not the taste."
+          },
+          {
+            "zh": "店旧、菜单少是作者自己的观察，评价里写的是「店がせまい」「店員が無愛想だ」。",
+            "en": "Old and few dishes is the author's own impression; the reviews said 「店がせまい」「店員が無愛想だ」."
+          },
+          {
+            "zh": "文中没有提到写评价的人数。",
+            "en": "The text says nothing about how many people wrote reviews."
+          }
+        ]
+      },
+      {
+        "q": "「他人の意見で味を決めてしまいがちだ」とはどういうことか。",
+        "tr": {
+          "zh": "「他人の意見で味を決めてしまいがちだ」是什么意思？",
+          "en": "What does 「他人の意見で味を決めてしまいがちだ」 mean?"
+        },
+        "options": [
+          "点数が高いと、食べる前からおいしいと決めてしまう。",
+          "口コミでほめられている料理ばかり注文してしまう。",
+          "口コミを読むと、自分の感想を書けなくなってしまう。",
+          "点数の低い店には、味を確かめる前から入らなくなる。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「自分の舌で判断する前に、他人の意見で味を決めてしまいがちだ」；「点数の高い店では、「おいしいはずだ」と思いながら食べているのではないだろうか」。\n推理：下一句就是具体说明：看到高分，就带着「おいしいはずだ」的想法去吃，还没用自己的舌头判断，就先认定好吃了。",
+          "en": "Evidence: 「自分の舌で判断する前に、他人の意見で味を決めてしまいがちだ」; 「点数の高い店では、「おいしいはずだ」と思いながら食べているのではないだろうか」.\nReasoning: The next sentence spells it out: seeing a high score, you eat thinking 「おいしいはずだ」, so the food is \"good\" before your own tongue has judged it."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "这句话讲的是对味道的判断，不是点什么菜。",
+            "en": "The sentence is about judging the taste, not what you order."
+          },
+          {
+            "zh": "文中没有提到自己写评价的事。",
+            "en": "The text never mentions writing your own review."
+          },
+          {
+            "zh": "这句话说的是吃的时候对味道的感受被左右，不是选不选店。",
+            "en": "It's about how your sense of the taste is swayed while eating, not about which shops you enter."
+          }
+        ]
+      },
+      {
+        "q": "筆者がこの文章で最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者在这篇文章中最想说的是什么？",
+          "en": "What does the writer most want to say in this text?"
+        },
+        "options": [
+          "口コミも使いながら、ときには調べずに店に入ってみるのもいい。",
+          "口コミの点数は味で決まらないので、見ないほうがいい。",
+          "点数の低い店にこそ、おいしい店が隠れていることが多い。",
+          "口コミを書く人は、店の広さや接客より味を大切にするべきだ。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「私も使うのをやめるつもりはない。ただ、ときには何も調べずに店に入ってみるのもいいと思う」。\n推理：作者先承认评价有用、自己也会继续用，再用「ただ」补上真正想说的：偶尔不查就进店也不错。选项两层意思都包括了。",
+          "en": "Evidence: 「私も使うのをやめるつもりはない。ただ、ときには何も調べずに店に入ってみるのもいいと思う」.\nReasoning: The author grants that reviews are useful and will keep using them, then adds the real point with 「ただ」: sometimes walk in without checking. The option keeps both halves."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者指出分数不只由味道决定，但也说评价「役に立つ」，「使うのをやめるつもりはない」。",
+            "en": "He notes scores aren't just about taste, but also calls reviews 「役に立つ」 and says 「使うのをやめるつもりはない」."
+          },
+          {
+            "zh": "只有一家店的经历，作者没有说低分店往往更好吃。",
+            "en": "It's one shop; he never says low-scored shops are often better."
+          },
+          {
+            "zh": "作者只指出分数不只由味道决定，没有要求写评价的人重视味道。",
+            "en": "He only points out that scores reflect more than taste; he doesn't tell reviewers what to value."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n3-dk-504",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "「普通はこうするでしょう」。子どものころ、母によくそう言われた。友達と違うことをしようとすると、いつも「普通」という言葉で止められたのだ。そのため私は長い間、普通であることが正しいことだと信じていた。\n考えが変わったのは、海外の大学に一年間留学したときだ。寮で一緒に暮らした学生たちは、食事の時間も、勉強のしかたも、休みの過ごし方も、みんなばらばらだった。ある日、私が「普通は夜に勉強するよね」と言うと、ルームメートに「それはあなたの国の普通でしょう？」と笑われた。そのとき初めて、自分が当たり前だと思っていたことが、ある場所、ある時代の習慣にすぎないことに気づいた。\nもちろん、社会で暮らすためには、ある程度共通のルールは必要だ。電車の中で大声で話さない、約束の時間を守る、といったことは、多くの人が気持ちよく暮らすために役に立っている。問題は、「普通」という言葉を、理由を説明しないまま、相手を自分に合わせさせるために使うことだ。「普通はこうする」と言われると、言われた人は、なぜそうするのかを考える前に、自分が間違っているような気持ちになってしまう。\n今、私は自分の子どもに何かを注意するとき、「普通は」と言わないようにしている。その代わりに、なぜそうしてほしいのかを話すようにしている。理由が説明できないなら、それは本当は守らなくてもいいことなのかもしれない。",
+    "tr": {
+      "zh": "“一般都是这样做的吧。”小时候，母亲常这样对我说。我想做和朋友不一样的事时，总是被“一般”这个词拦住。因此，很长一段时间里，我一直相信“普通”就是正确的。\n想法改变，是在我去国外的大学留学一年的时候。在宿舍一起生活的学生们，吃饭时间、学习方法、假日的度过方式，全都各不相同。有一天，我说“一般都是晚上学习的吧”，室友笑着说：“那是你们国家的‘一般’吧？”那时我才第一次意识到，自己认为理所当然的事，只不过是某个地方、某个时代的习惯而已。\n当然，要在社会上生活，一定程度的共同规则是必要的。在电车里不大声说话、遵守约定的时间之类的事，对很多人舒适地生活很有帮助。问题在于，不说明理由，就用“一般”这个词让对方迎合自己。被人说“一般都是这样做的”，被说的人在思考为什么要这样做之前，就会觉得好像是自己错了。\n现在，我在提醒自己的孩子时，尽量不说“一般”。取而代之，我会讲为什么希望他那样做。如果说不出理由，那也许其实是不遵守也没关系的事。",
+      "en": "'Normally you'd do it this way, wouldn't you?' My mother often said that to me when I was a child. Whenever I tried to do something different from my friends, I was stopped with the word 'normal'. So for a long time I believed that being normal was being right.\nMy thinking changed when I studied for a year at a university abroad. The students I lived with in the dormitory all differed — in when they ate, how they studied and how they spent their days off. One day I said, 'Normally you study at night, don't you?' and my roommate laughed: 'That's your country's normal, isn't it?' Only then did I realise that what I'd taken for granted was just the custom of one place and one era.\nOf course, living in society requires some shared rules. Not talking loudly on trains and being on time help many people live comfortably. The problem is using the word 'normal' to make others fit in with you, without explaining why. When told 'normally you do this', people feel they are in the wrong before they even think about why it should be done.\nNow, when I tell my own children off, I try not to say 'normally'. Instead, I tell them why I want them to do it. If I can't explain the reason, perhaps it's something that doesn't really need to be followed."
+    },
+    "questions": [
+      {
+        "q": "筆者が長い間、普通であることが正しいと信じていたのはなぜか。",
+        "tr": {
+          "zh": "作者为什么长期以来一直相信普通才是对的？",
+          "en": "Why did the writer believe for a long time that being ordinary was right?"
+        },
+        "difficulty": 1,
+        "options": [
+          "周りの友達が、みんな同じことをしていたから",
+          "学校の先生に、人と違うことをするなと言われたから",
+          "人と違うことをしようとすると、母に止められたから",
+          "人と違うことをして、失敗したことがあったから"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「友達と違うことをしようとすると、いつも『普通』という言葉で止められたのだ。そのため私は長い間、普通であることが正しいことだと信じていた」\n推理：「そのため」直接连接原因和结果：小时候想做和朋友不同的事，总被母亲用“一般”拦住，所以一直相信“普通＝正确”。",
+          "en": "Evidence: 「友達と違うことをしようとすると、いつも『普通』という言葉で止められたのだ。そのため私は長い間、普通であることが正しいことだと信じていた」\nReasoning: 「そのため」 links cause and effect: as a child, whenever she tried something different, her mother stopped her with 'normal', so she believed normal meant right."
+        },
+        "wrong": [
+          {
+            "zh": "文中说的是母亲的话，没有说朋友们都做同样的事。",
+            "en": "The text is about her mother's words, not friends all doing the same."
+          },
+          {
+            "zh": "说「普通は」的是母亲，不是老师。",
+            "en": "It was her mother who said 「普通は」, not a teacher."
+          },
+          null,
+          {
+            "zh": "文中没有提到失败的经历。",
+            "en": "No failure is mentioned."
+          }
+        ]
+      },
+      {
+        "q": "ルームメートに笑われたとき、筆者はどんなことに気づいたか。",
+        "tr": {
+          "zh": "被室友笑的时候，作者意识到了什么？",
+          "en": "When the roommate laughed, what did the writer realize?"
+        },
+        "options": [
+          "当たり前だと思っていたことが、ある場所の習慣にすぎないこと",
+          "夜に勉強するのは、どこの国でもよくない習慣だということ",
+          "寮で暮らすには、ほかの学生に合わせる必要があるということ",
+          "留学先の国では、決まった時間に勉強する人がいないということ"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「自分が当たり前だと思っていたことが、ある場所、ある時代の習慣にすぎないことに気づいた」\n推理：室友说「それはあなたの国の普通でしょう？」，让作者第一次意识到：自己的“普通”只是某个地方、某个时代的习惯。「〜にすぎない」＝只不过是。",
+          "en": "Evidence: 「自分が当たり前だと思っていたことが、ある場所、ある時代の習慣にすぎないことに気づいた」\nReasoning: The roommate's 「それはあなたの国の普通でしょう？」 made her see that her 'normal' was only the custom of a place and time. 「〜にすぎない」 = no more than."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "室友并没有说晚上学习不好，只是指出那是“你们国家的一般”。",
+            "en": "The roommate didn't call night study bad, only 'your country's normal'."
+          },
+          {
+            "zh": "作者意识到的是“普通”是相对的，并不是要配合别人。",
+            "en": "Her realisation was that 'normal' is relative, not that she must fit in."
+          },
+          {
+            "zh": "文中只说大家的学习方式「ばらばら」，没有说没人定时学习。",
+            "en": "The text says study habits were 「ばらばら」, not that no one studied at set times."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、「普通」という言葉のどんな使い方が問題だと考えているか。",
+        "tr": {
+          "zh": "作者认为「普通」这个词的什么样的用法有问题？",
+          "en": "What kind of use of the word 「普通」 does the writer think is a problem?"
+        },
+        "options": [
+          "電車の中や約束の時間など、社会のルールを教えるときに使うこと",
+          "外国の人に、自分の国の習慣を説明するときに使うこと",
+          "子どもに注意をするときに、理由と一緒に使うこと",
+          "理由を言わずに、相手を自分に合わせさせるために使うこと"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「問題は、『普通』という言葉を、理由を説明しないまま、相手を自分に合わせさせるために使うことだ」\n推理：「問題は〜ことだ」直接给出答案。前面「もちろん」承认电车上不大声说话等共同规则是必要的，所以问题不在规则本身，而在不说理由就让人迎合。",
+          "en": "Evidence: 「問題は、『普通』という言葉を、理由を説明しないまま、相手を自分に合わせさせるために使うことだ」\nReasoning: 「問題は〜ことだ」 gives the answer directly. Just before, 「もちろん」 grants that shared rules like keeping quiet on trains are needed, so the problem isn't rules but making people conform without reasons."
+        },
+        "wrong": [
+          {
+            "zh": "作者认为这些共同规则「必要だ」，对很多人有帮助。",
+            "en": "She calls such shared rules 「必要だ」 and helpful to many."
+          },
+          {
+            "zh": "文中没有讨论向外国人说明本国习惯。",
+            "en": "Explaining customs to foreigners isn't discussed."
+          },
+          {
+            "zh": "作者现在提醒孩子时会说明理由，而且尽量不说「普通は」；问题是不说理由。",
+            "en": "She now gives reasons and avoids 「普通は」; the problem is the missing reason."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者がこの文章で最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者在这篇文章中最想说的是什么？",
+          "en": "What does the writer most want to say in this text?"
+        },
+        "options": [
+          "社会で暮らすためには、普通のことを守ることが大切だ。",
+          "人に何かを求めるときは、「普通」で済ませず理由を伝えるべきだ。",
+          "子どものうちに外国で暮らして、いろいろな考え方を知るべきだ。",
+          "「普通」は国によって違うので、自分の国の普通を大切にするべきだ。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「その代わりに、なぜそうしてほしいのかを話すようにしている。理由が説明できないなら、それは本当は守らなくてもいいことなのかもしれない」\n推理：全文从“普通＝正确”的旧想法出发，指出问题是不说理由就用“普通”让人迎合，最后说自己改为说明理由。中心是：要求别人时不要用“普通”打发，要讲理由。",
+          "en": "Evidence: 「その代わりに、なぜそうしてほしいのかを話すようにしている。理由が説明できないなら、それは本当は守らなくてもいいことなのかもしれない」\nReasoning: The essay moves from her old belief that normal = right, to the problem of using 'normal' to make people conform without reasons, to her own practice of giving reasons. The core: when asking something of others, give the reason instead of 'normal'."
+        },
+        "wrong": [
+          {
+            "zh": "作者虽然承认共同规则必要，但全文批评的是用“普通”而不说理由。",
+            "en": "She grants shared rules are needed, but the essay criticises using 'normal' without reasons."
+          },
+          null,
+          {
+            "zh": "作者是大学时留学的，文中没有主张小时候去国外生活。",
+            "en": "She studied abroad at university; she doesn't urge living abroad as a child."
+          },
+          {
+            "zh": "作者意识到“普通”只是习惯，没有说要珍惜本国的“普通”。",
+            "en": "She realised 'normal' is just custom; she doesn't urge valuing her own country's normal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n3-dk-505",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "スマートフォンに話しかけるだけで、その場で外国語に訳してくれるアプリがある。旅行で道を聞いたり、レストランで注文したりするくらいなら、これで十分だ。そのため、「これからは外国語を勉強する必要はない」と言う人もいる。\n確かに、翻訳の技術はここ数年で大きく進歩した。私も仕事で外国の取引先にメールを書くとき、翻訳アプリを使うことがある。文法の間違いはほとんどなく、とても便利だ。\nしかし先日、こんなことがあった。取引先から届いたメールを翻訳アプリで読んだところ、とても失礼な内容に思えた。驚いて、その国の言葉が分かる同僚に見てもらうと、実際には冗談まじりの、親しみのこもった文章だったのだ。翻訳された文は、意味は合っていても、書いた人の気持ちまでは伝えていなかった。\n言葉には、辞書に書いてある意味のほかに、その国の文化や、相手との関係によって変わる部分がある。それを理解するには、やはり自分でその言葉を学ぶしかないのではないか。\n外国語を勉強する目的が変わってきたのだと私は思う。ただ情報を伝えるだけなら、機械に任せればいい。しかし、相手の気持ちを理解し、自分の気持ちを伝えて、人と人との関係を作るためには、これからも外国語を学ぶ意味はあるはずだ。",
+    "tr": {
+      "zh": "有一种应用，只要对着手机说话，就能当场翻译成外语。旅行时问路、在餐厅点菜之类的，用它就足够了。因此，也有人说“今后没有必要学外语了”。\n确实，翻译技术这几年进步很大。我在工作中给外国客户写邮件时，也会用翻译应用。几乎没有语法错误，非常方便。\n但是前几天，发生了这样一件事。我用翻译应用读客户发来的邮件，觉得内容非常失礼。我吃了一惊，请懂那个国家语言的同事看了看，结果实际上是一篇带着玩笑、充满亲切感的文章。翻译出来的句子，意思虽然没错，却没有把写信人的心情传达出来。\n语言除了词典上写的意思之外，还有随那个国家的文化、和对方的关系而变化的部分。要理解这些，恐怕还是只能自己去学那门语言吧。\n我认为学外语的目的已经变了。如果只是传递信息，交给机器就好。但是，为了理解对方的心情、传达自己的心情、建立人与人之间的关系，今后学外语也一定是有意义的。",
+      "en": "There are apps that translate into a foreign language on the spot when you simply speak to your phone. For asking the way on a trip or ordering in a restaurant, that's enough. So some people say, 'From now on there's no need to study foreign languages.'\nCertainly, translation technology has advanced greatly in the last few years. I sometimes use a translation app myself when writing emails to overseas clients for work. There are almost no grammar mistakes, and it's very convenient.\nBut the other day, this happened. When I read an email from a client through a translation app, it seemed very rude. Surprised, I asked a colleague who knows that country's language to look at it, and in fact it was a friendly message, partly joking. The translated text had the meaning right, but it didn't convey the writer's feelings.\nBesides the meanings written in the dictionary, words have parts that change with the country's culture and your relationship with the other person. To understand that, surely the only way is to learn the language yourself.\nI think the purpose of studying foreign languages has changed. If you only need to pass on information, you can leave it to machines. But to understand others' feelings, convey your own and build relationships between people, there must still be a point in learning foreign languages."
+    },
+    "questions": [
+      {
+        "q": "「これからは外国語を勉強する必要はない」と言う人がいるのはなぜか。",
+        "tr": {
+          "zh": "为什么有人说「これからは外国語を勉強する必要はない」？",
+          "en": "Why do some people say 「これからは外国語を勉強する必要はない」?"
+        },
+        "difficulty": 1,
+        "options": [
+          "外国語は難しく、大人になってから学んでも上達しないから",
+          "仕事のメールは、ほとんど日本語で書けば済むようになったから",
+          "外国へ旅行する人が、以前より少なくなってきたから",
+          "道を聞いたり注文したりするくらいなら、アプリで十分だから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「旅行で道を聞いたり、レストランで注文したりするくらいなら、これで十分だ。そのため、『これからは外国語を勉強する必要はない』と言う人もいる」\n推理：「そのため」前面就是原因：对着手机说话就能翻译，问路、点菜这种程度用应用就够了。",
+          "en": "Evidence: 「旅行で道を聞いたり、レストランで注文したりするくらいなら、これで十分だ。そのため、『これからは外国語を勉強する必要はない』と言う人もいる」\nReasoning: The reason comes right before 「そのため」: apps translate speech on the spot, and for asking the way or ordering that is enough."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说成年后学外语学不好。",
+            "en": "Nothing says adults can't improve."
+          },
+          {
+            "zh": "作者写邮件用的是翻译应用，没有说用日语写就行。",
+            "en": "He uses a translation app for emails; nothing says Japanese alone will do."
+          },
+          {
+            "zh": "文中没有提到出国旅行的人减少。",
+            "en": "Fewer travellers isn't mentioned."
+          },
+          null
+        ]
+      },
+      {
+        "q": "取引先から届いたメールについて、正しいものはどれか。",
+        "tr": {
+          "zh": "关于客户发来的邮件，正确的是哪一项？",
+          "en": "Which is correct about the email from the business partner?"
+        },
+        "options": [
+          "アプリの訳では失礼に読めたが、実は親しみのこもった文章だった。",
+          "アプリの訳では親しい文章に読めたが、実は失礼な内容だった。",
+          "アプリの訳には文法の間違いが多く、意味がよく分からなかった。",
+          "同僚に訳してもらうと、冗談ばかりで仕事の話がなかった。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「翻訳アプリで読んだところ、とても失礼な内容に思えた」；「実際には冗談まじりの、親しみのこもった文章だったのだ」\n推理：用应用读觉得失礼，请懂那门语言的同事看后，才知道其实是带玩笑的亲切文章。「〜たところ」引出结果，「実際には」引出真实情况。",
+          "en": "Evidence: 「翻訳アプリで読んだところ、とても失礼な内容に思えた」; 「実際には冗談まじりの、親しみのこもった文章だったのだ」\nReasoning: Through the app it seemed rude; a colleague who knew the language showed it was friendly and partly joking. 「〜たところ」 gives the first impression, 「実際には」 the truth."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "正好说反了：应用译文显得失礼，实际是亲切的。",
+            "en": "Reversed: the app made it seem rude; it was actually friendly."
+          },
+          {
+            "zh": "作者说翻译应用「文法の間違いはほとんどなく」，而且意思是对的。",
+            "en": "He says the app has 「文法の間違いはほとんどなく」, and the meaning was right."
+          },
+          {
+            "zh": "「冗談まじり」是带着玩笑，不是全是玩笑；文中没有说没有工作内容。",
+            "en": "「冗談まじり」 means partly joking; nothing says there was no business content."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、翻訳された文に足りなかったものは何か。",
+        "tr": {
+          "zh": "根据作者的说法，翻译出来的句子缺少的是什么？",
+          "en": "According to the writer, what was missing from the translated sentences?"
+        },
+        "options": [
+          "文の正しい意味",
+          "正しい文法",
+          "書いた人の気持ち",
+          "仕事に必要な情報"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「翻訳された文は、意味は合っていても、書いた人の気持ちまでは伝えていなかった」\n推理：「意味は合っていても」排除了“意思”；「〜までは伝えていなかった」指出缺少的是写信人的心情。语法前面也说过几乎没有错误。",
+          "en": "Evidence: 「翻訳された文は、意味は合っていても、書いた人の気持ちまでは伝えていなかった」\nReasoning: 「意味は合っていても」 rules out meaning; 「〜までは伝えていなかった」 shows what was missing: the writer's feelings. Grammar was said earlier to be almost flawless."
+        },
+        "wrong": [
+          {
+            "zh": "文中说「意味は合っていても」，意思是对的。",
+            "en": "The text says 「意味は合っていても」 — the meaning was right."
+          },
+          {
+            "zh": "作者说翻译应用「文法の間違いはほとんどなく」。",
+            "en": "He says the app makes 「文法の間違いはほとんどなく」."
+          },
+          null,
+          {
+            "zh": "作者认为传递信息交给机器就可以，缺少的不是信息。",
+            "en": "He thinks machines can handle information; information wasn't what was missing."
+          }
+        ]
+      },
+      {
+        "q": "筆者の考えに合うものはどれか。",
+        "tr": {
+          "zh": "哪一项符合作者的想法？",
+          "en": "Which matches the writer's view?"
+        },
+        "options": [
+          "翻訳アプリは間違いが多いので、仕事では使わないほうがいい。",
+          "これからは、外国語を勉強する必要はほとんどなくなる。",
+          "人と関係を作るためには、これからも外国語を学ぶ意味がある。",
+          "外国語は、辞書に書いてある意味を正確に覚えることが大切だ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「相手の気持ちを理解し、自分の気持ちを伝えて、人と人との関係を作るためには、これからも外国語を学ぶ意味はあるはずだ」\n推理：作者承认传递信息可以交给机器，再用「しかし」转折：为了理解心情、建立人际关系，学外语依然有意义。这是全文的结论。",
+          "en": "Evidence: 「相手の気持ちを理解し、自分の気持ちを伝えて、人と人との関係を作るためには、これからも外国語を学ぶ意味はあるはずだ」\nReasoning: He grants machines can pass on information, then turns with 「しかし」: to understand feelings and build relationships, learning languages still matters. That is the conclusion."
+        },
+        "wrong": [
+          {
+            "zh": "作者自己工作中也用，并说几乎没有语法错误、很方便。",
+            "en": "He uses it at work himself and calls it accurate and convenient."
+          },
+          {
+            "zh": "这是第一段里「言う人もいる」的看法，作者最后表示反对。",
+            "en": "That is what 「言う人もいる」 in paragraph one; he disagrees in the end."
+          },
+          null,
+          {
+            "zh": "作者强调的是词典意思之外随文化和关系变化的部分。",
+            "en": "He stresses what lies beyond dictionary meanings — culture and relationships."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n3-dk-506",
+    "type": "long",
+    "difficulty": 3,
+    "passage": "注文した次の日に商品が届く。動画は見たいときにすぐ見られる。分からないことはスマートフォンで調べれば、数秒で答えが出る。私たちの生活から、「待つ」時間はどんどん減っている。\n便利になったのはいいことだ。しかし、その分、私たちは待つことが苦手になってしまったのではないだろうか。電車が二、三分遅れただけでいらいらしたり、メッセージの返事がすぐに来ないと不安になったりする人は多い。\n子どものころ、家の近くに小さな本屋があった。好きな漫画の雑誌は月に一度しか出ず、発売日が近づくと、毎日カレンダーを見て、あと何日かと数えていた。やっと手に入れた日は、家までの道を走って帰ったものだ。今思えば、待っていた時間も含めて、楽しみの一部だったのだと思う。\n待つことには、もう一つよい点がある。考える時間ができることだ。すぐに答えが手に入らないとき、人は自分なりに想像したり、考えたりする。友人に手紙を書いて返事を待っていたころは、相手が今ごろ何をしているか、どんな返事が来るかを、何度も想像したものだ。\nもちろん、昔のような不便な生活に戻るべきだとは思わない。ただ、何でもすぐに手に入る時代だからこそ、ときには待つ時間を楽しむ余裕を持ちたいと思う。",
+    "tr": {
+      "zh": "下单第二天商品就送到。视频想看的时候马上就能看。不懂的事用手机一查，几秒钟就有答案。我们生活中“等待”的时间正在不断减少。\n变得方便是好事。但是，我们是不是也因此变得不擅长等待了呢？电车晚了两三分钟就焦躁不安，消息的回复没有马上来就感到不安，这样的人很多。\n小时候，我家附近有一家小书店。喜欢的漫画杂志一个月只出一期，发售日临近时，我每天看着日历数还有几天。终于买到的那天，我会一路跑回家。现在想来，连等待的时间在内，都是乐趣的一部分。\n等待还有另一个好处，那就是有了思考的时间。得不到马上的答案时，人会按自己的方式去想象、去思考。给朋友写信等回信的那段日子，我会一遍遍地想象对方此刻在做什么、会来怎样的回信。\n当然，我并不认为应该回到从前那种不方便的生活。只是，正因为是什么都能马上得到的时代，我希望有时能有享受等待时间的从容。",
+      "en": "Things you order arrive the next day. You can watch videos the moment you want to. If you don't know something, a search on your phone gives the answer in seconds. 'Waiting' time is steadily disappearing from our lives.\nIt's good that life has become convenient. But haven't we, in exchange, become bad at waiting? Many people get irritated when a train is just two or three minutes late, or anxious when a reply to a message doesn't come at once.\nWhen I was a child, there was a small bookshop near my home. The comic magazine I loved came out only once a month, and as the release day approached I'd look at the calendar every day and count how many days were left. On the day I finally got it, I used to run all the way home. Looking back, I think the time spent waiting was part of the pleasure too.\nWaiting has one more good point: it gives you time to think. When you can't get an answer straight away, you imagine and think things through in your own way. When I wrote letters to friends and waited for replies, I'd imagine again and again what they were doing just then and what kind of reply would come.\nOf course, I don't think we should go back to the inconvenient life of the past. But precisely because this is an age when you can get anything right away, I'd like to have the ease of mind to enjoy waiting now and then."
+    },
+    "questions": [
+      {
+        "q": "筆者によると、待つ時間が減ったことで、私たちはどうなったか。",
+        "tr": {
+          "zh": "根据作者的说法，等待的时间减少后，我们变得怎么样了？",
+          "en": "According to the writer, how have we changed now that there is less time spent waiting?"
+        },
+        "difficulty": 1,
+        "options": [
+          "空いた時間で、前よりたくさんのことができるようになった。",
+          "待つことが苦手になり、少し遅れただけでいらいらするようになった。",
+          "すぐに答えが分かるので、自分で考えることが好きになった。",
+          "便利になりすぎて、昔の不便な生活に戻りたいと思うようになった。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「その分、私たちは待つことが苦手になってしまったのではないだろうか。電車が二、三分遅れただけでいらいらしたり」\n推理：「その分」表示代价：变方便的同时，变得不擅长等待。后面举例：电车晚两三分钟就焦躁。选项把这两点合在一起。",
+          "en": "Evidence: 「その分、私たちは待つことが苦手になってしまったのではないだろうか。電車が二、三分遅れただけでいらいらしたり」\nReasoning: 「その分」 marks the cost: with convenience, we've become bad at waiting, as when a train two or three minutes late irritates people. The option combines both points."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说空出来的时间让人能做更多事。",
+            "en": "Nothing says the freed-up time lets people do more."
+          },
+          null,
+          {
+            "zh": "作者说思考的时间是等待带来的，马上有答案反而少了思考。",
+            "en": "He says waiting gives time to think; instant answers mean less of it."
+          },
+          {
+            "zh": "作者明确说「不便な生活に戻るべきだとは思わない」。",
+            "en": "He says plainly 「不便な生活に戻るべきだとは思わない」."
+          }
+        ]
+      },
+      {
+        "q": "「待っていた時間も含めて、楽しみの一部だった」とは、どういうことか。",
+        "tr": {
+          "zh": "「待っていた時間も含めて、楽しみの一部だった」是什么意思？",
+          "en": "What does 「待っていた時間も含めて、楽しみの一部だった」 mean?"
+        },
+        "options": [
+          "漫画を待つ間に、ほかの本をたくさん読むことができたということ",
+          "漫画の発売日を、友達と一緒に数えるのが楽しかったということ",
+          "発売日を楽しみに待つ時間も、漫画の楽しさの一つだったということ",
+          "早く漫画が欲しかったので、待つ時間がとてもつらかったということ"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「発売日が近づくと、毎日カレンダーを見て、あと何日かと数えていた」；「待っていた時間も含めて、楽しみの一部だったのだと思う」\n推理：作者每天数日子、买到后跑回家——这些描写说明期待本身就很快乐。「〜も含めて」表示不只是读漫画，连等待的时间也算在乐趣里。",
+          "en": "Evidence: 「発売日が近づくと、毎日カレンダーを見て、あと何日かと数えていた」; 「待っていた時間も含めて、楽しみの一部だったのだと思う」\nReasoning: Counting the days and running home show that the anticipation itself was a joy. 「〜も含めて」 means not just reading the comic but the waiting too was part of the fun."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说等待期间读了别的书。",
+            "en": "Nothing says he read other books while waiting."
+          },
+          {
+            "zh": "是作者自己每天看日历数日子，没有提到朋友。",
+            "en": "He counted the days himself; no friends are mentioned."
+          },
+          null,
+          {
+            "zh": "作者说等待是「楽しみの一部」，不是痛苦。",
+            "en": "He calls waiting 「楽しみの一部」, not painful."
+          }
+        ]
+      },
+      {
+        "q": "筆者が挙げている、待つことの「もう一つよい点」は何か。",
+        "tr": {
+          "zh": "作者举出的等待的「もう一つよい点」是什么？",
+          "en": "What is the 「もう一つよい点」 of waiting that the writer gives?"
+        },
+        "options": [
+          "相手からの返事を、前より早くもらえるようになること",
+          "手紙を書くことで、字がきれいに書けるようになること",
+          "いらいらしないように、心を落ち着ける練習になること",
+          "答えがすぐに出ないので、想像したり考えたりできること"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「待つことには、もう一つよい点がある。考える時間ができることだ。すぐに答えが手に入らないとき、人は自分なりに想像したり、考えたりする」\n推理：“另一个好处”紧接着就说明了：有思考的时间，得不到马上的答案时会去想象、思考。写信等回信是例子。",
+          "en": "Evidence: 「待つことには、もう一つよい点がある。考える時間ができることだ。すぐに答えが手に入らないとき、人は自分なりに想像したり、考えたりする」\nReasoning: The 'one more good point' is spelled out at once: time to think; without an instant answer, people imagine and reflect. Waiting for letters is the example."
+        },
+        "wrong": [
+          {
+            "zh": "等待不会让回信更快，文中也没有这样说。",
+            "en": "Waiting doesn't make replies faster, and the text doesn't say so."
+          },
+          {
+            "zh": "文中写信的例子是讲想象对方，不是练字。",
+            "en": "The letter example is about imagining the friend, not handwriting."
+          },
+          {
+            "zh": "文中没有说等待是让心平静的练习。",
+            "en": "Nothing calls waiting practice in calming down."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者がこの文章で最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者在这篇文章中最想说的是什么？",
+          "en": "What does the writer most want to say in this text?"
+        },
+        "options": [
+          "何でもすぐ手に入る時代だからこそ、待つ時間を楽しむ余裕を持ちたい。",
+          "便利な生活は人をいらいらさせるので、少し不便なほうがいい。",
+          "子どもには、欲しいものをすぐに与えず、待たせたほうがいい。",
+          "分からないことは、スマートフォンで調べずに自分で考えるべきだ。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「何でもすぐに手に入る時代だからこそ、ときには待つ時間を楽しむ余裕を持ちたいと思う」\n推理：最后一段先用「もちろん」说明不主张回到不便的生活，再用「ただ」给出结论：正因为什么都能马上得到，才希望有享受等待的从容。选项就是这句话。",
+          "en": "Evidence: 「何でもすぐに手に入る時代だからこそ、ときには待つ時間を楽しむ余裕を持ちたいと思う」\nReasoning: The last paragraph first says with 「もちろん」 he isn't calling for an inconvenient life, then concludes after 「ただ」: because everything comes instantly, he wants room to enjoy waiting. The option is that sentence."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者说「不便な生活に戻るべきだとは思わない」。",
+            "en": "He says 「不便な生活に戻るべきだとは思わない」."
+          },
+          {
+            "zh": "童年的漫画是作者自己的回忆，没有讲怎样教育孩子。",
+            "en": "The comic is his own childhood memory, not advice on raising children."
+          },
+          {
+            "zh": "作者说「ときには」享受等待，没有说不要用手机查。",
+            "en": "He says enjoy waiting 「ときには」; he doesn't say never to search on your phone."
+          }
+        ]
+      }
+    ]
+  }
+]

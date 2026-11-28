@@ -1,0 +1,57 @@
+{
+  "character": "四",
+  "level": "n5",
+  "lesson": 3,
+  "meanings": {
+    "es": ["cuatro"],
+    "en": ["four"]
+  },
+  "onyomi": ["シ"],
+  "kunyomi": ["よん", "よ.つ", "よ"],
+  "strokes": 5,
+  "examples": [
+    {
+      "word": "四[よん]",
+      "meaning": {
+        "es": "cuatro",
+        "en": "four"
+      }
+    },
+    {
+      "word": "四[よっ]つ",
+      "meaning": {
+        "es": "cuatro cosas",
+        "en": "four things"
+      }
+    },
+    {
+      "word": "四月[しがつ]",
+      "meaning": {
+        "es": "abril",
+        "en": "April"
+      }
+    },
+    {
+      "word": "四季[しき]",
+      "meaning": {
+        "es": "las cuatro estaciones",
+        "en": "the four seasons"
+      }
+    },
+    {
+      "word": "四人[よにん]",
+      "meaning": {
+        "es": "cuatro personas",
+        "en": "four people"
+      }
+    },
+    {
+      "word": "四日[よっか]",
+      "meaning": {
+        "es": "día 4",
+        "en": "4th day"
+      }
+    }
+  ],
+  "similar": ["西"]
+}

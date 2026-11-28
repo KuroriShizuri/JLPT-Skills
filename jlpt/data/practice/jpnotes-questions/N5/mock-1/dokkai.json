@@ -1,0 +1,387 @@
+[
+  {
+    "id": "n5-m1-p1",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "キムさんは 「わたしの アルバイト」の さくぶんを 書きました。",
+    "passage": "わたしは 毎週 土曜日と 日曜日に、駅の 前の パン屋で アルバイトを して います。店は 朝 七時からですから、わたしは 六時半に 店へ 行きます。朝は お客さんが たくさん 来ますから、とても [[1]]。でも、店の 人は みんな やさしいですから、だいじょうぶです。\nわたしは 店で パンを [[2]]、お客さんと 話したり します。日本語の 勉強にも なります。\n先週、わたしは はじめて パンを 作りました。店長 [[3]] 「上手ですね」と 言いました。とても うれしかったです。\n[[4]]、自分の 店を 持ちたいです。",
+    "kj": "私は毎週土曜日と日曜日に、駅の前のパン屋でアルバイトをしています。店は朝七時からですから、私は六時半に店へ行きます。朝はお客さんがたくさん来ますから、とても忙しいです。でも、店の人はみんな優しいですから、大丈夫です。\n私は店でパンを売ったり、お客さんと話したりします。日本語の勉強にもなります。\n先週、私は初めてパンを作りました。店長が「上手ですね」と言いました。とてもうれしかったです。\nいつか、自分の店を持ちたいです。",
+    "tr": {
+      "zh": "我每周六和周日在车站前的面包店打工。店早上七点开门，所以我六点半到店里。早上客人很多，非常忙。不过店里的人都很亲切，所以没问题。\n我在店里卖卖面包、和客人聊聊天，这对学日语也有帮助。\n上周我第一次做了面包。店长说：“做得真好啊。”我非常高兴。\n总有一天，我想拥有自己的店。",
+      "en": "Every Saturday and Sunday I work part-time at a bakery in front of the station. The shop opens at seven, so I get there at six-thirty. Lots of customers come in the morning, so it's very busy. But everyone at the shop is kind, so it's fine.\nAt the shop I sell bread, chat with customers and so on — it's good Japanese practice too.\nLast week I made bread for the first time. The manager said, “That's well done.” I was really happy.\nSomeday I want to have a shop of my own."
+    },
+    "questions": [
+      {
+        "options": [
+          "いそがしいです",
+          "いそがしかったです",
+          "ひまです",
+          "いそがしく ありません"
+        ],
+        "okj": [
+          "忙しいです",
+          "忙しかったです",
+          "暇です",
+          "忙しく ありません"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前面「朝は お客さんが たくさん 来ますから」是原因；后一句「でも、店の 人は みんな やさしいですから、だいじょうぶです」说明前面是件辛苦的事。\n规则：客人多，所以忙；讲每周都一样的事用现在式「いそがしいです」。\n容易错：「いそがしかったです」是过去式，可这段讲的是每个周末的习惯（「来ますから」也是现在式）。",
+          "en": "Clue: 「朝は お客さんが たくさん 来ますから」 gives the cause, and the next sentence, 「でも、店の 人は みんな やさしいですから、だいじょうぶです」, shows what came before was a hardship.\nRule: Lots of customers, so it's busy; a regular weekly fact takes the present 「いそがしいです」.\nTrap: 「いそがしかったです」 is past, but the paragraph describes every weekend (「来ますから」 is present too)."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「いそがしかったです」是过去式，这一段讲的是每周都这样，用现在式。",
+            "en": "「いそがしかったです」 is past, but the paragraph describes what happens every week."
+          },
+          {
+            "zh": "「ひまです」（很闲）和“客人很多”矛盾。",
+            "en": "「ひまです」 (not busy) contradicts \"lots of customers\"."
+          },
+          {
+            "zh": "客人多却“不忙”说不通，而且「とても」不和这种否定搭配。",
+            "en": "\"Not busy\" doesn't follow from lots of customers, and 「とても」 doesn't go with this negative."
+          }
+        ]
+      },
+      {
+        "options": [
+          "うったり",
+          "うったら",
+          "うっても",
+          "うれば"
+        ],
+        "okj": [
+          "売ったり",
+          "売ったら",
+          "売っても",
+          "売れば"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格后面是「お客さんと 話したり します」，前后两个动作要用同样的形式。\n规则：「〜たり、〜たり する」表示“做做这个、做做那个”，举出几个动作：「うる」→「うったり」。\n容易错：「うったら」「うっても」「うれば」是条件或让步，不能和「話したり」配对。",
+          "en": "Clue: After the blank comes 「お客さんと 話したり します」.\nRule: 「〜たり、〜たり する」 lists a few actions: 「うる」 → 「うったり」.\nTrap: 「うったら」, 「うっても」 and 「うれば」 are conditional or \"even if\" forms; none pairs with 「話したり」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「うったら」是条件（如果卖了），和后面的「話したり します」接不上。",
+            "en": "「うったら」 is a condition (if/when I sell); it doesn't pair with 「話したり します」."
+          },
+          {
+            "zh": "「うっても」是“即使卖”，意思说不通。",
+            "en": "「うっても」 (even if I sell) makes no sense here."
+          },
+          {
+            "zh": "「うれば」是假定条件，不能和「〜たり します」一起列举动作。",
+            "en": "「うれば」 is a condition; it can't list actions with 「〜たり します」."
+          }
+        ]
+      },
+      {
+        "options": [
+          "が",
+          "を",
+          "で",
+          "に"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格前是「店長」，后面是说的话「上手ですね」和「言いました」。\n规则：说话的人（动作的主体）用「が」：「店長が 言いました」＝店长说。\n辨析：「店長に 言いました」是“对店长说”，那样说「上手ですね」的人就变成我了。",
+          "en": "Clue: Before the blank is 「店長」, followed by the words 「上手ですね」 and 「言いました」.\nRule: The person doing the speaking takes 「が」: 「店長が 言いました」 = the manager said.\nContrast: 「店長に 言いました」 is \"said to the manager\", which would make me the one saying 「上手ですね」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「を」表示宾语，店长不是“说”的对象。",
+            "en": "「を」 marks an object; the manager isn't what was said."
+          },
+          {
+            "zh": "「で」表示场所或手段，人不能用「で」做说话的主体。",
+            "en": "「で」 marks a place or means, not the person speaking."
+          },
+          {
+            "zh": "「店長に 言いました」是“对店长说”，那样说「上手ですね」的就成了我，意思不对。",
+            "en": "「店長に 言いました」 means \"said to the manager\" — then the writer would be praising themself."
+          }
+        ]
+      },
+      {
+        "options": [
+          "いつか",
+          "なにか",
+          "きのう",
+          "どこか"
+        ],
+        "okj": [
+          null,
+          "何か",
+          "昨日",
+          null
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格后面「自分の 店を 持ちたいです」是将来的愿望。\n规则：「いつか」意思是“总有一天、将来某个时候”，常和「〜たい」一起用。\n辨析：「きのう」是过去，配不了将来的愿望；「なにか」「どこか」是“某样东西、某个地方”，放不进这句。",
+          "en": "Clue: After the blank, 「自分の 店を 持ちたいです」 is a wish for the future.\nRule: 「いつか」 means \"someday\", and often goes with 「〜たい」.\nContrast: 「きのう」 is past and can't go with a future wish; 「なにか」 / 「どこか」 mean \"something / somewhere\" and don't fit the sentence."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「なにか」是“某样东西”，后面已经有宾语「自分の 店を」，放不进去。",
+            "en": "「なにか」 (something) has no place here — the object is already 「自分の 店を」."
+          },
+          {
+            "zh": "「きのう」是过去，不能和表示将来愿望的「〜たいです」搭配。",
+            "en": "「きのう」 (yesterday) is past; it doesn't go with a future wish in 「〜たいです」."
+          },
+          {
+            "zh": "「どこか」是“某个地方”，后面没有「で」「に」等助词，而且意思也接不上。",
+            "en": "「どこか」 (somewhere) would need a particle like 「で」, and it doesn't fit the meaning."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-p2",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "ヤンさんの 机の 上に、この メモが ありました。",
+    "passage": "ヤンさん\n\n山田先生から 電話が ありました。あしたの 日本語の クラスは 九時からでしたが、十時からに なりました。きょうしつは 同じです。\nクラスの 前に、図書館で 先生に 本を かえして ください。先生は 九時半まで 図書館に います。\n\n田中",
+    "kj": "ヤンさん\n\n山田先生から電話がありました。明日の日本語のクラスは九時からでしたが、十時からになりました。教室は同じです。\nクラスの前に、図書館で先生に本を返してください。先生は九時半まで図書館にいます。\n\n田中",
+    "tr": {
+      "zh": "杨同学：\n\n山田老师来电话了。明天的日语课本来九点开始，现在改成十点开始了。教室不变。\n上课前，请在图书馆把书还给老师。老师九点半之前都在图书馆。\n\n田中",
+      "en": "Yang —\n\nMs. Yamada called. Tomorrow's Japanese class was going to start at nine, but it now starts at ten. Same classroom.\nBefore class, please return the book to her at the library. She'll be in the library until nine-thirty.\n\n— Tanaka"
+    },
+    "questions": [
+      {
+        "q": "ヤンさんは あした はじめに 何を しますか。",
+        "tr": {
+          "zh": "小杨明天首先要做什么？",
+          "en": "What will Yang do first tomorrow?"
+        },
+        "options": [
+          "図書館で 先生に 本を かえします。",
+          "きょうしつで 日本語を 勉強します。",
+          "山田先生に 電話を します。",
+          "図書館で 田中さんに 本を かえします。"
+        ],
+        "okj": [
+          "図書館で 先生に 本を 返します。",
+          "教室で 日本語を 勉強します。",
+          null,
+          "図書館で 田中さんに 本を 返します。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「十時からに なりました」；「クラスの 前に、図書館で 先生に 本を かえして ください」；「先生は 九時半まで 図書館に います」\n推理：课从九点改到十点；「クラスの 前に」＝上课之前要还书，老师只在图书馆待到九点半。所以明天第一件事是去图书馆把书还给老师。\n容易错：书是还给「先生」的，不是写便条的田中。",
+          "en": "Evidence: 「十時からに なりました」; 「クラスの 前に、図書館で 先生に 本を かえして ください」; 「先生は 九時半まで 図書館に います」\nReasoning: Class moved from nine to ten; 「クラスの 前に」 = the book goes back before class, and the teacher is in the library only until 9:30. So the first thing tomorrow is returning the book to the teacher in the library.\nTrap: The book goes to 「先生」, not to Tanaka, who only wrote the note."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "上课改成了十点，而且要在上课前还书，所以上课不是第一件事。",
+            "en": "Class now starts at ten and the book must be returned before it, so class isn't first."
+          },
+          {
+            "zh": "打电话的是山田老师，便条没有让杨同学回电话。",
+            "en": "Ms. Yamada was the one who called; the note doesn't ask Yang to call back."
+          },
+          {
+            "zh": "书要还给老师（「先生に」），田中只是写便条的人。",
+            "en": "The book goes to the teacher (「先生に」); Tanaka only wrote the note."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-p3",
+    "type": "short",
+    "difficulty": 1,
+    "intro": "マイクさんが 友だちの さくらさんに メールを 書きました。",
+    "passage": "さくらさん\n\nきのうの パーティーは たのしかったですね。さくらさんの ケーキは とても おいしかったです。ほかの 友だちも 「また 食べたい」と 言って いました。\nわたしも ケーキを 作りたいですから、こんど 作り方を 教えて ください。土曜日の 午後は どうですか。\n\nマイク",
+    "kj": "さくらさん\n\n昨日のパーティーは楽しかったですね。さくらさんのケーキはとてもおいしかったです。ほかの友達も「また食べたい」と言っていました。\n私もケーキを作りたいですから、今度作り方を教えてください。土曜日の午後はどうですか。\n\nマイク",
+    "tr": {
+      "zh": "樱：\n\n昨天的派对很开心吧。你做的蛋糕非常好吃。其他朋友也说“还想再吃”。\n我也想做蛋糕，下次请教我做法吧。星期六下午怎么样？\n\n迈克",
+      "en": "Sakura —\n\nYesterday's party was fun, wasn't it? Your cake was delicious. The other friends said they'd like to have it again, too.\nI want to make cakes myself, so please teach me how sometime. How about Saturday afternoon?\n\n— Mike"
+    },
+    "questions": [
+      {
+        "q": "マイクさんは 土曜日に 何を したいですか。",
+        "tr": {
+          "zh": "迈克星期六想做什么？",
+          "en": "What does Mike want to do on Saturday?"
+        },
+        "options": [
+          "さくらさんに ケーキの 作り方を ならいたいです。",
+          "さくらさんに ケーキの 作り方を 教えたいです。",
+          "さくらさんと また パーティーを したいです。",
+          "友だちと いっしょに また ケーキを 食べたいです。"
+        ],
+        "okj": [
+          "さくらさんに ケーキの 作り方を 習いたいです。",
+          null,
+          null,
+          "友達と 一緒に また ケーキを 食べたいです。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「こんど 作り方を 教えて ください」；「土曜日の 午後は どうですか」\n推理：「教えて ください」是请樱教自己；被人教就是“学”，所以选项说「ならいたい」。「土曜日の 午後は どうですか」是在约时间。\n容易错：选「教えたい」，把教和学的方向弄反了；会做蛋糕的是樱。",
+          "en": "Evidence: 「こんど 作り方を 教えて ください」; 「土曜日の 午後は どうですか」\nReasoning: 「教えて ください」 asks Sakura to teach him; being taught is learning, hence 「ならいたい」 in the option. 「土曜日の 午後は どうですか」 proposes the time.\nTrap: Choosing 「教えたい」 reverses who teaches whom; Sakura is the one who bakes."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "方向反了：会做蛋糕的是樱，是她教迈克。",
+            "en": "Backwards: Sakura is the one who can bake; she'd teach Mike."
+          },
+          {
+            "zh": "派对是昨天的事，邮件没有说要再开派对。",
+            "en": "The party was yesterday; the email doesn't suggest another one."
+          },
+          {
+            "zh": "说“还想再吃”的是其他朋友，不是迈克星期六的安排。",
+            "en": "\"We'd like to have it again\" is what the other friends said, not Mike's plan for Saturday."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-p4",
+    "type": "mid",
+    "difficulty": 2,
+    "intro": "これは 留学生の アナさんが 書いた 作文です。",
+    "passage": "自転車\n\nわたしは 去年の 四月に 日本へ 来ました。はじめは 毎日 バスで 学校へ 行って いました。バスは 便利ですが、一回 二百円 かかります。それに、朝は 人が 多くて、いつも 立って いました。\n六月に、となりの 部屋の 林さんから 古い 自転車を もらいました。林さんは 「新しい 自転車を 買いましたから、これは もう 使いません。どうぞ」と 言いました。\n今は 毎朝 自転車で 学校へ 行きます。二十分ぐらい かかりますが、お金は かかりません。でも、雨の 日は あぶないですから、バスに 乗ります。\n休みの 日も 自転車で 町の いろいろな 所へ 行きます。きれいな 公園や おいしい パン屋が ありました。こんど、林さんと いっしょに 自転車で 海まで 行きたいです。",
+    "kj": "自転車\n\n私は去年の四月に日本へ来ました。初めは毎日バスで学校へ行っていました。バスは便利ですが、一回二百円かかります。それに、朝は人が多くて、いつも立っていました。\n六月に、隣の部屋の林さんから古い自転車をもらいました。林さんは「新しい自転車を買いましたから、これはもう使いません。どうぞ」と言いました。\n今は毎朝自転車で学校へ行きます。二十分ぐらいかかりますが、お金はかかりません。でも、雨の日は危ないですから、バスに乗ります。\n休みの日も自転車で町のいろいろな所へ行きます。きれいな公園やおいしいパン屋がありました。今度、林さんと一緒に自転車で海まで行きたいです。",
+    "tr": {
+      "zh": "自行车。\n\n我去年四月来到日本。一开始每天坐公交车去学校。公交车很方便，但是坐一次要两百日元。而且早上人很多，总是站着。\n六月，我从隔壁房间的林先生那里得到了一辆旧自行车。林先生说：“我买了新自行车，这辆不用了。给你吧。”\n现在我每天早上骑自行车去学校。大约要二十分钟，但是不花钱。不过下雨天很危险，所以坐公交车。\n休息日我也骑自行车去城里各种地方，发现了漂亮的公园和好吃的面包店。下次我想和林先生一起骑车去海边。",
+      "en": "My bicycle.\n\nI came to Japan last April. At first I took the bus to school every day. The bus is convenient, but each ride costs 200 yen. Besides, it was crowded in the mornings and I always had to stand.\nIn June I got an old bicycle from Mr. Hayashi, who lives next door. He said, “I bought a new bike, so I won't use this one any more. Here you go.”\nNow I ride to school every morning. It takes about twenty minutes, but it costs nothing. On rainy days, though, it's dangerous, so I take the bus.\nOn days off I also ride all over town; I found pretty parks and a good bakery. Next time I'd like to ride to the sea with Mr. Hayashi."
+    },
+    "questions": [
+      {
+        "q": "アナさんは 今 どうやって 学校へ 行きますか。",
+        "tr": {
+          "zh": "阿娜现在怎么去学校？",
+          "en": "How does Ana get to school now?"
+        },
+        "difficulty": 2,
+        "options": [
+          "雨の 日は バスで、ほかの 日は 自転車で 行きます。",
+          "毎日 自転車で 行きます。",
+          "毎日 バスで 行きます。",
+          "雨の 日は 自転車で、ほかの 日は バスで 行きます。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「今は 毎朝 自転車で 学校へ 行きます」；「でも、雨の 日は あぶないですから、バスに 乗ります」\n推理：「今は」说的是现在平时骑车；「でも」后面是例外：下雨天危险，坐公交车。所以雨天坐车，其他日子骑车。\n容易错：「毎日 バスで」是「はじめは」刚来日本时的情况，不是现在。",
+          "en": "Evidence: 「今は 毎朝 自転車で 学校へ 行きます」; 「でも、雨の 日は あぶないですから、バスに 乗ります」\nReasoning: 「今は」 gives the usual now: by bike. After 「でも」 comes the exception: on rainy days it is dangerous, so she takes the bus. Bus when it rains, bike otherwise.\nTrap: Taking the bus every day was 「はじめは」, when she first arrived, not now."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "下雨天骑车危险，她会坐公交车，不是每天都骑车。",
+            "en": "On rainy days she takes the bus, so it isn't the bike every day."
+          },
+          {
+            "zh": "每天坐公交车是刚来日本时（「はじめは」）的事。",
+            "en": "The bus every day was at first (「はじめは」), before she had the bike."
+          },
+          {
+            "zh": "反了：下雨天坐公交车，其他日子骑自行车。",
+            "en": "Backwards: the bus is for rainy days, the bike for the rest."
+          }
+        ]
+      },
+      {
+        "q": "林さんは どうして 古い 自転車を アナさんに あげましたか。",
+        "tr": {
+          "zh": "林先生为什么把旧自行车给了阿娜？",
+          "en": "Why did Mr Hayashi give his old bicycle to Ana?"
+        },
+        "difficulty": 1,
+        "options": [
+          "新しい 自転車を 買ったから",
+          "自転車に 乗るのが きらいだから",
+          "アナさんが バスは 高いと 言ったから",
+          "毎日 バスで 会社へ 行くから"
+        ],
+        "okj": [
+          null,
+          "自転車に 乗るのが 嫌いだから",
+          null,
+          null
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「新しい 自転車を 買いましたから、これは もう 使いません」\n推理：这是林先生自己说的话，「から」前面就是理由：买了新自行车，所以旧的不用了，送给安娜。\n容易错：公交车贵（「一回 二百円 かかります」）是安娜自己的感受，不是林先生给车的理由。",
+          "en": "Evidence: 「新しい 自転車を 買いましたから、これは もう 使いません」\nReasoning: These are Mr. Hayashi's own words, and the part before 「から」 is the reason: he bought a new bike, so he no longer uses the old one and gives it to Ana.\nTrap: The bus being costly (「一回 二百円 かかります」) is Ana's own complaint, not his reason for giving the bike."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没说林先生讨厌骑车，他刚买了新自行车。",
+            "en": "Nothing says he dislikes cycling — he just bought a new bike."
+          },
+          {
+            "zh": "觉得公交车贵的是安娜自己写的，文中没说她对林先生说过。",
+            "en": "The bus fare is Ana's own remark in the essay; she never says she told Mr. Hayashi."
+          },
+          {
+            "zh": "文中没提林先生怎么上班；他买了新自行车，说明他还骑车。",
+            "en": "The text never says how he commutes; he bought a new bike, so he still rides."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-m1-p5",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "リーさんは 先週 日本へ 来たばかりで、日本語が まだ ぜんぜん 分かりません。月曜日から 金曜日まで、朝 九時から 夜 七時まで 仕事が あります。",
+    "passage": "ひかり町 日本語教室\n| クラス | 曜日 | 時間 | 一回の お金 |\n| A（はじめての 人） | 火・木 | 10:00〜12:00 | 300円 |\n| B（はじめての 人） | 土 | 14:00〜16:00 | 500円 |\n| C（少し 話せる 人） | 水 | 19:30〜21:00 | 300円 |\n| D（少し 話せる 人） | 日 | 10:00〜12:00 | 500円 |\n・入りたい 人は、クラスの 一週間 前までに 電話して ください。\n・教室は 駅の 前の ひかり会館の 二階です。",
+    "kj": "ひかり町日本語教室\n| クラス | 曜日 | 時間 | 一回のお金 |\n| A（初めての人） | 火・木 | 10:00〜12:00 | 300円 |\n| B（初めての人） | 土 | 14:00〜16:00 | 500円 |\n| C（少し話せる人） | 水 | 19:30〜21:00 | 300円 |\n| D（少し話せる人） | 日 | 10:00〜12:00 | 500円 |\n・入りたい人は、クラスの一週間前までに電話してください。\n・教室は駅の前のひかり会館の二階です。",
+    "tr": {
+      "zh": "光町日语教室。\nA班（零基础）：周二、周四 10:00–12:00，每次300日元。\nB班（零基础）：周六 14:00–16:00，每次500日元。\nC班（会说一点的人）：周三 19:30–21:00，每次300日元。\nD班（会说一点的人）：周日 10:00–12:00，每次500日元。\n想参加的人请在上课一周前打电话报名。\n教室在车站前光会馆的二楼。",
+      "en": "Hikari Town Japanese Classes.\nA (beginners): Tue & Thu 10:00–12:00, ¥300 a session.\nB (beginners): Sat 14:00–16:00, ¥500.\nC (those who speak a little): Wed 19:30–21:00, ¥300.\nD (those who speak a little): Sun 10:00–12:00, ¥500.\nTo join, phone at least a week before the class.\nClasses are held on the second floor of Hikari Hall, in front of the station."
+    },
+    "questions": [
+      {
+        "q": "リーさんが 入る ことが できる クラスは どれですか。",
+        "tr": {
+          "zh": "李先生可以参加的班是哪一个？",
+          "en": "Which class can Lee join?"
+        },
+        "options": [
+          "Bクラス",
+          "Aクラス",
+          "Cクラス",
+          "Dクラス"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「日本語が まだ ぜんぜん 分かりません」；「B（はじめての 人）」\n推理：李先生完全不会日语，只能上「はじめての 人」的A或B。他周一到周五早上九点到晚上七点上班，A在周二、周四上午，去不了；B在星期六下午，可以去。\n容易错：C在晚上七点半，下班后来得及，但它是「少し 話せる 人」的班。",
+          "en": "Evidence: 「日本語が まだ ぜんぜん 分かりません」; 「B（はじめての 人）」\nReasoning: Lee knows no Japanese at all, so only the 「はじめての 人」 classes, A or B, fit. He works 9 a.m. to 7 p.m. on weekdays, so A (Tuesday and Thursday mornings) is out; B is on Saturday afternoon.\nTrap: C at 7:30 p.m. fits after work, but it is for 「少し 話せる 人」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "A 是零基础班，但在周二、周四上午，李先生要上班。",
+            "en": "A is for beginners, but it's on Tuesday and Thursday mornings, when Lee is at work."
+          },
+          {
+            "zh": "C 在周三晚上七点半，下班后来得及，但这是给“会说一点”的人的班。",
+            "en": "C (Wed 7:30 pm) fits after work, but it's for people who already speak a little."
+          },
+          {
+            "zh": "D 在周日，时间可以，但也是给“会说一点”的人的班。",
+            "en": "D is on Sunday, so the time works, but it's also for people who already speak some Japanese."
+          }
+        ]
+      }
+    ]
+  }
+]

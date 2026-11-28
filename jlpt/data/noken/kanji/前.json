@@ -1,0 +1,56 @@
+{
+  "character": "前",
+  "level": "n5",
+  "lesson": 1,
+  "meanings": {
+    "es": ["antes", "delante"],
+    "en": ["before", "in front"]
+  },
+  "onyomi": ["ゼン"],
+  "kunyomi": ["まえ"],
+  "strokes": 9,
+  "examples": [
+    {
+      "word": "午前[ごぜん]",
+      "meaning": {
+        "es": "de la mañana",
+        "en": "in the morning"
+      }
+    },
+    {
+      "word": "前[まえ]",
+      "meaning": {
+        "es": "delante",
+        "en": "in front"
+      }
+    },
+    {
+      "word": "名前[なまえ]",
+      "meaning": {
+        "es": "nombre",
+        "en": "name"
+      }
+    },
+    {
+      "word": "人前[ひとまえ]",
+      "meaning": {
+        "es": "ante otros, en público",
+        "en": "in front of others, in public"
+      }
+    },
+    {
+      "word": "前線[ぜんせん]",
+      "meaning": {
+        "es": "frente meteorológico",
+        "en": "weather front"
+      }
+    },
+    {
+      "word": "前進[ぜんしん]",
+      "meaning": {
+        "es": "avance",
+        "en": "advance, progress"
+      }
+    }
+  ]
+}

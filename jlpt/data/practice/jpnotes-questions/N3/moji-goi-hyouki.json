@@ -1,0 +1,1207 @@
+[
+  {
+    "id": "n3-mg-201",
+    "type": "hyouki",
+    "refs": [
+      "lesson41#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "姉は明るい<<せいかく>>で、友達が多い。",
+    "options": [
+      "性格",
+      "姓格",
+      "性各",
+      "生格"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "姐姐性格开朗，朋友很多。",
+      "en": "My sister has a cheerful personality and lots of friends."
+    },
+    "why": {
+      "zh": "「せいかく」（性格）写作「性格」：竖心旁的「性」+ 木字旁的「格」。",
+      "en": "せいかく (personality) is 「性格」: 「性」 with the heart radical + 「格」 with 木."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「姓」是女字旁，意思是姓氏。",
+        "en": "「姓」 has the 女 radical and means surname."
+      },
+      {
+        "zh": "「各」少了木字旁，意思是「各自」。",
+        "en": "「各」 lacks the 木 radical; it means 'each'."
+      },
+      {
+        "zh": "「生」少了竖心旁，「生格」不是词。",
+        "en": "「生」 lacks the heart radical; 「生格」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-234",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "犯人は警察官を見ると、すぐに<<にげた>>。",
+    "options": [
+      "逃げた",
+      "兆げた",
+      "挑げた",
+      "跳げた"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "犯人一看到警察，马上就逃跑了。",
+      "en": "The moment the criminal saw the police officer, he ran away."
+    },
+    "why": {
+      "zh": "「にげる」（逃跑）写作「逃げる」，「兆」外面有走之旁。",
+      "en": "にげる (to run away) is 「逃げる」: 「兆」 inside the 辶 radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「兆」少了走之旁，是「兆し」（征兆）的字。",
+        "en": "「兆」 lacks the 辶 radical; it's the kanji of 「兆し」 (sign)."
+      },
+      {
+        "zh": "「挑」是提手旁，是「挑戦」的字。",
+        "en": "「挑」 has the hand radical; it's the kanji of 「挑戦」."
+      },
+      {
+        "zh": "「跳」是足字旁，是「跳ぶ」（跳）的字。",
+        "en": "「跳」 has the foot radical; it's the kanji of 「跳ぶ」 (to jump)."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-203",
+    "type": "hyouki",
+    "refs": [
+      "lesson40#vocab",
+      "lesson49#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "毎日歩くのは<<けんこう>>にいい。",
+    "options": [
+      "健康",
+      "建康",
+      "健庫",
+      "建庫"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "每天走路对健康有好处。",
+      "en": "Walking every day is good for your health."
+    },
+    "why": {
+      "zh": "「けんこう」（健康）写作「健康」，「健」有单人旁。",
+      "en": "けんこう (health) is 「健康」; 「健」 has the person radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「建」少了单人旁，是「建てる」（建造）的字。",
+        "en": "「建」 lacks the person radical; it's the kanji of 「建てる」 (build)."
+      },
+      {
+        "zh": "「庫」是「車庫」「倉庫」的库，和「康」都是广字头，但不是这个字。",
+        "en": "「庫」 is the 'storehouse' of 「車庫」「倉庫」; it shares 广 with 「康」 but isn't it."
+      },
+      {
+        "zh": "两个字都错：应是「健」和「康」。",
+        "en": "Both kanji are wrong: it should be 「健」 and 「康」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-204",
+    "type": "hyouki",
+    "refs": [
+      "lesson41#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "毎月少しずつ<<ちょきん>>している。",
+    "options": [
+      "貯金",
+      "財金",
+      "貯全",
+      "貸金"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我每个月都存一点钱。",
+      "en": "I save a little money every month."
+    },
+    "why": {
+      "zh": "「ちょきん」（存钱）写作「貯金」：贝字旁的「貯」+「金」。",
+      "en": "ちょきん (savings) is 「貯金」: 「貯」 + 「金」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「財」读「ざい」（财产），不是「貯」。",
+        "en": "「財」 is ざい (wealth), not 「貯」."
+      },
+      {
+        "zh": "「全」少了两点，不是「金」。",
+        "en": "「全」 is missing the two dots of 「金」."
+      },
+      {
+        "zh": "「貸金」读「かしきん」（贷款），不是「ちょきん」。",
+        "en": "「貸金」 is かしきん (a loan), not ちょきん."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-235",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "双子なので、顔だけでは兄と弟の<<くべつ>>がつかない。",
+    "options": [
+      "区別",
+      "区則",
+      "匹別",
+      "区列"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "因为是双胞胎，光看脸分不出哥哥和弟弟。",
+      "en": "They're twins, so you can't tell the older from the younger by face alone."
+    },
+    "why": {
+      "zh": "「くべつ」（区别）写作「区別」：「区」+「別れる」的「別」。",
+      "en": "くべつ (distinction) is 「区別」: 「区」 + 「別」 of 「別れる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「則」左边是「貝」，是「規則」的字。",
+        "en": "「則」 has 貝 on the left; it's the kanji of 「規則」."
+      },
+      {
+        "zh": "「匹」是数动物的「匹」，和「区」形近。",
+        "en": "「匹」 is the counter for animals; it looks like 「区」."
+      },
+      {
+        "zh": "「列」是「行列」的字，和「別」形近但不是。",
+        "en": "「列」 is the kanji of 「行列」; it looks like 「別」 but isn't it."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-236",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "次の交差点を<<うせつ>>すると、駅が見えます。",
+    "options": [
+      "右折",
+      "左折",
+      "右析",
+      "石折"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "在下一个路口右转，就能看到车站。",
+      "en": "Turn right at the next intersection and you'll see the station."
+    },
+    "why": {
+      "zh": "「うせつ」（右转）写作「右折」：「右」+「折れる」的「折」。",
+      "en": "うせつ (right turn) is 「右折」: 「右」 + 「折」 of 「折れる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「左折」读「させつ」，是左转。",
+        "en": "「左折」 is させつ, a left turn."
+      },
+      {
+        "zh": "「析」是木字旁，是「分析」的字。",
+        "en": "「析」 has the tree radical; it's the kanji of 「分析」."
+      },
+      {
+        "zh": "「石」是石头的「石」，和「右」形近但不是这个字。",
+        "en": "「石」 is stone; it only looks like 「右」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-237",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "兄は大学を出てから、ずっと銀行に<<つとめて>>いる。",
+    "options": [
+      "勤めて",
+      "努めて",
+      "勧めて",
+      "動めて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "哥哥大学毕业后一直在银行工作。",
+      "en": "My brother has worked at a bank ever since he left university."
+    },
+    "why": {
+      "zh": "在单位上班的「つとめる」写作「勤める」（「〜に 勤める」）。",
+      "en": "つとめる meaning to work for a company is 「勤める」 (「〜に 勤める」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「努める」也读「つとめる」，但意思是努力（「解決に 努める」），不是在银行上班。",
+        "en": "「努める」 is also つとめる but means to strive (「解決に 努める」), not to work at a bank."
+      },
+      {
+        "zh": "「勧める」读「すすめる」，是劝、推荐。",
+        "en": "「勧める」 is すすめる, to recommend."
+      },
+      {
+        "zh": "「動」是「動く」（うごく）的字，没有「動める」这个词。",
+        "en": "「動」 is the kanji of 「動く」; 「動める」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-208",
+    "type": "hyouki",
+    "refs": [
+      "lesson46#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "季節の<<へんか>>を楽しむ。",
+    "options": [
+      "変化",
+      "変花",
+      "変価",
+      "恋化"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "享受季节的变化。",
+      "en": "I enjoy the changing seasons."
+    },
+    "why": {
+      "zh": "「へんか」（变化）写作「変化」。",
+      "en": "へんか (change) is 「変化」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「花」读「か／はな」（花），不是「化」。",
+        "en": "「花」 (か / はな, flower) isn't 「化」."
+      },
+      {
+        "zh": "「価」读「か」（价格），不是「化」。",
+        "en": "「価」 (か, price) isn't 「化」."
+      },
+      {
+        "zh": "「恋」读「こい」（恋爱），和「変」上半相同。",
+        "en": "「恋」 is こい (love); it shares the top of 「変」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-209",
+    "type": "hyouki",
+    "refs": [
+      "lesson38#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "彼は歴史の<<ちしき>>が豊富だ。",
+    "options": [
+      "知識",
+      "知織",
+      "知職",
+      "和識"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "他的历史知识很丰富。",
+      "en": "He has a wide knowledge of history."
+    },
+    "why": {
+      "zh": "「ちしき」（知识）写作「知識」，「識」是言字旁。",
+      "en": "ちしき (knowledge) is 「知識」; 「識」 has the 言 radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「織」是绞丝旁，读「おる」（织）。",
+        "en": "「織」 has the thread radical: おる (weave)."
+      },
+      {
+        "zh": "「職」是耳字旁，读「しょく」（职业）。",
+        "en": "「職」 has the 耳 radical: しょく (job)."
+      },
+      {
+        "zh": "「和」读「わ」（和平），不是「知」。",
+        "en": "「和」 is わ (peace), not 「知」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-238",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "重い荷物を持ち上げたら、<<こし>>が痛くなった。",
+    "options": [
+      "腰",
+      "要",
+      "膝",
+      "腹"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "搬起重行李后，腰疼了起来。",
+      "en": "After I lifted the heavy luggage, my lower back started to hurt."
+    },
+    "why": {
+      "zh": "「こし」（腰）写作「腰」：月字旁 +「要」。",
+      "en": "こし (lower back) is 「腰」: the 月 radical + 「要」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「要」少了月字旁，是「必要」的字。",
+        "en": "「要」 lacks the 月 radical; it's the kanji of 「必要」."
+      },
+      {
+        "zh": "「膝」读「ひざ」，是膝盖。",
+        "en": "「膝」 is ひざ, the knee."
+      },
+      {
+        "zh": "「腹」读「はら」，是肚子。",
+        "en": "「腹」 is はら, the belly."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-239",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "庭で肉や野菜を<<やいて>>食べた。",
+    "options": [
+      "焼いて",
+      "暁いて",
+      "燃いて",
+      "焦いて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "在院子里烤肉和蔬菜吃了。",
+      "en": "We grilled meat and vegetables in the garden and ate them."
+    },
+    "why": {
+      "zh": "「やく」（烤、烧）写作「焼く」，火字旁。",
+      "en": "やく (to grill, burn) is 「焼く」, with the fire radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「暁」是日字旁，是「暁」（拂晓）的字。",
+        "en": "「暁」 has the sun radical; it means dawn."
+      },
+      {
+        "zh": "「燃」读「もえる」（「燃える」），没有「燃く」。",
+        "en": "「燃」 is read もえる (「燃える」); there is no 「燃く」."
+      },
+      {
+        "zh": "「焦」读「こげる」（「焦げる」，烧焦），不是「やく」。",
+        "en": "「焦」 is こげる (「焦げる」, to burn), not やく."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-240",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "かぜをひいたので、駅前の<<やっきょく>>でマスクを買った。",
+    "options": [
+      "薬局",
+      "楽局",
+      "薬届",
+      "楽届"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "感冒了，所以在车站前的药店买了口罩。",
+      "en": "I'd caught a cold, so I bought masks at the pharmacy in front of the station."
+    },
+    "why": {
+      "zh": "「やっきょく」（药店）写作「薬局」：草字头的「薬」+「局」。",
+      "en": "やっきょく (pharmacy) is 「薬局」: 「薬」 with the grass radical + 「局」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「楽」少了草字头，是「楽しい」的字。",
+        "en": "「楽」 lacks the grass radical; it's the kanji of 「楽しい」."
+      },
+      {
+        "zh": "「届」是「届く」的字，和「局」形近但不是。",
+        "en": "「届」 is the kanji of 「届く」; it looks like 「局」 but isn't it."
+      },
+      {
+        "zh": "两个字都错：应是「薬」和「局」。",
+        "en": "Both kanji are wrong: it should be 「薬」 and 「局」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-241",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "残った料理を<<ようき>>に入れて、冷蔵庫にしまった。",
+    "options": [
+      "容器",
+      "溶器",
+      "容機",
+      "用器"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "把剩菜装进容器，放进了冰箱。",
+      "en": "I put the leftovers in a container and put it in the fridge."
+    },
+    "why": {
+      "zh": "「ようき」（容器）写作「容器」：「内容」的「容」+「食器」的「器」。",
+      "en": "ようき (container) is 「容器」: 「容」 of 「内容」 + 「器」 of 「食器」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「溶」也读「よう」，是「溶ける」（溶化）的字。",
+        "en": "「溶」 is also よう, the kanji of 「溶ける」 (to melt)."
+      },
+      {
+        "zh": "「機」也读「き」，是「機械」的字，装东西的器物用「器」。",
+        "en": "「機」 is also き, as in 「機械」; a vessel is 「器」."
+      },
+      {
+        "zh": "「用」也读「よう」，但「用器」不是表示容器的词。",
+        "en": "「用」 is also よう, but 「用器」 isn't the word for container."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-214",
+    "type": "hyouki",
+    "refs": [
+      "lesson39#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "手伝ってくれた人に<<かんしゃ>>している。",
+    "options": [
+      "感謝",
+      "感射",
+      "減謝",
+      "惑謝"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我很感谢帮助我的人。",
+      "en": "I'm grateful to the people who helped me."
+    },
+    "why": {
+      "zh": "「かんしゃ」（感谢）写作「感謝」，「謝」是言字旁。",
+      "en": "かんしゃ (gratitude) is 「感謝」; 「謝」 has the 言 radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「射」少了言字旁，读「いる」（射）。",
+        "en": "「射」 lacks the 言 radical: いる (shoot)."
+      },
+      {
+        "zh": "「減」读「げん／へる」（减少），不是「感」。",
+        "en": "「減」 (げん, decrease) isn't 「感」."
+      },
+      {
+        "zh": "「惑」读「わく」（迷惑），不是「感」。",
+        "en": "「惑」 (わく, confusion) isn't 「感」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-215",
+    "type": "hyouki",
+    "refs": [
+      "lesson39#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "今の給料に<<ふまん>>がある。",
+    "options": [
+      "不満",
+      "不慢",
+      "不漫",
+      "否満"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我对现在的工资有不满。",
+      "en": "I'm unhappy with my current pay."
+    },
+    "why": {
+      "zh": "「ふまん」（不满）写作「不満」，「満」是三点水（「満足」的字）。",
+      "en": "ふまん (dissatisfaction) is 「不満」; 「満」 is the kanji of 「満足」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「慢」读「まん」（「我慢」），是竖心旁，不是「満」。",
+        "en": "「慢」 (まん, as in 「我慢」) has the heart radical, not 「満」."
+      },
+      {
+        "zh": "「漫」读「まん」（「漫画」），不是「満」。",
+        "en": "「漫」 (まん, as in 「漫画」) isn't 「満」."
+      },
+      {
+        "zh": "「否」读「ひ」（否定），不是「不」。",
+        "en": "「否」 is ひ (deny), not 「不」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-231",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "父は毎晩九時ごろ<<きたく>>する。",
+    "options": [
+      "帰宅",
+      "帰宇",
+      "掃宅",
+      "帰託"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "父亲每天晚上九点左右回家。",
+      "en": "My father gets home around nine every evening."
+    },
+    "why": {
+      "zh": "「きたく」（回家）写作「帰宅」：「帰る」的「帰」+「住宅」的「宅」。",
+      "en": "きたく (getting home) is 「帰宅」: 「帰」 of 「帰る」 + 「宅」 of 「住宅」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「宇」是「宇宙」的字，和「宅」形近但不同。",
+        "en": "「宇」 is the kanji of 「宇宙」; it looks like 「宅」 but isn't it."
+      },
+      {
+        "zh": "「掃」是提手旁，是「掃除」的字。",
+        "en": "「掃」 has the hand radical; it's the kanji of 「掃除」."
+      },
+      {
+        "zh": "「託」也读「たく」，但是委托的意思（「託す」），不是住宅的「宅」。",
+        "en": "「託」 is also read たく but means entrust (「託す」), not 「宅」 (home)."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-242",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "夜になると、急に<<ひえて>>きた。",
+    "options": [
+      "冷えて",
+      "令えて",
+      "寒えて",
+      "氷えて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "一到晚上，天气突然变冷了。",
+      "en": "Once night fell, it suddenly turned cold."
+    },
+    "why": {
+      "zh": "「ひえる」（变凉、变冷）写作「冷える」，两点水旁的「冷」，也是「冷たい」的字。",
+      "en": "ひえる (to get cold) is 「冷える」 — 「冷」 with the ice radical, as in 「冷たい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「令」少了两点水，是「命令」的字。",
+        "en": "「令」 lacks the ice radical; it's the kanji of 「命令」."
+      },
+      {
+        "zh": "「寒」读「さむい」（「寒い」），没有「寒える」。",
+        "en": "「寒」 is read さむい (「寒い」); there is no 「寒える」."
+      },
+      {
+        "zh": "「氷」读「こおり」（冰），不是「ひえる」。",
+        "en": "「氷」 is こおり (ice), not ひえる."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-218",
+    "type": "hyouki",
+    "refs": [
+      "lesson53#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "子どものころから、宇宙に<<きょうみ>>がある。",
+    "options": [
+      "興味",
+      "共味",
+      "興未",
+      "興妹"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "我从小就对宇宙感兴趣。",
+      "en": "I've been interested in space since I was a child."
+    },
+    "why": {
+      "zh": "「きょうみ」（兴趣）写作「興味」。",
+      "en": "きょうみ (interest) is 「興味」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「共」读「きょう」（共通），但“兴趣”的「きょう」是「興」。",
+        "en": "「共」 is read きょう (共通), but the きょう of 'interest' is 「興」."
+      },
+      {
+        "zh": "「未」少了口字旁，不是「味」。",
+        "en": "「未」 lacks the 口 radical; not 「味」."
+      },
+      {
+        "zh": "「妹」是女字旁（いもうと），不是口字旁的「味」。",
+        "en": "「妹」 has the woman radical (いもうと); 「味」 has the mouth radical."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-219",
+    "type": "hyouki",
+    "refs": [
+      "lesson35#vocab",
+      "lesson43#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "台風で大きな<<ひがい>>が出た。",
+    "options": [
+      "被害",
+      "彼害",
+      "被割",
+      "披害"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "台风造成了很大的损失。",
+      "en": "The typhoon caused heavy damage."
+    },
+    "why": {
+      "zh": "「ひがい」（受害）写作「被害」：衣字旁的「被」+「害」。",
+      "en": "ひがい (damage) is 「被害」: 「被」 with the clothing radical + 「害」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「彼」是双人旁，读「かれ」（他）。",
+        "en": "「彼」 has the 彳 radical: かれ (he)."
+      },
+      {
+        "zh": "「割」读「わる」（分割），多了立刀旁。",
+        "en": "「割」 is わる (split) — it has an extra knife radical."
+      },
+      {
+        "zh": "「披」是提手旁，读「ひ」（「披露」），不是「被」。",
+        "en": "「披」 (ひ, as in 「披露」) has the hand radical, not 「被」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-220",
+    "type": "hyouki",
+    "refs": [
+      "lesson35#vocab",
+      "lesson38#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "店員の<<たいど>>が悪くて、腹が立った。",
+    "options": [
+      "態度",
+      "熊度",
+      "能度",
+      "態席"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "店员态度很差，我很生气。",
+      "en": "The shop assistant's attitude was bad and it made me angry."
+    },
+    "why": {
+      "zh": "「たいど」（态度）写作「態度」：「能」加「心」。",
+      "en": "たいど (attitude) is 「態度」: 能 over 心."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「熊」下面是四点，读「くま」（熊）。",
+        "en": "「熊」 has four dots below: くま (bear)."
+      },
+      {
+        "zh": "「能」少了「心」，读「のう」（能力）。",
+        "en": "「能」 lacks 心: のう (ability)."
+      },
+      {
+        "zh": "「席」读「せき」（座位），不是「度」。",
+        "en": "「席」 (せき, seat) isn't 「度」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-221",
+    "type": "hyouki",
+    "refs": [
+      "lesson35#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "<<かんきょう>>を守るために、ごみを減らそう。",
+    "options": [
+      "環境",
+      "還境",
+      "環鏡",
+      "還鏡"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "为了保护环境，减少垃圾吧。",
+      "en": "Let's cut down on rubbish to protect the environment."
+    },
+    "why": {
+      "zh": "「かんきょう」（环境）写作「環境」：王字旁的「環」+土字旁的「境」。",
+      "en": "かんきょう (environment) is 「環境」: 「環」 with the 王 radical + 「境」 with earth."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「還」是走之旁，读「かん」（归还），不是「環」。",
+        "en": "「還」 (かん, return) has the 辶 radical, not 「環」."
+      },
+      {
+        "zh": "「鏡」是金字旁，读「かがみ」（镜子）。",
+        "en": "「鏡」 has the 金 radical: かがみ (mirror)."
+      },
+      {
+        "zh": "两个字都错：应是「環」和「境」。",
+        "en": "Both kanji are wrong: it should be 「環」 and 「境」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-222",
+    "type": "hyouki",
+    "refs": [
+      "lesson56#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "目上の人には<<れいぎ>>正しくしなさい。",
+    "options": [
+      "礼儀",
+      "礼議",
+      "札儀",
+      "礼犠"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "对长辈要有礼貌。",
+      "en": "Be polite to your elders."
+    },
+    "why": {
+      "zh": "「れいぎ」（礼仪）写作「礼儀」，「儀」是单人旁。",
+      "en": "れいぎ (manners) is 「礼儀」; 「儀」 has the person radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「議」是言字旁（「会議」），不是「儀」。",
+        "en": "「議」 has the 言 radical (「会議」), not 「儀」."
+      },
+      {
+        "zh": "「札」是木字旁，读「さつ」（纸币），不是「礼」。",
+        "en": "「札」 has the 木 radical: さつ (banknote), not 「礼」."
+      },
+      {
+        "zh": "「犠」是牛字旁（「犠牲」），不是「儀」。",
+        "en": "「犠」 has the 牛 radical (「犠牲」), not 「儀」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-223",
+    "type": "hyouki",
+    "refs": [
+      "lesson54#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "<<しょうじき>>に話してください。",
+    "options": [
+      "正直",
+      "正値",
+      "生直",
+      "正真"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "请老实说。",
+      "en": "Please tell me honestly."
+    },
+    "why": {
+      "zh": "「しょうじき」（诚实）写作「正直」。",
+      "en": "しょうじき (honest) is 「正直」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「値」读「ね／ち」（价格），多了单人旁。",
+        "en": "「値」 (ね / ち, price) has an extra person radical."
+      },
+      {
+        "zh": "「生」读「せい／しょう」（生活），不是「正」。",
+        "en": "「生」 (せい, life) isn't 「正」."
+      },
+      {
+        "zh": "「真」读「しん／ま」（真实），不是「直」。",
+        "en": "「真」 (しん, true) isn't 「直」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-224",
+    "type": "hyouki",
+    "refs": [
+      "lesson40#vocab",
+      "lesson53#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "映画を見て、<<なみだ>>が止まらなかった。",
+    "options": [
+      "涙",
+      "戻",
+      "浪",
+      "波"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "看了电影，眼泪止不住。",
+      "en": "Watching the film, I couldn't stop crying."
+    },
+    "why": {
+      "zh": "「なみだ」（眼泪）写作「涙」：三点水+「戻」。",
+      "en": "なみだ (tears) is 「涙」: the water radical + 戻."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「戻」少了三点水，读「もどる」（返回）。",
+        "en": "「戻」 lacks the water radical: もどる (return)."
+      },
+      {
+        "zh": "「浪」读「ろう」（波浪），不是「涙」。",
+        "en": "「浪」 (ろう, wave) isn't 「涙」."
+      },
+      {
+        "zh": "「波」读「なみ」（波浪），也是三点水，但不是「涙」。",
+        "en": "「波」 is なみ (wave); it has the water radical too, but isn't 「涙」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-225",
+    "type": "hyouki",
+    "refs": [
+      "lesson52#vocab"
+    ],
+    "difficulty": 2,
+    "stem": "急に大きな音がして、<<おどろいた>>。",
+    "options": [
+      "驚いた",
+      "警いた",
+      "敬いた",
+      "恐いた"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "突然一声巨响，吓了一跳。",
+      "en": "There was a sudden loud noise and I was startled."
+    },
+    "why": {
+      "zh": "「おどろく」（吃惊）写作「驚く」：「敬」下面加「馬」。",
+      "en": "おどろく (be surprised) is 「驚く」: 敬 over 馬."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「警」下面是「言」，读「けい」（「警察」）。",
+        "en": "「警」 has 言 below: けい (「警察」)."
+      },
+      {
+        "zh": "「敬」少了「馬」，读「うやまう」（尊敬）。",
+        "en": "「敬」 lacks 馬: うやまう (respect)."
+      },
+      {
+        "zh": "「恐」读「おそれる／こわい」（害怕），意思相近，但“吃惊”是「驚く」。",
+        "en": "「恐」 is おそれる / こわい (fear) — close in meaning, but 'be surprised' is 「驚く」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-226",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "去年と<<くらべて>>、今年は雨が多い。",
+    "options": [
+      "比べて",
+      "北べて",
+      "批べて",
+      "並べて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "和去年相比，今年雨多。",
+      "en": "Compared with last year, there's more rain this year."
+    },
+    "why": {
+      "zh": "「くらべる」（比较）写作「比べる」。",
+      "en": "くらべる (compare) is 「比べる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「北」读「きた」（北），字形相近。",
+        "en": "「北」 is きた (north) — it only looks similar."
+      },
+      {
+        "zh": "「批」多了提手旁，读「ひ」（批评）。",
+        "en": "「批」 has an extra hand radical: ひ (criticism)."
+      },
+      {
+        "zh": "「並べる」读「ならべる」（排列），不是“比较”。",
+        "en": "「並べる」 is ならべる (line up), not 'compare'."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-227",
+    "type": "hyouki",
+    "refs": [
+      "lesson56#vocab"
+    ],
+    "difficulty": 1,
+    "stem": "約束は必ず<<まもって>>ください。",
+    "options": [
+      "守って",
+      "寺って",
+      "宇って",
+      "字って"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "请务必遵守约定。",
+      "en": "Please be sure to keep your promise."
+    },
+    "why": {
+      "zh": "「まもる」（遵守、保护）写作「守る」：宝盖头+「寸」。",
+      "en": "まもる (keep / protect) is 「守る」: the roof radical + 寸."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「寺」上面是「土」，读「てら」（寺庙）。",
+        "en": "「寺」 has 土 on top: てら (temple)."
+      },
+      {
+        "zh": "「宇」下面是「于」，读「う」（宇宙）。",
+        "en": "「宇」 has 于 below: う (「宇宙」)."
+      },
+      {
+        "zh": "「字」下面是「子」，读「じ」（文字）。",
+        "en": "「字」 has 子 below: じ (letter)."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-232",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "日本では、家の中で靴を脱ぐのが<<いっぱんてき>>だ。",
+    "options": [
+      "一般的",
+      "一船的",
+      "一版的",
+      "一般敵"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "在日本，进屋脱鞋是很普遍的。",
+      "en": "In Japan it's normal to take your shoes off indoors."
+    },
+    "why": {
+      "zh": "「いっぱんてき」（一般、普遍的）写作「一般的」，「般」是舟字旁。",
+      "en": "いっぱんてき (general, common) is 「一般的」; 「般」 has the 舟 radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「船」是「ふね」（船），和「般」形近，但不是这个字。",
+        "en": "「船」 is ship; it looks like 「般」 but isn't it."
+      },
+      {
+        "zh": "「版」也读「はん」，是「出版」的字，不是「般」。",
+        "en": "「版」 is also read はん, as in 「出版」, but it isn't 「般」."
+      },
+      {
+        "zh": "「敵」也读「てき」，是敌人的意思；后缀「〜的」用「的」。",
+        "en": "「敵」 is also read てき but means enemy; the suffix 〜てき is 「的」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-233",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "使い終わったお皿は、ここに<<かさねて>>置いてください。",
+    "options": [
+      "重ねて",
+      "量ねて",
+      "種ねて",
+      "童ねて"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "用完的盘子请叠起来放在这里。",
+      "en": "Please stack the plates here when you've finished with them."
+    },
+    "why": {
+      "zh": "「かさねる」（叠放、重复）写作「重ねる」，就是「重い」的「重」。",
+      "en": "かさねる (to stack, pile up) is 「重ねる」, the 「重」 of 「重い」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「量」上面多了「日」，是「量る」（称量）的字。",
+        "en": "「量」 has an extra 日 on top; it's the kanji of 「量る」 (to weigh)."
+      },
+      {
+        "zh": "「種」多了禾字旁，是「種類」的字。",
+        "en": "「種」 has the grain radical; it's the kanji of 「種類」."
+      },
+      {
+        "zh": "「童」上面是「立」，是「童話」的字。",
+        "en": "「童」 has 立 on top; it's the kanji of 「童話」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-230",
+    "rev": 2,
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "こわれた時計を、店で<<なおして>>もらった。",
+    "options": [
+      "直して",
+      "治して",
+      "植して",
+      "置して"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "请店里修好了坏掉的手表。",
+      "en": "I had my broken watch repaired at the shop."
+    },
+    "why": {
+      "zh": "修理东西的「なおす」写「直す」；治病的「なおす」才写「治す」。",
+      "en": "Repairing a thing is 「直す」; 「治す」 is for curing an illness or injury."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「治す」用于治病、治伤（風邪を治す），修理手表用「直す」。",
+        "en": "「治す」 is for curing illness or injury (風邪を治す); a watch is 「直す」."
+      },
+      {
+        "zh": "「植」是木字旁，读「うえる」（植える），只是含有「直」。",
+        "en": "「植」 has the tree radical and is read うえる (植える); it only contains 「直」."
+      },
+      {
+        "zh": "「置」读「おく」（置く），只是含有「直」。",
+        "en": "「置」 is read おく (置く); it only contains 「直」."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-243",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "割れやすいので、新聞紙で<<つつんで>>箱に入れた。",
+    "options": [
+      "包んで",
+      "抱んで",
+      "泡んで",
+      "砲んで"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "因为容易碎，所以用报纸包好放进了箱子。",
+      "en": "It breaks easily, so I wrapped it in newspaper and put it in the box."
+    },
+    "why": {
+      "zh": "「つつむ」（包、裹）写作「包む」，就是「包」本身，没有偏旁。",
+      "en": "つつむ (to wrap) is 「包む」 — 「包」 on its own, with no radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「抱」是提手旁，读「だく」（「抱く」，抱）。",
+        "en": "「抱」 has the hand radical; it's だく (「抱く」, to hug)."
+      },
+      {
+        "zh": "「泡」是三点水，是「泡」（泡沫）的字。",
+        "en": "「泡」 has the water radical; it means bubble."
+      },
+      {
+        "zh": "「砲」是石字旁，是「大砲」的字。",
+        "en": "「砲」 has the stone radical; it's the kanji of 「大砲」 (cannon)."
+      }
+    ]
+  },
+  {
+    "id": "n3-mg-244",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "信号が青になってから、道路を<<おうだん>>してください。",
+    "options": [
+      "横断",
+      "黄断",
+      "横段",
+      "構断"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "请等信号灯变绿以后再过马路。",
+      "en": "Please wait until the light turns green before crossing the road."
+    },
+    "why": {
+      "zh": "「おうだん」（横穿）写作「横断」：木字旁的「横」+「断る」的「断」。",
+      "en": "おうだん (crossing) is 「横断」: 「横」 with the tree radical + 「断」 of 「断る」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「黄」少了木字旁，是「黄色」的字。",
+        "en": "「黄」 lacks the tree radical; it's the kanji of 「黄色」."
+      },
+      {
+        "zh": "「段」也读「だん」，是「階段」的字，不是「断」。",
+        "en": "「段」 is also だん, as in 「階段」, but it isn't 「断」."
+      },
+      {
+        "zh": "「構」也是木字旁，但右边不同，是「構う」的字。",
+        "en": "「構」 also has the tree radical but a different right side; it's the kanji of 「構う」."
+      }
+    ]
+  }
+]

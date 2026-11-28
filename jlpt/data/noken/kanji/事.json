@@ -1,0 +1,48 @@
+{
+  "character": "事",
+  "level": "n5",
+  "meanings": {
+    "es": ["asunto", "cosa abstracta"],
+    "en": ["matter, affair", "abstract thing"]
+  },
+  "onyomi": ["ジ"],
+  "kunyomi": ["こと"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "事[こと]",
+      "meaning": {
+        "es": "cosa (abstracta)",
+        "en": "thing (abstract)"
+      }
+    },
+    {
+      "word": "仕事[しごと]",
+      "meaning": {
+        "es": "trabajo",
+        "en": "work, job"
+      }
+    },
+    {
+      "word": "記事[きじ]",
+      "meaning": {
+        "es": "artículo",
+        "en": "article"
+      }
+    },
+    {
+      "word": "事件[じけん]",
+      "meaning": {
+        "es": "suceso",
+        "en": "event, incident"
+      }
+    },
+    {
+      "word": "用事[ようじ]",
+      "meaning": {
+        "es": "cosas que hacer",
+        "en": "things to do"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "character": "妹",
+  "level": "n5",
+  "meanings": {
+    "es": ["hermana menor"],
+    "en": ["younger sister"]
+  },
+  "onyomi": ["マイ"],
+  "kunyomi": ["いもうと"],
+  "strokes": 8,
+  "examples": [
+    {
+      "word": "妹[いもうと]",
+      "meaning": {
+        "es": "hermana menor",
+        "en": "younger sister"
+      }
+    },
+    {
+      "word": "妹娘[いもうとむすめ]",
+      "meaning": {
+        "es": "hija menor",
+        "en": "younger daughter"
+      }
+    },
+    {
+      "word": "姉妹[しまい]",
+      "meaning": {
+        "es": "hermanas",
+        "en": "sisters"
+      }
+    },
+    {
+      "word": "義妹[ぎまい]",
+      "meaning": {
+        "es": "hermanastra menor",
+        "en": "younger stepsister"
+      }
+    },
+    {
+      "word": "弟妹[ていまい]",
+      "meaning": {
+        "es": "hermanos y hermanas menores",
+        "en": "younger brothers and sisters"
+      }
+    }
+  ],
+  "similar": ["姉", "始"]
+}

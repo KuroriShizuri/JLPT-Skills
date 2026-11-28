@@ -1,0 +1,57 @@
+{
+  "character": "語",
+  "level": "n5",
+  "lesson": 2,
+  "meanings": {
+    "es": ["idioma", "palabra", "relatar"],
+    "en": ["language", "word", "to relate, to tell"]
+  },
+  "onyomi": ["ゴ"],
+  "kunyomi": ["かた.る"],
+  "strokes": 14,
+  "examples": [
+    {
+      "word": "日本語[にほんご]",
+      "meaning": {
+        "es": "idioma japonés",
+        "en": "the Japanese language"
+      }
+    },
+    {
+      "word": "英語[えいご]",
+      "meaning": {
+        "es": "idioma inglés",
+        "en": "the English language"
+      }
+    },
+    {
+      "word": "語[かた]る",
+      "meaning": {
+        "es": "relatar",
+        "en": "to relate, to tell"
+      }
+    },
+    {
+      "word": "物語[ものがたり]",
+      "meaning": {
+        "es": "historia, relato",
+        "en": "story, tale"
+      }
+    },
+    {
+      "word": "単語[たんご]",
+      "meaning": {
+        "es": "palabra",
+        "en": "word"
+      }
+    },
+    {
+      "word": "スペイン 語[ご]",
+      "meaning": {
+        "es": "idioma español",
+        "en": "the Spanish language"
+      }
+    }
+  ],
+  "similar": ["話", "読"]
+}

@@ -1,0 +1,739 @@
+[
+  {
+    "id": "n1-l88-001",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#1"
+    ],
+    "difficulty": 1,
+    "stem": "式が始まると、花嫁は頭から足元まで白（　）の衣装で静かに入場してきた。",
+    "options": [
+      "ずくめ",
+      "まみれ",
+      "だらけ",
+      "めいた"
+    ],
+    "answer": 0,
+    "full": "式が始まると、花嫁は頭から足元まで白ずくめの衣装で静かに入場してきた。",
+    "tr": {
+      "zh": "仪式一开始，新娘一身洁白，从头到脚都是白色的礼服，静静地入场了。",
+      "en": "When the ceremony began, the bride walked in quietly, dressed all in white from head to toe."
+    },
+    "why": {
+      "zh": "线索：「頭から足元まで」说的是从头到脚，空格前是颜色词「白」，后面接「の衣装」。\n规则：「名词＋ずくめ」＝从头到尾全是同一类东西；常和颜色词搭配（「黒ずくめ」「白ずくめ」），修饰名词用「ずくめの」。",
+      "en": "Clue: 「頭から足元まで」 means head to toe; before the blank is the colour word 「白」, and 「の衣装」 follows.\nRule: 「noun ＋ ずくめ」 = nothing but one kind of thing from start to finish; it often goes with colour words (「黒ずくめ」「白ずくめ」), and before a noun it takes 「ずくめの」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まみれ」用于泥、血、汗等黏在表面的脏东西，颜色不能用「まみれ」。",
+        "en": "「まみれ」 is for dirt, blood or sweat smeared on a surface, not for a colour."
+      },
+      {
+        "zh": "「だらけ」表示负面的东西到处都是，「白だらけ」不能形容一身白色的礼服。",
+        "en": "「だらけ」 means unpleasant things all over; 「白だらけ」 can't describe an all-white wedding outfit."
+      },
+      {
+        "zh": "「めいた」是“有……的气息”，「白めいた」不是固定搭配，也不符合“从头到脚全白”。",
+        "en": "「めいた」 (a touch of …) has no 「白めいた」, and \"from head to toe\" needs \"all\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-l88-002",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#1"
+    ],
+    "difficulty": 2,
+    "stem": "留学した最初の年は、初めての一人暮らしに初めてのアルバイトと、初めて（　）の毎日だった。",
+    "options": [
+      "まみれ",
+      "ぐるみ",
+      "ずくめ",
+      "ながら"
+    ],
+    "answer": 2,
+    "full": "留学した最初の年は、初めての一人暮らしに初めてのアルバイトと、初めてずくめの毎日だった。",
+    "tr": {
+      "zh": "留学的第一年，第一次一个人生活、第一次打工，每天净是第一次。",
+      "en": "My first year abroad was nothing but firsts: living alone for the first time, my first part-time job …"
+    },
+    "why": {
+      "zh": "线索：前面列举了「初めての一人暮らし」「初めてのアルバイト」，空格前又是「初めて」，后接「の毎日」。\n规则：「ずくめ」表示一段时间里全是同一类事情；「初めてずくめ」是固定搭配，和「いいことずくめ」「記録ずくめ」一样，后面用「の」修饰名词。",
+      "en": "Clue: The sentence lists 「初めての一人暮らし」 and 「初めてのアルバイト」, then the blank follows 「初めて」 again, with 「の毎日」 after it.\nRule: 「ずくめ」 says a stretch of time was all one kind of thing; 「初めてずくめ」 is a set combination, like 「いいことずくめ」 and 「記録ずくめ」, and takes 「の」 before a noun."
+    },
+    "wrong": [
+      {
+        "zh": "「まみれ」用于沾满表面的附着物或「借金まみれ」这类大量负面的东西，「初めて」这种经历不能“沾满”。",
+        "en": "「まみれ」 is for things smeared over a surface or a heap of bad things (「借金まみれ」); new experiences don't fit."
+      },
+      {
+        "zh": "「ぐるみ」前面要接「家族」「町」「会社」等集体名词，表示整体参与；「初めて」不是集体。",
+        "en": "「ぐるみ」 follows a group noun (家族, 町, 会社) — a whole group taking part; 「初めて」 isn't a group."
+      },
+      null,
+      {
+        "zh": "「ながらの」只有「昔ながらの」「生まれながらの」等固定说法，没有「初めてながらの」。",
+        "en": "「ながらの」 exists only in set phrases like 「昔ながらの」; there is no 「初めてながらの」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l88-003",
+    "type": "narabe",
+    "refs": [
+      "lesson88#1"
+    ],
+    "difficulty": 2,
+    "stem": "この寮は門限から [★] [_] [_] [_] ほとんどない。",
+    "options": [
+      "自由が",
+      "規則",
+      "食事の時間まで",
+      "ずくめで"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "この寮は門限から食事の時間まで規則ずくめで自由がほとんどない。",
+    "tr": {
+      "zh": "这个宿舍从门禁到吃饭时间全是规矩，几乎没有自由。",
+      "en": "This dormitory is all rules, from the curfew to mealtimes; there's hardly any freedom."
+    },
+    "why": {
+      "zh": "线索：「門限から」的「から」在等「まで」，选项里有「食事の時間まで」；「規則」和「ずくめで」能拼成「規則ずくめで」。\n怎么排：先用「門限から食事の時間まで」说完范围；再接「規則＋ずくめで」，「で」连到结果；「自由が」是「ほとんどない」的主语，紧挨在它前面。顺序：食事の時間まで → 規則 → ずくめで → 自由が，★ 是「食事の時間まで」。\n容易错：把「規則ずくめで」插进「から」和「まで」中间。「AからBまで」是一组范围，中间不插别的。",
+      "en": "Clue: The 「から」 in 「門限から」 is waiting for 「まで」, and one piece is 「食事の時間まで」; 「規則」 and 「ずくめで」 make 「規則ずくめで」.\nOrder: First finish the range 「門限から食事の時間まで」; then 「規則 ＋ ずくめで」, whose 「で」 links to the result; 「自由が」 is the subject of 「ほとんどない」 and sits right before it: 食事の時間まで → 規則 → ずくめで → 自由が. The ★ is 「食事の時間まで」.\nTrap: Putting 「規則ずくめで」 between 「から」 and 「まで」. 「AからBまで」 is one range; nothing goes inside it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l88-004",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#2"
+    ],
+    "difficulty": 1,
+    "stem": "一日中車の修理をしていた父は、作業着も手も油（　）だった。",
+    "options": [
+      "ずくめ",
+      "ぐるみ",
+      "めいて",
+      "まみれ"
+    ],
+    "answer": 3,
+    "full": "一日中車の修理をしていた父は、作業着も手も油まみれだった。",
+    "tr": {
+      "zh": "修了一整天车的父亲，工作服和手上都沾满了油。",
+      "en": "After repairing cars all day, my father's overalls and hands were covered in oil."
+    },
+    "why": {
+      "zh": "线索：「一日中車の修理をしていた」，空格前是「油」，说的是「作業着も手も」，即衣服和手的表面。\n规则：「名词＋まみれ」＝液体、粉末、污垢黏糊糊地沾满表面，多为负面：「泥まみれ」「汗まみれ」「油まみれ」。",
+      "en": "Clue: 「一日中車の修理をしていた」, the blank follows 「油」, and it describes 「作業着も手も」: the surface of clothes and hands.\nRule: 「noun ＋ まみれ」 = a liquid, powder or grime smeared all over a surface, usually unpleasant: 「泥まみれ」「汗まみれ」「油まみれ」."
+    },
+    "wrong": [
+      {
+        "zh": "「ずくめ」表示全是同一类东西，多用于固定搭配，不用于沾在表面的油污。",
+        "en": "「ずくめ」 is \"nothing but\", in set phrases; it isn't used for grime on a surface."
+      },
+      {
+        "zh": "「ぐるみ」接集体名词表示整体参与，「油ぐるみ」不成立。",
+        "en": "「ぐるみ」 follows a group noun; 「油ぐるみ」 doesn't exist."
+      },
+      {
+        "zh": "「めく」接少数名词表示“有……气息”，「油めいて」不成立，后面也接不了「だった」。",
+        "en": "「めく」 (a touch of …) has no 「油めく」, and 「めいてだった」 isn't a form."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l88-005",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#2",
+      "lesson88#1"
+    ],
+    "difficulty": 2,
+    "stem": "急いで書いたせいか、返ってきた答案は赤ペンで直された間違い（　）だった。",
+    "options": [
+      "めいた",
+      "だらけ",
+      "ずくめ",
+      "ぐるみ"
+    ],
+    "answer": 1,
+    "full": "急いで書いたせいか、返ってきた答案は赤ペンで直された間違いだらけだった。",
+    "tr": {
+      "zh": "大概是写得太匆忙，发回来的答卷上满是用红笔改过的错误。",
+      "en": "Maybe because I wrote it in a hurry, the answer sheet came back full of mistakes corrected in red."
+    },
+    "why": {
+      "zh": "线索：空格前是「赤ペンで直された間違い」，错误一处处散布在答卷上，后面是「だった」。\n规则：数量多、散布各处的（多为负面）东西用「名词＋だらけ」：「間違いだらけ」「傷だらけ」。",
+      "en": "Clue: Before the blank is 「赤ペンで直された間違い」 — mistakes dotted around the sheet — followed by 「だった」.\nRule: For many (usually unwelcome) things scattered about, use 「noun ＋ だらけ」: 「間違いだらけ」「傷だらけ」."
+    },
+    "wrong": [
+      {
+        "zh": "「めく」表示“带有……的样子”，接「春」「冗談」等；「間違いめいた」说不通。",
+        "en": "「めく」 means \"having a touch of\" (春めく, 冗談めいた); 「間違いめいた」 doesn't fit."
+      },
+      null,
+      {
+        "zh": "「ずくめ」指清一色同一类东西，多用于「黒ずくめ」「いいことずくめ」等固定搭配，不用于一处处散布的错误：❌「間違いずくめの答案」。",
+        "en": "「ずくめ」 is one kind of thing throughout, in set phrases like 「黒ずくめ」「いいことずくめ」; it isn't used for mistakes scattered about: ❌「間違いずくめの答案」."
+      },
+      {
+        "zh": "「ぐるみ」接集体名词表示全体参与，和“错误很多”无关。",
+        "en": "「ぐるみ」 (a whole group together) has nothing to do with lots of mistakes."
+      }
+    ]
+  },
+  {
+    "id": "n1-l88-006",
+    "type": "narabe",
+    "refs": [
+      "lesson88#2"
+    ],
+    "difficulty": 2,
+    "stem": "物置を片付けていたら、祖父の [_] [★] [_] [_] 出てきた。",
+    "options": [
+      "日記が",
+      "まみれに",
+      "なった",
+      "ほこり"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "物置を片付けていたら、祖父のほこりまみれになった日記が出てきた。",
+    "tr": {
+      "zh": "收拾储藏室时，翻出了祖父那本落满灰尘的日记。",
+      "en": "While tidying the storeroom, I found my grandfather's diary, covered in dust."
+    },
+    "why": {
+      "zh": "线索：「ほこり」「まみれに」「なった」能拼成「〜まみれになる」（变得沾满……）。\n怎么排：先拼「ほこり＋まみれに＋なった」，这一串和「祖父の」一样修饰「日記」，放在它前面；「日記が」是「出てきた」的主语，排最后。顺序：ほこり → まみれに → なった → 日記が，★ 是「まみれに」。\n容易错：把「日記が」紧跟「祖父の」，「ほこりまみれになった」就没有名词可修饰了。修饰语放在名词前：「ほこりまみれになった日記」。",
+      "en": "Clue: 「ほこり」「まみれに」「なった」 make the pattern 「〜まみれになる」 (become covered in).\nOrder: Build 「ほこり ＋ まみれに ＋ なった」 first; like 「祖父の」, it modifies 「日記」 and comes before it; 「日記が」, the subject of 「出てきた」, goes last: ほこり → まみれに → なった → 日記が. The ★ is 「まみれに」.\nTrap: Putting 「日記が」 straight after 「祖父の」, which leaves 「ほこりまみれになった」 with no noun to modify. The modifier goes before the noun: 「ほこりまみれになった日記」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l88-007",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#3"
+    ],
+    "difficulty": 1,
+    "stem": "山田さん一家とは、子どもたちが同じ幼稚園に通っていた頃からの家族（　）の付き合いだ。",
+    "options": [
+      "ごと",
+      "ずくめ",
+      "ぐるみ",
+      "まみれ"
+    ],
+    "answer": 2,
+    "full": "山田さん一家とは、子どもたちが同じ幼稚園に通っていた頃からの家族ぐるみの付き合いだ。",
+    "tr": {
+      "zh": "我们和山田一家是从孩子们上同一所幼儿园时起就开始的全家之间的交情。",
+      "en": "We've been family friends with the Yamadas since our children went to the same kindergarten."
+    },
+    "why": {
+      "zh": "线索：空格前是集体名词「家族」，后面是「の付き合い」，说的是两家人全家来往。\n规则：「集体名词＋ぐるみ」＝整个集体一起（不只个别成员）；「家族ぐるみの付き合い」是固定说法，修饰名词用「ぐるみの」。",
+      "en": "Clue: Before the blank is the group noun 「家族」, and 「の付き合い」 follows: the two whole families are friends.\nRule: 「group noun ＋ ぐるみ」 = the whole group together, not just some members; 「家族ぐるみの付き合い」 is a set phrase, and before a noun it takes 「ぐるみの」."
+    },
+    "wrong": [
+      {
+        "zh": "「ごと」是“连同……一起（不分开）”，如「皮ごと」；「家族ごとの付き合い」会变成“每个家庭各自的交往”。",
+        "en": "「ごと」 means \"along with, not separated\" (皮ごと); 「家族ごとの付き合い」 would mean each family's own dealings."
+      },
+      {
+        "zh": "「ずくめ」是“全是……”，「家族ずくめ」不成立。",
+        "en": "「ずくめ」 is \"nothing but …\"; there's no 「家族ずくめ」."
+      },
+      null,
+      {
+        "zh": "「まみれ」用于沾满表面的脏东西，和交往无关。",
+        "en": "「まみれ」 is for grime covering a surface — nothing to do with a friendship."
+      }
+    ]
+  },
+  {
+    "id": "n1-l88-008",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#3"
+    ],
+    "difficulty": 2,
+    "stem": "検査データの改ざんは一部の社員の独断ではなく、会社（　）で行われていたことが判明した。",
+    "options": [
+      "ぐるみ",
+      "ごと",
+      "ずくめ",
+      "ながら"
+    ],
+    "answer": 0,
+    "full": "検査データの改ざんは一部の社員の独断ではなく、会社ぐるみで行われていたことが判明した。",
+    "tr": {
+      "zh": "调查查明，篡改检测数据并非部分员工的擅自行为，而是整个公司一起干的。",
+      "en": "It came to light that the inspection data had been falsified not by a few employees acting alone but by the company as a whole."
+    },
+    "why": {
+      "zh": "线索：「一部の社員の独断ではなく」否定了个人行为，空格前是「会社」，后面是「で行われていた」。\n规则：「集体名词＋ぐるみで＋动词」＝整个集体一起做；「会社ぐるみ」「組織ぐるみ」多用于集体参与的舞弊、隐瞒，带负面色彩。",
+      "en": "Clue: 「一部の社員の独断ではなく」 rules out a few individuals; before the blank is 「会社」, and 「で行われていた」 follows.\nRule: 「group noun ＋ ぐるみで ＋ verb」 = the whole group does it together; 「会社ぐるみ」 and 「組織ぐるみ」 mostly describe collective wrongdoing or cover-ups, so they sound negative."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「会社ごと」是把公司整个当作被处理的对象，如「会社ごと売却する」；这里公司是做事的一方，全员参与。",
+        "en": "「会社ごと」 treats the company as one whole thing being acted on (会社ごと売却する); here the company is the doer, everyone joining in."
+      },
+      {
+        "zh": "「ずくめ」是“全是同一类东西”，「会社ずくめ」不成立。",
+        "en": "「ずくめ」 is \"nothing but …\"; 「会社ずくめ」 doesn't exist."
+      },
+      {
+        "zh": "「ながら」作状态用法只有「涙ながら」「昔ながら」等固定说法，「会社ながらで」不成立。",
+        "en": "The state-keeping 「ながら」 exists only in set phrases (涙ながら, 昔ながら); 「会社ながらで」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n1-l88-009",
+    "type": "narabe",
+    "refs": [
+      "lesson88#3"
+    ],
+    "difficulty": 2,
+    "stem": "今回の選挙違反は、候補者個人によるものではなく、[_] [_] [★] [_] 。",
+    "options": [
+      "行われた",
+      "ぐるみで",
+      "組織的な犯行だった",
+      "後援会"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "今回の選挙違反は、候補者個人によるものではなく、後援会ぐるみで行われた組織的な犯行だった。",
+    "tr": {
+      "zh": "这次的选举违法并非候选人个人所为，而是整个后援会一起实施的有组织的犯罪。",
+      "en": "This electoral violation wasn't the candidate's own doing; it was an organised crime committed by the whole support group."
+    },
+    "why": {
+      "zh": "线索：「候補者個人によるものではなく」否定了个人，「後援会」和「ぐるみで」能拼成「後援会ぐるみで」（整个后援会一起）。\n怎么排：先拼「後援会＋ぐるみで」，说明怎样「行われた」；这一串修饰「組織的な犯行」；带「だった」的「組織的な犯行だった」收住全句。顺序：後援会 → ぐるみで → 行われた → 組織的な犯行だった，★ 是「行われた」。\n容易错：把「行われた」放到最后。句子以「だった」结束，定语「行われた」要在「組織的な犯行」前面。",
+      "en": "Clue: 「候補者個人によるものではなく」 rules out the candidate alone, and 「後援会」 with 「ぐるみで」 makes 「後援会ぐるみで」 (the whole support group together).\nOrder: Build 「後援会 ＋ ぐるみで」 first, saying how it was 「行われた」; that whole phrase modifies 「組織的な犯行」; 「組織的な犯行だった」, with 「だった」, closes the sentence: 後援会 → ぐるみで → 行われた → 組織的な犯行だった. The ★ is 「行われた」.\nTrap: Putting 「行われた」 last. The sentence ends with 「だった」; 「行われた」 describes 「組織的な犯行」 and goes before it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l88-010",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#4"
+    ],
+    "difficulty": 1,
+    "stem": "二月も半ばを過ぎ、日差しが少しずつ春（　）きた。",
+    "options": [
+      "じみて",
+      "ぶって",
+      "めいて",
+      "びて"
+    ],
+    "answer": 2,
+    "full": "二月も半ばを過ぎ、日差しが少しずつ春めいてきた。",
+    "tr": {
+      "zh": "过了二月中旬，阳光渐渐有了春意。",
+      "en": "Past mid-February, the sunlight has gradually taken on a touch of spring."
+    },
+    "why": {
+      "zh": "线索：空格前是季节词「春」，后面是「きた」，前面还有「少しずつ」，说的是渐渐变化。\n规则：「名词＋めく」＝虽然还不完全是，已经显出……的迹象；季节词常用「〜めいてきた」（「春めいてきた」「秋めいてきた」），「めく」按五段动词变化，て形是「めいて」。",
+      "en": "Clue: Before the blank is the season word 「春」, with 「きた」 after it and 「少しずつ」 earlier: a gradual change.\nRule: 「noun ＋ めく」 = not fully there yet, but showing signs of it; season words usually take 「〜めいてきた」 (「春めいてきた」「秋めいてきた」), and 「めく」 conjugates as a Group 1 verb, so its て-form is 「めいて」."
+    },
+    "wrong": [
+      {
+        "zh": "「じみる」带负面色彩（「所帯じみる」「年寄りじみた」），不和「春」搭配。",
+        "en": "「じみる」 is negative (所帯じみる, 年寄りじみた) and doesn't go with 「春」."
+      },
+      {
+        "zh": "「ぶる」是“装作……”（「学者ぶる」），阳光不会“装作春天”。",
+        "en": "「ぶる」 is \"put on airs of\" (学者ぶる); sunlight can't pretend to be spring."
+      },
+      null,
+      {
+        "zh": "「びる」只有「大人びる」「古びる」等少数词，没有「春びる」。",
+        "en": "「びる」 exists only in a few words (大人びる, 古びる); there is no 「春びる」."
+      }
+    ]
+  },
+  {
+    "id": "n1-l88-011",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#4"
+    ],
+    "difficulty": 2,
+    "stem": "課長の説教（　）一言で、和やかだった場の空気が一変した。",
+    "options": [
+      "ずくめの",
+      "めいた",
+      "まみれの",
+      "ぐるみの"
+    ],
+    "answer": 1,
+    "full": "課長の説教めいた一言で、和やかだった場の空気が一変した。",
+    "tr": {
+      "zh": "科长一句带着说教味的话，让原本融洽的气氛一下子变了。",
+      "en": "One preachy remark from the section chief completely changed the friendly mood."
+    },
+    "why": {
+      "zh": "线索：空格前是「説教」，后面直接接名词「一言」，说的是一句话带着说教的味道。\n规则：「説教めく」是「めく」的固定搭配之一（「皮肉めく」「冗談めく」也是）；修饰名词时用た形「めいた」：「説教めいた一言」。",
+      "en": "Clue: Before the blank is 「説教」, and the noun 「一言」 follows directly: a remark with a preachy ring.\nRule: 「説教めく」 is one of the set combinations of 「めく」 (as are 「皮肉めく」「冗談めく」); before a noun it takes the た-form 「めいた」: 「説教めいた一言」."
+    },
+    "wrong": [
+      {
+        "zh": "「ずくめ」是“全是……”，而这里只有「一言」（一句话），不可能“全是”。",
+        "en": "「ずくめ」 means \"nothing but\", but here there is only 「一言」 (one remark)."
+      },
+      null,
+      {
+        "zh": "「まみれ」用于沾满表面的脏东西或「借金まみれ」这类大量负面的东西，不能修饰一句话。",
+        "en": "「まみれ」 is for grime smeared over a surface or a heap of bad things (「借金まみれ」), not a single remark."
+      },
+      {
+        "zh": "「ぐるみ」接集体名词表示整体参与，「説教ぐるみ」不成立。",
+        "en": "「ぐるみ」 follows a group noun; 「説教ぐるみ」 doesn't exist."
+      }
+    ]
+  },
+  {
+    "id": "n1-l88-012",
+    "type": "narabe",
+    "refs": [
+      "lesson88#4"
+    ],
+    "difficulty": 2,
+    "stem": "彼は [_] [_] [_] [★] 、ただ深く頭を下げた。",
+    "options": [
+      "一切口にせず",
+      "めいた",
+      "ことは",
+      "言い訳"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "full": "彼は言い訳めいたことは一切口にせず、ただ深く頭を下げた。",
+    "tr": {
+      "zh": "他一句像是辩解的话都没说，只是深深地低下了头。",
+      "en": "He said nothing that sounded like an excuse; he just bowed his head deeply."
+    },
+    "why": {
+      "zh": "线索：「言い訳」和「めいた」能拼成「言い訳めいた」（像是辩解的）；「めいた」后面要接名词「ことは」。\n怎么排：先拼「言い訳＋めいた」，修饰「こと」：「言い訳めいたことは」；它是「一切口にせず」的对象，「ず」再连到「ただ深く頭を下げた」。顺序：言い訳 → めいた → ことは → 一切口にせず，★ 是「一切口にせず」。\n容易错：把「めいた」放在「言い訳」前面。「めく」是后缀，接在名词后：「言い訳めいた」。",
+      "en": "Clue: 「言い訳」 and 「めいた」 make 「言い訳めいた」 (sounding like an excuse); 「めいた」 needs the noun 「ことは」 after it.\nOrder: Build 「言い訳 ＋ めいた」 to modify 「こと」: 「言い訳めいたことは」. That is the object of 「一切口にせず」, whose 「ず」 links on to 「ただ深く頭を下げた」: 言い訳 → めいた → ことは → 一切口にせず. The ★ is 「一切口にせず」.\nTrap: Putting 「めいた」 before 「言い訳」. 「めく」 is a suffix and follows its noun: 「言い訳めいた」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l88-013",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#5"
+    ],
+    "difficulty": 2,
+    "stem": "喫茶店で聞く（　）隣の席の会話を聞いていると、どうやら二人は同じ会社の社員らしかった。",
+    "options": [
+      "ことなく",
+      "ともなく",
+      "までもなく",
+      "ともなると"
+    ],
+    "answer": 1,
+    "full": "喫茶店で聞くともなく隣の席の会話を聞いていると、どうやら二人は同じ会社の社員らしかった。",
+    "tr": {
+      "zh": "在咖啡店里无意中听着邻座的谈话，原来那两人好像是同一家公司的职员。",
+      "en": "As I half-listened to the conversation at the next table in the café, it seemed the two worked for the same company."
+    },
+    "why": {
+      "zh": "线索：空格前是「聞く」，后面又是「隣の席の会話を聞いている」，同一个动词出现了两次。\n规则：「动词辞书形＋ともなく＋同一动词」＝并非特意，无意中……；多用于看、听、想等动词：「見るともなく見る」。",
+      "en": "Clue: Before the blank is 「聞く」, and after it comes 「隣の席の会話を聞いている」: the same verb appears twice.\nRule: 「dictionary form ＋ ともなく ＋ the same verb」 = not really meaning to, half-consciously; it goes mainly with verbs of seeing, hearing and thinking: 「見るともなく見る」."
+    },
+    "wrong": [
+      {
+        "zh": "「聞くことなく」是“不听”，和后面的「聞いていると」矛盾。",
+        "en": "「聞くことなく」 means \"without listening\", contradicting 「聞いていると」."
+      },
+      null,
+      {
+        "zh": "「までもなく」是“用不着……”，「聞くまでもなく聞いていると」意思不通。",
+        "en": "「までもなく」 (no need to …) makes 「聞くまでもなく聞いていると」 nonsense."
+      },
+      {
+        "zh": "「ともなると」表示“一旦到了……（较高的）阶段，自然就……”，多接名词（「社長ともなると」），「聞くともなると聞いていると」意思不通。",
+        "en": "「ともなると」 means \"once it gets to (a higher stage) …, naturally …\", mostly after nouns (「社長ともなると」); 「聞くともなると聞いていると」 makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n1-l88-014",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#5"
+    ],
+    "difficulty": 1,
+    "stem": "夕暮れの路地を歩いていると、どこから（　）焼き魚のにおいが漂ってきた。",
+    "options": [
+      "とばかりに",
+      "ともなると",
+      "ながらに",
+      "ともなく"
+    ],
+    "answer": 3,
+    "full": "夕暮れの路地を歩いていると、どこからともなく焼き魚のにおいが漂ってきた。",
+    "tr": {
+      "zh": "黄昏时走在小巷里，不知从哪里飘来了烤鱼的香味。",
+      "en": "Walking down a lane at dusk, I caught the smell of grilled fish drifting from somewhere or other."
+    },
+    "why": {
+      "zh": "线索：空格前是疑问词「どこから」，后面是「焼き魚のにおいが漂ってきた」，说的是来源不明的气味。\n规则：「疑问词（＋助词）＋ともなく」＝不知（从哪里／是谁）……，说不清来源；「どこからともなく」常和「漂う」「聞こえる」连用。",
+      "en": "Clue: Before the blank is the question word 「どこから」, and after it 「焼き魚のにおいが漂ってきた」: a smell of unknown origin.\nRule: 「question word (＋ particle) ＋ ともなく」 = from who knows where, by who knows whom: the source is unclear; 「どこからともなく」 often goes with 「漂う」「聞こえる」."
+    },
+    "wrong": [
+      {
+        "zh": "「とばかりに」前面是“心里的话”，表示态度像说出了那句话，「どこからとばかりに」不成立。",
+        "en": "「とばかりに」 follows the words someone's manner seems to say; 「どこからとばかりに」 isn't Japanese."
+      },
+      {
+        "zh": "「ともなると」接名词表示“到了……的程度”，不能接「どこから」。",
+        "en": "「ともなると」 (once it gets to …) follows nouns, not 「どこから」."
+      },
+      {
+        "zh": "「ながらに」只用于「涙ながらに」「生まれながらに」等固定说法，不接「どこから」。",
+        "en": "「ながらに」 exists only in set phrases like 「涙ながらに」 and doesn't follow 「どこから」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l88-015",
+    "type": "narabe",
+    "refs": [
+      "lesson88#5"
+    ],
+    "difficulty": 2,
+    "stem": "彼女は窓辺に座り、行き交う人々を [★] [_] [_] [_] 。",
+    "options": [
+      "物思いにふけっていた",
+      "見る",
+      "ともなく",
+      "見ながら"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "full": "彼女は窓辺に座り、行き交う人々を見るともなく見ながら物思いにふけっていた。",
+    "tr": {
+      "zh": "她坐在窗边，心不在焉地望着来来往往的人，陷入了沉思。",
+      "en": "She sat by the window, gazing absently at the passers-by, lost in thought."
+    },
+    "why": {
+      "zh": "线索：「見る」「ともなく」「見ながら」里同一个动词出现两次，是「見るともなく見る」（心不在焉地看）。\n怎么排：先拼「見る＋ともなく＋見ながら」；「人々を」是「見る」的宾语，「見る」紧接在它后面；「ながら」连到主要动作「物思いにふけっていた」，放最后。顺序：見る → ともなく → 見ながら → 物思いにふけっていた，★ 是「見る」。\n容易错：把「見ながら」放在「ともなく」前。「ともなく」前接辞书形「見る」，重复的「見ながら」在后。",
+      "en": "Clue: The pieces include 「見る」「ともなく」「見ながら」: the same verb twice, i.e. 「見るともなく見る」 (look without really looking).\nOrder: Build 「見る ＋ ともなく ＋ 見ながら」 first; 「人々を」 is the object of 「見る」, so 「見る」 comes right after it; 「ながら」 links to the main action 「物思いにふけっていた」, which goes last: 見る → ともなく → 見ながら → 物思いにふけっていた. The ★ is 「見る」.\nTrap: Putting 「見ながら」 before 「ともなく」. 「ともなく」 follows the dictionary form 「見る」; the repeated 「見ながら」 comes after it."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l88-016",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#6"
+    ],
+    "difficulty": 1,
+    "stem": "通信販売の普及により、地方に住んでいても、家にい（　）全国の名産品が手に入るようになった。",
+    "options": [
+      "ながらにして",
+      "がてら",
+      "かたわら",
+      "そばから"
+    ],
+    "answer": 0,
+    "full": "通信販売の普及により、地方に住んでいても、家にいながらにして全国の名産品が手に入るようになった。",
+    "tr": {
+      "zh": "随着网购的普及，即使住在地方，待在家里也能买到全国的特产。",
+      "en": "With the spread of mail order, even people living in the regions can get specialities from all over the country without leaving home."
+    },
+    "why": {
+      "zh": "线索：空格前是「家にい」（「います」去掉「ます」），后面是「全国の名産品が手に入る」，说的是不出门就能得到。\n规则：「いながらにして」是固定说法：待在原地不动（就能……），后面多是「〜できる」「手に入る」这类表示可能的说法；接在ます形去掉ます（「い」）后。",
+      "en": "Clue: Before the blank is 「家にい」 (「います」 without 「ます」), and after it 「全国の名産品が手に入る」: getting things without going out.\nRule: 「いながらにして」 is a set phrase: without leaving where you are (you can …), usually followed by a can-do expression such as 「〜できる」 or 「手に入る」; it attaches to the ます-stem (「い」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「がてら」是“顺便”，接动作性名词或ます形后多接移动动词；「いる」不是这样的动作，「いがてら」不成立。",
+        "en": "「がてら」 (while also …) goes with an action and usually a movement verb; 「いがてら」 doesn't exist."
+      },
+      {
+        "zh": "「かたわら」接动词辞书形（「いるかたわら」）表示本职之余的长期活动，「いかたわら」接续也不对。",
+        "en": "「かたわら」 takes the dictionary form and means a side activity; 「いかたわら」 is the wrong connection."
+      },
+      {
+        "zh": "「そばから」接辞书形或た形，表示“刚……就又……”，「いそばから」不成立。",
+        "en": "「そばから」 (no sooner … than again) takes the dictionary or た form; 「いそばから」 isn't a form."
+      }
+    ]
+  },
+  {
+    "id": "n1-l88-017",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#6"
+    ],
+    "difficulty": 1,
+    "stem": "この商店街には、昭和の頃から変わらない昔（　）の店が今も数多く残っている。",
+    "options": [
+      "ずくめ",
+      "ながらに",
+      "ながらにして",
+      "ながら"
+    ],
+    "answer": 3,
+    "full": "この商店街には、昭和の頃から変わらない昔ながらの店が今も数多く残っている。",
+    "tr": {
+      "zh": "这条商店街上，至今仍保留着许多从昭和时代起就没变过的老式店铺。",
+      "en": "This shopping street still has many old-style shops that haven't changed since the Showa era."
+    },
+    "why": {
+      "zh": "线索：空格前是「昔」，后面是「の店」，前面还有「昭和の頃から変わらない」，说的是一直保持老样子。\n规则：「昔ながらの＋名词」＝自古以来没变的、传统的；修饰名词时用「ながらの」，副词用法是「ながらに」（「涙ながらに語る」）。\n辨析：这个「ながら」不是“一边……一边……”：「歩きながら食べる」＝两个动作同时进行；「昔ながらの店」＝保持老样子的店。",
+      "en": "Clue: Before the blank is 「昔」, with 「の店」 after it, and 「昭和の頃から変わらない」 earlier: unchanged since long ago.\nRule: 「昔ながらの ＋ noun」 = the same as it has always been, traditional; before a noun the form is 「ながらの」, while the adverbial form is 「ながらに」 (「涙ながらに語る」).\nContrast: This 「ながら」 is not \"while doing\": 「歩きながら食べる」 = two actions at once; 「昔ながらの店」 = a shop kept as it always was."
+    },
+    "wrong": [
+      {
+        "zh": "「ずくめ」是“全是……”的固定搭配，没有「昔ずくめ」。",
+        "en": "「ずくめ」 is \"nothing but …\"; 「昔ずくめ」 doesn't exist."
+      },
+      {
+        "zh": "「ながらに」是副词性用法（「涙ながらに語る」），后面不能直接接「の＋名词」。",
+        "en": "「ながらに」 is adverbial (「涙ながらに語る」); it can't take 「の」 + noun."
+      },
+      {
+        "zh": "「ながらにして」表示“保持……状态就”（「居ながらにして」），后面不能接「の」修饰名词。",
+        "en": "「ながらにして」 is \"while still in that state\" (「居ながらにして」); it can't take 「の」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n1-l88-018",
+    "type": "narabe",
+    "refs": [
+      "lesson88#6"
+    ],
+    "difficulty": 2,
+    "stem": "被害者の父親は記者会見で、娘への [_] [★] [_] [_] 。",
+    "options": [
+      "思いを",
+      "語った",
+      "ながらに",
+      "涙"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "full": "被害者の父親は記者会見で、娘への思いを涙ながらに語った。",
+    "tr": {
+      "zh": "受害者的父亲在记者会上含着泪讲述了对女儿的思念。",
+      "en": "At the press conference, the victim's father spoke through tears of his feelings for his daughter."
+    },
+    "why": {
+      "zh": "线索：「涙」和「ながらに」能拼成固定说法「涙ながらに」（含着泪）；「娘への」后面要接名词，选项里的名词是「思いを」。\n怎么排：「娘への」修饰「思い」，所以「思いを」紧接在它后面；再接说明方式的「涙＋ながらに」，最后是动词「語った」。顺序：思いを → 涙 → ながらに → 語った，★ 是「涙」。\n容易错：把「涙ながらに」放在「娘への」后面。「〜への」修饰名词，后面要直接接「思い」：「娘への思い」。",
+      "en": "Clue: 「涙」 and 「ながらに」 join as the set phrase 「涙ながらに」 (in tears); 「娘への」 needs a noun after it, and the noun piece is 「思いを」.\nOrder: 「娘への」 modifies 「思い」, so 「思いを」 comes right after it; then the manner, 「涙 ＋ ながらに」, and finally the verb 「語った」: 思いを → 涙 → ながらに → 語った. The ★ is 「涙」.\nTrap: Putting 「涙ながらに」 right after 「娘への」. 「〜への」 modifies a noun and needs 「思い」 directly after it: 「娘への思い」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-l88-019",
+    "type": "bunpou",
+    "refs": [
+      "lesson88#6"
+    ],
+    "difficulty": 2,
+    "stem": "通信技術の飛躍的な発達により、今や自宅に（　）世界各地の大学の講義を受けられる時代となった。",
+    "options": [
+      "いながらにして",
+      "いるかたわらで",
+      "いるともなしに",
+      "いるそばから"
+    ],
+    "answer": 0,
+    "full": "通信技術の飛躍的な発達により、今や自宅にいながらにして世界各地の大学の講義を受けられる時代となった。",
+    "tr": {
+      "zh": "随着通信技术的飞速发展，如今已是足不出户就能听到世界各地大学课程的时代。",
+      "en": "Thanks to dramatic advances in communications technology, we now live in an age when one can take lectures from universities around the world without leaving home."
+    },
+    "why": {
+      "zh": "线索：前面是「自宅に」，后面是本来要去现场才能做的事「世界各地の大学の講義を受けられる」。\n规则：「いながらにして」＝人就在原地不动（却能……），是「〜ながらに（して）」（保持……的状态）的固定用法：「家にいながらにして買い物ができる」。",
+      "en": "Clue: 「自宅に」 comes before the blank and, after it, something you would normally have to travel for: 「世界各地の大学の講義を受けられる」.\nRule: 「いながらにして」 = while staying right where one is (and yet able to …), a set use of 「〜ながらに（して）」 (remaining in a state): 「家にいながらにして買い物ができる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「〜かたわら」表示在主业之外兼做别的事，前面要接长期从事的工作，不接「自宅にいる」。",
+        "en": "「〜かたわら」 describes doing something beside one's main work and needs an occupation before it, not 「自宅にいる」."
+      },
+      {
+        "zh": "「〜ともなしに」是“无意中……”，接「見る」「聞く」等有意识的动作，不接「いる」。",
+        "en": "「〜ともなしに」 (\"without really meaning to\") follows deliberate actions like 「見る」「聞く」, not 「いる」."
+      },
+      {
+        "zh": "「〜そばから」是“刚……就又……”，表示反复白费功夫，和这里的意思无关。",
+        "en": "「〜そばから」 means \"no sooner … than … again\", about effort repeatedly undone — unrelated to the meaning here."
+      }
+    ]
+  }
+]
