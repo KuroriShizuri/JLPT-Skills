@@ -1,4 +1,4 @@
-# Flowchart — Alur Kerja JLPT-Skills v2.0.0
+# Flowchart — Alur Kerja JLPT-Skills v2.0.1
 
 Alur lengkap pemakaian skill `jlpt` + `humanizer-jepang`. Semua langkah
 offline, memakai alat dan data yang dibundel — tidak ada langkah yang

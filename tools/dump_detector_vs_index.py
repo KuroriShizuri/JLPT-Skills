@@ -95,7 +95,7 @@ def main():
     n_total = len(rows_out)
 
     md = []
-    md.append("# Detektor vs Indeks Gabungan — Hasil Pemeriksaan (V2 + U1–U5, Ronde 4)\n")
+    md.append("# Detektor vs Indeks Gabungan — Hasil Pemeriksaan (V2 + U1–U5, Ronde 4 + v2.0.1 + fix1)\n")
     md.append("Dihasilkan oleh `tools/dump_detector_vs_index.py` dari "
               "`tools/check_consistency.py` Bagian 9. Setiap entri detektor "
               "(semua daftar, Python jlpt + humanizer + Rust) dibandingkan "
@@ -131,25 +131,34 @@ def main():
         ("ねばならない", "N2", "N2 (hanabira, baris 644)", "Dipindah N1 → N2 (V2). Opus menduga N2 [Belum terverifikasi]; data lokal (hanabira N2) mendukung N2."),
         ("にかけて", "N3", "N2/N3/N2 (campuran)", "Dipindah N2 → N3 (V2). Indeks punya 3 baris (N2, N3, N2); N3 didukung salah satu baris; label N3 dipakai."),
         ("せいか", "N2→N3", "N3", "Dipindah N2 → N3 (V2). Indeks N3."),
-        ("うちに, かと思うと, っぱなし, っぽい, つつある, とは限らない, ないわけにはいかない, にわたって, に決まって, ものではない, ものなら, 一方だ, 次第, 気味, わけだ", "N2", "N2", "Dipindah N3 → N2 (V2, 15 pola). Indeks bundle N2 untuk semuanya (level tersulit dari sumber yang berbeda)."),
-        ("ところだ", "N4", "N4 (jpnotes, baris 398)", "Dipindah N3 → N4 (V2) + baris tabel (putusan N4). Indeks jpnotes N4."),
+        ("かと思うと, つつある, ないわけにはいかない, にわたって, ものではない, ものなら, 一方だ, 次第", "N2", "N2", "Dipindah N3 → N2 (V2, 8 pola). Indeks bundle N2 untuk semuanya (level tersulit dari sumber yang berbeda). v2.0.1: とは限らない dan わけだ dipindah ke N3 (Bunpro N3 terverifikasi); v2.0.1 fix1: くせに, うちに, に決まって, 気味, っぱなし, っぽい dipindah ke N3 (riset kedua) — lihat entri baru di bawah."),
+        ("とは限らない", "N3", "N2 (hanabira) → N3 (putusan)", "Dipindah N2 → N3 (v2.0.1). Bunpro N3 TERVERIFIKASI (judul halaman 'とは限らない (JLPT N3) | Bunpro', pencarian web 29 Nov 2026); jpnotes N3; hanabira N2 berbeda. Detektor + indeks bundle diubah ke N3."),
+        ("わけだ", "N3", "N2 (hanabira) → N3 (putusan)", "Dipindah N2 → N3 (v2.0.1). Bunpro N3 TERVERIFIKASI (judul halaman 'わけだ (JLPT N3) | Bunpro', pencarian web 29 Nov 2026); hanabira N2/N3; jpnotes N4. Detektor + indeks bundle diubah ke N3."),
+        ("てしかたがない / てしょうがない", "N2", "N2 (jpnotes) → N2 (putusan)", "Dipindah N3 → N2 (v2.0.1). Bunpro N2 TERVERIFIKASI via point てしょうがない (judul halaman 'てしょうがない (JLPT N2) | Bunpro', pencarian web 29 Nov 2026); jpnotes N2; JLPTsensei N3 (halaman khusus, terverifikasi fix2) + edewakaru/Tomoshi N3 berbeda — putusan N2 BERTAHAN (Opus T3; Bunpro menang bila sumber berbeda). Detektor + baris tabel + indeks bundle diubah ke N2. Entri batang てしかたが/てしょうが ditambahkan (bentuk sopan てしかたがありません/てしょうがありません; guard: lewati bila diikuti 'ない', supaya bentuk polos tidak terhitung ganda)."),
+        ("なければならない", "— (tidak ada; pola N5 tidak dideteksi)", "N5 (jpnotes) → N5 (putusan)", "Dipindah N4 → N5 (v2.0.1 fix2, membatalkan perubahan v2.0.1 A). Opus T1: Minna I Bab 17 ('bentuk harus', sama seperti たり Bab 19) + mayoritas N5 6 vs 2 (JLPTsensei; jpnotes pelajaran 06; nihongotojapan; nihongofree; jlptopencatalogue vs Bunpro N4 + hanabira N4). Detektor (2 entri N4 dihapus, jlpt + Rust) + baris tabel + indeks bundle dikembalikan ke N5."),
+        ("ところだ", "N4", "N4 (jpnotes, baris 398)", "Dipindah N3 → N4 (V2) + baris tabel (putusan N4). Indeks jpnotes N4. Riset kedua (v2.0.1 fix1) mempertahankan N4: mayoritas N4 + DoJG Basic hal. 496; NihongoShark: merentang N4/N3 menurut fungsi; JLPTPass N3 berbeda; Minna Bab 31 BUKAN ところだ (isi Bab 31 diperiksa)."),
         ("ずに", "N3", "N3 (hanabira + jpnotes, baris 163)", "Dipindah N4 → N3 (V6) + baris tabel (putusan N3)."),
-        ("てみる", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 40). Indeks bundle diubah ke N4."),
-        ("てほしい", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, hanabira N4 + Minna bab 13). Indeks \"Verb て ほしい\" bundle diubah ke N4."),
-        ("らしい", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4). Indeks bundle diubah ke N4."),
-        ("おかげで", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4). Indeks bundle diubah ke N4."),
+        ("てみる", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 40). Indeks bundle diubah ke N4. Bunpro N4 terverifikasi (v2.0.1)."),
+        ("てほしい", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, hanabira N4 + Minna bab 13). Indeks \"Verb て ほしい\" bundle diubah ke N4. Bunpro N4 terverifikasi (v2.0.1)."),
+        ("らしい", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4). Indeks bundle diubah ke N4. Bunpro N4 terverifikasi (v2.0.1)."),
+        ("おかげで", "N3", "N3 (indeks) → N3 (putusan)", "Dipindah N4 → N3 (v2.0.1). Bunpro N3 TERVERIFIKASI (judul halaman 'おかげで (JLPT N3) | Bunpro', pencarian web 29 Nov 2026); hanabira N3 + jpnotes N3 sepakat. Detektor + baris tabel + indeks bundle diubah ke N3."),
         ("ようと思う", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 31). Indeks bundle diubah ke N4."),
-        ("ばよかった", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 35 bentuk 〜ば). Indeks bundle diubah ke N4. Entri N4 baru (sebelumnya hanya di catatan ばいいのに)."),
-        ("ても", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4). Dasar N4: jpnotes N4 (pelajaran 30, yang mengajarkan 〜ても) + hanabira N4 (〜てもいい); hanabira N3 (〜ても polos) berbeda."),
+        ("ばよかった", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 35 bentuk 〜ば). Indeks bundle diubah ke N4. Entri N4 baru (sebelumnya hanya di catatan ばいいのに). Bunpro N4 terverifikasi (v2.0.1)."),
+        ("ても", "N4", "N3 (indeks) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4). Dasar N4: jpnotes N4 (pelajaran 30, yang mengajarkan 〜ても) + hanabira N4 (〜てもいい); hanabira N3 (〜ても polos) berbeda. Bunpro: halaman grammar-point tidak ditemukan setelah 3 percobaan (v2.0.1)."),
         ("たら", "N4", "N4 (Bunpro) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4). Bunpro N4 TERVERIFIKASI (judul halaman \"たら (日本語能力試験 N4) | Bunpro\", pencarian web 29 Nov 2026); jpnotes N5 adalah level pelajaran (09–10); hanabira tidak punya entri 〜たら polos, tapi tiga pola N4 dibangun di atasnya (〜たらいい, 〜たらどうですか, 〜たらいかがですか)."),
-        ("たがる", "N4", "N5 (jpnotes) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4). Baris gabungan \"〜たい / 〜たがる / 〜ほしい\" dipecah jadi 3 baris; 〜たがる bundle N4. hanabira tidak punya entri; Minna 1–50 tidak mengajarkan 〜たがる — dasar terlemah di antara 10 baris U1."),
-        ("たり", "N4", "N5 (jpnotes, baris 231) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4). hanabira punya DUA baris: N4 (〜たり〜たり) dan N5 (〜たり、〜たりします); jpnotes N5 (pelajaran 07, level pelajaran)."),
-        ("なら", "N4", "N5 (jpnotes, baris 522) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 35)."),
-        ("んだ", "N4", "N5 (jpnotes, baris 656) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 26 〜んです)."),
+        ("たがる", "N4", "N5 (jpnotes) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4). Baris gabungan \"〜たい / 〜たがる / 〜ほしい\" dipecah jadi 3 baris; 〜たがる bundle N4. hanabira tidak punya entri; Minna 1–50 tidak mengajarkan 〜たがる — dasar terlemah di antara 10 baris U1. Bunpro N4 terverifikasi (v2.0.1) — memperkuat putusan."),
+        ("たり", "N5", "N5 (jpnotes, baris 233) → N5 (putusan)", "Dipindah N4 → N5 (v2.0.1 fix1). Minna I Bab 19 + 3 label N5 (hane-app, japanesewithhikari, nihongojouzu); 1 suara N4 (nihongotojapan) kalah. Baris tabel + indeks bundle diubah ke N5; entri detektor dihapus dari N4_PATTERNS (jlpt + Rust); guard_tari dihapus. Bunpro tidak ditemukan setelah 3 percobaan (v2.0.1); たり～たりする ada di indeks Grammar Library Bunpro tanpa label level. v2.0.1 fix2 (Opus T4): baris indeks 〜たり〜たり (hanabira N4, baris 231) level_bundle-nya diubah ke N5 — inkonsistensi lama selesai."),
+        ("なら", "N4", "N5 (jpnotes, baris 522) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 35). Bunpro N4 terverifikasi (v2.0.1)."),
+        ("んだ", "N4", "N5 (jpnotes, baris 656) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 26 〜んです). Bunpro tidak ditemukan setelah 3 percobaan (v2.0.1). Riset kedua (v2.0.1 fix1) mempertahankan N4 (makna penjelas): Minna II Bab 26 terkonfirmasi; NihongoShark N4; fungsi kesimpulan-dari-fakta (N2) adalah makna berbeda."),
         ("がち", "N3", "N2 (hanabira) + N3 (jpnotes, がちだ)", "Detektor tetap N3. Indeks punya dua baris: \"～がち\" hanabira N2 dan \"〜がちだ\" jpnotes N3 (pelajaran 42 N3) — N3 didukung baris jpnotes."),
-        ("ばかりだ", "N3", "N2 (hanabira) → N3 (putusan)", "Detektor tetap N3 + baris tabel (putusan N3). Bunpro N3 TERVERIFIKASI (judul halaman \"ばかりだ (日本語能力試験 N3) | Bunpro\", pencarian web 29 Nov 2026; nomor grammar-point tidak tercantum). hanabira N2 berbeda. Indeks bundle diubah ke N3. Guard ronde 4 (U2): detektor hanya menandai Verb-て + ばかりだ (言ってばかりだ); 〜たばかり dan Nばかり (雨ばかりだ) tidak ditandai — makna N4 yang tidak bisa dibedakan dari kata benda + ばかりだ."),
-        ("ないで", "N4", "N3 (hanabira) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 34). Indeks bundle diubah ke N4."),
-        ("くせに", "N2", "N2 (hanabira N2/N3; jpnotes N3)", "Detektor N2 = indeks N2. Dugaan Opus (N3) TIDAK didukung data lokal."),
+        ("ばかりだ", "N3", "N2 (hanabira) → N3 (putusan)", "Detektor tetap N3 + baris tabel (putusan N3). Bunpro N3 TERVERIFIKASI (judul halaman \"ばかりだ (日本語能力試験 N3) | Bunpro\", pencarian web 29 Nov 2026; nomor grammar-point tidak tercantum). hanabira N2 berbeda. Indeks bundle diubah ke N3. Guard ronde 4 (U2): detektor hanya menandai Verb-て + ばかりだ (言ってばかりだ); 〜たばかり dan Nばかり (雨ばかりだ) tidak ditandai — makna N4 yang tidak bisa dibedakan dari kata benda + ばかりだ. v2.0.1: guard diperluas — てばかりいる/います/いた/いました/いて/いない/いれば/てばかりで ikut ditandai; bentuk kamus + ばかりだ tidak terdeteksi."),
+        ("ないで", "N4", "N3 (hanabira) → N4 (putusan)", "Detektor tetap N4 + baris tabel (putusan N4, Minna bab 34). Indeks bundle diubah ke N4. Bunpro N4 terverifikasi via pengumuman resmi (v2.0.1)."),
+        ("くせに", "N3", "N2 (hanabira N2/N3; jpnotes N3) → N3 (putusan)", "Dipindah N2 → N3 (v2.0.1 fix1). Riset kedua: 7 suara N3 + absen dari daftar N2 JLPTsensei; 3 suara N2 berbeda. Detektor + indeks bundle diubah ke N3. Dugaan Opus (N3) kini didukung riset kedua."),
+        ("うちに", "N3", "N2 (hanabira N2/N3; jpnotes N3) → N3 (putusan)", "Dipindah N2 → N3 (v2.0.1 fix1). Bunpro N3 TERVERIFIKASI (temuan EGM, judul halaman 'うちに (JLPT N3) | Bunpro'); riset kedua: 5 suara N3 vs 1 suara N2 (JLPTPass). Detektor + indeks bundle diubah ke N3."),
+        ("に決まって", "N3", "N2 (hanabira N2; jpnotes N3) → N3 (putusan)", "Dipindah N2 → N3 (v2.0.1 fix1). Riset kedua: JLPTPass N3 + Nihongo no Mori N3; nihongotojapan N2 + flyjapan N2 berbeda. fix2 (Opus T2): nihongo-net N3 (sumber langsung, terverifikasi) menggantikan kutipan grasp.study; Bunpro N2 (judul halaman terverifikasi fix2) berbeda. Putusan N3 DITUTUP Opus. Detektor + indeks bundle diubah ke N3."),
+        ("気味", "N3", "N2 (hanabira N2; jpnotes N3) → N3 (putusan)", "Dipindah N2 → N3 (v2.0.1 fix1). Riset kedua: 4 suara N3 vs 1 suara N2 (cotoacademy). Detektor + indeks bundle diubah ke N3."),
+        ("っぱなし", "N3", "N2 (hanabira N2/N3; jpnotes N3) → N3 (putusan)", "Dipindah N2 → N3 (v2.0.1 fix1). Riset kedua: JLPTsensei daftar N3 hal. 3 baris 97 + Coto N3 + hane-app N3 + grasp.study N3 + pandaikotoba N3; 1 suara N2 (nihongotojapan) + outlier N1 (yomimaru) berbeda. Detektor + indeks bundle diubah ke N3."),
+        ("っぽい", "N3", "N2 (hanabira N2; jpnotes N3/N5) → N3 (putusan)", "Dipindah N2 → N3 (v2.0.1 fix1). Riset kedua: JLPTsensei daftar N3 hal. 3 baris 98 + japanesewithhikari N3 + nihongotojapan N3 + gokugoku N3 + hane-app daftar N3 #139; 1 suara N2 (nihongo-net) berbeda. Detektor + indeks bundle diubah ke N3."),
         ("ものか", "N2", "N2 (jpnotes, \"〜ないものか\")", "Detektor N2 = indeks N2. Dugaan Opus (N2) cocok dengan data lokal. Bukan N1 — label \"(N1)\" di brief awal salah; kode menaruhnya di N2_PATTERNS."),
         ("ものではない", "N2", "N2 (hanabira, baris 779)", "Pola mandiri N2, BUKAN turunan ものだ (N3). Dihapus dari DERIVED checker ronde 3 — sebelumnya memaksa label N3 dan menimbulkan mismatch palsu."),
         ("ものです", "N3", "N4 (baris perbandingan, BUKAN pola)", "Bentuk turunan ものだ (N3). Baris indeks yang cocok (\"形式名词收尾对比\", jpnotes N4) adalah tabel perbandingan, bukan pola — dicocokkan palsu. Dilewati di Bagian 9 (DERIVED)."),
@@ -169,7 +178,7 @@ def main():
               "indeks yang MENGANDUNG pola detektor. Daftar ini ditampilkan "
               "penuh supaya kecocokan longgar tidak menyembunyikan mismatch "
               "yang sebenarnya (permintaan validasi ronde 4). Jumlah di "
-              "sini adalah entri UNIK; checker menghitung 137 kecocokan "
+              "sini adalah entri UNIK; checker menghitung 144 kecocokan "
               "longgar di tiga berkas (jlpt + humanizer + Rust).\n")
     for pat, lab, idx_str in loose_out:
         md.append(f"- `{pat}` ({lab}) → {idx_str}\n")

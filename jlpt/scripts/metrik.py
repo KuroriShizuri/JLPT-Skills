@@ -2,7 +2,7 @@
 """
 metrik.py - pengukur gaya teks bahasa Jepang untuk skill jlpt.
 
-Versi 2.0 (skill jlpt 2.0.0, 28 November 2026).
+Versi 2.0.1 (skill jlpt 2.0.1, 29 November 2026).
 
 Level-aware: flag --level memilih level target (default N4).
     Routing V1 (ronde 3): satu fungsi kumulatif — semua pola yang
@@ -67,8 +67,14 @@ def guard_tara(text, start, end):
     # bukan syarat 〜たら. Syarat 〜たら yang asli menempel pada bentuk-た
     # kata kerja, jadi huruf sebelumnya tidak pernah "は"/"あ" dan tidak
     # pernah di awal teks ("たらい", "たらふく" juga dilewati).
-    # Batasan: lihat README (bagian keterbatasan).
+    # "でたらめ" (出鱈目, omong kosong) mengandung "たら" yang didahului
+    # で dan diikuti め — bukan syarat. Syarat 〜たら yang asli tidak
+    # pernah didahului で DAN diikuti め sekaligus (bentuk-た tidak
+    # berakhiran で; "出たら目が..." didahului た, bukan で).
+    # v2.0.1: guard diperluas untuk でたらめ (vektor detarame-n5.txt).
     if start == 0:
+        return True
+    if _prev(text, start) == "で" and _next(text, end) == "め":
         return True
     return _prev(text, start) in ("は", "あ")
 
@@ -104,15 +110,28 @@ def guard_naide(text, start, end):
 
 def guard_bakarida(text, start, end):
     # Pola N3 〜ばかりだ (hanabira N2; Bunpro N3) adalah "keadaan yang
-    # berlanjut / kecenderungan negatif": Verb-てform + ばかりだ
-    # (言ってばかりだ, 退屈してばかりだ). Bentuk lain tidak bisa
-    # dibedakan dari makna N4: 〜たばかり (食べたばかりだ, "baru saja")
-    # dan Nばかり (雨ばかりだ, "hanya") — keduanya TIDAK ditandai.
-    # Kata benda + ばかりだ (仕事の失敗ばかりだ) juga tidak ditandai
-    # karena sama persis dengan Nばかり (N4). Lihat level-per-source.md.
+    # berlanjut / kecenderungan negatif": Verb-てform + ばかり
+    # (言ってばかりだ, 退屈してばかりだ; v2.0.1: てばかりいる /
+    # てばかりいます / てばかりいた / てばかりいました / てばかりいて /
+    # てばかりいない / てばかりいれば dan てばかりで ikut ditandai — entri
+    # ばかりいる / ばかりいます / ばかりいた / ばかりいました / ばかりいて /
+    # ばかりいない / ばかりいれば / ばかりで, guard yang sama). Bentuk lain tidak bisa dibedakan dari makna N4: 〜たばかり
+    # (食べたばかりだ, "baru saja") dan Nばかり (雨ばかりだ, "hanya") —
+    # keduanya TIDAK ditandai. Kata benda + ばかりだ (仕事の失敗ばかりだ)
+    # juga tidak ditandai karena sama persis dengan Nばかり (N4).
+    # Bentuk kamus + ばかりだ (増えるばかりだ, "makin...") TIDAK
+    # terdeteksi (biasanya didaftar N2, belum terverifikasi).
+    # Lihat level-per-source.md.
     if start == 0:
         return True
     return _prev(text, start) != "て"
+
+def guard_te_shikata(text, start, end):
+    # Batang "てしかたが" / "てしょうが" hanya untuk bentuk sopan dan
+    # lampau (てしかたがありません, てしかたがなかった): lewati bila
+    # diikuti "ない" — bentuk polos てしかたがない / てしょうがない
+    # sudah dihitung entri penuhnya (tanpa guard ini terhitung ganda).
+    return _next(text, end, 2) == "ない"
 
 
 def guard_temo(text, start, end):
@@ -133,11 +152,6 @@ def guard_nara(text, start, end):
     return _next(text, end) in ("う", "ぶ", "な", "ず", "ぬ", "ん")
 
 
-def guard_tari(text, start, end):
-    # "二人" (ふたり), "当たり" (あたり), "語り" (かたり) mengandung
-    # "たり" — bukan 〜たり〜たり. Bentuk 〜たり yang asli selalu
-    # didahului い/し/っ/き (akhir bentuk た), tidak pernah あ/か/ふ.
-    return _prev(text, start) in ("あ", "か", "ふ")
 
 
 def guard_rashii(text, start, end):
@@ -254,9 +268,13 @@ def guard_beshi(text, start, end):
 # Rujukan: references/level-n5.md dan
 # humanizer-jepang/references/jlpt-n4-grammar.md.
 N4_PATTERNS = [
-    # 〜なければならない / 〜なくてはいけない TIDAK ada di daftar ini:
-    # putusan bundle N5 (jpnotes N5, Minna bab 17; hanabira N4 berbeda)
-    # — lihat references/level-per-source.md dan indeks grammar baris 507.
+    # 〜なければならない adalah N5 (Minna I Bab 17 "bentuk harus";
+    # jpnotes pelajaran 06; JLPTsensei N5; nihongotojapan N5;
+    # nihongofree N5; jlptopencatalogue N5) — putusan bundle v2.0.1
+    # fix2, membatalkan perubahan Workstream A (Bunpro N4 + hanabira N4
+    # kalah mayoritas 6 vs 2; lihat docs/bunpro-checks-v201.md).
+    # Karena N5, pola ini TIDAK ada di daftar N4 ini — entri
+    # なければならない + なければいけない dihapus di fix2.
     # Putusan bundle (lihat references/level-per-source.md):
     # 〜てはいけない adalah N5 (Bunpro 67; jpnotes pelajaran 05) —
     # DIHAPUS dari daftar ini, tidak ditandai. 〜なくてもいい adalah N4
@@ -276,12 +294,10 @@ N4_PATTERNS = [
     ("たら", "N4: 〜たら -> 〜とき / 〜てから", guard_tara),
     ("ても", "N4: 〜ても -> 〜けど / 〜が", guard_temo),
     ("なら", "N4: 〜なら -> 〜とき / 〜は", guard_nara),
-    ("たり", "N4: 〜たり〜たり -> 〜や〜 / dua kalimat", guard_tari),
     ("かどうか", "N4: 〜かどうか -> 〜か", None),
     ("という", "N4: 〜という -> 〜と", None),
     ("んだ", "N4: 〜んだ -> 〜です", guard_nd),
     ("のです", "N4: 〜のです -> 〜です", None),
-    ("おかげで", "N4: 〜おかげで -> 〜から", None),
     ("すぎる", "N4: 〜すぎる -> とても〜", None),
     ("やすい", "N4: 〜やすい -> 〜がかんたんです", guard_yasui_nikui),
     ("にくい", "N4: 〜にくい -> 〜がむずかしいです", guard_yasui_nikui),
@@ -324,15 +340,18 @@ N3PLUS_PATTERNS = [
     ("ものです", "N3: 〜ものです -> 〜のです / kalimat biasa", None),
     ("もんだ", "N3: 〜もんだ -> 〜のだ / kalimat biasa", guard_monda),
     ("ものではない", "N2: 〜ものではない -> 〜ないほうがいい", None),
-    ("わけだ", "N2: 〜わけだ -> 〜のだ", None),
+    ("わけだ", "N3: 〜わけだ -> 〜のだ", None),
+    ("おかげで", "N3: 〜おかげで -> 〜から", None),
     ("に違いない", "N3: 〜に違いない -> 〜はずだ / 〜と思う", None),
     # Putusan final: N2 (Bunpro + JLPTsensei sepakat N2; jpnotes pelajaran
     # 57 menaruhnya di N3 — sumber berbeda, lihat level-per-source.md).
     # Dipindah dari N3: entri ini tetap di sini supaya terdeteksi di target
     # N4/N5; entri N2 di N2_PATTERNS menandainya di target N3.
     ("てたまらない", "N2: 〜てたまらない -> とても + predikat aslinya (暑くてたまらない -> とても暑い; 会いたくてたまらない -> とても会いたい)", None),
-    ("てしょうがない", "N3: 〜てしょうがない -> とても + predikat aslinya (暑くてしょうがない -> とても暑い; 会いたくてしょうがない -> とても会いたい)", None),
-    ("てしかたがない", "N3: 〜てしかたがない -> とても + predikat aslinya (暑くてしかたがない -> とても暑い; 会いたくてしかたがない -> とても会いたい)", None),
+    ("てしょうがない", "N2: 〜てしょうがない -> とても + predikat aslinya (暑くてしょうがない -> とても暑い; 会いたくてしょうがない -> とても会いたい)", None),
+    ("てしょうが", "N2: 〜てしょうがない -> とても + predikat aslinya (暑くてしょうがない -> とても暑い; 会いたくてしょうがない -> とても会いたい)", guard_te_shikata),
+    ("てしかたがない", "N2: 〜てしかたがない -> とても + predikat aslinya (暑くてしかたがない -> とても暑い; 会いたくてしかたがない -> とても会いたい)", None),
+    ("てしかたが", "N2: 〜てしかたがない -> とても + predikat aslinya (暑くてしかたがない -> とても暑い; 会いたくてしかたがない -> とても会いたい)", guard_te_shikata),
     # Putusan final: N3 (Bunpro 315; jpnotes pelajaran 53). Dihapus dari
     # N1_PATTERNS — duplikasi N1 itu keliru.
     ("ずにはいられない", "N3: 〜ずにはいられない -> 〜てしまう / tulis ulang", None),
@@ -341,16 +360,25 @@ N3PLUS_PATTERNS = [
     ("おそれがある", "N3: 〜おそれがある -> 〜かもしれない", None),
     ("つつある", "N2: 〜つつある -> 〜ている", None),
     ("がち", "N3: 〜がち -> 〜ことが多い", None),
-    ("っぽい", "N2: 〜っぽい -> 〜ようだ (N4, Minna bab 47) / 〜そうだ", None),
-    ("気味", "N2: 〜気味 -> ちょっと〜 / 少し〜", None),
+    ("っぽい", "N3: 〜っぽい -> 〜ようだ (N4, Minna bab 47) / 〜そうだ", None),
+    ("気味", "N3: 〜気味 -> ちょっと〜 / 少し〜", None),
+    ("くせに", "N3: 〜くせに -> 〜のに", None),
     ("ばかりだ", "N3: 〜ばかりだ -> 〜ている", guard_bakarida),
-    ("うちに", "N2: 〜うちに -> 〜あいだに / 〜前に", None),
+    ("ばかりいる", "N3: 〜ばかりだ -> 〜ている", guard_bakarida),
+    ("ばかりで", "N3: 〜ばかりだ -> 〜ている", guard_bakarida),
+    ("ばかりいます", "N3: 〜ばかりだ -> 〜ている", guard_bakarida),
+    ("ばかりいた", "N3: 〜ばかりだ -> 〜ている", guard_bakarida),
+    ("ばかりいました", "N3: 〜ばかりだ -> 〜ている", guard_bakarida),
+    ("ばかりいて", "N3: 〜ばかりだ -> 〜ている", guard_bakarida),
+    ("ばかりいない", "N3: 〜ばかりだ -> 〜ている", guard_bakarida),
+    ("ばかりいれば", "N3: 〜ばかりだ -> 〜ている", guard_bakarida),
+    ("うちに", "N3: 〜うちに -> 〜あいだに / 〜前に", None),
     ("次第", "N2: 〜次第 -> 〜したら、すぐに〜", None),
     ("一方だ", "N2: 〜一方だ -> どんどん〜", None),
     ("かと思うと", "N2: 〜かと思うと -> 〜と、すぐに〜", None),
-    ("とは限らない", "N2: 〜とは限らない -> 〜とは言えない", None),
+    ("とは限らない", "N3: 〜とは限らない -> 〜とは言えない", None),
     ("にすぎない", "N3: 〜にすぎない -> 〜だけだ", None),
-    ("っぱなし", "N2: 〜っぱなし -> 〜まま / 〜たまま", None),
+    ("っぱなし", "N3: 〜っぱなし -> 〜まま / 〜たまま", None),
     ("ついでに", "N3: 〜ついでに -> 〜ときに、〜も", None),
     ("ものなら", "N2: 〜ものなら -> 〜たら / 〜れば", None),
     ("たらいいのに", "N3: 〜たらいいのに -> 〜たらよかった", None),
@@ -362,8 +390,9 @@ N3PLUS_PATTERNS = [
     # terdeteksi di target N4/N5; ada juga di N2_PATTERNS (target N3)
     # dan N1_PATTERNS (target N2).
     ("や否や", "N1: 〜や否や -> 〜とすぐに", None),
-    # 〜べし: N1 (edewakaru dan elon.io menaruhnya N1; Bunpro diduga N1,
-    # belum terverifikasi langsung — lihat references/level-per-source.md).
+    # 〜べし: N1 (edewakaru dan elon.io menaruhnya N1; Bunpro tidak ditemukan
+    # setelah 2 percobaan pencarian tajam, 29 Nov 2026 — lihat
+    # references/level-per-source.md).
     # Dulu di ARCHAIC_PATTERNS sebagai "kuno"; dipindah ke sini supaya
     # terdeteksi di target N4/N5. Ada juga di N2_PATTERNS (target N3)
     # dan N1_PATTERNS (target N2).
@@ -398,7 +427,7 @@ N3PLUS_PATTERNS = [
     # judul halaman "べき (JLPT N3) | Bunpro"); jpnotes pelajaran 56 N3;
     # hanabira N3 (#95).
     ("べき", "N3: 〜べきだ -> 〜ほうがいい / 〜なければならない", None),
-    ("に決まって", "N2: 〜に決まっている -> 〜はずだ / きっと〜", None),
+    ("に決まって", "N3: 〜に決まっている -> 〜はずだ / きっと〜", None),
     # Putusan final: 〜させん adalah ん-negation = "lisan/slang, di luar
     # JLPT" (Bunpro ん Slang N0) — bukan bentuk kuno. Bentuk ぬ klasik
     # (させぬ) adalah N2 (entri sendiri di bawah). Bentuk ねえ-contraction
@@ -475,7 +504,6 @@ N2_PATTERNS = [
     ("を問わず", "N2: 〜を問わず -> 〜でも", None),
     ("にもかかわらず", "N2: 〜にもかかわらず -> 〜のに / 〜けど", None),
     ("ものの", "N2: 〜ものの -> 〜けど / 〜のに", guard_monono),
-    ("くせに", "N2: 〜くせに -> 〜のに", None),
     ("ものか", "N2: 〜ものか -> (hapus, tulis ulang)", None),
     ("わけがない", "N2: 〜わけがない -> 〜はずがない", None),
     ("はずがない", "N2: 〜はずがない -> 〜と思う", None),
@@ -497,26 +525,23 @@ N2_PATTERNS = [
     ("かねません", "N2: 〜かねません (bentuk sopan) -> 〜できません — bisa juga 〜かねない (bisa jadi buruk, N2), bedakan dari konteks", None),
     ("てたまらない", "N2: 〜てたまらない -> とても + predikat aslinya (暑くてたまらない -> とても暑い; 会いたくてたまらない -> とても会いたい)", None),
     ("てたまり", "N2: 〜てたまらない -> とても + predikat aslinya (暑くてたまらない -> とても暑い; 会いたくてたまらない -> とても会いたい)", None),
+    ("てしょうがない", "N2: 〜てしょうがない -> とても + predikat aslinya (暑くてしょうがない -> とても暑い; 会いたくてしょうがない -> とても会いたい)", None),
+    ("てしょうが", "N2: 〜てしょうがない -> とても + predikat aslinya (暑くてしょうがない -> とても暑い; 会いたくてしょうがない -> とても会いたい)", guard_te_shikata),
+    ("てしかたがない", "N2: 〜てしかたがない -> とても + predikat aslinya (暑くてしかたがない -> とても暑い; 会いたくてしかたがない -> とても会いたい)", None),
+    ("てしかたが", "N2: 〜てしかたがない -> とても + predikat aslinya (暑くてしかたがない -> とても暑い; 会いたくてしかたがない -> とても会いたい)", guard_te_shikata),
     ("させぬ", "N2: 〜させぬ (bentuk ぬ klasik) -> 〜させない", None),
     ("てこそ", "N2: 〜てこそ -> 〜てはじめて", None),
     ("こそすれ", "N1: 〜こそすれ〜ない -> (hapus, tulis ulang)", None),
     ("にあたって", "N2: 〜にあたって -> 〜ときに", None),
     ("に先立って", "N2: 〜に先立って -> 〜前に", None),
-    ("うちに", "N2: 〜うちに -> 〜あいだに / 〜前に", None),
     ("かと思うと", "N2: 〜かと思うと -> 〜と、すぐに〜", None),
-    ("っぱなし", "N2: 〜っぱなし -> 〜まま / 〜たまま", None),
-    ("っぽい", "N2: 〜っぽい -> 〜ようだ (N4, Minna bab 47) / 〜そうだ", None),
     ("つつある", "N2: 〜つつある -> 〜ている", None),
-    ("とは限らない", "N2: 〜とは限らない -> 〜とは言えない", None),
     ("ないわけにはいかない", "N2: 〜ないわけにはいかない -> 〜なければならない", None),
     ("にわたって", "N2: 〜にわたって -> 〜のあいだ", None),
-    ("に決まって", "N2: 〜に決まっている -> 〜はずだ / きっと〜", None),
     ("ものではない", "N2: 〜ものではない -> 〜ないほうがいい", None),
     ("ものなら", "N2: 〜ものなら -> 〜たら / 〜れば", None),
     ("一方だ", "N2: 〜一方だ -> どんどん〜", None),
     ("次第", "N2: 〜次第 -> 〜したら、すぐに〜", None),
-    ("気味", "N2: 〜気味 -> ちょっと〜 / 少し〜", None),
-    ("わけだ", "N2: 〜わけだ -> 〜のだ", None),
 ]
 
 # Pola N1 (ditandai saat target N2). Rujukan: references/level-n2-n1.md,
@@ -584,6 +609,43 @@ def sd(xs):
         return 0.0
     m = mean(xs)
     return math.sqrt(sum((x - m) ** 2 for x in xs) / len(xs))
+
+
+def rhythm_sentences(text):
+    """Kalimat untuk metrik ritme — CERMIN dari rhythm_sentences() di
+    humanizer-jepang/scripts/metrik.py (algoritme yourbright): buang blok
+    kode + marka markdown, pecah di 。！？, simpan yang >= 2 karakter.
+    TIDAK pecah di baris baru. Ketiga implementasi (jlpt Python, humanizer
+    Python, Rust) harus memberi angka yang sama pada teks yang sama."""
+    t = re.sub(r"```.*?```", "", text, flags=re.S)
+    t = re.sub(r"`[^`]*`", "", t)
+    t = re.sub(r"^#{1,6}\s*", "", t, flags=re.M)
+    t = re.sub(r"[*_>|]", "", t)
+    parts = re.split(r"(?<=[。！？])", t)
+    return [s.strip() for s in parts if len(s.strip()) >= 2]
+
+
+def rhythm_metrics(text):
+    """4 metrik yourbright (1.105 artikel manusia vs 1.105 artikel Claude).
+    CERMIN dari humanizer-jepang/scripts/metrik.py: hanya diagnostik,
+    TIDAK PERNAH jadi temuan di skill ini (temuan CV hanya ada di
+    humanizer metrik.py, bila CV < 0,70 pada >= 10 kalimat). Di bawah 3
+    kalimat CV dilaporkan 0,00. Lihat ai-tells-jepang.md bagian F5 untuk
+    benchmark dan alasan ambangnya."""
+    ss = rhythm_sentences(text)
+    n = len(ss)
+    lengths = [len(s) for s in ss]
+    mean_len = mean(lengths) if lengths else 0.0
+    cv = (sd(lengths) / mean_len) if n >= 3 and mean_len else 0.0
+    nonspace = len(re.sub(r"\s", "", text)) or 1
+    period = text.count("。") / nonspace * 1000
+    comma = text.count("、") / n if n else 0.0
+    chars = [c for c in text if not c.isspace()]
+    hira = (sum(1 for c in chars if "぀" <= c <= "ゟ") / len(chars)) if chars else 0.0
+    return {"n_sentences": n, "mean_length": round(mean_len, 1),
+            "sent_len_cv": round(cv, 2), "period_per_1k": round(period, 1),
+            "comma_per_sent": round(comma, 2),
+            "hiragana_ratio": round(hira, 2)}
 
 
 def count_pattern(text, pattern, guard):
@@ -746,6 +808,7 @@ def analyze(text, level):
     text_flat = re.sub(r"\s+", "", text)
     findings = collect_findings(text_flat, level)
     total = sum(n for n, _ in findings)
+    rm = rhythm_metrics(text)
     return {
         "level": level,
         "kanji_target": info["kanji"],
@@ -767,6 +830,11 @@ def analyze(text, level):
         "connectors_per_para": conn_per_para,
         "final_particles": final_counts,
         "final_total": final_total,
+        "rhythm_n_sentences": rm["n_sentences"],
+        "sent_len_cv": rm["sent_len_cv"],
+        "period_per_1k": rm["period_per_1k"],
+        "comma_per_sent": rm["comma_per_sent"],
+        "hiragana_ratio": rm["hiragana_ratio"],
         "findings": [{"count": n, "note": note} for n, note in findings],
         "total_findings": total,
     }
@@ -794,7 +862,7 @@ def main():
             sys.exit(1)
 
     r = analyze(text, level)
-    print(f"=== metrik.py (jlpt v2.0) — target: {level} "
+    print(f"=== metrik.py (jlpt v2.0.1) — target: {level} "
           f"(kanji {r['kanji_target']}, kosakata {r['vocab_target']}) ===")
     print(f"karakter total: {r['total_chars']}")
     print(f"kalimat: {r['sentences']}")
@@ -806,6 +874,13 @@ def main():
     print(f"私は: {r['watashi']} ({r['watashi_per_1000']:.2f} per 1000 karakter)")
     print(f"penghubung formal: {r['connectors']} ({r['connectors_per_para']:.2f} per paragraf)")
     print(f"partikel akhir kalimat (ね/よ/かな/さ/な): {r['final_total']} {r['final_particles']}")
+    print()
+    print("--- metrik ritme (yourbright: 1.105 manusia vs 1.105 Claude) ---")
+    print(f"kalimat (untuk CV): {r['rhythm_n_sentences']}")
+    print(f"sent_len_cv: {r['sent_len_cv']:.2f} (manusia 0,81 / AI 0,55; bagus >= 0,70)")
+    print(f"period_per_1k: {r['period_per_1k']:.1f} (manusia 12,0 / AI 19,5; bagus <= 14)")
+    print(f"comma_per_sent: {r['comma_per_sent']:.2f} (manusia 0,0 / AI 1,0; bagus = campuran, termasuk kalimat tanpa koma)")
+    print(f"hiragana_ratio: {r['hiragana_ratio']:.2f} (manusia 0,30 / AI 0,48; bagus <= 0,42)")
     print()
     found = detect_level(re.sub(r"\s+", "", text), level)
     if not found:

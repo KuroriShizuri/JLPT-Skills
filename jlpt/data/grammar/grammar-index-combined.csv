@@ -23,11 +23,11 @@ A あるいは B,hanabira:N2,hanabira,N2,
 い-Adjective て,hanabira:N5,hanabira,N5,
 い形容词 完整活用表,jpnotes:N5,jpnotes,N5,
 A うが B うが,hanabira:N1,hanabira,N1,
-～うちに,hanabira:N2/N3; jpnotes:N3,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2/N3; jpnotes:N3) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
+～うちに,hanabira:N2/N3; jpnotes:N3,hanabira; jpnotes,N3,"Putusan bundle: N3 (v2.0.1 fix1). Bunpro N3 terverifikasi (temuan EGM); riset kedua: 5 suara N3 vs 1 suara N2 (JLPTPass); hanabira N2/N3; jpnotes N3."
 A うと B うと,hanabira:N1,hanabira,N1,
 ～うとした,hanabira:N3,hanabira,N3,
 お〜いただく・ご覧いただく,jpnotes:N4,jpnotes,N4,
-～おかげで,hanabira:N3; jpnotes:N3,hanabira; jpnotes,N4,Putusan bundle: N4. hanabira N3; jpnotes N3 — daftar N4; lihat tabel per-sumber.
+～おかげで,hanabira:N3; jpnotes:N3,hanabira; jpnotes,N3,Putusan bundle: N3 (v2.0.1). Bunpro N3 (terverifikasi 29 Nov 2026); hanabira N3; jpnotes N3 — daftar N4 berbeda.
 〜おきに,jpnotes:N4,jpnotes,N4,
 〜おそれがある,jpnotes:N3,jpnotes,N3,
 お〜です／お〜でしたら,jpnotes:N4,jpnotes,N4,
@@ -93,7 +93,7 @@ Verbる が早いか,hanabira:N1; jpnotes:N1,hanabira; jpnotes,N1,
 ～が 私に くれます,hanabira:N5,hanabira,N5,
 ～きり,hanabira:N3; jpnotes:N2,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N3; jpnotes:N2) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
 〜きる / 〜きれる / 〜きれない,jpnotes:N3,jpnotes,N3,
-～くせに,hanabira:N2/N3; jpnotes:N3,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2/N3; jpnotes:N3) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
+～くせに,hanabira:N2/N3; jpnotes:N3,hanabira; jpnotes,N3,"Putusan bundle: N3 (v2.0.1 fix1). Riset kedua: 7 suara N3 + absen dari daftar N2 JLPTsensei; 3 suara N2 berbeda; hanabira N2/N3; jpnotes N3."
 〜くらい / 〜ぐらい,hanabira:N3/N5; jpnotes:N3/N5,hanabira; jpnotes,N3,"Sumber berbeda (hanabira:N3/N5; jpnotes:N3/N5) dan belum ada putusan bundle — dipakai level tersulit (N3), konservatif; catat konflik ini."
 Verbる くらいなら,hanabira:N1,hanabira,N1,
 ～くらい～は～ない,hanabira:N3,hanabira,N3,
@@ -228,9 +228,9 @@ Verb たら Verb たで,hanabira:N1,hanabira,N1,
 〜たらどう,jpnotes:N4,jpnotes,N4,
 ～たら どうですか,hanabira:N4,hanabira,N4,
 〜たら最後/〜が最後,hanabira:N1; jpnotes:N1,hanabira; jpnotes,N1,
-～たり～たり,hanabira:N4,hanabira,N4,
+～たり～たり,hanabira:N4,hanabira,N5,
 ～たり、～たり します,hanabira:N5,hanabira,N5,
-〜たり〜たりする,jpnotes:N5,jpnotes,N4,"Putusan bundle: N4. jpnotes N5 — detektor tetap N4 (ronde 3, V2); lihat tabel per-sumber."
+〜たり〜たりする,jpnotes:N5,jpnotes,N5,"Putusan bundle: N5 (v2.0.1 fix1). Minna I Bab 19 + 3 label N5 (hane-app / japanesewithhikari / nihongojouzu); 1 suara N4 (nihongotojapan) kalah; detektor dihapus dari N4_PATTERNS; lihat tabel per-sumber."
 Noun たりとも～ない,hanabira:N1; jpnotes:N1,hanabira; jpnotes,N1,
 Noun たる Noun,hanabira:N1,hanabira,N1,
 〜たるもの/〜たる,jpnotes:N1,jpnotes,N1,
@@ -266,8 +266,8 @@ A。ちなみに B。,hanabira:N2,hanabira,N2,
 ～っこない,hanabira:N2; jpnotes:N3,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2; jpnotes:N3) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
 ～っていう,hanabira:N4,hanabira,N4,
 ～っぱい,hanabira:N3,hanabira,N3,
-～っぱなし,hanabira:N2/N3; jpnotes:N3,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2/N3; jpnotes:N3) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
-～っぽい,hanabira:N2; jpnotes:N3/N5,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2; jpnotes:N3/N5) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
+～っぱなし,hanabira:N2/N3; jpnotes:N3,hanabira; jpnotes,N3,"Putusan bundle: N3 (v2.0.1 fix1). JLPTsensei daftar N3 baris 97 + 5 suara N3; 1 suara N2 (nihongotojapan) + outlier N1 (yomimaru) berbeda; hanabira N2/N3; jpnotes N3."
+～っぽい,hanabira:N2; jpnotes:N3/N5,hanabira; jpnotes,N3,"Putusan bundle: N3 (v2.0.1 fix1). JLPTsensei daftar N3 baris 98 + 5 suara N3; 1 suara N2 (nihongo-net) berbeda; hanabira N2; jpnotes N3/N5."
 ～ついでに,hanabira:N3; jpnotes:N3,hanabira; jpnotes,N3,
 Verb つ Verb つ,hanabira:N1/N2; jpnotes:N1/N2,hanabira; jpnotes,N1,"Sumber berbeda (hanabira:N1/N2; jpnotes:N1/N2) dan belum ada putusan bundle — dipakai level tersulit (N1), konservatif; catat konflik ini."
 ～つつある,hanabira:N2; jpnotes:N3,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2; jpnotes:N3) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
@@ -307,7 +307,7 @@ Verb てこそ,hanabira:N1/N2; jpnotes:N1,hanabira; jpnotes,N2,"Putusan bundle: 
 Verb て + さしあげる,hanabira:N4,hanabira,N4,
 〜てしかるべきだ,jpnotes:N1,jpnotes,N1,
 Verb てしまう,hanabira:N4; jpnotes:N4,hanabira; jpnotes,N4,
-〜てしょうがない / てしかたがない,jpnotes:N2,jpnotes,N3,"Putusan bundle: N3 (konservatif). N3 menurut pengetahuan model, belum terverifikasi; jpnotes N2 berbeda."
+〜てしょうがない / てしかたがない,jpnotes:N2,jpnotes,N2,"Putusan bundle: N2 (v2.0.1). Bunpro N2 (point てしょうがない; terverifikasi 29 Nov 2026); jpnotes N2; JLPTsensei N3 (halaman khusus; terverifikasi fix2) + edewakaru/Tomoshi N3 berbeda. Opus T3."
 〜てすみません / 〜なくてすみません,jpnotes:N4,jpnotes,N4,
 〜てたまらない,jpnotes:N3,jpnotes,N2,Putusan bundle: N2 (Bunpro + JLPTsensei sepakat). Sumber berbeda — jpnotes N3 (pelajaran 57); hanabira 'でたまらない' N2.
 〜てならない,jpnotes:N3,jpnotes,N3,
@@ -421,7 +421,7 @@ AとBと どっち〜,hanabira:N5,hanabira,N5,
 〜とはいうものの,jpnotes:N1,jpnotes,N1,
 ～とはいえ,hanabira:N1; jpnotes:N3,hanabira; jpnotes,N1,"Sumber berbeda (hanabira:N1; jpnotes:N3) dan belum ada putusan bundle — dipakai level tersulit (N1), konservatif; catat konflik ini."
 Noun とは比べものにならない,hanabira:N1,hanabira,N1,
-～とは限らない,hanabira:N2; jpnotes:N3,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2; jpnotes:N3) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
+～とは限らない,hanabira:N2; jpnotes:N3,hanabira; jpnotes,N3,Putusan bundle: N3 (v2.0.1). Bunpro N3 (terverifikasi 29 Nov 2026); hanabira N2; jpnotes N3.
 〜とばかりに,jpnotes:N1,jpnotes,N1,
 ～とみえて,hanabira:N1,hanabira,N1,
 ～とみられる,hanabira:N1,hanabira,N1,
@@ -506,7 +506,7 @@ Noun なくして～はない,hanabira:N1,hanabira,N1,
 〜なくなる,jpnotes:N4,jpnotes,N4,
 ～なくはない,hanabira:N1,hanabira,N1,
 ～なくもない,hanabira:N1,hanabira,N1,
-〜なければならない / 〜なければいけない,hanabira:N4; jpnotes:N5,hanabira; jpnotes,N5,"Putusan bundle: N5. jpnotes N5, Minna bab 17, JLPTsensei N5; hanabira N4 berbeda."
+〜なければならない / 〜なければいけない,hanabira:N4; jpnotes:N5,hanabira; jpnotes,N5,Putusan bundle: N5 (v2.0.1 fix2; membatalkan perubahan v2.0.1 A). Minna I bab 17 (bentuk harus) + mayoritas N5 6 vs 2 (JLPTsensei; jpnotes pelajaran 06; nihongotojapan; nihongofree; jlptopencatalogue) vs Bunpro N4 + hanabira N4. Opus T1.
 Verb なさい,hanabira:N4; jpnotes:N4,hanabira; jpnotes,N4,
 Noun なしでは～ない,hanabira:N1,hanabira,N1,
 〜なしに/なしには,jpnotes:N1,jpnotes,N1,
@@ -617,7 +617,7 @@ Noun に 来ます,hanabira:N5,hanabira,N5,
 〜に欠かせない,jpnotes:N2,jpnotes,N2,
 〜に次いで,jpnotes:N2,jpnotes,N2,
 ～に比べて,hanabira:N3; jpnotes:N3,hanabira; jpnotes,N3,
-～に決まっている,hanabira:N2; jpnotes:N3,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2; jpnotes:N3) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
+～に決まっている,hanabira:N2; jpnotes:N3,hanabira; jpnotes,N3,"Putusan bundle: N3 (v2.0.1 fix1). nihongo-net N3 (sumber langsung; terverifikasi fix2) + JLPTPass N3 + Nihongo no Mori N3; Bunpro N2 (judul halaman terverifikasi fix2) berbeda; hanabira N2 berbeda; jpnotes N3. Putusan N3 DITUTUP Opus."
 ～に沿って,hanabira:N2; jpnotes:N2,hanabira; jpnotes,N2,
 〜に相違ない,jpnotes:N2,jpnotes,N2,
 ～に耐える,hanabira:N1,hanabira,N1,
@@ -828,7 +828,7 @@ Verb ることができる,hanabira:N4,hanabira,N4,
 Verb ることにする,hanabira:N4,hanabira,N4,
 Verb るときに,hanabira:N4,hanabira,N4,
 〜わけがない / わけではない / わけにはいかない,hanabira:N2/N3; jpnotes:N2/N4,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2/N3; jpnotes:N2/N4) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
-～わけだ,hanabira:N2/N3; jpnotes:N4,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2/N3; jpnotes:N4) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
+～わけだ,hanabira:N2/N3; jpnotes:N4,hanabira; jpnotes,N3,Putusan bundle: N3 (v2.0.1). Bunpro N3 (terverifikasi 29 Nov 2026); hanabira N2/N3; jpnotes N4.
 わけだ vs ものだ 总区分,jpnotes:N4,jpnotes,N4,"Entri perbandingan antar-pola, bukan satu pola tunggal."
 ～わけではない,hanabira:N2/N3,hanabira,N2,"Sumber berbeda (hanabira:N2/N3) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
 ～わけにはいかない,hanabira:N2/N3; jpnotes:N3,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2/N3; jpnotes:N3) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
@@ -963,7 +963,7 @@ Verb 方,hanabira:N4; jpnotes:N4,hanabira; jpnotes,N4,
 ～次第で,hanabira:N2,hanabira,N2,
 ～次第です,hanabira:N2,hanabira,N2,
 比较表达,jpnotes:N5,jpnotes,N5,
-～気味,hanabira:N2; jpnotes:N3,hanabira; jpnotes,N2,"Sumber berbeda (hanabira:N2; jpnotes:N3) dan belum ada putusan bundle — dipakai level tersulit (N2), konservatif; catat konflik ini."
+～気味,hanabira:N2; jpnotes:N3,hanabira; jpnotes,N3,"Putusan bundle: N3 (v2.0.1 fix1). Riset kedua: 4 suara N3 vs 1 suara N2 (cotoacademy); hanabira N2; jpnotes N3."
 決して～ない,hanabira:N3; jpnotes:N3,hanabira; jpnotes,N3,
 物的授受,jpnotes:N4,jpnotes,N4,
 〜直す,jpnotes:N3,jpnotes,N3,

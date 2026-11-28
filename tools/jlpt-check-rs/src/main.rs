@@ -1,4 +1,4 @@
-// jlpt-check — port Rust dari scripts/metrik.py (skill jlpt v2.0).
+// jlpt-check — port Rust dari scripts/metrik.py (skill jlpt v2.0.1).
 //
 // Metode: rust-anything — output Python direkam sebagai golden file pada
 // vektor uji (tools/jlpt-check-rs/tests/golden/), lalu port sedikit demi
@@ -16,7 +16,7 @@ use std::fs;
 use std::io::{self, Read};
 use std::process::exit;
 
-const VERSION: &str = "2.0.0";
+const VERSION: &str = "2.0.1";
 
 // ---------------------------------------------------------------------------
 // Guard: mengembalikan true artinya LEWATI temuan ini (positif palsu).
@@ -29,7 +29,6 @@ enum Guard {
     Tara,         // "はたらく" mengandung "たら"
     Temo,         // "とても" mengandung "ても"
     Nara,         // "習う"/"並ぶ" mengandung "なら"; "ならない/ならず/ならぬ/ならん" juga
-    Tari,         // "二人"/"当たり"/"語り" mengandung "たり"
     Rashii,       // "新しい" mengandung "らしい"
     Hazu,         // "はずす"/"はずれる" mengandung "はず"
     Youda,        // "不要" mengandung "ようだ"
@@ -46,7 +45,8 @@ enum Guard {
     Monda,        // "問題" (もんだい) mengandung "もんだ"
     Nd,           // bentuk lampau む/ぶ/ぬ (読んだ) bukan 〜んだ penjelas
     Naide,        // "ないでください" (N5) bukan 〜ないで (N4)
-    Bakarida,     // hanya Verb-て + ばかりだ yang N3; たばかり/Nばかり tidak
+    Bakarida,     // Verb-て + ばかり dalam bentuk apa pun (v2.0.1); たばかり/Nばかり tidak
+    TeShikataGa,  // batang "てしかたが/てしょうが" hanya untuk ありません/なかった
 }
 
 fn prev(text: &[char], start: usize, n: usize) -> String {
@@ -66,11 +66,10 @@ fn guard_check(text: &[char], start: usize, end: usize, g: Guard) -> bool {
     let next1 = text.get(end).copied();
     match g {
         Guard::None => false,
-        Guard::Tara => start == 0 || matches!(prev1, Some('は') | Some('あ')),
+        Guard::Tara => start == 0 || matches!(prev1, Some('は') | Some('あ')) || (prev1 == Some('で') && next1 == Some('め')),
         Guard::Temo => prev1 == Some('と'),
         Guard::Nara => matches!(next1, Some('う') | Some('ぶ') | Some('な')
             | Some('ず') | Some('ぬ') | Some('ん')),
-        Guard::Tari => matches!(prev1, Some('あ') | Some('か') | Some('ふ')),
         Guard::Rashii => prev(text, start, 2) == "あた",
         Guard::Hazu => next1 == Some('す') || next1 == Some('れ'),
         Guard::Youda => prev1 == Some('ふ'),
@@ -152,9 +151,18 @@ fn guard_check(text: &[char], start: usize, end: usize, g: Guard) -> bool {
             next_str(text, end, 4) == "ください" || next_str(text, end, 3) == "下さい"
         }
         Guard::Bakarida => {
-            // Hanya Verb-て + ばかりだ yang N3 (言ってばかりだ).
-            // 〜たばかり dan Nばかり (雨ばかりだ) tidak ditandai.
+            // Verb-て + ばかり dalam bentuk apa pun (てばかりだ/てばかりいる/
+            // います/いた/いました/いて/いない/いれば/てばかりで) yang N3 (v2.0.1).
+            // 〜たばかり dan Nばかり
+            // (雨ばかりだ) tidak ditandai; bentuk kamus + ばかりだ
+            // (増えるばかりだ) juga tidak terdeteksi.
             prev1 != Some('て')
+        }
+        Guard::TeShikataGa => {
+            // Batang "てしかたが/てしょうが" hanya untuk bentuk sopan dan
+            // lampau (てしかたがありません/なかった): lewati bila diikuti
+            // "ない" — bentuk polos sudah dihitung entri penuhnya.
+            next_str(text, end, 2) == "ない"
         }
     }
 }
@@ -179,8 +187,10 @@ const fn p(pat: &'static str, note: &'static str, guard: Guard) -> Pattern {
 
 // Pola N4 (ditandai saat target N5).
 const N4_PATTERNS: &[Pattern] = &[
-    // 〜なければならない / 〜なくてはいけない TIDAK ada di daftar ini:
-    // putusan bundle N5 (jpnotes N5, Minna bab 17; hanabira N4 berbeda).
+    // 〜なければならない adalah N5 (Minna I Bab 17 "bentuk harus";
+    // jpnotes pelajaran 06; JLPTsensei N5; mayoritas 6 vs 2) — putusan
+    // bundle v2.0.1 fix2, membatalkan perubahan Workstream A. Karena N5,
+    // pola ini TIDAK ada di daftar N4 ini — entri dihapus di fix2.
     // Putusan final: 〜てはいけない adalah N5 (Bunpro 67; jpnotes
     // pelajaran 05) — DIHAPUS dari daftar ini. 〜なくてもいい adalah N4
     // (Bunpro 171; putusan tim: ikut Bunpro).
@@ -198,12 +208,10 @@ const N4_PATTERNS: &[Pattern] = &[
     p("たら", "N4: 〜たら -> 〜とき / 〜てから", Guard::Tara),
     p("ても", "N4: 〜ても -> 〜けど / 〜が", Guard::Temo),
     p("なら", "N4: 〜なら -> 〜とき / 〜は", Guard::Nara),
-    p("たり", "N4: 〜たり〜たり -> 〜や〜 / dua kalimat", Guard::Tari),
     p("かどうか", "N4: 〜かどうか -> 〜か", Guard::None),
     p("という", "N4: 〜という -> 〜と", Guard::None),
     p("んだ", "N4: 〜んだ -> 〜です", Guard::Nd),
     p("のです", "N4: 〜のです -> 〜です", Guard::None),
-    p("おかげで", "N4: 〜おかげで -> 〜から", Guard::None),
     p("すぎる", "N4: 〜すぎる -> とても〜", Guard::None),
     p("やすい", "N4: 〜やすい -> 〜がかんたんです", Guard::YasuiNikui),
     p("にくい", "N4: 〜にくい -> 〜がむずかしいです", Guard::YasuiNikui),
@@ -241,13 +249,16 @@ const N3PLUS_PATTERNS: &[Pattern] = &[
     p("ものです", "N3: 〜ものです -> 〜のです / kalimat biasa", Guard::None),
     p("もんだ", "N3: 〜もんだ -> 〜のだ / kalimat biasa", Guard::Monda),
     p("ものではない", "N2: 〜ものではない -> 〜ないほうがいい", Guard::None),
-    p("わけだ", "N2: 〜わけだ -> 〜のだ", Guard::None),
+    p("わけだ", "N3: 〜わけだ -> 〜のだ", Guard::None),
+    p("おかげで", "N3: 〜おかげで -> 〜から", Guard::None),
     p("に違いない", "N3: 〜に違いない -> 〜はずだ / 〜と思う", Guard::None),
     // Putusan final: N2 (Bunpro + JLPTsensei sepakat N2; jpnotes pelajaran
     // 57 menaruhnya di N3 — sumber berbeda).
     p("てたまらない", "N2: 〜てたまらない -> とても + predikat aslinya (暑くてたまらない -> とても暑い; 会いたくてたまらない -> とても会いたい)", Guard::None),
-    p("てしょうがない", "N3: 〜てしょうがない -> とても + predikat aslinya (暑くてしょうがない -> とても暑い; 会いたくてしょうがない -> とても会いたい)", Guard::None),
-    p("てしかたがない", "N3: 〜てしかたがない -> とても + predikat aslinya (暑くてしかたがない -> とても暑い; 会いたくてしかたがない -> とても会いたい)", Guard::None),
+    p("てしょうがない", "N2: 〜てしょうがない -> とても + predikat aslinya (暑くてしょうがない -> とても暑い; 会いたくてしょうがない -> とても会いたい)", Guard::None),
+    p("てしょうが", "N2: 〜てしょうがない -> とても + predikat aslinya (暑くてしょうがない -> とても暑い; 会いたくてしょうがない -> とても会いたい)", Guard::TeShikataGa),
+    p("てしかたがない", "N2: 〜てしかたがない -> とても + predikat aslinya (暑くてしかたがない -> とても暑い; 会いたくてしかたがない -> とても会いたい)", Guard::None),
+    p("てしかたが", "N2: 〜てしかたがない -> とても + predikat aslinya (暑くてしかたがない -> とても暑い; 会いたくてしかたがない -> とても会いたい)", Guard::TeShikataGa),
     // Putusan final: N3 (Bunpro 315; jpnotes pelajaran 53). Dihapus dari
     // N1_PATTERNS — duplikasi N1 itu keliru.
     p("ずにはいられない", "N3: 〜ずにはいられない -> 〜てしまう / tulis ulang", Guard::None),
@@ -256,16 +267,25 @@ const N3PLUS_PATTERNS: &[Pattern] = &[
     p("おそれがある", "N3: 〜おそれがある -> 〜かもしれない", Guard::None),
     p("つつある", "N2: 〜つつある -> 〜ている", Guard::None),
     p("がち", "N3: 〜がち -> 〜ことが多い", Guard::None),
-    p("っぽい", "N2: 〜っぽい -> 〜ようだ (N4, Minna bab 47) / 〜そうだ", Guard::None),
-    p("気味", "N2: 〜気味 -> ちょっと〜 / 少し〜", Guard::None),
+    p("っぽい", "N3: 〜っぽい -> 〜ようだ (N4, Minna bab 47) / 〜そうだ", Guard::None),
+    p("気味", "N3: 〜気味 -> ちょっと〜 / 少し〜", Guard::None),
+    p("くせに", "N3: 〜くせに -> 〜のに", Guard::None),
     p("ばかりだ", "N3: 〜ばかりだ -> 〜ている", Guard::Bakarida),
-    p("うちに", "N2: 〜うちに -> 〜あいだに / 〜前に", Guard::None),
+    p("ばかりいる", "N3: 〜ばかりだ -> 〜ている", Guard::Bakarida),
+    p("ばかりで", "N3: 〜ばかりだ -> 〜ている", Guard::Bakarida),
+    p("ばかりいます", "N3: 〜ばかりだ -> 〜ている", Guard::Bakarida),
+    p("ばかりいた", "N3: 〜ばかりだ -> 〜ている", Guard::Bakarida),
+    p("ばかりいました", "N3: 〜ばかりだ -> 〜ている", Guard::Bakarida),
+    p("ばかりいて", "N3: 〜ばかりだ -> 〜ている", Guard::Bakarida),
+    p("ばかりいない", "N3: 〜ばかりだ -> 〜ている", Guard::Bakarida),
+    p("ばかりいれば", "N3: 〜ばかりだ -> 〜ている", Guard::Bakarida),
+    p("うちに", "N3: 〜うちに -> 〜あいだに / 〜前に", Guard::None),
     p("次第", "N2: 〜次第 -> 〜したら、すぐに〜", Guard::None),
     p("一方だ", "N2: 〜一方だ -> どんどん〜", Guard::None),
     p("かと思うと", "N2: 〜かと思うと -> 〜と、すぐに〜", Guard::None),
-    p("とは限らない", "N2: 〜とは限らない -> 〜とは言えない", Guard::None),
+    p("とは限らない", "N3: 〜とは限らない -> 〜とは言えない", Guard::None),
     p("にすぎない", "N3: 〜にすぎない -> 〜だけだ", Guard::None),
-    p("っぱなし", "N2: 〜っぱなし -> 〜まま / 〜たまま", Guard::None),
+    p("っぱなし", "N3: 〜っぱなし -> 〜まま / 〜たまま", Guard::None),
     p("ついでに", "N3: 〜ついでに -> 〜ときに、〜も", Guard::None),
     p("ものなら", "N2: 〜ものなら -> 〜たら / 〜れば", Guard::None),
     p("たらいいのに", "N3: 〜たらいいのに -> 〜たらよかった", Guard::None),
@@ -305,7 +325,7 @@ const N3PLUS_PATTERNS: &[Pattern] = &[
     p("てたまり", "N2: 〜てたまらない -> とても + predikat aslinya (暑くてたまらない -> とても暑い; 会いたくてたまらない -> とても会いたい)", Guard::None),
     // 〜べきだ: N3 — terverifikasi Bunpro N3 (pencarian web 28 Nov 2026).
     p("べき", "N3: 〜べきだ -> 〜ほうがいい / 〜なければならない", Guard::None),
-    p("に決まって", "N2: 〜に決まっている -> 〜はずだ / きっと〜", Guard::None),
+    p("に決まって", "N3: 〜に決まっている -> 〜はずだ / きっと〜", Guard::None),
     // Putusan final: 〜させん adalah ん-negation = "lisan/slang, di luar
     // JLPT" (Bunpro ん Slang N0) — bukan bentuk kuno. Bentuk ぬ klasik
     // (させぬ) adalah N2. Bentuk ねえ-contraction (逃がさねえ) dicocokkan
@@ -313,7 +333,8 @@ const N3PLUS_PATTERNS: &[Pattern] = &[
     p("させん", "lisan/slang, di luar JLPT: 〜させん (ん-negation, mis. 逃がさん) -> 〜させない", Guard::None),
     p("させぬ", "N2: 〜させぬ (bentuk ぬ klasik) -> 〜させない", Guard::None),
     // よくも DIHAPUS dari detektor (putusan final): itu kosakata/adverbia
-    // (Bunpro vocab 善くも), bukan pola tata bahasa.    p("にあたって", "N2: 〜にあたって -> 〜ときに", Guard::None),
+    // (Bunpro vocab 善くも), bukan pola tata bahasa.
+    p("にあたって", "N2: 〜にあたって -> 〜ときに", Guard::None),
     p("に先立って", "N2: 〜に先立って -> 〜前に", Guard::None),
     p("にかけて", "N3: 〜にかけて -> 〜のあいだ", Guard::None),
     p("せいか", "N3: 〜せいか -> 〜からかもしれない", Guard::None),
@@ -360,7 +381,6 @@ const N2_PATTERNS: &[Pattern] = &[
     p("を問わず", "N2: 〜を問わず -> 〜でも", Guard::None),
     p("にもかかわらず", "N2: 〜にもかかわらず -> 〜のに / 〜けど", Guard::None),
     p("ものの", "N2: 〜ものの -> 〜けど / 〜のに", Guard::Monono),
-    p("くせに", "N2: 〜くせに -> 〜のに", Guard::None),
     p("ものか", "N2: 〜ものか -> (hapus, tulis ulang)", Guard::None),
     p("わけがない", "N2: 〜わけがない -> 〜はずがない", Guard::None),
     p("はずがない", "N2: 〜はずがない -> 〜と思う", Guard::None),
@@ -382,26 +402,23 @@ const N2_PATTERNS: &[Pattern] = &[
     p("かねません", "N2: 〜かねません (bentuk sopan) -> 〜できません — bisa juga 〜かねない (bisa jadi buruk, N2), bedakan dari konteks", Guard::None),
     p("てたまらない", "N2: 〜てたまらない -> とても + predikat aslinya (暑くてたまらない -> とても暑い; 会いたくてたまらない -> とても会いたい)", Guard::None),
     p("てたまり", "N2: 〜てたまらない -> とても + predikat aslinya (暑くてたまらない -> とても暑い; 会いたくてたまらない -> とても会いたい)", Guard::None),
+    p("てしょうがない", "N2: 〜てしょうがない -> とても + predikat aslinya (暑くてしょうがない -> とても暑い; 会いたくてしょうがない -> とても会いたい)", Guard::None),
+    p("てしょうが", "N2: 〜てしょうがない -> とても + predikat aslinya (暑くてしょうがない -> とても暑い; 会いたくてしょうがない -> とても会いたい)", Guard::TeShikataGa),
+    p("てしかたがない", "N2: 〜てしかたがない -> とても + predikat aslinya (暑くてしかたがない -> とても暑い; 会いたくてしかたがない -> とても会いたい)", Guard::None),
+    p("てしかたが", "N2: 〜てしかたがない -> とても + predikat aslinya (暑くてしかたがない -> とても暑い; 会いたくてしかたがない -> とても会いたい)", Guard::TeShikataGa),
     p("させぬ", "N2: 〜させぬ (bentuk ぬ klasik) -> 〜させない", Guard::None),
     p("てこそ", "N2: 〜てこそ -> 〜てはじめて", Guard::None),
     p("こそすれ", "N1: 〜こそすれ〜ない -> (hapus, tulis ulang)", Guard::None),
     p("にあたって", "N2: 〜にあたって -> 〜ときに", Guard::None),
     p("に先立って", "N2: 〜に先立って -> 〜前に", Guard::None),
-    p("うちに", "N2: 〜うちに -> 〜あいだに / 〜前に", Guard::None),
     p("かと思うと", "N2: 〜かと思うと -> 〜と、すぐに〜", Guard::None),
-    p("っぱなし", "N2: 〜っぱなし -> 〜まま / 〜たまま", Guard::None),
-    p("っぽい", "N2: 〜っぽい -> 〜ようだ (N4, Minna bab 47) / 〜そうだ", Guard::None),
     p("つつある", "N2: 〜つつある -> 〜ている", Guard::None),
-    p("とは限らない", "N2: 〜とは限らない -> 〜とは言えない", Guard::None),
     p("ないわけにはいかない", "N2: 〜ないわけにはいかない -> 〜なければならない", Guard::None),
     p("にわたって", "N2: 〜にわたって -> 〜のあいだ", Guard::None),
-    p("に決まって", "N2: 〜に決まっている -> 〜はずだ / きっと〜", Guard::None),
     p("ものではない", "N2: 〜ものではない -> 〜ないほうがいい", Guard::None),
     p("ものなら", "N2: 〜ものなら -> 〜たら / 〜れば", Guard::None),
     p("一方だ", "N2: 〜一方だ -> どんどん〜", Guard::None),
     p("次第", "N2: 〜次第 -> 〜したら、すぐに〜", Guard::None),
-    p("気味", "N2: 〜気味 -> ちょっと〜 / 少し〜", Guard::None),
-    p("わけだ", "N2: 〜わけだ -> 〜のだ", Guard::None),
 
 ];
 
@@ -737,6 +754,113 @@ fn sd(xs: &[f64]) -> f64 {
     var.sqrt()
 }
 
+// Buang marka markdown (cermin re.sub di rhythm_sentences Python):
+// blok kode ```...```, kode inline `...`, '#' di awal baris, karakter
+// [*_>|]. Tanpa regex — pemindaian karakter tangan.
+fn strip_markdown(text: &str) -> String {
+    let chars: Vec<char> = text.chars().collect();
+    let n = chars.len();
+    let mut out = String::new();
+    let mut i = 0;
+    while i < n {
+        // Blok kode ```...```
+        if i + 2 < n && chars[i] == '`' && chars[i + 1] == '`' && chars[i + 2] == '`' {
+            i += 3;
+            while i + 2 < n && !(chars[i] == '`' && chars[i + 1] == '`' && chars[i + 2] == '`') {
+                i += 1;
+            }
+            i = (i + 3).min(n);
+            continue;
+        }
+        // Kode inline `...`
+        if chars[i] == '`' {
+            i += 1;
+            while i < n && chars[i] != '`' {
+                i += 1;
+            }
+            i = (i + 1).min(n);
+            continue;
+        }
+        // '#' di awal baris: buang 1-6 '#' + spasi sesudahnya.
+        if (i == 0 || chars[i - 1] == '\n') && chars[i] == '#' {
+            let mut j = i;
+            while j < n && chars[j] == '#' && j - i < 6 {
+                j += 1;
+            }
+            while j < n && (chars[j] == ' ' || chars[j] == '\t') {
+                j += 1;
+            }
+            i = j;
+            continue;
+        }
+        // Marka [*_>|] dibuang.
+        if matches!(chars[i], '*' | '_' | '>' | '|') {
+            i += 1;
+            continue;
+        }
+        out.push(chars[i]);
+        i += 1;
+    }
+    out
+}
+
+// Kalimat untuk metrik ritme — CERMIN dari rhythm_sentences() di
+// jlpt/scripts/metrik.py dan humanizer-jepang/scripts/metrik.py
+// (algoritme yourbright). TIDAK pecah di baris baru.
+fn rhythm_sentences(text: &str) -> Vec<String> {
+    let clean = strip_markdown(text);
+    let mut out = Vec::new();
+    let mut cur = String::new();
+    for c in clean.chars() {
+        if c == '。' || c == '！' || c == '？' {
+            cur.push(c);
+            let t = cur.trim().to_string();
+            if t.chars().count() >= 2 {
+                out.push(t);
+            }
+            cur.clear();
+        } else {
+            cur.push(c);
+        }
+    }
+    let t = cur.trim().to_string();
+    if t.chars().count() >= 2 {
+        out.push(t);
+    }
+    out
+}
+
+// 4 metrik yourbright — CERMIN dari rhythm_metrics() Python (kedua
+// metrik.py). Hanya diagnostik, TIDAK PERNAH jadi temuan di CLI ini
+// (temuan CV hanya ada di humanizer metrik.py). Di bawah 3 kalimat CV
+// dilaporkan 0,00. Kembalikan (n_kalimat, cv, period_per_1k,
+// comma_per_sent, hiragana_ratio).
+fn rhythm_metrics(text: &str) -> (usize, f64, f64, f64, f64) {
+    let ss = rhythm_sentences(text);
+    let n = ss.len();
+    let lengths: Vec<f64> = ss.iter().map(|s| s.chars().count() as f64).collect();
+    let mean_len = mean(&lengths);
+    let cv = if n >= 3 && mean_len > 0.0 {
+        sd(&lengths) / mean_len
+    } else {
+        0.0
+    };
+    let nonspace = text.chars().filter(|c| !c.is_whitespace()).count().max(1) as f64;
+    let period = text.chars().filter(|&c| c == '。').count() as f64 / nonspace * 1000.0;
+    let comma = if n > 0 {
+        text.chars().filter(|&c| c == '、').count() as f64 / n as f64
+    } else {
+        0.0
+    };
+    let chars: Vec<char> = text.chars().filter(|c| !c.is_whitespace()).collect();
+    let hira = if chars.is_empty() {
+        0.0
+    } else {
+        chars.iter().filter(|&&c| is_hiragana(c)).count() as f64 / chars.len() as f64
+    };
+    (n, cv, period, comma, hira)
+}
+
 fn print_usage() {
     eprintln!("jlpt-check v{} — pengukur gaya teks Jepang (port Rust dari metrik.py).", VERSION);
     eprintln!("Pakai: jlpt-check [--level N5|N4|N3|N2|N1] <berkas.txt | ->");
@@ -859,7 +983,7 @@ fn main() {
 
     let (kanji_target, vocab_target) = level_info(&level);
     println!(
-        "=== jlpt-check (Rust, port of metrik.py v2.0) — target: {} (kanji {}, kosakata {}) ===",
+        "=== jlpt-check (Rust, port of metrik.py v2.0.1) — target: {} (kanji {}, kosakata {}) ===",
         level, kanji_target, vocab_target
     );
     println!("karakter total: {}", total_chars);
@@ -875,6 +999,14 @@ fn main() {
         "partikel akhir kalimat (ね/よ/かな/さ/な): {} {{'ね': {}, 'よ': {}, 'かな': {}, 'さ': {}, 'な': {}}}",
         final_total, final_counts[0], final_counts[1], final_counts[2], final_counts[3], final_counts[4]
     );
+    println!();
+    let (rm_n, rm_cv, rm_period, rm_comma, rm_hira) = rhythm_metrics(&text);
+    println!("--- metrik ritme (yourbright: 1.105 manusia vs 1.105 Claude) ---");
+    println!("kalimat (untuk CV): {}", rm_n);
+    println!("sent_len_cv: {:.2} (manusia 0,81 / AI 0,55; bagus >= 0,70)", rm_cv);
+    println!("period_per_1k: {:.1} (manusia 12,0 / AI 19,5; bagus <= 14)", rm_period);
+    println!("comma_per_sent: {:.2} (manusia 0,0 / AI 1,0; bagus = campuran, termasuk kalimat tanpa koma)", rm_comma);
+    println!("hiragana_ratio: {:.2} (manusia 0,30 / AI 0,48; bagus <= 0,42)", rm_hira);
     println!();
     println!("{}", findings_header(&level));
     if findings.is_empty() {

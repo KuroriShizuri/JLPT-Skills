@@ -5,7 +5,7 @@ description: "Cek dan sesuaikan teks bahasa Jepang ke level JLPT target (N5–N1
 
 # JLPT — Cek Level dan Sesuaikan Teks Jepang (N5–N1)
 
-**Versi 2.0.0, 28 November 2026.** Skill ini dibuat untuk pembelajar bahasa
+**Versi 2.0.1, 29 November 2026.** Skill ini dibuat untuk pembelajar bahasa
 Jepang yang mengerjakan tugas terjemahan, esai, dan latihan — dari N5 sampai
 N1. Masalah yang diselesaikan sama seperti `humanizer-jepang`: teks yang
 dihasilkan AI (atau ditulis tanpa sadar) memakai tata bahasa dan kosakata di
@@ -288,13 +288,12 @@ di tabel per-sumber.** Minna no Nihongo, Shin Kanzen Master, hanabira, dan
 jpnotes tidak selalu sepakat. Putusan bundle (tabel per-sumber di
 `references/level-per-source.md`): 〜ざるを得ない dan 〜かねる adalah N2
 (Bunpro); 〜かねない N2; 〜をめぐって N2; 〜や否や N1; 〜ずにはいられない
-N3; 〜てたまらない N2; 〜てしかたがない N3; 〜べし N1; 〜なければならない
+N3; 〜てたまらない N2; 〜てしかたがない N2; 〜べし N1; 〜なければならない
 N5; 〜ものだ N3; 〜べきだ N3 (terverifikasi); 〜てはいけない N5 (dihapus
 dari daftar flag); 〜なくてもいい N4 (putusan: ikut Bunpro). Bentuk
 ん-negation (させん) dan ねえ-contraction (さねえ) adalah "lisan/slang,
-di luar JLPT"; bentuk ぬ klasik (させぬ) dicatat N2 tetapi belum
-terverifikasi (tidak ada satu pun kolom sumber yang mendukungnya di
-tabel per-sumber). よくも bukan pola — itu kosakata, tidak dideteksi.
+di luar JLPT"; bentuk ぬ klasik (させぬ) dicatat N2 (Bunpro N2 melalui point ぬ,
+terverifikasi 29 Nov 2026). よくも bukan pola — itu kosakata, tidak dideteksi.
 Kalau sebuah pola berada di perbatasan, sebutkan itu saat melapor —
 jangan berpura-pura batasnya pasti.
 
@@ -594,6 +593,18 @@ mereka sebagai data.
 
 ## Riwayat versi
 
+- **2.0.1 (29 November 2026): cek Bunpro + perbaikan detektor.** Semua 24
+  pola yang kolom Bunpro-nya "?" dicek satu persatu (16 nilai terisi, 8 tetap
+  "?" — lihat `docs/bunpro-checks-v201.md`); 16 pola N2 via "level tersulit"
+  dicek Bunpro (わけだ dan とは限らない pindah ke N3); 3 putusan diperbaiki
+  atas bukti Bunpro terverifikasi (てしかたがない/てしょうがない N3→N2,
+  なければならない N5→N4, おかげで N4→N3); guard ばかり diperluas
+  (てばかりいる/います/いた/いました/いて/いない/いれば/てばかりで ikut ditandai); guard たら diperluas (でたらめ
+  tidak lagi ditandai palsu); entri batang てしかたが/てしょうが ditambahkan
+  (bentuk sopan てしかたがありません/てしょうがありません kini ditandai).
+  **Perbaikan fix2 (Opus T1):** なければならない kembali N4 → N5 (Minna I
+  Bab 17 + mayoritas N5 6 vs 2) — entri N4 dihapus, baris padanan di
+  `level-n5.md` dihapus, pengecualian bundle-vs-hardest 27 → 29 (bersama T4).
 - **2.0.0 (28 November 2026): semua data dibundel + level final.**
   Indeks kosakata gabungan 14.995 kata unik, indeks tata bahasa
   gabungan 993 pola dengan kolom `level_bundle`, data Minna penuh,

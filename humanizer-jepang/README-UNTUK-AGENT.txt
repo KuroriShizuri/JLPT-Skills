@@ -1,4 +1,4 @@
-README UNTUK AGENT — Skill humanizer-jepang v2.0.0
+README UNTUK AGENT — Skill humanizer-jepang v2.0.1
 =================================================
 
 Skill ini dibuat untuk pembelajar bahasa Jepang level N4.

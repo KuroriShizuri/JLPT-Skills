@@ -1,4 +1,4 @@
-=== metrik.py (jlpt v2.0) — target: N4 (kanji ~245, kosakata ~1.500) ===
+=== metrik.py (jlpt v2.0.1) — target: N4 (kanji ~245, kosakata ~1.500) ===
 karakter total: 126
 kalimat: 6
 panjang kalimat rata-rata: 19.8 karakter
@@ -9,6 +9,13 @@ rasio kanji: 19.7% (kanji 23 / kana+kanji 117)
 私は: 0 (0.00 per 1000 karakter)
 penghubung formal: 0 (0.00 per paragraf)
 partikel akhir kalimat (ね/よ/かな/さ/な): 2 {'ね': 2, 'よ': 0, 'かな': 0, 'さ': 0, 'な': 0}
+
+--- metrik ritme (yourbright: 1.105 manusia vs 1.105 Claude) ---
+kalimat (untuk CV): 6
+sent_len_cv: 0.39 (manusia 0,81 / AI 0,55; bagus >= 0,70)
+period_per_1k: 48.0 (manusia 12,0 / AI 19,5; bagus <= 14)
+comma_per_sent: 0.33 (manusia 0,0 / AI 1,0; bagus = campuran, termasuk kalimat tanpa koma)
+hiragana_ratio: 0.75 (manusia 0,30 / AI 0,48; bagus <= 0,42)
 
 --- pola N3+ terdeteksi (target: 0) ---
   (tidak ada)

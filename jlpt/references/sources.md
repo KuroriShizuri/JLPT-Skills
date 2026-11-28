@@ -286,3 +286,26 @@ dihapus segera.
   Muse sudah punya pencarian web bawaan. Tidak dipasang.
 - **Sci-Hub:** dinonaktifkan secara default di paper-search-mcp.
   Jangan diaktifkan.
+## 8. v2.0.1 — data yang kini dibundel (29 November 2026)
+
+### Atesoe's Compiled Resources — daftar sumber + data onomatope
+- Repo: https://github.com/atesoe/atesoe.github.io
+- Isi: daftar kurasi 51 sumber belajar bahasa Jepang dalam 12 kategori
+  (alat esensial, kana, hiragana, katakana, kanji, kosakata, tata bahasa,
+  listening, reading, onomatope, alat lain, kursus bahasa Inggris).
+  Daftarnya dibundel sebagai dokumen referensi saja di
+  `docs/docs-resource-list-atesoe.md` — situs, aplikasi, dan deck yang
+  terdaftar TIDAK dibundel dan TIDAK dipakai sebagai langkah.
+- Tidak ada file lisensi di repo sumber; dipakai dengan atribusi,
+  non-komersial.
+- Yang dibundel sebagai data: **onomatope Jepang (3.049 entri)** — tabel
+  mentah dari proyek Pomax nihongoresources, disalin verbatim ke
+  `jlpt/data/giongo-onomatopoeia.txt` (TSV: hiragana, katakana,
+  translation, applies to, more specifically). Kategori baru di bundle —
+  sebelumnya tidak ada data onomatope.
+  https://github.com/Pomax/nihongoresources.com/blob/master/giongo.txt
+- Yang TIDAK diambil dari daftar ini: 6 deck Anki (biner, dari AnkiWeb),
+  2 deck dari Mega (host terenkripsi, biner), 7 video (bukan data),
+  34 layanan web / paywall / halaman interaktif (bukan data yang bisa
+  diunduh), 1 PDF buku tata bahasa Tae Kim (dokumen biner, di luar
+  cakupan detektor).

@@ -61,24 +61,24 @@ Vektor uji (file sumbernya ada di repo induk / lingkungan pengujian):
 |---|---|---|
 | `tests/golden/uji-ai-n4.txt` | teks AI, level N4 | 4 |
 | `tests/golden/uji-n4-n4.txt` | teks N4, level N4 | 0 |
-| `tests/golden/kamishibai-n4.txt` | naskah kamishibai, N4 | 16 |
-| `tests/golden/kamishibai-n5.txt` | naskah kamishibai, N5 | 58 |
-| `tests/golden/kamishibai-n3.txt` | naskah kamishibai, N3 | 1 (〜てたまらない, putusan N2) |
+| `tests/golden/kamishibai-n4.txt` | naskah kamishibai, N4 | 19 |
+| `tests/golden/kamishibai-n5.txt` | naskah kamishibai, N5 | 53 |
+| `tests/golden/kamishibai-n3.txt` | naskah kamishibai, N3 | 4 (〜てたまらない ×1 + 〜させん ×1 + 〜さねえ ×2) |
 | `tests/golden/uji-n1-n2.txt` | teks N1 sintetis, N2 | 3 (〜なり asli ×2 + 〜べし ×1) |
 | `tests/golden/uji-n1-n1.txt` | teks N1 sintetis, N1 | 0 (〜べし = N1, diizinkan di target N1) |
 
-Golden file dibuat dari `metrik.py` v2.0 (Python) pada 28 November 2026.
+Golden file dibuat dari `metrik.py` v2.0.1 (Python) pada 29 November 2026;
+diregenerasi di fix1 (29 November 2026) setelah 7 putusan level berubah.
 Kalau `metrik.py` berubah (misalnya putusan bundle baru mengubah
 penempatan pola), regenerate golden file dari Python dulu, baru jalankan
 harness ini — jangan pernah mengubah golden file supaya cocok dengan Rust.
 
 Isi hit kamishibai (naskah dialog N4, diverifikasi dari run vektor):
-N3 = 1, yaitu 〜てたまらない (putusan N2) 1×. N1 = 3, semuanya hit
+N5 = 53, N4 = 19, N3 = 4 (〜てたまらない ×1 + slang させん ×1 +
+さねえ ×2; 〜に決まっている tidak lagi terhitung di N3 sejak v2.0.1
+fix1 karena putusannya N3), N2 = 3, N1 = 3. Hit di N2 dan N1 semuanya
 slang/lisan yang sengaja dipertahankan di dialog, bukan temuan level:
-させん 1× + ねえ 2× (label "lisan/slang, di luar JLPT"). N5 = 58
-setelah guard なら (X6) — sebelumnya 59, yang berkurang adalah
-"こんなことにはならなかった" (false positive, huruf sesudah なら
-adalah な).
+させん 1× + ねえ 2× (label "lisan/slang, di luar JLPT").
 
 ## Catatan batas level
 

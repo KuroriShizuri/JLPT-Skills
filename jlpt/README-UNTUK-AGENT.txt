@@ -1,4 +1,4 @@
-README UNTUK AGENT — Skill jlpt v2.0.0 (N5–N1)
+README UNTUK AGENT — Skill jlpt v2.0.1 (N5–N1)
 =================================================
 
 Skill ini dibuat untuk pembelajar bahasa Jepang level N4. Fungsinya: memeriksa dan menyesuaikan teks bahasa Jepang

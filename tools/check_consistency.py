@@ -87,6 +87,11 @@ def parse_py_lists(path):
 def parse_rs_lists(path):
     """Kembalikan {nama_list: {pola: label}} dari berkas Rust (via regex)."""
     text = path.read_text(encoding="utf-8")
+    # Abaikan komentar baris (// ...) supaya entri yang dikomentari
+    # tidak terhitung sebagai entri aktif (celah checker, temuan F4
+    # v2.0.1 fix1: niattate yang dikomentari lolos sebagai "ada").
+    # Aman di berkas ini: tidak ada literal string yang memuat //.
+    text = re.sub(r"//.*", "", text)
     out = {}
     for name in LIST_NAMES_RS:
         m = re.search(r"const " + name + r": &\[[^\]]*\] = &\[(.*?)\n\];",
@@ -224,6 +229,8 @@ DERIVED = {
     "かねる": ["かねません"],
     "ずにはいられない": ["ずにはいられません"],
     "てたまらない": ["てたまり"],
+    "てしかたがない": ["てしかたが"],
+    "てしょうがない": ["てしょうが"],
     "ものだ": ["ものです", "もんだ"],
     "べきだ": ["べき"],
 }

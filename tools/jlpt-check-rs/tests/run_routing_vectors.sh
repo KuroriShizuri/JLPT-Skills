@@ -2,10 +2,12 @@
 # run_routing_vectors.sh — uji routing V1 (ronde 3) di Python DAN Rust.
 #
 # Tiga pola yang dulu tidak pernah ter-flag di N5/N4/N3 karena bug routing
-# (collect_findings cabang per-level): くせに (N2), にもかかわらず (N2),
-# ものか (N2). Hasil yang diharapkan dihitung dari LEVEL HASIL V2:
-#   N5 -> 1, N4 -> 1, N3 -> 1, N2 -> 0, N1 -> 0
-# (ketiganya N2: ditandai di target di bawah N2, tidak di N2/N1).
+# (collect_findings cabang per-level): くせに (N3 sejak v2.0.1 fix1),
+# にもかかわらず (N2), ものか (N2). Hasil yang diharapkan dihitung
+# dari LEVEL HASIL:
+#   くせに (N3) -> N5: 1, N4: 1, N3: 0, N2: 0, N1: 0
+#   にもかかわらず, ものか (N2) -> N5: 1, N4: 1, N3: 1, N2: 0, N1: 0
+# (ditandai di target di bawah levelnya, tidak di levelnya sendiri / di atas).
 # Kalimat uji dipilih supaya HANYA pola itu yang ter-flag (tidak ada pola
 # lain di dalam kalimat).
 #
@@ -41,8 +43,9 @@ total_rs() {
 
 for f in kuseni nimokakawarazu monoka; do
   for L in N5 N4 N3 N2 N1; do
-    case "$L" in
-      N5|N4|N3) exp=1 ;;
+    case "$f/$L" in
+      kuseni/N5|kuseni/N4) exp=1 ;;
+      nimokakawarazu/N5|nimokakawarazu/N4|nimokakawarazu/N3|monoka/N5|monoka/N4|monoka/N3) exp=1 ;;
       *) exp=0 ;;
     esac
     py=$(total_py "$L" "$VDIR/$f.txt")

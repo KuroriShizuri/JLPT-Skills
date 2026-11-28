@@ -1,6 +1,6 @@
 # MCP Server — JLPT-Skills
 
-Server MCP stdio untuk paket JLPT-Skills (v2.0.0). Python stdlib saja —
+Server MCP stdio untuk paket JLPT-Skills (v2.0.1). Python stdlib saja —
 tanpa jaringan, tanpa AI, tanpa API key, tanpa SDK MCP. Protokol
 JSON-RPC 2.0 ditulis tangan (newline-delimited JSON di stdin/stdout).
 

@@ -1,4 +1,4 @@
-=== metrik.py (jlpt v2.0) — target: N4 (kanji ~245, kosakata ~1.500) ===
+=== metrik.py (jlpt v2.0.1) — target: N4 (kanji ~245, kosakata ~1.500) ===
 karakter total: 23847
 kalimat: 638
 panjang kalimat rata-rata: 28.8 karakter
@@ -10,18 +10,27 @@ rasio kanji: 17.4% (kanji 1149 / kana+kanji 6618)
 penghubung formal: 4 (0.01 per paragraf)
 partikel akhir kalimat (ね/よ/かな/さ/な): 49 {'ね': 16, 'よ': 17, 'かな': 1, 'さ': 6, 'な': 9}
 
+--- metrik ritme (yourbright: 1.105 manusia vs 1.105 Claude) ---
+kalimat (untuk CV): 269
+sent_len_cv: 0.96 (manusia 0,81 / AI 0,55; bagus >= 0,70)
+period_per_1k: 19.2 (manusia 12,0 / AI 19,5; bagus <= 14)
+comma_per_sent: 0.56 (manusia 0,0 / AI 1,0; bagus = campuran, termasuk kalimat tanpa koma)
+hiragana_ratio: 0.59 (manusia 0,30 / AI 0,48; bagus <= 0,42)
+
 --- pola N3+ terdeteksi (target: 0) ---
   1x N3: 〜ものだ -> 〜のだ / kalimat biasa
+  1x N3: 〜おかげで -> 〜から
+  1x N3: 〜ばかりだ -> 〜ている
   3x N3: 〜こそ -> (hapus, atau 〜が)
   1x N2: 〜てたまらない -> とても + predikat aslinya (暑くてたまらない -> とても暑い; 会いたくてたまらない -> とても会いたい)
   2x N3: 〜べきだ -> 〜ほうがいい / 〜なければならない
-  1x N2: 〜に決まっている -> 〜はずだ / きっと〜
+  1x N3: 〜に決まっている -> 〜はずだ / きっと〜
   1x lisan/slang, di luar JLPT: 〜させん (ん-negation, mis. 逃がさん) -> 〜させない
   1x N3: 〜ずに -> 〜ません
   2x lisan/slang, di luar JLPT: 〜さねえ (ねえ-contraction, mis. 逃がさねえ) -> 〜さない
   4x N3: 〜ようとする -> 〜てみる / 〜する
   1x N3: 〜さえ〜ば -> 〜も〜ば
-total temuan di atas N4: 17
+total temuan di atas N4: 19
 
 Catatan: semua angka di atas adalah diagnostik tanpa ambang lolos/gagal.
 Keputusan akhir ada di tangan pembaca (lihat SKILL.md Langkah 5-6).

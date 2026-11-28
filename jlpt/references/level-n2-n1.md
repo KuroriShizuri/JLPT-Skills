@@ -18,6 +18,7 @@ atau di bawahnya. Daftar ini juga dipakai `scripts/metrik.py --level N3`.
 | 〜かねる | tidak bisa ... / sulit ... | 〜できない / 〜にくい |
 | 〜かねない | bisa saja ... (buruk) | 〜かもしれない |
 | 〜てたまらない | tidak tertahankan ... | とても + predikat aslinya (暑くてたまらない → とても暑い) |
+| 〜てしかたがない / 〜てしょうがない | tidak tertahankan ... | とても + predikat aslinya |
 | 〜てこそ | baru ... / justru dengan ... | 〜てはじめて |
 | 〜させぬ | ... (bentuk ぬ klasik) | 〜させない |
 | 〜に応じて | sesuai dengan ... | 〜によって / 〜に合わせて |
@@ -25,31 +26,24 @@ atau di bawahnya. Daftar ini juga dipakai `scripts/metrik.py --level N3`.
 | 〜を問わず | tanpa memandang ... | 〜でも / 〜に関係なく → 〜でも |
 | 〜にもかかわらず | meskipun ... | 〜のに / 〜けど |
 | 〜ものの | meskipun ... (tetapi ...) | 〜けど / 〜のに |
-| 〜くせに | padahal ... (kesal) | 〜のに / 〜くせに → 〜のに |
 | 〜ものか | mana mungkin ... | (hapus, tulis ulang) |
 | 〜わけがない | tidak mungkin ... | 〜はずがない → 〜はずがない / 〜と思う |
 | 〜はずがない | tidak mungkin ... | 〜と思う / 〜はずだ (negatif) |
-| 〜うちに | selagi ... / sebelum ... | 〜あいだに / 〜前に |
 | 〜かと思うと | begitu ... langsung ... | 〜と、すぐに〜 |
-| 〜っぱなし | dibiarkan ... | 〜まま / 〜たまま |
-| 〜っぽい | agak ... / seperti ... | 〜ようだ (N4, Minna bab 47) / 〜そうだ |
 | 〜つつある | sedang ... (perubahan) | 〜ている |
-| 〜とは限らない | belum tentu ... | 〜とは言えない / 〜かもしれない |
 | 〜ないわけにはいかない | tidak bisa tidak ... | 〜なければならない |
 | 〜にわたって | selama ... / di seluruh ... | 〜のあいだ |
-| 〜に決まっている | pasti ... | 〜はずだ / きっと〜 |
 | 〜ものではない | bukan ... (penekanan negatif) | 〜ないほうがいい |
 | 〜ものなら | kalau bisa ... | 〜たら / 〜れば |
 | 〜一方だ | makin ... saja | どんどん〜 |
 | 〜次第 | begitu ... langsung ... | 〜したら、すぐに〜 |
-| 〜気味 | agak ... | ちょっと〜 / 少し〜 |
-| 〜わけだ | jadi ... / artinya ... | 〜のだ |
 | 〜ねばならない | harus ... (formal) | 〜なければならない |
 | 〜に先立って | sebelum ... | 〜前に |
 | 〜にあたって | pada saat ... | 〜ときに |
 
 **Catatan klasifikasi (putusan final):** 〜をめぐって, 〜ざるを得ない,
-〜かねる, 〜かねない, 〜てたまらない, 〜てこそ, 〜させぬ adalah N2 (aturan bundle:
+〜かねる, 〜かねない, 〜てたまらない, 〜てしかたがない, 〜てしょうがない,
+〜てこそ, 〜させぬ adalah N2 (aturan bundle:
 ikut Bunpro; tabel per-sumber di `references/level-per-source.md`).
 〜や否や adalah N1 — sudah dipindah ke tabel N1 di bawah. 〜ずにはいられない
 adalah N3, bukan N1 — sudah dihapus dari tabel N1 di bawah. Level jpnotes

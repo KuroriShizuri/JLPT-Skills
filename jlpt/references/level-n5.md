@@ -24,6 +24,10 @@ bawah ini adalah yang BOLEH dipakai; semua yang di
 - **Ajakan dan saran:** 〜ましょう, 〜ませんか, 〜てください.
 - **Penanda jumlah dan hitungan:** kata bilangan + counter dasar
   (〜つ, 〜人, 〜枚, 〜本, 〜時, 〜分, 〜円).
+- **Pencacahan:** 〜たり〜たり (kadang ... kadang ...; Minna I Bab 19 —
+  pindah dari N4 ke N5 di v2.0.1 fix1).
+- **Bentuk harus:** 〜なければならない (harus; Minna I Bab 17 —
+  kembali dari N4 ke N5 di v2.0.1 fix2).
 - **Kalimat:** です/ます, 〜と思います (pendapat sederhana), 〜でしょう
   (dugaan sopan — sebagian daftar menaruhnya di N4; diizinkan di N5
   untuk dugaan cuaca/waktu).
@@ -49,7 +53,6 @@ kanan) atau kalimatnya ditulis ulang.
 | 〜ば | 〜たら → 〜とき / 〜てから |
 | 〜ても | 〜けど / 〜が |
 | 〜なら | 〜とき / 〜は |
-| 〜たり〜たり | 〜や〜 (daftar) / dua kalimat terpisah |
 | 〜かどうか | 〜か (tanya tak langsung sederhana) / tulis ulang |
 | 〜という | 〜と (kutipan sederhana) / dihapus |
 | 〜んだ / 〜のです | 〜です (penjelasan dihapus, kalimat biasa) |

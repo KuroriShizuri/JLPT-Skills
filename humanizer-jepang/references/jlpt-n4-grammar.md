@@ -40,7 +40,6 @@ Format: pola | bentuk | arti (Indonesia) | contoh.
 
 ## Kewajiban dan larangan
 
-- 〜なければならない: 宿題をしなければならない。(harus)
 - 〜なくてはいけない: 行かなくてはいけません。(harus)
 - 〜なくてもいい: 行かなくてもいいです。(tidak harus — N4, Bunpro 171)
 - 〜なくちゃ: もう行かなくちゃ。(harus — santai)
@@ -49,7 +48,9 @@ Format: pola | bentuk | arti (Indonesia) | contoh.
 - 〜たらよかった / 〜ばよかった: もっと早く来ればよかった。
 
 Catatan: 〜てはいけない (dilarang) TIDAK ada di daftar ini — pola itu
-N5 (Bunpro 67; jpnotes lesson 05), bukan N4.
+N5 (Bunpro 67; jpnotes lesson 05), bukan N4. Begitu juga
+〜なければならない (harus): pola itu N5 (Minna I Bab 17; jpnotes lesson
+06), bukan N4 (perubahan v2.0.1 fix2 — sebelumnya N4, dibatalkan Opus T1).
 
 ## Dugaan dan pendapat
 
@@ -83,7 +84,6 @@ N5 (Bunpro 67; jpnotes lesson 05), bukan N4.
 - 〜けど / 〜が: 安いけど、買いません。(tapi)
 - 〜し: 安いし、おいしいし、いい店です。(dan juga — alasan jamak)
 - 〜ながら: 音楽を聞きながら、勉強します。(sambil)
-- 〜たり〜たり: 休みの日は、本を読んだり、映画を見たりします。(kadang ... kadang ...)
 - 〜か〜か: 行くか行かないか、まだ分かりません。(apakah ... atau ...)
 
 ## Waktu dan urutan
@@ -115,7 +115,6 @@ N5 (Bunpro 67; jpnotes lesson 05), bukan N4.
 
 ## Lain-lain
 
-- 〜おかげで: 先生のおかげで、試験に合格しました。(berkat)
 - 〜てくれてありがとう: 手伝ってくれてありがとう。(terima kasih sudah ...)
 - 〜ことになる / 〜ことにする: lihat di atas.
 - 〜てある / 〜ている: lihat di atas.
@@ -142,3 +141,6 @@ gabungan menaruhnya N3 (bukan N4) — JANGAN dipakai di N4:
 〜みたい (indeks "～みたいだ": hanabira N3/N4; jpnotes N5; level
 tersulit N3 dipakai). Pakai 〜ないで sebagai ganti 〜ずに
 (辞書を使わないで、読んでください).
+
+〜たり〜たり pindah ke N5 di v2.0.1 fix1 (Minna I Bab 19 + 3 label N5) —
+bukan lagi pola N4; lihat `references/level-n5.md`.

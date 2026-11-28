@@ -1,4 +1,4 @@
-# Data — Tata Letak & Indeks Gabungan (v2.0.0)
+# Data — Tata Letak & Indeks Gabungan (v2.0.1)
 
 Semua berkas di folder ini adalah **data** (bukan langkah kerja). Berkas
 sumber disalin verbatim dari staging — isinya tidak diedit. Yang dibangun
@@ -13,6 +13,7 @@ Asal-usul + lisensi tiap sumber: `jlpt/references/sources.md` dan
 jlpt/data/
 ├── vocab-n5-min.csv / vocab-n4-min.csv   # (lama, dipertahankan) elzup N5/N4 ringkas
 ├── vocab-combined-index.csv              # indeks gabungan (dibangun bundle, lihat §2)
+├── giongo-onomatopoeia.txt             # 3.049 entri onomatope (baru di v2.0.1, Pomax nihongoresources, verbatim)
 ├── vocab/                                # kosakata per sumber, verbatim
 │   ├── bluskyo-vocab-all.csv / .json     # 8.505 kata N1–N5 (CSV) / 8.138 entri (JSON)
 │   ├── bluskyo-vocab-n1..n5-cleaned.csv  # per level: 3.475 / 1.846 / 1.835 / 649 / 700

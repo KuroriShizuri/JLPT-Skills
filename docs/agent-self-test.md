@@ -1,4 +1,4 @@
-# Agent Self-Test — JLPT-Skills v2.0.0 (putaran pertama)
+# Agent Self-Test — JLPT-Skills v2.0.1 (putaran pertama)
 
 Tanggal: 28 November 2026. Dilakukan oleh subagent penulis skill ini
 dengan simulasi **fresh-eyes**: hanya mengikuti instruksi `SKILL.md`

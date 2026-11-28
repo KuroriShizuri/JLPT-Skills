@@ -16,12 +16,11 @@ Pola-pola berikut adalah inti N3. Daftar ini juga dipakai
 |---|---|---|
 | 〜ものだ (kebenaran umum) | ... itu sudah sewajarnya | 〜のだ / kalimat biasa |
 | 〜に違いない | pasti ... | 〜はずだ / 〜と思う |
-| 〜てしょうがない | tidak tertahankan ... | とても + predikat aslinya |
 | 〜ずにはいられない | tidak bisa tidak ... | 〜てしまう / tulis ulang |
 | 〜ずに | tanpa ... | 〜ないで / 〜ません |
 | 〜おそれがある | ada kemungkinan ... | 〜かもしれない |
 | 〜がち | cenderung ... | 〜ことが多い |
-| 〜ばかりだ | terus ... (makin ...) — detektor hanya menandai Verb-て + ばかりだ (言ってばかりだ) | 〜ている |
+| 〜ばかりだ | terus ... (makin ...) — detektor menandai てばかり dalam bentuk apa pun (てばかりだ/てばかりいる/います/いた/いました/いて/いない/いれば/てばかりで); bentuk kamus + ばかりだ tidak terdeteksi | 〜ている |
 | 〜にすぎない | hanya ... | 〜だけだ |
 | 〜ついでに | sekalian ... | 〜ときに、〜も |
 | 〜たらいいのに / 〜ばいいのに | seandainya ... | 〜たらよかった / 〜ばよかった |
@@ -41,6 +40,15 @@ Pola-pola berikut adalah inti N3. Daftar ini juga dipakai
 | 〜ことだ (nasihat) | harus ... | 〜ほうがいい / 〜なければならない |
 | 〜ことか | betapa ... | (hapus, tulis ulang) |
 | 〜ぬきで | tanpa ... | 〜なしで |
+| 〜わけだ | jadi ... / artinya ... | 〜のだ |
+| 〜とは限らない | belum tentu ... | 〜とは言えない / 〜かもしれない |
+| 〜おかげで | berkat ... | 〜から |
+| 〜くせに | padahal ... (kesal) | 〜のに |
+| 〜うちに | selagi ... / sebelum ... | 〜あいだに / 〜前に |
+| 〜に決まっている | pasti ... | 〜はずだ / きっと〜 |
+| 〜気味 | agak ... | ちょっと〜 / 少し〜 |
+| 〜っぱなし | dibiarkan ... | 〜まま / 〜たまま |
+| 〜っぽい | agak ... / seperti ... | 〜ようだ (N4, Minna bab 47) / 〜そうだ |
 
 > Catatan turunan 〜こそ: 〜てこそ = N2 dan 〜こそすれ〜ない = N1 (lihat
 > `references/level-n2-n1.md`); こちらこそ adalah frasa sapaan — tidak
@@ -62,17 +70,21 @@ Pola-pola berikut adalah inti N3. Daftar ini juga dipakai
 
 Hanya pola N2 ke atas — lihat `references/level-n2-n1.md` (bagian N2).
 Yang paling sering muncul secara tidak sengaja: 〜にもかかわらず,
-〜ものの, 〜くせに, 〜わけがない, 〜はずがない, 〜を問わず, 〜に際して.
+〜ものの, 〜わけがない, 〜はずがない, 〜を問わず, 〜に際して.
 
 ## Catatan batas
 
 Putusan bundle (tabel per-sumber di
 `references/level-per-source.md`; aturan bundle: ikut Bunpro): 〜ざるを得ない,
-〜かねる, 〜かねない, 〜をめぐって, 〜てたまらない adalah N2; 〜や否や dan
+〜かねる, 〜かねない, 〜をめぐって, 〜てたまらない, 〜てしかたがない,
+〜てしょうがない adalah N2; 〜や否や dan
 〜べし adalah N1 — semuanya SUDAH dipindah dari tabel di atas ke
 `references/level-n2-n1.md` dan ditandai di target N3.
-〜ずにはいられない tetap N3 (Bunpro 315); 〜てしかたがない N3 (lihat
-tabel per-sumber).
+〜ずにはいられない tetap N3 (Bunpro 315). 〜てしかたがない / 〜てしょうがない
+pindah ke N2 di v2.0.1 (Bunpro N2, point てしょうがない; lihat tabel
+per-sumber). v2.0.1 fix1: 〜くせに, 〜うちに, 〜に決まっている, 〜気味,
+〜っぱなし, 〜っぽい pindah dari N2 ke N3 (riset kedua; lihat
+docs/bunpro-checks-v201.md) dan masuk tabel di atas.
 Level jpnotes adalah level PELAJARAN, bukan per pola — sumber pendukung,
 bukan penentu; kalau jpnotes dan Bunpro berbeda, Bunpro yang menang dan
 perbedaannya dicatat di tabel per-sumber.

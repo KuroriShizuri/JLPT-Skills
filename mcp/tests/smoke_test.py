@@ -51,7 +51,7 @@ def main():
     check("initialize", r and r.get("result", {}).get("serverInfo", {}).get("name") == "jlpt-skills-mcp",
           str((r or {}).get("result", {}).get("serverInfo")))
 
-    # 2. notifikasi (tanpa balasan) + tools/list (v2.0.0: 5 alat)
+    # 2. notifikasi (tanpa balasan) + tools/list (v2.0.1: 5 alat)
     send({"jsonrpc": "2.0", "method": "notifications/initialized"})
     send({"jsonrpc": "2.0", "id": 2, "method": "tools/list"})
     r = recv()

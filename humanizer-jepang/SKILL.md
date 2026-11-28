@@ -5,7 +5,7 @@ description: "Menyunting teks bahasa Jepang agar terbaca sebagai tulisan pembela
 
 # Humanizer Jepang
 
-**Versi 2.0.0, 28 November 2026.** Skill ini dibuat untuk pembelajar bahasa Jepang
+**Versi 2.0.1, 29 November 2026.** Skill ini dibuat untuk pembelajar bahasa Jepang
 level N4 (mahasiswa Bahasa dan Kebudayaan Jepang, semester 3) yang mengerjakan tugas
 terjemahan dan esai bersama timnya. Masalahnya spesifik: terjemahan AI terlalu
 sempurna — tata bahasa dan kosakata level N3–N1, kanji yang terlalu padat, kalimat
@@ -121,9 +121,10 @@ dicampur menjadi satu:
   seperti bahasa Jepang yang wajar, bukan terjemahan kata-per-kata atau
   susunan AI? Ini ditangani taksonomi naturalness di
   `references/ai-tells-jepang.md` bagian F (adopsi dari repo
-  geonwoo-japanese-humanizer): translationese, redundansi, 係り受け,
-  struktur-AI, post-editese, campur gaya — dengan ID `JA-*` dan
-  prioritas P1/P2/P3.
+  geonwoo-japanese-humanizer, diperluas v2.0.1 dengan tqkqt0/humanizer-jp,
+  gonta223/humanizer-ja, dan yourbright-jp/humanizer-jp — 44 ID):
+  translationese, redundansi, 係り受け, struktur-AI, post-editese,
+  campur gaya — dengan ID `JA-*` dan prioritas P1/P2/P3.
 - **Kalibrasi level (keunggulan unik skill ini).** Apakah tata bahasa,
   kosakata, dan kanjinya hanya N5+N4 — seolah ditulis pembelajar N4?
   Ini ditangani daftar level (Langkah 2–3) dan `scripts/metrik.py`
@@ -320,18 +321,33 @@ mengikuti prioritas taksonomi:
   (〜することができる → できる), JA-TL-04 (検討を行う → 検討する),
   JA-WR-08 (rantai の dipecah), JA-WR-09 (kalimat >100 karakter
   dipecah), JA-WR-21 (campur 敬体/常体 disatukan), JA-RB-19
-  (redundansi mekanis diringkas).
+  (redundansi mekanis diringkas), **JA-AI-30 (frasa chat dihapus),
+  JA-TL-33 (中黒 pada senyawa katakana dilepas), JA-CV (ritme seragam
+  dipecah — lihat butir 8 di bawah)**.
 - **P2 — perbaiki dengan konteks** (bobot 3): baca kalimat sekitarnya
   dulu sebelum mengubah. Contoh: JA-TL-01 (pronomina — hapus hanya
   kalau subjeknya tetap jelas), JA-TL-03 (pasif — jadikan aktif hanya
   kalau subjek jelas dan tanggung jawab tidak berubah), JA-AI-11
   (konektor formulaik — sisakan yang memang menyatakan hubungan di
   sumber), JA-AI-14 (penutup template — tutup dengan isi sumber),
-  JA-MT-18/22, JA-SP-23.
+  JA-MT-18/22, JA-SP-23, **JA-TL-24 (sumber samar — minta sumbernya),
+  JA-AI-25 (pelengkap signifikansi dibuang), JA-TL-26 (kopula dihindari
+  — pakai だ/である), JA-AI-27 (paralelisme negatif divariasikan),
+  JA-AI-31 (alasan batas pengetahuan — cari sumbernya), JA-AI-32
+  (nada menjilat dihapus), JA-AI-34 (ungkapan pseudo-mendalam diganti
+  konkret), JA-AI-35 (pembuka template — mulai dari isi), JA-AI-38
+  (pembuka percakapan dihapus), JA-AI-39 (taigen-dome 3+ beruntun
+  dipecah), JA-AI-40 (pembuka menggurui dihapus), JA-AI-43 (emoji
+  dihapus), JA-WR-44 (tanda baca disamakan — hanya bila ada tell
+  lain)**.
 - **P3 — audit, flag ke manusia** (bobot 1): JANGAN langsung diubah.
   Contoh: JA-TL-02, JA-TL-06, JA-AI-12, JA-AI-15, JA-MT-16/17,
-  JA-LLM-20. Tulis sebagai flag audit ("perlu dicek manusia: ...")
-  dengan ID dan alasannya; ubah hanya kalau user menyetujuinya.
+  JA-LLM-20, **JA-WR-28 (parafrase berlebih), JA-AI-29 (rentang tanpa
+  makna), JA-AI-36 (pernyataan ulang setelah heading), JA-AI-37
+  (tumpukan punchline/aforisme), JA-TL-41 (hedge bertumpuk),
+  JA-AI-42 (diff-talk — prioritas terendah)**. Tulis sebagai flag audit
+  ("perlu dicek manusia: ...") dengan ID dan alasannya; ubah hanya
+  kalau user menyetujuinya.
 
 `scripts/metrik.py` menghitung `rewrite_priority_score` =
 min(100, 8 × jumlah bobot temuan naturalness): 0 = `none`, 1–34 =
@@ -370,6 +386,30 @@ Yang paling sering muncul dan wajib diperiksa:
    (lebih alami: 〜ということです / 〜と思います); "dalam rangka..." →
    〜のために. Periksa setiap kalimat: apakah orang Jepang N4 akan
    mengatakannya seperti ini?
+8. **Ritme dulu, baru kata (yourbright).** Urutan perbaikan: (1) ritme
+   kalimat — pecah keseragaman panjang kalimat (CV < 0,70 pada ≥ 10
+   kalimat = temuan [P1 JA-CV]; campur kalimat panjang dan pendek, jangan
+   semua 15–25 karakter); (2) tanda baca; (3) tell-word; (4) struktur.
+   Memperbaiki kata tanpa memperbaiki ritme tidak mengubah kesan AI —
+   ritme adalah sidik jari terkuat (CV manusia 0,81 vs AI 0,55).
+
+**Prinsip pack.** Satu tell saja bukan bukti — sekumpulan tell adalah
+pengakuan. Jangan menulis ulang satu kalimat hanya karena satu ID muncul;
+nilai paketnya. Sebaliknya, jangan mengabaikan lima tell kecil di satu
+paragraf karena masing-masing "tidak apa-apa".
+
+**Tanda manusia yang DIPERTAHANKAN saat rewrite.** Jangan rapikan hal-hal
+ini (katalog lengkap di `references/ai-tells-jepang.md` §E1): detail
+konkret yang ganjil, perasaan yang tidak terselesaikan, digresi nyata,
+koreksi diri, campuran 敬体/常体 yang disengaja, variasi panjang kalimat,
+1–2 taigen-dome per paragraf, 「…」. Menghapusnya membuat teks LEBIH
+mirip AI, bukan kurang.
+
+**Aturan voice (gonta223).** Setiap tulisan sebaiknya punya: 1 pengalaman
+konkret, 1 opini yang jelas, 1 jeda ritme (kalimat pendek yang memecah
+aliran), dan 1 pengakuan ketidaklengkapan (apa yang belum diketahui).
+Empat hal ini adalah "suara" — tanpanya, teks yang benar pun terasa
+tanpa penulis.
 
 ### Langkah 5 — Baca ulang sebagai pembelajar N4
 
@@ -468,6 +508,18 @@ diganti kalimat langsung dengan 〜と思います.
 - Jumlah penghubung formal (さらに, そのため, したがって, つまり, また)
   per paragraf.
 - Jumlah partikel akhir kalimat (ね, よ, かな, さ, な).
+- **Metrik ritme (v2.0.1, yourbright):** `sent_len_cv` (manusia 0,81 /
+  AI 0,55; bagus ≥ 0,70), `period_per_1k` (manusia 12,0 / AI 19,5;
+  bagus ≤ 14), `comma_per_sent` (manusia 0,0 / AI 1,0; bagus =
+  campuran, termasuk kalimat tanpa koma), `hiragana_ratio` (manusia
+  0,30 / AI 0,48; bagus ≤ 0,42). Keempatnya dilaporkan; hanya CV yang
+  jadi temuan — CV < 0,70 pada ≥ 10 kalimat → 1 temuan
+  `[P1 JA-CV]` (bobot 4, masuk skor). Tiga lainnya tidak pernah jadi
+  temuan: teks pembelajar N4 berkaliamat pendek dan dibatasi kanji
+  N5+N4, jadi period_per_1k dan hiragana_ratio-nya tinggi BY DESIGN.
+  Definisi lengkap + alasan ambang: `references/ai-tells-jepang.md`
+  bagian F5. Tell-word 地味/けれど hanya dilaporkan (flag-only),
+  tidak dihitung.
 
 Pakai:
 
@@ -543,6 +595,23 @@ sebagai sitasi, bukan langkah kerja. Ringkasnya:
 
 ## Riwayat versi
 
+- **2.0.1 (29 November 2026): cek Bunpro + perbaikan detektor (bagian level).**
+  Lima putusan level berubah (わけだ/とは限らない → N3; てしかたがない/
+  てしょうがない → N2; なければならない → N4; おかげで → N3), guard ばかり
+  dan たら diperluas, entri batang てしかたが/てしょうが ditambahkan.
+  **Perbaikan fix2 (Opus T1):** なければならない kembali N4 → N5 (Minna I
+  Bab 17 + mayoritas N5 6 vs 2) — entri N4 dihapus dari detektor jlpt +
+  Rust; `jlpt-n4-grammar.md` (−baris).
+  **Naturalness (bagian kedua v2.0.1):** taksonomi 23 → 44 ID (21 ID
+  baru JA-TL-24..JA-WR-44 dari tqkqt0/humanizer-jp, gonta223/humanizer-ja,
+  yourbright-jp/humanizer-jp — semua MIT; atribusi di
+  `references/sources.md` §3) + 6 perluasan ID lama + §E anti-tell dan
+  prinsip pack + 4 metrik ritme (CV jadi temuan [P1 JA-CV] pada ≥ 10
+  kalimat; 3 lainnya hanya dilaporkan) + deteksi tell-word. Skor dihitung
+  ulang jujur: rumus min(100, 8 × bobot) dan ambang tetap, tetapi skor
+  tidak sebanding antarversi (44 ID vs 23); angka tes baru dicatat di
+  `docs/agent-self-test.md` dan kedua README. Detail lengkap:
+  `references/ai-tells-jepang.md` bagian E–F.
 - **2.0.0 (28 November 2026): naturalness + level final.** Taksonomi
   naturalness geonwoo (23 ID, P1/P2/P3 + `rewrite_priority_score`) +
   metrik naturalness di `scripts/metrik.py`; routing P1/P2/P3 dan

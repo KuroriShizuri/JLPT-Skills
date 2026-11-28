@@ -68,7 +68,7 @@ Semua pengecekan dilakukan dengan alat dan data yang dibundel; lihat
   diduga N1 tetapi belum terverifikasi langsung (Bunpro memblokir
   crawler), jadi kolom Bunpro untuk 〜べし berisi `?`.
 
-## 3. Naturalness — adopsi geonwoo-japanese-humanizer (v2.0.0)
+## 3. Naturalness — adopsi geonwoo-japanese-humanizer (v2.0.0) + tiga repo humanizer (v2.0.1)
 
 ### geonwoo-jeong/japanese-humanizer
 - Repo: https://github.com/geonwoo-jeong/japanese-humanizer
@@ -98,6 +98,51 @@ Semua pengecekan dilakukan dengan alat dan data yang dibundel; lihat
   (distribusi mereka) — diambil ISINYA, bukan kemasannya. Tidak ada
   instalasi, tidak ada redirect (semua langkah tetap pakai alat/data
   bundel; tidak ada URL repo ini di `SKILL.md` — atribusi cukup di sini).
+
+### tqkqt0/humanizer-jp (v2.0.1 — 21 ID baru)
+- Repo: https://github.com/tqkqt0/humanizer-jp
+- Lisensi: MIT. Isi: 40 pola (bagian 1–33 selaras upstream + 34–40
+  khusus Jepang), adaptasi bahasa Jepang dari blader/humanizer v2.9.1
+  (MIT, Copyright (c) 2025 Siqi Chen), berdasarkan Wikipedia Signs of
+  AI writing (WikiProject AI Cleanup).
+- Yang diambil: daftar pola + kata peringatan (tanda AI) → 21 ID baru
+  (bersama gonta223 + yourbright) dan 6 perluasan ID lama di
+  `references/ai-tells-jepang.md` bagian F; prinsip pack + guardrail
+  false-positive → bagian E2; daftar kata tell-word → `scripts/metrik.py`.
+- Yang TIDAK diambil: kalibrasi voice dari sampel pengguna (sampel
+  menimpa aturan) — bundle ini tidak punya mekanisme sampel pengguna;
+  dicatat sebagai ide masa depan, tidak diimplementasikan.
+
+### gonta223/humanizer-ja (v2.0.1 — 21 ID baru)
+- Repo: https://github.com/gonta223/humanizer-ja
+- Lisensi: MIT, Copyright (c) 2026 SuguruKun_ai. Isi: 20 pola dalam
+  5 kategori + bagian "voice" (1 pengalaman, 1 opini, pecah ritme,
+  akui ketidaklengkapan).
+- Yang diambil: daftar pola → 21 ID baru (bersama tqkqt0 + yourbright)
+  dan perluasan JA-AI-12/JA-AI-14; aturan voice → panduan rewrite di
+  `SKILL.md` Langkah 4.
+- Yang TIDAK diambil: rumusan self-audit §20 — sudah tercakup workflow
+  verifikasi ulang skill ini; duplikasi dihindari.
+
+### yourbright-jp/humanizer-jp (v2.0.1 — 4 metrik ritme + tell-word)
+- Repo: https://github.com/yourbright-jp/humanizer-jp
+- Lisensi: MIT untuk kode. Isi: riset empiris — 1.105 artikel manusia
+  vs 1.105 artikel Claude, topik sama; pengukuran ulang falsifikasi
+  dari 7 sudut pandang: 32 terkonfirmasi / 11 melemah / 12
+  direklasifikasi sebagai artefak pengumpulan / 0 terbantah.
+- Yang diambil: 4 metrik ritme (sent_len_cv, period_per_1k,
+  comma_per_sent, hiragana_ratio) + benchmark manusia/AI-nya → 
+  `scripts/metrik.py` (bagian "metrik ritme"), Rust CLI, MCP `analyze`,
+  dan `references/ai-tells-jepang.md` bagian F5; regex tell-word →
+  pemetaan di bagian F5; anti-tell (tanda manusia yang dipertahankan) →
+  bagian E1; urutan prioritas (ritme dulu, lalu tanda baca, lalu
+  tell-word, lalu struktur) → `SKILL.md` Langkah 4 butir 8.
+- Yang TIDAK diambil: data korpus itu sendiri (ekspor D1 / teks artikel)
+  dan infra crawler / Cloudflare Worker — di luar cakupan (butuh akun +
+  jaringan; bundle ini offline saja).
+- Catatan: ketiga repo di atas adalah sumber POLA/TEMUAN saja; tidak ada
+  kode yang disalin kecuali rumus metrik (CV, densitas, rasio) dan regex
+  tell-word, yang ditulis ulang di `metrik.py` kami.
 
 ### Bukti akademik humanizer (dari evidence.md repo di atas)
 

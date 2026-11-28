@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-MCP server untuk JLPT-Skills (v2.0.0).
+MCP server untuk JLPT-Skills (v2.0.1).
 
 Server MCP stdio, Python stdlib saja — tanpa jaringan, tanpa AI, tanpa
 API key, tanpa SDK eksternal. Protokol JSON-RPC 2.0 ditulis tangan
@@ -55,7 +55,7 @@ def _load_humanizer_metrik():
 metrik_humanizer = _load_humanizer_metrik()
 
 SERVER_NAME = "jlpt-skills-mcp"
-SERVER_VERSION = "2.0.0"
+SERVER_VERSION = "2.0.1"
 
 # ---------------------------------------------------------------------------
 # Data kosakata (dimuat sekali saat start)
@@ -350,10 +350,11 @@ def tool_analyze(args):
         raise ValueError("argumen 'level' harus N5/N4/N3/N2/N1")
     r = metrik.analyze(text, level)
     text_flat = re.sub(r"\s+", "", text)
-    nat, score, action = metrik_humanizer.collect_naturalness(text, text_flat)
+    nat, score, action, flags = metrik_humanizer.collect_naturalness(text, text_flat)
     nat_findings = []
     for n, weight, note in nat:
-        m = re.match(r"\[(P[123]) (JA-[A-Z]+-\d+)\]", note)
+        # JA-CV (temuan metrik ritme) tidak bernomor — (?:-\d+)? opsional.
+        m = re.match(r"\[(P[123]) (JA-[A-Z]+(?:-\d+)?)\]", note)
         nat_findings.append({
             "count": n,
             "weight": weight,
@@ -374,6 +375,8 @@ def tool_analyze(args):
         "total_naturalness_findings": sum(f["count"] for f in nat_findings),
         "rewrite_priority_score": score,
         "score_action": action,
+        "metrics": metrik_humanizer.rhythm_metrics(text),
+        "tell_word_flags": flags,
         "statistics": {k: r[k] for k in stats_keys},
         "note": (
             "Pakai analyze dulu untuk sekali jalan; tool terpisah hanya "
@@ -381,7 +384,10 @@ def tool_analyze(args):
             "tanpa ambang lolos/gagal; keputusan akhir ada di tangan "
             "pembaca (SKILL.md Langkah 5-6). Temuan level memakai "
             "metrik.py jlpt (sadar level target); temuan naturalness "
-            "memakai metrik.py humanizer-jepang (taksonomi geonwoo)."
+            "memakai metrik.py humanizer-jepang (taksonomi 44 ID: "
+            "geonwoo + tqkqt0 + gonta223 + yourbright). Metrik ritme "
+            "hanya diagnostik; CV < 0,70 pada >= 10 kalimat masuk "
+            "sebagai satu temuan [P1 JA-CV]."
         ),
     }
 
@@ -391,10 +397,11 @@ TOOLS = {
         "description": (
             "SEMUA diagnostik dalam satu panggilan: temuan level (pola di "
             "atas target + level per pola), temuan naturalness (kategori "
-            "taksonomi geonwoo + prioritas P1/P2/P3 + rewrite_priority_score), "
-            "dan statistik (rasio kanji, panjang kalimat, 私は, partikel "
-            "akhir). Pakai ini dulu; tool terpisah hanya bila butuh detail "
-            "satu aspek."
+            "taksonomi 44 ID + prioritas P1/P2/P3 + rewrite_priority_score), "
+            "metrik ritme (sent_len_cv, period_per_1k, comma_per_sent, "
+            "hiragana_ratio) dan statistik (rasio kanji, panjang kalimat, "
+            "私は, partikel akhir). Pakai ini dulu; tool terpisah hanya "
+            "bila butuh detail satu aspek."
         ),
         "inputSchema": {
             "type": "object",

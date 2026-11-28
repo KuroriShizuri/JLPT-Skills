@@ -1,4 +1,4 @@
-# Pola & Metode — JLPT-Skills v2.0.0
+# Pola & Metode — JLPT-Skills v2.0.1
 
 Pola kerja yang diadopsi dari proyek lain (hanya polanya — tidak ada kode
 aplikasi yang disalin, tidak ada langkah yang membuka situs). Semua sumber
