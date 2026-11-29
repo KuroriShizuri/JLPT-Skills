@@ -88,3 +88,30 @@ Hasilnya: 2.156 kata Minna bab 1–50, deck ~55 MB. Kode MIT; deck
 CC BY-SA 4.0. Pola ini dipakai sebagai acuan kalau suatu hari paket
 ini perlu membangun data latihannya sendiri — dengan catatan lisensi
 di atas tetap berlaku.
+
+## Silabus bunpou per bab (baru di v2.0.3)
+
+Peta di atas menjawab kata → bab. Tabel silabus menjawab bab → pola:
+
+`jlpt/data/minna/minna-grammar-syllabus.csv` — 93 pola, Bab 18 + 26–50
+(1–7 pola per bab; Shokyū II Bab 26–50 + ことができる Bab 18), tiap pola dengan contoh kalimat + romaji
++ terjemahan Indonesia. Daftar pola per bab diverifikasi terhadap
+VNJPCLUB (edisi ke-2) dan arsip Translation & Grammatical Notes edisi
+ke-1; contoh kalimat disusun sendiri mengikuti pola kalimat buku.
+Sumber lengkap: `jlpt/references/sources.md` §2.
+
+**Alur scan offline (dipakai rekap 2026-11-29 §1.5, kini tanpa web):**
+
+1. Untuk tiap kata/kalimat, cari babnya lewat `minna_lesson` (MCP) atau
+   kolom `minna_lesson` di indeks gabungan.
+2. Ambil daftar pola bab itu dari tabel silabus.
+3. Cocokkan pola bab itu ke teks (mis. Bab 26: cari ～んです; Bab 37:
+   cari bentuk pasif; Bab 38: cari nominalisasi のは/のが/のを).
+4. Laporkan per bab: ADA (berapa kali) atau TIDAK ADA — seperti tabel
+   scan §1.5. Kriteria kamishibai: tiap bab minimal ada 1 pola; sub-pola
+   yang hilang tidak perlu ditambahkan.
+
+**Dua hal yang sering salah kaprah (dicatat di tabel):** Bab 38 adalah
+nominalisasi の — BUKAN使役形 (kausatif itu Bab 48). ～そうです ada dua
+macam: kesan dari pengamatan langsung (Bab 43, V-ます形 + そうです)
+dan kabar dari orang lain (Bab 47, bentuk plain + そうです).

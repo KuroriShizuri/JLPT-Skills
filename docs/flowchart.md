@@ -19,7 +19,7 @@ flowchart TD
     LV0 --> LV
     LV --> TY{Jenis teks?}
     TY -->|Narasi| NAR[Narasi: semua aturan berlaku\n+ nada konsisten]
-    TY -->|Dialog| DIA[Dialog: aturan berlaku\n+ suara tokoh boleh kasar\nお前 / ぞ / な /  plain form]
+    TY -->|Dialog| DIA[Dialog: aturan berlaku\n+ suara tokoh boleh kasar\nお前 / ぞ / な / plain form\n+ bentuk di atas level boleh\nbila suara karakter + user setuju]
     NAR --> DET
     DIA --> DET
 
@@ -34,7 +34,7 @@ flowchart TD
         D3A --> D4[Kanji di atas level?\nrasio kanji + data kanji Bluskyo\n+ goresan kaiwa.live]
         D4 -->|Ya| D4A[Catat: kanji → tulis hiragana]
         D4 -->|Tidak| D5
-        D4A --> D5[Naturalness? (taksonomi JA-*\nlihat §1c) — humanizer metrik.py\nbagian naturalness / MCP analyze]
+        D4A --> D5["Naturalness? (taksonomi JA-*\nlihat §1c) — humanizer metrik.py\nbagian naturalness / MCP analyze"]
         D5 -->|Ya| D5A[Catat: ID taksonomi + prioritas\nP1/P2/P3 + lokasi]
         D5 -->|Tidak| D6
         D5A --> D6[Substansi benar?\nangka / nama / fakta vs sumber]
@@ -51,7 +51,7 @@ flowchart TD
     %% P1 → perbaiki langsung, P2 → perbaiki dengan konteks,
     %% P3 → audit/flag ke manusia. Urutan tulis ulang: LEVEL dulu (R1–R3),
     %% lalu naturalness (R4) P1→P2→P3.
-    SPLIT --> RT[Routing — klasifikasi temuan\nLEVEL / JA-* + prioritas P1/P2/P3\n(lihat §1c)]
+    SPLIT --> RT["Routing — klasifikasi temuan\nLEVEL / JA-* + prioritas P1/P2/P3\n(lihat §1c)"]
 
     RT --> G1[Temuan TATA BAHASA]
     RT --> G2[Temuan KOSAKATA]
@@ -62,7 +62,7 @@ flowchart TD
         G1 --> R1[Ganti pola dengan padanan selevel\natau pecah jadi 2 kalimat\npenjelasan pola: jpnotes-lessons/]
         G2 --> R2[Ganti kata selevel\natau jelaskan dengan kalimat selevel\natau PERTAHANKAN bila kosakata cerita]
         G3 --> R3[Kanji di atas level → hiragana\nkata yang biasa hiragana tetap hiragana]
-        G4 --> R4[Hapus 私は berlebih\nvariasi akhir kalimat\npecah kalimat >60 karakter\nkurangi penghubung formal\n— SETELAH level, urutan P1→P2→P3 (§1c)]
+        G4 --> R4["Hapus 私は berlebih\nvariasi akhir kalimat\npecah kalimat >60 karakter\nkurangi penghubung formal\n— SETELAH level, urutan P1→P2→P3 (§1c)"]
     end
 
     R1 --> VER
@@ -70,7 +70,7 @@ flowchart TD
     R3 --> VER
     R4 --> VER
 
-    VER[Verifikasi ulang\nmetrik.py / jlpt-check / check_text] --> V1{Temuan di atas level = 0?}
+    VER[Verifikasi ulang\nmetrik.py / jlpt-check / check_text] --> V1{"Temuan di atas level = 0?\n(sengaja dipertahankan\ntidak dihitung)"}
     V1 -->|Ya| READ[Baca ulang sebagai pembelajar\nlevel target — Langkah 5]
     V1 -->|Tidak| CNT{Putaran ke berapa?}
     CNT -->|< 3| SPLIT
@@ -146,8 +146,9 @@ tentukan dua hal dari permintaan user (atau dari teksnya bila tidak
 disebut):
 
 1. **Jenis teks:** narasi / dialog / laporan (lihat §3 untuk aturan
-   per jenis — dialog membolehkan suara tokoh kasar, narasi menuntut
-   nada konsisten).
+   per jenis — dialog membolehkan suara tokoh kasar DAN bentuk di atas
+   level bila suara karakter (dengan persetujuan user; dicatat sebagai
+   sengaja dipertahankan), narasi menuntut nada konsisten).
 2. **Target level:** N5–N1. **Default N4** bila tidak
    disebut.
 
@@ -217,7 +218,8 @@ level berubah. P3 tidak ditulis ulang oleh agent (lihat H).
 
 ### J. Verifikasi ulang — KAPAN: setelah I. APA: jalankan lagi
 `metrik.py` / `jlpt-check` / MCP `analyze` pada teks hasil tulis ulang.
-Temuan di atas level = 0 DAN skor naturalness turun → lanjut ke
+Temuan di atas level = 0 (temuan "sengaja dipertahankan" tidak
+dihitung sebagai temuan terbuka) DAN skor naturalness turun → lanjut ke
 praktik/produksi (G/L/M). Masih ada temuan → kembali ke SPLIT, putaran
 berikutnya. **Maksimal 3 putaran** → putaran ke-3 belum bersih berarti
 keputusan manusia (lihat §5 butir 2).
@@ -263,21 +265,27 @@ JA-WR-21 (P1, 敬体 5×/常体 2×) 1×; `rewrite_priority_score` 88
 - Kalimat panjang (>60 karakter) dipecah.
 
 ### Dialog
-- Semua aturan tata bahasa dan kosakata tetap berlaku.
+- Semua aturan tata bahasa dan kosakata tetap berlaku, KECUALI
+  pengecualian suara karakter di bawah.
 - **Suara tokoh boleh kasar:** お前, 〜ぞ, 〜な, bentuk biasa,
   interjeksi (はっ, ちっ, ふうっ) — ini karakter, bukan pelanggaran.
-- Yang tetap dilarang di dialog: pola tata bahasa di atas level
-  (misalnya 〜させん, 〜ものだ di dialog N4) dan kosakata umum di atas
-  level. よくも〜 bukan pola tata bahasa (itu kosakata/adverbia) —
+- **Pengecualian suara karakter:** bentuk di atas level di dialog BOLEH
+  dipertahankan bila itu ciri karakter (misalnya 〜させん, 〜ものだ,
+  〜こそ di dialog N4), dengan 3 syarat: di dialog, user menyetujui
+  eksplisit, dicatat sebagai "sengaja dipertahankan" beserta lokasinya
+  — bukan 0 temuan yang dipaksakan.
+- Yang tetap dilarang di dialog: kosakata umum di atas level yang bukan
+  ciri karakter. よくも〜 bukan pola tata bahasa (itu kosakata/adverbia) —
   tidak ditandai sebagai temuan level.
 - Romaji (bila ada): konsisten — sokuon っ ditulis sebagai konsonan
-  ganda, bukan huruf っ yang tertinggal.
+  ganda, bukan huruf っ yang tertinggal. Sinkronkan dengan versi kanji
+  mengikuti Langkah 7 di SKILL.md.
 
 ## 4. Cabang per jenis temuan
 
 | Jenis temuan | Perbaikan | Kalau tidak ada padanan |
 |---|---|---|
-| Tata bahasa di atas level | Ganti pola dengan padanan selevel (daftar di `references/`) | Pecah jadi dua kalimat pendek selevel |
+| Tata bahasa di atas level | Ganti pola dengan padanan selevel (daftar di `references/`) | Pecah jadi dua kalimat pendek selevel; di dialog: pertahankan bila suara karakter (user setuju, catat sebagai sengaja dipertahankan) |
 | Kosakata di atas level | Ganti kata selevel (cek CSV / peta Minna) | Jelaskan dengan kalimat selevel; atau pertahankan bila kosakata cerita |
 | Kanji di atas level | Tulis hiragana | — |
 | Ritme / tell AI | Hapus 私は berlebih, variasi akhir kalimat, pecah kalimat panjang, kurangi penghubung formal | — |
@@ -290,8 +298,9 @@ JA-WR-21 (P1, 敬体 5×/常体 2×) 1×; `rewrite_priority_score` 88
 2. **Maksimal 3 putaran** tanpa bertanya ke user. Putaran ke-3 belum
    bersih → keputusan manusia (sederhanakan makna / pecah kalimat /
    pertahankan penyimpangan + catat alasan).
-3. **Loop berhenti** kalau temuan di atas level = 0, atau manusia
-   memutuskan penyimpangan dipertahankan dengan alasan tercatat.
+3. **Loop berhenti** kalau temuan di atas level = 0 (temuan
+   "sengaja dipertahankan" tidak dihitung sebagai temuan terbuka), atau
+   manusia memutuskan penyimpangan dipertahankan dengan alasan tercatat.
 4. **Latihan selalu mengikuti perbaikan** — kuis dibuat dari temuan
    yang baru saja diperbaiki, bukan dari daftar acak. Soal diambil dari
    bank soal yang dibundel (`jpnotes-questions/`, `dlut-banks/`) pada

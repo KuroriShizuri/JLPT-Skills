@@ -164,6 +164,11 @@ def tool_check_text(args):
         raise ValueError("argumen 'text' (string, tidak kosong) wajib diisi")
     if level not in ("N5", "N4", "N3", "N2", "N1"):
         raise ValueError("argumen 'level' harus N5/N4/N3/N2/N1")
+    # JANGAN ratakan di sini: analyze() meratakan sendiri untuk temuan
+    # (lihat metrik.py analyze: text_flat = _ratakan_teks(text)) tetapi
+    # menghitung statistik + ritme dari teks mentah. Menimpa text dengan
+    # teks rata (v2.0.3 lama) membuat total karakter, kalimat, paragraf,
+    # dan ritme dihitung dari teks tanpa spasi/baris baru (B2).
     r = metrik.analyze(text, level)
     r["note"] = (
         "Semua angka adalah diagnostik tanpa ambang lolos/gagal; "
@@ -348,8 +353,14 @@ def tool_analyze(args):
         raise ValueError("argumen 'text' (string, tidak kosong) wajib diisi")
     if level not in ("N5", "N4", "N3", "N2", "N1"):
         raise ValueError("argumen 'level' harus N5/N4/N3/N2/N1")
+    # JANGAN timpa text (B2): analyze() meratakan sendiri untuk temuan
+    # tetapi menghitung statistik + ritme dari teks mentah; begitu pula
+    # collect_naturalness(text, text_flat) memakai teks mentah untuk
+    # detektor berbasis kalimat dan teks rata untuk detektor substring.
+    # Menimpa text dengan teks rata (v2.0.3 lama) membuat semua metrik
+    # non-temuan dihitung dari teks tanpa spasi/baris baru.
     r = metrik.analyze(text, level)
-    text_flat = re.sub(r"\s+", "", text)
+    text_flat = metrik_humanizer._ratakan_teks(text)
     nat, score, action, flags = metrik_humanizer.collect_naturalness(text, text_flat)
     nat_findings = []
     for n, weight, note in nat:

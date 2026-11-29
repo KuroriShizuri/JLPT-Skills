@@ -17,7 +17,7 @@ practice/
 │   ├── vocab-list/            # daftar kata per level (+ src/)
 │   ├── words/                 # entri kata per level (kunci: bacaan)
 │   └── grammar-list-map.json  # pemetaan daftar pola → soal
-└── dlut-banks/                # 3.489 soal, 9 bank (platform kuis DLUT, kode Apache-2.0;
+└── dlut-banks/                # 3.489 soal DLUT + 24 soal on-kun (9 bank DLUT + 1 bank on-kun) (platform kuis DLUT, kode Apache-2.0;
 │                              # isi soal © penerbit asli — belajar pribadi saja, non-komersial)
 │   ├── japanese2-question-bank.json            # 963 soal, Minna bab 26–36 (686 kosakata + 277 tata bahasa)
 │   ├── japanese1-midterm-question-bank.json    # 644 soal
@@ -27,10 +27,14 @@ practice/
 │   ├── japanese3-classroom-words-question-bank.json    # 37 soal
 │   ├── japanese3-final-vocabulary-question-bank.json   # 92 soal
 │   ├── japanese3-homework-question-bank.json           # 110 soal (isian partikel, bab 47–50)
-│   └── japanese-2024-question-bank.json                # 99 soal
+│   ├── japanese-2024-question-bank.json                # 99 soal
+│   └── on-kun-reading-question-bank.json       # 24 soal, bacaan kanji dalam kata (baru di v2.0.3, lihat §2)
+├── wrong-book-onkun.json      # 3 entri buku-salah on/kun (baru di v2.0.3, lihat §3)
 └── dlut-raw/                  # materi mentah DLUT: naskah ujian 2021/2024, catatan
     review, daftar kosakata bab 37–43 & 47–50, pekerjaan rumah bab 47–50
 ```
+
+Total bank soal: jpnotes 19.382 + DLUT 3.489 + on-kun 24 = **22.895**.
 
 Hitungan soal jpnotes (metode hitung: panjang list per berkas; untuk
 berkas dict, panjang list di kunci `questions`/`items`/`data`, kalau tidak
@@ -80,6 +84,21 @@ bank Japanese 2 / Minna 26–36), `multi` (jawaban >1 huruf), `judgement`
 (benar/salah, tanpa opsi), `fill` (isian; PR Japanese 3 memakai isian
 partikel, nomor soal asli dipertahankan).
 
+**Bank on-kun (baru di v2.0.3)** — `dlut-banks/on-kun-reading-question-bank.json`,
+24 soal tipe kuis 2 (bacaan kanji di dalam kata). Format field-nya
+persis DLUT (`id`, `category`, `groupId`/`groupTitle`, `stem`, `options[]`,
+`answerKey`, `answerText`, `translation`, `explanation`, `grammarPoints[]`,
+`tags[]`, `source`, `status`, `subType`, `headword`), dengan dua perbedaan
+yang didokumentasikan: (1) teks soal/penjelasan berbahasa **Indonesia**
+(bank DLUT memakai Tionghoa); (2) `category` baru `on-kun-reading`,
+dengan 3 grup (`ok-te` 手, `ok-ushiro` 後ろ, `ok-tenin` 店員), masing-masing
+8 soal (4 `kanji-to-kana` + 4 `kana-to-kanji`). **Konvensi aksara kuis 2:**
+on'yomi ditulis **katakana**, kun'yomi ditulis **hiragana** — jawaban yang
+benar bacaannya tapi salah aksaranya tetap salah (itu inti latihannya:
+店員 = テンイン, bukan てんいん). Soal disusun dari buku-salah yang
+terverifikasi (`wrong-book-onkun.json`, sumber tiap soal), bukan hasil
+scrape — `source.file` tiap soal menunjuk ke entri buku-salah asalnya.
+
 ## 3. Desain pengulang (SM-2)
 
 Dua pola digabung — pakai pola dlut untuk penjadwalan, pola learnbot
@@ -90,6 +109,16 @@ kemudahan (EF) naik/turun dari hasil jawab; interval dijepit 1–365 hari.
 Soal yang lemah diprioritaskan dengan skor `wrongCount*3 + (1-rate)*10`,
 ambil 8 teratas. Aturan buku-salah (wrong-book): soal yang pernah salah
 masuk buku-salah dan diulang sampai benar.
+
+**Berkas buku-salah (baru di v2.0.3)** — `wrong-book-onkun.json`: 3 entri
+pertama buku-salah, dari kesalahan nyata kuis kanji (rekap 2026-11-29 §3).
+Satu entri: `id`, `kanji`, `salah`, `benar`, `benar_kana`, `jenis_bacaan`
+(on'yomi / kun'yomi), `penjelasan`, `kata_on[]`, `kata_kun[]`,
+`soal_terkait[]` (id soal di bank on-kun), `sumber`. Isinya: 手 → シュ
+(bukan ゲン — ゲン itu on'yomi 言); 後ろ → うしろ (bukan ゴ — ごろ adalah
+頃, "sekitar" waktu); 店員 → テンイン katakana (店 = テン, bukan てん hiragana). Entri
+baru ditambahkan dengan skema yang sama; soal terkaitnya wajib ada di
+bank sebelum entri dipakai sebagai kunci jawaban.
 
 **Pisah ambil dan catat (learnbot):** ambil soal yang jatuh tempo dan
 catat hasil jawab adalah dua langkah terpisah — jangan mencampur

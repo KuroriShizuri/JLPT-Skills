@@ -30,7 +30,9 @@ Pakai:
 """
 
 import argparse
+import csv
 import math
+import os
 import re
 import sys
 
@@ -96,6 +98,14 @@ def guard_nari(text, start, end):
     if _prev(text, start) == "に":
         return True
     if _prev(text, start, 2) == "なく":
+        return True
+    # Renyoukei なる setelah i-adjective: 〜くなる (いたい -> いたくな
+    # り, v2.0.3 §2.2). 〜くなった/〜くなります sudah tertangani (tidak
+    # mengandung "なり" / diikuti ま). Batasan: 〜なり asli setelah kata
+    # kerja-く (書くなり, 聞くなり) ikut tidak ditandai — trade-off yang
+    # diterima karena なる jauh lebih sering muncul di teks N4 daripada
+    # 〜なり.
+    if _prev(text, start) == "く":
         return True
     return False
 
@@ -551,6 +561,333 @@ def _regex_findings(text_flat):
     return out
 
 
+# ---------------------------------------------------------------------------
+# Deteksi kata dari data/vocab-combined-index.csv (v2.0.3, §2.1).
+# Dulu deteksi kata hanya memeriksa daftar kurasi N3PLUS_WORDS (25 kata)
+# sehingga "0 temuan kata" tidak berarti teks bersih — probe 14 kalimat
+# penuh kata N3 (挑戦, 尊敬, 治療, ...) memberi 0 temuan. Sekarang kata
+# juga dibaca langsung dari indeks gabungan (14.995 kata) dan level
+# per-sumber dilaporkan di catatan.
+#
+# Aturan masuk daftar flag (daftar per-sumber mentah itu berisik: ia
+# mencantumkan kata umum seperti ありがとう di N3 dan さん di N1,
+# karena daftar itu mencatat "kata yang muncul di materi level ini",
+# bukan "kata yang levelnya ini"):
+#   - panjang >= 2 (kata 1 huruf cocok di mana-mana);
+#   - tercantum di >= 2 dari 3 sumber level (bluskyo/elzup/kaiwa);
+#   - SEMUA level yang tercantum >= N3 (satu sumber N5/N4 = veto);
+#   - tidak ada di daftar kurasi N3PLUS_WORDS (catatan kurasi — dengan
+#     saran tulis ulang — tetap berwenang, tanpa hitung ganda);
+#   - tidak sama persis dengan pola literal, dan tidak ada di daftar
+#     pengecualian substring (12 kata yang string-nya merupakan
+#     substring pola — mis. どうか di かどうか, しまう di てしまう,
+#     かもしれない; daftar statis supaya kedua berkas memakai daftar
+#     flag yang sama — lihat _CSV_WORD_SUBSTRING_DENYLIST);
+#   - tidak punya minna_lesson di bacaan mana pun (kata di Minna
+#     Bab 1-50 = silabus N5/N4, jadi tidak mungkin di atas N4; level
+#     dan minna digabung PER KATA lintas bacaan, bukan per baris —
+#     satu bacaan yang bilang N5/N4 mem-veto seluruh kata);
+#   - bukan さん (sufiks kehormatan, tidak pernah berdiri sendiri;
+#     daftar N1 memuatnya untuk konteks keigo, bukan sebagai kosakata).
+# Label utama = level tersulit lintas sumber; catatan memuat level
+# per-sumber, mis. "N1: 挑戦 [bluskyo N1, elzup N3]".
+# Hasil: 5.638 kata masuk daftar flag (diukur 29 Nov 2026; tes regresi
+# v203_regression.py mengunci angka ini).
+#
+# Penjaga saat mencocokkan (pencocokan permukaan tidak tahu batas kata):
+#   - tumpang-tindih: lewati bila kemunculan ini bertumpang-tindih
+#     dengan kata lain yang sama-panjang atau lebih panjang dari
+#     himpunan veto — kata flag, kata kurasi, literal pola, dan kata
+#     yang sudah dikenal (lihat _CSV_WORD_KNOWN). Dulu himpunan veto
+#     adalah SEMUA baris CSV (13.107 ekspresi) tanpa filter, sehingga
+#     bentuk infleksi kata flag (応援します, 応援する, 協力します)
+#     ikut mem-veto kata flag itu sendiri (F-A-1); veto kini
+#     menghormati kriteria keandalan yang sama dengan flag.
+#     Contoh yang tetap dijaga: 不可 di 不可欠, さん di たくさん,
+#     施す di 実施する, 日本 di 日本語, スター di モンスター.
+#   - batang kata kerja: lewati bila kata berakhiran kana baris-i/e dan
+#     langsung diikuti ま/た/て/な/る/、/。/！/？/」/』/）/… (読みました,
+#     考えた, 教えて, 食べない, 教える, 行き、, 行き。). 〜なり asli
+#     setelah kata kerja-く ikut tidak ditandai (lihat guard_nari).
+#     Pengecualian: kata non-verba yang diketahui (ごめんなさい)
+#     tidak ditekan oleh pemisah kalimat (F-AF-1).
+#   - baris furigana: sebelum diratakan, baris yang hanya berisi
+#     bacaan hiragana ber-spasi (artefak ekstraksi PDF) dibuang
+#     (lihat _ratakan_teks) — kalau tidak, fragmen bacaan ikut
+#     dipindai sebagai kata (あら di あらわ, えい di ねえいっしょ).
+# Kata dihitung pada teks tanpa spasi (seperti pola) supaya ekstraksi
+# furigana ber-spasi tidak memecah kata. Bila CSV tidak ditemukan,
+# deteksi kata kembali ke daftar kurasi saja (peringatan ke stderr).
+# ---------------------------------------------------------------------------
+
+_RANK_LABEL = {v: k for k, v in _LEVEL_RANK.items()
+               if len(k) == 2 and k.startswith("N")}
+_CSV_WORD_SOURCES = (("bluskyo", "level_bluskyo"),
+                     ("elzup", "level_elzup"),
+                     ("kaiwa", "level_kaiwa"))
+_CSV_WORD_STEM_END = set("いきぎしちにひみりえけげせてねへめれ")
+_CSV_WORD_STEM_NEXT = set("またてなる") | set("、。！？」』）…")
+# Pemisah kalimat di dalam _CSV_WORD_STEM_NEXT (、。！？」』）…).
+# Kata non-verba yang diketahui dikecualikan dari aturan pemisah
+# SAJA — bukan dari deteksi, bukan dari guard kelanjutan infleksi
+# (ま/た/て/な/る). ごめんなさい (F-AF-1): frasa baku/interjeksi yang
+# tidak pernah menjadi batang kata kerja, jadi ごめんなさい。/、/」
+# /！ harus tetap ter-flag. Batasan yang diketahui: kata non-verba
+# lain yang berakhiran kana baris-i/e (mis. i-adjective 悔しい。)
+# masih ikut tertekan bila diikuti pemisah — memperbaiki kelas itu
+# butuh data POS per kata, di luar ronde ini (lihat manifest
+# v203-A-fix2). Keterbatasan terkait: kata flag na-adjective yang
+# berakhiran kana baris-i/e (mis. でたらめ N2) tidak ter-flag bila
+# diikuti な (でたらめです = 1, でたらめな話です = 0) — な ada di
+# _CSV_WORD_STEM_NEXT, jadi kata itu dibaca sebagai batang verba.
+# Kelas yang sama: perbaikannya juga butuh data POS per kata.
+# Daftar ini minimal dan per-kasus, seperti お.
+_CSV_WORD_STEM_SEPARATORS = set("、。！？」』）…")
+_CSV_WORD_STEM_SEPARATOR_EXEMPT = frozenset({"ごめんなさい"})
+# Kata yang sudah dikenal sebagai kata mandiri dan mengandung fragmen
+# kata-flag sebagai substring permukaan (F-A-4): モンスター (スター),
+# 考え直す / 考え込む (考え). Daftar kurasi minimal — tiap entri adalah
+# kata kamus yang sudah diverifikasi per-kasus; BUKAN turunan massal
+# dari CSV (itu justru cacat F-A-1: bentuk infleksi kata flag seperti
+# 応援します/協力します TIDAK ada di sini dan tetap di-flag).
+# Batasan yang diketahui: pencocokan permukaan tidak bisa membedakan
+# kata majemuk yang dileksikalisasi (考え直す) dari gabungan yang
+# transparan (助け合う) — daftar ini hanya memuat kasus yang sudah
+# diverifikasi EGM sebagai noise; sisanya didokumentasikan sebagai
+# keterbatasan pencocokan permukaan (lihat manifest v203-A-fix1).
+# Bentuk renyoukei (batang 〜ます/〜て/〜た) dari kata kerja majemuk di
+# atas juga didaftar — teks narasi memakai bentuk infleksi
+# (考え直しました), bukan bentuk kamus, sehingga bentuk kamus saja
+# tidak mem-veto (F-A-4: 考え直しました lolos karena teksnya
+# 考え直し, bukan 考え直す). Bentuk lain (mizenkei 考え直さ- dsb.)
+# tidak ada di daftar — keterbatasan yang didokumentasikan.
+# F-AF-2: 簡単に (単に), 気持ち (持ち), 第一部 (一部) — kata mandiri
+# yang mengandung fragmen kata-flag. Hanya bentuk ini yang didaftar:
+# 簡単な/簡単だ tidak mengandung 単に, 気持ち tidak punya infleksi
+# lain yang mengandung 持ち, 第一部 kata benda tanpa infleksi.
+# ただ/なお lintas-batas TIDAK diperbaiki di sini (butuh matcher
+# sadar-batas — lihat manifest v203-A-fix2).
+_CSV_WORD_KNOWN = frozenset({"モンスター", "考え直す", "考え込む",
+                             "考え直し", "考え込み",
+                             "簡単に", "気持ち", "第一部"})
+_CSV_WORD_SUFFIX_DENYLIST = frozenset({"さん"})
+# Kata yang string-nya merupakan substring pola tata bahasa (atau pola itu
+# sendiri): fenomena sudah dihitung detektor pola — mis. どうか di
+# かどうか, しまう di てしまう, かもしれない (pola N4 di jlpt; humanizer
+# tidak punya daftar N4, jadi dicantumkan eksplisit supaya kedua alat
+# memakai daftar flag yang sama). Daftar statis — bila pola berubah,
+# periksa ulang daftar ini.
+_CSV_WORD_SUBSTRING_DENYLIST = frozenset({
+    "うがい", "かもしれない", "がる", "しまう", "どうか", "きっかけ",
+    "しょうがない", "たまらない", "ついで", "一方", "違い", "違いない",
+})
+
+_vocab_index_cache = None
+
+
+def _vocab_csv_path():
+    """Cari data/vocab-combined-index.csv relatif terhadap berkas ini."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    for cand in (os.path.join(here, "..", "data", "vocab-combined-index.csv"),
+                 os.path.join(here, "..", "..", "jlpt", "data",
+                              "vocab-combined-index.csv")):
+        if os.path.isfile(cand):
+            return cand
+    return None
+
+
+def _baris_furigana(baris):
+    """True bila baris ini baris furigana (artefak ekstraksi PDF).
+
+    Baris furigana = bacaan hiragana kata kanji, ditulis ber-spasi
+    antar-morfem (mis. "おうさま こくみん む あらわ ほうこく う
+    にんむ まえ" — bacaan dari "王様：「国民から…現れた…").
+    Ciri: tanpa kanji/katakana/Latin/angka, tanpa tanda baca kalimat
+    (。！？、), seluruhnya hiragana + spasi (+ ー untuk vokal panjang).
+    Baris naskah asli tidak pernah cocok: kalimat asli memakai kanji
+    atau tanda baca, dan bahasa Jepang tulis normal tidak memakai spasi
+    antar-kata. Batasan: baris hiragana ber-spasi yang ditulis pengguna
+    sendiri (mis. pemula yang menulis "わたし は がくせい です" tanpa 。)
+    ikut terbuang — itu harga yang diterima demi vektor kamishibai yang
+    berasal dari ekstraksi PDF; teks normal (dengan 。) tidak kena.
+    """
+    s = baris.strip()
+    if not s or (" " not in s and "\t" not in s):
+        return False
+    if re.search(r"[\u4e00-\u9fffA-Za-z0-9]", s):
+        return False
+    if re.search(r"[\u30a0-\u30ff]", s.replace("\u30fc", "")):
+        return False
+    if re.search(r"[。！？、]", s):
+        return False
+    if not re.search(r"[\u3040-\u309f]", s):
+        return False
+    if re.search(r"[^\u3040-\u309f\s\u3000\x0c\u30fc]", s):
+        return False
+    return True
+
+
+def _ratakan_teks(text):
+    r"""Buang baris furigana, lalu hapus semua spasi/baris baru.
+
+    Pengganti re.sub(r"\s+", "", text) di semua titik perataan teks.
+    Tanpa ini, fragmen bacaan ikut dipindai sebagai kata (F-A-4:
+    あら×3 di あらわ, えい×1 di ねえいっしょ — keduanya hanya ada di
+    baris furigana vektor kamishibai). Pola tata bahasa tidak berubah
+    oleh filter ini di N4 (19 pola tetap); di N5 pola turun 53→49
+    (〜なら 4→1, 〜つもり 2→1 — fragmen dari baris furigana). Skor
+    naturalness tidak berubah (diukur di kamishibai + uji-ai
+    sebelum/sesudah: naturalness 100/32 tetap).
+    """
+    tanpa_furigana = "\n".join(
+        baris for baris in text.split("\n")
+        if not _baris_furigana(baris))
+    return re.sub(r"\s+", "", tanpa_furigana)
+
+
+def _load_vocab_index():
+    """Muat indeks gabungan sekali; kembalikan (kata_flag, semua_kata, maks).
+
+    kata_flag: dict ekspresi -> (label_tersulit, "bluskyo N1, elzup N3").
+    semua_kata: himpunan veto untuk penjaga tumpang-tindih — hanya
+    ekspresi yang bisa di-flag (kata flag ∪ kata kurasi ∪ literal pola
+    ∪ kata yang sudah dikenal). maks: panjang terpanjang di gabungan itu.
+    Bila CSV hilang: ({}, set(), 0) + peringatan ke stderr.
+    """
+    global _vocab_index_cache
+    if _vocab_index_cache is not None:
+        return _vocab_index_cache
+    path = _vocab_csv_path()
+    if path is None:
+        print("metrik.py: peringatan: data/vocab-combined-index.csv tidak "
+              "ditemukan — deteksi kata hanya memakai daftar kurasi.",
+              file=sys.stderr)
+        _vocab_index_cache = ({}, set(), 0)
+        return _vocab_index_cache
+    pola_literal = set()
+    for name in ("N4_PATTERNS", "N3PLUS_PATTERNS", "N2_PATTERNS",
+                 "N1_PATTERNS", "ARCHAIC_PATTERNS"):
+        for entri in globals().get(name, []):
+            pola_literal.add(entri[0])
+    kurasi = {entri[0] for entri in N3PLUS_WORDS}
+    # Agregasi PER KATA (bukan per bacaan): satu kata bisa punya beberapa
+    # baris (bacaan berbeda). Level digabung; bila SATU bacaan saja bilang
+    # N5/N4 — atau satu bacaan saja ada di Minna — seluruh kata diveto.
+    # (Tanpa ini, 日本 lolos lewat bacaan にっぽん padahal bacaan にほん
+    # bertag kaiwa N5 + minna Bab 1.)
+    per_kata = {}
+    minna_kata = set()
+    with open(path, encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            expr = (row.get("expression") or "").strip()
+            if len(expr) < 2:
+                continue
+            if expr in kurasi or expr in pola_literal:
+                continue
+            if (row.get("minna_lesson") or "").strip():
+                minna_kata.add(expr)
+                continue
+            levels = per_kata.setdefault(expr, {})
+            for src, col in _CSV_WORD_SOURCES:
+                for lv in (row.get(col) or "").split(";"):
+                    lv = lv.strip()
+                    if lv in _LEVEL_RANK:
+                        levels.setdefault(src, set()).add(lv)
+    flag = {}
+    for expr, levels in per_kata.items():
+        if expr in minna_kata:
+            continue
+        if len(levels) < 2:
+            continue
+        if not all(_LEVEL_RANK[lv] >= _LEVEL_RANK["N3"]
+                   for lvset in levels.values() for lv in lvset):
+            continue
+        if expr in _CSV_WORD_SUBSTRING_DENYLIST:
+            continue
+        if expr in _CSV_WORD_SUFFIX_DENYLIST:
+            continue
+        tersulit = max(_LEVEL_RANK[lv]
+                       for lvset in levels.values() for lv in lvset)
+        per_sumber = ", ".join(
+            f"{src} {sorted(lvset, key=_LEVEL_RANK.get, reverse=True)[0]}"
+            for src, lvset in sorted(levels.items()))
+        flag[expr] = (_RANK_LABEL[tersulit], per_sumber)
+    # Penjaga tumpang-tindih HANYA memakai ekspresi yang bisa di-flag
+    # (F-A-1): kata flag ∪ kata kurasi ∪ literal pola ∪ kata yang sudah
+    # dikenal. Dulu himpunan ini adalah SEMUA baris CSV (13.107
+    # ekspresi) tanpa filter — bentuk infleksi kata flag (応援します,
+    # 応援する, 協力します) ikut mem-veto kata flag itu sendiri.
+    # Supresi yang sah tetap bekerja karena pelakunya ada di sini:
+    # 不可欠 / 実施する (kurasi — menekan 不可 / 施す), モンスター /
+    # 考え直す / 考え込む (kata yang sudah dikenal — menekan スター /
+    # 考え). Kata flag (のんびり / 引っ張る / 構える) tetap terdeteksi:
+    # bentuk infleksinya tidak ada di himpunan veto, jadi tidak ada
+    # yang mem-veto mereka.
+    semua = set(flag) | kurasi | pola_literal | set(_CSV_WORD_KNOWN)
+    maks = max((len(w) for w in semua), default=0)
+    _vocab_index_cache = (flag, semua, maks)
+    return _vocab_index_cache
+
+
+def _csv_word_findings(text_flat):
+    """Kembalikan [(jumlah, catatan)] kata di atas N4 dari indeks CSV."""
+    flag, semua, maks = _load_vocab_index()
+    if not flag:
+        return []
+    chars = set(text_flat)
+    out = []
+    for word, (label, per_sumber) in sorted(flag.items()):
+        if word[0] not in chars:
+            continue
+        n = 0
+        start = 0
+        while True:
+            i = text_flat.find(word, start)
+            if i < 0:
+                break
+            start = i + 1
+            end = i + len(word)
+            # Penjaga tumpang-tindih: bila ada kata lain (kata flag,
+            # kurasi, pola, atau kata yang sudah dikenal) yang
+            # kemunculannya bertumpang-tindih dengan
+            # rentang kata ini — mis. 施す di 実施する, さん di たくさん,
+            # 日本 di 日本語, 不可 di 不可欠 — kata ini bukan kata yang
+            # berdiri sendiri, lewati. Kata majemuk yang dimulai di awal
+            # (決心 di 決心する) tidak kena, karena 決心する tidak ada di
+            # indeks; kata yang sama persis di rentang yang tumpang-tindih
+            # tidak membatalkan dirinya sendiri.
+            if any(text_flat[j:j + L] in semua
+                   and text_flat[j:j + L] != word
+                   for j in range(max(0, i - maks + 1), end)
+                   for L in range(len(word),
+                                  min(maks, len(text_flat) - j) + 1)
+                   if j + L > i and (j, L) != (i, len(word))):
+                continue
+            # Batang kata kerja: kata berakhiran kana baris-i/e yang
+            # langsung diikuti ま/た/て/な/る/、/。/！/？/」/』/）/…
+            # adalah batang (renyoukei), bukan kata mandiri.
+            # Pengecualian: kata yang diawali お (bentuk sopan nomina,
+            # mis. お願い) bukan batang — お + batang + 、 praktis
+            # tidak ada (keigo memakai お + batang + になる/ください/
+            # します, yang diikuti に/く/し, bukan pemisah). Tanpa ini,
+            # お願い、 ikut tertekan padahal お願い nomina/interjeksi.
+            # Pengecualian kedua (F-AF-1): kata non-verba yang diketahui
+            # (ごめんなさい) tidak ditekan bila yang mengikutinya
+            # pemisah kalimat — frasa itu bukan batang kata kerja.
+            # Kelanjutan infleksi (ま/た/て/な/る) tetap menekan, sama
+            # seperti sebelum perbaikan.
+            if (word[-1] in _CSV_WORD_STEM_END and end < len(text_flat)
+                    and text_flat[end] in _CSV_WORD_STEM_NEXT
+                    and not (i > 0 and text_flat[i - 1] == "お")
+                    and not (word in _CSV_WORD_STEM_SEPARATOR_EXEMPT
+                             and text_flat[end] in _CSV_WORD_STEM_SEPARATORS)):
+                continue
+            n += 1
+        if n:
+            out.append((n, f"{label}: {word} [{per_sumber}]"))
+    return out
+
+
 def collect_findings(text, text_flat):
     """Kembalikan daftar (jumlah, catatan) temuan di atas N4.
     Routing V1 (ronde 3): satu fungsi kumulatif, table-driven —
@@ -558,8 +895,9 @@ def collect_findings(text, text_flat):
     ditandai kalau levelnya DI ATAS N4. Dulu main() hanya membaca
     N3PLUS_PATTERNS, sehingga 32 pola N2/N1 yang tidak ada di N3PLUS
     tidak pernah ter-flag (bug A). Entri yang muncul di beberapa
-    daftar hanya dihitung sekali. Kata N3+ dihitung pada teks asli
-    (seperti sebelumnya), bukan teks tanpa spasi."""
+    daftar hanya dihitung sekali. Kata kurasi N3+ dihitung pada teks asli
+    (seperti sebelumnya), bukan teks tanpa spasi; kata CSV dihitung pada
+    teks tanpa spasi — lihat _csv_word_findings."""
     target = _LEVEL_RANK["N4"]
     seen = set()
     out = []
@@ -577,6 +915,7 @@ def collect_findings(text, text_flat):
         n = text.count(word)
         if n:
             out.append((n, note))
+    out.extend(_csv_word_findings(text_flat))
     return out
 
 
@@ -847,7 +1186,8 @@ def main():
     print("\n--- pola N3+ terdeteksi (target: 0) ---")
     # Deteksi pola memakai teks tanpa spasi/baris baru, karena ekstraksi
     # PDF sering memotong pola di tengah baris (mis. "に決\nまってる").
-    text_flat = re.sub(r"\s+", "", text)
+    # _ratakan_teks juga membuang baris furigana (lihat F-A-4).
+    text_flat = _ratakan_teks(text)
     found = 0
     for n, note in collect_findings(text, text_flat):
         found += n

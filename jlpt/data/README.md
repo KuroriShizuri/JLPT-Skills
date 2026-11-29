@@ -33,9 +33,10 @@ jlpt/data/
 │   ├── hanabira-reading/                 # 12 berkas, 246 soal bacaan (N3 210 + 36)
 │   ├── hanabira-kanji/                   # 10 berkas MD kanji N3–N5
 │   ├── jpnotes-index.json / .csv         # indeks 510 pola baru jpnotes (pelajaran 0–92)
-├── minna/                                # kosakata Minna no Nihongo
+├── minna/                                # kosakata + silabus bunpou Minna no Nihongo
 │   ├── minna-no-ds.yaml                  # 2.692 entri, bab 1–50 (Shokyū I 1–25: 1.204; II 26–50: 1.488)
 │   ├── minna-lesson-counts.csv           # hitungan kata per bab (22–79 per bab)
+│   ├── minna-grammar-syllabus.csv        # silabus bunpou Bab 18 + 26–50, 93 pola (baru di v2.0.3, lihat §6)
 │   └── k1ng440-vocab.json                # 2.156 kartu Minna (bab 1–50) + aksen nada + kalimat contoh
 ├── noken/                                # data N5 Minna (bonavida/noken, tanpa lisensi — non-komersial)
 │   ├── lessons/lesson-01..25.json        # 25 pelajaran (pola + contoh)
@@ -48,7 +49,7 @@ jlpt/data/
 │   └── n4/n5-minna-quiz.json             # bank kuis per bab Minna (25 + 25)
 └── practice/                             # bank soal — lihat practice/README.md
     ├── jpnotes-questions/                # 19.382 soal, 275 berkas
-    ├── dlut-banks/                       # 3.489 soal, 9 bank
+    ├── dlut-banks/                       # 3.489 soal DLUT + 24 soal on-kun (9 bank DLUT + 1 bank on-kun)
     └── dlut-raw/                         # naskah ujian + catatan review DLUT
 ```
 
@@ -202,3 +203,43 @@ per-sumber secara otomatis (0 mismatch).
 - **Mata pelajaran non-Jepang DLUT** (sejarah, komputer, dll.) dan
   **JSON tata bahasa Tionghoa/Korea hanabira** — di luar cakupan.
 - **Database kosakata josephNg95** — memang tidak ada di repo aslinya.
+
+## 6. Silabus bunpou Minna (`minna/minna-grammar-syllabus.csv`, baru di v2.0.3)
+
+Satu baris per pola bunpou Shokyū II. Kolom:
+
+`lesson | book | pattern | meaning_id | example_jp | example_reading | example_id | note`
+
+- **Isi:** 93 pola, Bab 18 + 26–50 (1–7 pola per bab; Shokyū II Bab 26–50 +
+  ことができる Bab 18 — Shokyū I Bab 1–25 lainnya sudah tercakup di indeks grammar dan `noken/lessons/`).
+  Tiap pola punya satu contoh kalimat + romaji + terjemahan Indonesia.
+- **Sumber pola per bab** (verifikasi, bukan salinan teks buku): daftar
+  pola tiap bab dicek terhadap VNJPCLUB (diperiksa terhadap CD edisi
+  ke-2) dan arsip Translation & Grammatical Notes edisi ke-1,
+  didukung rencana ajar per bab (nihongokyoshi-net,
+  tanosuke.com, FPT University). Daftar sumber lengkap:
+  `jlpt/references/sources.md` §2. **Contoh kalimat disusun sendiri**
+  mengikuti pola kalimat buku (bukan kutipan) — kecuali kalimat-kalimat
+  kaiwa yang memang menjadi judul bab (Bab 31, 32, 34, 36, 37, 39, 40,
+  45, 46, 47, 48), yang ditandai di kolom `note`.
+- **Koreksi atas asumsi lama:** Bab 34 TIDAK memuat ～なければなりません
+  (rencana ajar Bab 34 hanya: とおりに, あとで, ～て/～ないで,
+  ～ないで) — pola itu tidak ada di tabel ini. Bab 38 adalah
+  nominalisasi の (のは/のが/のを), BUKAN使役形 — kausatif itu Bab 48.
+  ～そうです kesan (pengamatan langsung, Bab 43) dibedakan dari
+  ～そうです kabar (dengar dari orang lain, Bab 47) di kolom `note`.
+- **Celah diketahui:** ～ように tujuan ("supaya", Bab 36) belum ada di
+  tabel ini — hanya empat pola ように Bab 36 (V-るようになる,
+  V-ないようになる, V-るようにする, V-ないようにする); menambah baris
+  (93→94) adalah keputusan isi terpisah.
+- **Benih terverifikasi:** tabel Bab 26–38 cocok dengan hasil scan
+  kamishibai di rekap 2026-11-29 §1.5 (～んです, 可能形, ～ています,
+  ～てしまう, ～てある/～ておく, 意向形/つもり, ～ほうがいい,
+  命令/禁止, ～ないで, ～ば/～なら, ～ように, 受身形, 名詞化) —
+  tiap pola rekap ada di tabel pada babnya.
+- **Pakai bersama `minna_lesson`:** alat MCP `minna_lesson` menjawab
+  kata → nomor bab; tabel ini menjawab nomor bab → pola bunpou bab
+  itu. Alur scan offline (seperti rekap §1.5): kata → bab
+  (`minna_lesson` / kolom `minna_lesson` indeks gabungan) → pola bab
+  ini → cocokkan ke teks. Detail alur dan contoh ada di
+  `jlpt/references/minna-lesson-map.md` (§ Silabus bunpou per bab).

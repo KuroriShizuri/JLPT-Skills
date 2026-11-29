@@ -79,6 +79,32 @@ yang butuh kartu kredit.
   (scrape → fetch → clean → enrich → audio → build) didokumentasikan
   di `references/minna-lesson-map.md` sebagai pola alat saja.
 
+### Silabus bunpou Minna Bab 18 + 26–50 — kompilasi bundle (baru di v2.0.3)
+- Berkas: `jlpt/data/minna/minna-grammar-syllabus.csv` (93 pola,
+  Bab 18 + 26–50, tiap pola + contoh + romaji + terjemahan).
+- **Sifat berkas:** kompilasi bundle — nama pola per bab diverifikasi
+  terhadap sumber di bawah; contoh kalimat disusun sendiri mengikuti
+  pola kalimat buku (bukan kutipan teks buku). Bukan salinan isi buku.
+- Sumber verifikasi daftar pola per bab:
+  - VNJPCLUB, "Minna no Nihongo – Study 50 Lessons of 第2版 Online"
+    (diperiksa terhadap CD edisi ke-2) —
+    https://www.vnjpclub.com/en/minna-no-nihongo/
+  - Arsip "Minna No Nihongo II Trans" (Translation & Grammatical Notes
+    edisi ke-1, © 1998 3A Corporation; tautan arsip dihapus — rujukan teks saja)
+  - tanosuke.com, "「みんなの日本語Ⅱ」の26～50課の学習目標と学習項目
+    （文型）" — https://tanosuke.com/minanonihongo-goal-2
+  - nihongokyoshi-net.com, "【教案】みんなの日本語初級２：第３４課" —
+    https://nihongokyoshi-net.com/2018/02/17/minnano-nihongo-lesson34/
+  - FPT University, "Ngữ pháp Mina no Nihongo – Bài 31 đến 40"
+    (penjelasan tata bahasa Bab 31–40) —
+    https://tailieu123.net/ngu-phap-mina-no-nihongo-bai-31-den-40-12277/
+  - learnjapaneseaz.com, "Minna No Nihongo Lesson 26 Grammar" —
+    https://learnjapaneseaz.com/minna-no-nihongo-lesson-26-grammar.html
+- Peran: menutup gap §2.4 rekap 2026-11-29 (data Minna hanya kosakata).
+  Dipakai bersama alat `minna_lesson` (kata → bab) untuk scan bunpou
+  per bab secara offline — lihat `references/minna-lesson-map.md`
+  (§ Silabus bunpou per bab) dan `jlpt/data/README.md` §6.
+
 ## 3. Tata bahasa — asal-usul daftar pola
 
 ### hanabira.org
@@ -159,7 +185,7 @@ bahwa mereka sudah dipertimbangkan dan ditolak sebagai langkah:
   aplikasi kuis, 963 soal Minna bab 26–36 — 686 kosakata + 277 tata
   bahasa — plus soal ujian 2021/2024): aplikasi — dikeluarkan dari
   bundle. **v2.0.0: bank soalnya kini dibundel** di
-  `jlpt/data/practice/dlut-banks/` (3.489 soal, 9 bank) + materi mentah
+  `jlpt/data/practice/dlut-banks/` (3.489 soal, 9 bank DLUT + 1 bank on-kun) + materi mentah
   di `jlpt/data/practice/dlut-raw/` — lihat §7. Isi soal © penerbit
   asli, belajar pribadi saja, non-komersial.
 - **noken** (bonavida/noken; situs belajar JLPT mengikuti Minna,
@@ -242,9 +268,14 @@ ada di `jlpt/data/README.md`.
 - **Question banks (3.489 soal, Minna 26–36 + ujian)** — platform kuis
   multi-mata-kuliah DLUT oleh tianxingleo (kode Apache-2.0; isi soal ©
   3A Corporation dkk., fair use untuk belajar saja, non-komersial).
-  `jlpt/data/practice/dlut-banks/` (9 bank) +
+  `jlpt/data/practice/dlut-banks/` (9 bank DLUT + 1 bank on-kun) +
   `jlpt/data/practice/dlut-raw/`.
   https://github.com/tianxingleo/dlut-nihongo-quiz
+- **Soal bacaan on/kun (24 soal, N4)** — disusun bundle (baru di v2.0.3),
+  format DLUT, teks Indonesia. Dari buku-salah yang terverifikasi
+  (rekap 2026-11-29 §3): 手 → シュ, 後ろ → うしろ, 店員 → テンイン.
+  `jlpt/data/practice/dlut-banks/on-kun-reading-question-bank.json` +
+  `jlpt/data/practice/wrong-book-onkun.json`.
 
 ### Metode & desain (tidak ada konten yang disalin)
 

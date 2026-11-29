@@ -23,13 +23,13 @@ hiragana_ratio: 0.59 (manusia 0,30 / AI 0,48; bagus <= 0,42)
   3x N4: 〜はず -> 〜と思います / 〜でしょう
   4x N4: 〜たら -> 〜とき / 〜てから
   3x N4: 〜ても -> 〜けど / 〜が
-  4x N4: 〜なら -> 〜とき / 〜は
+  1x N4: 〜なら -> 〜とき / 〜は
   1x N4: 〜かどうか -> 〜か
   2x N4: 〜という -> 〜と
   2x N4: 〜んだ -> 〜です
   6x N4: 〜のです -> 〜です
   2x N4: 〜すぎる -> とても〜
-  2x N4: 〜つもり -> 〜たいです / 〜ます
+  1x N4: 〜つもり -> 〜たいです / 〜ます
   1x N4: 〜てほしい -> 〜てください
   1x N4: 〜ないで -> 〜ません
   1x N4: 〜ばよかった -> 〜ませんでした + ざんねんです
@@ -45,7 +45,110 @@ hiragana_ratio: 0.59 (manusia 0,30 / AI 0,48; bagus <= 0,42)
   2x lisan/slang, di luar JLPT: 〜さねえ (ねえ-contraction, mis. 逃がさねえ) -> 〜さない
   4x N3: 〜ようとする -> 〜てみる / 〜する
   1x N3: 〜さえ〜ば -> 〜も〜ば
-total temuan di atas N5: 53
+  1x N1: あら [bluskyo N1, kaiwa N1]
+  2x N3: ありがとう [bluskyo N3, elzup N3]
+  2x N3: いたずら [bluskyo N3, elzup N3]
+  1x N3: うなる [bluskyo N3, elzup N3]
+  3x N3: がっかり [bluskyo N3, elzup N3]
+  2x N2: こっそり [bluskyo N2, elzup N2, kaiwa N2]
+  1x N2: さす [elzup N2, kaiwa N3]
+  2x N1: しまった [bluskyo N1, elzup N2, kaiwa N1]
+  1x N2: じっと [bluskyo N3, elzup N3, kaiwa N2]
+  1x N3: そこで [bluskyo N3, elzup N3, kaiwa N3]
+  2x N2: ただ [bluskyo N3, elzup N3, kaiwa N2]
+  1x N3: だが [bluskyo N3, elzup N3, kaiwa N3]
+  1x N3: だって [bluskyo N3, elzup N3]
+  1x N3: できれば [bluskyo N3, elzup N3]
+  2x N3: なお [bluskyo N3, elzup N3, kaiwa N3]
+  1x N2: のんびり [bluskyo N3, elzup N3, kaiwa N2]
+  1x N2: ぶつかる [bluskyo N2, elzup N3, kaiwa N2]
+  3x N2: 一生 [bluskyo N3, elzup N3, kaiwa N2]
+  2x N1: 不安 [bluskyo N3, elzup N3, kaiwa N1]
+  2x N3: 与える [bluskyo N3, elzup N3, kaiwa N3]
+  1x N1: 乱れる [bluskyo N1, elzup N1]
+  1x N1: 互い [bluskyo N3, elzup N3, kaiwa N1]
+  1x N2: 人間 [bluskyo N3, elzup N3, kaiwa N2]
+  3x N3: 今回 [bluskyo N3, elzup N3, kaiwa N3]
+  1x N3: 以前 [bluskyo N3, elzup N3, kaiwa N3]
+  1x N2: 以来 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N2: 仲直り [bluskyo N2, elzup N2, kaiwa N2]
+  1x N2: 任せる [bluskyo N3, elzup N3, kaiwa N2]
+  8x N1: 任務 [bluskyo N1, elzup N1]
+  3x N1: 何も [bluskyo N1, kaiwa N3]
+  2x N1: 作戦 [bluskyo N1, elzup N1, kaiwa N1]
+  1x N3: 価値 [bluskyo N3, elzup N3, kaiwa N3]
+  1x N2: 信頼 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N3: 倒す [bluskyo N3, elzup N3]
+  1x N2: 偶然 [bluskyo N3, elzup N3, kaiwa N2]
+  4x N2: 全力 [elzup N2, kaiwa N2]
+  16x N1: 兵士 [bluskyo N1, elzup N1]
+  2x N1: 助け [bluskyo N1, elzup N1]
+  2x N3: 努力 [bluskyo N3, elzup N3, kaiwa N3]
+  1x N2: 勇気 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N3: 勝ち [bluskyo N3, elzup N3]
+  2x N2: 勝負 [bluskyo N2, elzup N2, kaiwa N2]
+  3x N3: 協力 [bluskyo N3, elzup N3, kaiwa N3]
+  1x N1: 取引 [elzup N1, kaiwa N1]
+  1x N1: 台本 [bluskyo N1, elzup N1]
+  5x N1: 国民 [bluskyo N3, elzup N3, kaiwa N1]
+  1x N3: 報告 [bluskyo N3, elzup N3, kaiwa N3]
+  21x N2: 場面 [bluskyo N3, elzup N3, kaiwa N2]
+  3x N3: 守る [bluskyo N3, elzup N3, kaiwa N3]
+  1x N3: 尊敬 [bluskyo N3, elzup N3, kaiwa N3]
+  1x N3: 引っ張る [bluskyo N3, elzup N3, kaiwa N3]
+  1x N1: 微笑 [bluskyo N1, elzup N1]
+  1x N2: 応援 [bluskyo N2, elzup N3, kaiwa N3]
+  1x N3: 想像 [bluskyo N3, elzup N3, kaiwa N3]
+  1x N3: 感じ [bluskyo N3, elzup N3]
+  1x N3: 感心 [bluskyo N3, elzup N3, kaiwa N3]
+  3x N1: 懸命 [elzup N2, kaiwa N1]
+  1x N2: 成長 [bluskyo N3, elzup N3, kaiwa N2]
+  2x N3: 我慢 [bluskyo N3, elzup N3, kaiwa N3]
+  2x N3: 戦い [bluskyo N3, elzup N3]
+  2x N3: 戦う [bluskyo N3, elzup N3, kaiwa N3]
+  1x N1: 手当 [elzup N1, kaiwa N1]
+  1x N1: 指示 [bluskyo N1, kaiwa N1]
+  1x N1: 挑戦 [bluskyo N1, elzup N3]
+  1x N3: 支える [bluskyo N3, elzup N3]
+  2x N2: 攻撃 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N2: 整う [bluskyo N2, elzup N2, kaiwa N2]
+  2x N2: 書道 [bluskyo N2, elzup N2, kaiwa N2]
+  1x N3: 最高 [bluskyo N3, elzup N3]
+  1x N1: 月日 [bluskyo N1, elzup N2, kaiwa N1]
+  3x N3: 期待 [bluskyo N3, elzup N3, kaiwa N3]
+  1x N1: 構える [bluskyo N1, elzup N1, kaiwa N1]
+  1x N2: 武器 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N3: 残り [bluskyo N3, elzup N3]
+  1x N3: 決心 [bluskyo N3, elzup N3]
+  1x N1: 治療 [bluskyo N1, elzup N3, kaiwa N2]
+  2x N2: 無事 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N1: 片付け [bluskyo N1, elzup N3]
+  1x N1: 率いる [bluskyo N1, elzup N1]
+  19x N3: 王様 [bluskyo N3, elzup N3]
+  1x N3: 申し訳 [bluskyo N3, elzup N3]
+  1x N2: 真似 [bluskyo N3, elzup N3, kaiwa N2]
+  3x N1: 真剣 [bluskyo N3, elzup N3, kaiwa N1]
+  1x N2: 瞬間 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N3: 祝い [bluskyo N3, elzup N3]
+  1x N3: 秘密 [bluskyo N3, elzup N3, kaiwa N3]
+  1x N3: 突然 [bluskyo N3, elzup N3, kaiwa N3]
+  1x N3: 笑顔 [bluskyo N3, elzup N3, kaiwa N3]
+  2x N2: 群れ [bluskyo N2, elzup N2, kaiwa N2]
+  1x N2: 芝居 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N2: 裏切る [bluskyo N3, elzup N3, kaiwa N2]
+  1x N1: 襲う [bluskyo N1, elzup N1, kaiwa N1]
+  1x N1: 認める [bluskyo N1, elzup N3]
+  1x N2: 読書 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N1: 諦め [bluskyo N1, elzup N1]
+  5x N2: 責任 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N1: 資格 [bluskyo N1, elzup N3, kaiwa N2]
+  1x N1: 迷惑 [bluskyo N3, elzup N3, kaiwa N1]
+  1x N1: 過ち [bluskyo N1, elzup N1, kaiwa N1]
+  1x N1: 達成 [bluskyo N1, elzup N1, kaiwa N2]
+  1x N2: 隠れる [bluskyo N3, elzup N3, kaiwa N2]
+  1x N3: 集中 [bluskyo N3, elzup N3, kaiwa N3]
+  2x N3: 願い [bluskyo N3, elzup N3]
+total temuan di atas N5: 261
 
 Catatan: semua angka di atas adalah diagnostik tanpa ambang lolos/gagal.
 Keputusan akhir ada di tangan pembaca (lihat SKILL.md Langkah 5-6).

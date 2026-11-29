@@ -63,5 +63,10 @@ di-override dengan env `JLPT_SKILLS_ROOT`.
   indeks gabungan). Bila nomor bab tidak ada di data (mis. 会う —
   tidak ada di YAML MinnaNoDS), alat memberi perkiraan dari level
   JLPT kata itu dan menandainya sebagai perkiraan.
+- **Bab → pola bunpou** (baru di v2.0.3, tanpa alat baru): daftar pola
+  tiap bab Shokyū II ada di `jlpt/data/minna/minna-grammar-syllabus.csv`
+  (93 pola, Bab 18 + 26–50). Alur scan offline: `minna_lesson` (kata → nomor
+  bab) lalu cari pola bab itu di tabel silabus — lihat
+  `jlpt/references/minna-lesson-map.md` (§ Silabus bunpou per bab).
 - `check_text` memakai fungsi `analyze()` yang sama dengan
   `jlpt/scripts/metrik.py`, jadi angkanya identik dengan CLI.

@@ -36,10 +36,10 @@ JLPT-Skills/
 │       ├── vocab/               # vocabulary per source (Bluskyo, elzup, kaiwa.live, noken)
 │       ├── kanji/               # Bluskyo kanji 2,211 + kaiwa.live strokes 2,061
 │       ├── grammar/             # combined grammar index 993 patterns + hanabira + jpnotes
-│       ├── minna/               # MinnaNoDS 2,692 + k1ng440 2,156 + per-lesson counts
+│       ├── minna/               # MinnaNoDS 2,692 + k1ng440 2,156 + per-lesson counts + grammar syllabus 93 patterns
 │       ├── noken/               # N5 lessons/kanji/verbs/references (205 files)
 │       ├── curriculum/          # kaiwa.live curriculum 140 lessons + Minna 50
-│       └── practice/            # jpnotes question bank 19,382 + DLUT 3,489 + exercise design
+│       └── practice/            # jpnotes question bank 19,382 + DLUT 3,489 + on-kun 24 + exercise design
 ├── humanizer-jepang/            # humanizer-jepang skill (N4, in depth)
 │   ├── SKILL.md
 │   ├── README-UNTUK-AGENT.txt
@@ -231,6 +231,9 @@ than the others, the strictest terms apply to that source's content.
   multi-subject quiz platform by tianxingleo (code Apache-2.0; question content
   © 3A Corporation et al., fair use for study only, not commercial).
   https://github.com/tianxingleo/dlut-nihongo-quiz
+- **On/kun reading questions (24, N4)** — bundle-authored from the verified
+  wrong-book (rekap 2026-11-29 §3); DLUT format, Indonesian text; on'yomi in
+  katakana / kun'yomi in hiragana.
 
 ### Learning resources & onomatopoeia
 
@@ -346,7 +349,7 @@ or any rights holder requests removal, the affected data will be removed promptl
   level; per-source table of 42 patterns — all with a bundle decision;
  121 index rows with ≥2 different levels in `level_sumber`
   (cross-source conflicts) flagged per row; 14/14 spot-check), 8 patterns decided N2 via the "hardest level" rule (つつある, にわたって, ものではない, ものなら, 一方だ, 次第, かと思うと, ないわけにはいかない) — Bunpro checked in v2.0.1: わけだ and とは限らない moved to N3 on verified Bunpro N3, and 6 more (くせに, うちに, に決まって, 気味, っぱなし, っぽい) moved to N3 in fix1 on second-source evidence (see 2.0.1 entry); full Minna data (MinnaNoDS 2,692 + k1ng440 2,156), jpnotes
-  lessons 93 files, question banks jpnotes 19,382 + DLUT 3,489, kaiwa.live
+  lessons 93 files, question banks jpnotes 19,382 + DLUT 3,489 + on-kun 24, kaiwa.live
   curriculum, patterns/methods in `docs/patterns.md`, exercise design in
   `jlpt/data/practice/README.md`. Boundary levels decided (Bunpro decides
   when sources differ, per-source in `jlpt/data/level-per-source.csv`);

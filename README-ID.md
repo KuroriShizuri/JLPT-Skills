@@ -37,10 +37,10 @@ JLPT-Skills/
 │       ├── vocab/               # kosakata per sumber (Bluskyo, elzup, kaiwa.live, noken)
 │       ├── kanji/               # kanji Bluskyo 2.211 + goresan kaiwa.live 2.061
 │       ├── grammar/             # indeks pola gabungan 993 pola + hanabira + jpnotes
-│       ├── minna/               # MinnaNoDS 2.692 + k1ng440 2.156 + hitungan per bab
+│       ├── minna/               # MinnaNoDS 2.692 + k1ng440 2.156 + hitungan per bab + silabus bunpou 93 pola
 │       ├── noken/               # pelajaran/kanji/verba/referensi N5 (205 berkas)
 │       ├── curriculum/          # kurikulum kaiwa.live 140 pelajaran + Minna 50
-│       └── practice/            # bank soal jpnotes 19.382 + DLUT 3.489 + desain latihan
+│       └── practice/            # bank soal jpnotes 19.382 + DLUT 3.489 + on-kun 24 + desain latihan
 ├── humanizer-jepang/            # skill humanizer-jepang (N4, mendalam)
 │   ├── SKILL.md
 │   ├── README-UNTUK-AGENT.txt
@@ -233,6 +233,9 @@ than the others, the strictest terms apply to that source's content.
   multi-subject quiz platform by tianxingleo (code Apache-2.0; question content
   © 3A Corporation et al., fair use for study only, not commercial).
   https://github.com/tianxingleo/dlut-nihongo-quiz
+- **Soal bacaan on/kun (24, N4)** — disusun bundle dari buku-salah yang
+  terverifikasi (rekap 2026-11-29 §3); format DLUT, teks Indonesia; on'yomi
+  katakana / kun'yomi hiragana.
 
 ### Learning resources & onomatopoeia
 
@@ -346,7 +349,7 @@ or any rights holder requests removal, the affected data will be removed promptl
   bundle; 121 baris indeks dengan ≥2 level berbeda di `level_sumber`
   (konflik antar-sumber) ditandai per baris; spot-check 14/14; 8 pola diputuskan N2 lewat aturan "level tersulit" (つつある, にわたって, ものではない, ものなら, 一方だ, 次第, かと思うと, ないわけにはいかない) — Bunpro dicek di v2.0.1: わけだ dan とは限らない pindah ke N3 (lihat entri 2.0.1), dan 6 lagi (くせに, うちに, に決まって, 気味, っぱなし, っぽい) pindah ke N3 di fix1 atas riset kedua, data Minna penuh (MinnaNoDS 2.692 +
   k1ng440 2.156), pelajaran jpnotes 93 berkas, bank soal jpnotes
-  19.382 + DLUT 3.489, kurikulum kaiwa.live, pola/metode di
+  19.382 + DLUT 3.489 + on-kun 24, kurikulum kaiwa.live, pola/metode di
   `docs/patterns.md`, desain latihan di `jlpt/data/practice/README.md`.
   Level batas diputuskan (Bunpro penentu kalau sumber berbeda,
   per-sumber di `jlpt/data/level-per-source.csv`); taksonomi naturalness

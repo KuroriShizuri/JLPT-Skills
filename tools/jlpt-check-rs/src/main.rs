@@ -16,7 +16,7 @@ use std::fs;
 use std::io::{self, Read};
 use std::process::exit;
 
-const VERSION: &str = "2.0.1";
+const VERSION: &str = "2.0.3";
 
 // ---------------------------------------------------------------------------
 // Guard: mengembalikan true artinya LEWATI temuan ini (positif palsu).
@@ -92,6 +92,14 @@ fn guard_check(text: &[char], start: usize, end: usize, g: Guard) -> bool {
                 return true;
             }
             if prev(text, start, 2) == "なく" {
+                return true;
+            }
+            // Renyoukei なる setelah i-adjective: 〜くなる (v2.0.3
+            // §2.2). Batasan: 〜なり asli setelah kata kerja-く
+            // (書くなり, 聞くなり) ikut tidak ditandai — trade-off
+            // yang diterima karena なる jauh lebih sering muncul di
+            // teks N4 daripada 〜なり.
+            if prev1 == Some('く') {
                 return true;
             }
             false
@@ -665,10 +673,389 @@ fn level_rank(level: &str) -> u8 {
     }
 }
 
-fn collect_findings(text_flat: &[char], level: &str) -> Vec<(usize, &'static str)> {
+// ---------------------------------------------------------------------------
+// Deteksi kata dari data/vocab-combined-index.csv (v2.0.3, §2.1).
+// Cermin _load_vocab_index() + _csv_word_findings() di metrik.py.
+// Aturan masuk daftar flag: panjang >= 2; tercantum di >= 2 dari 3
+// sumber level (bluskyo/elzup/kaiwa); SEMUA level yang tercantum >= N3
+// (satu sumber N5/N4 = veto); tidak di daftar kurasi N3PLUS_WORDS;
+// tidak sama dengan pola literal; tidak di daftar pengecualian
+// substring (12 kata); tidak punya minna_lesson di bacaan mana pun
+// (level dan minna digabung PER KATA lintas bacaan — satu bacaan yang
+// bilang N5/N4 atau ada di Minna mem-veto seluruh kata); bukan さん.
+// Hasil: 5.638 kata masuk daftar flag (diukur 29 Nov 2026; tes regresi
+// v203_regression.py dan unit test di bawah mengunci angka ini).
+// ---------------------------------------------------------------------------
+
+use std::collections::{HashMap, HashSet};
+
+// Kana baris-i/e (akhiran batang kata kerja renyoukei).
+const CSV_WORD_STEM_END: &[char] = &['い', 'き', 'ぎ', 'し', 'ち', 'に', 'ひ', 'み', 'り', 'え', 'け', 'げ', 'せ', 'て', 'ね', 'へ', 'め', 'れ'];
+// Yang mengikuti batang: kelanjutan infleksi + pemisah kalimat.
+const CSV_WORD_STEM_NEXT: &[char] = &['ま', 'た', 'て', 'な', 'る', '、', '。', '！', '？', '」', '』', '）', '…'];
+// Pemisah kalimat di dalam CSV_WORD_STEM_NEXT.
+const CSV_WORD_STEM_SEPARATORS: &[char] = &['、', '。', '！', '？', '」', '』', '）', '…'];
+// Kata non-verba yang diketahui: dikecualikan dari aturan pemisah SAJA
+// (F-AF-1). Batasan yang diketahui: kata non-verba lain yang berakhiran
+// kana baris-i/e (mis. i-adjective 悔しい。) masih ikut tertekan bila
+// diikuti pemisah — butuh data POS per kata, di luar ronde ini.
+const CSV_WORD_STEM_SEPARATOR_EXEMPT: &[&str] = &["ごめんなさい"];
+// Kata yang sudah dikenal sebagai kata mandiri dan mengandung fragmen
+// kata-flag sebagai substring permukaan (F-A-4 + F-AF-2).
+const CSV_WORD_KNOWN: &[&str] = &["モンスター", "考え直す", "考え込む", "考え直し", "考え込み", "簡単に", "気持ち", "第一部"];
+const CSV_WORD_SUFFIX_DENYLIST: &[&str] = &["さん"];
+// Kata yang string-nya merupakan substring pola tata bahasa (atau pola
+// itu sendiri): fenomena sudah dihitung detektor pola.
+const CSV_WORD_SUBSTRING_DENYLIST: &[&str] = &[
+    "うがい", "かもしれない", "がる", "しまう", "どうか", "きっかけ",
+    "しょうがない", "たまらない", "ついで", "一方", "違い", "違いない",
+];
+
+struct VocabIndex {
+    // (kata, label tersulit, "bluskyo N1, elzup N3") — diurutkan per kata.
+    flag: Vec<(String, String, String)>,
+    // Himpunan veto tumpang-tindih: kata flag ∪ kurasi ∪ literal pola
+    // ∪ kata yang sudah dikenal.
+    veto: HashSet<String>,
+    // Panjang terpanjang (karakter) di himpunan veto.
+    maks: usize,
+}
+
+fn csv_level_rank(lv: &str) -> Option<u8> {
+    match lv {
+        "N5" => Some(1),
+        "N4" => Some(2),
+        "N3" => Some(3),
+        "N2" => Some(4),
+        "N1" => Some(5),
+        _ => None,
+    }
+}
+
+fn csv_rank_label(rank: u8) -> &'static str {
+    match rank {
+        1 => "N5",
+        2 => "N4",
+        3 => "N3",
+        4 => "N2",
+        _ => "N1",
+    }
+}
+
+fn pattern_literal_set() -> HashSet<&'static str> {
+    let mut s = HashSet::new();
+    for list in [N4_PATTERNS, N3PLUS_PATTERNS, N2_PATTERNS, N1_PATTERNS, ARCHAIC_PATTERNS] {
+        for pat in list.iter() {
+            s.insert(pat.pat);
+        }
+    }
+    s
+}
+
+// Parser baris CSV minimal: koma pemisah, field "..." boleh berisi koma,
+// "" di dalam field berpetik = satu ".
+fn parse_csv_line(line: &str) -> Vec<String> {
+    let mut fields = Vec::new();
+    let mut cur = String::new();
+    let mut chars = line.chars().peekable();
+    let mut in_quotes = false;
+    while let Some(c) = chars.next() {
+        if in_quotes {
+            if c == '"' {
+                if chars.peek() == Some(&'"') {
+                    chars.next();
+                    cur.push('"');
+                } else {
+                    in_quotes = false;
+                }
+            } else {
+                cur.push(c);
+            }
+        } else if c == '"' && cur.is_empty() {
+            in_quotes = true;
+        } else if c == ',' {
+            fields.push(std::mem::take(&mut cur));
+        } else {
+            cur.push(c);
+        }
+    }
+    fields.push(cur);
+    fields
+}
+
+fn find_vocab_csv() -> Option<std::path::PathBuf> {
+    // 1. Relatif terhadap executable (naik sampai 6 tingkat — biner di
+    //    target/release/ butuh 4 tingkat ke root repo).
+    if let Ok(exe) = env::current_exe() {
+        let mut dir = exe.parent().map(|p| p.to_path_buf());
+        for _ in 0..6 {
+            match dir {
+                Some(d) => {
+                    let cand = d.join("jlpt").join("data").join("vocab-combined-index.csv");
+                    if cand.is_file() {
+                        return Some(cand);
+                    }
+                    dir = d.parent().map(|p| p.to_path_buf());
+                }
+                None => break,
+            }
+        }
+    }
+    // 2. Relatif terhadap direktori kerja (naik sampai 6 tingkat).
+    if let Ok(cwd) = env::current_dir() {
+        let mut dir = Some(cwd);
+        for _ in 0..6 {
+            match dir {
+                Some(d) => {
+                    let cand = d.join("jlpt").join("data").join("vocab-combined-index.csv");
+                    if cand.is_file() {
+                        return Some(cand);
+                    }
+                    dir = d.parent().map(|p| p.to_path_buf());
+                }
+                None => break,
+            }
+        }
+    }
+    None
+}
+
+fn load_vocab_index() -> VocabIndex {
+    let empty = VocabIndex { flag: Vec::new(), veto: HashSet::new(), maks: 0 };
+    let path = match find_vocab_csv() {
+        Some(p) => p,
+        None => {
+            eprintln!("jlpt-check: peringatan: data/vocab-combined-index.csv tidak ditemukan — deteksi kata hanya memakai daftar kurasi.");
+            return empty;
+        }
+    };
+    let content = match fs::read_to_string(&path) {
+        Ok(c) => c,
+        Err(_) => {
+            eprintln!("jlpt-check: peringatan: tidak bisa membaca {} — deteksi kata hanya memakai daftar kurasi.", path.display());
+            return empty;
+        }
+    };
+    let pola_literal = pattern_literal_set();
+    let kurasi: HashSet<&str> = N3PLUS_WORDS.iter().map(|p| p.pat).collect();
+    let mut lines = content.lines();
+    let header = match lines.next() {
+        Some(h) => parse_csv_line(h),
+        None => return empty,
+    };
+    let col = |name: &str| -> Option<usize> { header.iter().position(|h| h == name) };
+    let (c_expr, c_bluskyo, c_elzup, c_kaiwa, c_minna) = match (col("expression"), col("level_bluskyo"), col("level_elzup"), col("level_kaiwa"), col("minna_lesson")) {
+        (Some(a), Some(b), Some(c), Some(d), Some(e)) => (a, b, c, d, e),
+        _ => return empty,
+    };
+    let sources: [(&str, usize); 3] = [("bluskyo", c_bluskyo), ("elzup", c_elzup), ("kaiwa", c_kaiwa)];
+    let mut per_kata: HashMap<String, HashMap<&'static str, HashSet<u8>>> = HashMap::new();
+    let mut minna_kata: HashSet<String> = HashSet::new();
+    for line in lines {
+        let line = line.strip_suffix('\r').unwrap_or(line);
+        if line.is_empty() {
+            continue;
+        }
+        let row = parse_csv_line(line);
+        let get = |i: usize| -> &str { row.get(i).map(|s| s.as_str()).unwrap_or("") };
+        let expr = get(c_expr).trim().to_string();
+        if expr.chars().count() < 2 {
+            continue;
+        }
+        if kurasi.contains(expr.as_str()) || pola_literal.contains(expr.as_str()) {
+            continue;
+        }
+        if !get(c_minna).trim().is_empty() {
+            minna_kata.insert(expr);
+            continue;
+        }
+        let levels = per_kata.entry(expr).or_insert_with(HashMap::new);
+        for (src, ci) in sources.iter() {
+            for lv in get(*ci).split(';') {
+                let lv = lv.trim();
+                if let Some(rank) = csv_level_rank(lv) {
+                    levels.entry(src).or_insert_with(HashSet::new).insert(rank);
+                }
+            }
+        }
+    }
+    let mut flag: Vec<(String, String, String)> = Vec::new();
+    for (expr, levels) in per_kata.iter() {
+        if minna_kata.contains(expr) {
+            continue;
+        }
+        if levels.len() < 2 {
+            continue;
+        }
+        if !levels.values().all(|lvset| lvset.iter().all(|&r| r >= 3)) {
+            continue;
+        }
+        if CSV_WORD_SUBSTRING_DENYLIST.contains(&expr.as_str()) {
+            continue;
+        }
+        if CSV_WORD_SUFFIX_DENYLIST.contains(&expr.as_str()) {
+            continue;
+        }
+        let tersulit = *levels.values().flat_map(|s| s.iter()).max().unwrap();
+        let mut per_sumber = String::new();
+        for (src, _) in sources.iter() {
+            if let Some(lvset) = levels.get(src) {
+                let hardest = *lvset.iter().max().unwrap();
+                if !per_sumber.is_empty() {
+                    per_sumber.push_str(", ");
+                }
+                per_sumber.push_str(&format!("{} {}", src, csv_rank_label(hardest)));
+            }
+        }
+        flag.push((expr.clone(), csv_rank_label(tersulit).to_string(), per_sumber));
+    }
+    flag.sort();
+    let mut veto: HashSet<String> = HashSet::new();
+    for (w, _, _) in flag.iter() {
+        veto.insert(w.clone());
+    }
+    for w in kurasi.iter() {
+        veto.insert(w.to_string());
+    }
+    for w in pola_literal.iter() {
+        veto.insert(w.to_string());
+    }
+    for w in CSV_WORD_KNOWN.iter() {
+        veto.insert(w.to_string());
+    }
+    let maks = veto.iter().map(|w| w.chars().count()).max().unwrap_or(0);
+    VocabIndex { flag, veto, maks }
+}
+
+fn find_subslice(hay: &[char], needle: &[char], from: usize) -> Option<usize> {
+    if needle.is_empty() || hay.len() < needle.len() || from > hay.len() - needle.len() {
+        return None;
+    }
+    let mut i = from;
+    while i + needle.len() <= hay.len() {
+        if hay[i..i + needle.len()] == *needle {
+            return Some(i);
+        }
+        i += 1;
+    }
+    None
+}
+
+fn csv_word_findings(text_flat: &[char], vocab: &VocabIndex) -> Vec<(usize, String)> {
+    let mut out = Vec::new();
+    if vocab.flag.is_empty() {
+        return out;
+    }
+    let chars: HashSet<char> = text_flat.iter().copied().collect();
+    for (word, label, per_sumber) in vocab.flag.iter() {
+        let wchars: Vec<char> = word.chars().collect();
+        if wchars.is_empty() || !chars.contains(&wchars[0]) {
+            continue;
+        }
+        let mut n = 0;
+        let mut start = 0;
+        while let Some(i) = find_subslice(text_flat, &wchars, start) {
+            start = i + 1;
+            let end = i + wchars.len();
+            // Penjaga tumpang-tindih: ada kata lain (flag/kurasi/pola/
+            // kata yang sudah dikenal) yang bertumpang-tindih dengan
+            // rentang kata ini — kata ini bukan kata yang berdiri
+            // sendiri, lewati. Kata yang sama persis di rentang yang
+            // tumpang-tindih tidak membatalkan dirinya sendiri.
+            let mut vetoed = false;
+            let j_lo = i.saturating_sub(vocab.maks.saturating_sub(1));
+            'outer: for j in j_lo..end {
+                let l_max = vocab.maks.min(text_flat.len() - j);
+                for l in wchars.len()..=l_max {
+                    if j + l > i && (j, l) != (i, wchars.len()) {
+                        let cand: String = text_flat[j..j + l].iter().collect();
+                        if cand != *word && vocab.veto.contains(&cand) {
+                            vetoed = true;
+                            break 'outer;
+                        }
+                    }
+                }
+            }
+            if vetoed {
+                continue;
+            }
+            // Batang kata kerja: kata berakhiran kana baris-i/e yang
+            // langsung diikuti ま/た/て/な/る/、/。/！/？/」/』/）/…
+            // adalah batang (renyoukei), bukan kata mandiri.
+            // Pengecualian: kata yang diawali お (bentuk sopan nomina)
+            // dan kata non-verba yang diketahui (ごめんなさい) bila
+            // yang mengikutinya pemisah kalimat — kelanjutan infleksi
+            // tetap menekan.
+            let last = wchars[wchars.len() - 1];
+            if CSV_WORD_STEM_END.contains(&last)
+                && end < text_flat.len()
+                && CSV_WORD_STEM_NEXT.contains(&text_flat[end])
+            {
+                let o_prefixed = i > 0 && text_flat[i - 1] == 'お';
+                let exempt_sep = CSV_WORD_STEM_SEPARATOR_EXEMPT.contains(&word.as_str())
+                    && CSV_WORD_STEM_SEPARATORS.contains(&text_flat[end]);
+                if !o_prefixed && !exempt_sep {
+                    continue;
+                }
+            }
+            n += 1;
+        }
+        if n > 0 {
+            out.push((n, format!("{}: {} [{}]", label, word, per_sumber)));
+        }
+    }
+    out
+}
+
+// Baris furigana (artefak ekstraksi PDF): bacaan hiragana kata kanji,
+// ditulis ber-spasi antar-morfem. Cermin _baris_furigana() di metrik.py.
+fn is_furigana_line(line: &str) -> bool {
+    let s = line.trim();
+    if s.is_empty() || (!s.contains(' ') && !s.contains('\t')) {
+        return false;
+    }
+    // Kanji / Latin / angka.
+    if s.chars().any(|c| ('\u{4e00}'..='\u{9fff}').contains(&c) || c.is_ascii_alphanumeric()) {
+        return false;
+    }
+    // Katakana (kecuali ー untuk vokal panjang).
+    if s.chars().any(|c| c != '\u{30fc}' && ('\u{30a0}'..='\u{30ff}').contains(&c)) {
+        return false;
+    }
+    // Tanda baca kalimat.
+    if s.chars().any(|c| matches!(c, '。' | '！' | '？' | '、')) {
+        return false;
+    }
+    // Harus mengandung hiragana.
+    if !s.chars().any(|c| ('\u{3040}'..='\u{309f}').contains(&c)) {
+        return false;
+    }
+    // Hanya hiragana + spasi + spasi ideografik + form feed + ー.
+    if s.chars().any(|c| !(('\u{3040}'..='\u{309f}').contains(&c) || c.is_whitespace() || c == '\u{3000}' || c == '\x0c' || c == '\u{30fc}')) {
+        return false;
+    }
+    true
+}
+
+// Buang baris furigana, lalu hapus semua spasi/baris baru.
+// Cermin _ratakan_teks() di metrik.py. TANPA penanda batas (F-AF-3
+// DITOLAK: penanda memperbaiki あら tapi merusak ごめんなさい dan
+// 助け — jahitan あら tetap = 1).
+fn ratakan_teks(text: &str) -> Vec<char> {
+    let mut out = Vec::new();
+    for line in text.split('\n') {
+        if is_furigana_line(line) {
+            continue;
+        }
+        out.extend(line.chars().filter(|c| !c.is_whitespace()));
+    }
+    out
+}
+
+fn collect_findings(text_flat: &[char], level: &str, vocab: &VocabIndex) -> Vec<(usize, String)> {
     let target = level_rank(level);
     let mut seen: Vec<&str> = Vec::new();
-    let mut out = Vec::new();
+    let mut out: Vec<(usize, String)> = Vec::new();
     for list in [N4_PATTERNS, N3PLUS_PATTERNS, N2_PATTERNS, N1_PATTERNS, ARCHAIC_PATTERNS] {
         for pat in list.iter() {
             if seen.contains(&pat.pat) {
@@ -679,14 +1066,19 @@ fn collect_findings(text_flat: &[char], level: &str) -> Vec<(usize, &'static str
                 let pchars: Vec<char> = pat.pat.chars().collect();
                 let n = count_pattern(text_flat, &pchars, pat.guard);
                 if n > 0 {
-                    out.push((n, pat.note));
+                    out.push((n, pat.note.to_string()));
                 }
             }
         }
     }
-    out.extend(regex_findings(text_flat, level));
+    for (n, note) in regex_findings(text_flat, level) {
+        out.push((n, note.to_string()));
+    }
     if level == "N5" || level == "N4" {
-        out.extend(collect_from_lists(text_flat, &[N3PLUS_WORDS]));
+        for (n, note) in collect_from_lists(text_flat, &[N3PLUS_WORDS]) {
+            out.push((n, note.to_string()));
+        }
+        out.extend(csv_word_findings(text_flat, vocab));
     }
     out
 }
@@ -933,6 +1325,9 @@ fn main() {
             }
         }
     };
+    // Samakan dengan open() Python (universal newlines): \r\n dan \r
+    // menjadi \n, supaya total karakter sama dengan metrik.py.
+    let text = text.replace("\r\n", "\n").replace('\r', "\n");
 
     let chars: Vec<char> = text.chars().collect();
     let total_chars = chars.len();
@@ -976,9 +1371,11 @@ fn main() {
     let final_counts: Vec<usize> = FINAL_PARTICLES.iter().map(|p| count_final_particle(&chars, p)).collect();
     let final_total: usize = final_counts.iter().sum();
 
-    // Deteksi pola memakai teks tanpa spasi/baris baru (sama seperti metrik.py).
-    let text_flat: Vec<char> = chars.iter().copied().filter(|c| !c.is_whitespace()).collect();
-    let findings = collect_findings(&text_flat, &level);
+    // Deteksi pola memakai teks tanpa spasi/baris baru (sama seperti metrik.py):
+    // _ratakan_teks juga membuang baris furigana (F-A-4).
+    let vocab = load_vocab_index();
+    let text_flat: Vec<char> = ratakan_teks(&text);
+    let findings = collect_findings(&text_flat, &level, &vocab);
     let total_findings: usize = findings.iter().map(|(n, _)| n).sum();
 
     let (kanji_target, vocab_target) = level_info(&level);
@@ -1020,4 +1417,28 @@ fn main() {
     println!();
     println!("Catatan: semua angka di atas adalah diagnostik tanpa ambang lolos/gagal.");
     println!("Keputusan akhir ada di tangan pembaca (lihat SKILL.md Langkah 5-6).");
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    // Angka daftar flag dikunci dengan metrik.py (v203_regression.py).
+    #[test]
+    fn csv_flag_count_locked() {
+        let vocab = load_vocab_index();
+        assert_eq!(vocab.flag.len(), 5638, "daftar flag CSV harus 5.638 kata");
+        assert_eq!(vocab.veto.len(), 5804, "himpunan veto harus 5.804 ekspresi");
+        assert_eq!(vocab.maks, 10, "panjang veto terpanjang harus 10 karakter");
+        assert!(vocab.flag.iter().any(|(w, _, _)| w == "ごめんなさい"));
+        assert!(vocab.flag.iter().any(|(w, _, _)| w == "悔しい"));
+    }
+
+    #[test]
+    fn furigana_lines_filtered() {
+        assert!(is_furigana_line("おうさま こくみん む あらわ ほうこく う"));
+        assert!(!is_furigana_line("王様：「国民から現れた」と報告を受けた。"));
+        assert!(!is_furigana_line("わたしはがくせいです。"));
+        assert!(!is_furigana_line("わたし は がくせい です。"));
+    }
 }

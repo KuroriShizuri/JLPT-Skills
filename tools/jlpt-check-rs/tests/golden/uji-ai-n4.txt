@@ -22,7 +22,16 @@ hiragana_ratio: 0.52 (manusia 0,30 / AI 0,48; bagus <= 0,42)
   1x N3: 妥協 -> ゆずる / がまんする
   1x N3: 実施する -> 行う / する
   1x N3: 不可欠 -> 大切 / 必要
-total temuan di atas N4: 4
+  1x N3: つまり [bluskyo N3, elzup N3, kaiwa N3]
+  1x N1: 効率 [bluskyo N1, elzup N1, kaiwa N1]
+  1x N1: 向上 [bluskyo N1, elzup N1, kaiwa N2]
+  2x N3: 大いに [bluskyo N3, elzup N3]
+  1x N1: 大幅 [bluskyo N1, elzup N1]
+  2x N1: 導入 [bluskyo N1, elzup N1, kaiwa N2]
+  1x N2: 成長 [bluskyo N3, elzup N3, kaiwa N2]
+  1x N1: 業務 [bluskyo N1, elzup N1, kaiwa N2]
+  1x N1: 正確 [bluskyo N3, elzup N3, kaiwa N1]
+total temuan di atas N4: 15
 
 Catatan: semua angka di atas adalah diagnostik tanpa ambang lolos/gagal.
 Keputusan akhir ada di tangan pembaca (lihat SKILL.md Langkah 5-6).

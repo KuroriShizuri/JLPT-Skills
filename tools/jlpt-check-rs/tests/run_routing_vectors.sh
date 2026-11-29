@@ -5,11 +5,13 @@
 # (collect_findings cabang per-level): くせに (N3 sejak v2.0.1 fix1),
 # にもかかわらず (N2), ものか (N2). Hasil yang diharapkan dihitung
 # dari LEVEL HASIL:
-#   くせに (N3) -> N5: 1, N4: 1, N3: 0, N2: 0, N1: 0
+#   くせに (N3) -> N5: 2, N4: 2, N3: 0, N2: 0, N1: 0 (+1 = けち N3, kata CSV)
 #   にもかかわらず, ものか (N2) -> N5: 1, N4: 1, N3: 1, N2: 0, N1: 0
 # (ditandai di target di bawah levelnya, tidak di levelnya sendiri / di atas).
 # Kalimat uji dipilih supaya HANYA pola itu yang ter-flag (tidak ada pola
 # lain di dalam kalimat).
+# v2.0.3: kalimat kuseni juga mengandung けち (N3, kata CSV) — harapan
+#   N5/N4 naik 1 -> 2; temuan sah, bukan bug routing.
 #
 # Pakai: bash tools/jlpt-check-rs/tests/run_routing_vectors.sh [biner-rust]
 #   biner default: tools/jlpt-check-rs/target/release/jlpt-check
@@ -44,7 +46,7 @@ total_rs() {
 for f in kuseni nimokakawarazu monoka; do
   for L in N5 N4 N3 N2 N1; do
     case "$f/$L" in
-      kuseni/N5|kuseni/N4) exp=1 ;;
+      kuseni/N5|kuseni/N4) exp=2 ;;
       nimokakawarazu/N5|nimokakawarazu/N4|nimokakawarazu/N3|monoka/N5|monoka/N4|monoka/N3) exp=1 ;;
       *) exp=0 ;;
     esac

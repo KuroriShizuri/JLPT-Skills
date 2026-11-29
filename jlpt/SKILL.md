@@ -5,7 +5,7 @@ description: "Cek dan sesuaikan teks bahasa Jepang ke level JLPT target (N5–N1
 
 # JLPT — Cek Level dan Sesuaikan Teks Jepang (N5–N1)
 
-**Versi 2.0.1, 29 November 2026.** Skill ini dibuat untuk pembelajar bahasa
+**Versi 2.0.3, 29 November 2026.** Skill ini dibuat untuk pembelajar bahasa
 Jepang yang mengerjakan tugas terjemahan, esai, dan latihan — dari N5 sampai
 N1. Masalah yang diselesaikan sama seperti `humanizer-jepang`: teks yang
 dihasilkan AI (atau ditulis tanpa sadar) memakai tata bahasa dan kosakata di
@@ -46,7 +46,7 @@ jaringan:
 | Indeks tata bahasa gabungan | `data/grammar/grammar-index-combined.csv` | 993 pola, kolom `level_bundle` = level final |
 | Data kanji | `data/kanji/` | Kanji Bluskyo 2.211 + goresan kaiwa.live 2.061 |
 | Data Minna penuh | `data/minna/` | MinnaNoDS 2.692 + k1ng440 2.156 + hitungan per bab |
-| Bank soal | `data/practice/` | Bank soal jpnotes 19.382 + DLUT 3.489 + desain latihan |
+| Bank soal | `data/practice/` | Bank soal jpnotes 19.382 + DLUT 3.489 + on-kun 24 (= 22.895) + desain latihan |
 | Pelajaran jpnotes | `references/jpnotes-lessons/` | 93 pelajaran + 5 daftar + 31 panduan |
 | Tabel level per-sumber | `data/level-per-source.csv` (dan `references/level-per-source.md`) | Putusan bundle per pola kalau sumber berbeda |
 
@@ -64,7 +64,7 @@ flowchart TD
     A1 -->|Narasi / Dialog / Laporan| A2[Target level: disebut? ya = itu;\ntidak = N4. Cabang: naturalness saja /\nlevel saja / keduanya / tidak disebut]
     A2 --> B{Jenis teks?}
     B -->|Narasi| C[Cek pola + kosakata + ritme]
-    B -->|Dialog| D[Cek pola + kosakata + ritme\n+ suara tokoh boleh kasar]
+    B -->|Dialog| D["Cek pola + kosakata + ritme\n+ suara tokoh: kasar + ciri karakter\n(bila disetujui user)"]
     C --> E[metrik.py / jlpt-check / MCP check_text\n+ klasifikasi temuan: LEVEL / JA-*]
     D --> E
     E --> F{Ada temuan?}
@@ -90,7 +90,10 @@ instruksi tambahan):**
   dan dilaporkan sebagai "lisan/slang, di luar JLPT" — bukan temuan
   LEVEL; di narasi dan laporan, slang ditandai. Detektor tidak bisa
   membedakan dialog dan narasi, jadi klasifikasikan tiap hit slang
-  dari konteksnya (metrik tetap menghitungnya). Target level
+  dari konteksnya (metrik tetap menghitungnya). Aturan yang sama berlaku
+  untuk **suara karakter**: bentuk tata bahasa di atas level target yang
+  merupakan ciri karakter tokoh di dialog boleh dipertahankan — lihat
+  "Pengecualian suara karakter di dialog" (Langkah 2). Target level
   menentukan pola mana yang ditandai. Kalau target tidak disebut, pakai
   N4 (lihat "Default dan cabang kerja" di bawah).
 - **A2 — Cabang kerja.** Tentukan dari permintaan user: "buat lebih
@@ -120,7 +123,7 @@ instruksi tambahan):**
   level dulu supaya pekerjaan naturalness tidak dikerjakan dua kali.
 
 **Aturan loop:** verifikasi ulang adalah wajib setelah setiap penulisan
-ulang. Loop berhenti kalau temuan di atas level sudah 0 — setelah hit slang di dialog dikeluarkan dan dilaporkan terpisah (metrik tetap menghitungnya, jadi jangan mengulang untuk hit yang sengaja dipertahankan) — (dan, kalau cabang naturalness aktif, skor naturalness sudah tidak punya temuan P1),
+ulang. Loop berhenti kalau temuan di atas level sudah 0 — setelah hit slang di dialog dan temuan suara karakter yang sengaja dipertahankan dikeluarkan dan dilaporkan terpisah (metrik tetap menghitungnya, jadi jangan mengulang untuk hit yang sengaja dipertahankan) — (dan, kalau cabang naturalness aktif, skor naturalness sudah tidak punya temuan P1),
 atau kalau manusia memutuskan sebuah penyimpangan dipertahankan (dicatat
 alasannya). Jangan pernah mengulang lebih dari 3 putaran tanpa bertanya
 ke user — kalau 3 putaran belum bersih, itu tanda teks sumbernya memang
@@ -143,7 +146,7 @@ berlaku, tanpa kecuali:
   natural) → cabang level saja: jalankan `scripts/metrik.py --level
   <TARGET>`, klasifikasikan temuan sebagai `LEVEL`, tulis ulang ke
   level target (Langkah 2–4), verifikasi ulang sampai temuan level 0
-  (setelah hit slang di dialog dikeluarkan dan dilaporkan terpisah).
+  (setelah hit slang di dialog dan temuan suara karakter yang sengaja dipertahankan dikeluarkan dan dilaporkan terpisah).
   Naturalness TIDAK dicek di jalur ini.
 - **Keduanya disebut** ("natural dan sesuai N4") → kedua cabang
   berurutan: LEVEL dulu, lalu naturalness (alasan urutannya di node I
@@ -176,7 +179,11 @@ bukan level penulisnya:
 Aturan pertama skill ini: **tidak ada satu pun pola di atas level target di
 dalam teks hasil.** Kalau sebuah makna hanya bisa disampaikan dengan pola di
 atas level, sampaikan dengan dua kalimat pada level target, atau sederhanakan
-maknanya. Jangan naikkan level demi kedengarannya "lebih bagus".
+maknanya. Jangan naikkan level demi kedengarannya "lebih bagus". Satu-satunya
+pengecualian: **suara karakter di dialog** — lihat "Pengecualian suara karakter
+di dialog" (Langkah 2): bentuk di atas level yang merupakan ciri karakter boleh
+dipertahankan, hanya dengan persetujuan user, dan dicatat sebagai "sengaja
+dipertahankan".
 
 ## Level target (parameter)
 
@@ -207,7 +214,9 @@ biarkan metrik yang menunjukkan apakah teksnya di atas atau di bawah itu.
    dibetulkan.
 2. **Hanya tata bahasa pada atau di bawah level target.** Pola apa pun di
    atas level target dilarang, kecuali user secara eksplisit meminta pola
-   tertentu dan paham artinya. Daftar pola yang wajib dihapus per level ada
+   tertentu dan paham artinya. Pengecualian dialog: bentuk di atas level yang
+   merupakan ciri karakter boleh dipertahankan — lihat "Pengecualian suara
+   karakter di dialog" (Langkah 2). Daftar pola yang wajib dihapus per level ada
    di `references/level-n5.md` (target N5), `humanizer-jepang` (target N4),
    `references/level-n3.md` (target N3), `references/level-n2-n1.md`
    (target N2/N1), dan dideteksi otomatis oleh `scripts/metrik.py --level`
@@ -308,7 +317,8 @@ tulisan bebas. Jalankan `scripts/metrik.py --level <TARGET>` (atau
 `jlpt-check --level <TARGET>`, atau alat MCP `check_text`) pada teks
 Jepang yang sudah ada untuk melihat penanda levelnya. Tentukan juga
 jenis teksnya — narasi atau dialog — karena dialog boleh memakai suara
-tokoh yang kasar (lihat flowchart, `docs/flowchart.md`).
+tokoh yang kasar dan ciri karakter yang disetujui user (lihat "Pengecualian
+suara karakter di dialog", Langkah 2, dan flowchart, `docs/flowchart.md`).
 
 ### Langkah 2 — Turunkan level tata bahasa
 
@@ -342,6 +352,8 @@ di luar JLPT" — bukan temuan LEVEL; di narasi dan laporan, slang
 ditandai. Detektor tidak bisa membedakan dialog dan narasi, jadi
 klasifikasikan tiap hit slang dari konteksnya (metrik tetap
 menghitungnya).
+
+**Pengecualian suara karakter di dialog (berlaku di semua level):** di DIALOG, bentuk tata bahasa di atas level target boleh DIPERTAHANKAN bila itu ciri karakter tokoh — bukan karena lupa menurunkan level. Syaratnya tiga: (1) bentuk itu muncul di dialog (ucapan tokoh), bukan di narasi; (2) user menyetujuinya secara eksplisit — tanyakan dulu, atau pakai keputusan user yang sudah tercatat untuk naskah itu; (3) tiap bentuk dicatat sebagai "sengaja dipertahankan" beserta lokasinya — jangan dilaporkan sebagai 0 temuan yang dipaksakan. Contoh bentuk yang dipertahankan (kamishibai v2): 6 temuan pola detector sengaja dipertahankan di dialog (〜ものだ 1x, 〜こそ 2x, 〜させん 1x, 〜さねえ 2x; kedua 〜さねえ berbentuk 逃がさねえぞ), ditambah kosakata cerita yang ikut dipertahankan sebagai suara karakter: さすが, 全力, 勝負, 私の勝ちね, 資格. Yang TIDAK dicakup pengecualian ini: pola di atas level target di narasi tetap diperbaiki; kosakata umum di atas level target di dialog tetap diturunkan, kecuali itu kosakata cerita (aturan 4) atau bagian dari suara karakter yang sudah disetujui. Detektor tidak bisa membedakan dialog dan narasi, jadi klasifikasikan tiap hit dari konteksnya (metrik tetap menghitungnya).
 
 ### Langkah 3 — Turunkan level kosakata dan kanji
 
@@ -380,25 +392,39 @@ muncul dan wajib diperiksa:
 7. **Terjemahan harfiah (kalke).** Periksa setiap kalimat: apakah orang
    Jepang pada level ini akan mengatakannya seperti ini?
 
+**Catatan ritme (CV) pada teks pembelajar.** Metrik ritme (CV) didokumentasikan lengkap di `humanizer-jepang/SKILL.md` bagian Metrik — ringkasnya: CV rendah pada teks pembelajar berkalimat pendek itu struktural, bukan otomatis tanda AI (contoh terukur: kamishibai v4, 360 kalimat, CV 0,51–0,52 → 0,59 setelah 22 gabungan kalimat, masih di bawah ambang bagus 0,70). Perbaiki ritme teks seperti itu dengan menggabungkan kalimat pendek yang berdekatan (～て/～が/～ので), bukan dengan memaksakan angka.
+
 ### Langkah 5 — Baca ulang sebagai pembelajar level target
 
 Baca hasil akhir dan tanyakan per kalimat: "Apakah saya (level target)
 akan menulis kalimat ini seperti ini?" Kalau tidak — karena polanya belum
 dipelajari, katanya belum dikenal, atau kanjinya belum dihafal — tulis
 ulang sampai jawabannya ya. Periksa juga: apakah ada informasi yang
-hilang? Apakah ada angka/nama yang berubah?
+hilang? Apakah ada angka/nama yang berubah? Kalau naskah punya versi
+romaji, lanjut ke Langkah 7 setelah Langkah 6.
 
 ### Langkah 6 — Ukur dan laporkan (verifikasi ulang wajib)
 
 Jalankan `scripts/metrik.py --level <TARGET>` (atau `jlpt-check
 --level <TARGET>`) pada hasil akhir. Laporkan: jumlah pola di atas level
-target (yang harus 0, setelah hit slang di dialog dikeluarkan dan
+target (yang harus 0, setelah hit slang di dialog dan temuan suara karakter yang sengaja dipertahankan dikeluarkan dan
 dilaporkan terpisah), rasio kanji, rata-rata dan simpangan baku panjang
 kalimat, jumlah 私は per 1000 karakter, dan penghubung formal per
 paragraf. Kalau ada penyimpangan dari ambang diagnostik, jelaskan
 sebabnya per kasus — jangan memaksakan angka dengan merusak kalimat.
 Kalau temuan masih di atas 0, kembali ke Langkah 2 (lihat flowchart).
-Maksimal 3 putaran tanpa bertanya ke user.
+Maksimal 3 putaran tanpa bertanya ke user. Kalau naskah punya versi
+romaji, sinkronkan (Langkah 7).
+
+### Langkah 7 — Sinkronisasi romaji (naskah dua versi)
+
+Berlaku kalau naskah punya dua versi: kanji (+ furigana) dan romaji — misalnya naskah kamishibai. **Setiap perubahan teks Jepang wajib diikuti perubahan romaji yang sama.** Romaji yang tidak ikut berubah adalah miss-translate: pembaca romaji membaca kalimat yang berbeda dari pembaca kanji.
+
+1. **Ubah versi kanji dulu sampai final** (Langkah 2–6), baru sinkronkan romajinya — jangan kerjakan keduanya bergantian, nanti ada perubahan yang terlewat.
+2. **Terapkan perubahan yang sama ke romaji.** Kalimat yang digabung, dihapus, atau diubah di kanji harus digabung, dihapus, atau diubah juga di romaji — termasuk pengulangan yang dihapus dan kalimat yang dipindah.
+3. **Normalisasi ejaan romaji.** Satu kata ditulis dengan satu ejaan di seluruh naskah — samakan dengan ejaan yang sudah ada di naskah. Sokuon っ ditulis sebagai konsonan ganda (konsonan berikutnya digandakan), bukan huruf っ yang tertinggal.
+4. **Verifikasi mekanis: cek hitungan kata per adegan.** Untuk kata kunci cerita, hitung kemunculannya di versi kanji dan di versi romaji, per adegan, lalu bandingkan — angkanya harus sama. Contoh kata kunci dari kamishibai v4: 将軍/shougun 21=21, 御台所/midaidokoro 1=1, 兵士/heishi 20=20, 剣/ken 25=25. Kalau hitungannya tidak sama, ada kalimat yang berubah di satu versi saja — cari kalimatnya dan perbaiki.
+5. **Baca ulang romaji per adegan** setelah sinkronisasi. Cek hitungan kata adalah verifikasi, bukan pengganti membaca — ejaan yang salah tetap bisa lolos hitungan kata.
 
 ## Alur belajar (pola learnbot, data dibundel)
 
@@ -488,6 +514,8 @@ diizinkan di N3). Yang dipertahankan: 〜ものだ (N3, diizinkan di N3);
 よくも (kosakata, bukan pola — tidak dideteksi); させん (dialog —
 lisan/slang, di luar JLPT — dipertahankan dan dilaporkan sebagai slang,
 bukan temuan LEVEL; lihat aturan slang di atas, berlaku di semua level).
+Kalau targetnya N4, 〜ものだ di dialog ini hanya boleh dipertahankan lewat
+pengecualian suara karakter (dengan persetujuan user) — lihat Langkah 2.
 
 ## Metrik
 
@@ -593,6 +621,7 @@ mereka sebagai data.
 
 ## Riwayat versi
 
+- **2.0.3 (29 November 2026): deteksi kata CSV + bank on-kun + silabus Minna + port Rust.** Detektor kata kini membaca `data/vocab-combined-index.csv` (5.638 kata flag: ≥2 dari 3 sumber, semua level ≥N3, veto Minna, agregasi per kata) + filter baris furigana (`_ratakan_teks`, `_baris_furigana`); kamishibai N4 19 → 231; guard 〜なり aturan 〜く (§2.2); pengecualian pemisah ごめんなさい; `_CSV_WORD_KNOWN` 8 entri. Silabus tata bahasa Minna Bab 18 + 26–50 (93 pola); bank soal on-kun 24 soal + buku-salah 3 entri (total bank soal 22.895); sinkronisasi romaji Langkah 7; pengecualian suara karakter (§2.6); dokumentasi CV (§2.7). Port Rust `jlpt-check` paritas penuh dengan Python (golden diregenerasi: kamishibai N4 19 → 231); MCP `analyze`/`check_text` kini meneruskan teks mentah seperti CLI (analyze() meratakan sendiri untuk temuan) — semua metrik MCP = CLI (perbaikan B2, fix1). Harapan FP/routing diperbarui dari output terukur (sebelumnya 48/58 + 28/30, kini 58/58 + 30/30 — 12 kegagalan adalah kata sah di atas N4, bukan cacat). Perbaikan pasca-validasi Opus (fix1–fix2): silabus — ことができる pindah ke Bab 18, contoh V-ないようにする Bab 36 diganti, arti utama V-てきます Bab 43 diganti menjadi 'pergi lalu kembali' (fix2, menggantikan catatan dua arti dari fix1); CSV 賛成 baris 13112 diperbaiki (mojibake → さんせい, dikunci tes F-A-6); penjelasan bank on-kun ok-te-004/ok-te-008 dan buku-salah diperbaiki (bacaan khusus 上手/手伝う; klaim 'seperti JLPT asli' dihapus). String versi output metrik.py sengaja dibekukan di 2.0.1 (kontrak golden).
 - **2.0.1 (29 November 2026): cek Bunpro + perbaikan detektor.** Semua 24
   pola yang kolom Bunpro-nya "?" dicek satu persatu (16 nilai terisi, 8 tetap
   "?" — lihat `docs/bunpro-checks-v201.md`); 16 pola N2 via "level tersulit"

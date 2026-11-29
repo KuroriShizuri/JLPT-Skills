@@ -45,6 +45,13 @@ And from the dlut-nihongo-quiz README (translated from the original Chinese):
 - The Minna vocabulary/question data in the bundle is a **study companion to the
   books**, not a replacement for them. Users are expected to own or use the
   Minna no Nihongo Shokyū I & II textbooks alongside it.
+- The grammar-syllabus table (`jlpt/data/minna/minna-grammar-syllabus.csv`,
+  new in v2.0.3) is a **bundle-authored compilation**: lesson-by-lesson
+  pattern names verified against public lesson lists, with original example
+  sentences written to follow the textbook sentence patterns — it is not
+  copied textbook text, except the kaiwa chapter-title sentences (Bab 31,
+  32, 34, 36, 37, 39, 40, 45, 46, 47, 48), which are quoted as chapter
+  titles and marked in the note column.
 - **No commercial use** of the Minna-derived data, ever.
 - If 3A Corporation or any rights holder asks for removal, the affected data is
   removed promptly (same 48-hour standard the dlut repo states).
