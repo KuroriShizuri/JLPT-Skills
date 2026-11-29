@@ -64,6 +64,7 @@ JLPT-Skills/
         ├── README.md
         └── tests/
             ├── golden/          # recorded Python output (7 vectors)
+            ├── vectors/         # bundled test inputs (4 files)
             └── run_golden.sh
 ```
 
@@ -136,6 +137,8 @@ guessed.
   at N5+N4 → hiragana-heavy), so only CV is ever a finding.
 - Rust `jlpt-check`: **all 7 golden vectors IDENTICAL** to Python
   (`bash tools/jlpt-check-rs/tests/run_golden.sh`); binary 553,312 bytes.
+  Test inputs are bundled in `tests/vectors/`, so the golden test runs
+  from a fresh clone; a missing vector fails loudly (exit 1), never skips.
 - MCP: smoke test passes — **19/19 checks** (`initialize`, `tools/list`, and all five tools
   (`analyze`, `check_text`, `vocab_level`, `minna_lesson`,
   `rewrite_guide`), including `analyze` (level 4 + naturalness 3 +

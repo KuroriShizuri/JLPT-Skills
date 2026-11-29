@@ -52,10 +52,13 @@ baris header).
 ```bash
 # Build dulu, lalu:
 bash tests/run_golden.sh
-# Harus mencetak IDENTICAL untuk semua 7 vektor.
+# Harus mencetak IDENTICAL untuk semua 7 vektor (jalan dari fresh
+# clone; vektor dibundel di tests/vectors/).
 ```
 
-Vektor uji (file sumbernya ada di repo induk / lingkungan pengujian):
+Vektor uji dibundel di repo (input di `tests/vectors/`, output Python
+yang direkam di `tests/golden/`). Bila satu berkas vektor hilang,
+`run_golden.sh` gagal keras (exit 1) — tidak pernah di-skip diam-diam.
 
 | Golden file | Vektor | Temuan yang diharapkan |
 |---|---|---|

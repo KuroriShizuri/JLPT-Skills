@@ -65,6 +65,7 @@ JLPT-Skills/
         ├── README.md
         └── tests/
             ├── golden/          # output Python yang direkam (7 vektor)
+            ├── vectors/         # input uji yang dibundel (4 berkas)
             └── run_golden.sh
 ```
 
@@ -138,6 +139,8 @@ humanizer), tidak ada pola yang ditebak levelnya.
   berat), jadi hanya CV yang pernah jadi temuan.
 - Rust `jlpt-check`: **semua 7 vektor golden IDENTICAL** dengan Python
   (`bash tools/jlpt-check-rs/tests/run_golden.sh`); biner 553.312 byte.
+  Input uji dibundel di `tests/vectors/`, jadi uji golden jalan dari
+  fresh clone; vektor yang hilang gagal keras (exit 1), tidak pernah di-skip.
 - MCP: smoke test lolos — **19/19 pemeriksaan** (`initialize`, `tools/list`, dan kelima alat
   (`analyze`, `check_text`, `vocab_level`, `minna_lesson`,
   `rewrite_guide`), termasuk `analyze` (level 4 + naturalness 3 +

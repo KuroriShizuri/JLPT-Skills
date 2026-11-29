@@ -6,17 +6,24 @@
 # baris pertama (header — nama alatnya beda, isinya sama); baris itu
 # dikecualikan dari diff.
 #
+# Vektor uji DIBUNDEL di tests/vectors/ (4 berkas input) — skrip ini
+# jalan dari fresh clone tanpa berkas di luar repo. Bila satu berkas
+# vektor hilang, skrip GAGAL KERAS (exit 1), bukan SKIP: hijau palsu
+# (0 vektor diuji tapi exit 0) adalah bug yang diperbaiki di v2.0.2.
+#
 # Pakai: bash tests/run_golden.sh [biner]
 #   biner default: target/release/jlpt-check (relatif terhadap root crate)
-#   Variabel env yang dipakai untuk menemukan berkas vektor uji:
+#   Variabel env untuk menimpa berkas vektor (opsional):
 #     UJI_AI, UJI_N4, KAMISHIBAI, UJI_N1
-#   (default: /tmp/uji-ai.txt, /tmp/uji-n4.txt,
-#    ~/workspace/tmp/kamishibai-kanji.txt, /tmp/uji-n1.txt)
+#   (default: tests/vectors/uji-ai.txt, tests/vectors/uji-n4.txt,
+#    tests/vectors/kamishibai-kanji.txt, tests/vectors/uji-n1.txt)
 #
-# Keluar 0 bila semua vektor IDENTICAL, 1 bila ada yang berbeda.
+# Keluar 0 bila semua 7 vektor IDENTICAL, 1 bila ada yang berbeda
+# ATAU ada berkas vektor yang hilang.
 
 set -u
-cd "$(dirname "$0")/.." || exit 1
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+cd "$SCRIPT_DIR/.." || exit 1
 
 BIN="${1:-target/release/jlpt-check}"
 if [ ! -x "$BIN" ]; then
@@ -25,16 +32,18 @@ if [ ! -x "$BIN" ]; then
   exit 1
 fi
 
-UJI_AI="${UJI_AI:-/tmp/uji-ai.txt}"
-UJI_N4="${UJI_N4:-/tmp/uji-n4.txt}"
-KAMISHIBAI="${KAMISHIBAI:-$HOME/workspace/tmp/kamishibai-kanji.txt}"
-UJI_N1="${UJI_N1:-/tmp/uji-n1.txt}"
+UJI_AI="${UJI_AI:-$SCRIPT_DIR/vectors/uji-ai.txt}"
+UJI_N4="${UJI_N4:-$SCRIPT_DIR/vectors/uji-n4.txt}"
+KAMISHIBAI="${KAMISHIBAI:-$SCRIPT_DIR/vectors/kamishibai-kanji.txt}"
+UJI_N1="${UJI_N1:-$SCRIPT_DIR/vectors/uji-n1.txt}"
 
 fail=0
 run_case() {
   local level="$1" file="$2" golden="$3"
   if [ ! -f "$file" ]; then
-    echo "SKIP (berkas vektor tidak ada): $golden <- $file"
+    echo "GAGAL: berkas vektor tidak ditemukan: $file (untuk $golden)"
+    echo "Vektor uji dibundel di tests/vectors/ — pulihkan berkas itu dari repo."
+    fail=1
     return
   fi
   # Bandingkan semua baris kecuali baris pertama (header nama alat).
@@ -60,6 +69,6 @@ if [ "$fail" -eq 0 ]; then
   echo "SEMUA VEKTOR IDENTICAL."
   exit 0
 else
-  echo "ADA VEKTOR YANG BERBEDA — lihat diff di atas."
+  echo "ADA VEKTOR YANG BERBEDA ATAU HILANG — lihat di atas."
   exit 1
 fi
